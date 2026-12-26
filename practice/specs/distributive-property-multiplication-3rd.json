@@ -1,0 +1,927 @@
+{
+ "topic": "distributive-property-multiplication-3rd",
+ "understand": {
+  "join": "5 sevens and 3 sevens are 8 sevens",
+  "shared": "two facts can be joined when they have a number in common",
+  "less": "9 sevens less 2 sevens are 7 sevens",
+  "not": "the common number does not change: 5 sevens and 3 sevens are not 8 fourteens"
+ },
+ "can": {
+  "may": {
+   "claim": "recognize",
+   "does": "tells whether two facts can be joined into one"
+  },
+  "join": {
+   "claim": "produce",
+   "does": "joins two facts into one"
+  },
+  "rows": {
+   "claim": "explain",
+   "does": "adds two rows of a times table and says why another row comes out"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "makes up a story in which both ways of counting make sense"
+  }
+ },
+ "errors": {
+  "does-not-know-it-yet": {
+   "looks": "chooses one that has little to do with the question",
+   "suggests": "may guess",
+   "next": "draw it with dots, then look again"
+  },
+  "mixes-up-near-ones": {
+   "looks": "the number of groups is wrong, for example 2 sevens for 5 sevens and 3 sevens",
+   "suggests": "may miscount the groups",
+   "next": "say it in words: 5 sevens and 3 sevens; how many sevens?"
+  },
+  "joins-without-a-common-number": {
+   "looks": "says yes though the facts have no number in common",
+   "suggests": "may add the numbers in front and stop",
+   "next": "ask: sevens and sixes: what would you call them together?"
+  },
+  "misses-the-common-number": {
+   "looks": "says no though a number is in both",
+   "suggests": "may look only at the last number, or not see a single 7 as 1 × 7",
+   "next": "ring the number that stands in both parts"
+  }
+ },
+ "tasks": [
+  {
+   "id": "can-they-be-joined",
+   "can": "may",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "may",
+    "groups": {
+     "yes": "yes",
+     "no": "no"
+    },
+    "items": [
+     {
+      "t": "5 × 7 + 3 × 7",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-common-number"
+      }
+     },
+     {
+      "t": "2 × 9 + 4 × 9",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-common-number"
+      }
+     },
+     {
+      "t": "6 × 8 + 3 × 8",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-common-number"
+      }
+     },
+     {
+      "t": "7 × 6 + 2 × 6",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-common-number"
+      }
+     },
+     {
+      "t": "4 × 3 + 5 × 3",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-common-number"
+      }
+     },
+     {
+      "t": "3 × 4 + 6 × 4",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-common-number"
+      }
+     },
+     {
+      "t": "9 × 7 − 2 × 7",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-common-number"
+      },
+      "w": "less"
+     },
+     {
+      "t": "8 × 6 − 3 × 6",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-common-number"
+      },
+      "w": "less"
+     },
+     {
+      "t": "10 × 8 − 4 × 8",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-common-number"
+      },
+      "w": "less"
+     },
+     {
+      "t": "9 × 5 + 2 × 9",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-common-number"
+      },
+      "w": "turned"
+     },
+     {
+      "t": "8 × 4 + 3 × 8",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-common-number"
+      },
+      "w": "turned"
+     },
+     {
+      "t": "3 × 6 + 7 × 3",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-common-number"
+      },
+      "w": "turned"
+     },
+     {
+      "t": "5 × 9 + 4 × 5",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-common-number"
+      },
+      "w": "turned"
+     },
+     {
+      "t": "5 × 7 + 7",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-common-number"
+      },
+      "w": "single"
+     },
+     {
+      "t": "8 × 6 + 6",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-common-number"
+      },
+      "w": "single"
+     },
+     {
+      "t": "3 × 9 + 9",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-common-number"
+      },
+      "w": "single"
+     },
+     {
+      "t": "9 × 4 + 4",
+      "g": "yes",
+      "e": {
+       "no": "misses-the-common-number"
+      },
+      "w": "single"
+     },
+     {
+      "t": "5 × 7 + 3 × 6",
+      "g": "no",
+      "e": {
+       "yes": "joins-without-a-common-number"
+      }
+     },
+     {
+      "t": "2 × 9 + 4 × 8",
+      "g": "no",
+      "e": {
+       "yes": "joins-without-a-common-number"
+      }
+     },
+     {
+      "t": "6 × 8 + 3 × 7",
+      "g": "no",
+      "e": {
+       "yes": "joins-without-a-common-number"
+      }
+     },
+     {
+      "t": "7 × 6 − 2 × 5",
+      "g": "no",
+      "e": {
+       "yes": "joins-without-a-common-number"
+      },
+      "w": "noless"
+     },
+     {
+      "t": "4 × 3 + 5 × 8",
+      "g": "no",
+      "e": {
+       "yes": "joins-without-a-common-number"
+      }
+     },
+     {
+      "t": "3 × 4 + 6 × 7",
+      "g": "no",
+      "e": {
+       "yes": "joins-without-a-common-number"
+      }
+     },
+     {
+      "t": "9 × 7 − 2 × 8",
+      "g": "no",
+      "e": {
+       "yes": "joins-without-a-common-number"
+      },
+      "w": "noless"
+     },
+     {
+      "t": "8 × 5 − 3 × 6",
+      "g": "no",
+      "e": {
+       "yes": "joins-without-a-common-number"
+      },
+      "w": "noless"
+     },
+     {
+      "t": "4 × 9 + 5 × 7",
+      "g": "no",
+      "e": {
+       "yes": "joins-without-a-common-number"
+      }
+     },
+     {
+      "t": "2 × 6 + 3 × 5",
+      "g": "no",
+      "e": {
+       "yes": "joins-without-a-common-number"
+      }
+     },
+     {
+      "t": "6 × 9 + 7 × 4",
+      "g": "no",
+      "e": {
+       "yes": "joins-without-a-common-number"
+      }
+     },
+     {
+      "t": "5 × 7 + 3",
+      "g": "no",
+      "e": {
+       "yes": "joins-without-a-common-number"
+      },
+      "w": "rest"
+     },
+     {
+      "t": "6 × 8 + 2",
+      "g": "no",
+      "e": {
+       "yes": "joins-without-a-common-number"
+      },
+      "w": "rest"
+     },
+     {
+      "t": "4 × 9 + 5",
+      "g": "no",
+      "e": {
+       "yes": "joins-without-a-common-number"
+      },
+      "w": "rest"
+     },
+     {
+      "t": "3 × 6 + 8",
+      "g": "no",
+      "e": {
+       "yes": "joins-without-a-common-number"
+      },
+      "w": "rest"
+     },
+     {
+      "t": "7 × 5 + 4",
+      "g": "no",
+      "e": {
+       "yes": "joins-without-a-common-number"
+      },
+      "w": "rest"
+     },
+     {
+      "t": "9 × 3 + 4",
+      "g": "no",
+      "e": {
+       "yes": "joins-without-a-common-number"
+      },
+      "w": "rest"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "make-one-fact-of-two",
+   "can": "join",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "join",
+    "pairs": [
+     {
+      "q": "2 × 3 + 3 × 3",
+      "a": "5 × 3",
+      "near": [
+       "4 × 3",
+       "6 × 3"
+      ]
+     },
+     {
+      "q": "5 × 3 + 2 × 3",
+      "a": "7 × 3",
+      "near": [
+       "6 × 3",
+       "5 × 3"
+      ]
+     },
+     {
+      "q": "4 × 3 + 4 × 3",
+      "a": "8 × 3",
+      "near": [
+       "7 × 3",
+       "9 × 3"
+      ]
+     },
+     {
+      "q": "9 × 3 − 4 × 3",
+      "a": "5 × 3",
+      "near": [
+       "4 × 3",
+       "6 × 3"
+      ]
+     },
+     {
+      "q": "8 × 3 − 2 × 3",
+      "a": "6 × 3",
+      "near": [
+       "5 × 3",
+       "4 × 3"
+      ]
+     },
+     {
+      "q": "10 × 3 − 3 × 3",
+      "a": "7 × 3",
+      "near": [
+       "8 × 3",
+       "9 × 3"
+      ]
+     },
+     {
+      "q": "5 × 3 + 4 × 3",
+      "a": "9 × 3",
+      "near": [
+       "8 × 3",
+       "7 × 3"
+      ]
+     },
+     {
+      "q": "10 × 3 − 2 × 3",
+      "a": "8 × 3",
+      "near": [
+       "7 × 3",
+       "6 × 3"
+      ]
+     },
+     {
+      "q": "3 × 3 + 3",
+      "a": "4 × 3",
+      "near": [
+       "5 × 3",
+       "6 × 3"
+      ]
+     },
+     {
+      "q": "2 × 4 + 3 × 4",
+      "a": "5 × 4",
+      "near": [
+       "6 × 4",
+       "7 × 4"
+      ]
+     },
+     {
+      "q": "5 × 4 + 2 × 4",
+      "a": "7 × 4",
+      "near": [
+       "8 × 4",
+       "9 × 4"
+      ]
+     },
+     {
+      "q": "4 × 4 + 4 × 4",
+      "a": "8 × 4",
+      "near": [
+       "7 × 4",
+       "9 × 4"
+      ]
+     },
+     {
+      "q": "9 × 4 − 4 × 4",
+      "a": "5 × 4",
+      "near": [
+       "6 × 4",
+       "7 × 4"
+      ]
+     },
+     {
+      "q": "8 × 4 − 2 × 4",
+      "a": "6 × 4",
+      "near": [
+       "7 × 4",
+       "8 × 4"
+      ]
+     },
+     {
+      "q": "10 × 4 − 3 × 4",
+      "a": "7 × 4",
+      "near": [
+       "6 × 4",
+       "8 × 4"
+      ]
+     },
+     {
+      "q": "5 × 4 + 4 × 4",
+      "a": "9 × 4",
+      "near": [
+       "8 × 4",
+       "7 × 4"
+      ]
+     },
+     {
+      "q": "10 × 4 − 2 × 4",
+      "a": "8 × 4",
+      "near": [
+       "7 × 4",
+       "9 × 4"
+      ]
+     },
+     {
+      "q": "3 × 4 + 4",
+      "a": "4 × 4",
+      "near": [
+       "5 × 4",
+       "6 × 4"
+      ]
+     },
+     {
+      "q": "2 × 6 + 3 × 6",
+      "a": "5 × 6",
+      "near": [
+       "6 × 6",
+       "7 × 6"
+      ]
+     },
+     {
+      "q": "5 × 6 + 2 × 6",
+      "a": "7 × 6",
+      "near": [
+       "6 × 6",
+       "8 × 6"
+      ]
+     },
+     {
+      "q": "4 × 6 + 4 × 6",
+      "a": "8 × 6",
+      "near": [
+       "7 × 6",
+       "6 × 6"
+      ]
+     },
+     {
+      "q": "9 × 6 − 4 × 6",
+      "a": "5 × 6",
+      "near": [
+       "6 × 6",
+       "7 × 6"
+      ]
+     },
+     {
+      "q": "8 × 6 − 2 × 6",
+      "a": "6 × 6",
+      "near": [
+       "5 × 6",
+       "7 × 6"
+      ]
+     },
+     {
+      "q": "10 × 6 − 3 × 6",
+      "a": "7 × 6",
+      "near": [
+       "6 × 6",
+       "5 × 6"
+      ]
+     },
+     {
+      "q": "5 × 6 + 4 × 6",
+      "a": "9 × 6",
+      "near": [
+       "8 × 6",
+       "7 × 6"
+      ]
+     },
+     {
+      "q": "10 × 6 − 2 × 6",
+      "a": "8 × 6",
+      "near": [
+       "7 × 6",
+       "9 × 6"
+      ]
+     },
+     {
+      "q": "3 × 6 + 6",
+      "a": "4 × 6",
+      "near": [
+       "5 × 6",
+       "6 × 6"
+      ]
+     },
+     {
+      "q": "2 × 7 + 3 × 7",
+      "a": "5 × 7",
+      "near": [
+       "4 × 7",
+       "6 × 7"
+      ]
+     },
+     {
+      "q": "5 × 7 + 2 × 7",
+      "a": "7 × 7",
+      "near": [
+       "6 × 7",
+       "5 × 7"
+      ]
+     },
+     {
+      "q": "4 × 7 + 4 × 7",
+      "a": "8 × 7",
+      "near": [
+       "7 × 7",
+       "9 × 7"
+      ]
+     },
+     {
+      "q": "9 × 7 − 4 × 7",
+      "a": "5 × 7",
+      "near": [
+       "4 × 7",
+       "6 × 7"
+      ]
+     },
+     {
+      "q": "8 × 7 − 2 × 7",
+      "a": "6 × 7",
+      "near": [
+       "5 × 7",
+       "4 × 7"
+      ]
+     },
+     {
+      "q": "10 × 7 − 3 × 7",
+      "a": "7 × 7",
+      "near": [
+       "8 × 7",
+       "9 × 7"
+      ]
+     },
+     {
+      "q": "5 × 7 + 4 × 7",
+      "a": "9 × 7",
+      "near": [
+       "8 × 7",
+       "7 × 7"
+      ]
+     },
+     {
+      "q": "10 × 7 − 2 × 7",
+      "a": "8 × 7",
+      "near": [
+       "7 × 7",
+       "6 × 7"
+      ]
+     },
+     {
+      "q": "3 × 7 + 7",
+      "a": "4 × 7",
+      "near": [
+       "5 × 7",
+       "6 × 7"
+      ]
+     },
+     {
+      "q": "2 × 8 + 3 × 8",
+      "a": "5 × 8",
+      "near": [
+       "6 × 8",
+       "7 × 8"
+      ]
+     },
+     {
+      "q": "5 × 8 + 2 × 8",
+      "a": "7 × 8",
+      "near": [
+       "8 × 8",
+       "9 × 8"
+      ]
+     },
+     {
+      "q": "4 × 8 + 4 × 8",
+      "a": "8 × 8",
+      "near": [
+       "7 × 8",
+       "9 × 8"
+      ]
+     },
+     {
+      "q": "9 × 8 − 4 × 8",
+      "a": "5 × 8",
+      "near": [
+       "6 × 8",
+       "7 × 8"
+      ]
+     },
+     {
+      "q": "8 × 8 − 2 × 8",
+      "a": "6 × 8",
+      "near": [
+       "7 × 8",
+       "8 × 8"
+      ]
+     },
+     {
+      "q": "10 × 8 − 3 × 8",
+      "a": "7 × 8",
+      "near": [
+       "6 × 8",
+       "8 × 8"
+      ]
+     },
+     {
+      "q": "5 × 8 + 4 × 8",
+      "a": "9 × 8",
+      "near": [
+       "8 × 8",
+       "7 × 8"
+      ]
+     },
+     {
+      "q": "10 × 8 − 2 × 8",
+      "a": "8 × 8",
+      "near": [
+       "7 × 8",
+       "9 × 8"
+      ]
+     },
+     {
+      "q": "3 × 8 + 8",
+      "a": "4 × 8",
+      "near": [
+       "5 × 8",
+       "6 × 8"
+      ]
+     },
+     {
+      "q": "2 × 9 + 3 × 9",
+      "a": "5 × 9",
+      "near": [
+       "6 × 9",
+       "7 × 9"
+      ]
+     },
+     {
+      "q": "5 × 9 + 2 × 9",
+      "a": "7 × 9",
+      "near": [
+       "6 × 9",
+       "8 × 9"
+      ]
+     },
+     {
+      "q": "4 × 9 + 4 × 9",
+      "a": "8 × 9",
+      "near": [
+       "7 × 9",
+       "6 × 9"
+      ]
+     },
+     {
+      "q": "9 × 9 − 4 × 9",
+      "a": "5 × 9",
+      "near": [
+       "6 × 9",
+       "7 × 9"
+      ]
+     },
+     {
+      "q": "8 × 9 − 2 × 9",
+      "a": "6 × 9",
+      "near": [
+       "5 × 9",
+       "7 × 9"
+      ]
+     },
+     {
+      "q": "10 × 9 − 3 × 9",
+      "a": "7 × 9",
+      "near": [
+       "6 × 9",
+       "5 × 9"
+      ]
+     },
+     {
+      "q": "5 × 9 + 4 × 9",
+      "a": "9 × 9",
+      "near": [
+       "8 × 9",
+       "7 × 9"
+      ]
+     },
+     {
+      "q": "10 × 9 − 2 × 9",
+      "a": "8 × 9",
+      "near": [
+       "7 × 9",
+       "9 × 9"
+      ]
+     },
+     {
+      "q": "3 × 9 + 9",
+      "a": "4 × 9",
+      "near": [
+       "5 × 9",
+       "6 × 9"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-rows-make-a-third",
+   "can": "rows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 2,
+      "b": 5,
+      "do": "add",
+      "ra": "2, 4, 6, 8, 10",
+      "rb": "5, 10, 15, 20, 25",
+      "ans": "7, 14, 21, 28, 35: the count by 7s",
+      "why": "2 fours and 5 fours are 7 fours: 8 + 20 = 28, and so in every place"
+     },
+     {
+      "a": 3,
+      "b": 4,
+      "do": "add",
+      "ra": "3, 6, 9, 12, 15",
+      "rb": "4, 8, 12, 16, 20",
+      "ans": "7, 14, 21, 28, 35: the count by 7s",
+      "why": "3 fours and 4 fours are 7 fours: 12 + 16 = 28, and so in every place"
+     },
+     {
+      "a": 3,
+      "b": 6,
+      "do": "add",
+      "ra": "3, 6, 9, 12, 15",
+      "rb": "6, 12, 18, 24, 30",
+      "ans": "9, 18, 27, 36, 45: the count by 9s",
+      "why": "3 fours and 6 fours are 9 fours: 12 + 24 = 36, and so in every place"
+     },
+     {
+      "a": 10,
+      "b": 1,
+      "do": "take the lower one from the  upper one",
+      "ra": "10, 20, 30, 40, 50",
+      "rb": "1, 2, 3, 4, 5",
+      "ans": "9, 18, 27, 36, 45: the count by 9s",
+      "why": "10 fours less 1 four are 9 fours: 40 − 4 = 36, and so in every place"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write one under the other: {ra} | {rb}",
+   "ask": "say: these are the {a}s and the {b}s of the times table | {do}, place by place, and write a third row | ask: which times table is that? | ask: why? look at the fourth place | then: which two rows would give you the 8s? | answer: {ans} | {why} | 8s: for example 5s and 3s, or 10s less 2s",
+   "watch": [
+    {
+     "see": "says why, with groups",
+     "means": "may see that the number of groups is added in each place",
+     "next": "ask: can you make the 12s?"
+    },
+    {
+     "see": "sees which row it is, cannot say why",
+     "means": "the pattern is there | the reason comes next",
+     "next": "draw the fourth place as rows of 4 dots"
+    },
+    {
+     "see": "makes a slip in one place",
+     "means": "then the row does not fit a table",
+     "next": "look: are all the steps in the new row the same?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-story-counted-two-ways",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "6 × 4 + 6 × 3",
+      "r": "6 × 7",
+      "ex": "6 bags with 4 plums and 3 pears in each | all plums and all pears: 24 + 18 = 42 | one of the bags holds 7: 6 × 7 = 42"
+     },
+     {
+      "l": "5 × 2 + 5 × 7",
+      "r": "5 × 9",
+      "ex": "5 teams with 2 girls and 7 boys in each | all girls and all boys: 10 + 35 = 45 | one of the teams holds 9: 5 × 9 = 45"
+     },
+     {
+      "l": "8 × 3 + 8 × 5",
+      "r": "8 × 8",
+      "ex": "8 vases with 3 roses and 5 lilies in each | all roses and all lilies: 24 + 40 = 64 | one of the vases holds 8: 8 × 8 = 64"
+     },
+     {
+      "l": "4 × 6 + 4 × 2",
+      "r": "4 × 8",
+      "ex": "4 boxes with 6 red pens and 2 blue pens in each | all red pens and all blue pens: 24 + 8 = 32 | one of the boxes holds 8: 4 × 8 = 32"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {l} and under it {r}",
+   "ask": "say: make up one story in which both lines count the same things | ask: what does the first line count? what does the second? | draw it if you like | ask: which line would you rather work out? | answer: many stories are right | for example: {ex}",
+   "watch": [
+    {
+     "see": "has two kinds of things in every group",
+     "means": "may see what the common number means",
+     "next": "change it: one bag gets no second kind; do the lines still fit?"
+    },
+    {
+     "see": "tells two stories that have nothing to do with each other",
+     "means": "the first line fits, the second does not",
+     "next": "ask: could both kinds go into the same bags?"
+    },
+    {
+     "see": "works out both lines, has no story",
+     "means": "the numbers are clear | the picture is missing",
+     "next": "start with: there are some bags, and in each ..."
+    },
+    {
+     "see": "adds the two numbers in front as well, so 6 × 4 + 6 × 3 becomes 12 × 7",
+     "means": "may count the same groups twice",
+     "next": "draw the groups with both kinds in them and count the groups"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "splitting a fact": "distributive-property-3rd",
+  "cutting a drawing": "multiplication-strategies-arrays-3rd",
+  "letters": "later pages"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ1281074.pdf",
+  "https://im.kendallhunt.com/K5/teachers/grade-3/unit-4/lesson-11/lesson.html"
+ ],
+ "lines": {
+  "may": "Does the same number stand in both parts, so that they can be written as one × fact?",
+  "may.yes": "the same number stands in both parts; count how many of it there are altogether",
+  "may.turned": "a number stands in both parts, once in front and once behind; × lets you turn a part round",
+  "may.single": "a number alone is one group of it, so there is one group more",
+  "may.no": "no number stands in both parts; work out each part, then add",
+  "may.rest": "the number at the end is not a group of either size; work out the ×, then add it",
+  "join": "Which one fact says the same?",
+  "join.why": "the number behind × is the size of the groups and stays the same; add or take away only how many groups there are",
+  "may.less": "the same number stands in both parts; from how many of it you have, take away how many go",
+  "may.noless": "no number stands in both parts; work out each part, then take the second from the first"
+ }
+}

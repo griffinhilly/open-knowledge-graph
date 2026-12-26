@@ -1,0 +1,98 @@
+{
+ "title": "Estimating when you multiply",
+ "intro": "Your child is learning to round the two-digit number to the nearest ten and multiply, to say whether the real answer is more or less, and to use that to decide things.",
+ "errors": {
+  "adds-instead": {
+   "means": "It may be a quick slip, or your child may read × as +.",
+   "next": "Ask, \"How many groups, and how many in each one?\""
+  },
+  "one-group-off": {
+   "means": "Your child may have lost count of the groups.",
+   "next": "Ask which fact next to it your child knows for sure. Then go one group on or back."
+  },
+  "mixes-up-near-ones": {
+   "means": "It may be a slip in one step.",
+   "next": "Work out both and compare."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing.",
+   "next": "Do one together, step by step."
+  },
+  "forgets-which-way-it-rounded": {
+   "means": "Your child may not be comparing the two numbers that were multiplied.",
+   "next": "Ask, \"Did the number get bigger or smaller when you rounded it?\""
+  }
+ },
+ "tasks": {
+  "full-tens": {
+   "title": "Times full tens",
+   "about": "This checks whether your child can multiply full tens."
+  },
+  "which-estimate": {
+   "title": "Which estimate?",
+   "about": "This checks whether your child can find the estimate."
+  },
+  "more-or-less": {
+   "title": "More or less?",
+   "about": "This checks whether your child can tell if the real answer is more or less than the estimate."
+  },
+  "is-it-surely-enough": {
+   "title": "Is it surely enough?",
+   "materials": "You need paper and a pencil.",
+   "setup": "Read it out: {q}",
+   "say": "Ask, \"Can you tell without the exact answer? Did you round up or down? Is it still sure when you think of that?\" Then your child works it out exactly and compares. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Estimates and compares, but does not say which way it was rounded.",
+     "means": "Your child may trust any estimate.",
+     "next": "Ask, \"Is the real number above or below your estimate?\""
+    },
+    {
+     "see": "Begins with the exact work.",
+     "means": "Your child may think an estimate does not count.",
+     "next": "Cover the pencil and ask, \"What can you say in five seconds?\""
+    },
+    {
+     "see": "Picks the way of rounding that keeps it safe.",
+     "means": "Your child may be using an estimate as people do in daily life.",
+     "next": "Ask, \"Which way would you round if you had to be sure that something fits?\""
+    }
+   ]
+  },
+  "guess-estimate-count": {
+   "title": "Guess, estimate, count",
+   "materials": "You need these to count: {w}. Also paper and a pencil.",
+   "setup": "Look together at {w}, for three seconds only.",
+   "say": "You both write down a quick guess. Then say, \"Now make an estimate with a rule: {o}, round it, multiply by {m}.\" Ask, \"Which number do you trust more? Why?\" Then check a part of it by counting exactly.",
+   "watch": [
+    {
+     "see": "Wants to change the guess afterward.",
+     "means": "Your child may think that a far guess is bad.",
+     "next": "Say, \"Keep it. We want to see what the rule adds.\""
+    },
+    {
+     "see": "Says that the parts are not all alike.",
+     "means": "That is a sharp look.",
+     "next": "Ask, \"Does that make the estimate useless, or only a bit off?\""
+    },
+    {
+     "see": "Counts everything.",
+     "means": "Your child may not trust the estimate.",
+     "next": "Ask, \"How long would that take? What is good enough here?\""
+    },
+    {
+     "see": "Explains what makes it an estimate.",
+     "means": "Your child may see that a rule stands behind it.",
+     "next": "Let your child choose the next thing."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "make": "Round the two-digit number to the nearest ten, then multiply. Which estimate do you get? Tap one. Then tap the check mark.",
+  "make.why": "Find the nearest full ten, then multiply that.",
+  "way": "Without working it out: is the real answer more or less than the estimate? Tap one. Then tap the check mark.",
+  "way.less": "The number was rounded up, so the estimate is too large.",
+  "way.more": "The number was rounded down, so the estimate is too small."
+ }
+}

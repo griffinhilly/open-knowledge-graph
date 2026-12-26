@@ -1,0 +1,1228 @@
+{
+ "topic": "intro-to-long-division",
+ "understand": {
+  "begin": "begin on the left; if the divisor does not fit into the first digit, take two digits: 156 ÷ 4 begins with 15 tens",
+  "loop": "divide, multiply, subtract, bring down the next digit; again until no digit is left",
+  "zero": "when the divisor does not fit, a 0 goes into the answer: 612 ÷ 6 = 102, not 12",
+  "check": "answer times divisor plus what is left gives the first number; what is left is less than the divisor"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "says at which place the answer begins"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "divides three-digit numbers"
+  },
+  "steps": {
+   "claim": "recognize",
+   "does": "puts the steps in order"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the lost 0 and the rest that is too large"
+  },
+  "build": {
+   "claim": "explain",
+   "does": "shares hundreds, tens and ones and trades"
+  },
+  "zero": {
+   "claim": "explain",
+   "does": "shows why the 0 matters"
+  }
+ },
+ "errors": {
+  "repeats-a-number": {
+   "looks": "gives a number that stands in the question",
+   "suggests": "may be a guess",
+   "next": "ask: what do we want to find out?"
+  },
+  "takes-away-instead": {
+   "looks": "takes the second number away once",
+   "suggests": "may read ÷ as −",
+   "next": "ask: how many groups of that size fit in?"
+  },
+  "one-group-off": {
+   "looks": "is one group too many or too few",
+   "suggests": "may have lost count of the groups",
+   "next": "ask: which fact next to it do you know for sure? go one group on or back"
+  },
+  "starts-too-early": {
+   "looks": "begins where the divisor does not fit yet",
+   "suggests": "may think that the first digit always gives a digit",
+   "next": "ask: can so few be shared among so many?"
+  },
+  "starts-too-late": {
+   "looks": "begins one place too far to the right",
+   "suggests": "may take two digits every time",
+   "next": "ask: does the divisor fit into the first digit alone?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two steps the wrong way round",
+   "suggests": "may not see what each step needs",
+   "next": "ask: which number do you need before you can do this?"
+  },
+  "does-not-check": {
+   "looks": "takes a wrong answer for right",
+   "suggests": "may trust an answer that looks tidy",
+   "next": "multiply back and add what is left"
+  },
+  "does-not-trust-it": {
+   "looks": "says a right answer is wrong",
+   "suggests": "may be put off by a 0 or a remainder",
+   "next": "multiply back and add what is left"
+  },
+  "sees-another-slip": {
+   "looks": "sees that it is wrong, but names another slip",
+   "suggests": "may guess what went wrong",
+   "next": "check two things: is what is left smaller than the divisor? does multiplying back give the first number?"
+  },
+  "starts-at-the-end": {
+   "looks": "steps in the reverse order",
+   "suggests": "may read from the answer back",
+   "next": "ask: with which digits of the number do we begin?"
+  }
+ },
+ "lines": {
+  "place": "which place does the first digit of the answer have?",
+  "place.th": "the thousands can already be shared, at least one for each",
+  "place.h": "there are enough hundreds, but not enough thousands, to share",
+  "place.t": "there are too few hundreds to share, so they are traded for tens",
+  "place.3200d5": "5 does not fit into 3; take 32 hundreds: 640",
+  "place.5484d3": "3 fits into 5, so it begins with thousands: 1,828",
+  "place.3816d3": "3 fits into 3, so it begins with thousands: 1,272",
+  "place.642d6": "6 fits into 6, so it begins with hundreds: 107",
+  "place.6186d3": "3 fits into 6, so it begins with thousands: 2,062",
+  "place.1415d5": "5 does not fit into 1; take 14 hundreds: 283",
+  "place.555d3": "3 fits into 5, so it begins with hundreds: 185",
+  "place.189d7": "7 does not fit into 1; take 18 tens: 27",
+  "place.592d8": "8 does not fit into 5; take 59 tens: 74",
+  "place.8190d5": "5 fits into 8, so it begins with thousands: 1,638",
+  "place.4696d8": "8 does not fit into 4; take 46 hundreds: 587",
+  "place.8706d3": "3 fits into 8, so it begins with thousands: 2,902",
+  "place.537d3": "3 fits into 5, so it begins with hundreds: 179",
+  "place.9114d7": "7 fits into 9, so it begins with thousands: 1,302",
+  "place.9088d4": "4 fits into 9, so it begins with thousands: 2,272",
+  "place.9520d5": "5 fits into 9, so it begins with thousands: 1,904",
+  "place.210d7": "7 does not fit into 2; take 21 tens: 30",
+  "place.2028d6": "6 does not fit into 2; take 20 hundreds: 338",
+  "place.6408d6": "6 fits into 6, so it begins with thousands: 1,068",
+  "place.184d8": "8 does not fit into 1; take 18 tens: 23",
+  "place.9288d8": "8 fits into 9, so it begins with thousands: 1,161",
+  "place.500d4": "4 fits into 5, so it begins with hundreds: 125",
+  "place.2754d3": "3 does not fit into 2; take 27 hundreds: 918",
+  "place.760d8": "8 does not fit into 7; take 76 tens: 95",
+  "place.6172d4": "4 fits into 6, so it begins with thousands: 1,543",
+  "place.7872d3": "3 fits into 7, so it begins with thousands: 2,624",
+  "place.928d4": "4 fits into 9, so it begins with hundreds: 232",
+  "place.477d9": "9 does not fit into 4; take 47 tens: 53",
+  "place.2752d4": "4 does not fit into 2; take 27 hundreds: 688",
+  "place.852d6": "6 fits into 8, so it begins with hundreds: 142",
+  "place.6531d7": "7 does not fit into 6; take 65 hundreds: 933",
+  "place.192d3": "3 does not fit into 1; take 19 tens: 64",
+  "place.390d6": "6 does not fit into 3; take 39 tens: 65",
+  "place.828d9": "9 does not fit into 8; take 82 tens: 92",
+  "place.690d3": "3 fits into 6, so it begins with hundreds: 230",
+  "place.162d9": "9 does not fit into 1; take 16 tens: 18",
+  "place.168d6": "6 does not fit into 1; take 16 tens: 28",
+  "place.588d7": "7 does not fit into 5; take 58 tens: 84",
+  "place.264d8": "8 does not fit into 2; take 26 tens: 33",
+  "place.172d4": "4 does not fit into 1; take 17 tens: 43",
+  "s156d4": "156 ÷ 4 in the written way; what comes in which order?",
+  "s156d4.why": "divide 15, multiply, subtract, bring down the 6, divide again; the answer is 39",
+  "s171d3": "171 ÷ 3 in the written way; what comes in which order?",
+  "s171d3.why": "divide 17, multiply, subtract, bring down the 1, divide again; the answer is 57",
+  "s235d5": "235 ÷ 5 in the written way; what comes in which order?",
+  "s235d5.why": "divide 23, multiply, subtract, bring down the 5, divide again; the answer is 47",
+  "s192d8": "192 ÷ 8 in the written way; what comes in which order?",
+  "s192d8.why": "divide 19, multiply, subtract, bring down the 2, divide again; the answer is 24",
+  "s318d6": "318 ÷ 6 in the written way; what comes in which order?",
+  "s318d6.why": "divide 31, multiply, subtract, bring down the 8, divide again; the answer is 53",
+  "s252d7": "252 ÷ 7 in the written way; what comes in which order?",
+  "s252d7.why": "divide 25, multiply, subtract, bring down the 2, divide again; the answer is 36",
+  "s144d9": "144 ÷ 9 in the written way; what comes in which order?",
+  "s144d9.why": "divide 14, multiply, subtract, bring down the 4, divide again; the answer is 16",
+  "s266d7": "266 ÷ 7 in the written way; what comes in which order?",
+  "s266d7.why": "divide 26, multiply, subtract, bring down the 6, divide again; the answer is 38",
+  "s174d3": "174 ÷ 3 in the written way; what comes in which order?",
+  "s174d3.why": "divide 17, multiply, subtract, bring down the 4, divide again; the answer is 58",
+  "s332d4": "332 ÷ 4 in the written way; what comes in which order?",
+  "s332d4.why": "divide 33, multiply, subtract, bring down the 2, divide again; the answer is 83",
+  "slip": "R means what is left over; is the answer right?",
+  "slip.ok": "multiplied back, with the rest added, it gives the first number, and the rest is less than the divisor",
+  "slip.zero": "at one place the divisor did not fit, and the 0 for it was not written",
+  "slip.rest": "the rest is as large as the divisor or larger, so one more fits",
+  "slip.247d3": "3 × 82 = 246, and 1 is 247",
+  "slip.627d3": "3 × 29 is only 87; the tens place needs a 0: 209",
+  "slip.386d5": "6 is enough for one more 5: 77 R1",
+  "slip.818d4": "4 × 204 = 816, and 2 is 818",
+  "slip.526d5": "5 × 15 is only 75; the tens place needs a 0: 105 R1",
+  "slip.877d5": "7 is enough for one more 5: 175 R2",
+  "slip.649d4": "4 × 162 = 648, and 1 is 649",
+  "slip.809d4": "4 × 22 is only 88; the tens place needs a 0: 202 R1",
+  "slip.584d6": "8 is enough for one more 6: 97 R2",
+  "slip.904d3": "3 × 301 = 903, and 1 is 904",
+  "slip.957d9": "9 × 16 is only 144; the tens place needs a 0: 106 R3",
+  "slip.847d9": "10 is enough for one more 9: 94 R1",
+  "slip.863d6": "6 × 143 = 858, and 5 is 863",
+  "slip.833d4": "4 × 28 is only 112; the tens place needs a 0: 208 R1",
+  "slip.435d7": "8 is enough for one more 7: 62 R1",
+  "slip.944d9": "9 × 104 = 936, and 8 is 944",
+  "slip.425d4": "4 × 16 is only 64; the tens place needs a 0: 106 R1",
+  "slip.891d9": "9 is enough for one more 9: 99",
+  "slip.215d4": "4 × 53 = 212, and 3 is 215",
+  "slip.759d7": "7 × 18 is only 126; the tens place needs a 0: 108 R3",
+  "slip.436d4": "4 is enough for one more 4: 109",
+  "slip.611d6": "6 × 101 = 606, and 5 is 611",
+  "slip.309d3": "3 × 13 is only 39; the tens place needs a 0: 103",
+  "slip.298d9": "10 is enough for one more 9: 33 R1",
+  "slip.520d8": "8 × 65 = 520",
+  "slip.405d4": "4 × 11 is only 44; the tens place needs a 0: 101 R1",
+  "slip.232d4": "4 is enough for one more 4: 58",
+  "slip.615d3": "3 × 205 = 615",
+  "slip.758d7": "7 × 18 is only 126; the tens place needs a 0: 108 R2",
+  "slip.471d7": "9 is enough for one more 7: 67 R2",
+  "slip.491d8": "8 × 61 = 488, and 3 is 491",
+  "slip.837d8": "8 × 14 is only 112; the tens place needs a 0: 104 R5",
+  "slip.389d4": "5 is enough for one more 4: 97 R1",
+  "slip.619d3": "3 × 206 = 618, and 1 is 619",
+  "slip.608d6": "6 × 11 is only 66; the tens place needs a 0: 101 R2",
+  "slip.128d3": "5 is enough for one more 3: 42 R2",
+  "slip.204d6": "6 × 34 = 204",
+  "slip.629d6": "6 × 14 is only 84; the tens place needs a 0: 104 R5",
+  "slip.568d8": "8 is enough for one more 8: 71"
+ },
+ "tasks": [
+  {
+   "id": "where-does-it-begin",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "place",
+    "groups": {
+     "th": "thousands",
+     "h": "hundreds",
+     "t": "tens"
+    },
+    "items": [
+     {
+      "t": "3,200 ÷ 5",
+      "g": "h",
+      "w": "3200d5",
+      "e": {
+       "th": "starts-too-early",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "5,484 ÷ 3",
+      "g": "th",
+      "w": "5484d3",
+      "e": {
+       "h": "starts-too-late",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "3,816 ÷ 3",
+      "g": "th",
+      "w": "3816d3",
+      "e": {
+       "h": "starts-too-late",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "642 ÷ 6",
+      "g": "h",
+      "w": "642d6",
+      "e": {
+       "th": "starts-too-early",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "6,186 ÷ 3",
+      "g": "th",
+      "w": "6186d3",
+      "e": {
+       "h": "starts-too-late",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "1,415 ÷ 5",
+      "g": "h",
+      "w": "1415d5",
+      "e": {
+       "th": "starts-too-early",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "555 ÷ 3",
+      "g": "h",
+      "w": "555d3",
+      "e": {
+       "th": "starts-too-early",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "189 ÷ 7",
+      "g": "t",
+      "w": "189d7",
+      "e": {
+       "th": "starts-too-early",
+       "h": "starts-too-early"
+      }
+     },
+     {
+      "t": "592 ÷ 8",
+      "g": "t",
+      "w": "592d8",
+      "e": {
+       "th": "starts-too-early",
+       "h": "starts-too-early"
+      }
+     },
+     {
+      "t": "8,190 ÷ 5",
+      "g": "th",
+      "w": "8190d5",
+      "e": {
+       "h": "starts-too-late",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "4,696 ÷ 8",
+      "g": "h",
+      "w": "4696d8",
+      "e": {
+       "th": "starts-too-early",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "8,706 ÷ 3",
+      "g": "th",
+      "w": "8706d3",
+      "e": {
+       "h": "starts-too-late",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "537 ÷ 3",
+      "g": "h",
+      "w": "537d3",
+      "e": {
+       "th": "starts-too-early",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "9,114 ÷ 7",
+      "g": "th",
+      "w": "9114d7",
+      "e": {
+       "h": "starts-too-late",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "9,088 ÷ 4",
+      "g": "th",
+      "w": "9088d4",
+      "e": {
+       "h": "starts-too-late",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "9,520 ÷ 5",
+      "g": "th",
+      "w": "9520d5",
+      "e": {
+       "h": "starts-too-late",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "210 ÷ 7",
+      "g": "t",
+      "w": "210d7",
+      "e": {
+       "th": "starts-too-early",
+       "h": "starts-too-early"
+      }
+     },
+     {
+      "t": "2,028 ÷ 6",
+      "g": "h",
+      "w": "2028d6",
+      "e": {
+       "th": "starts-too-early",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "6,408 ÷ 6",
+      "g": "th",
+      "w": "6408d6",
+      "e": {
+       "h": "starts-too-late",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "184 ÷ 8",
+      "g": "t",
+      "w": "184d8",
+      "e": {
+       "th": "starts-too-early",
+       "h": "starts-too-early"
+      }
+     },
+     {
+      "t": "9,288 ÷ 8",
+      "g": "th",
+      "w": "9288d8",
+      "e": {
+       "h": "starts-too-late",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "500 ÷ 4",
+      "g": "h",
+      "w": "500d4",
+      "e": {
+       "th": "starts-too-early",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "2,754 ÷ 3",
+      "g": "h",
+      "w": "2754d3",
+      "e": {
+       "th": "starts-too-early",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "760 ÷ 8",
+      "g": "t",
+      "w": "760d8",
+      "e": {
+       "th": "starts-too-early",
+       "h": "starts-too-early"
+      }
+     },
+     {
+      "t": "6,172 ÷ 4",
+      "g": "th",
+      "w": "6172d4",
+      "e": {
+       "h": "starts-too-late",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "7,872 ÷ 3",
+      "g": "th",
+      "w": "7872d3",
+      "e": {
+       "h": "starts-too-late",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "928 ÷ 4",
+      "g": "h",
+      "w": "928d4",
+      "e": {
+       "th": "starts-too-early",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "477 ÷ 9",
+      "g": "t",
+      "w": "477d9",
+      "e": {
+       "th": "starts-too-early",
+       "h": "starts-too-early"
+      }
+     },
+     {
+      "t": "2,752 ÷ 4",
+      "g": "h",
+      "w": "2752d4",
+      "e": {
+       "th": "starts-too-early",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "852 ÷ 6",
+      "g": "h",
+      "w": "852d6",
+      "e": {
+       "th": "starts-too-early",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "6,531 ÷ 7",
+      "g": "h",
+      "w": "6531d7",
+      "e": {
+       "th": "starts-too-early",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "192 ÷ 3",
+      "g": "t",
+      "w": "192d3",
+      "e": {
+       "th": "starts-too-early",
+       "h": "starts-too-early"
+      }
+     },
+     {
+      "t": "390 ÷ 6",
+      "g": "t",
+      "w": "390d6",
+      "e": {
+       "th": "starts-too-early",
+       "h": "starts-too-early"
+      }
+     },
+     {
+      "t": "828 ÷ 9",
+      "g": "t",
+      "w": "828d9",
+      "e": {
+       "th": "starts-too-early",
+       "h": "starts-too-early"
+      }
+     },
+     {
+      "t": "690 ÷ 3",
+      "g": "h",
+      "w": "690d3",
+      "e": {
+       "th": "starts-too-early",
+       "t": "starts-too-late"
+      }
+     },
+     {
+      "t": "162 ÷ 9",
+      "g": "t",
+      "w": "162d9",
+      "e": {
+       "th": "starts-too-early",
+       "h": "starts-too-early"
+      }
+     },
+     {
+      "t": "168 ÷ 6",
+      "g": "t",
+      "w": "168d6",
+      "e": {
+       "th": "starts-too-early",
+       "h": "starts-too-early"
+      }
+     },
+     {
+      "t": "588 ÷ 7",
+      "g": "t",
+      "w": "588d7",
+      "e": {
+       "th": "starts-too-early",
+       "h": "starts-too-early"
+      }
+     },
+     {
+      "t": "264 ÷ 8",
+      "g": "t",
+      "w": "264d8",
+      "e": {
+       "th": "starts-too-early",
+       "h": "starts-too-early"
+      }
+     },
+     {
+      "t": "172 ÷ 4",
+      "g": "t",
+      "w": "172d4",
+      "e": {
+       "th": "starts-too-early",
+       "h": "starts-too-early"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "three-digits-by-one",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "calc",
+   "params": {
+    "op": "÷",
+    "a": [
+     23,
+     240
+    ],
+    "b": [
+     3,
+     9
+    ],
+    "max": 999
+   },
+   "items": 8
+  },
+  {
+   "id": "put-the-steps-in-order",
+   "can": "steps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "s156d4",
+      "steps": [
+       "15 tens: 4 fits 3 times",
+       "3 × 4 = 12",
+       "15 − 12 = 3",
+       "bring down the 6: 36",
+       "36 ones: 4 fits 9 times"
+      ]
+     },
+     {
+      "id": "s171d3",
+      "steps": [
+       "17 tens: 3 fits 5 times",
+       "5 × 3 = 15",
+       "17 − 15 = 2",
+       "bring down the 1: 21",
+       "21 ones: 3 fits 7 times"
+      ]
+     },
+     {
+      "id": "s235d5",
+      "steps": [
+       "23 tens: 5 fits 4 times",
+       "4 × 5 = 20",
+       "23 − 20 = 3",
+       "bring down the 5: 35",
+       "35 ones: 5 fits 7 times"
+      ]
+     },
+     {
+      "id": "s192d8",
+      "steps": [
+       "19 tens: 8 fits 2 times",
+       "2 × 8 = 16",
+       "19 − 16 = 3",
+       "bring down the 2: 32",
+       "32 ones: 8 fits 4 times"
+      ]
+     },
+     {
+      "id": "s318d6",
+      "steps": [
+       "31 tens: 6 fits 5 times",
+       "5 × 6 = 30",
+       "31 − 30 = 1",
+       "bring down the 8: 18",
+       "18 ones: 6 fits 3 times"
+      ]
+     },
+     {
+      "id": "s252d7",
+      "steps": [
+       "25 tens: 7 fits 3 times",
+       "3 × 7 = 21",
+       "25 − 21 = 4",
+       "bring down the 2: 42",
+       "42 ones: 7 fits 6 times"
+      ]
+     },
+     {
+      "id": "s144d9",
+      "steps": [
+       "14 tens: 9 fits once",
+       "1 × 9 = 9",
+       "14 − 9 = 5",
+       "bring down the 4: 54",
+       "54 ones: 9 fits 6 times"
+      ]
+     },
+     {
+      "id": "s266d7",
+      "steps": [
+       "26 tens: 7 fits 3 times",
+       "3 × 7 = 21",
+       "26 − 21 = 5",
+       "bring down the 6: 56",
+       "56 ones: 7 fits 8 times"
+      ]
+     },
+     {
+      "id": "s174d3",
+      "steps": [
+       "17 tens: 3 fits 5 times",
+       "5 × 3 = 15",
+       "17 − 15 = 2",
+       "bring down the 4: 24",
+       "24 ones: 3 fits 8 times"
+      ]
+     },
+     {
+      "id": "s332d4",
+      "steps": [
+       "33 tens: 4 fits 8 times",
+       "8 × 4 = 32",
+       "33 − 32 = 1",
+       "bring down the 2: 12",
+       "12 ones: 4 fits 3 times"
+      ]
+     }
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "right-or-which-slip",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "slip",
+    "groups": {
+     "ok": "it is right",
+     "zero": "a 0 is missing",
+     "rest": "too much is left"
+    },
+    "items": [
+     {
+      "t": "247 ÷ 3 = 82 R1",
+      "g": "ok",
+      "w": "247d3",
+      "e": {
+       "zero": "does-not-trust-it",
+       "rest": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "627 ÷ 3 = 29",
+      "g": "zero",
+      "w": "627d3",
+      "e": {
+       "ok": "does-not-check",
+       "rest": "sees-another-slip"
+      }
+     },
+     {
+      "t": "386 ÷ 5 = 76 R6",
+      "g": "rest",
+      "w": "386d5",
+      "e": {
+       "ok": "does-not-check",
+       "zero": "sees-another-slip"
+      }
+     },
+     {
+      "t": "818 ÷ 4 = 204 R2",
+      "g": "ok",
+      "w": "818d4",
+      "e": {
+       "zero": "does-not-trust-it",
+       "rest": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "526 ÷ 5 = 15 R1",
+      "g": "zero",
+      "w": "526d5",
+      "e": {
+       "ok": "does-not-check",
+       "rest": "sees-another-slip"
+      }
+     },
+     {
+      "t": "877 ÷ 5 = 174 R7",
+      "g": "rest",
+      "w": "877d5",
+      "e": {
+       "ok": "does-not-check",
+       "zero": "sees-another-slip"
+      }
+     },
+     {
+      "t": "649 ÷ 4 = 162 R1",
+      "g": "ok",
+      "w": "649d4",
+      "e": {
+       "zero": "does-not-trust-it",
+       "rest": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "809 ÷ 4 = 22 R1",
+      "g": "zero",
+      "w": "809d4",
+      "e": {
+       "ok": "does-not-check",
+       "rest": "sees-another-slip"
+      }
+     },
+     {
+      "t": "584 ÷ 6 = 96 R8",
+      "g": "rest",
+      "w": "584d6",
+      "e": {
+       "ok": "does-not-check",
+       "zero": "sees-another-slip"
+      }
+     },
+     {
+      "t": "904 ÷ 3 = 301 R1",
+      "g": "ok",
+      "w": "904d3",
+      "e": {
+       "zero": "does-not-trust-it",
+       "rest": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "957 ÷ 9 = 16 R3",
+      "g": "zero",
+      "w": "957d9",
+      "e": {
+       "ok": "does-not-check",
+       "rest": "sees-another-slip"
+      }
+     },
+     {
+      "t": "847 ÷ 9 = 93 R10",
+      "g": "rest",
+      "w": "847d9",
+      "e": {
+       "ok": "does-not-check",
+       "zero": "sees-another-slip"
+      }
+     },
+     {
+      "t": "863 ÷ 6 = 143 R5",
+      "g": "ok",
+      "w": "863d6",
+      "e": {
+       "zero": "does-not-trust-it",
+       "rest": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "833 ÷ 4 = 28 R1",
+      "g": "zero",
+      "w": "833d4",
+      "e": {
+       "ok": "does-not-check",
+       "rest": "sees-another-slip"
+      }
+     },
+     {
+      "t": "435 ÷ 7 = 61 R8",
+      "g": "rest",
+      "w": "435d7",
+      "e": {
+       "ok": "does-not-check",
+       "zero": "sees-another-slip"
+      }
+     },
+     {
+      "t": "944 ÷ 9 = 104 R8",
+      "g": "ok",
+      "w": "944d9",
+      "e": {
+       "zero": "does-not-trust-it",
+       "rest": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "425 ÷ 4 = 16 R1",
+      "g": "zero",
+      "w": "425d4",
+      "e": {
+       "ok": "does-not-check",
+       "rest": "sees-another-slip"
+      }
+     },
+     {
+      "t": "891 ÷ 9 = 98 R9",
+      "g": "rest",
+      "w": "891d9",
+      "e": {
+       "ok": "does-not-check",
+       "zero": "sees-another-slip"
+      }
+     },
+     {
+      "t": "215 ÷ 4 = 53 R3",
+      "g": "ok",
+      "w": "215d4",
+      "e": {
+       "zero": "does-not-trust-it",
+       "rest": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "759 ÷ 7 = 18 R3",
+      "g": "zero",
+      "w": "759d7",
+      "e": {
+       "ok": "does-not-check",
+       "rest": "sees-another-slip"
+      }
+     },
+     {
+      "t": "436 ÷ 4 = 108 R4",
+      "g": "rest",
+      "w": "436d4",
+      "e": {
+       "ok": "does-not-check",
+       "zero": "sees-another-slip"
+      }
+     },
+     {
+      "t": "611 ÷ 6 = 101 R5",
+      "g": "ok",
+      "w": "611d6",
+      "e": {
+       "zero": "does-not-trust-it",
+       "rest": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "309 ÷ 3 = 13",
+      "g": "zero",
+      "w": "309d3",
+      "e": {
+       "ok": "does-not-check",
+       "rest": "sees-another-slip"
+      }
+     },
+     {
+      "t": "298 ÷ 9 = 32 R10",
+      "g": "rest",
+      "w": "298d9",
+      "e": {
+       "ok": "does-not-check",
+       "zero": "sees-another-slip"
+      }
+     },
+     {
+      "t": "520 ÷ 8 = 65",
+      "g": "ok",
+      "w": "520d8",
+      "e": {
+       "zero": "does-not-trust-it",
+       "rest": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "405 ÷ 4 = 11 R1",
+      "g": "zero",
+      "w": "405d4",
+      "e": {
+       "ok": "does-not-check",
+       "rest": "sees-another-slip"
+      }
+     },
+     {
+      "t": "232 ÷ 4 = 57 R4",
+      "g": "rest",
+      "w": "232d4",
+      "e": {
+       "ok": "does-not-check",
+       "zero": "sees-another-slip"
+      }
+     },
+     {
+      "t": "615 ÷ 3 = 205",
+      "g": "ok",
+      "w": "615d3",
+      "e": {
+       "zero": "does-not-trust-it",
+       "rest": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "758 ÷ 7 = 18 R2",
+      "g": "zero",
+      "w": "758d7",
+      "e": {
+       "ok": "does-not-check",
+       "rest": "sees-another-slip"
+      }
+     },
+     {
+      "t": "471 ÷ 7 = 66 R9",
+      "g": "rest",
+      "w": "471d7",
+      "e": {
+       "ok": "does-not-check",
+       "zero": "sees-another-slip"
+      }
+     },
+     {
+      "t": "491 ÷ 8 = 61 R3",
+      "g": "ok",
+      "w": "491d8",
+      "e": {
+       "zero": "does-not-trust-it",
+       "rest": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "837 ÷ 8 = 14 R5",
+      "g": "zero",
+      "w": "837d8",
+      "e": {
+       "ok": "does-not-check",
+       "rest": "sees-another-slip"
+      }
+     },
+     {
+      "t": "389 ÷ 4 = 96 R5",
+      "g": "rest",
+      "w": "389d4",
+      "e": {
+       "ok": "does-not-check",
+       "zero": "sees-another-slip"
+      }
+     },
+     {
+      "t": "619 ÷ 3 = 206 R1",
+      "g": "ok",
+      "w": "619d3",
+      "e": {
+       "zero": "does-not-trust-it",
+       "rest": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "608 ÷ 6 = 11 R2",
+      "g": "zero",
+      "w": "608d6",
+      "e": {
+       "ok": "does-not-check",
+       "rest": "sees-another-slip"
+      }
+     },
+     {
+      "t": "128 ÷ 3 = 41 R5",
+      "g": "rest",
+      "w": "128d3",
+      "e": {
+       "ok": "does-not-check",
+       "zero": "sees-another-slip"
+      }
+     },
+     {
+      "t": "204 ÷ 6 = 34",
+      "g": "ok",
+      "w": "204d6",
+      "e": {
+       "zero": "does-not-trust-it",
+       "rest": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "629 ÷ 6 = 14 R5",
+      "g": "zero",
+      "w": "629d6",
+      "e": {
+       "ok": "does-not-check",
+       "rest": "sees-another-slip"
+      }
+     },
+     {
+      "t": "568 ÷ 8 = 70 R8",
+      "g": "rest",
+      "w": "568d8",
+      "e": {
+       "ok": "does-not-check",
+       "zero": "sees-another-slip"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "hundreds-tens-and-ones",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 156,
+      "d": 4,
+      "h": 1,
+      "te": 5,
+      "o": 6,
+      "a": "hundreds: 0 each, 1 left, so 15 tens | tens: 3 each, 3 left, so 36 ones | ones: 9 each | 156 ÷ 4 = 39"
+     },
+     {
+      "n": 225,
+      "d": 3,
+      "h": 2,
+      "te": 2,
+      "o": 5,
+      "a": "hundreds: 0 each, 2 left, so 22 tens | tens: 7 each, 1 left, so 15 ones | ones: 5 each | 225 ÷ 3 = 75"
+     },
+     {
+      "n": 342,
+      "d": 3,
+      "h": 3,
+      "te": 4,
+      "o": 2,
+      "a": "hundreds: 1 each, 0 left, so 4 tens | tens: 1 each, 1 left, so 12 ones | ones: 4 each | 342 ÷ 3 = 114"
+     },
+     {
+      "n": 232,
+      "d": 4,
+      "h": 2,
+      "te": 3,
+      "o": 2,
+      "a": "hundreds: 0 each, 2 left, so 23 tens | tens: 5 each, 3 left, so 32 ones | ones: 8 each | 232 ÷ 4 = 58"
+     }
+    ]
+   },
+   "materials": "{d} sheets of paper as plates | paper and pencil",
+   "setup": "draw {n}: hundreds as squares ({h}), tens as strips ({te}), ones as dots ({o})",
+   "ask": "say: share {n} onto {d} plates, the largest pieces first; what cannot be shared is traded for ten of the next smaller kind | draw instead of cutting: cross out what is traded | after each kind write one step of the written way beside it | ask: where do you see bring down in the picture? | answer: {a}",
+   "watch": [
+    {
+     "see": "writes the steps and cannot show them in the picture",
+     "means": "may follow the pattern without the meaning",
+     "next": "ask: what are the numbers you just subtracted: hundreds, tens or ones?"
+    },
+    {
+     "see": "begins with the ones",
+     "means": "may be used to that from adding",
+     "next": "ask: what will you do with a large piece that is left at the end?"
+    },
+    {
+     "see": "says that bring down means putting the traded pieces with the next kind",
+     "means": "may see what the step means",
+     "next": "let your child explain it to somebody who only knows the steps"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "can-so-little-be-right",
+   "can": "zero",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 612,
+      "d": 6,
+      "bad": 12,
+      "q": 102,
+      "b": 72,
+      "e": 600
+     },
+     {
+      "n": 824,
+      "d": 8,
+      "bad": 13,
+      "q": 103,
+      "b": 104,
+      "e": 800
+     },
+     {
+      "n": 535,
+      "d": 5,
+      "bad": 17,
+      "q": 107,
+      "b": 85,
+      "e": 500
+     },
+     {
+      "n": 927,
+      "d": 9,
+      "bad": 13,
+      "q": 103,
+      "b": 117,
+      "e": 900
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {n} stickers, {d} albums, the same number in each; and an answer: {bad} in each album",
+   "ask": "ask: can that be right? tell without dividing | then: about how many must it be? | your child works it out in the written way | ask: at which place did {d} not fit? what must stand there? | answer: {d} × {bad} is only {b}; {d} × 100 is already {e}; right is {q}; the 0 keeps the tens place",
+   "watch": [
+    {
+     "see": "says right because every step was done",
+     "means": "may trust the steps",
+     "next": "ask: how many stickers are in all the albums then?"
+    },
+    {
+     "see": "knows that it must be more than 100",
+     "means": "may use size as a check",
+     "next": "ask: how did you see that?"
+    },
+    {
+     "see": "says that 0 is nothing and can be left out",
+     "means": "may not see what the 0 does for the other digits",
+     "next": "ask: what is the first digit worth with the 0, and without it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "two digits, trading tens": "two-digit-by-one-digit-division",
+  "divisors with two digits": "later pages"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-4/unit-6/lesson-16/lesson.html",
+  "https://im.kendallhunt.com/k5/teachers/grade-4/unit-6/lesson-20/lesson.html",
+  "https://www.themathdoctors.org/long-division-when-zero-gets-in-the-way"
+ ]
+}

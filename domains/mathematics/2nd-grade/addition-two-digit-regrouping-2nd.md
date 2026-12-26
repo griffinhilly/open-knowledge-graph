@@ -22,10 +22,19 @@ status: validated
 # Two-Digit Addition With Regrouping
 
 ## Core Idea
-When ones sum to 10 or more, regroup 10 ones as 1 ten. In 27 + 15: ones sum to 12 (regroup as 1 ten + 2 ones), then add tens (2 + 1 + 1 = 4 tens), yielding 42. Regrouping preserves place value.
+When you add and the ones make ten or more, ten of them go over as one ten. In 27 + 15, 7 ones and 5 ones are 12 ones, and that is 1 ten and 2 ones. Then add the tens: 2 and 1 and the new 1 make 4 tens. The answer is 42. The total stays the same, only packed in another way.
 
 ## How It's Best Learned
-Model 27 + 15 on a place-value mat with base-ten blocks: 2 rods and 7 cubes, then 1 rod and 5 cubes. Push the 12 cubes together, trade 10 of them for a rod, and record each move in the written problem beside the mat. Then have learners decide before computing whether the ones reach 10, as in 34 + 25 (no) versus 34 + 28 (yes).
+1. Cut strips of ten squares and single squares from squared paper. Lay out 27 and 15 with them.
+2. Push the ones together. Your child swaps ten single squares for a strip.
+3. Write the sum in columns beside it, one line for each move.
+4. Ask about the little 1: "Where did it come from? What is it worth?"
+5. Change roles. Your child gives the orders. You hold the pencil and do only what you hear.
+6. Later add three numbers, such as 28 + 17 + 26. The ones make 21, so two new tens go over, and the total is 71.
+
+If your child is stuck, go back to the strips and do only the ones. Ask, "How many full tens can you make?"
+
+Use blunt scissors, sitting down. Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in.
 
 ## Common Misconceptions
 - When the ones add to 12, you write 12 below the ones column. (Each place holds one digit, so 12 ones is recorded as 2 ones, with 1 ten moved to the tens column.)
@@ -35,48 +44,58 @@ Model 27 + 15 on a place-value mat with base-ten blocks: 2 rods and 7 cubes, the
 ## Questions
 
 ```yaml
-- question: "A student solves 38 + 47. In the ones column, they get 8 + 7 = 15 and write '15' in the ones place. What should they do instead?"
+- question: "You add 38 + 47. The ones make 8 + 7 = 15. What do you do with the 15?"
   type: multiple-choice
   options:
-    - "Writing 15 is correct — the ones column can hold any sum"
-    - "Write 5 in the ones place and carry 1 to the tens column, because 15 ones = 1 ten and 5 ones"
-    - "Add only 5 and drop the 1 entirely"
-    - "Start over using a different method"
-  answer: 1
-  explanation: "The ones place can only hold a single digit (0–9). When the ones sum is 15, that's really 1 ten + 5 ones. You write the 5 in the ones place and carry the 1 ten over to the tens column, where it will be added with the other tens. Writing '15' in the ones column is a place-value error — it misrepresents the number."
+    - "Write 15 below the ones"
+    - "Write 1 and take 5 tens over to the tens"
+    - "Write 5 and take 1 ten over to the tens"
+    - "Write 5 and leave the rest out"
+  answer: 2
+  explanation: "15 ones are 1 ten and 5 ones. The 5 stays with the ones and the ten goes to the tens: 3 + 4 + 1 = 8 tens. The answer is 85. Without the new ten it would be 75. With 15 below the ones, one would read 715."
 
-- question: "When you 'carry' a 1 to the tens column during addition, what does that 1 actually represent?"
+- question: "You add and write a little 1 above the tens. What is it worth?"
   type: multiple-choice
   options:
-    - "One leftover one that wasn't needed"
-    - "One ten — because 10 ones were traded for 1 ten"
-    - "A correction for an addition mistake"
-    - "One hundred, because you're moving to the next column"
+    - "One single one that was left over"
+    - "1 ten, made from ten ones"
+    - "Nothing, it only marks a mistake"
+    - "1 hundred, because it goes to the next column"
   answer: 1
-  explanation: "The carried digit is always 1 ten, not 1 one. When the ones sum reaches 10 or more, you've accumulated enough ones to form a complete ten. Trading 10 ones for 1 ten is an equal exchange — nothing is added or removed — and that 1 ten gets placed in the tens column. Understanding what the carried digit represents is what makes regrouping make sense rather than just being a mysterious rule."
+  explanation: "Ten ones make one ten. The little 1 stands for that ten, so it goes above the tens. In 27 + 15, 7 ones and 5 ones are 12 ones: 1 ten and 2 ones."
 
-- question: "Regrouping in addition does not change the total — it just reorganizes the same amount in a different way."
+- question: "When ten ones go over as one ten, the total stays the same."
   type: true-false
   answer: true
-  explanation: "Regrouping is an equal trade: 10 ones and 1 ten are exactly the same value. When you carry, you're converting between equivalent forms of the same number, not adding anything extra. The total remains the same — only the representation changes."
+  explanation: "10 ones are worth just as much as 1 ten. You only pack them in another way. Nothing is added and nothing is taken away."
 
-- question: "When you carry a digit to the tens column, the total you are calculating gets larger because you are adding an extra number."
+- question: "The little 1 above the tens makes the total larger than it should be."
   type: true-false
   answer: false
-  explanation: "Carrying does not increase the total. The carried 1 represents a ten that was already part of the ones sum — it is being moved to the correct column, not added from outside the problem. Regrouping is a reorganization, not an addition."
+  explanation: "The new ten is made from ones that were there already. It is a part of the sum. In 27 + 15 you need it to get 42. Without it you would get 32, and that is too little."
 
-- question: "Explain in your own words why you 'carry' when adding two-digit numbers. What does the carried number actually represent?"
+- question: "Why does a ten go over to the tens when you add? What does the little 1 stand for?"
   type: short-answer
-  answer: "You carry because the ones column can only hold a single digit. When the ones sum reaches 10 or more, you have made a full ten. The carried '1' represents that one ten, which gets moved to the tens column to be counted with the other tens. It's like trading 10 pennies for 1 dime — the value is the same."
-  explanation: "The key is understanding that the carried digit is not a bonus — it is part of the ones sum, just reorganized into its correct place-value column. This same logic extends to every column in addition: whenever a column's sum reaches 10, you trade 10 of that unit for 1 of the next larger unit and carry it left."
+  answer: "Each place has room for only one digit. When the ones make 10 or more, ten of them go over as 1 ten. The little 1 stands for that ten. It is like trading 10 pennies for 1 dime."
+  explanation: "The little 1 is not an extra number. It comes from the ones, and it is worth 10. The same thing happens with the tens: ten of them make 1 hundred."
 ```
 
 ## Explainer
 
-You already know how to add two-digit numbers when the ones column stays under 10 — add ones to ones, tens to tens, and you're done. But what happens when the ones column produces a sum of 10 or more? That's exactly what regrouping solves.
+Sometimes the ones make 10 or more. Then there is a new ten.
 
-Think of it using what you know about place value: the ones place can only hold a single digit (0–9). When your ones sum reaches 10, you've actually made a brand-new ten — so you trade those 10 ones for 1 ten and carry it over to the tens column. This is sometimes called **carrying**, and it's just another way of saying: "I've accumulated enough ones to fill a tens cup, so I'll move it over."
+Each place holds only one digit, from 0 to 9. So when you have 10 ones, you trade them for 1 ten. The new ten goes over to the tens. People call this **carrying**.
 
-Take 27 + 15 as an example. Start with the ones: 7 + 5 = 12. Since 12 is bigger than 9, you can't write "12" in the ones column — there's only room for one digit. Instead, you write the 2 in the ones place and carry the 1 (which stands for 1 ten) up to the tens column. Now the tens column reads 2 + 1 + 1 (the carried ten) = 4. So the answer is 42.
+Try 27 + 15.
 
-The key insight is that regrouping doesn't change the total — it just reorganizes how the total is expressed. 12 ones is exactly the same amount as 1 ten and 2 ones; you're not adding or removing anything. Every time you carry, you're simply converting between equivalent forms. This same idea — trading 10 of a smaller unit for 1 of the next unit up — will power every column of addition you'll ever do, from three-digit numbers all the way to millions.
+Start with the ones: 7 + 5 = 12. You cannot write 12 in the ones place, because there is room for only one digit.
+
+12 ones are 1 ten and 2 ones. Write the 2 in the ones place. Write a little 1 above the tens. That little 1 stands for 1 ten.
+
+Now add the tens: 2 + 1 and the new 1 make 4 tens.
+
+The answer is 42.
+
+Trading does not change the total. 12 ones are just as much as 1 ten and 2 ones. Nothing is added and nothing is taken away. The amount is only packed in another way.
+
+You will use the same idea with bigger numbers. Ten of one kind always make 1 of the next kind up. It works for hundreds, for thousands and all the way to millions.

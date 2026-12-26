@@ -1,0 +1,192 @@
+{
+ "title": "Line plots with half inches",
+ "intro": "Your child is learning to read a line plot in half inches and to see where things crowd, where nothing is and what lies far out.",
+ "errors": {
+  "counts-the-mark-itself": {
+   "means": "Your child may be taking longer than for at least.",
+   "next": "Ask, \"Is this one longer, or just as long?\""
+  },
+  "counts-the-places": {
+   "means": "Your child may be taking a stack for one thing.",
+   "next": "Ask, \"How many are in this stack?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may be mixing up left and right.",
+   "next": "Ask, \"On which side are the longer ones?\""
+  },
+  "one-off": {
+   "means": "Your child may be losing one while counting.",
+   "next": "Write the number above each stack, then add."
+  },
+  "counts-the-marks-on-the-line": {
+   "means": "Your child may be counting empty places too.",
+   "next": "Ask, \"Is there an X above it?\""
+  },
+  "goes-past-the-ends": {
+   "means": "Your child may not see where the line begins and ends.",
+   "next": "Circle the smallest and the largest number first."
+  },
+  "overlooks-one-in-the-list": {
+   "means": "Your child may be missing one that comes only once.",
+   "next": "Cross out each number when you have marked it."
+  },
+  "gives-the-longest": {
+   "means": "Your child may be answering how long, not how much longer.",
+   "next": "Show both ends on a ruler and ask, \"What lies between?\""
+  },
+  "gives-the-shortest": {
+   "means": "Your child may be stopping halfway.",
+   "next": "Ask, \"And from there to the longest?\""
+  },
+  "takes-the-first-and-the-last": {
+   "means": "Your child may think that the list is in order.",
+   "next": "Circle the smallest and the largest."
+  },
+  "one-half-off": {
+   "means": "Your child may be slipping at the halves.",
+   "next": "Go in steps of a half from one to the other."
+  }
+ },
+ "tasks": {
+  "twigs-in-half-inches": {
+   "title": "Twigs in half inches",
+   "about": "This checks whether your child can read a plot in half inches."
+  },
+  "gaps-and-ends": {
+   "title": "Gaps and ends",
+   "about": "This checks whether your child can find the gap and the distance from shortest to longest."
+  },
+  "one-lies-far-out": {
+   "title": "One lies far out",
+   "materials": "Paper and a pencil.",
+   "setup": "Write these down: {d}.",
+   "say": "Your child draws the line and the X. Ask, \"What do you notice?\" Then ask, \"What may have happened? How could we find out? May we leave it out?\" Nobody can tell from the plot alone, but {m}. Look again or measure again, and say so if you leave it out.",
+   "watch": [
+    {
+     "see": "Thinks of more than one reason.",
+     "means": "Your child knows that a plot shows what, not why.",
+     "next": "Ask, \"Which reason could we check?\""
+    },
+    {
+     "see": "Wants to rub it out.",
+     "means": "Your child may think that it spoils the plot.",
+     "next": "Ask, \"What if it is true?\""
+    },
+    {
+     "see": "Says that it must be a mistake.",
+     "means": "It may be, but we do not know.",
+     "next": "Ask, \"How could we find out?\""
+    },
+    {
+     "see": "Lets the line end before it.",
+     "means": "The line has to reach the farthest one.",
+     "next": "Ask, \"Where does this X go?\""
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  },
+  "three-questions-for-me": {
+   "title": "Three questions for me",
+   "materials": "A ruler with inches, paper and a pencil.",
+   "setup": "This time you measure {x}.",
+   "say": "Your child measures to the nearest half inch, draws a line with a mark at each half and puts the X. Then your child hides the list and asks you three questions that the plot can answer. You answer, and your child says if you are right. Ask, \"What can the plot not tell?\"",
+   "watch": [
+    {
+     "see": "Asks about crowds, gaps or how much longer.",
+     "means": "Your child reads the plot as a whole.",
+     "next": "Ask, \"Which question was the hardest to make?\""
+    },
+    {
+     "see": "Asks only, \"How many are that long?\"",
+     "means": "That is a good first question.",
+     "next": "Say, \"Ask me one with the word longer in it.\""
+    },
+    {
+     "see": "Asks which thing it was.",
+     "means": "The plot does not show that.",
+     "next": "Ask, \"What would you have to write on it?\""
+    },
+    {
+     "see": "Puts halves between the wrong marks.",
+     "means": "Your child may still be counting marks, not steps.",
+     "next": "Read the marks aloud: 3, 3 and a half, 4."
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  }
+ },
+ "lines": {
+  "look.g6-3-7-6-4-3-8-8": "Between the shortest and the longest, which whole number gets no X? Tap one. Then tap the check mark.",
+  "look.g6-3-7-6-4-3-8-8.why": "The line goes from 3 to 8. Only 5 is not in the list, and it still gets its place.",
+  "look.g11-10-11-14-13-8-14-12": "Between the shortest and the longest, which whole number gets no X? Tap one. Then tap the check mark.",
+  "look.g11-10-11-14-13-8-14-12.why": "The line goes from 8 to 14. Only 9 is not in the list, and it still gets its place.",
+  "look.g5-7-6-5-5-9-4-7": "Between the shortest and the longest, which whole number gets no X? Tap one. Then tap the check mark.",
+  "look.g5-7-6-5-5-9-4-7.why": "The line goes from 4 to 9. Only 8 is not in the list, and it still gets its place.",
+  "look.g11-9-10-7-9": "Between the shortest and the longest, which whole number gets no X? Tap one. Then tap the check mark.",
+  "look.g11-9-10-7-9.why": "The line goes from 7 to 11. Only 8 is not in the list, and it still gets its place.",
+  "look.g7-4-5-2-2-5-6": "Between the shortest and the longest, which whole number gets no X? Tap one. Then tap the check mark.",
+  "look.g7-4-5-2-2-5-6.why": "The line goes from 2 to 7. Only 3 is not in the list, and it still gets its place.",
+  "look.g8-8-7-4-5-4": "Between the shortest and the longest, which whole number gets no X? Tap one. Then tap the check mark.",
+  "look.g8-8-7-4-5-4.why": "The line goes from 4 to 8. Only 6 is not in the list, and it still gets its place.",
+  "look.g11-11-10-12-9-6-8": "Between the shortest and the longest, which whole number gets no X? Tap one. Then tap the check mark.",
+  "look.g11-11-10-12-9-6-8.why": "The line goes from 6 to 12. Only 7 is not in the list, and it still gets its place.",
+  "look.g7-5-6-3-6-7": "Between the shortest and the longest, which whole number gets no X? Tap one. Then tap the check mark.",
+  "look.g7-5-6-3-6-7.why": "The line goes from 3 to 7. Only 4 is not in the list, and it still gets its place.",
+  "look.g9-11-7-11-9-7-8": "Between the shortest and the longest, which whole number gets no X? Tap one. Then tap the check mark.",
+  "look.g9-11-7-11-9-7-8.why": "The line goes from 7 to 11. Only 10 is not in the list, and it still gets its place.",
+  "look.g13-13-11-12-9-12-8-9": "Between the shortest and the longest, which whole number gets no X? Tap one. Then tap the check mark.",
+  "look.g13-13-11-12-9-12-8-9.why": "The line goes from 8 to 13. Only 10 is not in the list, and it still gets its place.",
+  "look.g3-5-5-7-3-4": "Between the shortest and the longest, which whole number gets no X? Tap one. Then tap the check mark.",
+  "look.g3-5-5-7-3-4.why": "The line goes from 3 to 7. Only 6 is not in the list, and it still gets its place.",
+  "look.g12-10-8-7-10-11": "Between the shortest and the longest, which whole number gets no X? Tap one. Then tap the check mark.",
+  "look.g12-10-8-7-10-11.why": "The line goes from 7 to 12. Only 9 is not in the list, and it still gets its place.",
+  "look.g10-8-11-13-8-12-12-10": "Between the shortest and the longest, which whole number gets no X? Tap one. Then tap the check mark.",
+  "look.g10-8-11-13-8-12-12-10.why": "The line goes from 8 to 13. Only 9 is not in the list, and it still gets its place.",
+  "look.g7-9-10-4-9-8-9-5": "Between the shortest and the longest, which whole number gets no X? Tap one. Then tap the check mark.",
+  "look.g7-9-10-4-9-8-9-5.why": "The line goes from 4 to 10. Only 6 is not in the list, and it still gets its place.",
+  "look.g6-5-5-7-9-9-4-6": "Between the shortest and the longest, which whole number gets no X? Tap one. Then tap the check mark.",
+  "look.g6-5-5-7-9-9-4-6.why": "The line goes from 4 to 9. Only 8 is not in the list, and it still gets its place.",
+  "look.g9-6-6-11-11-10-8-6": "Between the shortest and the longest, which whole number gets no X? Tap one. Then tap the check mark.",
+  "look.g9-6-6-11-11-10-8-6.why": "The line goes from 6 to 11. Only 7 is not in the list, and it still gets its place.",
+  "look.g7-11-11-9-10": "Between the shortest and the longest, which whole number gets no X? Tap one. Then tap the check mark.",
+  "look.g7-11-11-9-10.why": "The line goes from 7 to 11. Only 8 is not in the list, and it still gets its place.",
+  "look.g11-13-9-10-7-7-8-11": "Between the shortest and the longest, which whole number gets no X? Tap one. Then tap the check mark.",
+  "look.g11-13-9-10-7-7-8-11.why": "The line goes from 7 to 13. Only 12 is not in the list, and it still gets its place.",
+  "look.s14-15-6-8": "How much longer is the longest than the shortest? Tap one. Then tap the check mark.",
+  "look.s14-15-6-8.why": "The longest is 7 1/2 and the shortest is 3. From one to the other it is 4 1/2.",
+  "look.s4-17-10-14-6": "How much longer is the longest than the shortest? Tap one. Then tap the check mark.",
+  "look.s4-17-10-14-6.why": "The longest is 8 1/2 and the shortest is 2. From one to the other it is 6 1/2.",
+  "look.s9-11-17-4-8": "How much longer is the longest than the shortest? Tap one. Then tap the check mark.",
+  "look.s9-11-17-4-8.why": "The longest is 8 1/2 and the shortest is 2. From one to the other it is 6 1/2.",
+  "look.s4-5-17-6": "How much longer is the longest than the shortest? Tap one. Then tap the check mark.",
+  "look.s4-5-17-6.why": "The longest is 8 1/2 and the shortest is 2. From one to the other it is 6 1/2.",
+  "look.s8-16-6-12-9": "How much longer is the longest than the shortest? Tap one. Then tap the check mark.",
+  "look.s8-16-6-12-9.why": "The longest is 8 and the shortest is 3. From one to the other it is 5.",
+  "look.s17-9-15-12-4-16": "How much longer is the longest than the shortest? Tap one. Then tap the check mark.",
+  "look.s17-9-15-12-4-16.why": "The longest is 8 1/2 and the shortest is 2. From one to the other it is 6 1/2.",
+  "look.s5-15-16-9": "How much longer is the longest than the shortest? Tap one. Then tap the check mark.",
+  "look.s5-15-16-9.why": "The longest is 8 and the shortest is 2 1/2. From one to the other it is 5 1/2.",
+  "look.s14-15-13-16": "How much longer is the longest than the shortest? Tap one. Then tap the check mark.",
+  "look.s14-15-13-16.why": "The longest is 8 and the shortest is 6 1/2. From one to the other it is 1 1/2.",
+  "look.s7-4-5-15": "How much longer is the longest than the shortest? Tap one. Then tap the check mark.",
+  "look.s7-4-5-15.why": "The longest is 7 1/2 and the shortest is 2. From one to the other it is 5 1/2.",
+  "look.s11-12-6-14": "How much longer is the longest than the shortest? Tap one. Then tap the check mark.",
+  "look.s11-12-6-14.why": "The longest is 7 and the shortest is 3. From one to the other it is 4.",
+  "look.s16-10-13-5-12": "How much longer is the longest than the shortest? Tap one. Then tap the check mark.",
+  "look.s16-10-13-5-12.why": "The longest is 8 and the shortest is 2 1/2. From one to the other it is 5 1/2.",
+  "look.s16-7-10-8-12": "How much longer is the longest than the shortest? Tap one. Then tap the check mark.",
+  "look.s16-7-10-8-12.why": "The longest is 8 and the shortest is 3 1/2. From one to the other it is 4 1/2.",
+  "look.s14-8-11-17": "How much longer is the longest than the shortest? Tap one. Then tap the check mark.",
+  "look.s14-8-11-17.why": "The longest is 8 1/2 and the shortest is 4. From one to the other it is 4 1/2.",
+  "look.s5-11-10-16": "How much longer is the longest than the shortest? Tap one. Then tap the check mark.",
+  "look.s5-11-10-16.why": "The longest is 8 and the shortest is 2 1/2. From one to the other it is 5 1/2.",
+  "look.s12-8-13-17": "How much longer is the longest than the shortest? Tap one. Then tap the check mark.",
+  "look.s12-8-13-17.why": "The longest is 8 1/2 and the shortest is 4. From one to the other it is 4 1/2.",
+  "look.s17-7-15-16": "How much longer is the longest than the shortest? Tap one. Then tap the check mark.",
+  "look.s17-7-15-16.why": "The longest is 8 1/2 and the shortest is 3 1/2. From one to the other it is 5.",
+  "look.s6-16-12-15": "How much longer is the longest than the shortest? Tap one. Then tap the check mark.",
+  "look.s6-16-12-15.why": "The longest is 8 and the shortest is 3. From one to the other it is 5.",
+  "look.s15-4-12-14-17-10": "How much longer is the longest than the shortest? Tap one. Then tap the check mark.",
+  "look.s15-4-12-14-17-10.why": "The longest is 8 1/2 and the shortest is 2. From one to the other it is 6 1/2."
+ }
+}

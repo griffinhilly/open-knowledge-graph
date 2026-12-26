@@ -1,0 +1,125 @@
+{
+ "title": "Sensors",
+ "intro": "Your child is learning that a sensor notices one thing and passes it on as a signal. Then something else decides, and something acts.",
+ "errors": {
+  "wrong-side": {
+   "means": "Above and below are easily swapped, so your child may take the wrong side of the limit.",
+   "next": "Draw a number line with the limit and ask, \"Where does the reading lie?\""
+  },
+  "the-edge": {
+   "means": "It is a fine point, and your child may take the limit itself as past the limit.",
+   "next": "Ask, \"Is 65 below 65?\""
+  },
+  "mixes-the-senses": {
+   "means": "Several things change at once, so your child may take one thing that is sensed for another.",
+   "next": "Ask, \"What is different at that spot, just before it acts?\""
+  },
+  "forgets-to-act": {
+   "means": "The sensor is the new part, so your child may leave out who does the work.",
+   "next": "Ask, \"And what moves, lights or rings?\""
+  },
+  "sensor-knows-all": {
+   "means": "It seems smart, so your child may think a sensor understands the scene.",
+   "next": "Ask, \"Which single thing does it feel?\""
+  },
+  "sensor-decides": {
+   "means": "The device looks as if it thinks, so your child may think the sensor itself decides.",
+   "next": "Ask, \"Who compares it with the rule?\""
+  }
+ },
+ "tasks": {
+  "does-it-act": {
+   "title": "Does it act?",
+   "about": "This checks whether your child can tell from a rule and a reading whether a machine acts."
+  },
+  "what-does-it-feel": {
+   "title": "What does it feel?",
+   "about": "This checks whether your child can name what the sensor in a device notices."
+  },
+  "sense-decide-act": {
+   "title": "Sense, decide, act",
+   "about": "This checks whether your child can tell the jobs of sensing, deciding and acting apart."
+  },
+  "three-people-one-machine": {
+   "title": "Three people, one machine",
+   "materials": "A paper slip with the rule, and something that acts: a paper flag, a spoon and cup as a bell, or a sheet of paper as the night light.",
+   "setup": "The rule, written on the slip: {rule}. There are three jobs: sensor, decider and doer. With two people, one takes two of the jobs.",
+   "say": "The sensor {sense}. Only the decider has the slip and compares. Only the doer acts. Play it: {test}. Then try to fool the sensor. Ask, \"Who knew the rule? Who did the work? What would each one do without the others?\" Change the rule, not the sensor, and ask, \"What is different now?\"",
+   "watch": [
+    {
+     "see": "The sensor just says what it feels.",
+     "means": "Your child has the point.",
+     "next": "Ask, \"Could the same sensor serve another machine?\""
+    },
+    {
+     "see": "The sensor calls, \"Flag up!\"",
+     "means": "That decides and does not only feel.",
+     "next": "Say, \"A sensor knows no rule. What do you feel?\""
+    },
+    {
+     "see": "Finds a way to fool it.",
+     "means": "That is what testers do.",
+     "next": "Ask, \"Which rule would help against it?\""
+    }
+   ],
+   "safety": "Nobody covers a face or touches an eye. Never look into a lamp: eyes stay shut or look away."
+  },
+  "invent-a-watchful-thing": {
+   "title": "Invent a watchful thing",
+   "materials": "Paper and a pencil.",
+   "setup": "The trouble: {trouble}.",
+   "say": "Your child draws three boxes, sense, decide and act, and fills each with a few words. The rule must hold a number or a clear yes or no. You are the troublemaker and look for a way to fool it: {fool}. Ask, \"Is it worse if it acts for nothing, or if it misses one time?\" For you, one way: {ans}.",
+   "watch": [
+    {
+     "see": "Writes a rule with a limit.",
+     "means": "It can be built like that.",
+     "next": "Ask, \"How did you choose the number? How would you test it?\""
+    },
+    {
+     "see": "Writes, \"It knows when ...\"",
+     "means": "That sounds like a person.",
+     "next": "Ask, \"What does it feel, at that very moment?\""
+    },
+    {
+     "see": "Adds a camera for all of it.",
+     "means": "A camera sees much, and people do not like to be filmed.",
+     "next": "Ask, \"Is there something simpler that does not watch people?\""
+    }
+   ],
+   "safety": "This is planning only: nothing is wired. Real smoke and carbon monoxide alarms are never tested or covered in play."
+  }
+ },
+ "lines": {
+  "rul": "Read the rule and the number. Does the machine act? Tap one. Then tap the check mark.",
+  "rul.y": "The number is past the limit of the rule.",
+  "rul.n": "The number is not past the limit of the rule.",
+  "rul.below": "The rule says below, so the number must be smaller than the limit.",
+  "rul.above": "The rule says above, so the number must be larger than the limit.",
+  "rul.edge": "The number is just the limit, neither above nor below it, so nothing happens yet.",
+  "fee": "What does the sensor in it notice? Tap one. Then tap the check mark.",
+  "fee.l": "It reacts to bright and dark, or takes in a picture.",
+  "fee.w": "It reacts to how warm something is.",
+  "fee.s": "It reacts to loud and quiet, or to a voice.",
+  "fee.t": "It reacts when it is pressed, shaken, tilted or loaded.",
+  "sda.door": "Which part opens it? Tap one. Then tap the check mark.",
+  "sda.door.why": "The sensor notices you, a circuit decides and the motor acts.",
+  "sda.cold": "Who compared 60 with the wish of 68? Tap one. Then tap the check mark.",
+  "sda.cold.why": "Feeling and comparing are two jobs.",
+  "sda.cover": "What does the lamp do? Tap one. Then tap the check mark.",
+  "sda.cover.why": "The sensor feels only one thing: dark.",
+  "sda.sun": "What does the screen do? Tap one. Then tap the check mark.",
+  "sda.sun.why": "Against bright light a dim screen could not be read.",
+  "sda.hall": "What happens? Tap one. Then tap the check mark.",
+  "sda.hall.why": "It notices warm things that move, not who it is.",
+  "sda.where": "What goes wrong? Tap one. Then tap the check mark.",
+  "sda.where.why": "The sensor feels only the air around itself.",
+  "sda.lazy": "What could the builder change? Tap one. Then tap the check mark.",
+  "sda.lazy.why": "The rule can get smarter, though the sensor stays the same.",
+  "sda.order": "Which part senses? Tap one. Then tap the check mark.",
+  "sda.order.why": "The float notices and the pump acts.",
+  "sda.eye": "Which part is like the sensor? Tap one. Then tap the check mark.",
+  "sda.eye.why": "Eyes notice, the brain decides and hands act.",
+  "sda.simple": "Does it need a computer? Tap one. Then tap the check mark.",
+  "sda.simple.why": "The door itself works the switch."
+ }
+}

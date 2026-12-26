@@ -19,61 +19,79 @@ status: draft
 # Is It Ever OK to Lie?
 
 ## Core Idea
-Most people agree that lying is generally wrong. But what about surprising someone for their birthday? What about telling a friend their drawing is great when you think it is just okay? What about lying to protect someone from danger? These situations make us think harder about honesty. The question is not just "is lying wrong?" but "what makes lying wrong, and are there times when other values -- like kindness or safety -- might matter more?"
+You lie when you say what you know to be untrue and want to be believed; a mistake or a play is no lie. Lies break trust. Is a lie ever all right? Some thinkers say never, some say that in rare cases something weighs more, and it is still open. One thing is not open: if somebody is hurt, touched in a wrong way or in danger, you tell a grown-up you trust, even if you were told to keep quiet.
 
 ## How It's Best Learned
-Present a series of scenarios involving different kinds of lies (white lies, lies to protect someone, lies for selfish reasons, lies to avoid punishment) and have students sort them from "definitely wrong" to "maybe okay." Discuss what makes the difference. There is no single right answer for every case -- the goal is to think carefully about each one.
+1. Ask three questions: Is it true? Does the speaker know it? Is the other one meant to believe it?
+2. Try them on these. Ben says four o’clock because he read the clock wrong. Eva on the stage says, “I am the queen.” Leo ate the cake and says, “The dog did it.”
+3. Look for true words that give a false picture. “Did you brush your teeth?” “The brush is wet.”
+4. Take the hard question with somebody: may one ever lie? Use two chairs, one for “never” and one for “now and then.”
+5. Give the best reason on each chair.
+6. Look for a way that needs no lie, such as “Ask me on Sunday.”
+
+Stuck? Ask, “What would I want to know if I were the other one?”
+
+This is about hats and parties. If somebody hurts you and says “Tell nobody,” there is nothing to weigh. Tell a grown-up you trust.
 
 ## Common Misconceptions
-- That all lies are equally bad -- there is a big difference between lying to hurt someone and lying to protect someone.
-- That if lying is ever okay, then honesty does not matter -- honesty is still extremely important even if rare exceptions exist.
-- That as long as you do not get caught, a lie is fine -- the wrongness of a lie is about trust and respect, not about whether you get caught.
+- You may think: it was not true, so it was a lie. If the speaker believed it, it was a mistake.
+- You may think: every word was true, so I was honest. “The brush is wet” is true, and it still gives a false picture.
+- You may think: nobody found out, so it did no harm. The other one now goes by something false.
+- You may think: I must answer every question. You may say, “I would rather not tell you.”
+- You may think: I have told a lie, so now I must stay with it. You can stop at any point and say how it was.
+- You may think: I promised to say nothing. If somebody is hurt or in danger, that promise does not count. Tell a grown-up you trust.
 
 ## Questions
 
 ```yaml
-- question: "What is the main reason lying is usually considered wrong?"
+- question: "Ben read the clock wrong. He says: “It is four o’clock.” What is that?"
   type: multiple-choice
   options:
-    - "Because you will always get caught"
-    - "Because it breaks trust and disrespects the other person's right to know the truth"
-    - "Because adults say so"
-    - "Because lies are always about big, important things"
+    - "a lie, for it is not true"
+    - "an honest mistake"
+    - "a joke"
   answer: 1
-  explanation: "The core problem with lying is that it damages trust between people and takes away the other person's ability to make decisions based on accurate information. Trust is the foundation of all relationships."
+  explanation: "He believes what he says. A lie needs somebody who knows better."
 
-- question: "All lies are equally wrong, no matter the situation."
+- question: "Some thinkers say that one must never lie. Others say that in rare cases something weighs more. This has been settled."
   type: true-false
   answer: false
-  explanation: "Context matters. A lie told to selfishly avoid consequences is different from a lie told to protect someone from danger. Philosophers debate exactly where the lines are, but most agree that not all lies carry the same moral weight."
+  explanation: "People still give good reasons on both sides. They agree on one thing: trust matters."
 
-- question: "A friend asks if you like their new haircut. You do not really like it, but you say 'It looks great!' What should you think about?"
+- question: "Kim has not brushed her teeth. “Did you brush them?” Which answer is true and still gives a false picture?"
   type: multiple-choice
   options:
-    - "Nothing -- small lies never matter"
-    - "Whether kindness matters here, whether your friend asked for honest feedback, and whether this kind of lie damages trust"
-    - "Only whether you will get caught"
-    - "Whether your opinion about haircuts is even correct"
+    - "“Yes, just now, for two whole minutes.”"
+    - "“The brush is wet.”"
+    - "“Not yet.”"
   answer: 1
-  explanation: "Even small lies deserve some thought. Is your friend looking for honest feedback or for encouragement? Could you find a kind way to be honest? Will this small lie protect their feelings without harming trust? These are the kinds of questions a careful thinker asks."
+  explanation: "“Yes, just now” is a lie. “Not yet” is open. “The brush is wet” is true, and the other one will believe something false."
 
-- question: "If a lie does not get discovered, it did not cause any harm."
+- question: "A grown-up hurts a child and says: “Say that you fell.” The child has to say so."
   type: true-false
   answer: false
-  explanation: "Lies can cause harm even if they are never discovered. They affect the trust in a relationship (even if only you know), they can lead to decisions based on false information, and they change who you are as a person."
+  explanation: "No grown-up may ask for that. The child may tell a grown-up they trust, and the next one if the first does not help. It is never the child’s fault, and it is never too late."
 
-- question: "Do you think there is ever a situation where lying is the right thing to do? Explain your reasoning."
+- question: "May one ever lie? Give the best reason for each side."
   type: short-answer
-  answer: "Answers will vary, and both 'yes' and 'no' can be strong answers if well-reasoned. A good 'yes' answer might say: 'If someone was in danger and a lie could protect them, I think lying would be okay because safety matters more than honesty in that moment.' A good 'no' answer might say: 'I think you can almost always find a way to be honest without being cruel, so lying is never truly necessary.'"
-  explanation: "A strong answer takes a clear position and supports it with reasoning, showing awareness that this is a genuinely difficult question with thoughtful people on both sides."
+  answer: "Never: if people lie now and then, I do not know when I can believe them. Now and then: when somebody wants to hurt my friend, my friend’s safety weighs more than a true answer."
+  explanation: "Both sides are given a real reason. Which one you find stronger is up to you. In real danger get away and fetch a grown-up."
 ```
 
 ## Explainer
 
-Here is something almost everyone agrees on: **lying is wrong.** But here is something that makes things more complicated: almost everyone has told a lie at some point. And some of those lies might have been told for pretty good reasons. So what is really going on? Is lying always wrong, or are there times when it might be okay?
+Three people say something untrue. Ben read the clock wrong and says it is four. Eva plays a queen on the stage. Leo ate the cake and blames the dog. Only one of them lies.
 
-Let's start with why lying is wrong in the first place. When you lie to someone, you are doing two things. First, you are giving them **false information**, which means they might make decisions based on something that is not true. Second, you are **breaking their trust**. Trust is like an invisible thread that connects people. Every honest interaction strengthens it, and every lie weakens it. Without trust, friendships fall apart, families struggle, and communities cannot function.
+**A lie** is this: you know better, and you want to be believed.
 
-But now consider some tricky cases. What if a bully asks where your friend is hiding? What if a very sick person asks if they look better and you know they do not? What if you are planning a surprise party and someone asks what you are doing Saturday? These are cases where other important values -- like **safety**, **kindness**, and **joy** -- seem to push against honesty. Philosophers have been debating these cases for centuries.
+True words can fool people, too. “Did you brush your teeth?” “The brush is wet.”
 
-Some philosophers say lying is always wrong, no matter what. They argue that if you start making exceptions, the exceptions grow until honesty loses its meaning. Other philosophers say that **the reason behind the lie matters**. A lie told to selfishly avoid punishment is very different from a lie told to protect someone in danger. Most people end up somewhere in the middle: honesty is extremely important, but in rare and specific situations, other values might take priority. **What matters most is that you think about it carefully** rather than just lying whenever it is convenient.
+You may keep something to yourself. Say so: “I would rather not tell you.”
+
+Why does it matter? Others go by what you say. Each lie makes it harder to believe you. And one lie often needs a second one to hold it up. You can stop at any point: “It was me. I was afraid to say so.”
+
+Now the hard question: may one ever lie? Grandpa’s hat is ugly, and he asks whether you like it. Some say never, because trust needs words that hold. Some say now and then something weighs more, such as joy or safety. Thinkers have argued about this for a very long time.
+
+Often there is a way that needs no lie: “You made it for me, and it is so warm!”
+
+One thing is not hard. Somebody may hurt you, touch you in a way you do not want, or put you in danger, and then say “Tell nobody” or “Say that you fell.” Then you tell a grown-up you trust, and the next one if the first does not help. In danger, call 911. It is not your fault, and it is never too late.

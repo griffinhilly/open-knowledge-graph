@@ -1,0 +1,139 @@
+{
+ "title": "Building bridges",
+ "intro": "Your child is learning how a bridge carries a load over a gap to firm ground on both sides. Beam, truss, arch and suspension bridges each do it in their own way.",
+ "errors": {
+  "mixes-the-types": {
+   "means": "A real bridge has many parts to look at, so your child may take one kind for another.",
+   "next": "Ask, \"What carries the road: a bar from below, triangles, a curve or cables?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and work it out again, slowly."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "strongest-is-best": {
+   "means": "Strong sounds good, so your child may pick the biggest or strongest bridge for any place.",
+   "next": "Ask, \"How wide is the gap? Who pays for it?\""
+  },
+  "overlooks-the-place": {
+   "means": "The bridge itself catches the eye, so the banks and water may get missed.",
+   "next": "Ask, \"What does it stand on?\""
+  },
+  "falling-only": {
+   "means": "Falling is what one sees, so your child may call a bridge fine as long as it stays up.",
+   "next": "Ask, \"Would you like to walk on it while it sways?\""
+  },
+  "mends-the-wrong-spot": {
+   "means": "More stuff feels safer, so your child may make a strong part stronger.",
+   "next": "Ask, \"Where did it give way?\""
+  },
+  "all-at-once": {
+   "means": "Putting the full load on at once, or skipping the test, is quicker.",
+   "next": "Ask, \"What would you learn if it broke at once?\""
+  }
+ },
+ "tasks": {
+  "which-kind-of-bridge": {
+   "title": "Which kind of bridge?",
+   "about": "This checks whether your child can tell four kinds of bridges by what carries the load."
+  },
+  "how-many-posts": {
+   "title": "How many posts?",
+   "about": "This checks whether your child can work out the supports for a long gap."
+  },
+  "choose-and-mend": {
+   "title": "Choose and mend",
+   "about": "This checks whether your child can choose a bridge for a place and say what to mend."
+  },
+  "three-rounds-one-sheet": {
+   "title": "Three rounds, one sheet",
+   "materials": "Copy paper: {limit}. Two equal stacks of books, no higher than a fist. As many coins of one kind as you have, up to fifty, a ruler and paper for notes.",
+   "setup": "On the table, stand the stacks 8 inches apart. Your child may use {limit}.",
+   "say": "Round 1: your child builds, lays coins in the middle one by one until the bridge gives way, and writes the number. Ask, \"Where did it give way first?\" Round 2: change only that place and test again. Do round 3 the same way. If stuck, say, \"Try this: {hint}.\" Ask, \"Which change helped most? How do you know?\" Then lay a flat sheet over the same gap and ask, \"How many coins?\" It holds hardly any.",
+   "watch": [
+    {
+     "see": "Looks closely at the bend before changing anything.",
+     "means": "Your child is working like a builder.",
+     "next": "Ask, \"What do you think bends next?\""
+    },
+    {
+     "see": "Builds a new one each time.",
+     "means": "A new start is tempting.",
+     "next": "Ask, \"What was good about the old one?\""
+    },
+    {
+     "see": "Pushes the books closer together.",
+     "means": "That is clever, and it is another task.",
+     "next": "Say, \"The river stays as wide as it is.\""
+    },
+    {
+     "see": "Sees the coins slide off.",
+     "means": "A low heap is hard to keep on a slope.",
+     "next": "Lay them flat and in a row over the middle."
+    },
+    {
+     "see": "The bridge carries all the coins.",
+     "means": "A sheet folded like a fan is very stiff.",
+     "next": "Move both stacks one inch apart, note the new width, and start again with a flat heap in the middle."
+    }
+   ],
+   "safety": "Coins are a choking and swallowing risk for a child under 3 or one who mouths things. Wash coins and hands, and count the coins out and back in. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once. Build low on the table. Load it with nothing heavier than coins. Nobody steps on a model or on a plank over a gap."
+  },
+  "a-bridge-for-this-place": {
+   "title": "A bridge for this place",
+   "materials": "Paper, a pencil and a crayon in another color.",
+   "setup": "Tell your child the place: {place}.",
+   "say": "Your child asks you three questions about the place first. Make up fair answers. Then your child draws the bridge from the side and colors the parts that carry the load. You are the mayor. Ask, \"Why not a cheaper one? Why not a stronger one?\" One good answer, for you: {ans}. Another kind is fine with a good reason. Ask, \"Where would you look first after a storm?\"",
+   "watch": [
+    {
+     "see": "Asks about banks, ships, money or load.",
+     "means": "Your child starts with the place.",
+     "next": "Ask, \"Which answer would change your drawing?\""
+    },
+    {
+     "see": "Draws the biggest bridge for the ditch.",
+     "means": "Big bridges are exciting.",
+     "next": "As the mayor, ask, \"And who pays for that?\""
+    },
+    {
+     "see": "Forgets what holds the ends.",
+     "means": "The ends look dull.",
+     "next": "Ask, \"What does this cable hold on to?\""
+    }
+   ],
+   "safety": "This is drawing only. Nobody lays or walks on a plank over water or a ditch."
+  }
+ },
+ "lines": {
+  "brt": "Which kind of bridge is it? Tap one. Then tap the check mark.",
+  "brt.b": "A stiff flat piece lies on its supports and bends a little under the load.",
+  "brt.t": "A frame of triangles carries the load.",
+  "brt.a": "A curve is squeezed and passes the load to its feet.",
+  "brt.s": "The road hangs from above on cables or ropes.",
+  "pst": "The banks hold the two ends. How many posts must stand in between? Tap one. Then tap the check mark.",
+  "pst.why": "Gap divided by beam tells how many beams. Between them stands one post fewer than that.",
+  "chb.creek": "Which bridge fits? Tap one. Then tap the check mark.",
+  "chb.creek.why": "The gap is short and the load is light. The simple one is enough.",
+  "chb.strait": "Which bridge fits? Tap one. Then tap the check mark.",
+  "chb.strait.why": "Only cables over tall towers reach so far without posts.",
+  "chb.rock": "Why does an arch suit this place? Tap one. Then tap the check mark.",
+  "chb.rock.why": "An arch pushes outward, and the rock pushes back.",
+  "chb.mud": "Why is an arch a poor choice here? Tap one. Then tap the check mark.",
+  "chb.mud.why": "The banks must stand up to the outward push.",
+  "chb.sag": "What would you mend? Tap one. Then tap the check mark.",
+  "chb.sag.why": "Mend the place that gives way.",
+  "chb.slow": "Why add the coins one by one? Tap one. Then tap the check mark.",
+  "chb.slow.why": "The slow way shows the weak spot before it all falls.",
+  "chb.sway": "Does this bridge do its job? Tap one. Then tap the check mark.",
+  "chb.sway.why": "A bridge can fail without falling.",
+  "chb.over": "What is the trouble? Tap one. Then tap the check mark.",
+  "chb.over.why": "The goal is strong enough, with some to spare.",
+  "chb.long": "What happens in the middle? Tap one. Then tap the check mark.",
+  "chb.long.why": "The longer the reach, the more the beam bends.",
+  "chb.tri": "What helps most? Tap one. Then tap the check mark.",
+  "chb.tri.why": "Triangles cannot lean over."
+ }
+}

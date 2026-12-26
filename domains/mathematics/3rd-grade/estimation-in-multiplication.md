@@ -24,60 +24,76 @@ status: validated
 # Estimating Products
 
 ## Core Idea
-Estimating a product means rounding factors to convenient numbers before multiplying, giving a quick approximate answer. For example, 4×38 ≈ 4×40 = 160. Estimation checks whether an exact answer is reasonable and allows quick mental calculations. Students should be able to tell if a computed answer is in the right ballpark.
+An estimate is a near answer that you find quickly by a rule. You round the larger number to a full ten and then multiply, so 4 × 38 is about 4 × 40 = 160. If you rounded up, the real answer is less than your estimate, and if you rounded down, it is more. Knowing this tells you when an estimate is enough to be sure.
 
 ## How It's Best Learned
-After computing an exact product, have students estimate to check it. Present word problems and ask for estimates before exact solutions. Emphasize that estimates are not wrong — they serve a different purpose than exact answers.
+1. Practice full tens. Since 6 × 4 = 24, you know that 6 × 40 = 240.
+2. Round 67 to the nearest ten, which is 70. Then 6 × 70 = 420.
+3. Each time, ask yourself: did I round up or down? Is the real answer less or more?
+4. Use it. Do 7 boxes of 43 pencils reach for 270 children? 7 × 40 = 280, and there are more than that, so yes.
+5. Choose the way to round that keeps you safe.
+6. Estimate how many words are on a page. Count some lines, round, and multiply.
+
+If you are stuck, put the number between two tens. 43 lies between 40 and 50.
 
 ## Common Misconceptions
-- Students think estimation and guessing are the same. Estimation uses a deliberate strategy.
-- Students may refuse to estimate, insisting on an exact answer instead.
+- You may think that an estimate is wrong because it is not exact. It is made to be near and quick.
+- You may think that because 4 × 38 is about 160, there are surely 155. You rounded up, so there are fewer than 160. There are exactly 152.
+- You may think that 6 × 40 is 24. It is 6 times 4 tens, which is 24 tens, or 240.
 
 ## Questions
 
 ```yaml
-- question: "A student computes 7 × 43 on paper and gets 371. She then estimates: 7 × 40 = 280. What should she conclude?"
+- question: "You round 8 × 34 to 8 × 30 = 240. What do you know about the real answer?"
   type: multiple-choice
   options:
-    - "Her estimate is invalid because 40 is too far from 43 to be useful"
-    - "Her answer of 371 is confirmed — any answer near 280 is acceptable"
-    - "Her answer of 371 is likely wrong — it is far higher than the estimate of 280, signaling a computation error"
-    - "She should average her estimate and exact answer to find the true result"
-  answer: 2
-  explanation: "The exact answer is 7 × 43 = 301. An estimate of 280 correctly signals that the true answer is in the low-300s range. Getting 371 is a red flag — it differs from the estimate by nearly 100, which is too large a gap. The estimate caught a real error. This is estimation's primary purpose: not to replace the exact answer, but to verify that the exact answer is in a reasonable neighborhood."
+    - "It is more than 240"
+    - "It is less than 240, because 30 is less than 34"
+    - "It is 240 exactly"
+  answer: 0
+  explanation: "30 is less than 34, so each of the 8 groups is a little larger than you reckoned. Exactly it is 272."
 
-- question: "What is the key difference between making an estimate and making a guess?"
+- question: "You want to be sure that you have enough. Which way do you round what you have?"
   type: multiple-choice
   options:
-    - "Estimates use addition while guesses use multiplication"
-    - "Estimates are always within 10% of the exact answer; guesses can be further off"
-    - "Estimates use a deliberate strategy like rounding; guesses are arbitrary numbers without mathematical justification"
-    - "Guesses are faster; estimates take longer and are therefore more reliable"
-  answer: 2
-  explanation: "An estimate follows a rule — in multiplication, that rule is typically rounding factors to convenient numbers. The choice of what to round to is deliberate and mathematically justified. A guess is an arbitrary number with no systematic basis. This distinction matters because an estimate gives you a defensible, useful approximation you can use to reason about problems; a random guess does not."
+    - "Round it down"
+    - "Round it up"
+    - "Either way works"
+  answer: 0
+  explanation: "If you round down, you really have more than you reckoned. So if the smaller number is enough, you surely have enough."
 
-- question: "Estimation is useful even when you plan to calculate an exact answer, because it lets you check whether your exact answer is reasonable."
+- question: "An estimate is useful even when you work out the exact answer, too."
   type: true-false
   answer: true
-  explanation: "Estimation and exact computation serve different but complementary purposes. Computing first and then estimating (or estimating first, then computing) catches arithmetic errors before they lead to wrong conclusions. Professional mathematicians, scientists, and engineers routinely estimate as a sanity check alongside exact calculations."
+  explanation: "An estimate helps you catch a slip. If your answer is far from the estimate, look again."
 
-- question: "Estimating a product means picking any number that seems close — there is no particular rule for how to arrive at an estimate."
+- question: "To estimate, you just pick a number that seems close. There is no rule for it."
   type: true-false
   answer: false
-  explanation: "Estimation uses a deliberate strategy: rounding factors to numbers that are easy to multiply (typically multiples of 10). The choice is principled, not arbitrary. Rounding 47 to 50 because 50 is a convenient multiple of 10 is a mathematical decision, not a guess. This is what separates estimation from guessing."
+  explanation: "An estimate has a rule. You round to a full ten and then multiply. For 6 × 47, round 47 to 50 and work out 6 × 50 = 300."
 
-- question: "A classmate argues that estimation is pointless if you're going to compute the exact answer anyway. Give two reasons why estimation is still valuable."
+- question: "You need 150 cards. There are 4 packs with 38 cards. The estimate is 4 × 40 = 160. Can you be sure that it is enough?"
   type: short-answer
-  answer: "First, estimation provides a reasonableness check — if your exact computation gives an answer far from your estimate, you know to look for an error before moving on. Second, many real-life situations only require an approximate answer (e.g., 'Will 4 packs of 38 give me enough for 150 people?'), and a quick mental estimate of ~160 answers the question without full computation. Estimation is a distinct skill from exact calculation, not a substitute for it."
-  explanation: "The deeper point is that number sense — knowing roughly what answers should look like — is one of the most practical mathematical skills. Estimation builds that intuition. Someone who always computes exactly but never estimates is more likely to accept an unreasonable answer without noticing the error."
+  answer: "Not from this estimate. I rounded up, so there are fewer than 160. I must work it out: 4 × 38 = 152. It is just enough."
+  explanation: "Rounding down can prove that something is enough. Rounding up can prove that something fits."
 ```
 
 ## Explainer
 
-You already know two things that make this skill possible: how to round numbers to the nearest ten, and how to multiply single-digit numbers from your multiplication facts. Estimating products combines both skills. The idea is to replace messy factors with round, easy ones, multiply quickly, and get an answer that's close enough to be useful.
+Sometimes you do not need the exact number. You only need to know: is it enough? Does it fit?
 
-Here's the process: look at the factors, round each one to a convenient number, then multiply the rounded numbers. For 4 × 38, round 38 to 40. Now the problem is 4 × 40 = 160 — a fact you can do instantly. The actual answer is 152, so your estimate of 160 is close. That closeness is the whole point: you're not trying to be exact, you're trying to be in the right neighborhood.
+Round to the nearest ten, then multiply. 6 × 67 is about 6 × 70 = 420.
 
-Why bother if you're going to compute the exact answer anyway? Because estimation gives you a **reasonableness check**. Suppose you multiply 4 × 38 on paper and get 272. Your estimate says the answer should be around 160 — so 272 is clearly wrong. You'd catch the error before moving on. In real life, estimation is often all you need: "Will 4 boxes of 38 pencils be enough for 150 students?" A quick mental estimate of ~160 tells you yes, without needing the exact count.
+Full tens are easy. 6 × 70 is 6 times 7 tens. That is 42 tens, or 420.
 
-The difference between estimation and guessing is the use of a deliberate rule — rounding — rather than an arbitrary number pulled from thin air. An estimate is a structured approximation that you can defend. You chose to round 38 to 40 because multiples of 10 are easy to multiply; that's a mathematical reason. When you're comfortable estimating, you start to develop **number sense** — a feel for what answers should look like before you compute them. That intuition is one of the most valuable skills in all of mathematics.
+If you round up, your estimate is too large. 420 is more than 6 × 67 = 402.
+
+If you round down, your estimate is too small. 8 × 34 is about 8 × 30 = 240, and exactly it is 272.
+
+You can use this. To see if something is enough, round down. There are 8 rows of 24 chairs. 8 × 20 = 160 already, so 150 people can sit.
+
+To see if something fits, round up. You have 5 stacks of 37 cards. 5 × 40 = 200, and the stacks are smaller than that. So a box for 200 cards is big enough.
+
+Sometimes the estimate cannot settle it. You need 200 inches of string and have 3 rolls of 68 inches. 3 × 70 = 210, but the rolls are shorter than 70. Work it out: 204.
+
+An estimate can also check a sum. If your answer is far from the estimate, look again.

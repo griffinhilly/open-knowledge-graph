@@ -1,0 +1,1505 @@
+{
+ "topic": "estimation-addition-subtraction-2nd",
+ "understand": {
+  "about": "an estimate is near the answer, not the answer",
+  "round": "round each number to the nearest ten, then add or take away",
+  "catch": "an answer far from the estimate is wrong; an answer near it may still be wrong",
+  "side": "rounding can make the estimate too large or too small"
+ },
+ "can": {
+  "round": {
+   "claim": "recognize",
+   "does": "finds the rounded sum that belongs to a sum"
+  },
+  "size": {
+   "claim": "recognize",
+   "does": "sees whether an answer is near the estimate"
+  },
+  "side": {
+   "claim": "explain",
+   "does": "says whether the estimate is more or less than the exact answer"
+  },
+  "proof": {
+   "claim": "explain",
+   "does": "knows what an estimate can catch and what not"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "decides whether about is enough"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "rounds one of the numbers, or both, the wrong way",
+   "suggests": "may look at the tens digit only, or always round down",
+   "next": "mark the number between its two tens: which one is nearer?"
+  },
+  "does-not-look-at-the-size": {
+   "looks": "calls an answer near that is 30 or more away",
+   "suggests": "may look at the last digit only",
+   "next": "write the estimate first, then compare"
+  },
+  "wants-the-estimate-itself": {
+   "looks": "calls an answer far because it is not the same as the estimate",
+   "suggests": "may think that both must be equal",
+   "next": "mark both on a line: how far apart are they?"
+  },
+  "mixes-up-more-and-less": {
+   "looks": "has it the wrong way round for plus",
+   "suggests": "may not have looked which way each number was rounded",
+   "next": "draw an arrow up or down over each number"
+  },
+  "forgets-what-minus-does": {
+   "looks": "has it the wrong way round for minus",
+   "suggests": "may think that taking away more leaves more",
+   "next": "ask: if I take away more, is more left or less?"
+  }
+ },
+ "lines": {
+  "near.n01": "23 is nearest to 20, 41 is nearest to 40; about 60",
+  "near.n02": "23 is nearest to 20, 48 is nearest to 50; about 70",
+  "near.n03": "27 is nearest to 30, 41 is nearest to 40; about 70",
+  "near.n04": "27 is nearest to 30, 48 is nearest to 50; about 80",
+  "near.n05": "34 is nearest to 30, 22 is nearest to 20; about 50",
+  "near.n06": "34 is nearest to 30, 29 is nearest to 30; about 60",
+  "near.n07": "38 is nearest to 40, 22 is nearest to 20; about 60",
+  "near.n08": "38 is nearest to 40, 29 is nearest to 30; about 70",
+  "near.n09": "52 is nearest to 50, 31 is nearest to 30; about 80",
+  "near.n10": "52 is nearest to 50, 36 is nearest to 40; about 90",
+  "near.n11": "57 is nearest to 60, 31 is nearest to 30; about 90",
+  "near.n12": "57 is nearest to 60, 36 is nearest to 40; about 100",
+  "near.n13": "12 is nearest to 10, 63 is nearest to 60; about 70",
+  "near.n14": "12 is nearest to 10, 69 is nearest to 70; about 80",
+  "near.n15": "18 is nearest to 20, 63 is nearest to 60; about 80",
+  "near.n16": "18 is nearest to 20, 69 is nearest to 70; about 90",
+  "near.n17": "43 is nearest to 40, 13 is nearest to 10; about 50",
+  "near.n18": "43 is nearest to 40, 19 is nearest to 20; about 60",
+  "near.n19": "46 is nearest to 50, 13 is nearest to 10; about 60",
+  "near.n20": "46 is nearest to 50, 19 is nearest to 20; about 70",
+  "near.n21": "61 is nearest to 60, 12 is nearest to 10; about 70",
+  "near.n22": "61 is nearest to 60, 17 is nearest to 20; about 80",
+  "near.n23": "68 is nearest to 70, 12 is nearest to 10; about 80",
+  "near.n24": "68 is nearest to 70, 17 is nearest to 20; about 90",
+  "near.n25": "63 is nearest to 60, 21 is nearest to 20; about 40",
+  "near.n26": "63 is nearest to 60, 29 is nearest to 30; about 30",
+  "near.n27": "67 is nearest to 70, 21 is nearest to 20; about 50",
+  "near.n28": "67 is nearest to 70, 29 is nearest to 30; about 40",
+  "near.n29": "82 is nearest to 80, 33 is nearest to 30; about 50",
+  "near.n30": "82 is nearest to 80, 36 is nearest to 40; about 40",
+  "near.n31": "88 is nearest to 90, 33 is nearest to 30; about 60",
+  "near.n32": "88 is nearest to 90, 36 is nearest to 40; about 50",
+  "near.n33": "71 is nearest to 70, 42 is nearest to 40; about 30",
+  "near.n34": "71 is nearest to 70, 47 is nearest to 50; about 20",
+  "near.n35": "79 is nearest to 80, 42 is nearest to 40; about 40",
+  "near.n36": "79 is nearest to 80, 47 is nearest to 50; about 30",
+  "near.n37": "54 is nearest to 50, 13 is nearest to 10; about 40",
+  "near.n38": "54 is nearest to 50, 18 is nearest to 20; about 30",
+  "near.n39": "58 is nearest to 60, 13 is nearest to 10; about 50",
+  "near.n40": "58 is nearest to 60, 18 is nearest to 20; about 40",
+  "near": "Round both numbers to the nearest ten. Which one is it?",
+  "size": "Round and estimate. How does this answer look?",
+  "size.n01": "60 − 40 = 20, and 21 is 1 away",
+  "size.n02": "50 − 30 = 20, and 55 is 35 away",
+  "size.n03": "70 − 20 = 50, and 91 is 41 away",
+  "size.n04": "50 − 30 = 20, and 58 is 38 away",
+  "size.n05": "60 + 50 = 110, and 150 is 40 away",
+  "size.n06": "60 − 20 = 40, and 87 is 47 away",
+  "size.n07": "40 − 20 = 20, and 16 is 4 away; near, but the exact answer is 14",
+  "size.n08": "20 + 20 = 40, and 142 is 102 away",
+  "size.n09": "40 + 30 = 70, and 118 is 48 away",
+  "size.n10": "20 + 20 = 40, and 42 is 2 away",
+  "size.n11": "50 − 30 = 20, and 19 is 1 away",
+  "size.n12": "40 + 40 = 80, and 1 is 79 away",
+  "size.n13": "50 + 70 = 120, and 153 is 33 away",
+  "size.n14": "40 + 50 = 90, and 191 is 101 away",
+  "size.n15": "60 + 40 = 100, and 99 is 1 away",
+  "size.n16": "40 − 10 = 30, and 29 is 1 away",
+  "size.n17": "50 + 60 = 110, and 12 is 98 away",
+  "size.n18": "80 − 50 = 30, and 124 is 94 away",
+  "size.n19": "60 − 30 = 30, and 70 is 40 away",
+  "size.n20": "70 + 30 = 100, and 41 is 59 away",
+  "size.n21": "70 − 20 = 50, and 47 is 3 away; near, but the exact answer is 48",
+  "size.n22": "50 − 30 = 20, and 25 is 5 away; near, but the exact answer is 27",
+  "size.n23": "70 − 30 = 40, and 37 is 3 away; near, but the exact answer is 35",
+  "size.n24": "80 + 30 = 110, and 207 is 97 away",
+  "size.n25": "50 + 50 = 100, and 103 is 3 away",
+  "size.n26": "60 − 30 = 30, and 92 is 62 away",
+  "size.n27": "40 − 20 = 20, and 15 is 5 away",
+  "size.n28": "50 + 40 = 90, and 93 is 3 away",
+  "size.n29": "60 + 40 = 100, and 98 is 2 away; near, but the exact answer is 100",
+  "size.n30": "40 − 30 = 10, and 56 is 46 away",
+  "size.n31": "70 + 30 = 100, and 99 is 1 away",
+  "size.n32": "30 + 60 = 90, and 94 is 4 away; near, but the exact answer is 96",
+  "size.n33": "70 − 40 = 30, and 62 is 32 away",
+  "size.n34": "50 + 60 = 110, and 106 is 4 away; near, but the exact answer is 104",
+  "size.n35": "50 − 20 = 30, and 66 is 36 away",
+  "size.n36": "20 + 30 = 50, and 152 is 102 away",
+  "size.n37": "70 − 20 = 50, and 81 is 31 away",
+  "size.n38": "80 − 10 = 70, and 64 is 6 away",
+  "size.n39": "70 − 60 = 10, and 17 is 7 away; near, but the exact answer is 15",
+  "size.n40": "50 + 50 = 100, and 104 is 4 away; near, but the exact answer is 106",
+  "size.n41": "60 + 50 = 110, and 915 is 805 away",
+  "size.n42": "80 + 10 = 90, and 88 is 2 away; near, but the exact answer is 89",
+  "size.n43": "60 + 30 = 90, and 86 is 4 away",
+  "size.n44": "70 − 30 = 40, and 45 is 5 away",
+  "side": "Round both to the nearest ten. How is the estimate, next to the exact answer?",
+  "side.n01": "50 − 40 = 10, but 54 − 38 = 16: more was taken away and the first number got smaller",
+  "side.n02": "60 − 20 = 40, but 57 − 22 = 35: less was taken away and the first number got larger",
+  "side.n03": "both numbers were rounded up: 70 + 20 = 90, but 67 + 16 = 83",
+  "side.n04": "50 − 30 = 20, but 46 − 32 = 14: less was taken away and the first number got larger",
+  "side.n05": "80 − 10 = 70, but 78 − 13 = 65: less was taken away and the first number got larger",
+  "side.n06": "both numbers were rounded down: 60 + 40 = 100, but 62 + 43 = 105",
+  "side.n07": "both numbers were rounded up: 60 + 40 = 100, but 59 + 38 = 97",
+  "side.n08": "both numbers were rounded up: 70 + 30 = 100, but 68 + 26 = 94",
+  "side.n09": "both numbers were rounded down: 70 + 20 = 90, but 72 + 22 = 94",
+  "side.n10": "80 − 30 = 50, but 82 − 26 = 56: more was taken away and the first number got smaller",
+  "side.n11": "60 − 10 = 50, but 56 − 14 = 42: less was taken away and the first number got larger",
+  "side.n12": "50 − 30 = 20, but 53 − 27 = 26: more was taken away and the first number got smaller",
+  "side.n13": "90 − 10 = 80, but 88 − 13 = 75: less was taken away and the first number got larger",
+  "side.n14": "both numbers were rounded down: 50 + 10 = 60, but 52 + 13 = 65",
+  "side.n15": "both numbers were rounded down: 70 + 20 = 90, but 71 + 22 = 93",
+  "side.n16": "both numbers were rounded up: 70 + 20 = 90, but 68 + 17 = 85",
+  "side.n17": "both numbers were rounded down: 40 + 30 = 70, but 43 + 34 = 77",
+  "side.n18": "both numbers were rounded down: 50 + 40 = 90, but 54 + 43 = 97",
+  "side.n19": "both numbers were rounded down: 70 + 20 = 90, but 74 + 24 = 98",
+  "side.n20": "70 − 10 = 60, but 66 − 12 = 54: less was taken away and the first number got larger",
+  "side.n21": "80 − 20 = 60, but 82 − 18 = 64: more was taken away and the first number got smaller",
+  "side.n22": "both numbers were rounded up: 60 + 40 = 100, but 58 + 36 = 94",
+  "side.n23": "60 − 30 = 30, but 57 − 33 = 24: less was taken away and the first number got larger",
+  "side.n24": "50 − 10 = 40, but 46 − 13 = 33: less was taken away and the first number got larger",
+  "side.n25": "60 − 30 = 30, but 63 − 28 = 35: more was taken away and the first number got smaller",
+  "side.n26": "both numbers were rounded up: 60 + 50 = 110, but 57 + 48 = 105",
+  "side.n27": "50 − 30 = 20, but 54 − 29 = 25: more was taken away and the first number got smaller",
+  "side.n28": "both numbers were rounded down: 60 + 20 = 80, but 62 + 22 = 84",
+  "side.n29": "both numbers were rounded up: 60 + 50 = 110, but 58 + 48 = 106",
+  "side.n30": "both numbers were rounded up: 70 + 40 = 110, but 67 + 36 = 103",
+  "side.n31": "both numbers were rounded up: 60 + 50 = 110, but 57 + 46 = 103",
+  "side.n32": "70 − 40 = 30, but 71 − 38 = 33: more was taken away and the first number got smaller",
+  "side.n33": "60 − 10 = 50, but 59 − 14 = 45: less was taken away and the first number got larger",
+  "side.n34": "60 − 40 = 20, but 61 − 37 = 24: more was taken away and the first number got smaller",
+  "side.n35": "40 − 30 = 10, but 43 − 28 = 15: more was taken away and the first number got smaller",
+  "side.n36": "both numbers were rounded down: 40 + 10 = 50, but 42 + 12 = 54",
+  "side.n37": "50 − 20 = 30, but 51 − 19 = 32: more was taken away and the first number got smaller",
+  "side.n38": "both numbers were rounded down: 40 + 10 = 50, but 42 + 14 = 56",
+  "side.n39": "70 − 20 = 50, but 69 − 21 = 48: less was taken away and the first number got larger",
+  "side.n40": "50 − 40 = 10, but 53 − 37 = 16: more was taken away and the first number got smaller",
+  "side.n41": "70 − 10 = 60, but 66 − 13 = 53: less was taken away and the first number got larger",
+  "side.n42": "both numbers were rounded up: 90 + 20 = 110, but 87 + 19 = 106",
+  "side.n43": "both numbers were rounded down: 40 + 30 = 70, but 42 + 31 = 73",
+  "side.n44": "both numbers were rounded up: 70 + 20 = 90, but 68 + 16 = 84"
+ },
+ "tasks": [
+  {
+   "id": "which-rounded-sum",
+   "can": "round",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "near",
+    "pairs": [
+     {
+      "q": "23 + 41",
+      "a": "20 + 40",
+      "near": [
+       "20 + 50",
+       "30 + 40",
+       "30 + 50"
+      ],
+      "w": "n01"
+     },
+     {
+      "q": "23 + 48",
+      "a": "20 + 50",
+      "near": [
+       "20 + 40",
+       "30 + 40",
+       "30 + 50"
+      ],
+      "w": "n02"
+     },
+     {
+      "q": "27 + 41",
+      "a": "30 + 40",
+      "near": [
+       "20 + 40",
+       "20 + 50",
+       "30 + 50"
+      ],
+      "w": "n03"
+     },
+     {
+      "q": "27 + 48",
+      "a": "30 + 50",
+      "near": [
+       "20 + 40",
+       "20 + 50",
+       "30 + 40"
+      ],
+      "w": "n04"
+     },
+     {
+      "q": "34 + 22",
+      "a": "30 + 20",
+      "near": [
+       "30 + 30",
+       "40 + 20",
+       "40 + 30"
+      ],
+      "w": "n05"
+     },
+     {
+      "q": "34 + 29",
+      "a": "30 + 30",
+      "near": [
+       "30 + 20",
+       "40 + 20",
+       "40 + 30"
+      ],
+      "w": "n06"
+     },
+     {
+      "q": "38 + 22",
+      "a": "40 + 20",
+      "near": [
+       "30 + 20",
+       "30 + 30",
+       "40 + 30"
+      ],
+      "w": "n07"
+     },
+     {
+      "q": "38 + 29",
+      "a": "40 + 30",
+      "near": [
+       "30 + 20",
+       "30 + 30",
+       "40 + 20"
+      ],
+      "w": "n08"
+     },
+     {
+      "q": "52 + 31",
+      "a": "50 + 30",
+      "near": [
+       "50 + 40",
+       "60 + 30",
+       "60 + 40"
+      ],
+      "w": "n09"
+     },
+     {
+      "q": "52 + 36",
+      "a": "50 + 40",
+      "near": [
+       "50 + 30",
+       "60 + 30",
+       "60 + 40"
+      ],
+      "w": "n10"
+     },
+     {
+      "q": "57 + 31",
+      "a": "60 + 30",
+      "near": [
+       "50 + 30",
+       "50 + 40",
+       "60 + 40"
+      ],
+      "w": "n11"
+     },
+     {
+      "q": "57 + 36",
+      "a": "60 + 40",
+      "near": [
+       "50 + 30",
+       "50 + 40",
+       "60 + 30"
+      ],
+      "w": "n12"
+     },
+     {
+      "q": "12 + 63",
+      "a": "10 + 60",
+      "near": [
+       "10 + 70",
+       "20 + 60",
+       "20 + 70"
+      ],
+      "w": "n13"
+     },
+     {
+      "q": "12 + 69",
+      "a": "10 + 70",
+      "near": [
+       "10 + 60",
+       "20 + 60",
+       "20 + 70"
+      ],
+      "w": "n14"
+     },
+     {
+      "q": "18 + 63",
+      "a": "20 + 60",
+      "near": [
+       "10 + 60",
+       "10 + 70",
+       "20 + 70"
+      ],
+      "w": "n15"
+     },
+     {
+      "q": "18 + 69",
+      "a": "20 + 70",
+      "near": [
+       "10 + 60",
+       "10 + 70",
+       "20 + 60"
+      ],
+      "w": "n16"
+     },
+     {
+      "q": "43 + 13",
+      "a": "40 + 10",
+      "near": [
+       "40 + 20",
+       "50 + 10",
+       "50 + 20"
+      ],
+      "w": "n17"
+     },
+     {
+      "q": "43 + 19",
+      "a": "40 + 20",
+      "near": [
+       "40 + 10",
+       "50 + 10",
+       "50 + 20"
+      ],
+      "w": "n18"
+     },
+     {
+      "q": "46 + 13",
+      "a": "50 + 10",
+      "near": [
+       "40 + 10",
+       "40 + 20",
+       "50 + 20"
+      ],
+      "w": "n19"
+     },
+     {
+      "q": "46 + 19",
+      "a": "50 + 20",
+      "near": [
+       "40 + 10",
+       "40 + 20",
+       "50 + 10"
+      ],
+      "w": "n20"
+     },
+     {
+      "q": "61 + 12",
+      "a": "60 + 10",
+      "near": [
+       "60 + 20",
+       "70 + 10",
+       "70 + 20"
+      ],
+      "w": "n21"
+     },
+     {
+      "q": "61 + 17",
+      "a": "60 + 20",
+      "near": [
+       "60 + 10",
+       "70 + 10",
+       "70 + 20"
+      ],
+      "w": "n22"
+     },
+     {
+      "q": "68 + 12",
+      "a": "70 + 10",
+      "near": [
+       "60 + 10",
+       "60 + 20",
+       "70 + 20"
+      ],
+      "w": "n23"
+     },
+     {
+      "q": "68 + 17",
+      "a": "70 + 20",
+      "near": [
+       "60 + 10",
+       "60 + 20",
+       "70 + 10"
+      ],
+      "w": "n24"
+     },
+     {
+      "q": "63 − 21",
+      "a": "60 − 20",
+      "near": [
+       "60 − 30",
+       "70 − 20",
+       "70 − 30"
+      ],
+      "w": "n25"
+     },
+     {
+      "q": "63 − 29",
+      "a": "60 − 30",
+      "near": [
+       "60 − 20",
+       "70 − 20",
+       "70 − 30"
+      ],
+      "w": "n26"
+     },
+     {
+      "q": "67 − 21",
+      "a": "70 − 20",
+      "near": [
+       "60 − 20",
+       "60 − 30",
+       "70 − 30"
+      ],
+      "w": "n27"
+     },
+     {
+      "q": "67 − 29",
+      "a": "70 − 30",
+      "near": [
+       "60 − 20",
+       "60 − 30",
+       "70 − 20"
+      ],
+      "w": "n28"
+     },
+     {
+      "q": "82 − 33",
+      "a": "80 − 30",
+      "near": [
+       "80 − 40",
+       "90 − 30",
+       "90 − 40"
+      ],
+      "w": "n29"
+     },
+     {
+      "q": "82 − 36",
+      "a": "80 − 40",
+      "near": [
+       "80 − 30",
+       "90 − 30",
+       "90 − 40"
+      ],
+      "w": "n30"
+     },
+     {
+      "q": "88 − 33",
+      "a": "90 − 30",
+      "near": [
+       "80 − 30",
+       "80 − 40",
+       "90 − 40"
+      ],
+      "w": "n31"
+     },
+     {
+      "q": "88 − 36",
+      "a": "90 − 40",
+      "near": [
+       "80 − 30",
+       "80 − 40",
+       "90 − 30"
+      ],
+      "w": "n32"
+     },
+     {
+      "q": "71 − 42",
+      "a": "70 − 40",
+      "near": [
+       "70 − 50",
+       "80 − 40",
+       "80 − 50"
+      ],
+      "w": "n33"
+     },
+     {
+      "q": "71 − 47",
+      "a": "70 − 50",
+      "near": [
+       "70 − 40",
+       "80 − 40",
+       "80 − 50"
+      ],
+      "w": "n34"
+     },
+     {
+      "q": "79 − 42",
+      "a": "80 − 40",
+      "near": [
+       "70 − 40",
+       "70 − 50",
+       "80 − 50"
+      ],
+      "w": "n35"
+     },
+     {
+      "q": "79 − 47",
+      "a": "80 − 50",
+      "near": [
+       "70 − 40",
+       "70 − 50",
+       "80 − 40"
+      ],
+      "w": "n36"
+     },
+     {
+      "q": "54 − 13",
+      "a": "50 − 10",
+      "near": [
+       "50 − 20",
+       "60 − 10",
+       "60 − 20"
+      ],
+      "w": "n37"
+     },
+     {
+      "q": "54 − 18",
+      "a": "50 − 20",
+      "near": [
+       "50 − 10",
+       "60 − 10",
+       "60 − 20"
+      ],
+      "w": "n38"
+     },
+     {
+      "q": "58 − 13",
+      "a": "60 − 10",
+      "near": [
+       "50 − 10",
+       "50 − 20",
+       "60 − 20"
+      ],
+      "w": "n39"
+     },
+     {
+      "q": "58 − 18",
+      "a": "60 − 20",
+      "near": [
+       "50 − 10",
+       "50 − 20",
+       "60 − 10"
+      ],
+      "w": "n40"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "near-or-far",
+   "can": "size",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "size",
+    "groups": {
+     "near": "near the estimate",
+     "far": "far from it"
+    },
+    "items": [
+     {
+      "t": "64 − 43 = 21",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "47 − 32 = 55",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "74 − 17 = 91",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "54 − 26 = 58",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "62 + 48 = 150",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "64 − 17 = 87",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "38 − 24 = 16",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "24 + 18 = 142",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "44 + 34 = 118",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "23 + 19 = 42",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "53 − 34 = 19",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "42 + 41 = 1",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "46 + 67 = 153",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "42 + 49 = 191",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "62 + 37 = 99",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "42 − 13 = 29",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "52 + 64 = 12",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "76 − 48 = 124",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "57 − 27 = 70",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "69 + 28 = 41",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "66 − 18 = 47",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "53 − 26 = 25",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "69 − 34 = 37",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "76 + 31 = 207",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "52 + 51 = 103",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "63 − 29 = 92",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "37 − 22 = 15",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "51 + 42 = 93",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "57 + 43 = 98",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "44 − 28 = 56",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "66 + 33 = 99",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "34 + 62 = 94",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "71 − 39 = 62",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "48 + 56 = 106",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "48 − 18 = 66",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "23 + 29 = 152",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n36"
+     },
+     {
+      "t": "68 − 17 = 81",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n37"
+     },
+     {
+      "t": "78 − 14 = 64",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n38"
+     },
+     {
+      "t": "74 − 59 = 17",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n39"
+     },
+     {
+      "t": "52 + 54 = 104",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n40"
+     },
+     {
+      "t": "57 + 48 = 915",
+      "g": "far",
+      "e": {
+       "near": "does-not-look-at-the-size"
+      },
+      "w": "n41"
+     },
+     {
+      "t": "77 + 12 = 88",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n42"
+     },
+     {
+      "t": "58 + 28 = 86",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n43"
+     },
+     {
+      "t": "72 − 27 = 45",
+      "g": "near",
+      "e": {
+       "far": "wants-the-estimate-itself"
+      },
+      "w": "n44"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "too-much-or-too-little",
+   "can": "side",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "side",
+    "groups": {
+     "more": "the estimate is more",
+     "less": "the estimate is less"
+    },
+    "items": [
+     {
+      "t": "54 − 38",
+      "g": "less",
+      "e": {
+       "more": "forgets-what-minus-does"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "57 − 22",
+      "g": "more",
+      "e": {
+       "less": "forgets-what-minus-does"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "67 + 16",
+      "g": "more",
+      "e": {
+       "less": "mixes-up-more-and-less"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "46 − 32",
+      "g": "more",
+      "e": {
+       "less": "forgets-what-minus-does"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "78 − 13",
+      "g": "more",
+      "e": {
+       "less": "forgets-what-minus-does"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "62 + 43",
+      "g": "less",
+      "e": {
+       "more": "mixes-up-more-and-less"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "59 + 38",
+      "g": "more",
+      "e": {
+       "less": "mixes-up-more-and-less"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "68 + 26",
+      "g": "more",
+      "e": {
+       "less": "mixes-up-more-and-less"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "72 + 22",
+      "g": "less",
+      "e": {
+       "more": "mixes-up-more-and-less"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "82 − 26",
+      "g": "less",
+      "e": {
+       "more": "forgets-what-minus-does"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "56 − 14",
+      "g": "more",
+      "e": {
+       "less": "forgets-what-minus-does"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "53 − 27",
+      "g": "less",
+      "e": {
+       "more": "forgets-what-minus-does"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "88 − 13",
+      "g": "more",
+      "e": {
+       "less": "forgets-what-minus-does"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "52 + 13",
+      "g": "less",
+      "e": {
+       "more": "mixes-up-more-and-less"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "71 + 22",
+      "g": "less",
+      "e": {
+       "more": "mixes-up-more-and-less"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "68 + 17",
+      "g": "more",
+      "e": {
+       "less": "mixes-up-more-and-less"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "43 + 34",
+      "g": "less",
+      "e": {
+       "more": "mixes-up-more-and-less"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "54 + 43",
+      "g": "less",
+      "e": {
+       "more": "mixes-up-more-and-less"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "74 + 24",
+      "g": "less",
+      "e": {
+       "more": "mixes-up-more-and-less"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "66 − 12",
+      "g": "more",
+      "e": {
+       "less": "forgets-what-minus-does"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "82 − 18",
+      "g": "less",
+      "e": {
+       "more": "forgets-what-minus-does"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "58 + 36",
+      "g": "more",
+      "e": {
+       "less": "mixes-up-more-and-less"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "57 − 33",
+      "g": "more",
+      "e": {
+       "less": "forgets-what-minus-does"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "46 − 13",
+      "g": "more",
+      "e": {
+       "less": "forgets-what-minus-does"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "63 − 28",
+      "g": "less",
+      "e": {
+       "more": "forgets-what-minus-does"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "57 + 48",
+      "g": "more",
+      "e": {
+       "less": "mixes-up-more-and-less"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "54 − 29",
+      "g": "less",
+      "e": {
+       "more": "forgets-what-minus-does"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "62 + 22",
+      "g": "less",
+      "e": {
+       "more": "mixes-up-more-and-less"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "58 + 48",
+      "g": "more",
+      "e": {
+       "less": "mixes-up-more-and-less"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "67 + 36",
+      "g": "more",
+      "e": {
+       "less": "mixes-up-more-and-less"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "57 + 46",
+      "g": "more",
+      "e": {
+       "less": "mixes-up-more-and-less"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "71 − 38",
+      "g": "less",
+      "e": {
+       "more": "forgets-what-minus-does"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "59 − 14",
+      "g": "more",
+      "e": {
+       "less": "forgets-what-minus-does"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "61 − 37",
+      "g": "less",
+      "e": {
+       "more": "forgets-what-minus-does"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "43 − 28",
+      "g": "less",
+      "e": {
+       "more": "forgets-what-minus-does"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "42 + 12",
+      "g": "less",
+      "e": {
+       "more": "mixes-up-more-and-less"
+      },
+      "w": "n36"
+     },
+     {
+      "t": "51 − 19",
+      "g": "less",
+      "e": {
+       "more": "forgets-what-minus-does"
+      },
+      "w": "n37"
+     },
+     {
+      "t": "42 + 14",
+      "g": "less",
+      "e": {
+       "more": "mixes-up-more-and-less"
+      },
+      "w": "n38"
+     },
+     {
+      "t": "69 − 21",
+      "g": "more",
+      "e": {
+       "less": "forgets-what-minus-does"
+      },
+      "w": "n39"
+     },
+     {
+      "t": "53 − 37",
+      "g": "less",
+      "e": {
+       "more": "forgets-what-minus-does"
+      },
+      "w": "n40"
+     },
+     {
+      "t": "66 − 13",
+      "g": "more",
+      "e": {
+       "less": "forgets-what-minus-does"
+      },
+      "w": "n41"
+     },
+     {
+      "t": "87 + 19",
+      "g": "more",
+      "e": {
+       "less": "mixes-up-more-and-less"
+      },
+      "w": "n42"
+     },
+     {
+      "t": "42 + 31",
+      "g": "less",
+      "e": {
+       "more": "mixes-up-more-and-less"
+      },
+      "w": "n43"
+     },
+     {
+      "t": "68 + 16",
+      "g": "more",
+      "e": {
+       "less": "mixes-up-more-and-less"
+      },
+      "w": "n44"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "near-is-no-proof",
+   "can": "proof",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "47 + 38 = 125",
+      "q": "56 + 27 = 82",
+      "r": "24 + 18 = 42",
+      "s": "63 − 29 = 34",
+      "e": "50 + 40 = 90",
+      "n": 85,
+      "f": "60 + 30 = 90",
+      "m": 83,
+      "w": 82
+     },
+     {
+      "p": "36 + 47 = 713",
+      "q": "62 + 29 = 92",
+      "r": "33 + 41 = 74",
+      "s": "81 − 38 = 43",
+      "e": "40 + 50 = 90",
+      "n": 83,
+      "f": "60 + 30 = 90",
+      "m": 91,
+      "w": 92
+     },
+     {
+      "p": "58 + 34 = 192",
+      "q": "43 + 28 = 72",
+      "r": "17 + 62 = 79",
+      "s": "54 − 22 = 32",
+      "e": "60 + 30 = 90",
+      "n": 92,
+      "f": "40 + 30 = 70",
+      "m": 71,
+      "w": 72
+     },
+     {
+      "p": "29 + 44 = 613",
+      "q": "37 + 46 = 84",
+      "r": "52 + 26 = 78",
+      "s": "93 − 48 = 45",
+      "e": "30 + 40 = 70",
+      "n": 73,
+      "f": "40 + 50 = 90",
+      "m": 83,
+      "w": 84
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write as if somebody had done it: {p} | {q} | {r} | {s}",
+   "ask": "say: do not work them out yet; write an estimate beside each | ask: which answer cannot be right? | ask: are the others surely right? | then work them out | answer: {p} is far from {e}; right is {n} | {q} is near {f} and still wrong: it is {m} | the other two are right",
+   "watch": [
+    {
+     "see": "finds the far one at once",
+     "means": "uses the estimate as a check",
+     "next": "ask: what may have gone wrong there?"
+    },
+    {
+     "see": "says that all near ones are right",
+     "means": "may take near for right",
+     "next": "work out {q} together: is it {w}?"
+    },
+    {
+     "see": "says that an answer is wrong because it is not the same as the estimate",
+     "means": "may expect both to be equal",
+     "next": "ask: what happened to the number when you rounded it?"
+    },
+    {
+     "see": "works them out first and rounds after",
+     "means": "then the estimate checks nothing",
+     "next": "cover the answers and estimate first"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "about-or-exact",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A hall gets chairs for 42 children and 33 grown-ups. Is one stack of 70 chairs enough?",
+      "k": "about, then exact, because the estimate lies at 70 itself",
+      "a": "40 + 30 = 70, but it is 75: five people would stand",
+      "w": "rounding down hides people; when nobody may go without, round up"
+     },
+     {
+      "s": "A walk takes 23 minutes there and 41 minutes on to the lake. Will you be there in about an hour?",
+      "k": "about is enough",
+      "a": "20 + 40 = 60, so about an hour; exactly 64 minutes",
+      "w": "nobody walks to the minute"
+     },
+     {
+      "s": "A team makes 47 points in the first round and 38 in the second. Did it beat the record of 86?",
+      "k": "exact, because it is close",
+      "a": "50 + 40 = 90 looks like yes, but it is 85: no",
+      "w": "when the estimate is close to the mark, only the exact number tells"
+     },
+     {
+      "s": "A shelf holds 90 books. You have 28 and 31. Do they all fit?",
+      "k": "about is enough",
+      "a": "30 + 30 = 60, far below 90; exactly 59",
+      "w": "when the estimate is far from the mark, it settles the question"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell: {s}",
+   "ask": "ask: is about enough here, or do we need the exact number? why? | child estimates, then works it out | ask: did the estimate tell the truth? | answer: {k} | {a} | {w}",
+   "watch": [
+    {
+     "see": "asks what happens if the estimate is wrong",
+     "means": "thinks of the use",
+     "next": "ask: when would a little too much be better than a little too little?"
+    },
+    {
+     "see": "always works it out exactly",
+     "means": "sure, but estimating is what is practised here",
+     "next": "ask: could you answer before you know the exact number?"
+    },
+    {
+     "see": "rounds and stops",
+     "means": "enough when the estimate is far from the mark",
+     "next": "ask: how far is the estimate from the number that counts?"
+    },
+    {
+     "see": "rounds in another way, such as 47 to 45",
+     "means": "an estimate too",
+     "next": "ask: is it easier? is it nearer?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "rounding itself, midpoint numbers": "rounding-nearest-ten-3rd",
+  "enough money for two things": "addition-mental-math-strategies-2nd"
+ },
+ "sources": [
+  "https://arbs.nzcer.org.nz/resources/estimating-addition-ii"
+ ]
+}

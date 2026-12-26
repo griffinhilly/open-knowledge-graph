@@ -1,0 +1,874 @@
+{
+ "topic": "burning-and-combustion-basics",
+ "understand": {
+  "what": "burning is a chemical change: a fuel joins with oxygen and gives off heat and light",
+  "three": "the fire triangle: fuel, oxygen, heat; take one away and the fire goes out",
+  "new": "new substances form: ash, soot, carbon dioxide, water vapor; most of them go off into the air unseen",
+  "weight": "nothing is destroyed; ash and gases together weigh more than the fuel, because oxygen joined in",
+  "wax": "a candle burns its wax; wax that only melts is still wax",
+  "not": "fire is not alive and is not a substance of its own: it is a change that is going on",
+  "safe": "children light nothing and fight no fire: out at once, shout, call 911 from outside, never go back in"
+ },
+ "can": {
+  "side": {
+   "claim": "recognize",
+   "does": "tells which side of the fire triangle was taken away"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains where the fuel went and what burning makes"
+  },
+  "draw": {
+   "claim": "explain",
+   "does": "draws all that goes into a fire and all that comes out"
+  },
+  "report": {
+   "claim": "transfer",
+   "does": "uses the triangle on a made-up report"
+  }
+ },
+ "errors": {
+  "mixes-up-the-sides": {
+   "looks": "names another side of the triangle",
+   "suggests": "may know the three words, but not yet what each one does",
+   "next": "ask: what was there, what could burn, and was it hot enough?"
+  },
+  "thinks-it-is-destroyed": {
+   "looks": "says that the wood or the oxygen is gone",
+   "suggests": "may count only what can be seen; many older students do too",
+   "next": "ask: what went up into the air?"
+  },
+  "forgets-the-oxygen": {
+   "looks": "leaves out the weight of the oxygen",
+   "suggests": "may think that air weighs nothing",
+   "next": "say: air has weight too; what did the fuel take in?"
+  },
+  "forgets-new-stuff": {
+   "looks": "does not see that burning made something new",
+   "suggests": "the gases cannot be seen",
+   "next": "draw arrows for what goes in and what comes out"
+  },
+  "thinks-the-wick-burns": {
+   "looks": "says that only the wick burns",
+   "suggests": "the flame sits on the wick",
+   "next": "ask: then why does the candle get shorter?"
+  },
+  "mixes-melting-and-burning": {
+   "looks": "takes melting for burning, or the other way round",
+   "suggests": "both happen on a candle",
+   "next": "ask: is it still the same stuff when it is cold?"
+  },
+  "thinks-fire-is-a-thing": {
+   "looks": "takes fire for a living thing or a substance",
+   "suggests": "a flame moves and has a shape",
+   "next": "ask: what is reacting there?"
+  },
+  "thinks-only-wood-burns": {
+   "looks": "thinks that only wood and paper burn",
+   "suggests": "may have seen only those",
+   "next": "name others: wax, oil, gas, food, even thin iron"
+  },
+  "water-on-everything": {
+   "looks": "puts water on burning oil",
+   "suggests": "water works on a wood fire",
+   "next": "say plainly: never water on burning oil; get out and shout for a grown-up"
+  },
+  "child-fights-fire": {
+   "looks": "would touch, hide, look for or fight the fire",
+   "suggests": "wants to help, or fears trouble",
+   "next": "say the order aloud together: out, shout, stay out, 911 from outside"
+  },
+  "does-not-use-the-text": {
+   "looks": "picks something that the text does not support",
+   "suggests": "may be guessing",
+   "next": "read the text again and tell it in your own words"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-side-is-gone",
+   "can": "side",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "side",
+    "groups": {
+     "f": "fuel",
+     "o": "oxygen",
+     "h": "heat"
+    },
+    "items": [
+     {
+      "t": "A campfire burns until every log is ash.",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "The gas company turns off the gas to a burning pipe.",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "Firefighters clear a wide strip of forest down to bare soil.",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A grass fire comes to a wide river and stops.",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A forest fire runs up to a cliff of bare rock.",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Rangers rake the dry leaves out of the fire's path.",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "The lamp has used up its last drop of oil.",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A farmer moves the hay far from the burning shed.",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A candle has burned down, and no wax is left.",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "Goats ate the dry brush last month, so the fire stops there.",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The fire meets a field that burned last year.",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A thick steel door shuts the burning storeroom off from fresh air.",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A firefighter lowers a steel lid onto a burning barrel.",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A firefighter lays a fire blanket over a burning bin.",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "Heavy foam covers the burning fuel like a blanket.",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "The crew shuts every door and vent of the ship's burning room.",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "The door of the potter's kiln is sealed, and the fire inside dies.",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A heavy gas from a red tank pushes the air away.",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A blacksmith closes the air holes of the coal fire.",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A robot in a factory closes the burning tank with a steel lid.",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "The tunnel is closed at both ends until the fire dies.",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A grown-up shuts the stove's air slide, and the flames fade.",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "h": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A firefighter sprays cold water on burning wood.",
+      "g": "h",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "o": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "Rain soaks the campfire until the coals are cold.",
+      "g": "h",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "o": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A ranger stirs water into the ashes until they feel cold.",
+      "g": "h",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "o": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "Snow slides from a branch onto a small campfire and melts.",
+      "g": "h",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "o": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A plane drops water on a burning hill.",
+      "g": "h",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "o": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A fine mist of water cools the burning shelf.",
+      "g": "h",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "o": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A firefighter hoses the glowing beams until no steam rises.",
+      "g": "h",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "o": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "Firefighters pour bucket after bucket of water on hot coals.",
+      "g": "h",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "o": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "A sprinkler in the ceiling soaks a burning sofa.",
+      "g": "h",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "o": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "The crew pumps lake water onto burning logs.",
+      "g": "h",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "o": "mixes-up-the-sides"
+      }
+     },
+     {
+      "t": "Ice water runs over the last hot coals.",
+      "g": "h",
+      "e": {
+       "f": "mixes-up-the-sides",
+       "o": "mixes-up-the-sides"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-did-it-go",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "burn",
+    "items": [
+     {
+      "id": "q1",
+      "show": "A big log burned all evening. In the morning there is one small heap of ash.",
+      "a": "Into the air, as gases",
+      "no": {
+       "Nowhere: fire destroys wood": "thinks-it-is-destroyed",
+       "Down into the ground, as heat": "thinks-it-is-destroyed"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "In a lab, a machine catches everything that comes out of a burning log: ash, smoke and all gases.",
+      "a": "More than the log",
+      "no": {
+       "Less than the log": "forgets-the-oxygen",
+       "Nothing at all": "thinks-it-is-destroyed"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "A candle burns for an hour. It is much shorter now.",
+      "a": "The wax",
+      "no": {
+       "The wick alone": "thinks-the-wick-burns",
+       "The table under it": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "Wax runs down a candle and gets hard again on the plate.",
+      "a": "It melted and froze again.",
+      "no": {
+       "It burned.": "mixes-melting-and-burning",
+       "It turned to ash there.": "mixes-melting-and-burning"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "A cold window over a gas flame fogs up. No pot is on the stove.",
+      "a": "The burning made it.",
+      "no": {
+       "The flame was wet inside.": "forgets-new-stuff",
+       "The glass was melting.": "mixes-melting-and-burning"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "Bo says: \"Fire is alive. It eats, moves and grows.\"",
+      "a": "A chemical change",
+      "no": {
+       "A very hungry animal": "thinks-fire-is-a-thing",
+       "A kind of hot stone": "thinks-fire-is-a-thing"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "A log lies in the forest for ten years. It never burns, though there is air all around it.",
+      "a": "Heat",
+      "no": {
+       "Fuel": "mixes-up-the-sides",
+       "Oxygen": "mixes-up-the-sides"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "Space has rocks, sunlight and almost no gas at all.",
+      "a": "There is no oxygen.",
+      "no": {
+       "There is no light.": "does-not-use-the-text",
+       "It is too far away.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "A pile of sand is heated very hot. It does not burn.",
+      "a": "Fuel",
+      "no": {
+       "Heat": "mixes-up-the-sides",
+       "Oxygen": "mixes-up-the-sides"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "Thin twigs catch fire sooner than a thick log.",
+      "a": "Air and heat reach more of them.",
+      "no": {
+       "Twigs are made of stronger stuff.": "does-not-use-the-text",
+       "Twigs hold no water at all.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "A campground has a sign: NO FIRES THIS WEEK. The grass is yellow and it is windy.",
+      "a": "Dry grass is good fuel.",
+      "no": {
+       "Yellow things are always hot.": "does-not-use-the-text",
+       "Wind has no oxygen in it.": "mixes-up-the-sides"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "In a lab film, iron in very thin threads glows and burns.",
+      "a": "Only wood and paper can burn.",
+      "no": {
+       "Burning needs oxygen.": "thinks-only-wood-burns",
+       "Burning gives off heat.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "Iron threads were weighed, burned and weighed again. Nothing fell off. They had become heavier.",
+      "a": "Oxygen that joined the iron",
+      "no": {
+       "Heat that stayed inside the threads": "forgets-the-oxygen",
+       "Light that got stuck in the threads": "forgets-the-oxygen"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "In a lab, a flame in a closed box of air goes out. A meter shows that some oxygen is still there.",
+      "a": "Too little oxygen was left.",
+      "no": {
+       "No oxygen at all was left there.": "does-not-use-the-text",
+       "A flame needs no oxygen.": "mixes-up-the-sides"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "The oxygen that a flame used is not in the air as oxygen any more.",
+      "a": "In the new gases",
+      "no": {
+       "It was destroyed.": "thinks-it-is-destroyed",
+       "It turned into light.": "thinks-it-is-destroyed"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "A paper star was in a fire. A black flake is left.",
+      "a": "It is a new substance now.",
+      "no": {
+       "It is only too hot.": "mixes-melting-and-burning",
+       "It is only too thin.": "mixes-melting-and-burning"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "An ice cube melts. A paper star burns.",
+      "a": "Only the paper star",
+      "no": {
+       "Only the ice cube, since it is wet": "mixes-melting-and-burning",
+       "Both of them": "mixes-melting-and-burning"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "Oil burns in a pan. Somebody wants to pour water on it.",
+      "a": "Water throws the burning oil about.",
+      "no": {
+       "Water is always right for a fire.": "water-on-everything",
+       "Water is a fuel for oil.": "mixes-up-the-sides"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "You see small flames in a wastebasket. No grown-up is in the room.",
+      "a": "Get out and shout for a grown-up.",
+      "no": {
+       "Put the lid on it fast.": "child-fights-fire",
+       "Carry it to the bathtub.": "child-fights-fire"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "You find a lighter on a bench in the park.",
+      "a": "Leave it there and tell a grown-up.",
+      "no": {
+       "Take it home and keep it in a drawer.": "child-fights-fire",
+       "Give it to a friend.": "child-fights-fire"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "The smoke alarm beeps again and again at night.",
+      "a": "Everybody gets out at once.",
+      "no": {
+       "Look for the fire in every room.": "child-fights-fire",
+       "Pack your bag.": "child-fights-fire"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "You are outside. The house has smoke in it, and your bear is still on the bed.",
+      "a": "Stay out and tell the firefighters.",
+      "no": {
+       "Go back in, but only for the bear.": "child-fights-fire",
+       "Send your brother in for it.": "child-fights-fire"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "A car engine burns gasoline. A pipe at the back blows out warm gas.",
+      "a": "New substances made by burning",
+      "no": {
+       "Just the gasoline, only warmer": "forgets-new-stuff",
+       "Clean air, as it went in": "forgets-new-stuff"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "A fire in a coal mine is hundreds of feet down. Workers close all the shafts.",
+      "a": "The oxygen runs low.",
+      "no": {
+       "The coal turns to stone.": "does-not-use-the-text",
+       "The heat turns to fuel.": "mixes-up-the-sides"
+      }
+     },
+     {
+      "id": "q25",
+      "show": "Smoke is rising from a chimney.",
+      "a": "Tiny bits and gases from the fuel",
+      "no": {
+       "Steam that comes from very hot bricks": "forgets-new-stuff",
+       "Air that has turned black": "forgets-new-stuff"
+      }
+     },
+     {
+      "id": "q26",
+      "show": "Lightning hits a dry tree, and the tree burns.",
+      "a": "Heat",
+      "no": {
+       "Fuel": "mixes-up-the-sides",
+       "Oxygen": "mixes-up-the-sides"
+      }
+     },
+     {
+      "id": "q27",
+      "show": "A blacksmith pumps air into glowing coals. They glow brighter and get hotter.",
+      "a": "More oxygen",
+      "no": {
+       "More fuel": "mixes-up-the-sides",
+       "More cold": "mixes-up-the-sides"
+      }
+     },
+     {
+      "id": "q28",
+      "show": "Wet logs hiss and smoke, and will not burn well.",
+      "a": "The water in them takes up heat.",
+      "no": {
+       "Water is a much better fuel than wood.": "mixes-up-the-sides",
+       "Wet wood is not wood any more.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q29",
+      "show": "A log fire warms a cold room.",
+      "a": "From the wood joining with oxygen",
+      "no": {
+       "From the bricks of the fireplace": "does-not-use-the-text",
+       "From the cold air in the room": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q30",
+      "show": "Your body joins food with oxygen, slowly, and you stay warm. There is no flame.",
+      "a": "Both use fuel and oxygen.",
+      "no": {
+       "Both need a lit match.": "does-not-use-the-text",
+       "Both make ash and smoke.": "does-not-use-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-and-out",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a log in a fireplace",
+      "into": "wood, and oxygen from the air; heat to start it",
+      "out": "ash, soot, smoke, carbon dioxide, water vapor; heat and light",
+      "q": "why is the ash so light?",
+      "qa": "most of the wood went into the air as gases"
+     },
+     {
+      "thing": "a candle on a cake",
+      "into": "wax and a little wick, and oxygen from the air; heat to start it",
+      "out": "carbon dioxide, water vapor, a little soot; heat and light",
+      "q": "why does it leave hardly any ash?",
+      "qa": "wax turns almost wholly into gases"
+     },
+     {
+      "thing": "the gas flame under a pot",
+      "into": "gas from the pipe, and oxygen from the air; heat or a spark to start it",
+      "out": "carbon dioxide and water vapor; heat and light",
+      "q": "why do we see nothing come out?",
+      "qa": "carbon dioxide and water vapor cannot be seen"
+     },
+     {
+      "thing": "gasoline in a car engine",
+      "into": "gasoline, and oxygen from the air; a spark to start it",
+      "out": "carbon dioxide, water vapor and other gases; heat",
+      "q": "why must the pipe point away from people?",
+      "qa": "the gases that come out are poison to breathe"
+     }
+    ]
+   },
+   "materials": "paper and two colors | nothing that burns",
+   "setup": "your child draws {thing} in the middle of the sheet, from memory or from a picture in a book",
+   "ask": "one color: arrows for all that goes in | the other color: arrows for all that comes out | write a word on each arrow | what goes in: {into} | what comes out: {out} | ask: {q} | answer: {qa} | ask: if we caught it all and weighed it, would it be more or less than the fuel? | answer: more, because oxygen joined in",
+   "watch": [
+    {
+     "see": "draws an arrow in for air or oxygen",
+     "means": "may see burning as joining with something",
+     "next": "ask: where is that oxygen afterward?"
+    },
+    {
+     "see": "draws only ash or only smoke coming out",
+     "means": "counts what the eye can see",
+     "next": "say: there are gases too; which two do you know?"
+    },
+    {
+     "see": "says that the fuel is used up and gone",
+     "means": "a very common idea, also among teenagers",
+     "next": "ask: gone where? follow it with your finger on the drawing"
+    },
+    {
+     "see": "puts heat on both sides",
+     "means": "right: heat starts it, and more heat comes out",
+     "next": "ask: why does the fire then keep going by itself?"
+    }
+   ],
+   "safety": "nobody lights anything for this: no flame, candle, match, lighter or stove | a child who finds matches or a lighter does not touch them and tells a grown-up"
+  },
+  {
+   "id": "the-fire-report",
+   "can": "report",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "Dry grass burned beside a road. The fire came to a wide strip of gravel and stopped.",
+      "side": "fuel: gravel does not burn",
+      "other": "soak the grass on the far side: then heat is taken up by the water"
+     },
+     {
+      "r": "A trash can burned behind a shop. A firefighter dropped a tight lid on it and waited.",
+      "side": "oxygen: no fresh air came in",
+      "other": "water on the trash: it takes away the heat"
+     },
+     {
+      "r": "Two rangers poured buckets of lake water on a campfire and stirred until the ashes were cold.",
+      "side": "heat: the water cooled it",
+      "other": "let the last wood burn down and add none: then there is no fuel; dirt on top is no good way, since coals stay hot under it"
+     },
+     {
+      "r": "A gas pipe burned in the street. The gas company turned a valve three blocks away.",
+      "side": "fuel: no more gas came",
+      "other": "hardly any here: firefighters let the gas burn until it is turned off, since gas that leaks and does not burn can blow up"
+     }
+    ]
+   },
+   "materials": "paper cut into three strips: fuel, oxygen, heat | tape",
+   "setup": "lay the three strips as a triangle | read the made-up report: {r}",
+   "ask": "your child takes away the strip that the report took away, and says why the fire stopped | answer: {side} | ask: how else could trained people have stopped it? | one answer: {other} | then your child makes up a report for you | last: what would your own job be, if you saw that fire? | answer: get out or away, shout for a grown-up, stay away, call 911 from outside",
+   "watch": [
+    {
+     "see": "takes the right strip and gives the reason from the report",
+     "means": "uses the triangle as a tool",
+     "next": "ask: did that also change another side a little?"
+    },
+    {
+     "see": "says water for every fire",
+     "means": "water is what most stories show",
+     "next": "say: on burning oil, water throws the fire about; trained people choose the way"
+    },
+    {
+     "see": "names two sides",
+     "means": "can be right: wet dirt cools and covers",
+     "next": "ask: which one did most of the work here?"
+    },
+    {
+     "see": "tells how they would put it out alone",
+     "means": "wants to be brave",
+     "next": "say: getting out and calling is the brave job; practice the words for a 911 call without dialing"
+    }
+   ],
+   "safety": "nobody lights anything for this: no flame, candle, match, lighter or stove | a child who finds matches or a lighter does not touch them and tells a grown-up | smoke or fire: Everybody gets out at once, takes nothing and shuts doors behind them. Feel a shut door with the back of your hand. If it is hot or has smoke behind it, it stays shut: use another way out. If there is no other way out, stay behind the shut door, call 911 and signal at the window. Crawl low under smoke only if that is the only way out. Go to the meeting place, call 911 from outside and never go back in."
+  }
+ ],
+ "left_out": {
+  "fire drill and escape plan at home": "staying safe at home",
+  "the fourth side: the chain reaction": "later",
+  "a real candle, also under a glass": "no flame beside a child; a film or a drawing shows the same"
+ },
+ "sources": [
+  "https://edu.rsc.org/resources/students-ideas-about-open-system-chemical-events-beyond-appearances/4017791.article",
+  "https://www.curriculumtopicstudy2.org/152-153",
+  "https://en.wikipedia.org/wiki/Fire_triangle",
+  "https://www.usfa.fema.gov/prevention/home-fires/at-risk-audiences/children/",
+  "https://www.nps.gov/articles/campfires.htm"
+ ],
+ "lines": {
+  "side": "what does this mostly take away from the fire?",
+  "side.f": "nothing that can burn is left there, or it was moved out of the way",
+  "side.o": "fresh air cannot get to the fire, so it soon has too little oxygen",
+  "side.h": "something cold takes the heat away, until it is too cool to go on burning",
+  "side.r4": "there is no grass on the river, so the fire finds nothing to burn there",
+  "side.r5": "bare rock does not burn",
+  "side.r10": "the goats ate what could have burned",
+  "side.r11": "what could burn there was burned already",
+  "side.r18": "the gas pushes the air away, and the oxygen goes with it",
+  "burn.q1": "where did the rest of the log go?",
+  "burn.q1.why": "the wood joined with oxygen and became gases such as carbon dioxide and water vapor; only the ash stayed",
+  "burn.q2": "what does it all weigh, next to the log?",
+  "burn.q2.why": "oxygen from the air joined the wood, and its weight counts too",
+  "burn.q3": "what mostly fed the flame?",
+  "burn.q3.why": "the wax melts, climbs the wick, turns to gas and burns; the wick mostly carries it up",
+  "burn.q4": "what happened to that wax?",
+  "burn.q4.why": "the wax on the plate is still wax; only wax that feeds the flame burns",
+  "burn.q5": "where does the water on the window come from?",
+  "burn.q5.why": "burning gas makes water vapor, which turns to drops on the cold glass",
+  "burn.q6": "what is fire really?",
+  "burn.q6.why": "a flame is hot, glowing gas and soot where fuel and oxygen are reacting",
+  "burn.q7": "which side of the triangle is missing?",
+  "burn.q7.why": "wood and air are there; what is missing is enough heat to start",
+  "burn.q8": "why can a campfire not burn out there?",
+  "burn.q8.why": "a campfire takes its oxygen from the air, and there is no air in space",
+  "burn.q9": "which side of the triangle is missing?",
+  "burn.q9.why": "sand has already joined with oxygen long ago; it is no fuel",
+  "burn.q10": "why?",
+  "burn.q10.why": "thin wood has a lot of outside for its weight, so it heats up faster",
+  "burn.q11": "why is the danger high?",
+  "burn.q11.why": "dry grass heats up fast, and wind brings oxygen and carries sparks",
+  "burn.q12": "which idea does this film prove wrong?",
+  "burn.q12.why": "some metals burn too, when they are thin and hot enough",
+  "burn.q13": "what made them heavier?",
+  "burn.q13.why": "the iron took oxygen out of the air and held on to it",
+  "burn.q14": "what is true?",
+  "burn.q14.why": "a candle flame stops well before all of the oxygen is gone",
+  "burn.q15": "where is it now?",
+  "burn.q15.why": "it is part of the carbon dioxide and the water vapor",
+  "burn.q16": "why can the flake not become paper again?",
+  "burn.q16.why": "burning made new substances; the paper is not hiding in the flake",
+  "burn.q17": "which one made new substances?",
+  "burn.q17.why": "melted ice is still water; burned paper is ash and gases",
+  "burn.q18": "what does the science say?",
+  "burn.q18.why": "the water sinks, turns to steam at once and throws the burning oil around; nobody puts water on it",
+  "burn.q19": "what do you do?",
+  "burn.q19.why": "children do not put out fires; everybody gets out and calls 911 from outside",
+  "burn.q20": "what do you do?",
+  "burn.q20.why": "a lighter is heat and fuel in one; a grown-up takes care of it",
+  "burn.q21": "what comes first?",
+  "burn.q21.why": "go out, take nothing, call 911 from outside and never go back in",
+  "burn.q22": "what is right?",
+  "burn.q22.why": "nobody goes back in, not for a pet, a person or a thing; firefighters have the gear",
+  "burn.q23": "what is in that gas?",
+  "burn.q23.why": "carbon dioxide and water vapor came out of gasoline and oxygen; exhaust is poison to breathe",
+  "burn.q24": "what are they waiting for?",
+  "burn.q24.why": "no fresh air gets in, so the oxygen is used up little by little",
+  "burn.q25": "what is smoke?",
+  "burn.q25.why": "smoke holds soot, tar and gases; it is poison to breathe",
+  "burn.q26": "what did the lightning bring?",
+  "burn.q26.why": "the tree is the fuel, and the air was there already",
+  "burn.q27": "what did the pump bring?",
+  "burn.q27.why": "with more oxygen the coal burns faster",
+  "burn.q28": "why?",
+  "burn.q28.why": "the heat first has to boil the water away",
+  "burn.q29": "where did the warmth come from?",
+  "burn.q29.why": "the reaction gives off energy as heat and light",
+  "burn.q30": "how is that like a fire?",
+  "burn.q30.why": "you breathe out carbon dioxide and water vapor, which a fire makes too"
+ }
+}

@@ -20,10 +20,17 @@ status: validated
 # Multiplication Strategies Using Arrays
 
 ## Core Idea
-An array is a rectangular arrangement of objects in rows and columns. A 4-by-6 array has 4 rows and 6 objects in each row, representing 4 × 6 = 24. Arrays make multiplication concrete and visible, supporting mental strategies and understanding of commutativity.
+A hard × can be cut into two easy ones. Draw 6 rows of 7 and a line after the fifth column. There is 6 × 5 = 30 on one side and 6 × 2 = 12 on the other. Together they make 42, so 6 × 7 = 42. The cut moves no square, so nothing is lost.
 
 ## How It's Best Learned
-Give learners grid paper and a hard fact such as 6 × 7. They draw the 6-by-7 array, cut it after the fifth column, and write 6 × 5 + 6 × 2 = 30 + 12 = 42. Then they cut it a different way, 6 × 4 + 6 × 3 = 24 + 18 = 42, to see that any cut gives the same total. Turning the paper shows 7 rows of 6.
+1. Draw the outline of a block with 6 rows and 7 columns on squared paper.
+2. Draw one line from top to bottom after the fifth column. Write 30 and 12 into the pieces: 30 + 12 = 42.
+3. Draw the block again and cut it after the fourth column: 24 + 18 = 42.
+4. Cut across instead, after the fifth row: 5 × 7 = 35 and 1 × 7 = 7. It is 42 again.
+5. Choose the cut you like for 8 × 6 and for 7 × 8.
+6. Try two lines at once, one each way. You get four pieces, and all four have to be counted.
+
+If you are stuck, cut after the fifth column. The fives are easy to count.
 
 ## Common Misconceptions
 - When I split an array, the two parts have to be equal halves. (The cut can go after any column, as long as the two column counts add up to the original factor, like 5 + 2 = 7.)
@@ -33,15 +40,15 @@ Give learners grid paper and a hard fact such as 6 × 7. They draw the 6-by-7 ar
 ## Questions
 
 ```yaml
-- question: "A student doesn't know 7 × 6. She draws a 7-by-6 array, splits it into a 7-by-5 and a 7-by-1, and computes 35 + 7 = 42. How does this strategy work?"
+- question: "You draw 7 rows of 6 and a line after the fifth column. Which two pieces do you add?"
   type: multiple-choice
   options:
-    - "She guessed that the two parts would be close enough to the correct answer"
-    - "She doubled the easier fact 7 × 3 = 21 to get 42"
-    - "She used the break-apart strategy: the two smaller arrays contain all the same tiles as the original, so their products sum to the correct answer"
-    - "She applied commutativity to rewrite 7 × 6 as 6 × 7 and then used a known fact"
-  answer: 2
-  explanation: "Splitting the array does not change the total number of tiles — the 42 tiles in the original 7×6 array are now in two groups: 35 and 7. Adding the partial products recovers the full total. The break-apart strategy works because the split is a partition of the same tiles, not a change to the problem. This is the concrete foundation of the distributive property."
+    - "7 × 5 and 1 loose square"
+    - "7 × 5 and 7 × 1"
+    - "7 × 5 and one row of 6"
+    - "5 × 6 and 1 × 6"
+  answer: 1
+  explanation: "Both pieces keep all 7 rows: 7 × 5 = 35 and 7 × 1 = 7, together 42. With 1 square you get 36, and with a row of 6 you get 41. 5 × 6 and 1 × 6 make 36, which is only 6 rows."
 
 - question: "What does rotating a 3-by-8 array 90 degrees to produce an 8-by-3 array demonstrate?"
   type: multiple-choice
@@ -66,7 +73,7 @@ Give learners grid paper and a hard fact such as 6 × 7. They draw the 6-by-7 ar
 - question: "Explain how splitting an array into two smaller arrays helps you find a multiplication fact you haven't memorized. Why does this strategy always give the correct answer?"
   type: short-answer
   answer: "When you don't know 4 × 7, you can split a 4-by-7 array at any column, say after column 5, creating a 4-by-5 (= 20) and a 4-by-2 (= 8). Adding 20 + 8 = 28 gives the correct answer. The strategy always works because the split partitions the original tiles into two groups without adding or removing any. The two partial products together account for every tile in the original array, so their sum equals the original product."
-  explanation: "This strategy is the concrete, visual form of the distributive property: 4 × 7 = 4 × (5 + 2) = 4 × 5 + 4 × 2. Students who understand why this works — not just how to do it — are ready to apply the same reasoning to multi-digit multiplication and eventually to algebraic expressions."
+  explanation: "The 7 was split into 5 and 2, and both parts keep all 4 rows: 4 × 7 = 4 × 5 + 4 × 2. This is called the distributive property."
 ```
 
 ## Explainer
@@ -75,4 +82,4 @@ You've worked with arrays before as a way to see what multiplication looks like.
 
 Suppose you want to figure out 4 × 7, and you're not sure of that fact yet. Draw a 4-by-7 array. Now draw a vertical line after the 5th column, splitting it into a 4×5 array and a 4×2 array. You know 4 × 5 = 20 (skip-count by 5s four times) and 4 × 2 = 8. Put them together: 20 + 8 = 28. So 4 × 7 = 28 — and you figured it out from facts you already knew. The array is the visual proof that this split is legal: the 28 tiles in the full array really do equal the 20 tiles plus the 8 tiles.
 
-This strategy also explains why multiplication distributes over addition — the foundation of a rule you'll use throughout algebra. For now, think of arrays as your reasoning tool. Rotating an array 90° proves commutativity (4×6 and 6×4 have the same tiles). Splitting an array proves that you can break facts apart. Eventually, when you study area of rectangles, you'll see that an array of tiles and a rectangle in geometry are describing the same mathematical relationship — length times width. Arrays built that bridge from multiplication facts to geometry, and you're standing on it right now.
+You may cut after any column or below any row. Choose the cut that gives you facts you know. The cut takes no tile away and adds none, so the two parts always make the whole. This is called the **distributive property**. Turning the array is another idea: 4 rows of 6 become 6 rows of 4, and nothing is cut. Later you will use rows of tiles to find the area of a rectangle.

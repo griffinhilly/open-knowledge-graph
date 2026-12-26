@@ -1,0 +1,1176 @@
+{
+ "topic": "place-value-100-to-1000",
+ "understand": {
+  "ten for one": "ten ones make a ten, ten tens make a hundred, ten hundreds make a thousand",
+  "place": "what a digit is worth depends on its place",
+  "two questions": "250 has a 5 in the tens place, and 25 tens altogether; both are true",
+  "past": "past 399 comes 400: the ones and the tens fill up at the same time"
+ },
+ "can": {
+  "past": {
+   "claim": "produce",
+   "does": "counts on and back past a full ten or hundred"
+  },
+  "change": {
+   "claim": "recognize",
+   "does": "says how much a changed digit adds or takes"
+  },
+  "more": {
+   "claim": "recognize",
+   "does": "compares amounts packed in different ways"
+  },
+  "both": {
+   "claim": "explain",
+   "does": "keeps tens digit and all tens apart"
+  },
+  "field": {
+   "claim": "transfer",
+   "does": "counts a large number of things in hundreds, tens and ones"
+  }
+ },
+ "errors": {
+  "goes-the-wrong-way": {
+   "looks": "counts back where the row goes on, or on where it goes back",
+   "suggests": "may have read the row from the right",
+   "next": "read it aloud from the left"
+  },
+  "gives-the-step": {
+   "looks": "types 1",
+   "suggests": "may have answered: how much is added?",
+   "next": "say: yes, that is the step; which number stands there?"
+  },
+  "says-the-digit": {
+   "looks": "says 2 when the hundreds or tens changed by 2",
+   "suggests": "may read the digit, not its worth",
+   "next": "ask: two what?"
+  },
+  "one-place-off": {
+   "looks": "mixes up 2, 20 and 200",
+   "suggests": "may mix up the places",
+   "next": "cover all digits but the one that changed: which place is it?"
+  },
+  "stops-before-the-end": {
+   "looks": "says that they are the same when they are not",
+   "suggests": "may stop after the first kind",
+   "next": "write both as plain numbers"
+  },
+  "does-not-trade-ten-for-one": {
+   "looks": "goes by how many pieces there are, or by the first word",
+   "suggests": "may not trade ten tens for a hundred",
+   "next": "ask: how many tens make one hundred?"
+  }
+ },
+ "lines": {
+  "change": "By how much did the number change?",
+  "change.n01": "the tens go from 6 to 4, so it is 20 less",
+  "change.n02": "the tens go from 8 to 6, so it is 20 less",
+  "change.n03": "the hundreds go from 5 to 3, so it is 200 less",
+  "change.n04": "the hundreds go from 4 to 2, so it is 200 less",
+  "change.n05": "the tens go from 5 to 7, so it is 20 more",
+  "change.n06": "the ones go from 7 to 9, so it is 2 more",
+  "change.n07": "the ones go from 6 to 4, so it is 2 less",
+  "change.n08": "the ones go from 1 to 3, so it is 2 more",
+  "change.n09": "the ones go from 1 to 3, so it is 2 more",
+  "change.n10": "the hundreds go from 8 to 6, so it is 200 less",
+  "change.n11": "the ones go from 3 to 1, so it is 2 less",
+  "change.n12": "the hundreds go from 5 to 3, so it is 200 less",
+  "change.n13": "the hundreds go from 3 to 5, so it is 200 more",
+  "change.n14": "the hundreds go from 7 to 9, so it is 200 more",
+  "change.n15": "the tens go from 1 to 3, so it is 20 more",
+  "change.n16": "the ones go from 2 to 4, so it is 2 more",
+  "change.n17": "the ones go from 5 to 7, so it is 2 more",
+  "change.n18": "the tens go from 2 to 4, so it is 20 more",
+  "change.n19": "the ones go from 7 to 5, so it is 2 less",
+  "change.n20": "the tens go from 7 to 5, so it is 20 less",
+  "change.n21": "the ones go from 0 to 2, so it is 2 more",
+  "change.n22": "the hundreds go from 4 to 6, so it is 200 more",
+  "change.n23": "the tens go from 6 to 8, so it is 20 more",
+  "change.n24": "the ones go from 5 to 3, so it is 2 less",
+  "change.n25": "the ones go from 9 to 7, so it is 2 less",
+  "change.n26": "the hundreds go from 3 to 1, so it is 200 less",
+  "change.n27": "the tens go from 4 to 6, so it is 20 more",
+  "change.n28": "the tens go from 5 to 3, so it is 20 less",
+  "change.n29": "the tens go from 8 to 6, so it is 20 less",
+  "change.n30": "the hundreds go from 1 to 3, so it is 200 more",
+  "change.n31": "the tens go from 7 to 5, so it is 20 less",
+  "change.n32": "the hundreds go from 8 to 6, so it is 200 less",
+  "change.n33": "the ones go from 3 to 5, so it is 2 more",
+  "change.n34": "the tens go from 5 to 3, so it is 20 less",
+  "change.n35": "the ones go from 2 to 0, so it is 2 less",
+  "change.n36": "the tens go from 7 to 9, so it is 20 more",
+  "change.n37": "the hundreds go from 3 to 5, so it is 200 more",
+  "change.n38": "the hundreds go from 1 to 3, so it is 200 more",
+  "change.n39": "the tens go from 6 to 8, so it is 20 more",
+  "change.n40": "the hundreds go from 4 to 6, so it is 200 more",
+  "change.n41": "the ones go from 6 to 8, so it is 2 more",
+  "change.n42": "the ones go from 8 to 6, so it is 2 less",
+  "change.n43": "the hundreds go from 4 to 6, so it is 200 more",
+  "change.n44": "the hundreds go from 3 to 1, so it is 200 less",
+  "change.n45": "the tens go from 0 to 2, so it is 20 more",
+  "more": "Which is more?",
+  "more.n01": "the first is 600, the second is 600",
+  "more.n02": "the first is 770, the second is 800",
+  "more.n03": "the first is 644, the second is 634",
+  "more.n04": "the first is 592, the second is 582",
+  "more.n05": "the first is 790, the second is 790",
+  "more.n06": "the first is 900, the second is 970",
+  "more.n07": "the first is 350, the second is 300",
+  "more.n08": "the first is 310, the second is 320",
+  "more.n09": "the first is 550, the second is 500",
+  "more.n10": "the first is 900, the second is 890",
+  "more.n11": "the first is 849, the second is 849",
+  "more.n12": "the first is 430, the second is 430",
+  "more.n13": "the first is 584, the second is 594",
+  "more.n14": "the first is 580, the second is 590",
+  "more.n15": "the first is 847, the second is 847",
+  "more.n16": "the first is 230, the second is 250",
+  "more.n17": "the first is 780, the second is 770",
+  "more.n18": "the first is 500, the second is 500",
+  "more.n19": "the first is 790, the second is 800",
+  "more.n20": "the first is 700, the second is 700",
+  "more.n21": "the first is 143, the second is 153",
+  "more.n22": "the first is 630, the second is 610",
+  "more.n23": "the first is 370, the second is 370",
+  "more.n24": "the first is 774, the second is 774",
+  "more.n25": "the first is 300, the second is 300",
+  "more.n26": "the first is 680, the second is 600",
+  "more.n27": "the first is 450, the second is 440",
+  "more.n28": "the first is 300, the second is 300",
+  "more.n29": "the first is 700, the second is 730",
+  "more.n30": "the first is 853, the second is 843",
+  "more.n31": "the first is 270, the second is 240",
+  "more.n32": "the first is 260, the second is 300",
+  "more.n33": "the first is 621, the second is 631",
+  "more.n34": "the first is 188, the second is 198",
+  "more.n35": "the first is 700, the second is 740",
+  "more.n36": "the first is 360, the second is 360",
+  "more.n37": "the first is 696, the second is 696",
+  "more.n38": "the first is 700, the second is 690",
+  "more.n39": "the first is 499, the second is 489",
+  "more.n40": "the first is 530, the second is 530",
+  "more.n41": "the first is 252, the second is 242",
+  "more.n42": "the first is 400, the second is 330",
+  "more.n43": "the first is 277, the second is 277",
+  "more.n44": "the first is 994, the second is 984",
+  "more.n45": "the first is 560, the second is 540"
+ },
+ "tasks": [
+  {
+   "id": "past-the-full-hundred",
+   "can": "past",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "numberRule",
+   "params": {
+    "kinds": [
+     "add",
+     "take"
+    ],
+    "step": [
+     1,
+     1
+    ],
+    "max": 1000,
+    "missing": true,
+    "turn": 1
+   },
+   "items": 8
+  },
+  {
+   "id": "one-digit-changed",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "change",
+    "groups": {
+     "o": "2",
+     "t": "20",
+     "h": "200"
+    },
+    "items": [
+     {
+      "t": "968 turns into 948.",
+      "g": "t",
+      "e": {
+       "o": "says-the-digit",
+       "h": "one-place-off"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "185 turns into 165.",
+      "g": "t",
+      "e": {
+       "o": "says-the-digit",
+       "h": "one-place-off"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "592 turns into 392.",
+      "g": "h",
+      "e": {
+       "o": "says-the-digit",
+       "t": "one-place-off"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "466 turns into 266.",
+      "g": "h",
+      "e": {
+       "o": "says-the-digit",
+       "t": "one-place-off"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "858 turns into 878.",
+      "g": "t",
+      "e": {
+       "o": "says-the-digit",
+       "h": "one-place-off"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "477 turns into 479.",
+      "g": "o",
+      "e": {
+       "t": "one-place-off",
+       "h": "one-place-off"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "566 turns into 564.",
+      "g": "o",
+      "e": {
+       "t": "one-place-off",
+       "h": "one-place-off"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "241 turns into 243.",
+      "g": "o",
+      "e": {
+       "t": "one-place-off",
+       "h": "one-place-off"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "801 turns into 803.",
+      "g": "o",
+      "e": {
+       "t": "one-place-off",
+       "h": "one-place-off"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "823 turns into 623.",
+      "g": "h",
+      "e": {
+       "o": "says-the-digit",
+       "t": "one-place-off"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "793 turns into 791.",
+      "g": "o",
+      "e": {
+       "t": "one-place-off",
+       "h": "one-place-off"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "538 turns into 338.",
+      "g": "h",
+      "e": {
+       "o": "says-the-digit",
+       "t": "one-place-off"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "356 turns into 556.",
+      "g": "h",
+      "e": {
+       "o": "says-the-digit",
+       "t": "one-place-off"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "714 turns into 914.",
+      "g": "h",
+      "e": {
+       "o": "says-the-digit",
+       "t": "one-place-off"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "517 turns into 537.",
+      "g": "t",
+      "e": {
+       "o": "says-the-digit",
+       "h": "one-place-off"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "322 turns into 324.",
+      "g": "o",
+      "e": {
+       "t": "one-place-off",
+       "h": "one-place-off"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "825 turns into 827.",
+      "g": "o",
+      "e": {
+       "t": "one-place-off",
+       "h": "one-place-off"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "926 turns into 946.",
+      "g": "t",
+      "e": {
+       "o": "says-the-digit",
+       "h": "one-place-off"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "947 turns into 945.",
+      "g": "o",
+      "e": {
+       "t": "one-place-off",
+       "h": "one-place-off"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "673 turns into 653.",
+      "g": "t",
+      "e": {
+       "o": "says-the-digit",
+       "h": "one-place-off"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "550 turns into 552.",
+      "g": "o",
+      "e": {
+       "t": "one-place-off",
+       "h": "one-place-off"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "438 turns into 638.",
+      "g": "h",
+      "e": {
+       "o": "says-the-digit",
+       "t": "one-place-off"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "669 turns into 689.",
+      "g": "t",
+      "e": {
+       "o": "says-the-digit",
+       "h": "one-place-off"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "765 turns into 763.",
+      "g": "o",
+      "e": {
+       "t": "one-place-off",
+       "h": "one-place-off"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "829 turns into 827.",
+      "g": "o",
+      "e": {
+       "t": "one-place-off",
+       "h": "one-place-off"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "301 turns into 101.",
+      "g": "h",
+      "e": {
+       "o": "says-the-digit",
+       "t": "one-place-off"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "440 turns into 460.",
+      "g": "t",
+      "e": {
+       "o": "says-the-digit",
+       "h": "one-place-off"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "351 turns into 331.",
+      "g": "t",
+      "e": {
+       "o": "says-the-digit",
+       "h": "one-place-off"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "586 turns into 566.",
+      "g": "t",
+      "e": {
+       "o": "says-the-digit",
+       "h": "one-place-off"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "160 turns into 360.",
+      "g": "h",
+      "e": {
+       "o": "says-the-digit",
+       "t": "one-place-off"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "776 turns into 756.",
+      "g": "t",
+      "e": {
+       "o": "says-the-digit",
+       "h": "one-place-off"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "842 turns into 642.",
+      "g": "h",
+      "e": {
+       "o": "says-the-digit",
+       "t": "one-place-off"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "473 turns into 475.",
+      "g": "o",
+      "e": {
+       "t": "one-place-off",
+       "h": "one-place-off"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "551 turns into 531.",
+      "g": "t",
+      "e": {
+       "o": "says-the-digit",
+       "h": "one-place-off"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "802 turns into 800.",
+      "g": "o",
+      "e": {
+       "t": "one-place-off",
+       "h": "one-place-off"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "571 turns into 591.",
+      "g": "t",
+      "e": {
+       "o": "says-the-digit",
+       "h": "one-place-off"
+      },
+      "w": "n36"
+     },
+     {
+      "t": "319 turns into 519.",
+      "g": "h",
+      "e": {
+       "o": "says-the-digit",
+       "t": "one-place-off"
+      },
+      "w": "n37"
+     },
+     {
+      "t": "126 turns into 326.",
+      "g": "h",
+      "e": {
+       "o": "says-the-digit",
+       "t": "one-place-off"
+      },
+      "w": "n38"
+     },
+     {
+      "t": "766 turns into 786.",
+      "g": "t",
+      "e": {
+       "o": "says-the-digit",
+       "h": "one-place-off"
+      },
+      "w": "n39"
+     },
+     {
+      "t": "430 turns into 630.",
+      "g": "h",
+      "e": {
+       "o": "says-the-digit",
+       "t": "one-place-off"
+      },
+      "w": "n40"
+     },
+     {
+      "t": "876 turns into 878.",
+      "g": "o",
+      "e": {
+       "t": "one-place-off",
+       "h": "one-place-off"
+      },
+      "w": "n41"
+     },
+     {
+      "t": "468 turns into 466.",
+      "g": "o",
+      "e": {
+       "t": "one-place-off",
+       "h": "one-place-off"
+      },
+      "w": "n42"
+     },
+     {
+      "t": "447 turns into 647.",
+      "g": "h",
+      "e": {
+       "o": "says-the-digit",
+       "t": "one-place-off"
+      },
+      "w": "n43"
+     },
+     {
+      "t": "387 turns into 187.",
+      "g": "h",
+      "e": {
+       "o": "says-the-digit",
+       "t": "one-place-off"
+      },
+      "w": "n44"
+     },
+     {
+      "t": "202 turns into 222.",
+      "g": "t",
+      "e": {
+       "o": "says-the-digit",
+       "h": "one-place-off"
+      },
+      "w": "n45"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-heap-is-more",
+   "can": "more",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "more",
+    "groups": {
+     "first": "the first",
+     "second": "the second",
+     "same": "both are the same"
+    },
+    "items": [
+     {
+      "t": "First: 60 tens. Second: 6 hundreds.",
+      "g": "same",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "second": "does-not-trade-ten-for-one"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "First: 77 tens. Second: 8 hundreds.",
+      "g": "second",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "First: 6 hundreds, 4 tens, 4 ones. Second: 6 hundreds, 2 tens, 14 ones.",
+      "g": "first",
+      "e": {
+       "second": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "First: 5 hundreds, 9 tens, 2 ones. Second: 5 hundreds, 7 tens, 12 ones.",
+      "g": "first",
+      "e": {
+       "second": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "First: 7 hundreds, 9 tens. Second: 79 tens.",
+      "g": "same",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "second": "does-not-trade-ten-for-one"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "First: 9 hundreds. Second: 97 tens.",
+      "g": "second",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "First: 35 tens. Second: 3 hundreds.",
+      "g": "first",
+      "e": {
+       "second": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "First: 31 tens. Second: 3 hundreds, 2 tens.",
+      "g": "second",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "First: 55 tens. Second: 5 hundreds.",
+      "g": "first",
+      "e": {
+       "second": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "First: 9 hundreds. Second: 89 tens.",
+      "g": "first",
+      "e": {
+       "second": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "First: 8 hundreds, 3 tens, 19 ones. Second: 8 hundreds, 4 tens, 9 ones.",
+      "g": "same",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "second": "does-not-trade-ten-for-one"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "First: 43 tens. Second: 4 hundreds, 3 tens.",
+      "g": "same",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "second": "does-not-trade-ten-for-one"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "First: 5 hundreds, 8 tens, 4 ones. Second: 5 hundreds, 8 tens, 14 ones.",
+      "g": "second",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "First: 5 hundreds, 8 tens. Second: 59 tens.",
+      "g": "second",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "First: 8 hundreds, 4 tens, 7 ones. Second: 8 hundreds, 3 tens, 17 ones.",
+      "g": "same",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "second": "does-not-trade-ten-for-one"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "First: 2 hundreds, 3 tens. Second: 25 tens.",
+      "g": "second",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "First: 7 hundreds, 8 tens. Second: 77 tens.",
+      "g": "first",
+      "e": {
+       "second": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "First: 50 tens. Second: 5 hundreds.",
+      "g": "same",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "second": "does-not-trade-ten-for-one"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "First: 7 hundreds, 9 tens. Second: 80 tens.",
+      "g": "second",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "First: 70 tens. Second: 7 hundreds.",
+      "g": "same",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "second": "does-not-trade-ten-for-one"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "First: 1 hundred, 4 tens, 3 ones. Second: 1 hundred, 4 tens, 13 ones.",
+      "g": "second",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "First: 63 tens. Second: 6 hundreds, 1 ten.",
+      "g": "first",
+      "e": {
+       "second": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "First: 3 hundreds, 7 tens. Second: 37 tens.",
+      "g": "same",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "second": "does-not-trade-ten-for-one"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "First: 7 hundreds, 6 tens, 14 ones. Second: 7 hundreds, 7 tens, 4 ones.",
+      "g": "same",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "second": "does-not-trade-ten-for-one"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "First: 30 tens. Second: 3 hundreds.",
+      "g": "same",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "second": "does-not-trade-ten-for-one"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "First: 68 tens. Second: 6 hundreds.",
+      "g": "first",
+      "e": {
+       "second": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "First: 4 hundreds, 5 tens. Second: 44 tens.",
+      "g": "first",
+      "e": {
+       "second": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "First: 3 hundreds. Second: 30 tens.",
+      "g": "same",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "second": "does-not-trade-ten-for-one"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "First: 70 tens. Second: 7 hundreds, 3 tens.",
+      "g": "second",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "First: 8 hundreds, 5 tens, 3 ones. Second: 8 hundreds, 3 tens, 13 ones.",
+      "g": "first",
+      "e": {
+       "second": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "First: 2 hundreds, 7 tens. Second: 24 tens.",
+      "g": "first",
+      "e": {
+       "second": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "First: 26 tens. Second: 3 hundreds.",
+      "g": "second",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "First: 6 hundreds, 2 tens, 1 one. Second: 6 hundreds, 2 tens, 11 ones.",
+      "g": "second",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "First: 1 hundred, 7 tens, 18 ones. Second: 1 hundred, 9 tens, 8 ones.",
+      "g": "second",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "First: 7 hundreds. Second: 74 tens.",
+      "g": "second",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "First: 3 hundreds, 6 tens. Second: 36 tens.",
+      "g": "same",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "second": "does-not-trade-ten-for-one"
+      },
+      "w": "n36"
+     },
+     {
+      "t": "First: 6 hundreds, 9 tens, 6 ones. Second: 6 hundreds, 8 tens, 16 ones.",
+      "g": "same",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "second": "does-not-trade-ten-for-one"
+      },
+      "w": "n37"
+     },
+     {
+      "t": "First: 7 hundreds. Second: 69 tens.",
+      "g": "first",
+      "e": {
+       "second": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n38"
+     },
+     {
+      "t": "First: 4 hundreds, 8 tens, 19 ones. Second: 4 hundreds, 8 tens, 9 ones.",
+      "g": "first",
+      "e": {
+       "second": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n39"
+     },
+     {
+      "t": "First: 53 tens. Second: 5 hundreds, 3 tens.",
+      "g": "same",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "second": "does-not-trade-ten-for-one"
+      },
+      "w": "n40"
+     },
+     {
+      "t": "First: 2 hundreds, 4 tens, 12 ones. Second: 2 hundreds, 4 tens, 2 ones.",
+      "g": "first",
+      "e": {
+       "second": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n41"
+     },
+     {
+      "t": "First: 4 hundreds. Second: 33 tens.",
+      "g": "first",
+      "e": {
+       "second": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n42"
+     },
+     {
+      "t": "First: 2 hundreds, 7 tens, 7 ones. Second: 2 hundreds, 6 tens, 17 ones.",
+      "g": "same",
+      "e": {
+       "first": "does-not-trade-ten-for-one",
+       "second": "does-not-trade-ten-for-one"
+      },
+      "w": "n43"
+     },
+     {
+      "t": "First: 9 hundreds, 9 tens, 4 ones. Second: 9 hundreds, 7 tens, 14 ones.",
+      "g": "first",
+      "e": {
+       "second": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n44"
+     },
+     {
+      "t": "First: 56 tens. Second: 5 hundreds, 4 tens.",
+      "g": "first",
+      "e": {
+       "second": "does-not-trade-ten-for-one",
+       "same": "stops-before-the-end"
+      },
+      "w": "n45"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "kim-and-ben",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 250,
+      "d": 5,
+      "a": 25,
+      "x": "2 hundreds, 5 tens and 0 ones",
+      "y": "25 tens and 0 ones"
+     },
+     {
+      "n": 473,
+      "d": 7,
+      "a": 47,
+      "x": "4 hundreds, 7 tens and 3 ones",
+      "y": "47 tens and 3 ones"
+     },
+     {
+      "n": 308,
+      "d": 0,
+      "a": 30,
+      "x": "3 hundreds, 0 tens and 8 ones",
+      "y": "30 tens and 8 ones"
+     },
+     {
+      "n": 623,
+      "d": 2,
+      "a": 62,
+      "x": "6 hundreds, 2 tens and 3 ones",
+      "y": "62 tens and 3 ones"
+     }
+    ]
+   },
+   "materials": "paper strips of ten squares and squares of a hundred, or paper and pencil",
+   "setup": "write {n} | tell: Kim says: there are {d} tens in {n} | Ben says: no, there are {a}",
+   "ask": "ask: what does Kim mean? what does Ben mean? | ask: is one of them wrong? | child shows both with paper or a drawing | ask: how could each say it so that the other agrees? | answer: both are right, to two questions | Kim reads the tens place: {x} | Ben counts all full tens, also those inside the hundreds: {y}",
+   "watch": [
+    {
+     "see": "says that both are right and why",
+     "means": "may keep the two questions apart",
+     "next": "ask: how many full tens are in 1,000?"
+    },
+    {
+     "see": "takes Kim’s side",
+     "means": "may see only the tens digit",
+     "next": "ask: are there no tens in a hundred?"
+    },
+    {
+     "see": "takes Ben’s side",
+     "means": "may think that the tens place counts all tens",
+     "next": "ask: what does the digit in the tens place tell?"
+    },
+    {
+     "see": "says {n} tens",
+     "means": "may mix up tens and ones",
+     "next": "ask: how many ones are in one ten?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-many-squares",
+   "can": "field",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": 24,
+      "h": 16,
+      "x": "2 hundreds, 16 tens and 24 ones",
+      "n": 384,
+      "y": "3 hundreds, 8 tens, 4 ones"
+     },
+     {
+      "w": 23,
+      "h": 14,
+      "x": "2 hundreds, 11 tens and 12 ones",
+      "n": 322,
+      "y": "3 hundreds, 2 tens, 2 ones"
+     },
+     {
+      "w": 31,
+      "h": 13,
+      "x": "3 hundreds, 10 tens and 3 ones",
+      "n": 403,
+      "y": "4 hundreds, 0 tens, 3 ones"
+     },
+     {
+      "w": 22,
+      "h": 15,
+      "x": "2 hundreds, 12 tens and 10 ones",
+      "n": 330,
+      "y": "3 hundreds, 3 tens, 0 ones"
+     }
+    ]
+   },
+   "materials": "squared paper, at least 31 squares wide and 16 high | colored pencils",
+   "setup": "draw a box on the squared paper, {w} squares wide and {h} squares high",
+   "ask": "ask: about how many squares are in it? write your guess | say: ring as many big blocks of 10 by 10 as you can, then strips of ten, then count the single squares | ask: how many hundreds, tens and ones? can you trade? | ask: how near was your guess? | answer: {x}; after trading {y}: {n}",
+   "watch": [
+    {
+     "see": "starts with the big blocks",
+     "means": "may see that hundreds save counting",
+     "next": "ask: how many strips would one block be?"
+    },
+    {
+     "see": "counts every square",
+     "means": "long, and a slip is likely",
+     "next": "ring one block of ten by ten together: how many are inside?"
+    },
+    {
+     "see": "rings in another way",
+     "means": "right if every square is counted once",
+     "next": "ask: do you get the same number?"
+    },
+    {
+     "see": "leaves more than nine tens or ones as they are",
+     "means": "the amount is right, it is not yet a plain number",
+     "next": "ask: what can you trade ten of them for?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what a digit is worth, how many tens": "place-value-hundreds-2nd",
+  "writing what you hear": "place-value-hundreds"
+ },
+ "sources": [
+  "https://www.oise.utoronto.ca/robertson/blog/using-clinical-interviews-uncover-students-place-value-misconceptions-2022-08-29",
+  "https://www.thecorestandards.org/Math/Content/2/NBT/ (opened 2026-12-25)"
+ ]
+}

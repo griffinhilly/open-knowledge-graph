@@ -1,0 +1,186 @@
+{
+ "title": "Three families of joining words",
+ "intro": "Your child is learning three families of joining words: words that join equals, words that make one part lean, and pairs. The school names are coordinating, subordinating and correlative.",
+ "errors": {
+  "takes-equal-for-leaning": {
+   "means": "The word may stand at the beginning, so your child may think it makes the part lean.",
+   "next": "Read the part after it alone and ask, \"Does it wait?\""
+  },
+  "takes-leaning-for-equal": {
+   "means": "The word stands in the middle, as \"and\" does, so your child may group them together.",
+   "next": "Turn the parts round. A leaning part can come first."
+  },
+  "sees-half-a-pair": {
+   "means": "\"Or\" and \"and\" are also halves of pairs, so your child may see a pair.",
+   "next": "Look for either, both, neither or whether."
+  },
+  "misses-the-partner": {
+   "means": "Your child may see one word of the pair only, since the other stands farther off.",
+   "next": "Read the words in capitals alone, one after the other."
+  },
+  "wrong-partner": {
+   "means": "Some pairs are rare in talk, so your child may not know them yet.",
+   "next": "Say the pairs aloud: both and, either or, neither nor."
+  },
+  "does-not-match": {
+   "means": "The two sides are built in different ways. Many people talk like that.",
+   "next": "Say each side alone after the same beginning: likes swimming, likes rowing."
+  }
+ },
+ "tasks": {
+  "which-family": {
+   "title": "Which family?",
+   "about": "This checks whether your child can tell the three families apart in a sentence."
+  },
+  "find-the-partner": {
+   "title": "Find the partner",
+   "about": "This checks whether your child can complete a pair and keep both sides alike."
+  },
+  "say-it-three-ways": {
+   "title": "Say it three ways",
+   "materials": "Paper with three boxes: equals, one leans, pair.",
+   "setup": "Read the two ideas: \"{a}\" and \"{b}.\"",
+   "say": "\"Join them in three ways, one for each box.\" For example: \"{x1}\" \"{x2}\" \"{x3}\" Ask, \"Did the meaning change a little? Where? Which would you use in a letter, and which to surprise somebody?\" Then your child gives you two ideas.",
+   "watch": [
+    {
+     "see": "Changes a word so that both sides match.",
+     "means": "Your child hears how pairs are built.",
+     "next": "Ask, \"How did you know?\""
+    },
+    {
+     "see": "Uses \"while\" or \"although\" and the meaning shifts.",
+     "means": "That is quite right: the words are not the same.",
+     "next": "Ask, \"What does the new one claim?\""
+    },
+    {
+     "see": "Uses \"and\" or \"but\" in every box.",
+     "means": "These words come first to everybody.",
+     "next": "Offer because, although, if and when for the second box."
+    },
+    {
+     "see": "Puts \"not only\" in front of the wrong thing.",
+     "means": "This is common, also in print.",
+     "next": "Move it until the two sides match."
+    }
+   ]
+  },
+  "family-hunt": {
+   "title": "Joining word hunt",
+   "materials": "Something to read, three colored pencils or three kinds of dots, and a copy or a clear sheet over the page.",
+   "setup": "Take {text}. Ask your child to guess which family will win here.",
+   "say": "\"Mark the joining words in three colors. Stop after ten minutes at most. Read the part after each leaning word alone. Does it wait?\" Count the three families together. Ask, \"Were you right? Why does this kind of text use so many of that family?\" Then change one word: \"but\" for \"and,\" or \"although\" for \"because.\" Ask, \"What happens to the text?\"",
+   "watch": [
+    {
+     "see": "Notes that \"before\" or \"after\" stands in front of a noun only.",
+     "means": "Your child sees that it is no joining word there.",
+     "next": "Ask, \"What would have to follow?\""
+    },
+    {
+     "see": "Finds no pair at all.",
+     "means": "This is likely: pairs are rare.",
+     "next": "Make one up that would fit the text."
+    },
+    {
+     "see": "Marks every \"and,\" also between two words.",
+     "means": "That is right: it joins equals there, too.",
+     "next": "Ask, \"What are the two equals?\""
+    },
+    {
+     "see": "Asks about \"that,\" \"who\" or \"which.\"",
+     "means": "Other words can make a part lean, too.",
+     "next": "Put a question mark there. The lesson on combining sentences has these words."
+    }
+   ],
+   "safety": "Mark only a page that may be written on."
+  }
+ },
+ "lines": {
+  "fam": "To which family do the words in capitals belong? Tap one. Then tap the check mark.",
+  "fam.c": "And, but, or, so, yet, nor and for stand between two things of equal rank.",
+  "fam.s": "The part after it cannot stand alone any more.",
+  "fam.p": "Two words belong together, one in front of each of the two things.",
+  "fam.r7": "It joins this sentence to the one before. It does not make it lean.",
+  "fam.r14": "For means because here. It stands between two equals and cannot come first.",
+  "fam.r15": "A sentence may begin with but. It does not lean.",
+  "pair.q1": "Which word is the partner? Tap one. Then tap the check mark.",
+  "pair.q1.why": "Either goes with or.",
+  "pair.q2": "Which word is the partner? Tap one. Then tap the check mark.",
+  "pair.q2.why": "Neither goes with nor.",
+  "pair.q3": "Which word is the partner? Tap one. Then tap the check mark.",
+  "pair.q3.why": "Both goes with and.",
+  "pair.q4": "Which words are the partners? Tap one. Then tap the check mark.",
+  "pair.q4.why": "Not only goes with but also.",
+  "pair.q5": "Which word is the partner? Tap one. Then tap the check mark.",
+  "pair.q5.why": "Whether goes with or.",
+  "pair.q6": "Which word is the partner? Tap one. Then tap the check mark.",
+  "pair.q6.why": "Neither goes with nor: we had none of the two.",
+  "pair.q7": "Which word is the partner? Tap one. Then tap the check mark.",
+  "pair.q7.why": "One of the two: either goes with or.",
+  "pair.q8": "Which word is the partner? Tap one. Then tap the check mark.",
+  "pair.q8.why": "It can do the two: both goes with and.",
+  "pair.q9": "Which words are the partners? Tap one. Then tap the check mark.",
+  "pair.q9.why": "Not only goes with but also.",
+  "pair.q10": "Which word is the partner? Tap one. Then tap the check mark.",
+  "pair.q10.why": "Whether goes with or.",
+  "pair.q11": "Which word is the partner? Tap one. Then tap the check mark.",
+  "pair.q11.why": "Neither goes with nor.",
+  "pair.q12": "Which word is the partner? Tap one. Then tap the check mark.",
+  "pair.q12.why": "Both goes with and.",
+  "pair.q13": "Which word is the partner of or? Tap one. Then tap the check mark.",
+  "pair.q13.why": "Either goes with or: one of the two.",
+  "pair.q14": "Which word is the partner of nor? Tap one. Then tap the check mark.",
+  "pair.q14.why": "Neither goes with nor.",
+  "pair.q15": "Which word is the partner of and? Tap one. Then tap the check mark.",
+  "pair.q15.why": "Both goes with and.",
+  "pair.q16": "Which end is built like swimming? Tap one. Then tap the check mark.",
+  "pair.q16.why": "Swimming and rowing are built alike.",
+  "pair.q17": "Which end is built like to sing? Tap one. Then tap the check mark.",
+  "pair.q17.why": "To sing, to dance.",
+  "pair.q18": "Which end is built like loud? Tap one. Then tap the check mark.",
+  "pair.q18.why": "Loud and stubborn both tell what it is like.",
+  "pair.q19": "Which end is built like in the drawer? Tap one. Then tap the check mark.",
+  "pair.q19.why": "In the drawer, on the hook: both tell a place.",
+  "pair.q20": "Which end is built like by boat? Tap one. Then tap the check mark.",
+  "pair.q20.why": "By boat, on foot: both tell how.",
+  "pair.q21": "Which end is built like bakes bread? Tap one. Then tap the check mark.",
+  "pair.q21.why": "Bakes bread, makes jam.",
+  "pair.q22": "Which end is built like dark? Tap one. Then tap the check mark.",
+  "pair.q22.why": "Dark and damp are both describing words.",
+  "pair.q23": "Which words are built like the baker? Tap one. Then tap the check mark.",
+  "pair.q23.why": "The baker, the miller: two people.",
+  "pair.q24": "Which end is built like you hold the kite? Tap one. Then tap the check mark.",
+  "pair.q24.why": "A whole part stands on each side.",
+  "pair.q25": "Which word is built like win? Tap one. Then tap the check mark.",
+  "pair.q25.why": "We win, we lose.",
+  "pair.q26": "Which end is built like a pilot? Tap one. Then tap the check mark.",
+  "pair.q26.why": "A pilot, a poet.",
+  "pair.q27": "Which end is built like over the hill? Tap one. Then tap the check mark.",
+  "pair.q27.why": "Over the hill, through the woods.",
+  "pair.q28": "Which end is built like called? Tap one. Then tap the check mark.",
+  "pair.q28.why": "He called, he wrote.",
+  "pair.q29": "Which end is built like paint the box? Tap one. Then tap the check mark.",
+  "pair.q29.why": "You can paint, you can leave.",
+  "pair.q30": "Which end is built like funny? Tap one. Then tap the check mark.",
+  "pair.q30.why": "Funny and sad are both describing words.",
+  "pair.q31": "Which sentence says so? Tap one. Then tap the check mark.",
+  "pair.q31.why": "Both and: the two of them do it.",
+  "pair.q32": "Which sentence says so? Tap one. Then tap the check mark.",
+  "pair.q32.why": "Either or: one of the two.",
+  "pair.q33": "Which sentence says so? Tap one. Then tap the check mark.",
+  "pair.q33.why": "Neither nor: none of the two.",
+  "pair.q34": "Which sentence says so? Tap one. Then tap the check mark.",
+  "pair.q34.why": "Whether or: in both cases.",
+  "pair.q35": "Which sentence says so? Tap one. Then tap the check mark.",
+  "pair.q35.why": "Not only but also: the second one adds something more.",
+  "pair.q36": "Which sentence says so? Tap one. Then tap the check mark.",
+  "pair.q36.why": "Only one of the two is true, so both and neither do not fit.",
+  "pair.q37": "Which sentence says so? Tap one. Then tap the check mark.",
+  "pair.q37.why": "Either or: choose one.",
+  "pair.q38": "Which sentence says so? Tap one. Then tap the check mark.",
+  "pair.q38.why": "Neither nor: none of the two.",
+  "pair.q39": "Which sentence says so? Tap one. Then tap the check mark.",
+  "pair.q39.why": "Both and: the two are true.",
+  "pair.q40": "Which sentence says so? Tap one. Then tap the check mark.",
+  "pair.q40.why": "Only one boot, and one of the two left it."
+ }
+}

@@ -19,10 +19,17 @@ status: validated
 # Measuring Length in Multiple Units
 
 ## Core Idea
-Objects can be measured in inches, feet, centimeters, or meters. Knowing the conversions (12 inches = 1 foot, 100 cm = 1 meter) allows flexible measurement. Choosing an appropriate unit depends on the object's size.
+You can measure one thing in many units. The thing stays the same, and the number changes. A smaller unit gives a larger number, and a larger unit a smaller number. 12 inches make a foot, 3 feet a yard, 100 centimeters a meter and 1,000 meters a kilometer. To compare two lengths, bring them to the same unit first.
 
 ## How It's Best Learned
-Measure the same objects twice, such as a book, a desk and a doorway: once with an inch ruler or yardstick and once with a centimeter ruler or meter stick. Record each pair in a two-column table and ask which column has the bigger numbers and why. Then have the learner choose the best unit for new objects, such as a fingernail or a hallway, before measuring them.
+1. Draw two columns: inches and centimeters.
+2. Measure a book, a spoon and a table in both, with a ruler or a soft tape. Round to the nearest whole number.
+3. Which column has the larger numbers? Why? About how many times as large?
+4. Cover one number and guess it from the other.
+5. Now compare: which is longer, 2 feet or 20 inches? Change the feet to inches first.
+6. Choose units for a few jobs: a strap for a watch, a pool, the way to the next town.
+
+Stuck? Ask: which unit is smaller? Of the smaller one it takes more.
 
 ## Common Misconceptions
 - The bigger number always means the longer object. (Compare in the same unit. A 2-meter table is longer than a 100-centimeter door, even though 2 is less than 100.)
@@ -32,25 +39,25 @@ Measure the same objects twice, such as a book, a desk and a doorway: once with 
 ## Questions
 
 ```yaml
-- question: "A bookshelf is 150 centimeters tall. How tall is it in meters, and why does the number get smaller when you switch to meters?"
+- question: "A shelf is 3 meters long. How long is it in centimeters, and why does the number change?"
   type: multiple-choice
   options:
-    - "0.15 meters — you divide by 100 because meters are 100 times smaller than centimeters"
-    - "1.5 meters — you divide by 100 because a meter contains 100 centimeters, so you need fewer meters to cover the same length"
-    - "15,000 meters — you multiply by 100 because meters are a bigger unit"
-    - "150 meters — the number stays the same because the bookshelf didn't change size"
-  answer: 1
-  explanation: "150 centimeters = 1.5 meters. The number gets smaller because a meter is a larger unit — it takes fewer of them to measure the same length. Think of it this way: if you're measuring with bigger 'steps' (meters), you take fewer steps to cover the same distance. The key rule is: larger unit = smaller number for the same physical length. This is why 150 cm and 1.5 m describe the same bookshelf even though 150 and 1.5 look very different."
+    - "3 centimeters; the shelf stays the same, so the number does too"
+    - "30 centimeters; each meter has 10 centimeters"
+    - "300 centimeters; it takes more of a smaller unit"
+    - "300 centimeters; the shelf gets longer in centimeters"
+  answer: 2
+  explanation: "100 centimeters go into each meter, so 3 meters are 300 centimeters. Only the number changes, not the shelf."
 
-- question: "A student measures a hallway and gets 36 feet. Their friend measures the same hallway and gets 432. Which unit is the friend using, and does the hallway's actual length change?"
+- question: "A hallway is 36 feet long. Ben measures it too and gets 432. Both are right. Which unit did Ben use?"
   type: multiple-choice
   options:
-    - "Yards — the friend got a bigger number because yards are bigger than feet"
-    - "Inches — the friend got a bigger number because inches are smaller than feet, so you need more of them"
-    - "Meters — the friend used metric instead of customary units"
-    - "The friend made an error — 432 is too different from 36 to measure the same hallway"
-  answer: 1
-  explanation: "The friend used inches. Since 1 foot = 12 inches, a 36-foot hallway = 36 × 12 = 432 inches. The hallway's physical length did not change at all — only the unit changed. The number got larger because inches are smaller than feet, so you need more of them. This is the core insight: different units give different numbers for the same real-world length. Option D is the wrong intuition — 432 looks very different from 36, but both are correct measurements of the same hallway."
+    - "Yards"
+    - "Meters"
+    - "Inches"
+    - "Miles"
+  answer: 2
+  explanation: "The number got larger, so the unit must be smaller than a foot. 36 times 12 is 432 inches."
 
 - question: "A longer object always has a bigger number when measured than a shorter object."
   type: true-false
@@ -70,10 +77,14 @@ Measure the same objects twice, such as a book, a desk and a doorway: once with 
 
 ## Explainer
 
-You already know how to measure using standard units with a ruler. Now comes an important insight: the same object can be measured in multiple units, and each unit gives a different number for the same physical length. A door might be 80 inches tall, or about 6 feet 8 inches tall, or roughly 203 centimeters tall. All three describe the same door. The number changes, but the actual height does not.
+A door is 80 inches high. In centimeters it is about 203. Did the door grow? No. Only the unit changed.
 
-This reveals a key idea: **larger units produce smaller numbers**, and smaller units produce larger numbers. A desk that is 4 feet wide is also 48 inches wide — the number jumped from 4 to 48 because inches are much smaller than feet, so you need many more of them to cover the same span. When you switch from centimeters to meters, the same principle applies: a 150-centimeter bookshelf is only 1.5 meters tall because a meter is 100 times longer than a centimeter.
+Think of steps. Cross a room in small steps and you need many. In big steps you need few. So a smaller unit gives a larger number, and a larger unit gives a smaller one.
 
-Choosing an appropriate unit is a judgment skill. You would not measure the width of your fingernail in feet, nor the length of a road in inches — the numbers would be awkward (a tiny fraction, or an enormous count). The right unit produces a number that is easy to work with and easy to communicate. In the **customary system**, inches work well for small objects, feet for room-sized things, and yards or miles for distances. In the **metric system**, centimeters suit small objects, meters suit rooms and people, and kilometers suit large distances.
+From small to large come millimeter, centimeter, inch, foot, yard, meter, kilometer, mile. An inch is about two and a half centimeters. A meter is a little longer than a yard, and a mile is longer than a kilometer.
 
-The conversions you need at this stage are anchors, not a long list. Know that 12 inches make 1 foot, 3 feet make 1 yard, 100 centimeters make 1 meter, and 1000 meters make 1 kilometer. With these four equivalences and the reasoning above — big unit = smaller number — you can navigate most unit questions you will encounter.
+Some links are good to know: 10 millimeters make a centimeter, 100 centimeters a meter, 1,000 meters a kilometer. And 12 inches make a foot, 3 feet or 36 inches a yard.
+
+Which is longer, 3 yards or 100 inches? 100 looks larger. Bring both to inches: 3 yards are 108 inches, so 3 yards are longer.
+
+Which unit should you choose? Think what the number is for. A strap for a watch needs millimeters. The way to the next town needs miles or kilometers. A number without a unit tells nobody how long it is.

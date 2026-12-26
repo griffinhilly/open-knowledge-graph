@@ -1,0 +1,233 @@
+{
+ "topic": "distributive-property-3rd",
+ "understand": {
+  "both": "when you split a number, both parts are multiplied",
+  "same": "6 × 8 is 6 fives and 6 threes",
+  "choose": "any split works; choose one that gives facts you know",
+  "which": "you may split the first or the second number, one at a time"
+ },
+ "can": {
+  "part": {
+   "claim": "produce",
+   "does": "finds the missing part of a split fact"
+  },
+  "bracket": {
+   "claim": "produce",
+   "does": "works out a number times a sum in parentheses"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses a split that makes a fact easy"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "says what got lost in a wrong split"
+  }
+ },
+ "errors": {
+  "uses-the-whole-number": {
+   "looks": "writes the number that was split, so 6 × 8 = 6 × 5 + 6 × ? gives 8",
+   "suggests": "may not see that 5 of the 8 are done already",
+   "next": "draw 6 rows of 8, cut after 5; how wide is the rest?"
+  },
+  "gives-the-product": {
+   "looks": "writes what the second piece holds, so 6 × 8 = 6 × 5 + 6 × ? gives 18",
+   "suggests": "may read past the 6 × in front of the gap",
+   "next": "read it aloud: 6 times what?"
+  },
+  "repeats-a-number": {
+   "looks": "writes a number that stands there already",
+   "suggests": "may guess from the numbers in sight",
+   "next": "ask: what is still missing?"
+  },
+  "skips-the-parentheses": {
+   "looks": "works as if the parentheses were not there, so 4 × (5 + 2) is 22",
+   "suggests": "may multiply the first part only",
+   "next": "draw 4 bags with 5 nuts and 2 figs in each"
+  }
+ },
+ "tasks": [
+  {
+   "id": "the-other-part",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "splitProduct",
+   "params": {
+    "a": [
+     3,
+     9
+    ],
+    "b": [
+     5,
+     9
+    ],
+    "forms": [
+     "part"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "times-a-sum",
+   "can": "bracket",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "expr",
+   "params": {
+    "kinds": [
+     "a×(b+c)"
+    ],
+    "nums": [
+     2,
+     7
+    ],
+    "max": 100
+   },
+   "items": 8
+  },
+  {
+   "id": "split-it-your-way",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "6 × 7",
+      "a": 6,
+      "b": 7,
+      "t": 42,
+      "ans": "7 = 5 + 2: 30 + 12 = 42 | 7 = 6 + 1: 36 + 6 = 42 | 7 = 4 + 3: 24 + 18 = 42"
+     },
+     {
+      "f": "7 × 8",
+      "a": 7,
+      "b": 8,
+      "t": 56,
+      "ans": "8 = 5 + 3: 35 + 21 = 56 | 8 = 4 + 4: 28 + 28 = 56 | 8 = 2 + 6: 14 + 42 = 56"
+     },
+     {
+      "f": "8 × 9",
+      "a": 8,
+      "b": 9,
+      "t": 72,
+      "ans": "9 = 5 + 4: 40 + 32 = 72 | 9 = 8 + 1: 64 + 8 = 72"
+     },
+     {
+      "f": "4 × 7",
+      "a": 4,
+      "b": 7,
+      "t": 28,
+      "ans": "7 = 5 + 2: 20 + 8 = 28 | 7 = 4 + 3: 16 + 12 = 28"
+     },
+     {
+      "f": "9 × 6",
+      "a": 9,
+      "b": 6,
+      "t": 54,
+      "ans": "6 = 5 + 1: 45 + 9 = 54 | 6 = 3 + 3: 27 + 27 = 54"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {f}",
+   "ask": "say: pretend that you do not know it | ask: how could you split the {b} so that both parts are easy for you? | write the two small facts, then add | then: split it in another way. Is the total the same? | ask: could you split the {a} instead? | answer: {t} | for example {ans}",
+   "watch": [
+    {
+     "see": "chooses parts whose facts they know",
+     "means": "may split on purpose",
+     "next": "ask: which split would you give a friend who only knows 2s and 5s?"
+    },
+    {
+     "see": "splits, but multiplies one part only",
+     "means": "the most common slip",
+     "next": "say it with bags: {a} bags, in each {b} nuts of two colors"
+    },
+    {
+     "see": "splits both numbers",
+     "means": "then there are four small facts",
+     "next": "say: split one, keep the other whole"
+    },
+    {
+     "see": "takes ten times and gives some back",
+     "means": "a good way of its own",
+     "next": "ask: how many did you take too much?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-got-lost",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "6 × 8 = 6 × 5 + 3 = 33",
+      "ans": "not right: the 3 was not multiplied by 6; 30 + 18 = 48"
+     },
+     {
+      "w": "7 × 6 = 7 × 5 + 7 × 1 = 42",
+      "ans": "right: 35 + 7; both parts were multiplied"
+     },
+     {
+      "w": "4 × 9 = 4 × 5 + 4 × 5 = 40",
+      "ans": "not right: 5 + 5 is 10, not 9; 20 + 16 = 36"
+     },
+     {
+      "w": "8 × 7 = 8 × 5 × 8 × 2 = 640",
+      "ans": "not right: the parts were multiplied, not added; 40 + 16 = 56"
+     },
+     {
+      "w": "9 × 7 = 5 × 7 + 4 × 7 = 63",
+      "ans": "right: here the 9 was split into 5 and 4; 35 + 28"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {w}",
+   "ask": "say: someone split a number to make it easier | ask: is it right? | then: if not, what got lost, or what was too much? show it with a drawing or with bags | answer: {ans}",
+   "watch": [
+    {
+     "see": "says what is missing or too much, not only that it is wrong",
+     "means": "may see what each part stands for",
+     "next": "your child writes one for you"
+    },
+    {
+     "see": "knows the fact and only compares the end",
+     "means": "a sure check",
+     "next": "ask: what would you change in the middle?"
+    },
+    {
+     "see": "thinks that splitting the first number is wrong",
+     "means": "may have met only one kind",
+     "next": "draw 9 rows of 7 and cut below the fifth row"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "cutting a drawing": "multiplication-strategies-arrays-3rd",
+  "putting two facts together": "distributive-property-multiplication-3rd",
+  "numbers above 10": "distributive-property-intro"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ1281074.pdf",
+  "https://im.kendallhunt.com/K5/teachers/grade-3/unit-4/lesson-11/lesson.html"
+ ]
+}

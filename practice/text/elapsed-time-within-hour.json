@@ -1,0 +1,102 @@
+{
+ "title": "Start, end and how long",
+ "intro": "Your child is learning that the start, the end and how long belong together. Two of them give the third.",
+ "errors": {
+  "wrong-hour": {
+   "means": "Your child may not notice whether the full hour was passed.",
+   "next": "Ask, \"Did the long hand go past the 12?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may be adding because two numbers are there.",
+   "next": "Ask, \"Was the start before or after this time?\""
+  },
+  "misses-the-mistake": {
+   "means": "Your child may not have worked it out alone first.",
+   "next": "Find the time yourself, then compare."
+  },
+  "sees-a-mistake-where-none-is": {
+   "means": "Your child may expect a mistake each time.",
+   "next": "Count on from the start. Ask, \"Does it fit?\""
+  },
+  "finds-another-mistake": {
+   "means": "Your child may be guessing how the mistake came about.",
+   "next": "Try each: is it the end number? The sum? Five too many?"
+  }
+ },
+ "tasks": {
+  "start-or-end-in-one-hour": {
+   "title": "Find the start or end",
+   "about": "This checks whether your child can find the end or the start inside one hour."
+  },
+  "what-did-kim-do": {
+   "title": "What did Kim do?",
+   "about": "This checks whether your child can find out what went wrong in an answer."
+  },
+  "a-log-with-a-hole": {
+   "title": "A log with a hole",
+   "materials": "Paper, a pencil and a clock with hands, if you like.",
+   "setup": "Write this line of a log for {x}: {l}",
+   "say": "Say, \"One place is empty.\" Ask, \"What belongs there? How do you know?\" Then your child writes a line for something real, with start and end, and works out how long it took. Answer: {a}. Check: {c}.",
+   "watch": [
+    {
+     "see": "Goes on from the start, back from the end, or finds the time between, whichever is needed.",
+     "means": "Your child sees how the three belong together.",
+     "next": "Ask, \"Which two did you need?\""
+    },
+    {
+     "see": "Writes an amount where a time belongs, or the other way round.",
+     "means": "Your child may be mixing up when and how long.",
+     "next": "Read the line aloud as a sentence."
+    },
+    {
+     "see": "Adds when the start is missing.",
+     "means": "Your child is going the wrong way.",
+     "next": "Ask, \"Is the start before or after the end?\""
+    },
+    {
+     "see": "Forgets to write down the end of the real thing.",
+     "means": "That happens to everybody.",
+     "next": "Take the next thing and ask, \"What could remind us?\""
+    }
+   ],
+   "values": {
+    "began 4:05 | ended ? | took 25 minutes": "began 4:05, ended ?, took 25 minutes.",
+    "began ? | ended 3:55 | took 35 minutes": "began ?, ended 3:55, took 35 minutes.",
+    "began 5:15 | ended 5:45 | took ?": "began 5:15, ended 5:45, took ?",
+    "began ? | ended 6:55 | took 45 minutes": "began ?, ended 6:55, took 45 minutes."
+   },
+   "safety": "This needs only pencil and paper."
+  },
+  "can-you-say-that": {
+   "title": "Can you say that?",
+   "materials": "Paper and a pencil.",
+   "setup": "Read this aloud: {c}",
+   "say": "Ask, \"Can we say that? What do we know, and what is missing?\" Then your child makes one up for you, right or wrong. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Names what is missing, or shows that nothing is.",
+     "means": "Your child may see that it takes two to find the third.",
+     "next": "Ask, \"When would it be true?\""
+    },
+    {
+     "see": "Says yes because the numbers match.",
+     "means": "Your child may be taking the end time for how long.",
+     "next": "Ask, \"What if it had begun ten minutes earlier?\""
+    },
+    {
+     "see": "Says no each time.",
+     "means": "Your child may have learned that there is always a catch.",
+     "next": "Ask, \"How would you find out?\""
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  }
+ },
+ "lines": {
+  "did": "What did Kim do? Tap one. Then tap the check mark.",
+  "did.right": "Count on from the start: you reach the end in just that time.",
+  "did.end": "That number is the minutes of the end time. It tells when, not how long.",
+  "did.marks": "Kim counted the start as the first five. Count hops, not marks.",
+  "did.add": "Kim put the two minute numbers together. The time that goes by lies between them."
+ }
+}

@@ -1,0 +1,574 @@
+{
+ "topic": "division-facts-within-100-3rd",
+ "understand": {
+  "names": "dividend: the amount that is divided; divisor: the number you divide by; quotient: the answer",
+  "order": "42 ÷ 6 and 6 ÷ 42 are two different questions; ÷ does not let the numbers change places",
+  "gap": "the gap can stand anywhere: ? ÷ 6 = 7 asks for the whole amount, 42 ÷ ? = 7 for the divisor",
+  "fast": "speed comes from short, frequent practice; working it out is always allowed"
+ },
+ "can": {
+  "names": {
+   "claim": "recognize",
+   "does": "names the three numbers of a division"
+  },
+  "gap": {
+   "claim": "produce",
+   "does": "fills a gap anywhere in a division"
+  },
+  "quick": {
+   "claim": "produce",
+   "does": "gives answers in a game with a person"
+  },
+  "order": {
+   "claim": "explain",
+   "does": "says why the two numbers may not change places"
+  }
+ },
+ "errors": {
+  "repeats-a-number": {
+   "looks": "gives a number that stands in the question",
+   "suggests": "may be a guess",
+   "next": "ask: what do we want to find out?"
+  },
+  "takes-away-instead": {
+   "looks": "takes the second number away once",
+   "suggests": "may read ÷ as −",
+   "next": "ask: how many groups of that size fit in?"
+  },
+  "one-group-off": {
+   "looks": "is one group too many or too few",
+   "suggests": "may have lost count of the groups",
+   "next": "ask: which fact next to it do you know for sure? go one group on or back"
+  },
+  "uses-the-sign-it-sees": {
+   "looks": "does the sign it sees with the two numbers it sees",
+   "suggests": "may not look at which number is missing",
+   "next": "put the answer in the gap and read the line aloud: is it true?"
+  },
+  "one-off": {
+   "looks": "is one too many or too few",
+   "suggests": "may be a slip in the fact",
+   "next": "put the answer in and work the line out"
+  },
+  "mixes-dividend-and-divisor": {
+   "looks": "mixes up the amount and the number it is divided by",
+   "suggests": "may know the words but not which is which",
+   "next": "ask: which number is being split up?"
+  },
+  "mixes-the-answer-with-another": {
+   "looks": "mixes up the answer with one of the other two",
+   "suggests": "may go by the place in the line",
+   "next": "read it aloud: which number do we find out?"
+  }
+ },
+ "lines": {
+  "names": "look at the first number and its line; what is this number called there?",
+  "names.dividend": "the dividend is the amount that is split up",
+  "names.divisor": "the divisor is the number you divide by; it comes right after the ÷ sign",
+  "names.quotient": "the quotient is the answer of a division"
+ },
+ "tasks": [
+  {
+   "id": "what-is-it-called",
+   "can": "names",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "names",
+    "groups": {
+     "dividend": "dividend",
+     "divisor": "divisor",
+     "quotient": "quotient"
+    },
+    "items": [
+     {
+      "t": "56, in 56 ÷ 8 = 7",
+      "g": "dividend",
+      "e": {
+       "divisor": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "8, in 56 ÷ 8 = 7",
+      "g": "divisor",
+      "e": {
+       "dividend": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "7, in 56 ÷ 8 = 7",
+      "g": "quotient",
+      "e": {
+       "dividend": "mixes-the-answer-with-another",
+       "divisor": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "42, in 7 = 42 ÷ 6",
+      "g": "dividend",
+      "e": {
+       "divisor": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "6, in 7 = 42 ÷ 6",
+      "g": "divisor",
+      "e": {
+       "dividend": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "7, in 7 = 42 ÷ 6",
+      "g": "quotient",
+      "e": {
+       "dividend": "mixes-the-answer-with-another",
+       "divisor": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "63, in 63 ÷ 7 = 9",
+      "g": "dividend",
+      "e": {
+       "divisor": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "7, in 63 ÷ 7 = 9",
+      "g": "divisor",
+      "e": {
+       "dividend": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "9, in 63 ÷ 7 = 9",
+      "g": "quotient",
+      "e": {
+       "dividend": "mixes-the-answer-with-another",
+       "divisor": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "45, in 5 = 45 ÷ 9",
+      "g": "dividend",
+      "e": {
+       "divisor": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "9, in 5 = 45 ÷ 9",
+      "g": "divisor",
+      "e": {
+       "dividend": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "5, in 5 = 45 ÷ 9",
+      "g": "quotient",
+      "e": {
+       "dividend": "mixes-the-answer-with-another",
+       "divisor": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "32, in 32 ÷ 4 = 8",
+      "g": "dividend",
+      "e": {
+       "divisor": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "4, in 32 ÷ 4 = 8",
+      "g": "divisor",
+      "e": {
+       "dividend": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "8, in 32 ÷ 4 = 8",
+      "g": "quotient",
+      "e": {
+       "dividend": "mixes-the-answer-with-another",
+       "divisor": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "54, in 9 = 54 ÷ 6",
+      "g": "dividend",
+      "e": {
+       "divisor": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "6, in 9 = 54 ÷ 6",
+      "g": "divisor",
+      "e": {
+       "dividend": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "9, in 9 = 54 ÷ 6",
+      "g": "quotient",
+      "e": {
+       "dividend": "mixes-the-answer-with-another",
+       "divisor": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "72, in 72 ÷ 8 = 9",
+      "g": "dividend",
+      "e": {
+       "divisor": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "8, in 72 ÷ 8 = 9",
+      "g": "divisor",
+      "e": {
+       "dividend": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "9, in 72 ÷ 8 = 9",
+      "g": "quotient",
+      "e": {
+       "dividend": "mixes-the-answer-with-another",
+       "divisor": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "35, in 7 = 35 ÷ 5",
+      "g": "dividend",
+      "e": {
+       "divisor": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "5, in 7 = 35 ÷ 5",
+      "g": "divisor",
+      "e": {
+       "dividend": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "7, in 7 = 35 ÷ 5",
+      "g": "quotient",
+      "e": {
+       "dividend": "mixes-the-answer-with-another",
+       "divisor": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "28, in 28 ÷ 7 = 4",
+      "g": "dividend",
+      "e": {
+       "divisor": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "7, in 28 ÷ 7 = 4",
+      "g": "divisor",
+      "e": {
+       "dividend": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "4, in 28 ÷ 7 = 4",
+      "g": "quotient",
+      "e": {
+       "dividend": "mixes-the-answer-with-another",
+       "divisor": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "27, in 3 = 27 ÷ 9",
+      "g": "dividend",
+      "e": {
+       "divisor": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "9, in 3 = 27 ÷ 9",
+      "g": "divisor",
+      "e": {
+       "dividend": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "3, in 3 = 27 ÷ 9",
+      "g": "quotient",
+      "e": {
+       "dividend": "mixes-the-answer-with-another",
+       "divisor": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "48, in 48 ÷ 6 = 8",
+      "g": "dividend",
+      "e": {
+       "divisor": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "6, in 48 ÷ 6 = 8",
+      "g": "divisor",
+      "e": {
+       "dividend": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "8, in 48 ÷ 6 = 8",
+      "g": "quotient",
+      "e": {
+       "dividend": "mixes-the-answer-with-another",
+       "divisor": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "40, in 8 = 40 ÷ 5",
+      "g": "dividend",
+      "e": {
+       "divisor": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "5, in 8 = 40 ÷ 5",
+      "g": "divisor",
+      "e": {
+       "dividend": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "8, in 8 = 40 ÷ 5",
+      "g": "quotient",
+      "e": {
+       "dividend": "mixes-the-answer-with-another",
+       "divisor": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "24, in 24 ÷ 3 = 8",
+      "g": "dividend",
+      "e": {
+       "divisor": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "3, in 24 ÷ 3 = 8",
+      "g": "divisor",
+      "e": {
+       "dividend": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "8, in 24 ÷ 3 = 8",
+      "g": "quotient",
+      "e": {
+       "dividend": "mixes-the-answer-with-another",
+       "divisor": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "36, in 4 = 36 ÷ 9",
+      "g": "dividend",
+      "e": {
+       "divisor": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "9, in 4 = 36 ÷ 9",
+      "g": "divisor",
+      "e": {
+       "dividend": "mixes-dividend-and-divisor",
+       "quotient": "mixes-the-answer-with-another"
+      }
+     },
+     {
+      "t": "4, in 4 = 36 ÷ 9",
+      "g": "quotient",
+      "e": {
+       "dividend": "mixes-the-answer-with-another",
+       "divisor": "mixes-the-answer-with-another"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "gap-anywhere",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "÷",
+    "a": [
+     2,
+     10
+    ],
+    "b": [
+     2,
+     10
+    ],
+    "empty": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "quotient-bingo",
+   "can": "quick",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "32 ÷ 8 (4), 15 ÷ 3 (5), 12 ÷ 4 (3), 6 ÷ 3 (2), 50 ÷ 5 (10), 54 ÷ 6 (9), 40 ÷ 5 (8), 42 ÷ 6 (7), 48 ÷ 8 (6)"
+     },
+     {
+      "l": "63 ÷ 9 (7), 80 ÷ 8 (10), 25 ÷ 5 (5), 30 ÷ 5 (6), 18 ÷ 9 (2), 12 ÷ 3 (4), 40 ÷ 5 (8), 54 ÷ 6 (9), 15 ÷ 5 (3)"
+     },
+     {
+      "l": "15 ÷ 5 (3), 56 ÷ 7 (8), 27 ÷ 3 (9), 42 ÷ 7 (6), 8 ÷ 4 (2), 30 ÷ 3 (10), 20 ÷ 4 (5), 28 ÷ 7 (4), 63 ÷ 9 (7)"
+     },
+     {
+      "l": "24 ÷ 4 (6), 32 ÷ 8 (4), 48 ÷ 6 (8), 12 ÷ 6 (2), 72 ÷ 8 (9), 9 ÷ 3 (3), 60 ÷ 6 (10), 42 ÷ 6 (7), 30 ÷ 6 (5)"
+     }
+    ]
+   },
+   "materials": "paper and a pencil for each player",
+   "setup": "each of you draws a square with 3 by 3 boxes and writes the numbers 2 to 10 into it, each number once, in any order",
+   "ask": "you read one division at a time, without the answer: {l} | both cross out the answer on your own square | the first with three in a line, also slanting, calls out | then your child says the division for each number in that line",
+   "watch": [
+    {
+     "see": "needs a while for some",
+     "means": "may work them out; that is fine",
+     "next": "wait; ask afterward how it was found"
+    },
+    {
+     "see": "crosses out the divisor",
+     "means": "may repeat a number it hears",
+     "next": "read it again and ask: how many groups, or how many in each?"
+    },
+    {
+     "see": "guesses quickly to be first",
+     "means": "may feel a race",
+     "next": "say: there is no hurry; both wait until both are ready"
+    },
+    {
+     "see": "has all of them at once",
+     "means": "the facts are there",
+     "next": "let your child be the caller and make up the divisions"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "write-just-what-i-say",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "42 books stand on 6 shelves, the same number on each",
+      "g": "42 ÷ 6",
+      "w": "6 ÷ 42",
+      "a": 7,
+      "u": "books on a shelf",
+      "m": "6 books on 42 shelves: not even one book for each shelf"
+     },
+     {
+      "s": "54 players make 9 equal teams",
+      "g": "54 ÷ 9",
+      "w": "9 ÷ 54",
+      "a": 6,
+      "u": "players in a team",
+      "m": "9 players for 54 teams: not even one player for each team"
+     },
+     {
+      "s": "72 chairs stand in 8 equal rows",
+      "g": "72 ÷ 8",
+      "w": "8 ÷ 72",
+      "a": 9,
+      "u": "chairs in a row",
+      "m": "8 chairs in 72 rows: not even one chair for each row"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell the story: {s}",
+   "ask": "say: tell me what to write, sign by sign; I am the hand | then write it once more the wrong way round, {w}, and ask: is this the same? what story would it tell? | answer: {g} = {a} {u} | the other way round it is {m}",
+   "watch": [
+    {
+     "see": "says that both are the same",
+     "means": "may carry over the rule for ×",
+     "next": "ask: 6 cookies for 2 children, or 2 cookies for 6 children: is that the same?"
+    },
+    {
+     "see": "sees that the big number comes first and says it is always so",
+     "means": "right in these facts; with other numbers it is the amount that comes first",
+     "next": "ask: 2 pizzas for 4 people; what do we write?"
+    },
+    {
+     "see": "tells what the other line would mean",
+     "means": "may understand what each place stands for",
+     "next": "let your child tell a new story and catch you"
+    },
+    {
+     "see": "says {w} cannot be done",
+     "means": "there is no whole number, but each gets a part",
+     "next": "say: right, it is less than one for each"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "0 and 1 in division": "division-facts-within-100",
+  "undoing": "division-facts-as-inverse-multiplication"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/lesson-8/lesson.html",
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/lesson-4/lesson.html"
+ ]
+}

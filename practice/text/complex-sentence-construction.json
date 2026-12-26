@@ -1,0 +1,212 @@
+{
+ "title": "Complex sentences",
+ "intro": "Your child is learning to build sentences from parts that can stand alone and parts that lean on them. The first word of a leaning part tells how the two belong together.",
+ "errors": {
+  "takes-equal-for-leaning": {
+   "means": "Your child may be misled by \"before\" or \"after\" with a noun.",
+   "next": "Read each part alone, without the joining word."
+  },
+  "takes-leaning-for-equal": {
+   "means": "Your child may look for \"and\" or \"but\" only.",
+   "next": "Ask, \"Which word makes this part wait?\""
+  },
+  "sees-a-part-too-many": {
+   "means": "Your child may count each \"and\" or each phrase as a part.",
+   "next": "Mark the verbs, and ask at each one, \"Who?\""
+  },
+  "misses-the-leaning-part": {
+   "means": "The leaning part can be short, so your child may pass over it.",
+   "next": "Look for because, when, if, although, while and until."
+  },
+  "misses-a-main-part": {
+   "means": "Your child may stop at the first \"and.\"",
+   "next": "Ask, \"Who does something after and, or after but?\""
+  },
+  "loses-the-surprise": {
+   "means": "The two words may look alike to your child, since both can come first.",
+   "next": "Say, \"Although promises a surprise.\""
+  },
+  "loses-the-reason": {
+   "means": "Your child may not have listened to the first word.",
+   "next": "Ask, \"What comes of it?\""
+  },
+  "turns-unless-round": {
+   "means": "\"Unless\" is rare in talk, so your child may take it for \"if.\"",
+   "next": "Say the sentence with \"if ... not\" in its place."
+  },
+  "mixes-up-time": {
+   "means": "Two things and one time word may be a lot to hold.",
+   "next": "Draw two dots on a line and ask, \"Which one is first?\""
+  },
+  "does-not-fit": {
+   "means": "Your child may be going by a word that sounds true.",
+   "next": "Read the whole sentence aloud."
+  }
+ },
+ "tasks": {
+  "how-is-it-built": {
+   "title": "How is it built?",
+   "about": "This checks whether your child can tell three kinds of sentences apart by their parts."
+  },
+  "keep-the-promise": {
+   "title": "Keep the promise",
+   "about": "This checks whether your child can pick the end that fits the joining word."
+  },
+  "strips-and-hinges": {
+   "title": "Strips and hinges",
+   "materials": "Paper strips and a pencil.",
+   "setup": "Write each part on a strip: {m}. Write these hinge words on small slips: {h}.",
+   "say": "\"Join two strips with one hinge word. Read it aloud. Which part leans?\" Then your child puts the leaning part last. Next they join all three strips with two hinge words. One way: \"{ex}\" Ask, \"Which parts could stand alone? Which one leans?\" Your child puts a comma after a leaning part that comes first.",
+   "watch": [
+    {
+     "see": "Finds the leaning part by its first word.",
+     "means": "Your child has the key to it.",
+     "next": "Ask, \"What happens if we take that word away?\""
+    },
+    {
+     "see": "Joins with \"and\" each time.",
+     "means": "\"And\" is never quite wrong, but it says little.",
+     "next": "Ask, \"Is one the reason for the other? Is it a surprise?\""
+    },
+    {
+     "see": "Builds something that makes no sense and laughs.",
+     "means": "Your child hears the promise of the word.",
+     "next": "Ask, \"Which word would make it true?\""
+    },
+    {
+     "see": "Gets lost in a long sentence.",
+     "means": "Three parts are a lot.",
+     "next": "Lay the leaning strip a bit lower than the others."
+    }
+   ]
+  },
+  "which-half-stays-in-your-ear": {
+   "title": "Which half do you hear?",
+   "materials": "Paper and pencil.",
+   "setup": "Read both sentences aloud and write them down: \"{a}\" and \"{b}\"",
+   "say": "Ask, \"Are the facts the same? Who might say the first one, and who the second?\" One thought on the first: {ta}. One on the second: {tb}. Ask, \"Which part is the main part each time?\" Your child writes such a pair about something at home and lets you guess who speaks.",
+   "watch": [
+    {
+     "see": "Hears a different speaker in each.",
+     "means": "Your child feels the weight of the main part.",
+     "next": "Try it with \"but\" and ask, \"Which half stays longer?\""
+    },
+    {
+     "see": "Says that both mean the same.",
+     "means": "The facts do.",
+     "next": "Ask, \"Which one would you say to cheer somebody up?\""
+    },
+    {
+     "see": "Hears it the other way round.",
+     "means": "The last part also counts, and voices differ.",
+     "next": "Let your child read it their way and say why."
+    },
+    {
+     "see": "Turns \"although\" into \"because.\"",
+     "means": "Then the meaning changes.",
+     "next": "Read both and ask, \"Is it a reason or a surprise?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "How is this sentence built? Tap one. Then tap the check mark.",
+  "kind.d": "Each part could stand alone. A small word such as and, but, or, so joins them as equals.",
+  "kind.x": "One part could stand alone. The other begins with a word that makes it lean.",
+  "kind.b": "Two parts could stand alone, and a third one leans on them.",
+  "kind.r7": "After the long game has no verb: it is no leaning part, just a phrase.",
+  "kind.r8": "Because of the fog has no verb, so nothing leans here.",
+  "kind.r9": "Call your brother is an order and can stand alone.",
+  "kind.r11": "Before breakfast is only a phrase, with no verb.",
+  "kind.r15": "Until last week has no verb of its own.",
+  "kind.r21": "And joins only two names here.",
+  "kind.r23": "And joins only two things here.",
+  "kind.r25": "And joins two describing words here.",
+  "kind.r26": "She eats has its own verb, so it is a leaning part.",
+  "kind.r30": "Hums and taps have one doer: that is one main part.",
+  "end.q1": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q1.why": "Although promises a surprise. Cold soup is mostly left, and here it was eaten.",
+  "end.q2": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q2.why": "Because promises what came of it.",
+  "end.q3": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q3.why": "Although promises a surprise: it turns out differently from what you would expect.",
+  "end.q4": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q4.why": "The late bus is the reason.",
+  "end.q5": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q5.why": "Unless means if you do not.",
+  "end.q6": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q6.why": "If promises what will come of it.",
+  "end.q7": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q7.why": "Before: this came first, while the box was still shut.",
+  "end.q8": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q8.why": "After: the box is open by now.",
+  "end.q9": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q9.why": "One would think that she cannot reach it.",
+  "end.q10": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q10.why": "Ice is a reason to walk slowly.",
+  "end.q11": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q11.why": "One would think that somebody slips.",
+  "end.q12": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q12.why": "Until: it went on so up to that moment.",
+  "end.q13": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q13.why": "As soon as: right after that moment.",
+  "end.q14": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q14.why": "While: both went on together. A sleeping baby eats nothing.",
+  "end.q15": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q15.why": "One would think that a tiny box is light.",
+  "end.q16": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q16.why": "Tiny is the reason that it fit.",
+  "end.q17": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q17.why": "If: what will come of an open gate.",
+  "end.q18": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q18.why": "Unless it is shut means if it is not shut.",
+  "end.q19": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q19.why": "One would think that he leaves them.",
+  "end.q20": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q20.why": "Not liking them is the reason.",
+  "end.q21": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q21.why": "When: at that moment. A band that plays on has not stopped.",
+  "end.q22": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q22.why": "Before: no note had been played.",
+  "end.q23": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q23.why": "One would think that a map helps.",
+  "end.q24": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q24.why": "The map is the reason that she found it.",
+  "end.q25": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q25.why": "Unless it snows means if it does not snow.",
+  "end.q26": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q26.why": "What will come of the snow.",
+  "end.q27": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q27.why": "After: no guest is there any more.",
+  "end.q28": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q28.why": "One would think that a huge dog fears nothing small.",
+  "end.q29": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q29.why": "Its size is the reason.",
+  "end.q30": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q30.why": "Since gives the reason here, like because.",
+  "end.q31": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q31.why": "While: both went on at the same time.",
+  "end.q32": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q32.why": "One would think that she does not find it.",
+  "end.q33": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q33.why": "The dark is the reason for the lamp.",
+  "end.q34": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q34.why": "Until: it was so up to then.",
+  "end.q35": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q35.why": "Unless you speak up means if you do not speak up.",
+  "end.q36": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q36.why": "What will come of a loud voice.",
+  "end.q37": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q37.why": "Whenever: each time that it happens.",
+  "end.q38": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q38.why": "One would think that running helps.",
+  "end.q39": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q39.why": "Running is the reason that they were in time.",
+  "end.q40": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q40.why": "As soon as: right after the ringing.",
+  "end.q41": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q41.why": "Hardly anybody forgets their own birthday.",
+  "end.q42": "Which end fits the first word? Tap one. Then tap the check mark.",
+  "end.q42.why": "Before: what has to be done first."
+ }
+}

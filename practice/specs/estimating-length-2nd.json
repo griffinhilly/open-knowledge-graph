@@ -1,0 +1,509 @@
+{
+ "topic": "estimating-length-2nd",
+ "understand": {
+  "think": "an estimate is a guess with a reason: you compare with something whose length you know",
+  "near": "too long by 2 is just as close as too short by 2",
+  "loop": "guess, measure, compare: the next guess gets better",
+  "check": "when guess and ruler are far apart, look at both again"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads the length when the thing starts at 0"
+  },
+  "near": {
+   "claim": "explain",
+   "does": "tells which of two guesses is closer"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "draws a length without a ruler and gets closer"
+  },
+  "odd": {
+   "claim": "transfer",
+   "does": "finds out why the ruler and the guess do not agree"
+  }
+ },
+ "errors": {
+  "counts-the-marks": {
+   "looks": "one too many",
+   "suggests": "may count the marks, not the steps between them",
+   "next": "start at 0 and count the steps with a finger"
+  },
+  "one-off": {
+   "looks": "one too many or too few",
+   "suggests": "may look at the ruler from the side",
+   "next": "look straight down at the end of the bar"
+  },
+  "takes-the-larger-guess": {
+   "looks": "takes the larger guess for the closer one",
+   "suggests": "may think that more is better",
+   "next": "ask: how far is each guess from the ruler?"
+  },
+  "does-not-compare-both": {
+   "looks": "chooses a guess that is not closer",
+   "suggests": "may look at one guess only",
+   "next": "write beside each guess how far off it is"
+  }
+ },
+ "lines": {
+  "near": "all numbers are inches: whose guess is closer?",
+  "near.a": "find how far each guess is from the ruler: Ana is less far off",
+  "near.b": "find how far each guess is from the ruler: Ben is less far off",
+  "near.s": "find how far each guess is from the ruler: both are off by the same number"
+ },
+ "tasks": [
+  {
+   "id": "read-the-ruler",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "ruler",
+   "params": {
+    "long": [
+     2,
+     11
+    ],
+    "start": [
+     0,
+     0
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "whose-guess-is-closer",
+   "can": "near",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "near",
+    "groups": {
+     "a": "Ana",
+     "b": "Ben",
+     "s": "both the same"
+    },
+    "items": [
+     {
+      "t": "Ana guessed 7, Ben 10. The ruler says 8.",
+      "g": "a",
+      "e": {
+       "b": "takes-the-larger-guess",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 13, Ben 6. The ruler says 11.",
+      "g": "a",
+      "e": {
+       "b": "does-not-compare-both",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 24, Ben 22. The ruler says 27.",
+      "g": "a",
+      "e": {
+       "b": "does-not-compare-both",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 21, Ben 12. The ruler says 17.",
+      "g": "a",
+      "e": {
+       "b": "does-not-compare-both",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 22, Ben 16. The ruler says 20.",
+      "g": "a",
+      "e": {
+       "b": "does-not-compare-both",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 30, Ben 26. The ruler says 29.",
+      "g": "a",
+      "e": {
+       "b": "does-not-compare-both",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 24, Ben 16. The ruler says 21.",
+      "g": "a",
+      "e": {
+       "b": "does-not-compare-both",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 2, Ben 12. The ruler says 6.",
+      "g": "a",
+      "e": {
+       "b": "takes-the-larger-guess",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 10, Ben 21. The ruler says 15.",
+      "g": "a",
+      "e": {
+       "b": "takes-the-larger-guess",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 11, Ben 15. The ruler says 12.",
+      "g": "a",
+      "e": {
+       "b": "takes-the-larger-guess",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 12, Ben 3. The ruler says 9.",
+      "g": "a",
+      "e": {
+       "b": "does-not-compare-both",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 25, Ben 34. The ruler says 29.",
+      "g": "a",
+      "e": {
+       "b": "takes-the-larger-guess",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 24, Ben 19. The ruler says 21.",
+      "g": "b",
+      "e": {
+       "a": "takes-the-larger-guess",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 12, Ben 6. The ruler says 8.",
+      "g": "b",
+      "e": {
+       "a": "takes-the-larger-guess",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 21, Ben 14. The ruler says 17.",
+      "g": "b",
+      "e": {
+       "a": "takes-the-larger-guess",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 5, Ben 16. The ruler says 11.",
+      "g": "b",
+      "e": {
+       "a": "does-not-compare-both",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 9, Ben 16. The ruler says 14.",
+      "g": "b",
+      "e": {
+       "a": "does-not-compare-both",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 15, Ben 26. The ruler says 21.",
+      "g": "b",
+      "e": {
+       "a": "does-not-compare-both",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 2, Ben 7. The ruler says 6.",
+      "g": "b",
+      "e": {
+       "a": "does-not-compare-both",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 21, Ben 26. The ruler says 24.",
+      "g": "b",
+      "e": {
+       "a": "does-not-compare-both",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 13, Ben 20. The ruler says 17.",
+      "g": "b",
+      "e": {
+       "a": "does-not-compare-both",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 15, Ben 16. The ruler says 21.",
+      "g": "b",
+      "e": {
+       "a": "does-not-compare-both",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 9, Ben 19. The ruler says 15.",
+      "g": "b",
+      "e": {
+       "a": "does-not-compare-both",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 24, Ben 17. The ruler says 19.",
+      "g": "b",
+      "e": {
+       "a": "takes-the-larger-guess",
+       "s": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 22, Ben 34. The ruler says 28.",
+      "g": "s",
+      "e": {
+       "a": "does-not-compare-both",
+       "b": "takes-the-larger-guess"
+      }
+     },
+     {
+      "t": "Ana guessed 24, Ben 12. The ruler says 18.",
+      "g": "s",
+      "e": {
+       "a": "takes-the-larger-guess",
+       "b": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 17, Ben 13. The ruler says 15.",
+      "g": "s",
+      "e": {
+       "a": "takes-the-larger-guess",
+       "b": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 7, Ben 19. The ruler says 13.",
+      "g": "s",
+      "e": {
+       "a": "does-not-compare-both",
+       "b": "takes-the-larger-guess"
+      }
+     },
+     {
+      "t": "Ana guessed 13, Ben 11. The ruler says 12.",
+      "g": "s",
+      "e": {
+       "a": "takes-the-larger-guess",
+       "b": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 21, Ben 19. The ruler says 20.",
+      "g": "s",
+      "e": {
+       "a": "takes-the-larger-guess",
+       "b": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 31, Ben 25. The ruler says 28.",
+      "g": "s",
+      "e": {
+       "a": "takes-the-larger-guess",
+       "b": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 15, Ben 7. The ruler says 11.",
+      "g": "s",
+      "e": {
+       "a": "takes-the-larger-guess",
+       "b": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 7, Ben 15. The ruler says 11.",
+      "g": "s",
+      "e": {
+       "a": "does-not-compare-both",
+       "b": "takes-the-larger-guess"
+      }
+     },
+     {
+      "t": "Ana guessed 33, Ben 25. The ruler says 29.",
+      "g": "s",
+      "e": {
+       "a": "takes-the-larger-guess",
+       "b": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 30, Ben 26. The ruler says 28.",
+      "g": "s",
+      "e": {
+       "a": "takes-the-larger-guess",
+       "b": "does-not-compare-both"
+      }
+     },
+     {
+      "t": "Ana guessed 25, Ben 27. The ruler says 26.",
+      "g": "s",
+      "e": {
+       "a": "does-not-compare-both",
+       "b": "takes-the-larger-guess"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "draw-me-a-line",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "3 inches",
+      "h": "three thumbs side by side, for many grown-ups"
+     },
+     {
+      "n": "6 inches",
+      "h": "a dollar bill, a little over 6 inches long"
+     },
+     {
+      "n": "5 inches",
+      "h": "a dollar bill, less about the width of a grown-up thumb"
+     },
+     {
+      "n": "10 centimeters",
+      "h": "the width of a grown-up hand with the thumb, more or less"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "the ruler stays out of sight",
+   "ask": "say: draw a line that is {n} long, no ruler | ask: what did you think of? | then measure it and write the number at the line | turn the paper over and draw it again; three times in all | ask: what did you change? | something to compare with: {h}",
+   "watch": [
+    {
+     "see": "uses something known to compare with",
+     "means": "has a reason for the guess",
+     "next": "ask for a length you did not name before"
+    },
+    {
+     "see": "changes the next line after measuring",
+     "means": "learns from the ruler",
+     "next": "ask: how will you remember how long it is?"
+    },
+    {
+     "see": "measures the line and rubs it out to make it right",
+     "means": "may think that a guess has to be right",
+     "next": "say: keep it; it shows how you get closer"
+    },
+    {
+     "see": "all three are off in the same way",
+     "means": "the picture in the head is too long or too short",
+     "next": "look at the real length for a moment, then hide it and draw"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  },
+  {
+   "id": "something-does-not-fit",
+   "can": "odd",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "a pencil, about 7 inches",
+      "m": "18",
+      "a": "the other side of the ruler was read: 7 inches are about 18 centimeters"
+     },
+     {
+      "g": "a spoon, about 6 inches",
+      "m": "15",
+      "a": "the other side of the ruler was read: 6 inches are about 15 centimeters"
+     },
+     {
+      "g": "a crayon, about 3 inches",
+      "m": "9",
+      "a": "the ruler lay the wrong way round: from the 9 to the 12 are 3 inches"
+     },
+     {
+      "g": "a toy car, about 3 inches",
+      "m": "3 and a half",
+      "a": "nothing is wrong: a guess need not be exact"
+     }
+    ]
+   },
+   "materials": "a ruler with inches and centimeters",
+   "setup": "say: Kim made a good guess: {g} | then Kim looks at the ruler and says: {m}",
+   "ask": "ask: do the two fit together? | if not: what may have happened? try it with the ruler | ask: what is the guess good for here? | answer: most likely {a}",
+   "watch": [
+    {
+     "see": "finds a way that gives this number",
+     "means": "uses the guess to check the ruler",
+     "next": "ask: what other slips could happen with a ruler?"
+    },
+    {
+     "see": "trusts the ruler, whatever it says",
+     "means": "may think that a tool is always right",
+     "next": "show the length with your hands: can that be?"
+    },
+    {
+     "see": "thinks that the guess was silly",
+     "means": "may think that a guess is worth less",
+     "next": "ask: could it really be that long?"
+    },
+    {
+     "see": "finds another reason that fits",
+     "means": "may be right too",
+     "next": "try it out together"
+    }
+   ],
+   "safety": "none beyond a ruler"
+  }
+ ],
+ "left_out": {
+  "whether a length makes sense, how often a thing fits": "estimating-lengths",
+  "a bar that does not start at 0": "measuring-length-standard-units-3rd"
+ },
+ "sources": [
+  "https://scholarworks.library.uni.edu/facpub/3047",
+  "https://files.eric.ed.gov/fulltext/EJ1093323.pdf"
+ ]
+}

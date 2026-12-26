@@ -1,0 +1,943 @@
+{
+ "topic": "motors-and-movement",
+ "understand": {
+  "spin": "an electric motor turns electrical energy into spinning, and some warmth",
+  "inside": "inside, coils with current become magnets and push against other magnets",
+  "change": "the spin is changed into other moves: a wheel rolls along, a crank or a bump on a wheel makes to and fro, a belt or screw makes a straight line",
+  "gear": "small gear on the motor, large one on the wheel: slower and stronger",
+  "rev": "most small battery motors spin the other way when the current goes through them the other way",
+  "stuck": "a motor that is held still takes in much current and gets hot",
+  "gen": "turned from outside it gives current: a generator"
+ },
+ "can": {
+  "move": {
+   "claim": "recognize",
+   "does": "names the move a motor is turned into"
+  },
+  "gear": {
+   "claim": "produce",
+   "does": "works out how a gear slows a motor down"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains what motors and gears do"
+  },
+  "cam": {
+   "claim": "transfer",
+   "does": "turns spinning into up and down with a paper cam"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "plans what lies between a motor and a job"
+  }
+ },
+ "errors": {
+  "mixes-the-moves": {
+   "looks": "mixes up to and fro with a straight way",
+   "suggests": "both look straight",
+   "next": "ask: does it come back again and again by itself?"
+  },
+  "only-round": {
+   "looks": "thinks a motor can only make things go round",
+   "suggests": "the shaft does only that",
+   "next": "ask: what does the wiper do, and what sits in between?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and work it out again, slowly"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "gear-the-wrong-way": {
+   "looks": "thinks the large gear turns faster",
+   "suggests": "large looks fast",
+   "next": "ask: how many times does the small one go round until the large one is round once?"
+  },
+  "more-of-both": {
+   "looks": "wants more speed and more force at once",
+   "suggests": "a better gear sounds possible",
+   "next": "ask: what gets worse when this gets better?"
+  },
+  "leaves-it-stuck": {
+   "looks": "would leave a stuck motor switched on",
+   "suggests": "nothing seems to happen",
+   "next": "say: it gets hot; a grown-up switches it off"
+  },
+  "motor-makes-energy": {
+   "looks": "thinks the motor makes energy",
+   "suggests": "it is the lively part",
+   "next": "ask: what goes in through the wires?"
+  },
+  "engine-is-the-same": {
+   "looks": "takes a gasoline engine for an electric motor",
+   "suggests": "both are called motor",
+   "next": "ask: what does it take in, fuel or current?"
+  }
+ },
+ "lines": {
+  "mov": "a motor spins inside. what does this part do?",
+  "mov.r": "the spin is passed on as spin",
+  "mov.t": "a crank or a bump turns the spin into to and fro",
+  "mov.l": "wheels, a belt, a drum or a screw turn the spin into a way along",
+  "gmo": "how many times does the wheel gear turn?",
+  "gmo.why": "find how many times the small gear fits into the large one, and divide the turns by that",
+  "mot.hill": "which change of gears helps?",
+  "mot.hill.why": "slower, but stronger",
+  "mot.both": "what do you tell him?",
+  "mot.both.why": "what you gain in force you pay in speed",
+  "mot.stuck": "what is right?",
+  "mot.stuck.why": "a stuck motor gets hot fast",
+  "mot.rev": "what does the car do?",
+  "mot.rev.why": "current the other way round, spin the other way round",
+  "mot.wip": "what sits in between?",
+  "mot.wip.why": "the crank turns round, the rod turns that into to and fro",
+  "mot.gen": "what has the motor become?",
+  "mot.gen.why": "motion in, electrical energy out",
+  "mot.car": "what is the main difference?",
+  "mot.car.why": "an engine burns fuel, a motor needs current",
+  "mot.buzz": "why does the phone shake?",
+  "mot.buzz.why": "a balanced weight would hardly be felt",
+  "mot.warm": "where does that warmth come from?",
+  "mot.warm.why": "not all of the energy turns into motion",
+  "mot.gear": "what is true for the wheel?",
+  "mot.gear.why": "the motor must go round 3 times for one turn of the wheel"
+ },
+ "tasks": [
+  {
+   "id": "what-move-comes-out",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "groups": {
+     "r": "it goes round and round",
+     "t": "it goes to and fro, or up and down, again and again",
+     "l": "it moves along in one direction"
+    },
+    "items": [
+     {
+      "t": "The blades of a fan",
+      "g": "r",
+      "e": {
+       "t": "mixes-the-moves",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The drum of a dryer",
+      "g": "r",
+      "e": {
+       "t": "mixes-the-moves",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The plate in a microwave",
+      "g": "r",
+      "e": {
+       "t": "mixes-the-moves",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The beaters of a mixer",
+      "g": "r",
+      "e": {
+       "t": "mixes-the-moves",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The blade of a blender",
+      "g": "r",
+      "e": {
+       "t": "mixes-the-moves",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The brush roll of a vacuum cleaner",
+      "g": "r",
+      "e": {
+       "t": "mixes-the-moves",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The bit of a drill",
+      "g": "r",
+      "e": {
+       "t": "mixes-the-moves",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The drum of a cement truck",
+      "g": "r",
+      "e": {
+       "t": "mixes-the-moves",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The wheel of a toy car, as seen from the car",
+      "g": "r",
+      "e": {
+       "t": "mixes-the-moves",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "A shop sign that shows all its sides",
+      "g": "r",
+      "e": {
+       "t": "mixes-the-moves",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The disc in a disc player",
+      "g": "r",
+      "e": {
+       "t": "mixes-the-moves",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The propeller of a model boat",
+      "g": "r",
+      "e": {
+       "t": "mixes-the-moves",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "A windshield wiper",
+      "g": "t",
+      "e": {
+       "r": "only-round",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The needle of a sewing machine",
+      "g": "t",
+      "e": {
+       "r": "only-round",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The blade of a jigsaw",
+      "g": "t",
+      "e": {
+       "r": "only-round",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The head of an oscillating fan",
+      "g": "t",
+      "e": {
+       "r": "only-round",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The arms of a drumming toy bear",
+      "g": "t",
+      "e": {
+       "r": "only-round",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The pistons of an electric air pump",
+      "g": "t",
+      "e": {
+       "r": "only-round",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The rocker of an electric baby swing",
+      "g": "t",
+      "e": {
+       "r": "only-round",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The tail of a wagging toy dog",
+      "g": "t",
+      "e": {
+       "r": "only-round",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The legs of a walking toy robot",
+      "g": "t",
+      "e": {
+       "r": "only-round",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The cutter of an electric hedge trimmer",
+      "g": "t",
+      "e": {
+       "r": "only-round",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The hammer of a toy blacksmith",
+      "g": "t",
+      "e": {
+       "r": "only-round",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The blades of electric hair clippers",
+      "g": "t",
+      "e": {
+       "r": "only-round",
+       "l": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "An elevator on its way up",
+      "g": "l",
+      "e": {
+       "r": "only-round",
+       "t": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "A toy train on a straight track",
+      "g": "l",
+      "e": {
+       "r": "only-round",
+       "t": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "An escalator step on its way up",
+      "g": "l",
+      "e": {
+       "r": "only-round",
+       "t": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "A suitcase on the airport belt",
+      "g": "l",
+      "e": {
+       "r": "only-round",
+       "t": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "A garage door that opens",
+      "g": "l",
+      "e": {
+       "r": "only-round",
+       "t": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The paper that a printer feeds out",
+      "g": "l",
+      "e": {
+       "r": "only-round",
+       "t": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "A robot vacuum crossing the room",
+      "g": "l",
+      "e": {
+       "r": "only-round",
+       "t": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "A car window that slides shut",
+      "g": "l",
+      "e": {
+       "r": "only-round",
+       "t": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "A drone that climbs",
+      "g": "l",
+      "e": {
+       "r": "only-round",
+       "t": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "The curtain that a motor draws shut",
+      "g": "l",
+      "e": {
+       "r": "only-round",
+       "t": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "A ski lift chair on its way up the hill",
+      "g": "l",
+      "e": {
+       "r": "only-round",
+       "t": "mixes-the-moves"
+      }
+     },
+     {
+      "t": "A bus that pulls away from the stop",
+      "g": "l",
+      "e": {
+       "r": "only-round",
+       "t": "mixes-the-moves"
+      }
+     }
+    ],
+    "ask": "mov"
+   },
+   "items": 10
+  },
+  {
+   "id": "how-often-does-the-wheel-turn",
+   "can": "gear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "matchUp",
+   "params": {
+    "ask": "gmo",
+    "pairs": [
+     {
+      "q": "Motor gear 10 teeth, wheel gear 20 teeth. The motor turns 4 times.",
+      "a": "2 turns",
+      "near": [
+       "4 turns",
+       "3 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 10 teeth, wheel gear 20 teeth. The motor turns 14 times.",
+      "a": "7 turns",
+      "near": [
+       "8 turns",
+       "9 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 10 teeth, wheel gear 20 teeth. The motor turns 8 times.",
+      "a": "4 turns",
+      "near": [
+       "3 turns",
+       "2 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 10 teeth, wheel gear 30 teeth. The motor turns 27 times.",
+      "a": "9 turns",
+      "near": [
+       "8 turns",
+       "7 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 10 teeth, wheel gear 30 teeth. The motor turns 18 times.",
+      "a": "6 turns",
+      "near": [
+       "7 turns",
+       "8 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 10 teeth, wheel gear 30 teeth. The motor turns 9 times.",
+      "a": "3 turns",
+      "near": [
+       "2 turns",
+       "9 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 10 teeth, wheel gear 40 teeth. The motor turns 32 times.",
+      "a": "8 turns",
+      "near": [
+       "7 turns",
+       "9 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 10 teeth, wheel gear 40 teeth. The motor turns 20 times.",
+      "a": "5 turns",
+      "near": [
+       "6 turns",
+       "7 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 10 teeth, wheel gear 40 teeth. The motor turns 8 times.",
+      "a": "2 turns",
+      "near": [
+       "8 turns",
+       "3 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 10 teeth, wheel gear 50 teeth. The motor turns 35 times.",
+      "a": "7 turns",
+      "near": [
+       "6 turns",
+       "8 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 10 teeth, wheel gear 50 teeth. The motor turns 20 times.",
+      "a": "4 turns",
+      "near": [
+       "5 turns",
+       "6 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 10 teeth, wheel gear 50 teeth. The motor turns 45 times.",
+      "a": "9 turns",
+      "near": [
+       "8 turns",
+       "7 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 8 teeth, wheel gear 16 teeth. The motor turns 12 times.",
+      "a": "6 turns",
+      "near": [
+       "5 turns",
+       "7 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 8 teeth, wheel gear 16 teeth. The motor turns 6 times.",
+      "a": "3 turns",
+      "near": [
+       "6 turns",
+       "4 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 8 teeth, wheel gear 16 teeth. The motor turns 16 times.",
+      "a": "8 turns",
+      "near": [
+       "7 turns",
+       "6 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 8 teeth, wheel gear 24 teeth. The motor turns 15 times.",
+      "a": "5 turns",
+      "near": [
+       "4 turns",
+       "6 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 8 teeth, wheel gear 24 teeth. The motor turns 6 times.",
+      "a": "2 turns",
+      "near": [
+       "6 turns",
+       "3 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 8 teeth, wheel gear 24 teeth. The motor turns 21 times.",
+      "a": "7 turns",
+      "near": [
+       "6 turns",
+       "5 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 8 teeth, wheel gear 40 teeth. The motor turns 20 times.",
+      "a": "4 turns",
+      "near": [
+       "3 turns",
+       "5 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 8 teeth, wheel gear 40 teeth. The motor turns 45 times.",
+      "a": "9 turns",
+      "near": [
+       "8 turns",
+       "7 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 8 teeth, wheel gear 40 teeth. The motor turns 30 times.",
+      "a": "6 turns",
+      "near": [
+       "5 turns",
+       "4 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 12 teeth, wheel gear 24 teeth. The motor turns 6 times.",
+      "a": "3 turns",
+      "near": [
+       "2 turns",
+       "6 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 12 teeth, wheel gear 24 teeth. The motor turns 16 times.",
+      "a": "8 turns",
+      "near": [
+       "7 turns",
+       "6 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 12 teeth, wheel gear 24 teeth. The motor turns 10 times.",
+      "a": "5 turns",
+      "near": [
+       "4 turns",
+       "3 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 12 teeth, wheel gear 36 teeth. The motor turns 6 times.",
+      "a": "2 turns",
+      "near": [
+       "6 turns",
+       "3 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 12 teeth, wheel gear 36 teeth. The motor turns 21 times.",
+      "a": "7 turns",
+      "near": [
+       "8 turns",
+       "9 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 12 teeth, wheel gear 36 teeth. The motor turns 12 times.",
+      "a": "4 turns",
+      "near": [
+       "3 turns",
+       "2 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 12 teeth, wheel gear 48 teeth. The motor turns 36 times.",
+      "a": "9 turns",
+      "near": [
+       "8 turns",
+       "7 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 12 teeth, wheel gear 48 teeth. The motor turns 24 times.",
+      "a": "6 turns",
+      "near": [
+       "7 turns",
+       "8 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 12 teeth, wheel gear 48 teeth. The motor turns 12 times.",
+      "a": "3 turns",
+      "near": [
+       "2 turns",
+       "4 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 10 teeth, wheel gear 20 teeth. The motor turns 12 times.",
+      "a": "6 turns",
+      "near": [
+       "5 turns",
+       "7 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 8 teeth, wheel gear 16 teeth. The motor turns 14 times.",
+      "a": "7 turns",
+      "near": [
+       "8 turns",
+       "9 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 10 teeth, wheel gear 30 teeth. The motor turns 12 times.",
+      "a": "4 turns",
+      "near": [
+       "3 turns",
+       "2 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 10 teeth, wheel gear 40 teeth. The motor turns 24 times.",
+      "a": "6 turns",
+      "near": [
+       "5 turns",
+       "7 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 12 teeth, wheel gear 48 teeth. The motor turns 28 times.",
+      "a": "7 turns",
+      "near": [
+       "8 turns",
+       "9 turns"
+      ]
+     },
+     {
+      "q": "Motor gear 10 teeth, wheel gear 50 teeth. The motor turns 40 times.",
+      "a": "8 turns",
+      "near": [
+       "7 turns",
+       "6 turns"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "motor-riddles",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mot",
+    "items": [
+     {
+      "id": "hill",
+      "show": "A toy truck with a motor is fast on the floor but too weak for a ramp.",
+      "a": "A much larger gear on the wheels",
+      "no": {
+       "A smaller gear on the wheels": "gear-the-wrong-way",
+       "No gears at all, right on the shaft": "more-of-both"
+      }
+     },
+     {
+      "id": "both",
+      "show": "Rob wants gears that make his car faster and stronger, with the same motor.",
+      "a": "Gears give one or the other",
+      "no": {
+       "Take the largest gears there are": "more-of-both",
+       "Take twice as many gears": "more-of-both"
+      }
+     },
+     {
+      "id": "stuck",
+      "show": "A hair gets caught in the wheel of a toy car. The motor hums, but nothing turns.",
+      "a": "Switch it off and call a grown-up",
+      "no": {
+       "Let it hum until the hair tears": "leaves-it-stuck",
+       "Push the wheel hard while it is on": "leaves-it-stuck"
+      }
+     },
+     {
+      "id": "rev",
+      "show": "In a story, a toy maker sends the current the other way through a car’s small battery motor.",
+      "a": "It drives the other way",
+      "no": {
+       "It drives twice as fast": "motor-makes-energy",
+       "It stands still for good": "motor-makes-energy"
+      }
+     },
+     {
+      "id": "wip",
+      "show": "A motor under the hood spins. The wiper swings to and fro.",
+      "a": "Rods, joined to a crank",
+      "no": {
+       "A second motor that spins backward": "only-round",
+       "Nothing, some motors wag": "only-round"
+      }
+     },
+     {
+      "id": "gen",
+      "show": "You spin the shaft of a small motor by hand. A tiny meter at its wires moves.",
+      "a": "A small generator",
+      "no": {
+       "A battery that fills itself up": "motor-makes-energy",
+       "A gasoline engine": "engine-is-the-same"
+      }
+     },
+     {
+      "id": "car",
+      "show": "One car has a gasoline engine, one an electric motor.",
+      "a": "What they take in: fuel or current",
+      "no": {
+       "Only the electric one has wheels that turn": "engine-is-the-same",
+       "None, both run on current": "engine-is-the-same"
+      }
+     },
+     {
+      "id": "buzz",
+      "show": "A phone buzzes in your hand. Inside, a tiny motor turns a lopsided weight.",
+      "a": "The weight pulls to one side, then the other",
+      "no": {
+       "The motor is broken and rattles": "leaves-it-stuck",
+       "The weight hits the glass": "only-round"
+      }
+     },
+     {
+      "id": "warm",
+      "show": "A fan has run for an hour. Its motor housing is a bit warm.",
+      "a": "From part of the current’s energy",
+      "no": {
+       "The motor made it from nothing": "motor-makes-energy",
+       "The wind from the blades heats it": "motor-makes-energy"
+      }
+     },
+     {
+      "id": "gear",
+      "show": "A motor gear has 10 teeth, the wheel gear 30.",
+      "a": "Three times slower, and stronger",
+      "no": {
+       "Three times faster, and stronger": "more-of-both",
+       "Three times faster, but weaker": "gear-the-wrong-way"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-bump-that-lifts",
+   "can": "cam",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cam": "a round disc with the pencil through its middle",
+      "r": "the strip hardly moves: no bump"
+     },
+     {
+      "cam": "a round disc with the pencil far from its middle",
+      "r": "the strip goes up and down once in each turn"
+     },
+     {
+      "cam": "an egg-shaped disc with the pencil in the middle of its thick end",
+      "r": "the strip rests for a while, then rises and falls quickly"
+     },
+     {
+      "cam": "a disc shaped like a plus sign with round ends, the pencil through its middle",
+      "r": "the strip goes up and down four times in each turn"
+     }
+    ]
+   },
+   "materials": "stiff cardboard, as big as a hand, for the disc | an unsharpened round pencil as the shaft | a cardboard strip as wide as a thumb and as long as a hand | tape",
+   "setup": "the disc: {cam}; you make the hole with a pointed tool and push the pencil through; tape it so that both turn together | your child holds the pencil level with both hands and turns it: your child is the motor | you hold the strip loosely upright so that its lower end rests on the rim of the disc",
+   "ask": "your child bets first: what will the strip do in one turn? | turn slowly, one full round | usual result: {r} | ask: the pencil only spins; where does the up and down come from? | draw a dancer on the strip | ask: which disc would you need for two hops in each turn?",
+   "watch": [
+    {
+     "see": "says: where the rim is far from the shaft, the strip is up",
+     "means": "has found the rule",
+     "next": "ask: draw the disc for one long rest and one quick hop"
+    },
+    {
+     "see": "turns and watches only the hand",
+     "means": "the spin takes all the attention",
+     "next": "ask: watch the strip; when is it highest?"
+    },
+    {
+     "see": "the disc slips on the pencil",
+     "means": "the join is too loose",
+     "next": "more tape; ask: what would a real machine do about that?"
+    },
+    {
+     "see": "the strip slides off the rim",
+     "means": "cardboard is thin",
+     "next": "hold it more upright or fold its end into a small foot"
+    }
+   ],
+   "safety": "you alone make the holes | your child is the motor: no real motor, no battery | tape and card scraps: keep from a child who puts things in the mouth"
+  },
+  {
+   "id": "from-spin-to-job",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a toy bear that beats a drum",
+      "ans": "motor, small gear on large gear to slow it down, a crank or a bump that lifts the arm"
+     },
+     {
+      "job": "a small curtain that opens and shuts",
+      "ans": "motor, gears to slow it, a drum with a cord; a switch that sends the current the other way for the way back"
+     },
+     {
+      "job": "a toy tractor that climbs over books",
+      "ans": "motor, small gear on a large one: slow and strong, wide wheels"
+     },
+     {
+      "job": "a sign that turns once in a minute",
+      "ans": "motor, several pairs of gears one after the other, since the motor is far too quick"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the job: {job}",
+   "ask": "your child draws the motor at the left and the job at the right | then asks: too fast? too weak? wrong kind of move? and draws what must sit in between | you are the motor and spin your finger; follow the drawing and say what each part does to the spin | for you: {ans} | ask: what happens if the last part gets stuck? who switches off?",
+   "watch": [
+    {
+     "see": "asks which move the job needs",
+     "means": "starts at the right end",
+     "next": "ask: how often in a minute?"
+    },
+    {
+     "see": "joins the motor straight to the job",
+     "means": "it is the shortest way",
+     "next": "spin your finger very fast: would the bear like that?"
+    },
+    {
+     "see": "draws two motors",
+     "means": "works too",
+     "next": "ask: could one do both jobs?"
+    }
+   ],
+   "safety": "drawing only: no motor is opened or built in | hair, fingers and cords stay away from anything that spins"
+  }
+ ],
+ "left_out": {
+  "a real motor with a battery": "the motor gets hot when held, blades and wires are a danger; the hand turns the paper machine",
+  "gear sums the other way round": "in gears-and-wheels"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Electric_motor",
+  "https://en.wikipedia.org/wiki/Cam_(mechanism)",
+  "https://en.wikipedia.org/wiki/H-bridge"
+ ]
+}

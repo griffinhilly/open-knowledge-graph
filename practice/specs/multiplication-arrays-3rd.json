@@ -1,0 +1,555 @@
+{
+ "topic": "multiplication-arrays-3rd",
+ "understand": {
+  "quarter": "a quarter turn makes rows into columns; a half turn leaves rows as rows",
+  "same": "turning never changes the number of dots",
+  "cover": "rows of squares cover a rectangle, so × tells how many squares it holds",
+  "reshape": "cut in half and put together, an array can be half as high and twice as wide with the same total"
+ },
+ "can": {
+  "turn": {
+   "claim": "recognize",
+   "does": "says how an array looks after a turn"
+  },
+  "cover": {
+   "claim": "transfer",
+   "does": "finds the squares in a rectangle from its sides"
+  },
+  "reshape": {
+   "claim": "explain",
+   "does": "cuts an array, puts it together in a new shape and says what stayed"
+  },
+  "hole": {
+   "claim": "transfer",
+   "does": "finds the squares when a window is cut out"
+  }
+ },
+ "errors": {
+  "goes-around-instead": {
+   "looks": "gives the way around, so 4 by 7 is 22",
+   "suggests": "may mix up covering and going around",
+   "next": "draw the squares inside and count one row"
+  },
+  "adds-two-sides": {
+   "looks": "adds the two sides, so 4 by 7 is 11",
+   "suggests": "may add the numbers in sight",
+   "next": "draw the squares inside: 4 rows of 7"
+  },
+  "one-row-off": {
+   "looks": "one row or column too many or too few",
+   "suggests": "may slip while counting rows",
+   "next": "write the total so far at the end of each row"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses one that has little to do with the question",
+   "suggests": "may guess",
+   "next": "draw it with dots, then look again"
+  },
+  "mixes-up-near-ones": {
+   "looks": "a quarter turn is taken for a half turn or the other way round, or one number is wrong",
+   "suggests": "may not follow the rows while the sheet turns",
+   "next": "draw it on paper, mark one row and turn the paper"
+  }
+ },
+ "tasks": [
+  {
+   "id": "turn-the-sheet",
+   "can": "turn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "turn",
+    "pairs": [
+     {
+      "q": "4 rows of 7, turned by a quarter turn",
+      "a": "7 rows of 4",
+      "near": [
+       "4 rows of 7",
+       "9 rows of 4"
+      ]
+     },
+     {
+      "q": "4 rows of 7, turned upside down",
+      "a": "4 rows of 7",
+      "near": [
+       "7 rows of 4",
+       "4 rows of 9"
+      ]
+     },
+     {
+      "q": "7 rows of 4, turned by a quarter turn",
+      "a": "4 rows of 7",
+      "near": [
+       "7 rows of 4",
+       "4 rows of 9"
+      ]
+     },
+     {
+      "q": "7 rows of 4, turned upside down",
+      "a": "7 rows of 4",
+      "near": [
+       "4 rows of 7",
+       "9 rows of 4"
+      ]
+     },
+     {
+      "q": "3 rows of 5, turned by a quarter turn",
+      "a": "5 rows of 3",
+      "near": [
+       "3 rows of 5",
+       "8 rows of 3"
+      ]
+     },
+     {
+      "q": "3 rows of 5, turned upside down",
+      "a": "3 rows of 5",
+      "near": [
+       "5 rows of 3",
+       "3 rows of 8"
+      ]
+     },
+     {
+      "q": "5 rows of 3, turned by a quarter turn",
+      "a": "3 rows of 5",
+      "near": [
+       "5 rows of 3",
+       "3 rows of 8"
+      ]
+     },
+     {
+      "q": "5 rows of 3, turned upside down",
+      "a": "5 rows of 3",
+      "near": [
+       "3 rows of 5",
+       "8 rows of 3"
+      ]
+     },
+     {
+      "q": "6 rows of 8, turned by a quarter turn",
+      "a": "8 rows of 6",
+      "near": [
+       "6 rows of 8",
+       "9 rows of 6"
+      ]
+     },
+     {
+      "q": "6 rows of 8, turned upside down",
+      "a": "6 rows of 8",
+      "near": [
+       "8 rows of 6",
+       "6 rows of 9"
+      ]
+     },
+     {
+      "q": "8 rows of 6, turned by a quarter turn",
+      "a": "6 rows of 8",
+      "near": [
+       "8 rows of 6",
+       "6 rows of 9"
+      ]
+     },
+     {
+      "q": "8 rows of 6, turned upside down",
+      "a": "8 rows of 6",
+      "near": [
+       "6 rows of 8",
+       "9 rows of 6"
+      ]
+     },
+     {
+      "q": "2 rows of 9, turned by a quarter turn",
+      "a": "9 rows of 2",
+      "near": [
+       "2 rows of 9",
+       "9 rows of 4"
+      ]
+     },
+     {
+      "q": "2 rows of 9, turned upside down",
+      "a": "2 rows of 9",
+      "near": [
+       "9 rows of 2",
+       "4 rows of 9"
+      ]
+     },
+     {
+      "q": "9 rows of 2, turned by a quarter turn",
+      "a": "2 rows of 9",
+      "near": [
+       "9 rows of 2",
+       "4 rows of 9"
+      ]
+     },
+     {
+      "q": "9 rows of 2, turned upside down",
+      "a": "9 rows of 2",
+      "near": [
+       "2 rows of 9",
+       "9 rows of 4"
+      ]
+     },
+     {
+      "q": "5 rows of 6, turned by a quarter turn",
+      "a": "6 rows of 5",
+      "near": [
+       "5 rows of 6",
+       "3 rows of 5"
+      ]
+     },
+     {
+      "q": "5 rows of 6, turned upside down",
+      "a": "5 rows of 6",
+      "near": [
+       "6 rows of 5",
+       "5 rows of 3"
+      ]
+     },
+     {
+      "q": "6 rows of 5, turned by a quarter turn",
+      "a": "5 rows of 6",
+      "near": [
+       "6 rows of 5",
+       "5 rows of 3"
+      ]
+     },
+     {
+      "q": "6 rows of 5, turned upside down",
+      "a": "6 rows of 5",
+      "near": [
+       "5 rows of 6",
+       "3 rows of 5"
+      ]
+     },
+     {
+      "q": "3 rows of 8, turned by a quarter turn",
+      "a": "8 rows of 3",
+      "near": [
+       "3 rows of 8",
+       "8 rows of 6"
+      ]
+     },
+     {
+      "q": "3 rows of 8, turned upside down",
+      "a": "3 rows of 8",
+      "near": [
+       "8 rows of 3",
+       "6 rows of 8"
+      ]
+     },
+     {
+      "q": "8 rows of 3, turned by a quarter turn",
+      "a": "3 rows of 8",
+      "near": [
+       "8 rows of 3",
+       "6 rows of 8"
+      ]
+     },
+     {
+      "q": "8 rows of 3, turned upside down",
+      "a": "8 rows of 3",
+      "near": [
+       "3 rows of 8",
+       "8 rows of 6"
+      ]
+     },
+     {
+      "q": "4 rows of 9, turned by a quarter turn",
+      "a": "9 rows of 4",
+      "near": [
+       "4 rows of 9",
+       "7 rows of 4"
+      ]
+     },
+     {
+      "q": "4 rows of 9, turned upside down",
+      "a": "4 rows of 9",
+      "near": [
+       "9 rows of 4",
+       "4 rows of 7"
+      ]
+     },
+     {
+      "q": "9 rows of 4, turned by a quarter turn",
+      "a": "4 rows of 9",
+      "near": [
+       "9 rows of 4",
+       "4 rows of 7"
+      ]
+     },
+     {
+      "q": "9 rows of 4, turned upside down",
+      "a": "9 rows of 4",
+      "near": [
+       "4 rows of 9",
+       "7 rows of 4"
+      ]
+     },
+     {
+      "q": "5 rows of 7, turned by a quarter turn",
+      "a": "7 rows of 5",
+      "near": [
+       "5 rows of 7",
+       "7 rows of 2"
+      ]
+     },
+     {
+      "q": "5 rows of 7, turned upside down",
+      "a": "5 rows of 7",
+      "near": [
+       "7 rows of 5",
+       "2 rows of 7"
+      ]
+     },
+     {
+      "q": "7 rows of 5, turned by a quarter turn",
+      "a": "5 rows of 7",
+      "near": [
+       "7 rows of 5",
+       "2 rows of 7"
+      ]
+     },
+     {
+      "q": "7 rows of 5, turned upside down",
+      "a": "7 rows of 5",
+      "near": [
+       "5 rows of 7",
+       "7 rows of 2"
+      ]
+     },
+     {
+      "q": "6 rows of 9, turned by a quarter turn",
+      "a": "9 rows of 6",
+      "near": [
+       "6 rows of 9",
+       "8 rows of 6"
+      ]
+     },
+     {
+      "q": "6 rows of 9, turned upside down",
+      "a": "6 rows of 9",
+      "near": [
+       "9 rows of 6",
+       "6 rows of 8"
+      ]
+     },
+     {
+      "q": "9 rows of 6, turned by a quarter turn",
+      "a": "6 rows of 9",
+      "near": [
+       "9 rows of 6",
+       "6 rows of 8"
+      ]
+     },
+     {
+      "q": "9 rows of 6, turned upside down",
+      "a": "9 rows of 6",
+      "near": [
+       "6 rows of 9",
+       "8 rows of 6"
+      ]
+     },
+     {
+      "q": "2 rows of 7, turned by a quarter turn",
+      "a": "7 rows of 2",
+      "near": [
+       "2 rows of 7",
+       "7 rows of 4"
+      ]
+     },
+     {
+      "q": "2 rows of 7, turned upside down",
+      "a": "2 rows of 7",
+      "near": [
+       "7 rows of 2",
+       "4 rows of 7"
+      ]
+     },
+     {
+      "q": "7 rows of 2, turned by a quarter turn",
+      "a": "2 rows of 7",
+      "near": [
+       "7 rows of 2",
+       "4 rows of 7"
+      ]
+     },
+     {
+      "q": "7 rows of 2, turned upside down",
+      "a": "7 rows of 2",
+      "near": [
+       "2 rows of 7",
+       "7 rows of 4"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-squares-inside",
+   "can": "cover",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "rect",
+   "params": {
+    "asks": [
+     "area"
+    ],
+    "as": [
+     "sides"
+    ],
+    "side": [
+     3,
+     9
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "cut-it-and-tape-it",
+   "can": "reshape",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": 4,
+      "c": 6,
+      "ans": "2 rows of 12 | 4 × 6 = 24 and 2 × 12 = 24"
+     },
+     {
+      "r": 6,
+      "c": 5,
+      "ans": "3 rows of 10 | 6 × 5 = 30 and 3 × 10 = 30"
+     },
+     {
+      "r": 10,
+      "c": 4,
+      "ans": "5 rows of 8 | 10 × 4 = 40 and 5 × 8 = 40"
+     },
+     {
+      "r": 8,
+      "c": 3,
+      "ans": "4 rows of 6 | 8 × 3 = 24 and 4 × 6 = 24"
+     },
+     {
+      "r": 6,
+      "c": 7,
+      "ans": "3 rows of 14 | 6 × 7 = 42 and 3 × 14 = 42"
+     }
+    ]
+   },
+   "materials": "squared paper | blunt scissors | tape",
+   "setup": "your child draws a block of squares, {r} rows and {c} columns, and cuts it out",
+   "ask": "say: cut it so that the top half of the rows is one piece and the bottom half the other | lay the two pieces side by side and tape them | ask: how many rows now? how many columns? how many squares? | write both with × | ask: what happened to each number? why is the total the same? | answer: {ans} | half as many rows, twice as many in each",
+   "watch": [
+    {
+     "see": "says that one number was halved and the other doubled",
+     "means": "may see why such facts are equal",
+     "next": "ask: what if you cut from top to bottom and put the pieces one under the other?"
+    },
+    {
+     "see": "expects a new total",
+     "means": "may think that a new shape holds a new amount",
+     "next": "count one piece; was any square thrown away?"
+    },
+    {
+     "see": "counts the squares one by one",
+     "means": "fine to be sure",
+     "next": "ask: how many in one row now?"
+    }
+   ],
+   "safety": "scissors: blunt, and your child sits down to cut | paper cards and squares: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "a-wall-with-a-window",
+   "can": "hole",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": 5,
+      "c": 8,
+      "a": 2,
+      "b": 3,
+      "ans": "5 × 8 = 40, the window 2 × 3 = 6, and 40 − 6 = 34"
+     },
+     {
+      "r": 6,
+      "c": 7,
+      "a": 2,
+      "b": 2,
+      "ans": "6 × 7 = 42, the window 2 × 2 = 4, and 42 − 4 = 38"
+     },
+     {
+      "r": 4,
+      "c": 9,
+      "a": 2,
+      "b": 4,
+      "ans": "4 × 9 = 36, the window 2 × 4 = 8, and 36 − 8 = 28"
+     },
+     {
+      "r": 7,
+      "c": 6,
+      "a": 3,
+      "b": 2,
+      "ans": "7 × 6 = 42, the window 3 × 2 = 6, and 42 − 6 = 36"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil | crayon",
+   "setup": "draw a wall of squares, {r} rows and {c} columns | somewhere inside color a window, {a} rows and {b} columns",
+   "ask": "say: each square is a tile, but there are no tiles in the window | ask: how many tiles are on the wall? find it without counting each one | then: is there another way? | answer: {ans} | adding pieces around the window is right too",
+   "watch": [
+    {
+     "see": "takes the window from the whole wall",
+     "means": "may see two arrays, one inside the other",
+     "next": "ask: what if the window moves to the corner?"
+    },
+    {
+     "see": "adds rows or blocks around the window",
+     "means": "right | another good way",
+     "next": "do the other way as a check"
+    },
+    {
+     "see": "gives the whole wall or only the window",
+     "means": "may stop after the first ×",
+     "next": "ask: where are there no tiles?"
+    },
+    {
+     "see": "takes away the edge of the window only",
+     "means": "may count around, not inside",
+     "next": "color each square of the window and count"
+    }
+   ],
+   "safety": "crayon bits: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "which number counts rows": "multiplication-introduction-arrays",
+  "cutting to make a fact easier": "multiplication-strategies-arrays-3rd",
+  "measuring in real units": "area-of-rectangles"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/media/ibwedpdp/pska-mult-q4.pdf",
+  "https://im.kendallhunt.com/K5/teachers/grade-3/unit-4/lesson-11/lesson.html",
+  "https://files.eric.ed.gov/fulltext/EJ1281074.pdf"
+ ],
+ "lines": {
+  "turn": "A sheet with dots is turned. What do you see then?",
+  "turn.why": "after a quarter turn the old columns lie across, so they are the new rows; upside down, rows are still rows; no dot comes or goes"
+ }
+}

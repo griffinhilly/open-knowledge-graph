@@ -1,0 +1,228 @@
+{
+ "title": "Step-by-step instructions",
+ "intro": "Your child is learning that an algorithm is a list of clear steps that leads to a goal. Some steps may trade places, a step can ask \"if,\" and a step can send you back.",
+ "errors": {
+  "skips-the-if": {
+   "means": "Your child may be reading only the plain steps.",
+   "next": "Put a finger on each step, and at the \"if\" ask, \"Yes or no?\""
+  },
+  "does-the-if-anyway": {
+   "means": "Your child may read the \"if\" step as an order.",
+   "next": "Ask, \"Is it true just now?\" If not, go on."
+  },
+  "stops-too-soon": {
+   "means": "A round is easy to lose.",
+   "next": "Write the number down after each step."
+  },
+  "goes-round-too-often": {
+   "means": "Your child may be checking only after going on.",
+   "next": "Ask the question of the step before each new round."
+  },
+  "skips-the-loop": {
+   "means": "Your child may read from top to bottom only once.",
+   "next": "Draw an arrow back to the step."
+  },
+  "mixes-up-the-steps": {
+   "means": "Your child may be in a hurry.",
+   "next": "Cover the steps that are not on yet."
+  },
+  "counts-wrong": {
+   "means": "This is most likely a slip in counting.",
+   "next": "Do it with beads or on paper."
+  },
+  "misses-what-is-needed": {
+   "means": "Your child may not picture that one step needs the other.",
+   "next": "Act it out in the swapped order."
+  },
+  "keeps-the-usual-order": {
+   "means": "Habit feels like a rule.",
+   "next": "Ask, \"What would go wrong the other way round?\""
+  }
+ },
+ "tasks": {
+  "run-the-steps": {
+   "title": "Run the steps",
+   "about": "This checks whether your child can run steps with an if or a loop and say what comes out."
+  },
+  "trade-places": {
+   "title": "Can they trade places?",
+   "about": "This checks whether your child can tell which steps may trade places."
+  },
+  "test-run": {
+   "title": "Test run",
+   "materials": "Paper, pencils, and books or colored slips.",
+   "setup": "The job is to {job}. Your child does it once and notices each move.",
+   "say": "\"Write numbered steps, one thing in each. Put if at the start of at least one step.\" You do exactly what is written, and where you have to guess, you guess badly. Your child does not talk, only makes a mark where it goes wrong. Things to look at: {look} Then your child mends the first marked step, and you run it again. Ask, \"Which step did you think nobody needed?\"",
+   "watch": [
+    {
+     "see": "Mends one step and tests again.",
+     "means": "Your child works as programmers do.",
+     "next": "Ask, \"Could a stranger do it now?\""
+    },
+    {
+     "see": "Shows it with the hands.",
+     "means": "The words are still missing.",
+     "next": "Ask your child to put their hands under the table and say only words."
+    },
+    {
+     "see": "Is annoyed that you act silly.",
+     "means": "This happens fast.",
+     "next": "Swap: your child is the robot and may be as silly."
+    },
+    {
+     "see": "Writes ten tiny steps for one move.",
+     "means": "Your child is very exact.",
+     "next": "Ask, \"Which ones could be one step for somebody who knows how?\""
+    }
+   ],
+   "safety": "Paper and books only: no knife, no stove, no real food with nuts. Blunt scissors, sitting down."
+  },
+  "find-the-first-wrong-step": {
+   "title": "Find the first wrong step",
+   "materials": "Paper and pencil, and coins or slips to act it out if you like.",
+   "setup": "The goal is this: {goal}. The steps are: {st}",
+   "say": "\"Something is wrong here. Run the steps with a finger, and write down what is there after each one. Stop at the first step that goes wrong.\" Answer: {bug}. Your child mends it with as few changes as possible and runs it again. Then your child hides one mistake in a list for you.",
+   "watch": [
+    {
+     "see": "Runs it step by step.",
+     "means": "Your child finds the place, not only the mistake.",
+     "next": "Ask, \"What would come out without the change?\""
+    },
+    {
+     "see": "Sees that it is wrong, and rewrites it all.",
+     "means": "Your child knows the goal well.",
+     "next": "Ask, \"Which single word would do?\""
+    },
+    {
+     "see": "Says that it is right.",
+     "means": "Your child reads what was meant, not what is there.",
+     "next": "Be the robot and do it aloud."
+    },
+    {
+     "see": "Finds another way to mend it.",
+     "means": "There can be several ways.",
+     "next": "Run both and ask, \"Do both reach the goal?\""
+    }
+   ],
+   "safety": "On paper. No coins or other small things if a child under 3 or one who mouths things is near."
+  },
+  "for-every-start": {
+   "title": "For every start",
+   "materials": "Number cards, books or slips, and paper.",
+   "setup": "The job is to {job}. Nobody tells how many there are.",
+   "say": "\"Do the job once with four or five things and say aloud what you do. Then write steps that use if and go back to. The steps must also work with three things and with ten.\" You try to break them: nothing there, only one, two alike. Your child mends the steps. Ask, \"How do the steps know when to stop?\"",
+   "watch": [
+    {
+     "see": "Has a step that says when to stop.",
+     "means": "Your child thinks of each possible start.",
+     "next": "Ask, \"And if there is only one?\""
+    },
+    {
+     "see": "Writes \"take the red book, then the blue one.\"",
+     "means": "That fits this pile and no other.",
+     "next": "Mix in new books and run it again."
+    },
+    {
+     "see": "Says to just look which is smallest.",
+     "means": "Our eyes do it at once.",
+     "next": "Cover the cards so that only two are open at a time."
+    },
+    {
+     "see": "Gets stuck at two alike.",
+     "means": "This is a hard case.",
+     "next": "Ask, \"Does it matter which of the two you take?\""
+    }
+   ],
+   "safety": "Light books from a low place. No small things if a child under 3 or one who mouths things is near."
+  }
+ },
+ "lines": {
+  "run.q1": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q1.why": "6 plus 5 makes 11. That is more than 9, so take away 3. You get 8.",
+  "run.q2": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q2.why": "2 plus 4 makes 6. That is not more than 9, so step 3 does nothing.",
+  "run.q3": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q3.why": "8 plus 7 makes 15. That is more than 12, so take away 5. You get 10.",
+  "run.q4": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q4.why": "3 plus 6 makes 9. That is not more than 12, so step 3 does nothing.",
+  "run.q5": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q5.why": "10 plus 4 makes 14. That is more than 13, so take away 6. You get 8.",
+  "run.q6": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q6.why": "5 plus 5 makes 10. That is not more than 13, so step 3 does nothing.",
+  "run.q7": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q7.why": "12 plus 9 makes 21. That is more than 20, so take away 4. You get 17.",
+  "run.q8": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q8.why": "7 plus 8 makes 15. That is not more than 20, so step 3 does nothing.",
+  "run.q9": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q9.why": "15 plus 6 makes 21. That is more than 18, so take away 10. You get 11.",
+  "run.q10": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q10.why": "4 plus 11 makes 15. That is not more than 18, so step 3 does nothing.",
+  "run.q11": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q11.why": "You get 2, 5, 8, 11. The first one above 10 is 11.",
+  "run.q12": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q12.why": "You get 1, 5, 9, 13. The first one above 12 is 13.",
+  "run.q13": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q13.why": "You get 5, 7, 9, 11. The first one above 10 is 11.",
+  "run.q14": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q14.why": "You get 3, 8, 13, 18, 23. The first one above 20 is 23.",
+  "run.q15": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q15.why": "You get 4, 8, 12, 16. The first one above 15 is 16.",
+  "run.q16": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q16.why": "You get 10, 16, 22, 28. The first one above 25 is 28.",
+  "run.q17": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q17.why": "You get 6, 13, 20, 27, 34. The first one above 30 is 34.",
+  "run.q18": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q18.why": "You get 0, 8, 16, 24, 32. The first one above 30 is 32.",
+  "run.q19": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q19.why": "You get 7, 10, 13, 16. The first one above 14 is 16.",
+  "run.q20": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q20.why": "You get 1, 10, 19, 28, 37, 46. The first one above 40 is 46.",
+  "run.q21": "How many beads are on the string? Tap one. Then tap the check mark.",
+  "run.q21.why": "One round has 3 beads. 4 rounds have 12.",
+  "run.q22": "How many beads are on the string? Tap one. Then tap the check mark.",
+  "run.q22.why": "One round has 5 beads. 3 rounds have 15.",
+  "run.q23": "How many beads are on the string? Tap one. Then tap the check mark.",
+  "run.q23.why": "One round has 5 beads. 5 rounds have 25.",
+  "run.q24": "How many beads are on the string? Tap one. Then tap the check mark.",
+  "run.q24.why": "One round has 4 beads. 6 rounds have 24.",
+  "run.q25": "How many beads are on the string? Tap one. Then tap the check mark.",
+  "run.q25.why": "One round has 6 beads. 2 rounds have 12.",
+  "run.q26": "How many beads are on the string? Tap one. Then tap the check mark.",
+  "run.q26.why": "One round has 6 beads. 4 rounds have 24.",
+  "run.q27": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q27.why": "You keep the larger one each time, so at the end you hold the largest: 9.",
+  "run.q28": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q28.why": "You keep the smaller one each time, so at the end you hold the smallest: 3.",
+  "run.q29": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q29.why": "You keep the larger one each time, so at the end you hold the largest: 15.",
+  "run.q30": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q30.why": "You keep the smaller one each time, so at the end you hold the smallest: 3.",
+  "run.q31": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q31.why": "You keep the larger one each time, so at the end you hold the largest: 20.",
+  "run.q32": "Which number do you say? Tap one. Then tap the check mark.",
+  "run.q32.why": "You keep the smaller one each time, so at the end you hold the smallest: 1.",
+  "run.q33": "How many times do you knock? Tap one. Then tap the check mark.",
+  "run.q33.why": "You knock two times: the first time, and once more.",
+  "run.q34": "How many parts do the folds make? Tap one. Then tap the check mark.",
+  "run.q34.why": "Each fold doubles the parts: 2, 4, 8.",
+  "run.q35": "How many lines do you draw? Tap one. Then tap the check mark.",
+  "run.q35.why": "Four equal lines with four quarter turns close up to a square.",
+  "swap": "Could these two steps trade places? Tap one. Then tap the check mark.",
+  "swap.n": "The second step needs what the first one has done, or it would undo it.",
+  "swap.y": "Neither of the two needs the other one.",
+  "swap.r1": "A sock does not go on over a shoe the usual way.",
+  "swap.r5": "Without peeling there is no peeled banana.",
+  "swap.r6": "Start with 10. Take off 3 and double: 14. Double and take off 3: 17.",
+  "swap.r7": "You would write the old number.",
+  "swap.r8": "You would end somewhere else.",
+  "swap.r11": "You need to know how many there are.",
+  "swap.r12": "The heart would be only half.",
+  "swap.r16": "The shuffling is for the deal.",
+  "swap.r20": "8 more in either order.",
+  "swap.r25": "On straight streets you end at the same corner.",
+  "swap.r26": "Both end up in the flour.",
+  "swap.r30": "Times 2 and times 5 is times 10 either way.",
+  "swap.r35": "6 less in either order.",
+  "swap.r36": "Many people do it in one order, but either works."
+ }
+}

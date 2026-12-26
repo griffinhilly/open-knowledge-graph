@@ -1,0 +1,138 @@
+{
+ "title": "Warm things grow",
+ "intro": "Your child is learning that most things get a tiny bit bigger when they warm up and a tiny bit smaller when they cool.",
+ "errors": {
+  "warm-and-cold-swapped": {
+   "means": "Clothes shrink in a hot wash, which may mislead your child into saying that warm things shrink or cold things grow.",
+   "next": "Ask, \"Does the liquid in a thermometer go up or down on a hot day?\""
+  },
+  "water-is-like-the-rest": {
+   "means": "Most things do shrink in the cold, so your child may think freezing water shrinks.",
+   "next": "Ask, \"Does ice float or sink?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and work it out again, slowly."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "new-stuff-comes-in": {
+   "means": "Bigger often means more, so your child may think something is added when a thing grows.",
+   "next": "Ask, \"Where would the new stuff come from?\""
+  },
+  "particles-swell": {
+   "means": "It is the nearest picture, so your child may think the particles themselves grow.",
+   "next": "Ask, \"What changes, the dancers or the room between them?\""
+  },
+  "solids-stay-put": {
+   "means": "One cannot see it, so your child may think solid things keep their size.",
+   "next": "Ask, \"Why do bridges have gaps?\""
+  },
+  "every-gap-is-for-heat": {
+   "means": "The rule is new and handy, so your child may explain any gap with heat.",
+   "next": "Ask, \"What else could a gap be for?\""
+  },
+  "too-small-to-matter": {
+   "means": "A hair’s width seems like nothing, so your child may think such a small change does nothing.",
+   "next": "Ask, \"And if the bridge is very long?\""
+  }
+ },
+ "tasks": {
+  "bigger-or-smaller": {
+   "title": "Bigger or smaller?",
+   "about": "This checks whether your child can tell whether a thing gets bigger or smaller as it warms, cools, freezes or melts."
+  },
+  "how-much-longer": {
+   "title": "How much longer?",
+   "about": "This checks whether your child can work out how much longer a steel length gets."
+  },
+  "room-to-grow": {
+   "title": "Room to grow",
+   "about": "This checks whether your child can explain growing and shrinking with particles and with gaps."
+  },
+  "the-film-that-rises": {
+   "title": "The film that rises",
+   "materials": "An empty, dry plastic bottle, stiff, without its cap, and a flat plastic saucer with water and a good squirt of dish soap. For the second version, a plastic bowl of cold tap water.",
+   "setup": "The start: {first}.",
+   "say": "Ask, \"Will the soap film rise, sink or stay?\" Your child dips the mouth of the bottle into the soap water, so that a flat film closes it. Now {then}. Wait a minute or two and look from the side, not from above. Usual result: {r}. Ask, \"Did any air get in or out?\" No, the film shuts it in. Ask, \"So what changed?\" Do it once more the other way round.",
+   "watch": [
+    {
+     "see": "Says the same air takes more room.",
+     "means": "Your child has the idea.",
+     "next": "Ask, \"What do its particles do differently?\""
+    },
+    {
+     "see": "Says warm air rises, and that is why.",
+     "means": "That is a good thought, and it often is so.",
+     "next": "Ask, \"What if the bottle lay on its side?\" Try it: the film moves out there too."
+    },
+    {
+     "see": "Sees the film move when the bottle is squeezed.",
+     "means": "A hand squeezes and warms at once.",
+     "next": "Let it stand by itself. Then nobody can say it was the hand."
+    },
+    {
+     "see": "The film bursts at once.",
+     "means": "The rim is dry or there is too little soap.",
+     "next": "Wet the rim first and add more soap."
+    }
+   ],
+   "safety": "Use plastic, not glass. Use cold and room-warm water only: no hot water and no flame. Soap water is not for drinking. If it gets in the eyes, rinse with lukewarm water. Stay beside your child. Empty saucer and bowl at once after and wipe the floor."
+  },
+  "a-bridge-for-all-seasons": {
+   "title": "A bridge for all seasons",
+   "materials": "A strip of stiff paper as the bridge, two books lying flat as banks, and paper to draw on.",
+   "setup": "The bridge is {day}.",
+   "say": "Your child lays the strip between the banks and leaves the gap they think right. Then you name a season, and your child shows with hands and strip what the bridge does. Ask, \"What happens if there is no gap?\" Push the strip gently from both ends: it bends up. Answer: {ans}. Then your child draws the same place twice, in January and in July.",
+   "watch": [
+    {
+     "see": "Asks on which day it is measured.",
+     "means": "Your child thinks of warm and cold as before and after.",
+     "next": "Ask, \"What else grows and shrinks at your house?\""
+    },
+    {
+     "see": "Leaves the widest gap for the hot day.",
+     "means": "This is easily mixed up.",
+     "next": "Ask, \"Is the bridge long or short today?\""
+    },
+    {
+     "see": "Thinks the gap is a fault.",
+     "means": "Gaps look unfinished.",
+     "next": "Ask, \"What would a car feel, and why did they leave it anyway?\""
+    }
+   ],
+   "safety": "Use the paper model only. For real joints, look at photos, never from the roadway or near rails."
+  }
+ },
+ "lines": {
+  "big": "The change in size may be tiny. What happens to it? Tap one. Then tap the check mark.",
+  "big.b": "It gets warmer, so its particles jiggle more and take up more room.",
+  "big.s": "It gets cooler, so its particles jiggle less and take up less room.",
+  "big.ice": "Water is the odd one. As ice it takes about one tenth more room.",
+  "big.melt": "Ice takes more room than the water it came from.",
+  "lon": "Steel 100 meters long grows about 1 millimeter for each degree Celsius. How much longer does it get? Tap one. Then tap the check mark.",
+  "lon.why": "Take the degrees times the number of hundreds of meters.",
+  "gro.part": "What happened inside? Tap one. Then tap the check mark.",
+  "gro.part.why": "These are the same particles, with a bit more room for each.",
+  "gro.scale": "What does the scale show? Tap one. Then tap the check mark.",
+  "gro.scale.why": "Nothing came in and nothing went out.",
+  "gro.joint": "In which season is the gap widest? Tap one. Then tap the check mark.",
+  "gro.joint.why": "In the cold the bridge is shortest, so more gap is left.",
+  "gro.sag": "What may go wrong in winter? Tap one. Then tap the check mark.",
+  "gro.sag.why": "Cooling makes the wire shorter, so it needs some slack.",
+  "gro.groove": "What are they mostly for? Tap one. Then tap the check mark.",
+  "gro.groove.why": "Concrete shrinks as it dries and cools. The thin places crack first, where nobody sees it.",
+  "gro.gas": "Which one grows most? Tap one. Then tap the check mark.",
+  "gro.gas.why": "Gases grow most, liquids less and solids least.",
+  "gro.float": "What does that tell about ice? Tap one. Then tap the check mark.",
+  "gro.float.why": "The same stuff spread over more room is lighter for its size.",
+  "gro.bottle": "What may happen? Tap one. Then tap the check mark.",
+  "gro.bottle.why": "Ice needs more room than water, so never freeze a full or closed bottle.",
+  "gro.long": "Which one grows more? Tap one. Then tap the check mark.",
+  "gro.long.why": "Each meter grows a little, and the rail has a hundred of them.",
+  "gro.tight": "What may happen on a very hot day? Tap one. Then tap the check mark.",
+  "gro.tight.why": "It wants to grow and has no room."
+ }
+}

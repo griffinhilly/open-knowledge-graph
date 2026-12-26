@@ -22,25 +22,35 @@ status: validated
 # Testing and Improving
 
 ## Core Idea
-Testing means trying out a prototype to see if it actually solves the problem, and improving means using what you learned from testing to make the design better. Good testing is fair and specific: you test one thing at a time, measure the results, and compare them to your goal. When something does not work, you do not throw away the whole design — you figure out exactly what failed and fix just that part. This cycle of test-learn-improve is called iteration, and it is the engine of engineering. The best designs are not the ones that worked perfectly the first time; they are the ones that were improved the most times.
+**Testing** means: try it out and see whether it meets the goal. Set the goal before. **Improving** means: look where it failed, change one thing, and run the same test again. Then you know whether that change helped. Go round until the goal is met. Every round tells you something, also one that goes wrong.
 
 ## How It's Best Learned
-After students build prototypes, have them write down what they expect will happen before testing (a prediction). Then test and record actual results. Compare prediction to reality — the gap is where learning happens. Require students to identify one specific thing to change (not "make it better" but "make the base wider so it does not tip"). Then rebuild, retest, and compare. Two or three rounds of this cycle teach the iterative mindset better than any lecture.
+1. Make a paper spinner from a strip two fingers wide. Cut it from the top to the middle, fold one half to the front and one to the back, and clip the lower end.
+2. Set a goal: it lands on a sheet of paper. Then a number: how many of five drops?
+3. With feet on the floor and arm up, let go. Write down five results.
+4. Look: how does it miss?
+5. Write one sentence: I change ..., because ... "Make it better" is only a wish: say what your hands will do. Change only that.
+6. Do the same five drops again. Better, worse or too close to tell?
+7. Keep the better one and go round again.
+
+Stuck? Ask: what exactly went wrong, and where?
+
+Use no chair, no stairs and no window. The paper clip is a choking risk for a child under 3 or one who mouths things. Use blunt scissors, sitting down.
 
 ## Common Misconceptions
 - If something fails, start over from scratch. (Most of the time, you only need to change one or two things. Starting over wastes the good parts of your design.)
 - Testing means just trying it once to see if it works. (Good testing means testing multiple times, testing specific features, and measuring results — not just a single pass/fail check.)
-- A good engineer gets things right on the first try. (No engineer does. Iteration is not a sign of failure; it is the standard process.)
+- The wrong idea: a good builder gets it right at once. Right: that happens now and then, but nobody counts on it. Going round several times is the normal way.
 - Improving means changing everything. (Good improvement is targeted — change one thing at a time so you know what actually helped.)
 
 ## Questions
 
 ```yaml
-- question: "Your paper bridge held 15 pennies but your goal was 30. What is the best next step?"
+- question: "Your paper bridge holds 15 coins and folds in the middle each time. The goal is 30. What is the best next step?"
   type: multiple-choice
-  options: ["Give up because the design failed", "Build a completely different bridge from scratch", "Look at where the bridge bent or broke, change that part, and test again", "Add more pennies and hope it holds"]
+  options: ["Build a completely different bridge", "Lay on the 30 coins all at once", "Stiffen the middle, then test again", "Change paper, folds and length together"]
   answer: 2
-  explanation: "The bridge held 15 pennies — it is halfway to the goal, not a failure. The smart engineering move is to observe where it bent or broke, strengthen that specific part, and retest. Starting over throws away the parts that already worked. Adding more pennies without changing anything will just break the bridge."
+  explanation: "The test shows where it is weak. Change that one thing, and the next test tells you whether it helped."
 
 - question: "When improving a design, you should change as many things as possible at once to save time."
   type: true-false
@@ -54,12 +64,18 @@ After students build prototypes, have them write down what they expect will happ
 ```
 
 ## Explainer
-You have built a prototype. Now comes the moment of truth: **does it actually work?** Testing answers this question, but good testing is more specific than just "try it and see." Good testing means deciding *what* you are testing, *how* you will measure success, and *what* you will do with the results.
+You have built a first model. Does it work? Find out in five steps.
 
-Before you test, write down your **prediction**: what do you think will happen? Maybe your bridge prototype will hold 25 pennies, or your egg drop container will survive a three-foot fall. Having a prediction before testing forces you to think carefully about your design, and comparing prediction to reality is where the most learning happens. If your bridge held 25 pennies and you predicted 25, great — your understanding matches reality. If it held only 8, something important is different from what you expected, and figuring out what teaches you more than success would.
+1. **Goal:** say before the test what counts as good: it lands on the sheet 5 times out of 5.
+2. **Bet:** write what you think will happen.
+3. **Test:** the same way each time, several goes, and write each one down.
+4. **Look:** where did it bend, tip or slip? The place tells you what to mend.
+5. **Change** one thing, and test again.
 
-When your prototype does not meet the goal — and it usually will not on the first try — the next step is not to throw it away. The next step is to **observe carefully**. Where exactly did it fail? Did the bridge bend in the middle or collapse at the ends? Did the egg container crack on one side? The location and type of failure tells you exactly what to fix. If the bridge bent in the middle, you need to add support there. If it collapsed at the ends, the connections need to be stronger. A specific diagnosis leads to a specific fix.
+Why only one? If you change paper, folds and length together and it gets better, you do not know which one helped. One of them may even have done harm.
 
-Now comes **improvement**: change one thing, rebuild that part, and test again. The key rule is to change **one thing at a time**. If you change the material, the shape, and the size all at once, and the design gets better, you have no idea which change helped. Maybe two of the three changes actually made things worse, but the third one was so good it compensated. By changing one variable at a time, you learn what actually matters.
+Here is an example with the spinner. Round 1: 1 of 5 drops lands on the sheet, and it drifts to the left. Round 2: the clip is set straight, 3 of 5. Round 3: both wings are folded at the same height, 5 of 5. The goal is met.
 
-This cycle — test, observe, diagnose, fix, retest — is called **iteration**, and it is the most powerful idea in engineering. Every product you use daily went through this cycle many times. Your phone, your sneakers, your bicycle — none of them worked well in their first version. They were tested, broken, fixed, tested again, broken again, and fixed again until they were good enough to use. The best engineers are not the ones who get it right the first time. They are the ones who learn the most from each round of testing.
+Be careful with luck: 3 and 4 of 5 are nearly the same, and three goes tell more than one. A round that goes worse is useful too: undo it and write it down.
+
+Going round like this is called **iteration**. The Wright brothers did it with small wings in a wind box and changed one thing from wing to wing.

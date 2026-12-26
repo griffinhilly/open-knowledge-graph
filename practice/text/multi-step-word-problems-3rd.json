@@ -1,0 +1,195 @@
+{
+ "title": "Stories with two steps",
+ "intro": "Your child is learning that some stories need two steps, with a number in the middle that nobody tells. The question decides how many steps there are.",
+ "errors": {
+  "stops-after-one-step": {
+   "means": "Your child may be stopping after the first step.",
+   "next": "Read the question again and ask, \"Is that what it asks?\""
+  },
+  "leaves-a-step-out": {
+   "means": "Your child may be taking the first and the last number only.",
+   "next": "Cross out each part of the story when it is done."
+  },
+  "adds-all-the-numbers": {
+   "means": "Your child may not yet be picturing what happens.",
+   "next": "Act it out and ask, \"Does it grow or shrink here?\""
+  },
+  "turns-a-step-round": {
+   "means": "Your child may be mixing up the direction.",
+   "next": "Ask, \"Are there more or fewer afterward?\""
+  },
+  "counts-the-numbers": {
+   "means": "Your child may think every number must be used.",
+   "next": "Ask, \"Which numbers does the question need?\""
+  },
+  "sees-a-step-too-many": {
+   "means": "Your child may be unsure what a step is.",
+   "next": "Write the sum together and ask, \"Is it done after one line?\""
+  },
+  "misses-the-middle-number": {
+   "means": "Your child may be doing the first sum that comes to mind.",
+   "next": "Ask, \"Which two numbers would you use? Do you have both?\""
+  }
+ },
+ "tasks": {
+  "how-many-at-the-end": {
+   "title": "How many at the end?",
+   "about": "This checks whether your child can answer a story with two steps."
+  },
+  "one-step-or-two": {
+   "title": "One step or two?",
+   "about": "This checks whether your child can say how many steps are needed."
+  },
+  "walk-it-back": {
+   "title": "Walk it back",
+   "materials": "You need paper and a pencil.",
+   "setup": "Read it out: {q}",
+   "say": "Ask, \"How many were there at first?\" Say, \"Draw the story with arrows, with a box for each number. Which boxes can you fill?\" Then walk back from the end. To check, tell the story from the start with your number. Answer: {a}. Back from the end: {b}.",
+   "watch": [
+    {
+     "see": "Does the steps in the order they are told.",
+     "means": "Your child may be walking forward from the end number.",
+     "next": "Ask, \"Was that before or after this happened?\""
+    },
+    {
+     "see": "Undoes the steps in the wrong order.",
+     "means": "With only + and − the result is the same, but the middle number is not.",
+     "next": "Tell the story from the start and look at the middle number."
+    },
+    {
+     "see": "Tries a start and mends it.",
+     "means": "That is a good way too.",
+     "next": "Ask, \"What did your first try tell you?\""
+    },
+    {
+     "see": "Checks by telling the story from the start.",
+     "means": "Your child may know how to be sure without you.",
+     "next": "Let your child make one for you."
+    }
+   ]
+  },
+  "build-round-the-middle": {
+   "title": "Build around the middle",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write this: middle {m}, end {e}.",
+   "say": "Say, \"Make up a story with two steps. After the first step there are {m}, and at the end {e}.\" Your child writes one line for each step. Then your child tells you the story without saying the {m}, and you find it. Many stories are right. One is this: {x}.",
+   "watch": [
+    {
+     "see": "Says the {m} aloud in the story.",
+     "means": "Your child may not see that it must stay hidden.",
+     "next": "Ask, \"Could I solve it in one step now?\""
+    },
+    {
+     "see": "Writes both steps as one line, such as 30 − 8 = 22 + 5 = 27.",
+     "means": "The thinking is right, but the line says that 22 + 5 is 30 − 8.",
+     "next": "Write each step on a line of its own."
+    },
+    {
+     "see": "Finds many starts for the same middle.",
+     "means": "Your child may see that the middle can be reached in many ways.",
+     "next": "Ask, \"Can you reach it with a plus and with a minus?\""
+    }
+   ]
+  },
+  "one-story-three-questions": {
+   "title": "One story, three questions",
+   "materials": "You need paper and a pencil.",
+   "setup": "Tell the story, with no question yet: {s}.",
+   "say": "Ask one after the other: \"How many has {w} after finding some? How many at the end? How many more or fewer than at the start?\" After each one ask, \"How many steps did that need? Which numbers did you use?\" Answer: after finding it is {m}, one step. At the end it is {e}, two steps. Against the start it is {d}, and the first number is not needed.",
+   "watch": [
+    {
+     "see": "Gives the end number each time.",
+     "means": "Your child may be working before hearing the question.",
+     "next": "Say, \"Tell me the question in your own words first.\""
+    },
+    {
+     "see": "Uses the start number for the last question.",
+     "means": "That is a longer way, and it is right too.",
+     "next": "Ask, \"Would it change if the start were 100?\""
+    },
+    {
+     "see": "Sees that the last question needs no start.",
+     "means": "Your child may see how the question picks the numbers.",
+     "next": "Let your child ask you a fourth question."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "end.both-1": "How many shells do they have together? Tap one. Then tap the check mark.",
+  "end.both-1.why": "Ben has 32 + 7 = 39. Together 32 + 39 = 71.",
+  "end.both-2": "How many beads do they have together? Tap one. Then tap the check mark.",
+  "end.both-2.why": "Ben has 31 + 5 = 36. Together 31 + 36 = 67.",
+  "end.both-3": "How many stamps do they have together? Tap one. Then tap the check mark.",
+  "end.both-3.why": "Ben has 34 + 8 = 42. Together 34 + 42 = 76.",
+  "end.both-4": "How many stamps do they have together? Tap one. Then tap the check mark.",
+  "end.both-4.why": "Ben has 27 + 18 = 45. Together 27 + 45 = 72.",
+  "end.both-5": "How many shells do they have together? Tap one. Then tap the check mark.",
+  "end.both-5.why": "Ben has 35 + 16 = 51. Together 35 + 51 = 86.",
+  "end.both-6": "How many beads do they have together? Tap one. Then tap the check mark.",
+  "end.both-6.why": "Ben has 22 + 5 = 27. Together 22 + 27 = 49.",
+  "end.both-7": "How many marbles do they have together? Tap one. Then tap the check mark.",
+  "end.both-7.why": "Ben has 30 + 6 = 36. Together 30 + 36 = 66.",
+  "end.both-8": "How many shells do they have together? Tap one. Then tap the check mark.",
+  "end.both-8.why": "Ben has 40 + 17 = 57. Together 40 + 57 = 97.",
+  "end.both-9": "How many marbles do they have together? Tap one. Then tap the check mark.",
+  "end.both-9.why": "Ben has 26 + 12 = 38. Together 26 + 38 = 64.",
+  "end.rest-1": "How many shells are green? Tap one. Then tap the check mark.",
+  "end.rest-1.why": "7 + 11 = 18, then 59 − 18 = 41.",
+  "end.rest-2": "How many beads are green? Tap one. Then tap the check mark.",
+  "end.rest-2.why": "16 + 9 = 25, then 37 − 25 = 12.",
+  "end.rest-3": "How many marbles are green? Tap one. Then tap the check mark.",
+  "end.rest-3.why": "18 + 11 = 29, then 35 − 29 = 6.",
+  "end.rest-4": "How many stamps are green? Tap one. Then tap the check mark.",
+  "end.rest-4.why": "11 + 15 = 26, then 58 − 26 = 32.",
+  "end.rest-5": "How many stickers are green? Tap one. Then tap the check mark.",
+  "end.rest-5.why": "10 + 7 = 17, then 27 − 17 = 10.",
+  "end.rest-6": "How many pens are green? Tap one. Then tap the check mark.",
+  "end.rest-6.why": "7 + 9 = 16, then 41 − 16 = 25.",
+  "end.rest-7": "How many stones are green? Tap one. Then tap the check mark.",
+  "end.rest-7.why": "14 + 18 = 32, then 46 − 32 = 14.",
+  "end.rest-8": "How many marbles are green? Tap one. Then tap the check mark.",
+  "end.rest-8.why": "13 + 6 = 19, then 57 − 19 = 38.",
+  "end.rest-9": "How many cards are green? Tap one. Then tap the check mark.",
+  "end.rest-9.why": "14 + 12 = 26, then 48 − 26 = 22.",
+  "end.down-up-1": "How many cards does Leo have now? Tap one. Then tap the check mark.",
+  "end.down-up-1.why": "30 − 15 = 15, then 15 + 11 = 26.",
+  "end.down-up-2": "How many beads does Mia have now? Tap one. Then tap the check mark.",
+  "end.down-up-2.why": "31 − 11 = 20, then 20 + 16 = 36.",
+  "end.down-up-3": "How many marbles does Sam have now? Tap one. Then tap the check mark.",
+  "end.down-up-3.why": "35 − 17 = 18, then 18 + 8 = 26.",
+  "end.down-up-4": "How many stamps does Tom have now? Tap one. Then tap the check mark.",
+  "end.down-up-4.why": "32 − 8 = 24, then 24 + 11 = 35.",
+  "end.down-up-5": "How many buttons does Eva have now? Tap one. Then tap the check mark.",
+  "end.down-up-5.why": "39 − 17 = 22, then 22 + 6 = 28.",
+  "end.down-up-6": "How many stickers does Ana have now? Tap one. Then tap the check mark.",
+  "end.down-up-6.why": "44 − 18 = 26, then 26 + 7 = 33.",
+  "end.down-up-7": "How many cards does Tom have now? Tap one. Then tap the check mark.",
+  "end.down-up-7.why": "36 − 5 = 31, then 31 + 9 = 40.",
+  "end.down-up-8": "How many marbles does Ana have now? Tap one. Then tap the check mark.",
+  "end.down-up-8.why": "47 − 7 = 40, then 40 + 11 = 51.",
+  "end.down-up-9": "How many stamps does Leo have now? Tap one. Then tap the check mark.",
+  "end.down-up-9.why": "48 − 9 = 39, then 39 + 12 = 51.",
+  "end.up-down-1": "How many people are on the bus now? Tap one. Then tap the check mark.",
+  "end.up-down-1.why": "60 + 9 = 69, then 69 − 16 = 53.",
+  "end.up-down-2": "How many people are on the bus now? Tap one. Then tap the check mark.",
+  "end.up-down-2.why": "52 + 17 = 69, then 69 − 11 = 58.",
+  "end.up-down-3": "How many people are on the bus now? Tap one. Then tap the check mark.",
+  "end.up-down-3.why": "50 + 6 = 56, then 56 − 16 = 40.",
+  "end.up-down-4": "How many people are on the bus now? Tap one. Then tap the check mark.",
+  "end.up-down-4.why": "38 + 10 = 48, then 48 − 6 = 42.",
+  "end.up-down-5": "How many people are on the bus now? Tap one. Then tap the check mark.",
+  "end.up-down-5.why": "31 + 17 = 48, then 48 − 10 = 38.",
+  "end.up-down-6": "How many people are on the bus now? Tap one. Then tap the check mark.",
+  "end.up-down-6.why": "53 + 6 = 59, then 59 − 18 = 41.",
+  "end.up-down-7": "How many people are on the bus now? Tap one. Then tap the check mark.",
+  "end.up-down-7.why": "43 + 18 = 61, then 61 − 15 = 46.",
+  "end.up-down-8": "How many people are on the bus now? Tap one. Then tap the check mark.",
+  "end.up-down-8.why": "24 + 12 = 36, then 36 − 7 = 29.",
+  "end.up-down-9": "How many people are on the bus now? Tap one. Then tap the check mark.",
+  "end.up-down-9.why": "40 + 6 = 46, then 46 − 15 = 31.",
+  "count": "How many steps does the question need? Tap one. Then tap the check mark.",
+  "count.one": "One sum with two of the numbers is enough.",
+  "count.two": "A number in the middle must be found first."
+ }
+}

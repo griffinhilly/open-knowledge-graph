@@ -25,10 +25,15 @@ status: validated
 # Estimation Strategies for Addition and Subtraction
 
 ## Core Idea
-Estimation checks whether answers are reasonable. Round each number to the nearest ten and perform the operation mentally. Example: 24 + 18 ≈ 20 + 20 = 40, so an exact answer near 42 is reasonable.
+An estimate is a quick answer that is near the exact one. Round each number to the nearest ten, then work in your head: 24 + 18 is about 20 + 20 = 40. The exact answer is 42. If your exact answer is far from the estimate, look for a slip. If it is near, it may still be wrong by a little.
 
 ## How It's Best Learned
-Before solving, have learners round each number on a number line marked in tens and write the estimate in a box above the problem. After solving, they compare the exact answer with the box. Include a worked example with a planted error, such as 47 + 38 = 125, and ask whether the estimate of 50 + 40 = 90 catches it.
+1. Before a sum, you and your child each write an estimate. After the sum, compare.
+2. Write four sums as if somebody had done them, one far off and one only 1 off, such as 47 + 38 = 125 and 56 + 27 = 82. Your child finds out what the estimate catches and what it misses. The right answers are 85 and 83.
+3. Before working a sum out, ask, "Will the estimate be more or less than the exact answer?" With plus it is easy when both numbers are rounded the same way. Take care with minus: 68 − 12 is about 70 − 10 = 60, but it is exactly 56.
+4. Talk about when about is enough. Will we be there in an hour? Do 28 and 31 books fit on a shelf for 90? Then talk about when it is not: 75 people and 70 chairs.
+
+If your child is stuck, draw a line from one ten to the next and put the number on it. Ask, "Which ten is nearer?"
 
 ## Common Misconceptions
 - If the exact answer does not match the estimate, the exact answer is wrong. (An estimate is close, not equal: 24 + 18 is 42, and the estimate is 40.)
@@ -38,48 +43,56 @@ Before solving, have learners round each number on a number line marked in tens 
 ## Questions
 
 ```yaml
-- question: "A student calculates 47 + 38 and gets 125. She estimates 50 + 40 = 90. What should she conclude?"
+- question: "You add 47 + 38 and get 125. Your estimate is 50 + 40 = 90. What does that tell you?"
   type: multiple-choice
   options:
-    - "Her exact answer is correct because she showed all her work"
-    - "Her estimate is wrong — she should round more carefully to get 125"
-    - "Her exact answer is very likely wrong because 125 is far from the estimate of 90"
-    - "Estimates and exact answers don't need to match, so both could be right"
-  answer: 2
-  explanation: "The estimate (90) and the exact answer (125) are 35 apart — a huge gap relative to the size of the numbers. This gap signals an error in the exact computation. The actual answer is 85, which is close to the estimate of 90. Estimation's purpose is precisely to catch this kind of error: if the exact answer strays far from the estimate, something went wrong and you should recheck your work."
-
-- question: "What is the main purpose of estimating before or after doing an addition or subtraction problem?"
-  type: multiple-choice
-  options:
-    - "To get an answer faster when you don't need precision"
-    - "To check whether your exact answer is in a reasonable range, catching errors before they go unnoticed"
-    - "To avoid doing the exact calculation at all"
-    - "To practice rounding, which is useful for a different set of math problems"
+    - "125 is right, because it was worked out exactly"
+    - "There is a slip in 125"
+    - "The estimate must be made again until it is 125"
+    - "Nothing at all"
   answer: 1
-  explanation: "Estimation is a reasonableness check — a way to verify that your exact computation is in the right ballpark. It doesn't replace exact computation; it works alongside it. By rounding to the nearest ten first and performing the simpler mental calculation, you establish a target range. If your exact answer is far outside that range, you know to recheck. This makes estimation one of the most practical self-monitoring tools in arithmetic."
+  explanation: "90 and 125 are 35 apart. Two numbers below 50 cannot make more than 100. The exact answer is 85."
 
-- question: "Estimation gives you the same answer as exact computation, just done more quickly."
+- question: "Your exact answer is near your estimate. What do you know now?"
+  type: multiple-choice
+  options:
+    - "It may be right; a small slip can still be in it"
+    - "It is certainly right"
+    - "It is wrong, because both must be the same"
+    - "You can throw the exact answer away and keep the estimate"
+  answer: 0
+  explanation: "56 + 27 = 82 is near 60 + 30 = 90 and still wrong: it is 83. An estimate catches large slips, not small ones."
+
+- question: "An estimate is always the same as the exact answer, only quicker."
   type: true-false
   answer: false
-  explanation: "False. Estimation produces an approximate answer — close to the exact answer but typically not equal to it. For 24 + 18, the estimate is 20 + 20 = 40, but the exact answer is 42. Estimation's value is not speed to the right answer; it is that the approximate answer is close enough to tell you whether the exact answer is plausible. If your exact answer is 42, it's near 40 — reasonable. If it's 142, something went wrong."
+  explanation: "An estimate is near the exact answer, but most of the time it is not the same. For 24 + 18 the estimate is 20 + 20 = 40, and the exact answer is 42. The estimate shows you if your answer can be right: 42 is near 40, but 142 would be far away."
 
-- question: "If your estimate and your exact answer are very far apart, you should go back and check your exact computation for errors."
+- question: "If your estimate and your exact answer are very far apart, you should look for a slip."
   type: true-false
   answer: true
-  explanation: "True. This is the practical payoff of estimation. A large gap between the estimate and the exact answer is a strong signal that an error occurred somewhere in the exact calculation — a wrong operation, a place-value mistake, or a computation error. A close match (not necessarily perfect) gives you confidence the exact answer is correct. This is why estimation is called a 'reasonableness check.'"
+  explanation: "If they are very far apart, something went wrong. Maybe you added when you should take away, or a digit stands in the wrong place. Work it out again, and look at the estimate once more too."
 
-- question: "A classmate says 'Estimation is pointless because it doesn't give the right answer.' How would you explain why estimation is still valuable in mathematics?"
+- question: "Somebody says, 'An estimate is no use, because it is not the right answer.' What do you say?"
   type: short-answer
-  answer: "Estimation is valuable because it acts as a self-checking tool, not a replacement for exact computation. When you estimate first (or after), you create a target range for what a reasonable answer looks like. If your exact computation produces a number far outside that range, you know you made an error and should recheck. Without estimation, errors like getting 125 when the answer should be near 90 could go unnoticed. Estimation builds the habit of asking 'does this answer make sense?'"
-  explanation: "The key reframe is that estimation's purpose is not to produce a correct answer — it is to detect an incorrect one. Getting the exact answer right 100% of the time without any checking mechanism is unrealistic; estimation provides that mechanism at very low cost (a quick mental calculation with rounded numbers)."
+  answer: "An estimate helps you check. If you get 125 and the estimate is 90, you know that something is wrong. Without the estimate you might not see it."
+  explanation: "The estimate does not take the place of the exact answer. It takes only a moment, and it shows large slips. A small slip can still hide."
 ```
 
 ## Explainer
 
-You already know how to round numbers to the nearest ten — a number like 24 rounds to 20 because it's closer to 20 than to 30. Estimation puts that rounding skill to a new purpose: instead of finding an exact answer, you find a quick, close-enough answer that tells you whether your exact calculation makes sense.
+An estimate is a quick answer that is near the exact one. It helps you see if your answer makes sense.
 
-Here's why estimation matters. Imagine you add 47 + 38 and get 125. Does that seem right? If you round first — 50 + 40 = 90 — you immediately know 125 is way off. You caught the error without checking every step. **Estimation** is a self-checking tool that makes you a more confident mathematician.
+There are two steps. First round each number to the nearest ten. Then add or take away.
 
-The process has two steps: round, then operate. For 24 + 18, round each number to the nearest ten to get 20 + 20 = 40. For 63 − 29, round to get 60 − 30 = 30. You don't need pencil and paper for these — the rounded numbers are easy enough to compute in your head. This is the same mental math you practiced with tens and hundreds.
+A number rounds to the ten that is closer. 24 rounds to 20, because it is closer to 20 than to 30.
 
-An important word in estimation is **reasonable**. When you get an exact answer, ask: is this close to my estimate? If your estimate was 40 and your exact answer is 42, that's reasonable — they're close. If your exact answer is 82, that's not reasonable — something went wrong. Estimation doesn't replace exact computation, but it gives you a target range so you know when an answer is worth trusting.
+Try 24 + 18. It is about 20 + 20 = 40. You can do that in your head. For 63 − 29, think 60 − 30 = 30.
+
+Now imagine you add 47 + 38 and get 125. Does that seem right? Round first: 50 + 40 = 90. 125 is far from 90. So something went wrong, and you can see it without checking every step.
+
+After you work out an answer, ask: is it close to my estimate? If your estimate is 40 and your answer is 42, they are close. That makes sense. If your answer is 82, it is far away. Look for a slip.
+
+An estimate does not catch everything. It catches only large slips. 47 + 38 = 87 looks fine beside 90, but the answer is 85.
+
+So you still work out the exact answer. The estimate tells you when to look again.

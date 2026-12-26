@@ -1,0 +1,623 @@
+{
+ "topic": "line-plots-measurement-data",
+ "understand": {
+  "x": "each X is one thing that was measured; it stands above its length",
+  "stack": "the tallest stack shows the length that came most often, not the longest thing",
+  "even": "all X have the same size and the numbers stand in even steps, so stacks can be compared"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "counts the X at one place and in all"
+  },
+  "most": {
+   "claim": "explain",
+   "does": "finds the most common length"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "measures things and makes the plot"
+  },
+  "fair": {
+   "claim": "explain",
+   "does": "sees what goes wrong when the X differ in size"
+  }
+ },
+ "errors": {
+  "one-mark-off": {
+   "looks": "reads the stack beside the right one",
+   "suggests": "may slip along the line",
+   "next": "put a finger on the number, then go up"
+  },
+  "reads-the-number-below": {
+   "looks": "gives the number under the stack",
+   "suggests": "may take the length for how many",
+   "next": "ask: what does one X stand for?"
+  },
+  "counts-every-cross": {
+   "looks": "counts all X",
+   "suggests": "may not look at the one place",
+   "next": "cover the other stacks with your hands"
+  },
+  "counts-the-places": {
+   "looks": "counts the stacks, not the X",
+   "suggests": "may take a stack for one thing",
+   "next": "ask: how many leaves are in this stack?"
+  },
+  "counts-the-marks-on-the-line": {
+   "looks": "counts the numbers on the line",
+   "suggests": "may count empty places too",
+   "next": "ask: is there an X above it?"
+  },
+  "one-off": {
+   "looks": "one too many or too few",
+   "suggests": "may lose one while counting",
+   "next": "write the number above each stack, then add"
+  },
+  "gives-how-many-times": {
+   "looks": "gives how often it came",
+   "suggests": "may take the height of the stack for the length",
+   "next": "ask: how long are those leaves?"
+  },
+  "takes-the-longest": {
+   "looks": "takes the longest leaf",
+   "suggests": "may think that most means longest",
+   "next": "ask: how many leaves are that long?"
+  },
+  "takes-the-shortest": {
+   "looks": "takes the shortest leaf",
+   "suggests": "may start at the small end and stop there",
+   "next": "make a small mark for each number"
+  },
+  "takes-the-last-one": {
+   "looks": "takes the last number in the list",
+   "suggests": "may remember what came last",
+   "next": "cross out each number when you have marked it"
+  },
+  "takes-the-first-one": {
+   "looks": "takes the first number in the list",
+   "suggests": "may stop too early",
+   "next": "cross out each number when you have marked it"
+  }
+ },
+ "lines": {
+  "most.l9-9-11-12-9-8-13-10": "which length has the tallest stack of X?",
+  "most.l9-9-11-12-9-8-13-10.why": "9 comes 3 times, more often than any other",
+  "most.l4-7-5-7-5-3-5": "which length has the tallest stack of X?",
+  "most.l4-7-5-7-5-3-5.why": "5 comes 3 times, more often than any other",
+  "most.l10-9-12-9-12-10-13-14-10": "which length has the tallest stack of X?",
+  "most.l10-9-12-9-12-10-13-14-10.why": "10 comes 3 times, more often than any other",
+  "most.l7-3-8-5-6-6-6-5-8": "which length has the tallest stack of X?",
+  "most.l7-3-8-5-6-6-6-5-8.why": "6 comes 3 times, more often than any other",
+  "most.l9-8-8-10-7-8-11-7-12": "which length has the tallest stack of X?",
+  "most.l9-8-8-10-7-8-11-7-12.why": "8 comes 3 times, more often than any other",
+  "most.l7-7-3-2-6-7-3-7-2": "which length has the tallest stack of X?",
+  "most.l7-7-3-2-6-7-3-7-2.why": "7 comes 4 times, more often than any other",
+  "most.l12-12-10-10-14-10-13-9": "which length has the tallest stack of X?",
+  "most.l12-12-10-10-14-10-13-9.why": "10 comes 3 times, more often than any other",
+  "most.l12-13-12-8-8-12-12": "which length has the tallest stack of X?",
+  "most.l12-13-12-8-8-12-12.why": "12 comes 4 times, more often than any other",
+  "most.l12-13-9-12-8-9-8-12-12": "which length has the tallest stack of X?",
+  "most.l12-13-9-12-8-9-8-12-12.why": "12 comes 4 times, more often than any other",
+  "most.l11-7-9-9-10-9-10": "which length has the tallest stack of X?",
+  "most.l11-7-9-9-10-9-10.why": "9 comes 3 times, more often than any other",
+  "most.l13-13-13-9-11-11-11-11": "which length has the tallest stack of X?",
+  "most.l13-13-13-9-11-11-11-11.why": "11 comes 4 times, more often than any other",
+  "most.l12-13-13-13-11-12-12-13-11": "which length has the tallest stack of X?",
+  "most.l12-13-13-13-11-12-12-13-11.why": "13 comes 4 times, more often than any other",
+  "most.l6-5-2-7-2-6-3-5-5": "which length has the tallest stack of X?",
+  "most.l6-5-2-7-2-6-3-5-5.why": "5 comes 3 times, more often than any other",
+  "most.l7-9-7-5-8-4-8-8-6": "which length has the tallest stack of X?",
+  "most.l7-9-7-5-8-4-8-8-6.why": "8 comes 3 times, more often than any other",
+  "most.l11-9-8-12-9-11-11-11": "which length has the tallest stack of X?",
+  "most.l11-9-8-12-9-11-11-11.why": "11 comes 4 times, more often than any other",
+  "most.l6-4-4-4-7-6-7": "which length has the tallest stack of X?",
+  "most.l6-4-4-4-7-6-7.why": "4 comes 3 times, more often than any other",
+  "most.l12-12-9-9-9-13-11-13": "which length has the tallest stack of X?",
+  "most.l12-12-9-9-9-13-11-13.why": "9 comes 3 times, more often than any other",
+  "most.l13-14-13-13-14-9-11-10-11": "which length has the tallest stack of X?",
+  "most.l13-14-13-13-14-9-11-10-11.why": "13 comes 3 times, more often than any other",
+  "most.l9-7-8-8-10-7-8-9-6": "which length has the tallest stack of X?",
+  "most.l9-7-8-8-10-7-8-9-6.why": "8 comes 3 times, more often than any other",
+  "most.l7-11-10-9-7-7-11-12": "which length has the tallest stack of X?",
+  "most.l7-11-10-9-7-7-11-12.why": "7 comes 3 times, more often than any other",
+  "most.l6-7-6-7-7-4-9": "which length has the tallest stack of X?",
+  "most.l6-7-6-7-7-4-9.why": "7 comes 3 times, more often than any other",
+  "most.l4-5-7-3-3-3-5-8-3": "which length has the tallest stack of X?",
+  "most.l4-5-7-3-3-3-5-8-3.why": "3 comes 4 times, more often than any other",
+  "most.l13-12-12-11-10-10-10": "which length has the tallest stack of X?",
+  "most.l13-12-12-11-10-10-10.why": "10 comes 3 times, more often than any other",
+  "most.l6-10-6-8-10-9-7-10": "which length has the tallest stack of X?",
+  "most.l6-10-6-8-10-9-7-10.why": "10 comes 3 times, more often than any other",
+  "most.l10-10-12-8-10-9-11-11": "which length has the tallest stack of X?",
+  "most.l10-10-12-8-10-9-11-11.why": "10 comes 3 times, more often than any other",
+  "most.l6-7-8-10-7-6-6-6": "which length has the tallest stack of X?",
+  "most.l6-7-8-10-7-6-6-6.why": "6 comes 4 times, more often than any other",
+  "most.l6-6-8-5-8-8-3-4-4": "which length has the tallest stack of X?",
+  "most.l6-6-8-5-8-8-3-4-4.why": "8 comes 3 times, more often than any other",
+  "most.l2-4-2-6-2-7-6": "which length has the tallest stack of X?",
+  "most.l2-4-2-6-2-7-6.why": "2 comes 3 times, more often than any other",
+  "most.l7-8-7-7-9-9-7-8": "which length has the tallest stack of X?",
+  "most.l7-8-7-7-9-9-7-8.why": "7 comes 4 times, more often than any other",
+  "most.l9-7-9-5-8-9-6": "which length has the tallest stack of X?",
+  "most.l9-7-9-5-8-9-6.why": "9 comes 3 times, more often than any other",
+  "most.l5-2-3-7-3-2-3": "which length has the tallest stack of X?",
+  "most.l5-2-3-7-3-2-3.why": "3 comes 3 times, more often than any other",
+  "most.l14-10-14-10-9-9-14-9-9": "which length has the tallest stack of X?",
+  "most.l14-10-14-10-9-9-14-9-9.why": "9 comes 4 times, more often than any other",
+  "most.l9-13-13-9-11-8-11-11": "which length has the tallest stack of X?",
+  "most.l9-13-13-9-11-8-11-11.why": "11 comes 3 times, more often than any other",
+  "most.l9-5-7-5-8-5-8": "which length has the tallest stack of X?",
+  "most.l9-5-7-5-8-5-8.why": "5 comes 3 times, more often than any other",
+  "most.l13-9-8-11-9-10-10-9-12": "which length has the tallest stack of X?",
+  "most.l13-9-8-11-9-10-10-9-12.why": "9 comes 3 times, more often than any other",
+  "most.l9-8-7-10-6-8-11-8": "which length has the tallest stack of X?",
+  "most.l9-8-7-10-6-8-11-8.why": "8 comes 3 times, more often than any other"
+ },
+ "tasks": [
+  {
+   "id": "read-the-crosses",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "linePlot",
+   "params": {
+    "per": 1,
+    "from": [
+     3,
+     12
+    ],
+    "wholes": 5,
+    "asks": [
+     "count",
+     "all"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-tallest-stack",
+   "can": "most",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "most",
+    "items": [
+     {
+      "id": "l9-9-11-12-9-8-13-10",
+      "show": "Leaves, in inches: 9, 9, 11, 12, 9, 8, 13, 10.",
+      "a": "9 inches",
+      "no": {
+       "13 inches": "takes-the-longest",
+       "10 inches": "takes-the-last-one"
+      }
+     },
+     {
+      "id": "l4-7-5-7-5-3-5",
+      "show": "Leaves, in inches: 4, 7, 5, 7, 5, 3, 5.",
+      "a": "5 inches",
+      "no": {
+       "7 inches": "takes-the-longest",
+       "4 inches": "takes-the-first-one"
+      }
+     },
+     {
+      "id": "l10-9-12-9-12-10-13-14-10",
+      "show": "Leaves, in inches: 10, 9, 12, 9, 12, 10, 13, 14, 10.",
+      "a": "10 inches",
+      "no": {
+       "3 inches": "gives-how-many-times",
+       "9 inches": "takes-the-shortest"
+      }
+     },
+     {
+      "id": "l7-3-8-5-6-6-6-5-8",
+      "show": "Leaves, in inches: 7, 3, 8, 5, 6, 6, 6, 5, 8.",
+      "a": "6 inches",
+      "no": {
+       "8 inches": "takes-the-longest",
+       "7 inches": "takes-the-first-one"
+      }
+     },
+     {
+      "id": "l9-8-8-10-7-8-11-7-12",
+      "show": "Leaves, in inches: 9, 8, 8, 10, 7, 8, 11, 7, 12.",
+      "a": "8 inches",
+      "no": {
+       "12 inches": "takes-the-longest",
+       "7 inches": "takes-the-shortest"
+      }
+     },
+     {
+      "id": "l7-7-3-2-6-7-3-7-2",
+      "show": "Leaves, in inches: 7, 7, 3, 2, 6, 7, 3, 7, 2.",
+      "a": "7 inches",
+      "no": {
+       "4 inches": "gives-how-many-times",
+       "2 inches": "takes-the-shortest"
+      }
+     },
+     {
+      "id": "l12-12-10-10-14-10-13-9",
+      "show": "Leaves, in inches: 12, 12, 10, 10, 14, 10, 13, 9.",
+      "a": "10 inches",
+      "no": {
+       "14 inches": "takes-the-longest",
+       "12 inches": "takes-the-first-one"
+      }
+     },
+     {
+      "id": "l12-13-12-8-8-12-12",
+      "show": "Leaves, in inches: 12, 13, 12, 8, 8, 12, 12.",
+      "a": "12 inches",
+      "no": {
+       "13 inches": "takes-the-longest",
+       "8 inches": "takes-the-shortest"
+      }
+     },
+     {
+      "id": "l12-13-9-12-8-9-8-12-12",
+      "show": "Leaves, in inches: 12, 13, 9, 12, 8, 9, 8, 12, 12.",
+      "a": "12 inches",
+      "no": {
+       "4 inches": "gives-how-many-times",
+       "8 inches": "takes-the-shortest"
+      }
+     },
+     {
+      "id": "l11-7-9-9-10-9-10",
+      "show": "Leaves, in inches: 11, 7, 9, 9, 10, 9, 10.",
+      "a": "9 inches",
+      "no": {
+       "11 inches": "takes-the-longest",
+       "10 inches": "takes-the-last-one"
+      }
+     },
+     {
+      "id": "l13-13-13-9-11-11-11-11",
+      "show": "Leaves, in inches: 13, 13, 13, 9, 11, 11, 11, 11.",
+      "a": "11 inches",
+      "no": {
+       "13 inches": "takes-the-longest",
+       "9 inches": "takes-the-shortest"
+      }
+     },
+     {
+      "id": "l12-13-13-13-11-12-12-13-11",
+      "show": "Leaves, in inches: 12, 13, 13, 13, 11, 12, 12, 13, 11.",
+      "a": "13 inches",
+      "no": {
+       "4 inches": "gives-how-many-times",
+       "11 inches": "takes-the-shortest"
+      }
+     },
+     {
+      "id": "l6-5-2-7-2-6-3-5-5",
+      "show": "Leaves, in inches: 6, 5, 2, 7, 2, 6, 3, 5, 5.",
+      "a": "5 inches",
+      "no": {
+       "7 inches": "takes-the-longest",
+       "6 inches": "takes-the-first-one"
+      }
+     },
+     {
+      "id": "l7-9-7-5-8-4-8-8-6",
+      "show": "Leaves, in inches: 7, 9, 7, 5, 8, 4, 8, 8, 6.",
+      "a": "8 inches",
+      "no": {
+       "9 inches": "takes-the-longest",
+       "6 inches": "takes-the-last-one"
+      }
+     },
+     {
+      "id": "l11-9-8-12-9-11-11-11",
+      "show": "Leaves, in inches: 11, 9, 8, 12, 9, 11, 11, 11.",
+      "a": "11 inches",
+      "no": {
+       "4 inches": "gives-how-many-times",
+       "8 inches": "takes-the-shortest"
+      }
+     },
+     {
+      "id": "l6-4-4-4-7-6-7",
+      "show": "Leaves, in inches: 6, 4, 4, 4, 7, 6, 7.",
+      "a": "4 inches",
+      "no": {
+       "7 inches": "takes-the-longest",
+       "6 inches": "takes-the-first-one"
+      }
+     },
+     {
+      "id": "l12-12-9-9-9-13-11-13",
+      "show": "Leaves, in inches: 12, 12, 9, 9, 9, 13, 11, 13.",
+      "a": "9 inches",
+      "no": {
+       "3 inches": "gives-how-many-times",
+       "13 inches": "takes-the-longest"
+      }
+     },
+     {
+      "id": "l13-14-13-13-14-9-11-10-11",
+      "show": "Leaves, in inches: 13, 14, 13, 13, 14, 9, 11, 10, 11.",
+      "a": "13 inches",
+      "no": {
+       "3 inches": "gives-how-many-times",
+       "9 inches": "takes-the-shortest"
+      }
+     },
+     {
+      "id": "l9-7-8-8-10-7-8-9-6",
+      "show": "Leaves, in inches: 9, 7, 8, 8, 10, 7, 8, 9, 6.",
+      "a": "8 inches",
+      "no": {
+       "10 inches": "takes-the-longest",
+       "9 inches": "takes-the-first-one"
+      }
+     },
+     {
+      "id": "l7-11-10-9-7-7-11-12",
+      "show": "Leaves, in inches: 7, 11, 10, 9, 7, 7, 11, 12.",
+      "a": "7 inches",
+      "no": {
+       "3 inches": "gives-how-many-times",
+       "12 inches": "takes-the-longest"
+      }
+     },
+     {
+      "id": "l6-7-6-7-7-4-9",
+      "show": "Leaves, in inches: 6, 7, 6, 7, 7, 4, 9.",
+      "a": "7 inches",
+      "no": {
+       "3 inches": "gives-how-many-times",
+       "4 inches": "takes-the-shortest"
+      }
+     },
+     {
+      "id": "l4-5-7-3-3-3-5-8-3",
+      "show": "Leaves, in inches: 4, 5, 7, 3, 3, 3, 5, 8, 3.",
+      "a": "3 inches",
+      "no": {
+       "4 inches": "gives-how-many-times",
+       "8 inches": "takes-the-longest"
+      }
+     },
+     {
+      "id": "l13-12-12-11-10-10-10",
+      "show": "Leaves, in inches: 13, 12, 12, 11, 10, 10, 10.",
+      "a": "10 inches",
+      "no": {
+       "3 inches": "gives-how-many-times",
+       "13 inches": "takes-the-longest"
+      }
+     },
+     {
+      "id": "l6-10-6-8-10-9-7-10",
+      "show": "Leaves, in inches: 6, 10, 6, 8, 10, 9, 7, 10.",
+      "a": "10 inches",
+      "no": {
+       "3 inches": "gives-how-many-times",
+       "6 inches": "takes-the-shortest"
+      }
+     },
+     {
+      "id": "l10-10-12-8-10-9-11-11",
+      "show": "Leaves, in inches: 10, 10, 12, 8, 10, 9, 11, 11.",
+      "a": "10 inches",
+      "no": {
+       "12 inches": "takes-the-longest",
+       "11 inches": "takes-the-last-one"
+      }
+     },
+     {
+      "id": "l6-7-8-10-7-6-6-6",
+      "show": "Leaves, in inches: 6, 7, 8, 10, 7, 6, 6, 6.",
+      "a": "6 inches",
+      "no": {
+       "4 inches": "gives-how-many-times",
+       "10 inches": "takes-the-longest"
+      }
+     },
+     {
+      "id": "l6-6-8-5-8-8-3-4-4",
+      "show": "Leaves, in inches: 6, 6, 8, 5, 8, 8, 3, 4, 4.",
+      "a": "8 inches",
+      "no": {
+       "3 inches": "gives-how-many-times",
+       "6 inches": "takes-the-first-one"
+      }
+     },
+     {
+      "id": "l2-4-2-6-2-7-6",
+      "show": "Leaves, in inches: 2, 4, 2, 6, 2, 7, 6.",
+      "a": "2 inches",
+      "no": {
+       "7 inches": "takes-the-longest",
+       "6 inches": "takes-the-last-one"
+      }
+     },
+     {
+      "id": "l7-8-7-7-9-9-7-8",
+      "show": "Leaves, in inches: 7, 8, 7, 7, 9, 9, 7, 8.",
+      "a": "7 inches",
+      "no": {
+       "4 inches": "gives-how-many-times",
+       "9 inches": "takes-the-longest"
+      }
+     },
+     {
+      "id": "l9-7-9-5-8-9-6",
+      "show": "Leaves, in inches: 9, 7, 9, 5, 8, 9, 6.",
+      "a": "9 inches",
+      "no": {
+       "5 inches": "takes-the-shortest",
+       "6 inches": "takes-the-last-one"
+      }
+     },
+     {
+      "id": "l5-2-3-7-3-2-3",
+      "show": "Leaves, in inches: 5, 2, 3, 7, 3, 2, 3.",
+      "a": "3 inches",
+      "no": {
+       "7 inches": "takes-the-longest",
+       "5 inches": "takes-the-first-one"
+      }
+     },
+     {
+      "id": "l14-10-14-10-9-9-14-9-9",
+      "show": "Leaves, in inches: 14, 10, 14, 10, 9, 9, 14, 9, 9.",
+      "a": "9 inches",
+      "no": {
+       "4 inches": "gives-how-many-times",
+       "14 inches": "takes-the-longest"
+      }
+     },
+     {
+      "id": "l9-13-13-9-11-8-11-11",
+      "show": "Leaves, in inches: 9, 13, 13, 9, 11, 8, 11, 11.",
+      "a": "11 inches",
+      "no": {
+       "3 inches": "gives-how-many-times",
+       "8 inches": "takes-the-shortest"
+      }
+     },
+     {
+      "id": "l9-5-7-5-8-5-8",
+      "show": "Leaves, in inches: 9, 5, 7, 5, 8, 5, 8.",
+      "a": "5 inches",
+      "no": {
+       "9 inches": "takes-the-longest",
+       "8 inches": "takes-the-last-one"
+      }
+     },
+     {
+      "id": "l13-9-8-11-9-10-10-9-12",
+      "show": "Leaves, in inches: 13, 9, 8, 11, 9, 10, 10, 9, 12.",
+      "a": "9 inches",
+      "no": {
+       "3 inches": "gives-how-many-times",
+       "13 inches": "takes-the-longest"
+      }
+     },
+     {
+      "id": "l9-8-7-10-6-8-11-8",
+      "show": "Leaves, in inches: 9, 8, 7, 10, 6, 8, 11, 8.",
+      "a": "8 inches",
+      "no": {
+       "3 inches": "gives-how-many-times",
+       "6 inches": "takes-the-shortest"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "ten-things-ten-crosses",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "ten strips of paper that you tore, some alike"
+     },
+     {
+      "x": "ten books, by their height"
+     },
+     {
+      "x": "ten envelopes, cards and boxes, by their longest side"
+     }
+    ]
+   },
+   "materials": "a ruler with inches | paper | pencil",
+   "setup": "this time you measure {x}",
+   "ask": "your child measures each to the nearest whole inch and says the number; one of you writes it down | then draws a line, even steps, from the shortest to the longest, and one X for each thing | ask: how many X must there be? which length came most often? where is nothing? | answer: ten X; the rest are your own numbers",
+   "watch": [
+    {
+     "see": "checks that there are ten X",
+     "means": "knows that each thing gets one",
+     "next": "ask: what if one more thing comes, as long as the longest?"
+    },
+    {
+     "see": "writes the number down once and forgets the second time",
+     "means": "may think that a length needs only one X",
+     "next": "ask: where is the X for this one?"
+    },
+    {
+     "see": "leaves out numbers with no X",
+     "means": "the steps are not even any more",
+     "next": "ask: how far apart are these two really?"
+    },
+    {
+     "see": "makes a bar for each thing",
+     "means": "that is another kind of graph",
+     "next": "ask: which things are alike? can their X stand together?"
+    }
+   ],
+   "safety": "only paper, books and a ruler"
+  },
+  {
+   "id": "big-crosses-small-crosses",
+   "can": "fair",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "above the 5 put 3 very big X, above the 6 put 5 tiny ones, so that the stack at 5 is higher",
+      "a": "6 inches: 5 leaves, against 3"
+     },
+     {
+      "d": "above the 5 put 2 very big X, above the 6 put 4 tiny ones, so that the stack at 5 is higher",
+      "a": "6 inches: 4 leaves, against 2"
+     },
+     {
+      "d": "above the 5 put 4 very big X, above the 6 put 6 tiny ones, so that the stack at 5 is higher",
+      "a": "6 inches: 6 leaves, against 4"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "draw a line with 4, 5, 6 and 7 in even steps | {d} | say: each X is one leaf; the numbers are inches",
+   "ask": "ask at first sight: which length came more often? | then: look again; how do you know? | ask: what would you change, so that nobody is fooled? your child draws it again | answer: {a}; all X must have the same size",
+   "watch": [
+    {
+     "see": "counts, and does not go by the height",
+     "means": "knows what an X stands for",
+     "next": "ask: when can one go by the height?"
+    },
+    {
+     "see": "takes the higher stack",
+     "means": "may go by the look",
+     "next": "ask: how many leaves are in each stack?"
+    },
+    {
+     "see": "draws it again with X that wander",
+     "means": "drawing evenly is hard",
+     "next": "use squared paper, one X in each square"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  }
+ ],
+ "left_out": {
+  "from shortest to longest": "line-plot-measurements and line-plots-with-measurement-3rd",
+  "halves and quarters": "line-plots-3rd"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-6/lesson-4/lesson.html"
+ ]
+}

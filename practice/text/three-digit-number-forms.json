@@ -1,0 +1,193 @@
+{
+ "title": "Writing three-digit numbers in three ways",
+ "intro": "Your child is learning that digits, words and parts are three ways to write one number.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child picks a number that sounds or looks alike, such as 580 or 518 for five hundred eight. Your child may mix up -teen and -ty, or put the last digit in the tens place.",
+   "next": "Write the hundreds first and ask, \"What comes after hundred?\""
+  },
+  "drops-the-empty-place": {
+   "means": "Your child leaves the 0 out and writes 45 for 400 + 5. Your child may not see that an empty place needs a 0.",
+   "next": "Draw three boxes for hundreds, tens and ones and ask, \"What goes in the empty one?\""
+  },
+  "writes-the-parts-in-a-row": {
+   "means": "Your child writes 400805 for 400 + 80 + 5. Your child may write each part in full, one after the other.",
+   "next": "Lay the 80 on the last two zeros of 400."
+  },
+  "keeps-the-order-it-sees": {
+   "means": "Your child writes the digits in the order shown. Your child may not look at how large each part is.",
+   "next": "Ask, \"Which part is the largest?\" It goes first."
+  },
+  "takes-the-same-for-different": {
+   "means": "Your child says that two numbers differ when both are the same. Your child may expect a word for the zero.",
+   "next": "Write both in digits, one under the other."
+  },
+  "mixes-up-the-places": {
+   "means": "Your child says that two numbers are the same when the digits stand in other places. Your child may look only at which digits there are.",
+   "next": "Write both in digits, one under the other."
+  }
+ },
+ "tasks": {
+  "words-and-digits": {
+   "title": "Words and digits",
+   "about": "This checks whether your child can match words and digits."
+  },
+  "put-the-parts-together": {
+   "title": "Put the parts together",
+   "about": "This checks whether your child can write the number that the parts make."
+  },
+  "same-number-or-not": {
+   "title": "Same number or not?",
+   "about": "This checks whether your child can compare parts and words."
+  },
+  "why-write-it-in-words": {
+   "title": "Why write it in words?",
+   "materials": "Paper and pencil.",
+   "setup": "Write \"{n} points\" on a made-up prize slip.",
+   "say": "Say, \"Somebody with a pencil wants more points. What could they do to this number with a stroke or two?\" Try it: turn {c}. Ask, \"How many points more is that? What could we write on the slip so that nobody can do that?\" Your child writes the number in words as well. Answer: {n} turns into {m}, and that is {d} more. In words it is {x}, which does not turn into {y} so easily.",
+   "watch": [
+    {
+     "see": "Writes the words beside the digits.",
+     "means": "Your child may see what words are good for.",
+     "next": "Ask, \"What should people do if digits and words do not match?\" On a US bank check the words count."
+    },
+    {
+     "see": "Finds another trick, such as one more 0 at the end.",
+     "means": "That is a good find.",
+     "next": "Ask, \"What helps against that?\""
+    },
+    {
+     "see": "Spells a word in another way.",
+     "means": "The number is what counts here.",
+     "next": "Read it aloud and ask, \"Is it clear?\" Then show the usual spelling."
+    },
+    {
+     "see": "Writes \"hundred and\".",
+     "means": "Many people do. A US school may ask for it without \"and\".",
+     "next": "Say, \"Both mean the same number.\""
+    }
+   ]
+  },
+  "over-the-phone": {
+   "title": "Over the phone",
+   "materials": "Two sheets of paper and pencils.",
+   "setup": "Sit back to back. Whisper {n} to your child, or show it on a slip.",
+   "say": "Your child tells the number in words, only once. You write it with plus, such as 200 + 30 + 4. Then turn round and compare. Change places with a new number. Ask, \"Which numbers are easy to mishear? How can you say them more clearly?\" Answer: {w}, which is {e}. It is easy to mix up with {v}, {m}.",
+   "watch": [
+    {
+     "see": "Says it in hundreds, tens and ones as well.",
+     "means": "Your child finds a second way to make it clear.",
+     "next": "Ask, \"When would people do that in real life?\""
+    },
+    {
+     "see": "Reads the digits one by one.",
+     "means": "That is clear too, and often used on the phone.",
+     "next": "Ask, \"And how is the whole number said?\""
+    },
+    {
+     "see": "Mixes up -teen and -ty.",
+     "means": "They sound alike.",
+     "next": "Say both slowly and write both."
+    },
+    {
+     "see": "Writes the parts in a row.",
+     "means": "Your child may write each part as it is heard.",
+     "next": "Ask, \"How many digits does the number have?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "say.n01": "Five hundred is 500, eight is 8. That makes 508.",
+  "say.n02": "Five hundred is 500, eighty is 80. That makes 580.",
+  "say.n03": "Five hundred is 500, eighteen is 18. That makes 518.",
+  "say.n04": "Five hundred is 500, fifty-eight is 58. That makes 558.",
+  "say.n05": "Four hundred is 400, sixteen is 16. That makes 416.",
+  "say.n06": "Four hundred is 400, sixty is 60. That makes 460.",
+  "say.n07": "Four hundred is 400, six is 6. That makes 406.",
+  "say.n08": "Four hundred is 400, sixty-six is 66. That makes 466.",
+  "say.n09": "Seven hundred is 700, thirty is 30. That makes 730.",
+  "say.n10": "Seven hundred is 700, thirteen is 13. That makes 713.",
+  "say.n11": "Seven hundred is 700, three is 3. That makes 703.",
+  "say.n12": "Seven hundred is 700, thirty-three is 33. That makes 733.",
+  "say.n13": "Two hundred is 200, nineteen is 19. That makes 219.",
+  "say.n14": "Two hundred is 200, ninety is 90. That makes 290.",
+  "say.n15": "Two hundred is 200, nine is 9. That makes 209.",
+  "say.n16": "Two hundred is 200, ninety-one is 91. That makes 291.",
+  "say.n17": "Six hundred is 600, forty is 40. That makes 640.",
+  "say.n18": "Six hundred is 600, fourteen is 14. That makes 614.",
+  "say.n19": "Six hundred is 600, four is 4. That makes 604.",
+  "say.n20": "Six hundred is 600, forty-four is 44. That makes 644.",
+  "say.n21": "Eight hundred is 800, fifteen is 15. That makes 815.",
+  "say.n22": "Eight hundred is 800, fifty is 50. That makes 850.",
+  "say.n23": "Eight hundred is 800, five is 5. That makes 805.",
+  "say.n24": "Eight hundred is 800, fifty-five is 55. That makes 855.",
+  "say.n25": "Three hundred is 300, seventeen is 17. That makes 317.",
+  "say.n26": "Three hundred is 300, seventy is 70. That makes 370.",
+  "say.n27": "Three hundred is 300, seven is 7. That makes 307.",
+  "say.n28": "Three hundred is 300, seventy-one is 71. That makes 371.",
+  "say.n29": "Nine hundred is 900, twelve is 12. That makes 912.",
+  "say.n30": "Nine hundred is 900, twenty is 20. That makes 920.",
+  "say.n31": "Nine hundred is 900, two is 2. That makes 902.",
+  "say.n32": "Nine hundred is 900, twenty-two is 22. That makes 922.",
+  "say.n33": "One hundred is 100, eighty is 80. That makes 180.",
+  "say.n34": "One hundred is 100, eighteen is 18. That makes 118.",
+  "say.n35": "One hundred is 100, eight is 8. That makes 108.",
+  "say.n36": "One hundred is 100, eighty-eight is 88. That makes 188.",
+  "say.n37": "Three hundred is 300, fifty is 50. That makes 350.",
+  "say.n38": "Three hundred is 300, fifteen is 15. That makes 315.",
+  "say.n39": "Three hundred is 300, five is 5. That makes 305.",
+  "say.n40": "Three hundred is 300, fifty-five is 55. That makes 355.",
+  "say.n41": "Two hundred is 200, sixty is 60. That makes 260.",
+  "say.n42": "Two hundred is 200, sixteen is 16. That makes 216.",
+  "say.n43": "Two hundred is 200, six is 6. That makes 206.",
+  "say.n44": "Two hundred is 200, sixty-six is 66. That makes 266.",
+  "say": "Which number is this? Tap one. Then tap the check mark.",
+  "say.flip": "How is this number said? Tap one. Then tap the check mark.",
+  "forms": "Is it the same number both times? Tap one. Then tap the check mark.",
+  "forms.n01": "200 + 4 is 204. Two hundred forty is 240.",
+  "forms.n02": "100 + 20 is 120. One hundred twenty is 120.",
+  "forms.n03": "200 + 5 is 205. Two hundred five is 205.",
+  "forms.n04": "800 + 30 + 5 is 835. Eight hundred thirty-five is 835.",
+  "forms.n05": "600 + 8 is 608. Six hundred eight is 608.",
+  "forms.n06": "300 + 20 is 320. Three hundred two is 302.",
+  "forms.n07": "100 + 20 + 6 is 126. One hundred twenty-six is 126.",
+  "forms.n08": "400 + 50 + 2 is 452. Four hundred fifty-two is 452.",
+  "forms.n09": "200 + 70 is 270. Two hundred seventy is 270.",
+  "forms.n10": "200 + 30 + 8 is 238. Two hundred eighty-three is 283.",
+  "forms.n11": "700 + 40 is 740. Seven hundred four is 704.",
+  "forms.n12": "300 + 3 is 303. Three hundred thirty is 330.",
+  "forms.n13": "200 + 7 is 207. Two hundred seven is 207.",
+  "forms.n14": "100 + 8 is 108. One hundred eighty is 180.",
+  "forms.n15": "500 + 10 + 5 is 515. Five hundred fifty is 550.",
+  "forms.n16": "300 + 4 is 304. Three hundred forty is 340.",
+  "forms.n17": "200 + 90 is 290. Two hundred nine is 209.",
+  "forms.n18": "400 + 40 is 440. Four hundred forty is 440.",
+  "forms.n19": "600 + 2 is 602. Six hundred twenty is 620.",
+  "forms.n20": "200 + 20 is 220. Two hundred two is 202.",
+  "forms.n21": "400 + 8 is 408. Four hundred eight is 408.",
+  "forms.n22": "800 + 60 is 860. Eight hundred six is 806.",
+  "forms.n23": "800 + 90 + 8 is 898. Eight hundred eighty-nine is 889.",
+  "forms.n24": "600 + 50 is 650. Six hundred five is 605.",
+  "forms.n25": "500 + 5 is 505. Five hundred five is 505.",
+  "forms.n26": "700 + 60 is 760. Seven hundred sixteen is 716.",
+  "forms.n27": "300 + 10 + 5 is 315. Three hundred fifteen is 315.",
+  "forms.n28": "300 + 40 is 340. Three hundred forty is 340.",
+  "forms.n29": "100 + 70 + 4 is 174. One hundred forty-seven is 147.",
+  "forms.n30": "400 + 60 is 460. Four hundred sixty is 460.",
+  "forms.n31": "700 + 10 + 7 is 717. Seven hundred seventy is 770.",
+  "forms.n32": "800 + 50 is 850. Eight hundred five is 805.",
+  "forms.n33": "700 + 80 + 9 is 789. Seven hundred eighty-nine is 789.",
+  "forms.n34": "100 + 10 + 7 is 117. One hundred seventy is 170.",
+  "forms.n35": "500 + 70 is 570. Five hundred seventy is 570.",
+  "forms.n36": "600 + 10 + 7 is 617. Six hundred seventy is 670.",
+  "forms.n37": "500 + 10 + 4 is 514. Five hundred fourteen is 514.",
+  "forms.n38": "500 + 10 + 3 is 513. Five hundred thirteen is 513.",
+  "forms.n39": "700 + 30 + 9 is 739. Seven hundred ninety-three is 793.",
+  "forms.n40": "600 + 20 is 620. Six hundred twenty is 620.",
+  "forms.n41": "800 + 30 is 830. Eight hundred thirteen is 813.",
+  "forms.n42": "800 + 10 + 4 is 814. Eight hundred fourteen is 814.",
+  "forms.n43": "700 + 70 is 770. Seven hundred seventy is 770.",
+  "forms.n44": "300 + 50 is 350. Three hundred fifty is 350."
+ }
+}

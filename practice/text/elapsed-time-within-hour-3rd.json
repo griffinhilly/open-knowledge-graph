@@ -1,0 +1,95 @@
+{
+ "title": "Minutes between two times in one hour",
+ "intro": "Your child is learning to find the time that goes by, to the minute, by hopping along a line from 0 to 60. When both times lie in the same hour, taking the start minutes from the end minutes works too.",
+ "errors": {
+  "reads-the-end-time": {
+   "means": "Your child may be taking when it ends for how long it takes.",
+   "next": "Ask, \"How much of that had gone by before the start?\""
+  },
+  "one-step-off": {
+   "means": "Your child may be counting the starting mark, or losing a step.",
+   "next": "Stand on the start and say nothing. Count only when you hop."
+  },
+  "trusts-the-hops": {
+   "means": "Your child may not have added up the hops.",
+   "next": "Add the hops to the start. Ask, \"Where do you land?\""
+  },
+  "mixes-short-and-far": {
+   "means": "Your child may be comparing the wrong way round.",
+   "next": "Write where you land beside the end. Ask, \"Which comes first?\""
+  },
+  "doubts-hops-that-fit": {
+   "means": "Your child may have slipped while adding.",
+   "next": "Draw the hops on a line, one after another."
+  }
+ },
+ "tasks": {
+  "to-the-minute": {
+   "title": "Minutes to the minute",
+   "about": "This checks whether your child can find the minutes between two times in one hour."
+  },
+  "where-do-the-hops-land": {
+   "title": "Where do the hops land?",
+   "about": "This checks whether your child can see if hops go from the start right to the end."
+  },
+  "a-line-and-then-a-check": {
+   "title": "A line and a check",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Draw a line with marks at 0, 5, 10 and so on up to 60. Say, \"This is one hour.\"",
+   "say": "Say, \"It starts at {s} and ends at {e}.\" Your child marks both on the line and hops from one to the other in as few hops as seem easy. Ask, \"How many minutes? How can you check it without the line?\" Answer: {n}. One way is hops of {h} minutes. The check is {d}.",
+   "watch": [
+    {
+     "see": "Stops at the next five or ten on the way.",
+     "means": "Your child is using the easy places.",
+     "next": "Ask, \"Can you do it in fewer hops?\""
+    },
+    {
+     "see": "Hops one by one.",
+     "means": "That is right, but slow and easy to lose.",
+     "next": "Ask, \"Which mark is easy to reach first?\""
+    },
+    {
+     "see": "Puts the start on the nearest mark.",
+     "means": "Your child may think that only the marks count.",
+     "next": "Ask, \"Does it lie on a mark or between two?\""
+    },
+    {
+     "see": "Gets a line and a check that do not agree.",
+     "means": "One of the two has a slip.",
+     "next": "Do both again. Do not guess which one is right."
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  },
+  "same-numbers-other-way-round": {
+   "title": "Same numbers, other way round",
+   "materials": "Paper and a pencil.",
+   "setup": "Write the two times one under the other: {a}, and {b}.",
+   "say": "Ask, \"Do both take the same time? Guess, then find out with a line.\" Then ask, \"For which one can you take the smaller minutes from the larger? Why not for the other?\" Answer: {x} and {y}. The first stays in one hour, so taking away works. For the second, {w} tells nothing about it: the start comes before the full hour and the end after it.",
+   "watch": [
+    {
+     "see": "Sees that the second one passes the full hour.",
+     "means": "Your child knows where the short way ends.",
+     "next": "Ask for two more times where it works."
+    },
+    {
+     "see": "Says {x} for both.",
+     "means": "Your child may take the smaller number from the larger each time.",
+     "next": "Ask, \"Where does the long hand go after the start? Show it.\""
+    },
+    {
+     "see": "Notices that both together make an hour.",
+     "means": "That is a fine find: together they go once around.",
+     "next": "Ask, \"Is that always so when the numbers change places?\""
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  }
+ },
+ "lines": {
+  "land": "Where do these hops land? Tap one. Then tap the check mark.",
+  "land.lands": "Add the hops to the start: they come out at the end time.",
+  "land.short": "Add the hops to the start: they stop before the end time.",
+  "land.far": "Add the hops to the start: they run past the end time."
+ }
+}

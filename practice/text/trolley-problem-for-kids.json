@@ -1,0 +1,137 @@
+{
+ "title": "The trolley problem",
+ "intro": "Your child is learning to give reasons for both sides of a puzzle about paint and pictures: turn it so that fewer are spoiled, or not do it to the one. Careful people still differ. It is a thought, and in real danger a child gets away and fetches a grown-up.",
+ "errors": {
+  "count-or-doing": {
+   "means": "How much is lost and what one does come up in the same breath.",
+   "next": "Ask, \"Is there a number or an amount in it, or somebody who acts?\""
+  },
+  "count-or-owner": {
+   "means": "Both are about the pictures.",
+   "next": "Ask, \"Does it matter in this sentence whose picture it is?\""
+  },
+  "doing-or-owner": {
+   "means": "Both can sound like \"I may not.\"",
+   "next": "Ask, \"Is it about my hand, or about a yes from the owner?\""
+  },
+  "misses-the-knob": {
+   "means": "The story is long, and the change is small.",
+   "next": "Tell the first story once more, then the new one. Ask, \"Which word is new?\""
+  }
+ },
+ "lines": {
+  "weigh": "Paint runs toward five pictures. A board could turn it onto one. What does this reason look at? Tap one. Then tap the check mark.",
+  "weigh.n": "It compares how much is spoiled or saved in the end.",
+  "weigh.d": "It asks about my own part: doing, or standing by.",
+  "weigh.by": "It asks about standing by. This is about pictures. A child who sees somebody get hurt is never to blame.",
+  "weigh.w": "It asks about the owner: a right, a promise, a yes or a no.",
+  "knob": "First, paint runs toward five pictures. A board could turn it onto Kim’s. What is different now? Tap one. Then tap the check mark.",
+  "knob.q": "The number of pictures has changed.",
+  "knob.w": "The numbers are the same, but the owner, or what the owner says, has changed.",
+  "knob.s": "Now one does not know for certain what will happen.",
+  "knob.a": "Numbers and owners are the same, but one would have to do something else."
+ },
+ "tasks": {
+  "what-does-this-reason-count": {
+   "title": "What does it look at?",
+   "about": "This checks whether your child can tell what a reason looks at."
+  },
+  "which-knob-was-turned": {
+   "title": "What changed?",
+   "about": "This checks whether your child can find what has been changed in the story."
+  },
+  "the-paint-is-coming": {
+   "title": "The paint is coming",
+   "materials": "Six small drawings or slips, a blue paper strip or scarf for the paint, and a ruler for the board.",
+   "setup": "Put five slips on one side and one on the other. The blue strip comes down toward the five. The ruler can turn it to the one. In this thought there is no time for anything else.",
+   "say": "Your child shows both ways, ruler or no ruler. Ask, \"Which would you choose? What is your strongest reason?\" Then your child gives the best reason for the other way. Now the second story: {second} Ask, \"Do you choose the same as before?\" What has changed: {gap}. Ask, \"If your answer has changed, what was it about? If not, what holds it?\" You say what you would do. It may be something else.",
+   "watch": [
+    {
+     "see": "Gives a real reason for each side.",
+     "means": "Your child can think with a view that is not their own.",
+     "next": "Ask, \"Which reason would the owner of the one picture want to hear?\""
+    },
+    {
+     "see": "Looks for a way out, such as \"I pick them all up!\"",
+     "means": "That is a good idea in life.",
+     "next": "Say, \"Great, in life do just that. Now suppose there is no time.\""
+    },
+    {
+     "see": "Changes the answer and is unsure about it.",
+     "means": "Your child has noticed that numbers are not all.",
+     "next": "Say, \"That is just what thinkers have found hard.\""
+    },
+    {
+     "see": "Asks for the right answer.",
+     "means": "Your child would like it settled.",
+     "next": "Say, \"Careful people differ here.\" Ask, \"Which reason is strongest for you?\""
+    },
+    {
+     "see": "Turns it into a story in which people get hurt.",
+     "means": "Your child may have heard of such a version.",
+     "next": "Say, \"We do it with pictures. The question is the same.\""
+    }
+   ],
+   "safety": "Use paper only, no real paint. Nobody gets hurt in this story, and no roads, rails or fast things come into it.",
+   "values": {
+    "Kim, whose picture is the one, calls: take mine, it is all right!": "Kim, whose picture is the one, calls, “Take mine, it is all right!”",
+    "the one picture is thrown into the paint as a dam; the five stay dry": "the one picture is thrown into the paint as a dam, and the five stay dry.",
+    "the board already lies there, and the paint runs toward the one; you could take it away, and then it runs to the five": "the board already lies there, and the paint runs toward the one. You could take it away, and then it runs to the five.",
+    "on the other side lie four, not one": "on the other side lie four, not one."
+   }
+  },
+  "my-rule-on-trial": {
+   "title": "Rule on trial",
+   "materials": "Paper and a pencil.",
+   "setup": "Somebody has a rule: {rule}.",
+   "say": "Ask, \"What is good about it?\" Try it on the paint story. Ask, \"What does it say there?\" Then try a hard case: {hard}. Ask, \"Does it still say the right thing, as you see it?\" Your child mends it, only as much as needed. One way: {mend}. Then you look for the next hard case. Ask, \"Which rule would you like others to go by, when it is your picture?\"",
+   "watch": [
+    {
+     "see": "Mends the rule and keeps what was good in it.",
+     "means": "Your child can test a rule.",
+     "next": "Ask, \"Whom does the new rule protect?\""
+    },
+    {
+     "see": "Says, \"Then there are no rules.\"",
+     "means": "One hole looks like the end of it.",
+     "next": "Ask, \"Which of the two rules would you rather live with?\""
+    },
+    {
+     "see": "Finds another mending than ours.",
+     "means": "That is fine.",
+     "next": "Try the hard case on it."
+    }
+   ],
+   "safety": "Use cases about things, not about people getting hurt."
+  },
+  "a-thought-is-not-an-emergency": {
+   "title": "Thought or emergency?",
+   "materials": "Nothing needed.",
+   "setup": "Say, \"In the paint story there were just two ways. That is what makes it a thought.\" Now a real one: {real}.",
+   "say": "Ask, \"Which third ways can you find?\" Some: {third}. Ask, \"Whose job is it to decide?\" Our view: {who}. Ask, \"So what is the paint story good for?\" It shows what matters to us, and one can think about it in peace, with nobody in trouble. Say, \"In real danger a child gets away, shouts, calls 911 and fetches a grown-up. You never have to choose who gets hurt.\"",
+   "watch": [
+    {
+     "see": "Finds a third way at once.",
+     "means": "Your child may see how life differs from the thought.",
+     "next": "Ask, \"Why did we forbid that in the story?\""
+    },
+    {
+     "see": "Worries, \"What if I ever have to choose?\"",
+     "means": "The thought has come close.",
+     "next": "Say, \"That is not a child’s job. Fetching help is enough, and it is a great deal.\""
+    },
+    {
+     "see": "Says, \"So the story is useless.\"",
+     "means": "It is a fair question.",
+     "next": "Ask, \"What have you found out about what you care for?\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "You talk about these cases. Nobody acts out water or danger."
+  }
+ }
+}

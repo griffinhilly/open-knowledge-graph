@@ -1,0 +1,242 @@
+{
+ "title": "Making change",
+ "intro": "Your child is learning that change is the gap between the price and what was paid. Counting up from the price gives it, and different coins can make the same change.",
+ "errors": {
+  "smaller-from-larger": {
+   "means": "Your child takes the smaller digit from the larger, so 53 − 27 comes out as 34. Your child may be turning the ones round.",
+   "next": "Add the answer to the number taken away and ask, \"Do you get the first number back?\""
+  },
+  "forgets-the-broken-ten": {
+   "means": "Your child's answer is ten too large, such as 36 for 53 − 27. Your child may open a ten and still count it.",
+   "next": "Ask, \"How many tens are left after one was opened?\""
+  },
+  "counts-the-coins": {
+   "means": "Your child gives the number of coins. Your child may be counting coins, not cents.",
+   "next": "Write the cents under each coin, then add."
+  },
+  "gives-the-last-number": {
+   "means": "Your child gives the amount paid. Your child may take the last number said for the change.",
+   "next": "Ask, \"Where did the counting begin?\""
+  },
+  "gives-the-price": {
+   "means": "Your child gives the price. Your child may take the first number for the change.",
+   "next": "Ask, \"How much was added after the price?\""
+  },
+  "leaves-out-the-last-coin": {
+   "means": "Your child stops before the last coin. Your child may not count the coin that reaches the amount paid.",
+   "next": "Point to each coin and say what it adds."
+  },
+  "misses-the-slip": {
+   "means": "Your child says that wrong change is right. Your child may not have added the coins.",
+   "next": "Start at the price, add coin after coin and ask, \"Where do you end?\""
+  },
+  "sees-a-slip-that-is-not-there": {
+   "means": "Your child finds a slip in right change. Your child may expect one certain set of coins, or have a slip in adding.",
+   "next": "Count up from the price once more."
+  },
+  "looks-the-wrong-way": {
+   "means": "Your child sees the slip, but takes too little for too much, or the other way. Your child may mix up who gets what.",
+   "next": "Ask, \"Do the coins stop before the amount paid, or go past it?\""
+  },
+  "ten-cents-off": {
+   "means": "Your child's answer is ten cents too much or too little. Your child may lose or add a ten while adding up the coins.",
+   "next": "Write what each coin adds. Add the large coins first, then the rest."
+  },
+  "counts-the-price-too": {
+   "means": "Your child's answer is one cent too much, such as 9¢ for the way from 17¢ to 25¢. Your child may count the price itself as the first cent.",
+   "next": "Say the price, lay down the first coin and ask, \"How much did we add?\""
+  }
+ },
+ "tasks": {
+  "listen-to-the-cashier": {
+   "title": "Listen to the cashier",
+   "about": "This checks whether your child can find the change when somebody counts up."
+  },
+  "is-the-change-right": {
+   "title": "Is the change right?",
+   "about": "This checks whether your child can see whether the change is right."
+  },
+  "change-from-a-hundred-cents": {
+   "title": "Change from 100 cents",
+   "about": "This checks whether your child can work out change from 100 cents."
+  },
+  "the-play-shop": {
+   "title": "The play shop",
+   "materials": "Coins, or paper rounds with 25¢, 10¢, 5¢ and 1¢ written on them. Also {t} drawn on paper, with a price tag: {p}¢.",
+   "setup": "Play shop. You are the buyer and your child is the cashier. This is play money, and nobody talks about how much money a real family has. You pay with {y}.",
+   "say": "Your child says the price, then lays down coins and counts up until {v}. Ask, \"How much change is that altogether?\" Check it with minus. Then change places, and make one slip on purpose. Answer: count {c}. That is {n} cents: {k}. Other coins that make {n} cents are right too.",
+   "watch": [
+    {
+     "see": "Says each new total aloud.",
+     "means": "Your child counts up from the price.",
+     "next": "Ask, \"Which coin brings you to the next full ten?\""
+    },
+    {
+     "see": "Counts the coins: 1, 2, 3.",
+     "means": "Your child may lose the price.",
+     "next": "Write {p} on paper and begin there."
+    },
+    {
+     "see": "Gives the right change in many pennies.",
+     "means": "That is right too.",
+     "next": "Ask, \"Can you do it with fewer coins?\""
+    },
+    {
+     "see": "Works it out first, then takes the coins.",
+     "means": "That is just as good.",
+     "next": "Ask, \"Does counting up end at {v}?\""
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Count them out and back in, and wash hands after. A swallowed coin, or maybe swallowed: call a doctor at once, also when your child seems fine. It could have been a button battery: emergency room at once. Trouble breathing, or cannot cough or talk: call 911 at once."
+  },
+  "why-give-a-little-more": {
+   "title": "Why pay a little more?",
+   "materials": "Coins, or paper rounds with 25¢, 10¢, 5¢ and 1¢ written on them.",
+   "setup": "Tell your child, \"In a play shop something costs {p}¢. The buyer lays down {o}¢, not {q}¢.\"",
+   "say": "Ask, \"Is that a mistake? Why would somebody add {e}?\" Your child gives change for {o}¢, then for {q}¢. Ask, \"Which change has fewer coins?\" Answer: with {o}¢ the change is {x}. With {q}¢ it is {y}. The buyer gets fewer coins.",
+   "watch": [
+    {
+     "see": "Sees that the ones now match or make a round gap.",
+     "means": "Your child may see why it helps.",
+     "next": "Ask, \"What could you pay for something that costs 58¢?\" One way is 63¢, with 1 nickel back. Another is 83¢, with 1 quarter back."
+    },
+    {
+     "see": "Gives the extra coins back.",
+     "means": "That is polite, but then the trick is lost.",
+     "next": "Say, \"Keep them. How much change is it now?\""
+    },
+    {
+     "see": "Says that nobody pays too much.",
+     "means": "The extra comes back in the change.",
+     "next": "Work out both and compare what the buyer has at the end."
+    },
+    {
+     "see": "Gives the right change in other coins.",
+     "means": "That is right too.",
+     "next": "Ask, \"Which way has the fewest coins?\""
+    }
+   ],
+   "safety": "Coins are a choking risk for a child under 3 or one who mouths things. Count them out and back in, and wash hands after. A swallowed coin, or maybe swallowed: call a doctor at once, also when your child seems fine. It could have been a button battery: emergency room at once. Trouble breathing, or cannot cough or talk: call 911 at once."
+  }
+ },
+ "lines": {
+  "count.n01": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n01.why": "From 72 to 100: 1 + 1 + 1 + 25 = 28 cents.",
+  "count.n02": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n02.why": "From 82 to 100: 1 + 1 + 1 + 5 + 10 = 18 cents.",
+  "count.n03": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n03.why": "From 68 to 75: 1 + 1 + 5 = 7 cents.",
+  "count.n04": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n04.why": "From 33 to 100: 1 + 1 + 5 + 10 + 25 + 25 = 67 cents.",
+  "count.n05": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n05.why": "From 81 to 100: 1 + 1 + 1 + 1 + 5 + 10 = 19 cents.",
+  "count.n06": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n06.why": "From 34 to 50: 1 + 5 + 10 = 16 cents.",
+  "count.n07": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n07.why": "From 56 to 75: 1 + 1 + 1 + 1 + 5 + 10 = 19 cents.",
+  "count.n08": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n08.why": "From 88 to 100: 1 + 1 + 10 = 12 cents.",
+  "count.n09": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n09.why": "From 17 to 25: 1 + 1 + 1 + 5 = 8 cents.",
+  "count.n10": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n10.why": "From 11 to 50: 1 + 1 + 1 + 1 + 10 + 25 = 39 cents.",
+  "count.n11": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n11.why": "From 84 to 100: 1 + 5 + 10 = 16 cents.",
+  "count.n12": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n12.why": "From 37 to 75: 1 + 1 + 1 + 10 + 25 = 38 cents.",
+  "count.n13": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n13.why": "From 69 to 100: 1 + 5 + 25 = 31 cents.",
+  "count.n14": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n14.why": "From 66 to 75: 1 + 1 + 1 + 1 + 5 = 9 cents.",
+  "count.n15": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n15.why": "From 14 to 50: 1 + 10 + 25 = 36 cents.",
+  "count.n16": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n16.why": "From 41 to 50: 1 + 1 + 1 + 1 + 5 = 9 cents.",
+  "count.n17": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n17.why": "From 48 to 75: 1 + 1 + 25 = 27 cents.",
+  "count.n18": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n18.why": "From 28 to 50: 1 + 1 + 10 + 10 = 22 cents.",
+  "count.n19": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n19.why": "From 86 to 100: 1 + 1 + 1 + 1 + 10 = 14 cents.",
+  "count.n20": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n20.why": "From 41 to 75: 1 + 1 + 1 + 1 + 5 + 25 = 34 cents.",
+  "count.n21": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n21.why": "From 43 to 50: 1 + 1 + 5 = 7 cents.",
+  "count.n22": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n22.why": "From 23 to 50: 1 + 1 + 25 = 27 cents.",
+  "count.n23": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n23.why": "From 27 to 50: 1 + 1 + 1 + 10 + 10 = 23 cents.",
+  "count.n24": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n24.why": "From 9 to 100: 1 + 5 + 10 + 25 + 25 + 25 = 91 cents.",
+  "count.n25": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n25.why": "From 16 to 25: 1 + 1 + 1 + 1 + 5 = 9 cents.",
+  "count.n26": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n26.why": "From 56 to 100: 1 + 1 + 1 + 1 + 5 + 10 + 25 = 44 cents.",
+  "count.n27": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n27.why": "From 24 to 100: 1 + 25 + 25 + 25 = 76 cents.",
+  "count.n28": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n28.why": "From 91 to 100: 1 + 1 + 1 + 1 + 5 = 9 cents.",
+  "count.n29": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n29.why": "From 53 to 100: 1 + 1 + 10 + 10 + 25 = 47 cents.",
+  "count.n30": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n30.why": "From 55 to 100: 10 + 10 + 25 = 45 cents.",
+  "count.n31": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n31.why": "From 22 to 75: 1 + 1 + 1 + 25 + 25 = 53 cents.",
+  "count.n32": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n32.why": "From 31 to 50: 1 + 1 + 1 + 1 + 5 + 10 = 19 cents.",
+  "count.n33": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n33.why": "From 18 to 50: 1 + 1 + 5 + 25 = 32 cents.",
+  "count.n34": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n34.why": "From 16 to 50: 1 + 1 + 1 + 1 + 5 + 25 = 34 cents.",
+  "count.n35": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n35.why": "From 67 to 75: 1 + 1 + 1 + 5 = 8 cents.",
+  "count.n36": "How much change is that? Tap one. Then tap the check mark.",
+  "count.n36.why": "From 29 to 50: 1 + 10 + 10 = 21 cents.",
+  "check": "Is the change right? Tap one. Then tap the check mark.",
+  "check.n01": "50 − 20 = 30. The coins make 30.",
+  "check.n02": "75 − 22 = 53. The coins make 52.",
+  "check.n03": "100 − 50 = 50. The coins make 60.",
+  "check.n04": "50 − 45 = 5. The coins make 5.",
+  "check.n05": "75 − 41 = 34. The coins make 33.",
+  "check.n06": "50 − 16 = 34. The coins make 39.",
+  "check.n07": "25 − 6 = 19. The coins make 19.",
+  "check.n08": "25 − 13 = 12. The coins make 11.",
+  "check.n09": "75 − 70 = 5. The coins make 10.",
+  "check.n10": "25 − 16 = 9. The coins make 9.",
+  "check.n11": "100 − 15 = 85. The coins make 75.",
+  "check.n12": "50 − 31 = 19. The coins make 29.",
+  "check.n13": "75 − 39 = 36. The coins make 36.",
+  "check.n14": "25 − 10 = 15. The coins make 10.",
+  "check.n15": "75 − 34 = 41. The coins make 51.",
+  "check.n16": "100 − 13 = 87. The coins make 87.",
+  "check.n17": "50 − 27 = 23. The coins make 18.",
+  "check.n18": "50 − 14 = 36. The coins make 46.",
+  "check.n19": "50 − 33 = 17. The coins make 17.",
+  "check.n20": "50 − 42 = 8. The coins make 7.",
+  "check.n21": "50 − 44 = 6. The coins make 11.",
+  "check.n22": "50 − 36 = 14. The coins make 14.",
+  "check.n23": "50 − 34 = 16. The coins make 15.",
+  "check.n24": "75 − 27 = 48. The coins make 52.",
+  "check.n25": "25 − 21 = 4. The coins make 4.",
+  "check.n26": "50 − 15 = 35. The coins make 30.",
+  "check.n27": "25 − 8 = 17. The coins make 23.",
+  "check.n28": "50 − 13 = 37. The coins make 37.",
+  "check.n29": "50 − 12 = 38. The coins make 33.",
+  "check.n30": "100 − 93 = 7. The coins make 17.",
+  "check.n31": "100 − 86 = 14. The coins make 14.",
+  "check.n32": "50 − 29 = 21. The coins make 20.",
+  "check.n33": "25 − 19 = 6. The coins make 11.",
+  "check.n34": "100 − 59 = 41. The coins make 41.",
+  "check.n35": "50 − 8 = 42. The coins make 41.",
+  "check.n36": "75 − 62 = 13. The coins make 23.",
+  "check.n37": "25 − 18 = 7. The coins make 7.",
+  "check.n38": "75 − 57 = 18. The coins make 13.",
+  "check.n39": "75 − 29 = 46. The coins make 56.",
+  "check.n40": "25 − 9 = 16. The coins make 16.",
+  "check.n41": "75 − 8 = 67. The coins make 62.",
+  "check.n42": "50 − 35 = 15. The coins make 20.",
+  "check.n43": "100 − 47 = 53. The coins make 53.",
+  "check.n44": "25 − 12 = 13. The coins make 12.",
+  "check.n45": "75 − 56 = 19. The coins make 29."
+ }
+}

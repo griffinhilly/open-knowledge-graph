@@ -1,0 +1,523 @@
+{
+ "topic": "multiplication-equal-groups-2nd",
+ "understand": {
+  "two-facts": "you need two things: how many groups, and how many in each",
+  "same": "every group must have the same number",
+  "reading": "here 3 × 4 is read as 3 groups of 4; other people read it the other way round",
+  "always": "some things always come in the same number: 7 days in a week, 8 legs on a spider"
+ },
+ "can": {
+  "total": {
+   "claim": "produce",
+   "does": "finds the total in a drawing of equal groups"
+  },
+  "meaning": {
+   "claim": "recognize",
+   "does": "tells the number of groups from the number in each"
+  },
+  "gap": {
+   "claim": "transfer",
+   "does": "sees what a story does not tell, adds it and solves it"
+  },
+  "known": {
+   "claim": "transfer",
+   "does": "uses a number that always comes the same"
+  }
+ },
+ "errors": {
+  "counts-one-group": {
+   "looks": "gives the number in one group only",
+   "suggests": "may stop after the first group",
+   "next": "ask: is that all the dots, or one group?"
+  },
+  "counts-the-groups": {
+   "looks": "gives the number of groups",
+   "suggests": "may count the groups, not the dots",
+   "next": "ask: what did you count, groups or dots?"
+  },
+  "one-off": {
+   "looks": "one too many or too few",
+   "suggests": "may be a slip in the count",
+   "next": "put the number in and work it out again"
+  },
+  "adds-instead": {
+   "looks": "gives the sum of the two numbers, so 3 × 6 is 9",
+   "suggests": "may add the numbers in sight",
+   "next": "draw 3 rows with 6 dots in each; is that 9 dots?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few, so 3 × 8 is 32 or 16",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the total so far after each group, then count the groups"
+  },
+  "groups-and-size": {
+   "looks": "takes the number of groups for the number in each, or the other way round",
+   "suggests": "may go by which number comes first",
+   "next": "draw the story; point to the groups, then into one group"
+  }
+ },
+ "tasks": [
+  {
+   "id": "dots-on-all-the-plates",
+   "can": "total",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "groupsPic",
+   "params": {
+    "groups": [
+     2,
+     6
+    ],
+    "each": [
+     3,
+     8
+    ],
+    "as": [
+     "plates"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-does-the-number-tell",
+   "can": "meaning",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "tells",
+    "groups": {
+     "groups": "how many groups",
+     "size": "how many in each group"
+    },
+    "items": [
+     {
+      "t": "3 vans with 8 seats in each. What does the 3 tell?",
+      "g": "groups",
+      "e": {
+       "size": "groups-and-size"
+      }
+     },
+     {
+      "t": "There are 8 seats in each of the 3 vans. What does the 8 tell?",
+      "g": "size",
+      "e": {
+       "groups": "groups-and-size"
+      }
+     },
+     {
+      "t": "9 vans with 2 seats in each. What does the 2 tell?",
+      "g": "size",
+      "e": {
+       "groups": "groups-and-size"
+      }
+     },
+     {
+      "t": "There are 2 seats in each of the 9 vans. What does the 9 tell?",
+      "g": "groups",
+      "e": {
+       "size": "groups-and-size"
+      }
+     },
+     {
+      "t": "4 vases with 7 flowers in each. What does the 7 tell?",
+      "g": "size",
+      "e": {
+       "groups": "groups-and-size"
+      }
+     },
+     {
+      "t": "There are 7 flowers in each of the 4 vases. What does the 4 tell?",
+      "g": "groups",
+      "e": {
+       "size": "groups-and-size"
+      }
+     },
+     {
+      "t": "8 vases with 3 flowers in each. What does the 8 tell?",
+      "g": "groups",
+      "e": {
+       "size": "groups-and-size"
+      }
+     },
+     {
+      "t": "There are 3 flowers in each of the 8 vases. What does the 3 tell?",
+      "g": "size",
+      "e": {
+       "groups": "groups-and-size"
+      }
+     },
+     {
+      "t": "5 boxes with 8 pencils in each. What does the 5 tell?",
+      "g": "groups",
+      "e": {
+       "size": "groups-and-size"
+      }
+     },
+     {
+      "t": "There are 8 pencils in each of the 5 boxes. What does the 8 tell?",
+      "g": "size",
+      "e": {
+       "groups": "groups-and-size"
+      }
+     },
+     {
+      "t": "7 boxes with 4 pencils in each. What does the 4 tell?",
+      "g": "size",
+      "e": {
+       "groups": "groups-and-size"
+      }
+     },
+     {
+      "t": "There are 4 pencils in each of the 7 boxes. What does the 7 tell?",
+      "g": "groups",
+      "e": {
+       "size": "groups-and-size"
+      }
+     },
+     {
+      "t": "6 bags with 7 apples in each. What does the 7 tell?",
+      "g": "size",
+      "e": {
+       "groups": "groups-and-size"
+      }
+     },
+     {
+      "t": "There are 7 apples in each of the 6 bags. What does the 6 tell?",
+      "g": "groups",
+      "e": {
+       "size": "groups-and-size"
+      }
+     },
+     {
+      "t": "9 bags with 5 apples in each. What does the 9 tell?",
+      "g": "groups",
+      "e": {
+       "size": "groups-and-size"
+      }
+     },
+     {
+      "t": "There are 5 apples in each of the 9 bags. What does the 5 tell?",
+      "g": "size",
+      "e": {
+       "groups": "groups-and-size"
+      }
+     },
+     {
+      "t": "3 rooms with 8 lamps in each. What does the 3 tell?",
+      "g": "groups",
+      "e": {
+       "size": "groups-and-size"
+      }
+     },
+     {
+      "t": "There are 8 lamps in each of the 3 rooms. What does the 8 tell?",
+      "g": "size",
+      "e": {
+       "groups": "groups-and-size"
+      }
+     },
+     {
+      "t": "8 rooms with 2 lamps in each. What does the 2 tell?",
+      "g": "size",
+      "e": {
+       "groups": "groups-and-size"
+      }
+     },
+     {
+      "t": "There are 2 lamps in each of the 8 rooms. What does the 8 tell?",
+      "g": "groups",
+      "e": {
+       "size": "groups-and-size"
+      }
+     },
+     {
+      "t": "4 nests with 7 eggs in each. What does the 7 tell?",
+      "g": "size",
+      "e": {
+       "groups": "groups-and-size"
+      }
+     },
+     {
+      "t": "There are 7 eggs in each of the 4 nests. What does the 4 tell?",
+      "g": "groups",
+      "e": {
+       "size": "groups-and-size"
+      }
+     },
+     {
+      "t": "7 nests with 3 eggs in each. What does the 7 tell?",
+      "g": "groups",
+      "e": {
+       "size": "groups-and-size"
+      }
+     },
+     {
+      "t": "There are 3 eggs in each of the 7 nests. What does the 3 tell?",
+      "g": "size",
+      "e": {
+       "groups": "groups-and-size"
+      }
+     },
+     {
+      "t": "5 jars with 8 shells in each. What does the 5 tell?",
+      "g": "groups",
+      "e": {
+       "size": "groups-and-size"
+      }
+     },
+     {
+      "t": "There are 8 shells in each of the 5 jars. What does the 8 tell?",
+      "g": "size",
+      "e": {
+       "groups": "groups-and-size"
+      }
+     },
+     {
+      "t": "9 jars with 4 shells in each. What does the 4 tell?",
+      "g": "size",
+      "e": {
+       "groups": "groups-and-size"
+      }
+     },
+     {
+      "t": "There are 4 shells in each of the 9 jars. What does the 9 tell?",
+      "g": "groups",
+      "e": {
+       "size": "groups-and-size"
+      }
+     },
+     {
+      "t": "6 rows with 7 chairs in each. What does the 7 tell?",
+      "g": "size",
+      "e": {
+       "groups": "groups-and-size"
+      }
+     },
+     {
+      "t": "There are 7 chairs in each of the 6 rows. What does the 6 tell?",
+      "g": "groups",
+      "e": {
+       "size": "groups-and-size"
+      }
+     },
+     {
+      "t": "8 rows with 5 chairs in each. What does the 8 tell?",
+      "g": "groups",
+      "e": {
+       "size": "groups-and-size"
+      }
+     },
+     {
+      "t": "There are 5 chairs in each of the 8 rows. What does the 5 tell?",
+      "g": "size",
+      "e": {
+       "groups": "groups-and-size"
+      }
+     },
+     {
+      "t": "3 cages with 8 birds in each. What does the 3 tell?",
+      "g": "groups",
+      "e": {
+       "size": "groups-and-size"
+      }
+     },
+     {
+      "t": "There are 8 birds in each of the 3 cages. What does the 8 tell?",
+      "g": "size",
+      "e": {
+       "groups": "groups-and-size"
+      }
+     },
+     {
+      "t": "7 cages with 2 birds in each. What does the 2 tell?",
+      "g": "size",
+      "e": {
+       "groups": "groups-and-size"
+      }
+     },
+     {
+      "t": "There are 2 birds in each of the 7 cages. What does the 7 tell?",
+      "g": "groups",
+      "e": {
+       "size": "groups-and-size"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "the-story-has-a-hole",
+   "can": "gap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "st": "There are 4 boxes of pencils. How many pencils are there?",
+      "miss": "how many pencils are in each box",
+      "ex": "for example, with 4 groups and 6 in each: 4 × 6 = 24 pencils"
+     },
+     {
+      "st": "Each nest has 3 eggs. How many eggs are there?",
+      "miss": "how many nests there are",
+      "ex": "for example, with 5 groups and 3 in each: 5 × 3 = 15 eggs"
+     },
+     {
+      "st": "Mia reads 5 pages every day. How many pages does she read?",
+      "miss": "for how many days she reads",
+      "ex": "for example, with 7 groups and 5 in each: 7 × 5 = 35 pages"
+     },
+     {
+      "st": "Some children pick 6 apples each. How many apples do they have?",
+      "miss": "how many children there are",
+      "ex": "for example, with 3 groups and 6 in each: 3 × 6 = 18 apples"
+     },
+     {
+      "st": "There are 8 benches in the park. How many people can sit down?",
+      "miss": "how many people fit on one bench",
+      "ex": "for example, with 8 groups and 3 in each: 8 × 3 = 24 people"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read aloud: {st}",
+   "ask": "ask: can you work it out? what do you still need to know? | then: put in a number that makes sense and solve it | ask: which × did you use? where is each number in your story? | answer: the story does not tell {miss} | {ex}",
+   "watch": [
+    {
+     "see": "says what is missing before counting anything",
+     "means": "may know that × needs two numbers",
+     "next": "your child tells a story with a hole for you"
+    },
+    {
+     "see": "gives a number at once",
+     "means": "may take the one number in the story for the answer, or fill in a guess without saying so",
+     "next": "ask: how do you know? where does the story say that?"
+    },
+    {
+     "see": "fills in a different number for each group",
+     "means": "a true kind of story | then it is a sum, not one ×",
+     "next": "say: this time each group has the same"
+    },
+    {
+     "see": "writes the two numbers in the other order",
+     "means": "fine | the total is the same",
+     "next": "ask: what does each number count?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "always-the-same-number",
+   "can": "known",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "th": "spiders",
+      "g": 4,
+      "one": "legs on one spider",
+      "ans": "8 legs on one spider; 8 + 8 + 8 + 8 = 32, so 4 × 8 = 32",
+      "a2": "48",
+      "g2": 6
+     },
+     {
+      "th": "weeks",
+      "g": 3,
+      "one": "days in one week",
+      "ans": "7 days in one week; 7 + 7 + 7 = 21, so 3 × 7 = 21",
+      "a2": "35",
+      "g2": 5
+     },
+     {
+      "th": "ladybugs",
+      "g": 5,
+      "one": "legs on one ladybug",
+      "ans": "6 legs on one ladybug; 6 + 6 + 6 + 6 + 6 = 30, so 5 × 6 = 30",
+      "a2": "42",
+      "g2": 7
+     },
+     {
+      "th": "tricycles",
+      "g": 7,
+      "one": "wheels on one tricycle",
+      "ans": "3 wheels on one tricycle; 3 + 3 + 3 + 3 + 3 + 3 + 3 = 21, so 7 × 3 = 21",
+      "a2": "27",
+      "g2": 9
+     },
+     {
+      "th": "birds",
+      "g": 9,
+      "one": "wings on one bird",
+      "ans": "2 wings on one bird; 2 + 2 + 2 + 2 + 2 + 2 + 2 + 2 + 2 = 18, so 9 × 2 = 18",
+      "a2": "22",
+      "g2": 11
+     },
+     {
+      "th": "horses",
+      "g": 6,
+      "one": "legs on one horse",
+      "ans": "4 legs on one horse; 4 + 4 + 4 + 4 + 4 + 4 = 24, so 6 × 4 = 24",
+      "a2": "32",
+      "g2": 8
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "nothing to set up",
+   "ask": "ask: how many {one}? is that always so? | then: how many for {g} {th} together? draw it or work it out, and write it with × | then: now there are {g2} {th}. Do you have to start again? | answer: {ans} | for {g2}: {a2}",
+   "watch": [
+    {
+     "see": "goes on from the first total for the two extra ones",
+     "means": "may see each new one as one more group",
+     "next": "ask: and for ten?"
+    },
+    {
+     "see": "begins again from the start",
+     "means": "right and safe",
+     "next": "ask: what did you know already?"
+    },
+    {
+     "see": "is not sure how many {one}",
+     "means": "a fact about the world, not about ×",
+     "next": "tell your child, then go on"
+    },
+    {
+     "see": "adds {g} and the other number",
+     "means": "may add what is in sight",
+     "next": "draw the first two and count"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "× or + for a story": "multiplication-introduction-equal-groups",
+  "uneven groups": "multiplication-equal-groups-3rd",
+  "one more group or one more in each": "equal-groups-2nd-grade",
+  "rows and columns": "multiplication-introduction-arrays"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/media/ibwedpdp/pska-mult-q4.pdf",
+  "https://acs.ist.psu.edu/iccm2016/proceedings/buwalda2016iccm.pdf"
+ ],
+ "lines": {
+  "tells": "Read the story. What does the number at the end tell?",
+  "tells.groups": "the vans, vases, boxes and so on are the groups; this number counts them",
+  "tells.size": "this number tells what is in one van, one vase, one box and so on; it is the same in each"
+ }
+}

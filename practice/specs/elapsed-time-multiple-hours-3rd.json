@@ -1,0 +1,660 @@
+{
+ "topic": "elapsed-time-multiple-hours-3rd",
+ "understand": {
+  "parts": "go to the full hour, then hour by hour, then the last minutes",
+  "regroup": "60 minutes make one hour, so 2 hours 75 minutes is 3 hours 15 minutes",
+  "noon": "the clock begins again after 12, so count on through noon and do not take the hours away"
+ },
+ "can": {
+  "span": {
+   "claim": "produce",
+   "does": "finds hours and minutes between two times, also over noon"
+  },
+  "change": {
+   "claim": "produce",
+   "does": "changes hours into minutes and back"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "plans backward over several hours"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "finds the same time in two ways and compares them"
+  }
+ },
+ "errors": {
+  "counts-the-started-hour-as-full": {
+   "looks": "one hour too long",
+   "suggests": "may count the hour in which it starts as a full one",
+   "next": "write the minutes to the first full hour; then count the hours after it"
+  },
+  "one-hour-too-few": {
+   "looks": "one hour too short",
+   "suggests": "may lose one hour while counting",
+   "next": "start at the first full hour; put a finger down for each hour that goes by after it"
+  },
+  "stops-at-the-last-full-hour": {
+   "looks": "leaves out the minutes after the last full hour",
+   "suggests": "may stop too early",
+   "next": "ask: is the hand at the end already?"
+  },
+  "counts-an-hour-as-100": {
+   "looks": "minutes come out as if an hour had 100",
+   "suggests": "may take times away like plain numbers",
+   "next": "ask: how many minutes make one hour?"
+  },
+  "takes-the-smaller-from-the-larger": {
+   "looks": "takes the smaller minutes from the larger",
+   "suggests": "may work on hours and minutes one by one",
+   "next": "go to the full hour first"
+  },
+  "takes-the-hours-away-over-noon": {
+   "looks": "takes one hour number from the other across noon",
+   "suggests": "may not see that the clock begins again after 12",
+   "next": "say the hours aloud: 11, 12, 1, 2"
+  },
+  "keeps-the-number": {
+   "looks": "gives the same number with the other unit",
+   "suggests": "may think that only the word changes",
+   "next": "ask: how often does the long hand go around in one hour, minute by minute?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "multiplies where sharing out is needed, or the other way round",
+   "suggests": "may not picture which unit is larger",
+   "next": "ask: is an hour more or less than a minute?"
+  },
+  "one-place-off": {
+   "looks": "a zero too many or too few",
+   "suggests": "may know the way but lose a place",
+   "next": "60, 120, 180: count up by sixties"
+  },
+  "adds-or-takes-instead": {
+   "looks": "adds or takes away 60",
+   "suggests": "may know the number, not what to do with it",
+   "next": "draw one full turn of the long hand for each hour"
+  }
+ },
+ "lines": {
+  "span.s10h20e3h10": "how long is it?",
+  "span.s10h20e3h10.why": "40 minutes to 11:00, 4 hours to 3:00, 10 minutes to 3:10: together 4 hours 50 minutes",
+  "span.s9h35e1h50": "how long is it?",
+  "span.s9h35e1h50.why": "25 minutes to 10:00, 3 hours to 1:00, 50 minutes to 1:50: together 4 hours 15 minutes",
+  "span.s2h35e6h20": "how long is it?",
+  "span.s2h35e6h20.why": "25 minutes to 3:00, 3 hours to 6:00, 20 minutes to 6:20: together 3 hours 45 minutes",
+  "span.s11h45e1h30": "how long is it?",
+  "span.s11h45e1h30.why": "15 minutes to 12:00, 1 hour to 1:00, 30 minutes to 1:30: together 1 hour 45 minutes",
+  "span.s10h35e12h10": "how long is it?",
+  "span.s10h35e12h10.why": "25 minutes to 11:00, 1 hour to 12:00, 10 minutes to 12:10: together 1 hour 35 minutes",
+  "span.s11h15e4h05": "how long is it?",
+  "span.s11h15e4h05.why": "45 minutes to 12:00, 4 hours to 4:00, 5 minutes to 4:05: together 4 hours 50 minutes",
+  "span.s2h40e5h25": "how long is it?",
+  "span.s2h40e5h25.why": "20 minutes to 3:00, 2 hours to 5:00, 25 minutes to 5:25: together 2 hours 45 minutes",
+  "span.s12h30e3h55": "how long is it?",
+  "span.s12h30e3h55.why": "30 minutes to 1:00, 2 hours to 3:00, 55 minutes to 3:55: together 3 hours 25 minutes",
+  "span.s12h30e3h50": "how long is it?",
+  "span.s12h30e3h50.why": "30 minutes to 1:00, 2 hours to 3:00, 50 minutes to 3:50: together 3 hours 20 minutes",
+  "span.s11h45e3h55": "how long is it?",
+  "span.s11h45e3h55.why": "15 minutes to 12:00, 3 hours to 3:00, 55 minutes to 3:55: together 4 hours 10 minutes",
+  "span.s8h30e9h45": "how long is it?",
+  "span.s8h30e9h45.why": "30 minutes to 9:00, 45 minutes to 9:45: together 1 hour 15 minutes",
+  "span.s8h20e12h35": "how long is it?",
+  "span.s8h20e12h35.why": "40 minutes to 9:00, 3 hours to 12:00, 35 minutes to 12:35: together 4 hours 15 minutes",
+  "span.s11h30e3h40": "how long is it?",
+  "span.s11h30e3h40.why": "30 minutes to 12:00, 3 hours to 3:00, 40 minutes to 3:40: together 4 hours 10 minutes",
+  "span.s12h35e4h15": "how long is it?",
+  "span.s12h35e4h15.why": "25 minutes to 1:00, 3 hours to 4:00, 15 minutes to 4:15: together 3 hours 40 minutes",
+  "span.s9h10e1h20": "how long is it?",
+  "span.s9h10e1h20.why": "50 minutes to 10:00, 3 hours to 1:00, 20 minutes to 1:20: together 4 hours 10 minutes",
+  "span.s9h40e1h05": "how long is it?",
+  "span.s9h40e1h05.why": "20 minutes to 10:00, 3 hours to 1:00, 5 minutes to 1:05: together 3 hours 25 minutes",
+  "span.s1h35e5h45": "how long is it?",
+  "span.s1h35e5h45.why": "25 minutes to 2:00, 3 hours to 5:00, 45 minutes to 5:45: together 4 hours 10 minutes",
+  "span.s9h15e12h05": "how long is it?",
+  "span.s9h15e12h05.why": "45 minutes to 10:00, 2 hours to 12:00, 5 minutes to 12:05: together 2 hours 50 minutes",
+  "span.s12h30e2h05": "how long is it?",
+  "span.s12h30e2h05.why": "30 minutes to 1:00, 1 hour to 2:00, 5 minutes to 2:05: together 1 hour 35 minutes",
+  "span.s12h20e2h05": "how long is it?",
+  "span.s12h20e2h05.why": "40 minutes to 1:00, 1 hour to 2:00, 5 minutes to 2:05: together 1 hour 45 minutes",
+  "span.s2h15e4h45": "how long is it?",
+  "span.s2h15e4h45.why": "45 minutes to 3:00, 1 hour to 4:00, 45 minutes to 4:45: together 2 hours 30 minutes",
+  "span.s10h40e3h30": "how long is it?",
+  "span.s10h40e3h30.why": "20 minutes to 11:00, 4 hours to 3:00, 30 minutes to 3:30: together 4 hours 50 minutes",
+  "span.s1h50e5h30": "how long is it?",
+  "span.s1h50e5h30.why": "10 minutes to 2:00, 3 hours to 5:00, 30 minutes to 5:30: together 3 hours 40 minutes",
+  "span.s9h25e11h35": "how long is it?",
+  "span.s9h25e11h35.why": "35 minutes to 10:00, 1 hour to 11:00, 35 minutes to 11:35: together 2 hours 10 minutes",
+  "span.s2h50e6h15": "how long is it?",
+  "span.s2h50e6h15.why": "10 minutes to 3:00, 3 hours to 6:00, 15 minutes to 6:15: together 3 hours 25 minutes",
+  "span.s1h10e5h25": "how long is it?",
+  "span.s1h10e5h25.why": "50 minutes to 2:00, 3 hours to 5:00, 25 minutes to 5:25: together 4 hours 15 minutes",
+  "span.s2h30e4h55": "how long is it?",
+  "span.s2h30e4h55.why": "30 minutes to 3:00, 1 hour to 4:00, 55 minutes to 4:55: together 2 hours 25 minutes",
+  "span.s12h30e5h15": "how long is it?",
+  "span.s12h30e5h15.why": "30 minutes to 1:00, 4 hours to 5:00, 15 minutes to 5:15: together 4 hours 45 minutes",
+  "span.s12h20e1h55": "how long is it?",
+  "span.s12h20e1h55.why": "40 minutes to 1:00, 55 minutes to 1:55: together 1 hour 35 minutes",
+  "span.s10h15e12h30": "how long is it?",
+  "span.s10h15e12h30.why": "45 minutes to 11:00, 1 hour to 12:00, 30 minutes to 12:30: together 2 hours 15 minutes",
+  "span.s8h50e10h35": "how long is it?",
+  "span.s8h50e10h35.why": "10 minutes to 9:00, 1 hour to 10:00, 35 minutes to 10:35: together 1 hour 45 minutes",
+  "span.s11h50e1h35": "how long is it?",
+  "span.s11h50e1h35.why": "10 minutes to 12:00, 1 hour to 1:00, 35 minutes to 1:35: together 1 hour 45 minutes",
+  "span.s7h55e12h05": "how long is it?",
+  "span.s7h55e12h05.why": "5 minutes to 8:00, 4 hours to 12:00, 5 minutes to 12:05: together 4 hours 10 minutes",
+  "span.s8h45e12h30": "how long is it?",
+  "span.s8h45e12h30.why": "15 minutes to 9:00, 3 hours to 12:00, 30 minutes to 12:30: together 3 hours 45 minutes",
+  "span.s10h40e1h25": "how long is it?",
+  "span.s10h40e1h25.why": "20 minutes to 11:00, 2 hours to 1:00, 25 minutes to 1:25: together 2 hours 45 minutes",
+  "span.s2h55e6h35": "how long is it?",
+  "span.s2h55e6h35.why": "5 minutes to 3:00, 3 hours to 6:00, 35 minutes to 6:35: together 3 hours 40 minutes"
+ },
+ "tasks": [
+  {
+   "id": "hours-into-minutes",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "changeUnits",
+   "params": {
+    "pairs": [
+     {
+      "big": "hours",
+      "small": "minutes",
+      "k": 60
+     }
+    ],
+    "max": 6
+   },
+   "items": 8
+  },
+  {
+   "id": "hours-and-minutes",
+   "can": "span",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "span",
+    "items": [
+     {
+      "id": "s10h20e3h10",
+      "show": "From 10:20 AM to 3:10 PM",
+      "a": "4 hours 50 minutes",
+      "no": {
+       "5 hours 10 minutes": "takes-the-smaller-from-the-larger",
+       "7 hours 10 minutes": "takes-the-hours-away-over-noon"
+      }
+     },
+     {
+      "id": "s9h35e1h50",
+      "show": "From 9:35 AM to 1:50 PM",
+      "a": "4 hours 15 minutes",
+      "no": {
+       "3 hours 25 minutes": "stops-at-the-last-full-hour",
+       "8 hours 15 minutes": "takes-the-hours-away-over-noon"
+      }
+     },
+     {
+      "id": "s2h35e6h20",
+      "show": "From 2:35 PM to 6:20 PM",
+      "a": "3 hours 45 minutes",
+      "no": {
+       "2 hours 45 minutes": "one-hour-too-few",
+       "3 hours 25 minutes": "stops-at-the-last-full-hour"
+      }
+     },
+     {
+      "id": "s11h45e1h30",
+      "show": "From 11:45 AM to 1:30 PM",
+      "a": "1 hour 45 minutes",
+      "no": {
+       "1 hour 85 minutes": "counts-an-hour-as-100",
+       "10 hours 15 minutes": "takes-the-hours-away-over-noon"
+      }
+     },
+     {
+      "id": "s10h35e12h10",
+      "show": "From 10:35 AM to 12:10 PM",
+      "a": "1 hour 35 minutes",
+      "no": {
+       "2 hours 35 minutes": "counts-the-started-hour-as-full",
+       "1 hour 25 minutes": "stops-at-the-last-full-hour"
+      }
+     },
+     {
+      "id": "s11h15e4h05",
+      "show": "From 11:15 AM to 4:05 PM",
+      "a": "4 hours 50 minutes",
+      "no": {
+       "3 hours 50 minutes": "one-hour-too-few",
+       "4 hours 45 minutes": "stops-at-the-last-full-hour"
+      }
+     },
+     {
+      "id": "s2h40e5h25",
+      "show": "From 2:40 PM to 5:25 PM",
+      "a": "2 hours 45 minutes",
+      "no": {
+       "3 hours 45 minutes": "counts-the-started-hour-as-full",
+       "2 hours 85 minutes": "counts-an-hour-as-100"
+      }
+     },
+     {
+      "id": "s12h30e3h55",
+      "show": "From 12:30 PM to 3:55 PM",
+      "a": "3 hours 25 minutes",
+      "no": {
+       "4 hours 25 minutes": "counts-the-started-hour-as-full",
+       "2 hours 25 minutes": "one-hour-too-few"
+      }
+     },
+     {
+      "id": "s12h30e3h50",
+      "show": "From 12:30 PM to 3:50 PM",
+      "a": "3 hours 20 minutes",
+      "no": {
+       "2 hours 20 minutes": "one-hour-too-few",
+       "2 hours 30 minutes": "stops-at-the-last-full-hour"
+      }
+     },
+     {
+      "id": "s11h45e3h55",
+      "show": "From 11:45 AM to 3:55 PM",
+      "a": "4 hours 10 minutes",
+      "no": {
+       "5 hours 10 minutes": "counts-the-started-hour-as-full",
+       "8 hours 10 minutes": "takes-the-hours-away-over-noon"
+      }
+     },
+     {
+      "id": "s8h30e9h45",
+      "show": "From 8:30 AM to 9:45 AM",
+      "a": "1 hour 15 minutes",
+      "no": {
+       "2 hours 15 minutes": "counts-the-started-hour-as-full",
+       "30 minutes": "stops-at-the-last-full-hour"
+      }
+     },
+     {
+      "id": "s8h20e12h35",
+      "show": "From 8:20 AM to 12:35 PM",
+      "a": "4 hours 15 minutes",
+      "no": {
+       "3 hours 15 minutes": "one-hour-too-few",
+       "3 hours 40 minutes": "stops-at-the-last-full-hour"
+      }
+     },
+     {
+      "id": "s11h30e3h40",
+      "show": "From 11:30 AM to 3:40 PM",
+      "a": "4 hours 10 minutes",
+      "no": {
+       "5 hours 10 minutes": "counts-the-started-hour-as-full",
+       "8 hours 10 minutes": "takes-the-hours-away-over-noon"
+      }
+     },
+     {
+      "id": "s12h35e4h15",
+      "show": "From 12:35 PM to 4:15 PM",
+      "a": "3 hours 40 minutes",
+      "no": {
+       "3 hours 25 minutes": "stops-at-the-last-full-hour",
+       "4 hours 20 minutes": "takes-the-smaller-from-the-larger"
+      }
+     },
+     {
+      "id": "s9h10e1h20",
+      "show": "From 9:10 AM to 1:20 PM",
+      "a": "4 hours 10 minutes",
+      "no": {
+       "3 hours 10 minutes": "one-hour-too-few",
+       "3 hours 50 minutes": "stops-at-the-last-full-hour"
+      }
+     },
+     {
+      "id": "s9h40e1h05",
+      "show": "From 9:40 AM to 1:05 PM",
+      "a": "3 hours 25 minutes",
+      "no": {
+       "4 hours 35 minutes": "takes-the-smaller-from-the-larger",
+       "8 hours 35 minutes": "takes-the-hours-away-over-noon"
+      }
+     },
+     {
+      "id": "s1h35e5h45",
+      "show": "From 1:35 PM to 5:45 PM",
+      "a": "4 hours 10 minutes",
+      "no": {
+       "5 hours 10 minutes": "counts-the-started-hour-as-full",
+       "3 hours 25 minutes": "stops-at-the-last-full-hour"
+      }
+     },
+     {
+      "id": "s9h15e12h05",
+      "show": "From 9:15 AM to 12:05 PM",
+      "a": "2 hours 50 minutes",
+      "no": {
+       "1 hour 50 minutes": "one-hour-too-few",
+       "2 hours 45 minutes": "stops-at-the-last-full-hour"
+      }
+     },
+     {
+      "id": "s12h30e2h05",
+      "show": "From 12:30 PM to 2:05 PM",
+      "a": "1 hour 35 minutes",
+      "no": {
+       "1 hour 75 minutes": "counts-an-hour-as-100",
+       "2 hours 25 minutes": "takes-the-smaller-from-the-larger"
+      }
+     },
+     {
+      "id": "s12h20e2h05",
+      "show": "From 12:20 PM to 2:05 PM",
+      "a": "1 hour 45 minutes",
+      "no": {
+       "1 hour 40 minutes": "stops-at-the-last-full-hour",
+       "1 hour 85 minutes": "counts-an-hour-as-100"
+      }
+     },
+     {
+      "id": "s2h15e4h45",
+      "show": "From 2:15 PM to 4:45 PM",
+      "a": "2 hours 30 minutes",
+      "no": {
+       "1 hour 30 minutes": "one-hour-too-few",
+       "1 hour 45 minutes": "stops-at-the-last-full-hour"
+      }
+     },
+     {
+      "id": "s10h40e3h30",
+      "show": "From 10:40 AM to 3:30 PM",
+      "a": "4 hours 50 minutes",
+      "no": {
+       "5 hours 50 minutes": "counts-the-started-hour-as-full",
+       "4 hours 90 minutes": "counts-an-hour-as-100"
+      }
+     },
+     {
+      "id": "s1h50e5h30",
+      "show": "From 1:50 PM to 5:30 PM",
+      "a": "3 hours 40 minutes",
+      "no": {
+       "4 hours 40 minutes": "counts-the-started-hour-as-full",
+       "2 hours 40 minutes": "one-hour-too-few"
+      }
+     },
+     {
+      "id": "s9h25e11h35",
+      "show": "From 9:25 AM to 11:35 AM",
+      "a": "2 hours 10 minutes",
+      "no": {
+       "1 hour 10 minutes": "one-hour-too-few",
+       "1 hour 35 minutes": "stops-at-the-last-full-hour"
+      }
+     },
+     {
+      "id": "s2h50e6h15",
+      "show": "From 2:50 PM to 6:15 PM",
+      "a": "3 hours 25 minutes",
+      "no": {
+       "3 hours 65 minutes": "counts-an-hour-as-100",
+       "4 hours 35 minutes": "takes-the-smaller-from-the-larger"
+      }
+     },
+     {
+      "id": "s1h10e5h25",
+      "show": "From 1:10 PM to 5:25 PM",
+      "a": "4 hours 15 minutes",
+      "no": {
+       "5 hours 15 minutes": "counts-the-started-hour-as-full",
+       "3 hours 15 minutes": "one-hour-too-few"
+      }
+     },
+     {
+      "id": "s2h30e4h55",
+      "show": "From 2:30 PM to 4:55 PM",
+      "a": "2 hours 25 minutes",
+      "no": {
+       "1 hour 25 minutes": "one-hour-too-few",
+       "1 hour 30 minutes": "stops-at-the-last-full-hour"
+      }
+     },
+     {
+      "id": "s12h30e5h15",
+      "show": "From 12:30 PM to 5:15 PM",
+      "a": "4 hours 45 minutes",
+      "no": {
+       "4 hours 85 minutes": "counts-an-hour-as-100",
+       "5 hours 15 minutes": "takes-the-smaller-from-the-larger"
+      }
+     },
+     {
+      "id": "s12h20e1h55",
+      "show": "From 12:20 PM to 1:55 PM",
+      "a": "1 hour 35 minutes",
+      "no": {
+       "2 hours 35 minutes": "counts-the-started-hour-as-full",
+       "40 minutes": "stops-at-the-last-full-hour"
+      }
+     },
+     {
+      "id": "s10h15e12h30",
+      "show": "From 10:15 AM to 12:30 PM",
+      "a": "2 hours 15 minutes",
+      "no": {
+       "1 hour 15 minutes": "one-hour-too-few",
+       "1 hour 45 minutes": "stops-at-the-last-full-hour"
+      }
+     },
+     {
+      "id": "s8h50e10h35",
+      "show": "From 8:50 AM to 10:35 AM",
+      "a": "1 hour 45 minutes",
+      "no": {
+       "2 hours 45 minutes": "counts-the-started-hour-as-full",
+       "1 hour 85 minutes": "counts-an-hour-as-100"
+      }
+     },
+     {
+      "id": "s11h50e1h35",
+      "show": "From 11:50 AM to 1:35 PM",
+      "a": "1 hour 45 minutes",
+      "no": {
+       "2 hours 45 minutes": "counts-the-started-hour-as-full",
+       "1 hour 10 minutes": "stops-at-the-last-full-hour"
+      }
+     },
+     {
+      "id": "s7h55e12h05",
+      "show": "From 7:55 AM to 12:05 PM",
+      "a": "4 hours 10 minutes",
+      "no": {
+       "3 hours 10 minutes": "one-hour-too-few",
+       "4 hours 5 minutes": "stops-at-the-last-full-hour"
+      }
+     },
+     {
+      "id": "s8h45e12h30",
+      "show": "From 8:45 AM to 12:30 PM",
+      "a": "3 hours 45 minutes",
+      "no": {
+       "3 hours 85 minutes": "counts-an-hour-as-100",
+       "4 hours 15 minutes": "takes-the-smaller-from-the-larger"
+      }
+     },
+     {
+      "id": "s10h40e1h25",
+      "show": "From 10:40 AM to 1:25 PM",
+      "a": "2 hours 45 minutes",
+      "no": {
+       "1 hour 45 minutes": "one-hour-too-few",
+       "9 hours 15 minutes": "takes-the-hours-away-over-noon"
+      }
+     },
+     {
+      "id": "s2h55e6h35",
+      "show": "From 2:55 PM to 6:35 PM",
+      "a": "3 hours 40 minutes",
+      "no": {
+       "2 hours 40 minutes": "one-hour-too-few",
+       "3 hours 5 minutes": "stops-at-the-last-full-hour"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "back-from-the-start-of-the-show",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "the show begins at 2:00 PM",
+      "p": "the ride there 1 hour 20 minutes, lunch on the way 45 minutes, getting the costumes ready 30 minutes",
+      "n": "2 hours 35 minutes",
+      "a": "11:25 AM"
+     },
+     {
+      "w": "the boat leaves at 1:15 PM",
+      "p": "the train 2 hours 10 minutes, the walk to the pier 20 minutes",
+      "n": "2 hours 30 minutes",
+      "a": "10:45 AM"
+     },
+     {
+      "w": "the match starts at 2:30 PM",
+      "p": "the bus 2 hours 25 minutes, warming up 35 minutes, changing clothes 15 minutes",
+      "n": "3 hours 15 minutes",
+      "a": "11:15 AM"
+     },
+     {
+      "w": "the fair opens at 12:30 PM",
+      "p": "building the stand 1 hour 40 minutes, hanging up signs 25 minutes",
+      "n": "2 hours 5 minutes",
+      "a": "10:25 AM"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "a story, on paper only | say: {w} | before that come, one after the other: {p}",
+   "ask": "ask: when must it all begin at the latest? | your child writes a plan with a time for each step | then: go forward from your start; do you arrive just in time? | answer: together {n}; begin at {a}",
+   "watch": [
+    {
+     "see": "goes back step by step, or adds first and goes back once",
+     "means": "both ways are right",
+     "next": "ask: what if everything takes ten minutes longer?"
+    },
+    {
+     "see": "writes PM for a time before noon",
+     "means": "may keep the letters while going back over noon",
+     "next": "ask: is that before or after noon?"
+    },
+    {
+     "see": "leaves more than 59 minutes standing when adding",
+     "means": "may forget that 60 make an hour",
+     "next": "ask: how many full hours are in those minutes?"
+    },
+    {
+     "see": "goes on from the given time",
+     "means": "may add because there are numbers",
+     "next": "ask: would that be before or after it begins?"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  },
+  {
+   "id": "two-ways-one-answer",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "2:15",
+      "e": "5:40",
+      "j": "45 minutes to 3:00, 2 hours to 5:00, 40 minutes to 5:40",
+      "u": "2 hours and 85 minutes",
+      "w": "3 hours to 5:15, then 25 minutes",
+      "a": "3 hours 25 minutes",
+      "c": "the minutes make more than an hour, so 60 of them become one hour"
+     },
+     {
+      "s": "1:35",
+      "e": "4:20",
+      "j": "25 minutes to 2:00, 2 hours to 4:00, 20 minutes to 4:20",
+      "u": "2 hours and 45 minutes",
+      "w": "2 hours to 3:35, then 45 minutes",
+      "a": "2 hours 45 minutes",
+      "c": "the minutes stay under 60, so nothing has to be changed"
+     },
+     {
+      "s": "3:25",
+      "e": "7:50",
+      "j": "35 minutes to 4:00, 3 hours to 7:00, 50 minutes to 7:50",
+      "u": "3 hours and 85 minutes",
+      "w": "4 hours to 7:25, then 25 minutes",
+      "a": "4 hours 25 minutes",
+      "c": "the minutes make more than an hour, so 60 of them become one hour"
+     },
+     {
+      "s": "6:45",
+      "e": "9:30",
+      "j": "15 minutes to 7:00, 2 hours to 9:00, 30 minutes to 9:30",
+      "u": "2 hours and 45 minutes",
+      "w": "2 hours to 8:45, then 45 minutes",
+      "a": "2 hours 45 minutes",
+      "c": "the minutes stay under 60, so nothing has to be changed"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "draw a line with {s} at one end and {e} at the other, the same afternoon or evening",
+   "ask": "say: find how long that is | then: find it in another way | ask: do both give the same? which one do you like better, and why? | answer: {a} | one way: {j}; that is {u}; {c} | another way: {w}",
+   "watch": [
+    {
+     "see": "finds two ways and sees that they agree",
+     "means": "has a check of its own",
+     "next": "ask: when is the second way much quicker?"
+    },
+    {
+     "see": "stops at more than 59 minutes",
+     "means": "may not see the hour inside",
+     "next": "ask: is there a full hour hiding in it?"
+    },
+    {
+     "see": "the two answers differ",
+     "means": "one has a slip",
+     "next": "draw both sets of jumps on the same line"
+    },
+    {
+     "see": "cannot think of another way",
+     "means": "one good way is enough for now",
+     "next": "say: try full hours first, starting right at the start"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  }
+ ],
+ "left_out": {
+  "under one hour": "the other three pages on elapsed time",
+  "past midnight": "too much at once here"
+ },
+ "sources": [
+  "https://www.cambridgemaths.org/Images/espresso_32_developing_concepts_of_time.pdf"
+ ]
+}

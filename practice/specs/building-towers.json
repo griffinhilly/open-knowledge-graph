@@ -1,0 +1,918 @@
+{
+ "topic": "building-towers",
+ "understand": {
+  "down": "each part carries all that is above it, so the lowest carries most",
+  "wind": "wind pushes from the side; the higher the push, the more it tips",
+  "foot": "a wide foot: harder to tip",
+  "thin": "narrow and light toward the top: less weight up there, less for the wind to push",
+  "brace": "slanting bars make triangles: the frame cannot lean over",
+  "mix": "real towers mix all three, and are fixed deep in the ground",
+  "hold": "a tower that sways a little is not broken; it is planned so"
+ },
+ "can": {
+  "helper": {
+   "claim": "recognize",
+   "does": "names what keeps a tower up"
+  },
+  "load": {
+   "claim": "produce",
+   "does": "works out what each part has to carry"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why a tower stands or falls"
+  },
+  "tower": {
+   "claim": "transfer",
+   "does": "builds a tower and makes one helper better"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "finds the three helpers in a picture of a tower"
+  }
+ },
+ "errors": {
+  "mixes-the-helpers": {
+   "looks": "takes one helper for another",
+   "suggests": "real towers use all three at once",
+   "next": "ask: is it about the foot, the top or the slanting bars?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and work it out again, slowly"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "top-heavy-is-fine": {
+   "looks": "puts more stuff at the top",
+   "suggests": "the top is what one looks at",
+   "next": "ask: hold a broom upright, brush up, then brush down: which one feels as if it would fall?"
+  },
+  "weight-only": {
+   "looks": "thinks only weight matters",
+   "suggests": "one feels weight, not wind",
+   "next": "ask: which way does the wind push?"
+  },
+  "taller-is-better": {
+   "looks": "counts only the height",
+   "suggests": "towers are praised for height",
+   "next": "ask: and when the wind comes?"
+  },
+  "more-stuff-everywhere": {
+   "looks": "wants to make everything thicker",
+   "suggests": "stronger sounds safer",
+   "next": "ask: who carries the extra weight?"
+  },
+  "stiff-means-safe": {
+   "looks": "thinks a tower may not move at all",
+   "suggests": "swaying looks dangerous",
+   "next": "ask: what happens to a dry twig, and what to a green one?"
+  }
+ },
+ "lines": {
+  "twr": "which helper is at work here?",
+  "twr.w": "the parts that touch the ground stand far apart, so it is harder to tip",
+  "twr.t": "less stuff high up: less to carry, and less for the wind to push",
+  "twr.b": "slanting bars make triangles, so the frame cannot lean over",
+  "blk": "how many blocks rest on it?",
+  "blk.why": "all blocks above it: the whole number less its own place",
+  "wst.low": "which box gets squashed first?",
+  "wst.low.why": "it carries all the others",
+  "wst.wind": "which one does the wind push harder?",
+  "wst.wind.why": "the wind blows through the open frame",
+  "wst.high": "where does it tip more easily?",
+  "wst.high.why": "the higher the push, the more it turns the tower over its foot",
+  "wst.pin": "why does it stand better than upside down?",
+  "wst.pin.why": "its middle of weight lies clearly below half its height",
+  "wst.tall": "which one does the job?",
+  "wst.tall.why": "a tower must stand, or its height is worth nothing",
+  "wst.thick": "what is the trouble?",
+  "wst.thick.why": "extra stuff high up is extra load for all below",
+  "wst.sway": "what does that mean?",
+  "wst.sway.why": "something that gives a little does not snap",
+  "wst.lean": "what do you add?",
+  "wst.lean.why": "triangles stop the leaning",
+  "wst.eiffel": "what is that good for?",
+  "wst.eiffel.why": "wide below, narrow and open above: made with the wind in mind",
+  "wst.base": "which one tips later when the table is tilted?",
+  "wst.base.why": "the wider foot lets it lean farther before it goes over"
+ },
+ "tasks": [
+  {
+   "id": "which-helper",
+   "can": "helper",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "groups": {
+     "w": "a wide foot",
+     "t": "a narrow, light top",
+     "b": "slanting bars"
+    },
+    "items": [
+     {
+      "t": "The legs of a camera stand are spread out",
+      "g": "w",
+      "e": {
+       "t": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "A lamp post stands on a broad plate",
+      "g": "w",
+      "e": {
+       "t": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "Four legs meet the ground far from each other",
+      "g": "w",
+      "e": {
+       "t": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "A floor lamp has a big heavy disc below",
+      "g": "w",
+      "e": {
+       "t": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "The tripod of a telescope is opened fully",
+      "g": "w",
+      "e": {
+       "t": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "A traffic cone sits on a broad square base",
+      "g": "w",
+      "e": {
+       "t": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "The lowest blocks are laid out in a large square",
+      "g": "w",
+      "e": {
+       "t": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "A beach umbrella stands in a broad tub of sand",
+      "g": "w",
+      "e": {
+       "t": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "The legs of a high chair slope outward",
+      "g": "w",
+      "e": {
+       "t": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "The crane puts out four long feet before it lifts",
+      "g": "w",
+      "e": {
+       "t": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "A pyramid covers a whole field at the ground",
+      "g": "w",
+      "e": {
+       "t": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "Each floor is smaller than the one below",
+      "g": "t",
+      "e": {
+       "w": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "The walls are thick below and thin above",
+      "g": "t",
+      "e": {
+       "w": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "A flagpole gets thinner toward its tip",
+      "g": "t",
+      "e": {
+       "w": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "The upper blocks are of foam, the lower ones of wood",
+      "g": "t",
+      "e": {
+       "w": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "The chimney is slimmer at its mouth",
+      "g": "t",
+      "e": {
+       "w": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "The spire ends in a point",
+      "g": "t",
+      "e": {
+       "w": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "A tree has a thick trunk and fine twigs above",
+      "g": "t",
+      "e": {
+       "w": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "The highest floors hold only a small room",
+      "g": "t",
+      "e": {
+       "w": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "The mast ends in a slim rod",
+      "g": "t",
+      "e": {
+       "w": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "The builder leaves out every second block above",
+      "g": "t",
+      "e": {
+       "w": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "The top third is an open frame with little in it",
+      "g": "t",
+      "e": {
+       "w": "mixes-the-helpers",
+       "b": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "An X of steel fills each square of the frame",
+      "g": "b",
+      "e": {
+       "w": "mixes-the-helpers",
+       "t": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "A bar runs from corner to corner",
+      "g": "b",
+      "e": {
+       "w": "mixes-the-helpers",
+       "t": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "A straw is taped across each square",
+      "g": "b",
+      "e": {
+       "w": "mixes-the-helpers",
+       "t": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "Zigzag bars climb up between the posts",
+      "g": "b",
+      "e": {
+       "w": "mixes-the-helpers",
+       "t": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "A leaning strip locks the wobbly frame",
+      "g": "b",
+      "e": {
+       "w": "mixes-the-helpers",
+       "t": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "The posts of a power line pole are joined by crossed bars",
+      "g": "b",
+      "e": {
+       "w": "mixes-the-helpers",
+       "t": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "The sides of a crane are rows of triangles",
+      "g": "b",
+      "e": {
+       "w": "mixes-the-helpers",
+       "t": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "Two crossed wires keep the shelf from leaning",
+      "g": "b",
+      "e": {
+       "w": "mixes-the-helpers",
+       "t": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "Each open field of the side gets one leaning bar",
+      "g": "b",
+      "e": {
+       "w": "mixes-the-helpers",
+       "t": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "A square of sticks gets one more stick, on the diagonal",
+      "g": "b",
+      "e": {
+       "w": "mixes-the-helpers",
+       "t": "mixes-the-helpers"
+      }
+     },
+     {
+      "t": "Triangles run up all four sides of the mast",
+      "g": "b",
+      "e": {
+       "w": "mixes-the-helpers",
+       "t": "mixes-the-helpers"
+      }
+     }
+    ],
+    "ask": "twr"
+   },
+   "items": 10
+  },
+  {
+   "id": "how-many-on-its-back",
+   "can": "load",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "blk",
+    "pairs": [
+     {
+      "q": "A tower has 6 equal blocks, one on top of another. Look at number 1, counted from the ground.",
+      "a": "5 blocks",
+      "near": [
+       "4 blocks",
+       "6 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 6 equal blocks, one on top of another. Look at number 2, counted from the ground.",
+      "a": "4 blocks",
+      "near": [
+       "5 blocks",
+       "6 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 6 equal blocks, one on top of another. Look at number 3, counted from the ground.",
+      "a": "3 blocks",
+      "near": [
+       "2 blocks",
+       "1 block"
+      ]
+     },
+     {
+      "q": "A tower has 6 equal blocks, one on top of another. Look at number 4, counted from the ground.",
+      "a": "2 blocks",
+      "near": [
+       "1 block",
+       "3 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 6 equal blocks, one on top of another. Look at number 5, counted from the ground.",
+      "a": "1 block",
+      "near": [
+       "2 blocks",
+       "3 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 8 equal blocks, one on top of another. Look at number 1, counted from the ground.",
+      "a": "7 blocks",
+      "near": [
+       "6 blocks",
+       "1 block"
+      ]
+     },
+     {
+      "q": "A tower has 8 equal blocks, one on top of another. Look at number 2, counted from the ground.",
+      "a": "6 blocks",
+      "near": [
+       "5 blocks",
+       "7 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 8 equal blocks, one on top of another. Look at number 3, counted from the ground.",
+      "a": "5 blocks",
+      "near": [
+       "6 blocks",
+       "7 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 8 equal blocks, one on top of another. Look at number 4, counted from the ground.",
+      "a": "4 blocks",
+      "near": [
+       "3 blocks",
+       "2 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 8 equal blocks, one on top of another. Look at number 5, counted from the ground.",
+      "a": "3 blocks",
+      "near": [
+       "2 blocks",
+       "4 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 8 equal blocks, one on top of another. Look at number 6, counted from the ground.",
+      "a": "2 blocks",
+      "near": [
+       "3 blocks",
+       "4 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 10 equal blocks, one on top of another. Look at number 1, counted from the ground.",
+      "a": "9 blocks",
+      "near": [
+       "8 blocks",
+       "1 block"
+      ]
+     },
+     {
+      "q": "A tower has 10 equal blocks, one on top of another. Look at number 2, counted from the ground.",
+      "a": "8 blocks",
+      "near": [
+       "7 blocks",
+       "9 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 10 equal blocks, one on top of another. Look at number 3, counted from the ground.",
+      "a": "7 blocks",
+      "near": [
+       "8 blocks",
+       "9 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 10 equal blocks, one on top of another. Look at number 4, counted from the ground.",
+      "a": "6 blocks",
+      "near": [
+       "5 blocks",
+       "4 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 10 equal blocks, one on top of another. Look at number 5, counted from the ground.",
+      "a": "5 blocks",
+      "near": [
+       "4 blocks",
+       "6 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 10 equal blocks, one on top of another. Look at number 7, counted from the ground.",
+      "a": "3 blocks",
+      "near": [
+       "4 blocks",
+       "5 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 10 equal blocks, one on top of another. Look at number 8, counted from the ground.",
+      "a": "2 blocks",
+      "near": [
+       "1 block",
+       "3 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 12 equal blocks, one on top of another. Look at number 1, counted from the ground.",
+      "a": "11 blocks",
+      "near": [
+       "10 blocks",
+       "12 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 12 equal blocks, one on top of another. Look at number 2, counted from the ground.",
+      "a": "10 blocks",
+      "near": [
+       "11 blocks",
+       "12 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 12 equal blocks, one on top of another. Look at number 4, counted from the ground.",
+      "a": "8 blocks",
+      "near": [
+       "7 blocks",
+       "4 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 12 equal blocks, one on top of another. Look at number 5, counted from the ground.",
+      "a": "7 blocks",
+      "near": [
+       "6 blocks",
+       "8 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 12 equal blocks, one on top of another. Look at number 6, counted from the ground.",
+      "a": "6 blocks",
+      "near": [
+       "7 blocks",
+       "8 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 12 equal blocks, one on top of another. Look at number 8, counted from the ground.",
+      "a": "4 blocks",
+      "near": [
+       "3 blocks",
+       "2 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 12 equal blocks, one on top of another. Look at number 9, counted from the ground.",
+      "a": "3 blocks",
+      "near": [
+       "2 blocks",
+       "4 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 15 equal blocks, one on top of another. Look at number 1, counted from the ground.",
+      "a": "14 blocks",
+      "near": [
+       "15 blocks",
+       "18 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 15 equal blocks, one on top of another. Look at number 3, counted from the ground.",
+      "a": "12 blocks",
+      "near": [
+       "11 blocks",
+       "3 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 15 equal blocks, one on top of another. Look at number 5, counted from the ground.",
+      "a": "10 blocks",
+      "near": [
+       "9 blocks",
+       "11 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 15 equal blocks, one on top of another. Look at number 8, counted from the ground.",
+      "a": "7 blocks",
+      "near": [
+       "8 blocks",
+       "9 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 15 equal blocks, one on top of another. Look at number 10, counted from the ground.",
+      "a": "5 blocks",
+      "near": [
+       "4 blocks",
+       "3 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 15 equal blocks, one on top of another. Look at number 12, counted from the ground.",
+      "a": "3 blocks",
+      "near": [
+       "2 blocks",
+       "4 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 20 equal blocks, one on top of another. Look at number 1, counted from the ground.",
+      "a": "19 blocks",
+      "near": [
+       "18 blocks",
+       "1 block"
+      ]
+     },
+     {
+      "q": "A tower has 20 equal blocks, one on top of another. Look at number 2, counted from the ground.",
+      "a": "18 blocks",
+      "near": [
+       "2 blocks",
+       "15 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 20 equal blocks, one on top of another. Look at number 5, counted from the ground.",
+      "a": "15 blocks",
+      "near": [
+       "14 blocks",
+       "18 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 20 equal blocks, one on top of another. Look at number 10, counted from the ground.",
+      "a": "10 blocks",
+      "near": [
+       "11 blocks",
+       "12 blocks"
+      ]
+     },
+     {
+      "q": "A tower has 20 equal blocks, one on top of another. Look at number 12, counted from the ground.",
+      "a": "8 blocks",
+      "near": [
+       "7 blocks",
+       "6 blocks"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "will-it-stand",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "wst",
+    "items": [
+     {
+      "id": "low",
+      "show": "A tall stack of equal boxes stands in a store.",
+      "a": "The lowest one",
+      "no": {
+       "The top one, it is the farthest up": "top-heavy-is-fine",
+       "The middle one": "weight-only"
+      }
+     },
+     {
+      "id": "wind",
+      "show": "Two towers weigh the same. One is a wide closed wall, one an open frame.",
+      "a": "The closed wall",
+      "no": {
+       "The open frame": "weight-only",
+       "Both the same, as they weigh the same": "weight-only"
+      }
+     },
+     {
+      "id": "high",
+      "show": "You push a tall paper tower with one finger, once near the ground and once near the top.",
+      "a": "Near the top, high up",
+      "no": {
+       "Near the ground": "weight-only",
+       "It makes no difference where you push": "weight-only"
+      }
+     },
+     {
+      "id": "pin",
+      "show": "A bowling pin stands the usual way, with its fat belly low.",
+      "a": "Most of its weight sits low",
+      "no": {
+       "Most of its weight is high up": "top-heavy-is-fine",
+       "It is lighter that way round": "weight-only"
+      }
+     },
+     {
+      "id": "tall",
+      "show": "One paper tower is 60 inches high and falls when a door shuts. One is 40 inches high and stays. The job: hold a paper flag all day.",
+      "a": "The one that stays, 40 inches",
+      "no": {
+       "The taller one, since height counts": "taller-is-better",
+       "Neither, paper cannot do it": "more-stuff-everywhere"
+      }
+     },
+     {
+      "id": "thick",
+      "show": "A builder makes every floor twice as thick, up to the very top.",
+      "a": "The foot must carry much more",
+      "no": {
+       "None, thicker is always safer": "more-stuff-everywhere",
+       "The wind will not reach it": "stiff-means-safe"
+      }
+     },
+     {
+      "id": "sway",
+      "show": "In a storm the top of a very tall building moves a little to and fro.",
+      "a": "It was planned to give a little",
+      "no": {
+       "It will fall within the hour": "stiff-means-safe",
+       "The builders forgot the wind": "stiff-means-safe"
+      }
+     },
+     {
+      "id": "lean",
+      "show": "A frame of straws has only upright and level straws. It leans to one side.",
+      "a": "A slanting straw in each square",
+      "no": {
+       "A heavy ball of dough on top": "top-heavy-is-fine",
+       "More floors of the same kind": "taller-is-better"
+      }
+     },
+     {
+      "id": "eiffel",
+      "show": "The Eiffel Tower is about 410 feet wide at the ground and very narrow at the top.",
+      "a": "Wind has less to push up there",
+      "no": {
+       "It weighs more at the top that way": "top-heavy-is-fine",
+       "It looks taller than it is, and that is all": "taller-is-better"
+      }
+     },
+     {
+      "id": "base",
+      "show": "Two paper towers are equally high and heavy. One foot is as wide as a coin, one as wide as a plate.",
+      "a": "The one like a plate",
+      "no": {
+       "The one like a coin": "mixes-the-helpers",
+       "Both at the same moment": "weight-only"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-cardboard-wind",
+   "can": "tower",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "helper": "a wider foot",
+      "how": "tape strips to the foot like the toes of a bird",
+      "r": "it stands more wind before it tips"
+     },
+     {
+      "helper": "slanting strips",
+      "how": "tape a strip from the top of one post to the foot of the next",
+      "r": "it twists and leans less"
+     },
+     {
+      "helper": "a lighter, narrower top",
+      "how": "cut the top part slimmer or leave parts of it out",
+      "r": "it catches less wind and tips later"
+     }
+    ]
+   },
+   "materials": "six sheets of used paper | tape | blunt scissors | a flat piece of cardboard as big as a book, to make wind",
+   "setup": "on the floor | rule: no higher than your child’s knee when sitting on a chair, nothing but paper and tape, nothing on top",
+   "ask": "your child builds in 15 minutes | you make wind: wave the cardboard from three big steps away, then two, then one; write down at which step it falls | ask: did it tip, lean or fold? | now one change only: {helper}; {how} | the same wind again | usual result: {r} | ask: which helper would you add next, and why?",
+   "watch": [
+    {
+     "see": "tells tipping from folding",
+     "means": "looks closely",
+     "next": "ask: which helper is good against each?"
+    },
+    {
+     "see": "builds higher and higher",
+     "means": "height is fun",
+     "next": "ask: what happens to it at one step of wind?"
+    },
+    {
+     "see": "tapes it to the floor",
+     "means": "clever: real towers are fixed in the ground",
+     "next": "say: good; now try it without"
+    },
+    {
+     "see": "the tower falls before the wind",
+     "means": "rolled paper is stiffer than flat",
+     "next": "ask: which part gave way? roll or fold that one"
+    },
+    {
+     "see": "it still stands at one step",
+     "means": "a good tower, or a weak wind",
+     "next": "wave from half a step; still up: it has won, make the foot smaller and find out when it falls"
+    }
+   ],
+   "safety": "paper and tape only, low, so that nothing hurts when it falls; nobody climbs on a chair or table to build higher | blunt scissors, sitting down | no electric fan"
+  },
+  {
+   "id": "read-a-tower",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tower": "the Eiffel Tower",
+      "ans": "four legs far apart; slim, open top; triangles everywhere"
+     },
+     {
+      "tower": "a steel power line pole or a radio mast",
+      "ans": "crossed bars all the way up; often a wider foot, or long wires that hold it from the side"
+     },
+     {
+      "tower": "an old stone church tower",
+      "ans": "thick heavy walls and a broad foot; lighter on top; hardly any slanting bars, as stone walls are stiff"
+     },
+     {
+      "tower": "a tree in a storm",
+      "ans": "wide roots, thin twigs on top; no slanting bars, it bends and springs back"
+     }
+    ]
+   },
+   "materials": "a picture of {tower} from a book or a screen | paper, crayons in three colors",
+   "setup": "look at the picture together: {tower}",
+   "ask": "your child draws it with few lines, and marks: foot in one color, top in another, slanting bars in the third | ask: which helper does most of the work here? | for you: {ans} | ask: where does the most weight press? where does the wind push? | then: draw a tower that breaks all three rules, and tell what happens to it in a storm",
+   "watch": [
+    {
+     "see": "finds a helper that is not in your list",
+     "means": "good eyes",
+     "next": "ask: how would you test whether it helps?"
+    },
+    {
+     "see": "says there is no helper",
+     "means": "a plain wall hides it",
+     "next": "ask: how thick is the wall below, how thick above?"
+    },
+    {
+     "see": "draws the silly tower with joy",
+     "means": "knows the rules well enough to break them",
+     "next": "ask: which rule would you mend first?"
+    }
+   ],
+   "safety": "pictures only: stay away from real masts, power lines and building sites"
+  }
+ ],
+ "left_out": {
+  "tipping boxes on a board, low and high weight": "in stability-and-balance",
+  "spaghetti and marshmallows": "left out: sharp bits, and marshmallows choke small children",
+  "walls against sway deep inside a skyscraper": "later"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Eiffel_Tower",
+  "https://www.bowlingball.com/bowlversity/bowling-pin-specifications (summary only)"
+ ]
+}

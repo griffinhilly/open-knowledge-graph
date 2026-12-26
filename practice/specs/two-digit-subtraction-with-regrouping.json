@@ -1,0 +1,1141 @@
+{
+ "topic": "two-digit-subtraction-with-regrouping",
+ "understand": {
+  "gap": "a minus also asks how far it is from one number to the other",
+  "up": "going up from the small number needs no opened ten",
+  "check": "the answer and the number taken away together give the first number",
+  "way": "two ways that differ show that there is a slip somewhere"
+ },
+ "can": {
+  "start": {
+   "claim": "produce",
+   "does": "finds the number at the start"
+  },
+  "jump": {
+   "claim": "recognize",
+   "does": "reads the answer off the jumps"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "says whether an answer is right, too large or too small"
+  },
+  "three": {
+   "claim": "explain",
+   "does": "finds who has a slip"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "finds how much is still to come"
+  }
+ },
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "looks": "does the sign with the two numbers in sight",
+   "suggests": "may not look at which number is missing",
+   "next": "say it as a story: which part do we not know yet?"
+  },
+  "one-off": {
+   "looks": "one too many or one too few",
+   "suggests": "may have a slip in counting",
+   "next": "put your answer into the empty place and work it out"
+  },
+  "leaves-out-a-jump": {
+   "looks": "leaves out the first or the last jump",
+   "suggests": "may add only the jumps that are easy to see",
+   "next": "write the size of each jump above it, then add them all"
+  },
+  "one-ten-off": {
+   "looks": "is ten too high or too low",
+   "suggests": "may count the tens on the line and not the steps between them",
+   "next": "count the big jump in tens: how many steps of ten?"
+  },
+  "gives-the-last-number": {
+   "looks": "gives the last number on the line",
+   "suggests": "may take the place for the way",
+   "next": "ask: how much did we go, from the start?"
+  },
+  "misses-the-slip": {
+   "looks": "says that a wrong answer is right",
+   "suggests": "may not have checked",
+   "next": "add the answer and the number taken away: do you get the first number?"
+  },
+  "sees-a-slip-that-is-not-there": {
+   "looks": "finds a slip in a right answer",
+   "suggests": "may have a slip in the check",
+   "next": "add once more, ones first"
+  },
+  "looks-the-wrong-way": {
+   "looks": "sees that it is wrong, but not in which direction",
+   "suggests": "may mix up what too large and too small mean here",
+   "next": "add the answer and the number taken away: is it more or less than the first number?"
+  }
+ },
+ "lines": {
+  "far.n01": "How far is it from the first number to the last?",
+  "far.n01.why": "1 + 10 + 6 = 17",
+  "far.n02": "How far is it from the first number to the last?",
+  "far.n02.why": "3 + 60 + 4 = 67",
+  "far.n03": "How far is it from the first number to the last?",
+  "far.n03.why": "6 + 20 + 3 = 29",
+  "far.n04": "How far is it from the first number to the last?",
+  "far.n04.why": "5 + 70 + 4 = 79",
+  "far.n05": "How far is it from the first number to the last?",
+  "far.n05.why": "1 + 40 + 3 = 44",
+  "far.n06": "How far is it from the first number to the last?",
+  "far.n06.why": "6 + 30 + 1 = 37",
+  "far.n07": "How far is it from the first number to the last?",
+  "far.n07.why": "4 + 60 + 3 = 67",
+  "far.n08": "How far is it from the first number to the last?",
+  "far.n08.why": "5 + 20 + 3 = 28",
+  "far.n09": "How far is it from the first number to the last?",
+  "far.n09.why": "6 + 40 + 2 = 48",
+  "far.n10": "How far is it from the first number to the last?",
+  "far.n10.why": "2 + 50 + 5 = 57",
+  "far.n11": "How far is it from the first number to the last?",
+  "far.n11.why": "3 + 20 + 2 = 25",
+  "far.n12": "How far is it from the first number to the last?",
+  "far.n12.why": "2 + 50 + 2 = 54",
+  "far.n13": "How far is it from the first number to the last?",
+  "far.n13.why": "4 + 40 + 2 = 46",
+  "far.n14": "How far is it from the first number to the last?",
+  "far.n14.why": "8 + 10 + 1 = 19",
+  "far.n15": "How far is it from the first number to the last?",
+  "far.n15.why": "1 + 50 + 6 = 57",
+  "far.n16": "How far is it from the first number to the last?",
+  "far.n16.why": "4 + 20 + 3 = 27",
+  "far.n17": "How far is it from the first number to the last?",
+  "far.n17.why": "6 + 30 + 1 = 37",
+  "far.n18": "How far is it from the first number to the last?",
+  "far.n18.why": "5 + 40 + 3 = 48",
+  "far.n19": "How far is it from the first number to the last?",
+  "far.n19.why": "8 + 10 + 1 = 19",
+  "far.n20": "How far is it from the first number to the last?",
+  "far.n20.why": "6 + 60 + 1 = 67",
+  "far.n21": "How far is it from the first number to the last?",
+  "far.n21.why": "3 + 60 + 3 = 66",
+  "far.n22": "How far is it from the first number to the last?",
+  "far.n22.why": "4 + 20 + 1 = 25",
+  "far.n23": "How far is it from the first number to the last?",
+  "far.n23.why": "5 + 40 + 2 = 47",
+  "far.n24": "How far is it from the first number to the last?",
+  "far.n24.why": "3 + 10 + 2 = 15",
+  "far.n25": "How far is it from the first number to the last?",
+  "far.n25.why": "4 + 60 + 2 = 66",
+  "far.n26": "How far is it from the first number to the last?",
+  "far.n26.why": "2 + 20 + 5 = 27",
+  "far.n27": "How far is it from the first number to the last?",
+  "far.n27.why": "3 + 20 + 6 = 29",
+  "far.n28": "How far is it from the first number to the last?",
+  "far.n28.why": "6 + 50 + 3 = 59",
+  "far.n29": "How far is it from the first number to the last?",
+  "far.n29.why": "1 + 10 + 5 = 16",
+  "far.n30": "How far is it from the first number to the last?",
+  "far.n30.why": "7 + 30 + 2 = 39",
+  "far.n31": "How far is it from the first number to the last?",
+  "far.n31.why": "1 + 40 + 1 = 42",
+  "far.n32": "How far is it from the first number to the last?",
+  "far.n32.why": "4 + 20 + 2 = 26",
+  "far.n33": "How far is it from the first number to the last?",
+  "far.n33.why": "1 + 10 + 7 = 18",
+  "far.n34": "How far is it from the first number to the last?",
+  "far.n34.why": "1 + 10 + 3 = 14",
+  "far.n35": "How far is it from the first number to the last?",
+  "far.n35.why": "2 + 30 + 2 = 34",
+  "far.n36": "How far is it from the first number to the last?",
+  "far.n36.why": "3 + 10 + 4 = 17",
+  "judge": "Check it with plus. Is the answer right?",
+  "judge.n01": "55 + 29 = 84, not 94; right is 65",
+  "judge.n02": "28 + 54 = 82, the first number",
+  "judge.n03": "27 + 15 = 42, not 52; right is 37",
+  "judge.n04": "76 + 16 = 92, the first number",
+  "judge.n05": "25 + 49 = 74, the first number",
+  "judge.n06": "45 + 28 = 73, the first number",
+  "judge.n07": "33 + 46 = 79, the first number",
+  "judge.n08": "66 + 18 = 84, not 72; right is 54",
+  "judge.n09": "37 + 17 = 54, the first number",
+  "judge.n10": "25 + 42 = 67, not 77; right is 35",
+  "judge.n11": "70 + 16 = 86, not 96; right is 80",
+  "judge.n12": "14 + 63 = 77, not 87; right is 24",
+  "judge.n13": "63 + 43 = 106, not 96; right is 53",
+  "judge.n14": "25 + 48 = 73, not 83; right is 35",
+  "judge.n15": "63 + 35 = 98, not 92; right is 57",
+  "judge.n16": "38 + 55 = 93, the first number",
+  "judge.n17": "56 + 32 = 88, not 78; right is 46",
+  "judge.n18": "46 + 38 = 84, the first number",
+  "judge.n19": "33 + 15 = 48, not 42; right is 27",
+  "judge.n20": "32 + 41 = 73, not 83; right is 42",
+  "judge.n21": "51 + 36 = 87, the first number",
+  "judge.n22": "13 + 58 = 71, not 81; right is 23",
+  "judge.n23": "42 + 22 = 64, the first number",
+  "judge.n24": "25 + 64 = 89, the first number",
+  "judge.n25": "23 + 51 = 74, the first number",
+  "judge.n26": "48 + 21 = 69, not 59; right is 38",
+  "judge.n27": "18 + 13 = 31, not 41; right is 28",
+  "judge.n28": "31 + 33 = 64, not 74; right is 41",
+  "judge.n29": "54 + 15 = 69, not 61; right is 46",
+  "judge.n30": "34 + 47 = 81, not 71; right is 24",
+  "judge.n31": "58 + 37 = 95, not 85; right is 48",
+  "judge.n32": "36 + 65 = 101, not 91; right is 26",
+  "judge.n33": "49 + 15 = 64, not 54; right is 39",
+  "judge.n34": "25 + 13 = 38, not 48; right is 35",
+  "judge.n35": "40 + 24 = 64, the first number",
+  "judge.n36": "61 + 19 = 80, not 70; right is 51",
+  "judge.n37": "56 + 31 = 87, not 77; right is 46",
+  "judge.n38": "42 + 14 = 56, not 52; right is 38",
+  "judge.n39": "46 + 49 = 95, the first number",
+  "judge.n40": "62 + 15 = 77, not 87; right is 72",
+  "judge.n41": "67 + 17 = 84, the first number",
+  "judge.n42": "39 + 13 = 52, not 62; right is 49",
+  "judge.n43": "27 + 53 = 80, not 90; right is 37",
+  "judge.n44": "53 + 25 = 78, not 72; right is 47",
+  "judge.n45": "21 + 45 = 66, not 76; right is 31"
+ },
+ "tasks": [
+  {
+   "id": "what-was-there-at-the-start",
+   "can": "start",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "calc",
+   "params": {
+    "op": "-",
+    "a": [
+     31,
+     98
+    ],
+    "b": [
+     13,
+     69
+    ],
+    "trades": [
+     1,
+     1
+    ],
+    "empty": "first"
+   },
+   "items": 8
+  },
+  {
+   "id": "add-up-the-jumps",
+   "can": "jump",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "far",
+    "items": [
+     {
+      "id": "n01",
+      "show": "49 → 50 → 60 → 66",
+      "a": "17",
+      "no": {
+       "27": "one-ten-off",
+       "66": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n02",
+      "show": "27 → 30 → 90 → 94",
+      "a": "67",
+      "no": {
+       "63": "leaves-out-a-jump",
+       "77": "one-ten-off"
+      }
+     },
+     {
+      "id": "n03",
+      "show": "54 → 60 → 80 → 83",
+      "a": "29",
+      "no": {
+       "23": "leaves-out-a-jump",
+       "19": "one-ten-off"
+      }
+     },
+     {
+      "id": "n04",
+      "show": "15 → 20 → 90 → 94",
+      "a": "79",
+      "no": {
+       "89": "one-ten-off",
+       "94": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n05",
+      "show": "19 → 20 → 60 → 63",
+      "a": "44",
+      "no": {
+       "41": "leaves-out-a-jump",
+       "54": "one-ten-off"
+      }
+     },
+     {
+      "id": "n06",
+      "show": "34 → 40 → 70 → 71",
+      "a": "37",
+      "no": {
+       "31": "leaves-out-a-jump",
+       "27": "one-ten-off"
+      }
+     },
+     {
+      "id": "n07",
+      "show": "26 → 30 → 90 → 93",
+      "a": "67",
+      "no": {
+       "77": "one-ten-off",
+       "93": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n08",
+      "show": "45 → 50 → 70 → 73",
+      "a": "28",
+      "no": {
+       "25": "leaves-out-a-jump",
+       "38": "one-ten-off"
+      }
+     },
+     {
+      "id": "n09",
+      "show": "44 → 50 → 90 → 92",
+      "a": "48",
+      "no": {
+       "42": "leaves-out-a-jump",
+       "38": "one-ten-off"
+      }
+     },
+     {
+      "id": "n10",
+      "show": "38 → 40 → 90 → 95",
+      "a": "57",
+      "no": {
+       "67": "one-ten-off",
+       "95": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n11",
+      "show": "67 → 70 → 90 → 92",
+      "a": "25",
+      "no": {
+       "23": "leaves-out-a-jump",
+       "35": "one-ten-off"
+      }
+     },
+     {
+      "id": "n12",
+      "show": "38 → 40 → 90 → 92",
+      "a": "54",
+      "no": {
+       "52": "leaves-out-a-jump",
+       "44": "one-ten-off"
+      }
+     },
+     {
+      "id": "n13",
+      "show": "36 → 40 → 80 → 82",
+      "a": "46",
+      "no": {
+       "56": "one-ten-off",
+       "82": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n14",
+      "show": "32 → 40 → 50 → 51",
+      "a": "19",
+      "no": {
+       "18": "leaves-out-a-jump",
+       "29": "one-ten-off"
+      }
+     },
+     {
+      "id": "n15",
+      "show": "29 → 30 → 80 → 86",
+      "a": "57",
+      "no": {
+       "56": "leaves-out-a-jump",
+       "47": "one-ten-off"
+      }
+     },
+     {
+      "id": "n16",
+      "show": "16 → 20 → 40 → 43",
+      "a": "27",
+      "no": {
+       "37": "one-ten-off",
+       "43": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n17",
+      "show": "54 → 60 → 90 → 91",
+      "a": "37",
+      "no": {
+       "36": "leaves-out-a-jump",
+       "47": "one-ten-off"
+      }
+     },
+     {
+      "id": "n18",
+      "show": "35 → 40 → 80 → 83",
+      "a": "48",
+      "no": {
+       "43": "leaves-out-a-jump",
+       "38": "one-ten-off"
+      }
+     },
+     {
+      "id": "n19",
+      "show": "42 → 50 → 60 → 61",
+      "a": "19",
+      "no": {
+       "29": "one-ten-off",
+       "61": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n20",
+      "show": "24 → 30 → 90 → 91",
+      "a": "67",
+      "no": {
+       "66": "leaves-out-a-jump",
+       "77": "one-ten-off"
+      }
+     },
+     {
+      "id": "n21",
+      "show": "27 → 30 → 90 → 93",
+      "a": "66",
+      "no": {
+       "63": "leaves-out-a-jump",
+       "56": "one-ten-off"
+      }
+     },
+     {
+      "id": "n22",
+      "show": "16 → 20 → 40 → 41",
+      "a": "25",
+      "no": {
+       "35": "one-ten-off",
+       "41": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n23",
+      "show": "35 → 40 → 80 → 82",
+      "a": "47",
+      "no": {
+       "45": "leaves-out-a-jump",
+       "57": "one-ten-off"
+      }
+     },
+     {
+      "id": "n24",
+      "show": "67 → 70 → 80 → 82",
+      "a": "15",
+      "no": {
+       "12": "leaves-out-a-jump",
+       "5": "one-ten-off"
+      }
+     },
+     {
+      "id": "n25",
+      "show": "26 → 30 → 90 → 92",
+      "a": "66",
+      "no": {
+       "76": "one-ten-off",
+       "92": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n26",
+      "show": "18 → 20 → 40 → 45",
+      "a": "27",
+      "no": {
+       "22": "leaves-out-a-jump",
+       "37": "one-ten-off"
+      }
+     },
+     {
+      "id": "n27",
+      "show": "17 → 20 → 40 → 46",
+      "a": "29",
+      "no": {
+       "26": "leaves-out-a-jump",
+       "19": "one-ten-off"
+      }
+     },
+     {
+      "id": "n28",
+      "show": "14 → 20 → 70 → 73",
+      "a": "59",
+      "no": {
+       "69": "one-ten-off",
+       "73": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n29",
+      "show": "29 → 30 → 40 → 45",
+      "a": "16",
+      "no": {
+       "11": "leaves-out-a-jump",
+       "26": "one-ten-off"
+      }
+     },
+     {
+      "id": "n30",
+      "show": "53 → 60 → 90 → 92",
+      "a": "39",
+      "no": {
+       "32": "leaves-out-a-jump",
+       "29": "one-ten-off"
+      }
+     },
+     {
+      "id": "n31",
+      "show": "39 → 40 → 80 → 81",
+      "a": "42",
+      "no": {
+       "52": "one-ten-off",
+       "81": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n32",
+      "show": "16 → 20 → 40 → 42",
+      "a": "26",
+      "no": {
+       "24": "leaves-out-a-jump",
+       "36": "one-ten-off"
+      }
+     },
+     {
+      "id": "n33",
+      "show": "39 → 40 → 50 → 57",
+      "a": "18",
+      "no": {
+       "17": "leaves-out-a-jump",
+       "8": "one-ten-off"
+      }
+     },
+     {
+      "id": "n34",
+      "show": "39 → 40 → 50 → 53",
+      "a": "14",
+      "no": {
+       "24": "one-ten-off",
+       "53": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n35",
+      "show": "58 → 60 → 90 → 92",
+      "a": "34",
+      "no": {
+       "32": "leaves-out-a-jump",
+       "44": "one-ten-off"
+      }
+     },
+     {
+      "id": "n36",
+      "show": "27 → 30 → 40 → 44",
+      "a": "17",
+      "no": {
+       "14": "leaves-out-a-jump",
+       "7": "one-ten-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "can-that-be",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "judge",
+    "groups": {
+     "right": "it is right",
+     "big": "the answer is too large",
+     "small": "the answer is too small"
+    },
+    "items": [
+     {
+      "t": "94 − 29 = 55",
+      "g": "small",
+      "e": {
+       "right": "misses-the-slip",
+       "big": "looks-the-wrong-way"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "82 − 54 = 28",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "52 − 15 = 27",
+      "g": "small",
+      "e": {
+       "right": "misses-the-slip",
+       "big": "looks-the-wrong-way"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "92 − 16 = 76",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "74 − 49 = 25",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "73 − 28 = 45",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "79 − 46 = 33",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "72 − 18 = 66",
+      "g": "big",
+      "e": {
+       "right": "misses-the-slip",
+       "small": "looks-the-wrong-way"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "54 − 17 = 37",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "77 − 42 = 25",
+      "g": "small",
+      "e": {
+       "right": "misses-the-slip",
+       "big": "looks-the-wrong-way"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "96 − 16 = 70",
+      "g": "small",
+      "e": {
+       "right": "misses-the-slip",
+       "big": "looks-the-wrong-way"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "87 − 63 = 14",
+      "g": "small",
+      "e": {
+       "right": "misses-the-slip",
+       "big": "looks-the-wrong-way"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "96 − 43 = 63",
+      "g": "big",
+      "e": {
+       "right": "misses-the-slip",
+       "small": "looks-the-wrong-way"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "83 − 48 = 25",
+      "g": "small",
+      "e": {
+       "right": "misses-the-slip",
+       "big": "looks-the-wrong-way"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "92 − 35 = 63",
+      "g": "big",
+      "e": {
+       "right": "misses-the-slip",
+       "small": "looks-the-wrong-way"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "93 − 55 = 38",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "78 − 32 = 56",
+      "g": "big",
+      "e": {
+       "right": "misses-the-slip",
+       "small": "looks-the-wrong-way"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "84 − 38 = 46",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "42 − 15 = 33",
+      "g": "big",
+      "e": {
+       "right": "misses-the-slip",
+       "small": "looks-the-wrong-way"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "83 − 41 = 32",
+      "g": "small",
+      "e": {
+       "right": "misses-the-slip",
+       "big": "looks-the-wrong-way"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "87 − 36 = 51",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "81 − 58 = 13",
+      "g": "small",
+      "e": {
+       "right": "misses-the-slip",
+       "big": "looks-the-wrong-way"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "64 − 22 = 42",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "89 − 64 = 25",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "74 − 51 = 23",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "59 − 21 = 48",
+      "g": "big",
+      "e": {
+       "right": "misses-the-slip",
+       "small": "looks-the-wrong-way"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "41 − 13 = 18",
+      "g": "small",
+      "e": {
+       "right": "misses-the-slip",
+       "big": "looks-the-wrong-way"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "74 − 33 = 31",
+      "g": "small",
+      "e": {
+       "right": "misses-the-slip",
+       "big": "looks-the-wrong-way"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "61 − 15 = 54",
+      "g": "big",
+      "e": {
+       "right": "misses-the-slip",
+       "small": "looks-the-wrong-way"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "71 − 47 = 34",
+      "g": "big",
+      "e": {
+       "right": "misses-the-slip",
+       "small": "looks-the-wrong-way"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "85 − 37 = 58",
+      "g": "big",
+      "e": {
+       "right": "misses-the-slip",
+       "small": "looks-the-wrong-way"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "91 − 65 = 36",
+      "g": "big",
+      "e": {
+       "right": "misses-the-slip",
+       "small": "looks-the-wrong-way"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "54 − 15 = 49",
+      "g": "big",
+      "e": {
+       "right": "misses-the-slip",
+       "small": "looks-the-wrong-way"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "48 − 13 = 25",
+      "g": "small",
+      "e": {
+       "right": "misses-the-slip",
+       "big": "looks-the-wrong-way"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "64 − 24 = 40",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "70 − 19 = 61",
+      "g": "big",
+      "e": {
+       "right": "misses-the-slip",
+       "small": "looks-the-wrong-way"
+      },
+      "w": "n36"
+     },
+     {
+      "t": "77 − 31 = 56",
+      "g": "big",
+      "e": {
+       "right": "misses-the-slip",
+       "small": "looks-the-wrong-way"
+      },
+      "w": "n37"
+     },
+     {
+      "t": "52 − 14 = 42",
+      "g": "big",
+      "e": {
+       "right": "misses-the-slip",
+       "small": "looks-the-wrong-way"
+      },
+      "w": "n38"
+     },
+     {
+      "t": "95 − 49 = 46",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n39"
+     },
+     {
+      "t": "87 − 15 = 62",
+      "g": "small",
+      "e": {
+       "right": "misses-the-slip",
+       "big": "looks-the-wrong-way"
+      },
+      "w": "n40"
+     },
+     {
+      "t": "84 − 17 = 67",
+      "g": "right",
+      "e": {
+       "big": "sees-a-slip-that-is-not-there",
+       "small": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n41"
+     },
+     {
+      "t": "62 − 13 = 39",
+      "g": "small",
+      "e": {
+       "right": "misses-the-slip",
+       "big": "looks-the-wrong-way"
+      },
+      "w": "n42"
+     },
+     {
+      "t": "90 − 53 = 27",
+      "g": "small",
+      "e": {
+       "right": "misses-the-slip",
+       "big": "looks-the-wrong-way"
+      },
+      "w": "n43"
+     },
+     {
+      "t": "72 − 25 = 53",
+      "g": "big",
+      "e": {
+       "right": "misses-the-slip",
+       "small": "looks-the-wrong-way"
+      },
+      "w": "n44"
+     },
+     {
+      "t": "76 − 45 = 21",
+      "g": "small",
+      "e": {
+       "right": "misses-the-slip",
+       "big": "looks-the-wrong-way"
+      },
+      "w": "n45"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "three-people-three-ways",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 52,
+      "b": 28,
+      "x": "Ana writes it in columns and gets 36",
+      "y": "Ben goes up from 28 to 52 in jumps of 2, 20, 2 and says 24",
+      "z": "Cleo takes 30 away and says 24",
+      "s": "Ana turned the ones round: 8 − 2",
+      "n": 24
+     },
+     {
+      "a": 71,
+      "b": 36,
+      "x": "Ana writes it in columns and gets 35",
+      "y": "Ben goes up from 36 to 71 in jumps of 4, 30, 1 and says 34",
+      "z": "Cleo takes 40 away and says 35",
+      "s": "Ben forgot his last jump, 1",
+      "n": 35
+     },
+     {
+      "a": 63,
+      "b": 47,
+      "x": "Ana writes it in columns and gets 16",
+      "y": "Ben goes up from 47 to 63 in jumps of 3, 10, 3 and says 16",
+      "z": "Cleo takes 50 away and says 10",
+      "s": "Cleo took 3 too much and then took 3 more away; 3 must come back",
+      "n": 16
+     },
+     {
+      "a": 84,
+      "b": 59,
+      "x": "Ana writes it in columns and gets 25",
+      "y": "Ben goes up from 59 to 84 in jumps of 1, 20, 4 and says 25",
+      "z": "Cleo takes 60 away and says 25",
+      "s": "nobody: all three are right",
+      "n": 25
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {a} − {b} | tell: {x} | {y} | {z}",
+   "ask": "ask: can they all be right? | ask: who has a slip, if anybody? how do you know? | child mends it, or says why all is well | answer: {n} | the slip: {s}",
+   "watch": [
+    {
+     "see": "checks each answer with plus",
+     "means": "has a check that always works",
+     "next": "ask: does it also tell you what the slip was?"
+    },
+    {
+     "see": "goes by the answer that most have",
+     "means": "that is no proof",
+     "next": "ask: could two people make the same slip?"
+    },
+    {
+     "see": "says that Cleo cheats by taking another number",
+     "means": "may not see that it is put right after",
+     "next": "ask: did Cleo take too much or too little? how is that mended?"
+    },
+    {
+     "see": "names the slip in own words",
+     "means": "right if it fits",
+     "next": "ask: what would you tell this person?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-much-is-still-to-come",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "You are at the end of page 38 of a book with 64 pages.",
+      "b": 38,
+      "a": 64,
+      "u": "pages are still to read",
+      "n": 26,
+      "j": "38 → 40 → 60 → 64, that is 2 + 20 + 4"
+     },
+     {
+      "w": "A path has 92 stones. You stand on stone 57.",
+      "b": 57,
+      "a": 92,
+      "u": "stones are still in front of you",
+      "n": 35,
+      "j": "57 → 60 → 90 → 92, that is 3 + 30 + 2"
+     },
+     {
+      "w": "A puzzle has 71 pieces. 45 are in place.",
+      "b": 45,
+      "a": 71,
+      "u": "pieces are still missing",
+      "n": 26,
+      "j": "45 → 50 → 70 → 71, that is 5 + 20 + 1"
+     },
+     {
+      "w": "You want to fold 83 paper stars. 26 are done.",
+      "b": 26,
+      "a": 83,
+      "u": "stars are still to fold",
+      "n": 57,
+      "j": "26 → 30 → 80 → 83, that is 4 + 50 + 3"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell: {w}",
+   "ask": "ask: how many {u}? | child draws jumps from {b} to {a} | ask: where in your drawing is the answer? | ask: how can you check it? | answer: {n} | one way: {j}",
+   "watch": [
+    {
+     "see": "goes to the next full ten first",
+     "means": "uses the tens as stops",
+     "next": "ask: could you do it with only two jumps?"
+    },
+    {
+     "see": "writes it as a minus",
+     "means": "just as good",
+     "next": "ask: do the jumps give the same?"
+    },
+    {
+     "see": "gives the last number, {a}",
+     "means": "may read the end of the line",
+     "next": "ask: how much did you jump altogether?"
+    },
+    {
+     "see": "counts {b} as well",
+     "means": "may count the number and not the step",
+     "next": "say: you have {b} already; what is the first new one?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the written steps": "subtraction-two-digit-regrouping-2nd",
+  "minus in the head": "mental-math-two-digit-subtraction-2nd"
+ },
+ "sources": [
+  "https://iris.peabody.vanderbilt.edu/module/dbi2/cresource/q2/p07/",
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/number-and-quantity/add-and-subtract-within-100"
+ ]
+}

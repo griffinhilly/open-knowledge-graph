@@ -1,0 +1,98 @@
+{
+ "title": "One length, many units",
+ "intro": "Your child is learning that a thing stays the same when the unit changes. A smaller unit gives a larger number, and a larger unit gives a smaller one.",
+ "errors": {
+  "thinks-smaller-unit-smaller-number": {
+   "means": "Your child may link small with less.",
+   "next": "Cross the room in big steps, then in small ones. Ask, \"Which number is larger?\""
+  },
+  "thinks-larger-unit-larger-number": {
+   "means": "Your child may link large with more.",
+   "next": "Cross the room in small steps, then in big ones. Ask, \"Which number is smaller?\""
+  },
+  "goes-by-the-larger-number": {
+   "means": "Your child may not be looking at the units.",
+   "next": "Change one of them first. Ask, \"How many small ones are in one large one?\""
+  },
+  "close-is-not-the-same": {
+   "means": "Your child may have worked it out only roughly.",
+   "next": "Write both in the smaller unit."
+  },
+  "thinks-the-larger-unit-always-wins": {
+   "means": "Your child may be looking at the units only.",
+   "next": "Write both in the smaller unit."
+  }
+ },
+ "tasks": {
+  "what-happens-to-the-number": {
+   "title": "Larger or smaller number?",
+   "about": "This checks whether your child can tell whether the number grows or shrinks in another unit."
+  },
+  "same-unit-first": {
+   "title": "Same unit first",
+   "about": "This checks whether your child can compare two lengths in different units."
+  },
+  "two-columns": {
+   "title": "Two columns",
+   "materials": "A ruler or a soft tape with inches and centimeters, and paper.",
+   "setup": "Draw a table with two columns, inches and centimeters. Choose {x}.",
+   "say": "Your child measures each to the nearest whole number in both units. Ask, \"Which column has the larger numbers? Why? About how many times as large?\" Then cover the centimeters of one more thing and let your child guess them from the inches. The centimeters are about two and a half times the inches.",
+   "watch": [
+    {
+     "see": "Finds the two and a half, or says it is more than double.",
+     "means": "Your child sees that the two columns belong together.",
+     "next": "Ask, \"About how many centimeters are 10 inches?\""
+    },
+    {
+     "see": "Gets one pair that does not fit.",
+     "means": "One of the two was read wrongly.",
+     "next": "Measure it again and ask, \"Did it start at 0?\""
+    },
+    {
+     "see": "Says that the thing is longer in centimeters.",
+     "means": "Your child may be taking the number for the length.",
+     "next": "Ask, \"Did {t} grow?\""
+    },
+    {
+     "see": "Expects the same number.",
+     "means": "Your child may be taking an inch and a centimeter for the same.",
+     "next": "Lay a finger across one of each on the ruler."
+    }
+   ],
+   "safety": "This needs only a ruler or a soft tape, and paper."
+  },
+  "which-unit-for-this-job": {
+   "title": "Which unit for this job?",
+   "materials": "Paper.",
+   "setup": "Say this aloud: {j}.",
+   "say": "Ask, \"Which unit would you take? Why? What would go wrong with a much larger or a much smaller one?\" Then your child thinks of a job for the smallest unit and one for the largest. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Names a unit and what the number is for.",
+     "means": "Your child thinks of the job, not only of the thing.",
+     "next": "Ask, \"How exact must it be?\""
+    },
+    {
+     "see": "Chooses feet where you thought of meters.",
+     "means": "Both are right, and countries differ.",
+     "next": "Ask, \"What do people use there?\""
+    },
+    {
+     "see": "Chooses by size only.",
+     "means": "That is a good start.",
+     "next": "Ask, \"Would half a unit too much matter here?\""
+    }
+   ],
+   "safety": "This needs only paper."
+  }
+ },
+ "lines": {
+  "num": "One thing is measured twice. What happens to the number? Tap one. Then tap the check mark.",
+  "num.more": "The second unit is smaller, so it takes more of them.",
+  "num.less": "The second unit is larger, so it takes fewer of them.",
+  "len": "Which one is longer? Tap one. Then tap the check mark.",
+  "len.a": "Bring both to the smaller unit. The first one has more.",
+  "len.b": "Bring both to the smaller unit. The second one has more.",
+  "len.s": "Bring both to the smaller unit. They are the same."
+ }
+}

@@ -1,0 +1,1100 @@
+{
+ "topic": "complex-sentence-construction",
+ "understand": {
+  "main": "a main part has a subject and a verb and can stand alone",
+  "lean": "a leaning part has a subject and a verb too, but begins with a word such as because, although, when, if, unless, until, and waits for a main part",
+  "x": "complex sentence: one main part and at least one leaning part",
+  "d": "compound sentence: two main parts joined as equals",
+  "b": "compound-complex sentence: two main parts and at least one leaning part",
+  "word": "the first word of the leaning part makes a promise: because, a reason; although, a surprise; if, a condition; before, after, while, until, a time",
+  "comma": "leaning part first: a comma after it; leaning part last: mostly none",
+  "weight": "what stands in the main part often sounds more important",
+  "phrase": "because of the fog has no verb: it is no leaning part"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells the three kinds of sentences apart by their parts"
+  },
+  "end": {
+   "claim": "recognize",
+   "does": "picks the end that keeps the promise of the joining word"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds a complex and a compound-complex sentence from strips"
+  },
+  "weight": {
+   "claim": "explain",
+   "does": "hears how the meaning shifts when the leaning part changes"
+  }
+ },
+ "errors": {
+  "takes-equal-for-leaning": {
+   "looks": "finds a leaning part where both can stand alone",
+   "suggests": "may be misled by before or after with a noun",
+   "next": "read each part alone, without the joining word"
+  },
+  "takes-leaning-for-equal": {
+   "looks": "takes a leaning part for a main one",
+   "suggests": "may look for and or but only",
+   "next": "ask: which word makes this part wait?"
+  },
+  "sees-a-part-too-many": {
+   "looks": "counts a part that has no subject and verb of its own",
+   "suggests": "may count each and, or each phrase",
+   "next": "mark the verbs, and ask at each: who?"
+  },
+  "misses-the-leaning-part": {
+   "looks": "sees two main parts and not the third",
+   "suggests": "the leaning part can be short",
+   "next": "look for because, when, if, although, while, until"
+  },
+  "misses-a-main-part": {
+   "looks": "sees one main part and not the second",
+   "suggests": "may stop at the first and",
+   "next": "ask: who does something after and or but?"
+  },
+  "loses-the-surprise": {
+   "looks": "ends although as if it were because",
+   "suggests": "the words both come first and look alike",
+   "next": "say: although promises that it goes otherwise"
+  },
+  "loses-the-reason": {
+   "looks": "ends because, since or if with what does not follow",
+   "suggests": "may not have listened to the first word",
+   "next": "ask: what comes of it?"
+  },
+  "turns-unless-round": {
+   "looks": "takes unless for if",
+   "suggests": "unless is rare in talk",
+   "next": "say if ... not in its place"
+  },
+  "mixes-up-time": {
+   "looks": "puts the end at the wrong time",
+   "suggests": "two things and one time word are a lot",
+   "next": "draw two dots on a line: which one is first?"
+  },
+  "does-not-fit": {
+   "looks": "picks an end that has nothing to do with it",
+   "suggests": "may go by a word that sounds true",
+   "next": "read the whole sentence aloud"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-is-it-built",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "d": "two main parts, side by side",
+     "x": "one main part, one part that leans",
+     "b": "two main parts and one that leans"
+    },
+    "items": [
+     {
+      "t": "The owl hooted, and the mice sat still.",
+      "g": "d",
+      "e": {
+       "x": "takes-equal-for-leaning",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "We rang twice, but nobody came to the door.",
+      "g": "d",
+      "e": {
+       "x": "takes-equal-for-leaning",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "You can paint the boat, or I can do it.",
+      "g": "d",
+      "e": {
+       "x": "takes-equal-for-leaning",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "The snow was deep, so we took the sled.",
+      "g": "d",
+      "e": {
+       "x": "takes-equal-for-leaning",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "Grandma knits socks, and Grandpa wears them out.",
+      "g": "d",
+      "e": {
+       "x": "takes-equal-for-leaning",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "The bridge looks old, yet it holds a truck.",
+      "g": "d",
+      "e": {
+       "x": "takes-equal-for-leaning",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "After the long game Omar was thirsty, and Ben was tired.",
+      "g": "d",
+      "e": {
+       "x": "takes-equal-for-leaning",
+       "b": "sees-a-part-too-many"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Because of the fog the ferry was slow, but nobody minded.",
+      "g": "d",
+      "e": {
+       "x": "takes-equal-for-leaning",
+       "b": "sees-a-part-too-many"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The soup is ready, so call your brother.",
+      "g": "d",
+      "e": {
+       "x": "takes-equal-for-leaning",
+       "b": "sees-a-part-too-many"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The lamp fell, but the bulb is fine.",
+      "g": "d",
+      "e": {
+       "x": "takes-equal-for-leaning",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "Before breakfast Lina swam, and her aunt rowed.",
+      "g": "d",
+      "e": {
+       "x": "takes-equal-for-leaning",
+       "b": "sees-a-part-too-many"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "One goat slept, and the other one ate my list.",
+      "g": "d",
+      "e": {
+       "x": "takes-equal-for-leaning",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "The door was open, but the shop was dark.",
+      "g": "d",
+      "e": {
+       "x": "takes-equal-for-leaning",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "Raj drew the map, and his sister colored it in.",
+      "g": "d",
+      "e": {
+       "x": "takes-equal-for-leaning",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "Until last week it rained daily, so the garden is green.",
+      "g": "d",
+      "e": {
+       "x": "takes-equal-for-leaning",
+       "b": "sees-a-part-too-many"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "When the owl hooted, the mice sat still.",
+      "g": "x",
+      "e": {
+       "d": "takes-leaning-for-equal",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "Nobody came to the door although we rang twice.",
+      "g": "x",
+      "e": {
+       "d": "takes-leaning-for-equal",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "If you paint the boat, I can sail it.",
+      "g": "x",
+      "e": {
+       "d": "takes-leaning-for-equal",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "Because the snow was deep, we took the sled.",
+      "g": "x",
+      "e": {
+       "d": "takes-leaning-for-equal",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "We waited under the roof until the rain stopped.",
+      "g": "x",
+      "e": {
+       "d": "takes-leaning-for-equal",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "After the game ended, Omar and Ben were thirsty.",
+      "g": "x",
+      "e": {
+       "d": "takes-leaning-for-equal",
+       "b": "sees-a-part-too-many"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "My sock has a hole because the puppy chewed on it.",
+      "g": "x",
+      "e": {
+       "d": "takes-leaning-for-equal",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "While the soup cooked, we set out bowls and spoons.",
+      "g": "x",
+      "e": {
+       "d": "takes-leaning-for-equal",
+       "b": "sees-a-part-too-many"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "You may go out as soon as your boots are dry.",
+      "g": "x",
+      "e": {
+       "d": "takes-leaning-for-equal",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "Though the bridge looks old and shaky, it holds a truck.",
+      "g": "x",
+      "e": {
+       "d": "takes-leaning-for-equal",
+       "b": "sees-a-part-too-many"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Lina swims before she eats breakfast.",
+      "g": "x",
+      "e": {
+       "d": "takes-leaning-for-equal",
+       "b": "sees-a-part-too-many"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Unless we hurry, the boat will leave without us.",
+      "g": "x",
+      "e": {
+       "d": "takes-leaning-for-equal",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "Since the shop was dark, we went home.",
+      "g": "x",
+      "e": {
+       "d": "takes-leaning-for-equal",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "The baby laughs whenever the dog sneezes.",
+      "g": "x",
+      "e": {
+       "d": "takes-leaning-for-equal",
+       "b": "sees-a-part-too-many"
+      }
+     },
+     {
+      "t": "Raj hums and taps his feet when he draws.",
+      "g": "x",
+      "e": {
+       "d": "takes-leaning-for-equal",
+       "b": "sees-a-part-too-many"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "When the owl hooted, the mice sat still, and the cat looked up.",
+      "g": "b",
+      "e": {
+       "d": "misses-the-leaning-part",
+       "x": "misses-a-main-part"
+      }
+     },
+     {
+      "t": "We rang twice, but nobody came because the bell was broken.",
+      "g": "b",
+      "e": {
+       "d": "misses-the-leaning-part",
+       "x": "misses-a-main-part"
+      }
+     },
+     {
+      "t": "If you paint the boat, I will buy the brush, and Ana will help.",
+      "g": "b",
+      "e": {
+       "d": "misses-the-leaning-part",
+       "x": "misses-a-main-part"
+      }
+     },
+     {
+      "t": "The snow was deep, so we took the sled when we left.",
+      "g": "b",
+      "e": {
+       "d": "misses-the-leaning-part",
+       "x": "misses-a-main-part"
+      }
+     },
+     {
+      "t": "Grandma knits while Grandpa reads, and the cat steals the wool.",
+      "g": "b",
+      "e": {
+       "d": "misses-the-leaning-part",
+       "x": "misses-a-main-part"
+      }
+     },
+     {
+      "t": "Although it was late, Omar sang, and Ben danced.",
+      "g": "b",
+      "e": {
+       "d": "misses-the-leaning-part",
+       "x": "misses-a-main-part"
+      }
+     },
+     {
+      "t": "The ferry was slow because it was foggy, but nobody minded.",
+      "g": "b",
+      "e": {
+       "d": "misses-the-leaning-part",
+       "x": "misses-a-main-part"
+      }
+     },
+     {
+      "t": "Before the guests came, Lina swept the floor, and her aunt cooked.",
+      "g": "b",
+      "e": {
+       "d": "misses-the-leaning-part",
+       "x": "misses-a-main-part"
+      }
+     },
+     {
+      "t": "The lamp fell when the door slammed, but the bulb is fine.",
+      "g": "b",
+      "e": {
+       "d": "misses-the-leaning-part",
+       "x": "misses-a-main-part"
+      }
+     },
+     {
+      "t": "Since the shop was dark, we went home, and Dad made rice.",
+      "g": "b",
+      "e": {
+       "d": "misses-the-leaning-part",
+       "x": "misses-a-main-part"
+      }
+     },
+     {
+      "t": "The dog barks if somebody knocks, but it never bites.",
+      "g": "b",
+      "e": {
+       "d": "misses-the-leaning-part",
+       "x": "misses-a-main-part"
+      }
+     },
+     {
+      "t": "One goat slept, and the other one ate my list while I sang.",
+      "g": "b",
+      "e": {
+       "d": "misses-the-leaning-part",
+       "x": "misses-a-main-part"
+      }
+     },
+     {
+      "t": "After the rain stopped, the sun came out, and we ran outside.",
+      "g": "b",
+      "e": {
+       "d": "misses-the-leaning-part",
+       "x": "misses-a-main-part"
+      }
+     },
+     {
+      "t": "It is cold, so wear a hat until you feel warm.",
+      "g": "b",
+      "e": {
+       "d": "misses-the-leaning-part",
+       "x": "misses-a-main-part"
+      }
+     },
+     {
+      "t": "Raj drew the map while it rained, and his sister colored it in.",
+      "g": "b",
+      "e": {
+       "d": "misses-the-leaning-part",
+       "x": "misses-a-main-part"
+      }
+     }
+    ],
+    "silent": true
+   }
+  },
+  {
+   "id": "keep-the-promise",
+   "can": "end",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "end",
+    "items": [
+     {
+      "id": "q1",
+      "show": "Although the soup was cold, ___",
+      "a": "we ate it all in one go.",
+      "no": {
+       "nobody wanted any.": "loses-the-surprise",
+       "it had ice in it.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "Because the soup was cold, ___",
+      "a": "we warmed it up on the stove.",
+      "no": {
+       "we burned our tongues.": "loses-the-reason",
+       "the spoon was silver.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "Although the bus was late, ___",
+      "a": "we got there on time.",
+      "no": {
+       "we came too late.": "loses-the-surprise",
+       "the bus was blue.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "Because the bus was late, ___",
+      "a": "we came too late.",
+      "no": {
+       "we were there too soon.": "loses-the-reason",
+       "the bus was blue.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "Unless you water the fern, ___",
+      "a": "it will dry up in a few days.",
+      "no": {
+       "it will grow well.": "turns-unless-round",
+       "it was on the shelf.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "If you water the fern, ___",
+      "a": "it will grow well.",
+      "no": {
+       "it will dry up.": "loses-the-reason",
+       "it was on the shelf.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "Before we opened the box, ___",
+      "a": "we shook it and guessed.",
+      "no": {
+       "we played with what was in it.": "mixes-up-time",
+       "we took the gift out.": "mixes-up-time"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "After we opened the box, ___",
+      "a": "we took the gift out.",
+      "no": {
+       "we wondered how to open it.": "mixes-up-time",
+       "it was still shut tight.": "mixes-up-time"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "Although Noor is the smallest, ___",
+      "a": "she reaches the top shelf.",
+      "no": {
+       "she cannot reach the shelf.": "loses-the-surprise",
+       "she has a red bag.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "Because the path was icy, ___",
+      "a": "we walked very slowly.",
+      "no": {
+       "we ran as fast as we could.": "loses-the-reason",
+       "the path has a name.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "Although the path was icy, ___",
+      "a": "nobody slipped.",
+      "no": {
+       "several people slipped.": "loses-the-surprise",
+       "ice is frozen water.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "Until the rain stopped, ___",
+      "a": "we stayed in the barn.",
+      "no": {
+       "we then went outside.": "mixes-up-time",
+       "the barn is made of wood.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "As soon as the rain stopped, ___",
+      "a": "we ran out to play.",
+      "no": {
+       "we had been wet for an hour before.": "mixes-up-time",
+       "rain is made of drops.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "While the baby slept, ___",
+      "a": "we spoke in whispers.",
+      "no": {
+       "she ate a whole banana.": "does-not-fit",
+       "we said good night to her.": "mixes-up-time"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "Although the box was tiny, ___",
+      "a": "it was much too heavy for me.",
+      "no": {
+       "it fit into my pocket.": "loses-the-surprise",
+       "my name was on the list.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "Because the box was tiny, ___",
+      "a": "it fit into my pocket.",
+      "no": {
+       "it filled the whole room.": "loses-the-reason",
+       "my name was on the list.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "If the gate is open, ___",
+      "a": "the goats will get out.",
+      "no": {
+       "the goats cannot leave.": "loses-the-reason",
+       "the goats were born in May.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "Unless the gate is shut, ___",
+      "a": "the goats will get out.",
+      "no": {
+       "the goats will stay in.": "turns-unless-round",
+       "the goats were born in May.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "Although Leo hates peas, ___",
+      "a": "he ate them all.",
+      "no": {
+       "he left them on the plate.": "loses-the-surprise",
+       "peas are green and round.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "Because Leo hates peas, ___",
+      "a": "he left them on the plate.",
+      "no": {
+       "he asked for some more.": "loses-the-reason",
+       "peas are green and round.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "When the music stopped, ___",
+      "a": "everybody sat down.",
+      "no": {
+       "the band played on.": "does-not-fit",
+       "the first song had not begun yet.": "mixes-up-time"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "Before the music began, ___",
+      "a": "the hall was silent.",
+      "no": {
+       "we had danced to it for an hour.": "mixes-up-time",
+       "we clapped for the last song.": "mixes-up-time"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "Although Kim had a map, ___",
+      "a": "she got lost in the woods.",
+      "no": {
+       "she found the way.": "loses-the-surprise",
+       "she has two brothers.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "Because Kim had a map, ___",
+      "a": "she found the way back home.",
+      "no": {
+       "she got lost at once.": "loses-the-reason",
+       "she has two brothers.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q25",
+      "show": "Unless it snows tonight, ___",
+      "a": "the bus will run as always.",
+      "no": {
+       "the road will be white tomorrow.": "turns-unless-round",
+       "the driver has a beard.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q26",
+      "show": "If it snows tonight, ___",
+      "a": "the road will be white tomorrow.",
+      "no": {
+       "the ground will stay bare.": "loses-the-reason",
+       "the driver has a beard.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q27",
+      "show": "After the last guest had left, ___",
+      "a": "we cleaned up alone.",
+      "no": {
+       "we danced with all the guests.": "mixes-up-time",
+       "we waited for the first guest.": "mixes-up-time"
+      }
+     },
+     {
+      "id": "q28",
+      "show": "Although the dog is huge, ___",
+      "a": "it is afraid of kittens.",
+      "no": {
+       "it needs a very big bed.": "loses-the-surprise",
+       "today is a Tuesday.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q29",
+      "show": "Because the dog is huge, ___",
+      "a": "it needs a very big bed.",
+      "no": {
+       "it sleeps in a shoe.": "loses-the-reason",
+       "today is a Tuesday.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q30",
+      "show": "Since we had no key, ___",
+      "a": "we waited outside on the step.",
+      "no": {
+       "we unlocked the door.": "loses-the-reason",
+       "the door is made of oak.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q31",
+      "show": "While Dad was cooking, ___",
+      "a": "I set the table.",
+      "no": {
+       "the meal had long been eaten.": "mixes-up-time",
+       "he had not come home yet.": "mixes-up-time"
+      }
+     },
+     {
+      "id": "q32",
+      "show": "Although the room was dark, ___",
+      "a": "she found the key at once.",
+      "no": {
+       "she could not see a thing.": "loses-the-surprise",
+       "a room has four walls.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q33",
+      "show": "Because the room was dark, ___",
+      "a": "she turned on a lamp.",
+      "no": {
+       "she could read very well.": "loses-the-reason",
+       "a room has four walls.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q34",
+      "show": "Until I was four, ___",
+      "a": "I could not ride a bike.",
+      "no": {
+       "I am now ten years old.": "does-not-fit",
+       "I learned it when I was six.": "mixes-up-time"
+      }
+     },
+     {
+      "id": "q35",
+      "show": "Unless you speak up, ___",
+      "a": "nobody in the back will hear you.",
+      "no": {
+       "we will hear every word.": "turns-unless-round",
+       "a voice comes from the throat.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q36",
+      "show": "If you speak up, ___",
+      "a": "we will hear every word.",
+      "no": {
+       "nobody will hear you.": "loses-the-reason",
+       "a voice comes from the throat.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q37",
+      "show": "Whenever Grandpa sneezes, ___",
+      "a": "the cat runs out of the kitchen.",
+      "no": {
+       "he did it only once in 1990.": "mixes-up-time",
+       "his hat had been blue.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q38",
+      "show": "Although we ran, ___",
+      "a": "we missed the train.",
+      "no": {
+       "we caught the train.": "loses-the-surprise",
+       "a train has wheels.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q39",
+      "show": "Because we ran, ___",
+      "a": "we caught the train.",
+      "no": {
+       "we came at the same time as if we had walked.": "loses-the-reason",
+       "a train has wheels.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q40",
+      "show": "As soon as the bell rings, ___",
+      "a": "the children pack up.",
+      "no": {
+       "the children had left before it.": "mixes-up-time",
+       "the bell is made of brass.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q41",
+      "show": "Although it was his own birthday, ___",
+      "a": "Max forgot it.",
+      "no": {
+       "Max got gifts.": "loses-the-surprise",
+       "March has 31 days.": "does-not-fit"
+      }
+     },
+     {
+      "id": "q42",
+      "show": "Before you cross the drawn bridge, ___",
+      "a": "pay the troll one coin.",
+      "no": {
+       "you are on the other side.": "mixes-up-time",
+       "the troll had a brother.": "does-not-fit"
+      }
+     }
+    ],
+    "silent": true
+   }
+  },
+  {
+   "id": "strips-and-hinges",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "the lights went out / we lit a lantern / the owl called",
+      "h": "when, because, although, and, but",
+      "ex": "When the lights went out, we lit a lantern, and the owl called."
+     },
+     {
+      "m": "it rained all day / the picnic was fun / nobody went home",
+      "h": "although, because, so, and, while",
+      "ex": "Although it rained all day, the picnic was fun, so nobody went home."
+     },
+     {
+      "m": "the robot found a key / it could not open the door / its battery was low",
+      "h": "although, because, but, and, before",
+      "ex": "The robot found a key, but it could not open the door because its battery was low."
+     }
+    ]
+   },
+   "materials": "paper strips, a pencil",
+   "setup": "write each part on a strip: {m} | write these hinge words on small slips: {h}",
+   "ask": "your child joins two strips with one hinge word, reads it aloud and says which part leans | then turns it: leaning part last | then joins all three strips with two hinge words | one way: {ex} | ask at the end: which parts could stand alone? which one leans? | put in the comma after a leaning part that comes first",
+   "watch": [
+    {
+     "see": "finds the leaning part by its first word",
+     "means": "has the key to it",
+     "next": "ask: what happens if we take that word away?"
+    },
+    {
+     "see": "joins with and each time",
+     "means": "and is never quite wrong, but it says little",
+     "next": "ask: is one the reason for the other? is it a surprise?"
+    },
+    {
+     "see": "builds something that makes no sense and laughs",
+     "means": "hears the promise of the word",
+     "next": "ask: which word would make it true?"
+    },
+    {
+     "see": "gets lost in a long sentence",
+     "means": "three parts are a lot",
+     "next": "lay the leaning strip a bit lower than the others"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "which-half-stays-in-your-ear",
+   "can": "weight",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "Although Pip is small, he is brave.",
+      "b": "Although Pip is brave, he is small.",
+      "ta": "the brave one: you may let him go first",
+      "tb": "the small one: you may want to lift him over the brook"
+     },
+     {
+      "a": "Although the house is old, it is cozy.",
+      "b": "Although the house is cozy, it is old.",
+      "ta": "somebody who would like to live there",
+      "tb": "somebody who worries about the roof"
+     },
+     {
+      "a": "Although the hike was long, it was fun.",
+      "b": "Although the hike was fun, it was long.",
+      "ta": "somebody who would go again",
+      "tb": "somebody who wants a shorter one"
+     },
+     {
+      "a": "Although the cake looks odd, it tastes good.",
+      "b": "Although the cake tastes good, it looks odd.",
+      "ta": "somebody who takes a second slice",
+      "tb": "somebody who thinks of the photo"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read both aloud, and write them down: {a} | {b}",
+   "ask": "ask: are the facts the same? | ask: who might say the first, and who the second? | one thought on the first: {ta} | one on the second: {tb} | ask: which part stands in the main part each time? | your child writes such a pair about something at home and lets you guess who speaks",
+   "watch": [
+    {
+     "see": "hears a different speaker in each",
+     "means": "feels the weight of the main part",
+     "next": "try it with but: which half stays longer?"
+    },
+    {
+     "see": "says that both mean the same",
+     "means": "the facts do",
+     "next": "ask: which one would you say to cheer somebody up?"
+    },
+    {
+     "see": "hears it the other way round",
+     "means": "the last part also counts, and voices differ",
+     "next": "let your child read it their way and say why"
+    },
+    {
+     "see": "turns although into because",
+     "means": "then the meaning changes",
+     "next": "read both: is it a reason or a surprise?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "commas with and and but": "coordinating-conjunctions",
+  "sentence or piece": "independent-clauses and sentence-structure-basics",
+  "who, which and that parts": "relative parts come in sentence-combining",
+  "the names in the game": "the lesson gives simple, compound, complex, compound-complex; the game asks for the build"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Complex_sentence",
+  "https://en.wikipedia.org/wiki/Conjunction_(grammar)"
+ ],
+ "lines": {
+  "kind": "how is this sentence built?",
+  "kind.d": "each part could stand alone; a small word such as and, but, or, so joins them as equals",
+  "kind.x": "one part could stand alone; the other begins with a word that makes it lean",
+  "kind.b": "two parts could stand alone, and a third one leans on them",
+  "kind.r7": "after the long game has no verb: it is no leaning part, just a phrase",
+  "kind.r8": "because of the fog has no verb, so nothing leans here",
+  "kind.r9": "call your brother is an order and can stand alone",
+  "kind.r11": "before breakfast is only a phrase, with no verb",
+  "kind.r15": "until last week has no verb of its own",
+  "kind.r21": "and joins only two names here",
+  "kind.r23": "and joins only two things here",
+  "kind.r25": "and joins two describing words here",
+  "kind.r26": "she eats has its own verb: so it is a leaning part",
+  "kind.r30": "hums and taps have one doer: that is one main part",
+  "end.q1": "which end fits the first word?",
+  "end.q1.why": "although promises a surprise: cold soup is mostly left, and here it was eaten",
+  "end.q2": "which end fits the first word?",
+  "end.q2.why": "because promises what came of it",
+  "end.q3": "which end fits the first word?",
+  "end.q3.why": "although promises that it goes otherwise than one thinks",
+  "end.q4": "which end fits the first word?",
+  "end.q4.why": "the late bus is the reason",
+  "end.q5": "which end fits the first word?",
+  "end.q5.why": "unless means if you do not",
+  "end.q6": "which end fits the first word?",
+  "end.q6.why": "if promises what will come of it",
+  "end.q7": "which end fits the first word?",
+  "end.q7.why": "before: this came first, while the box was still shut",
+  "end.q8": "which end fits the first word?",
+  "end.q8.why": "after: the box is open by now",
+  "end.q9": "which end fits the first word?",
+  "end.q9.why": "one would think that she cannot reach it",
+  "end.q10": "which end fits the first word?",
+  "end.q10.why": "ice is a reason to walk slowly",
+  "end.q11": "which end fits the first word?",
+  "end.q11.why": "one would think that somebody slips",
+  "end.q12": "which end fits the first word?",
+  "end.q12.why": "until: it went on so up to that moment",
+  "end.q13": "which end fits the first word?",
+  "end.q13.why": "as soon as: right after that moment",
+  "end.q14": "which end fits the first word?",
+  "end.q14.why": "while: both went on together; a sleeping baby eats nothing",
+  "end.q15": "which end fits the first word?",
+  "end.q15.why": "one would think that a tiny box is light",
+  "end.q16": "which end fits the first word?",
+  "end.q16.why": "tiny is the reason that it fit",
+  "end.q17": "which end fits the first word?",
+  "end.q17.why": "if: what will come of an open gate",
+  "end.q18": "which end fits the first word?",
+  "end.q18.why": "unless it is shut means if it is not shut",
+  "end.q19": "which end fits the first word?",
+  "end.q19.why": "one would think that he leaves them",
+  "end.q20": "which end fits the first word?",
+  "end.q20.why": "not liking them is the reason",
+  "end.q21": "which end fits the first word?",
+  "end.q21.why": "when: at that moment; a band that plays on has not stopped",
+  "end.q22": "which end fits the first word?",
+  "end.q22.why": "before: no note had been played",
+  "end.q23": "which end fits the first word?",
+  "end.q23.why": "one would think that a map helps",
+  "end.q24": "which end fits the first word?",
+  "end.q24.why": "the map is the reason that she found it",
+  "end.q25": "which end fits the first word?",
+  "end.q25.why": "unless it snows means if it does not snow",
+  "end.q26": "which end fits the first word?",
+  "end.q26.why": "what will come of the snow",
+  "end.q27": "which end fits the first word?",
+  "end.q27.why": "after: no guest is there any more",
+  "end.q28": "which end fits the first word?",
+  "end.q28.why": "one would think that a huge dog fears nothing small",
+  "end.q29": "which end fits the first word?",
+  "end.q29.why": "its size is the reason",
+  "end.q30": "which end fits the first word?",
+  "end.q30.why": "since gives the reason here, like because",
+  "end.q31": "which end fits the first word?",
+  "end.q31.why": "while: both went on at the same time",
+  "end.q32": "which end fits the first word?",
+  "end.q32.why": "one would think that she does not find it",
+  "end.q33": "which end fits the first word?",
+  "end.q33.why": "the dark is the reason for the lamp",
+  "end.q34": "which end fits the first word?",
+  "end.q34.why": "until: it was so up to then",
+  "end.q35": "which end fits the first word?",
+  "end.q35.why": "unless you speak up means if you do not speak up",
+  "end.q36": "which end fits the first word?",
+  "end.q36.why": "what will come of a loud voice",
+  "end.q37": "which end fits the first word?",
+  "end.q37.why": "whenever: each time that it happens",
+  "end.q38": "which end fits the first word?",
+  "end.q38.why": "one would think that running helps",
+  "end.q39": "which end fits the first word?",
+  "end.q39.why": "running is the reason that they were in time",
+  "end.q40": "which end fits the first word?",
+  "end.q40.why": "as soon as: right after the ringing",
+  "end.q41": "which end fits the first word?",
+  "end.q41.why": "hardly anybody forgets their own birthday",
+  "end.q42": "which end fits the first word?",
+  "end.q42.why": "before: what has to be done first"
+ }
+}

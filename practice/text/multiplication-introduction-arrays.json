@@ -1,0 +1,112 @@
+{
+ "title": "Rows and columns",
+ "intro": "Your child is learning that rows go across and columns go up and down, and that this page writes the rows first: 3 rows of 5 is 3 × 5.",
+ "errors": {
+  "counts-one-group": {
+   "means": "Your child gave the number in one group only. They may stop after the first group.",
+   "next": "Ask, \"Is that all the dots, or one group?\""
+  },
+  "counts-the-groups": {
+   "means": "Your child gave the number of groups. They may count the groups, not the dots.",
+   "next": "Ask, \"What did you count, groups or dots?\""
+  },
+  "one-off": {
+   "means": "Your child was one too many or too few. It may be a slip in the count.",
+   "next": "Put the number in and work it out again."
+  },
+  "adds-instead": {
+   "means": "Your child gave the sum of the two numbers, such as 9 for 3 × 6. They may add the numbers in sight.",
+   "next": "Draw 3 rows with 6 dots in each. Ask, \"Is that 9 dots?\""
+  },
+  "one-group-off": {
+   "means": "Your child had one group too many or too few, such as 32 or 16 for 3 × 8. They may lose track of the groups while counting on.",
+   "next": "Write the total so far after each group. Then count the groups."
+  },
+  "goes-by-the-word": {
+   "means": "Your child said rows because the word row is there, or columns because of the word column. They may listen for the word.",
+   "next": "Draw 3 rows with 5 dots in each, then count the columns."
+  },
+  "mixes-up-across-and-down": {
+   "means": "Your child took across for up and down. They may mix up the two directions.",
+   "next": "Run a finger across a row of text, then down a door frame."
+  }
+ },
+ "tasks": {
+  "rows-of-dots": {
+   "title": "Rows of dots",
+   "about": "This checks whether your child can find the total of rows of dots."
+  },
+  "rows-or-columns": {
+   "title": "Rows or columns",
+   "about": "This checks whether your child can tell if a number counts rows or columns."
+  },
+  "add-a-row-add-a-column": {
+   "title": "Add row, add column",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Your child draws {r} rows with {c} dots in each.",
+   "say": "Ask, \"How many dots?\" \"I want one more row. Before you draw: how many more dots, how many altogether?\" Draw it. \"Now one more column.\" Ask again before drawing. Then check with ×. Answer: {ans} Check: {chk}.",
+   "watch": [
+    {
+     "see": "Knows the new amounts before drawing.",
+     "means": "Your child may see a row and a column as equal groups.",
+     "next": "Ask, \"What if you took a row away again?\""
+    },
+    {
+     "see": "Adds one dot for a new row or column.",
+     "means": "Your child may think of one more, not of one more in line.",
+     "next": "Draw it and count the new dots only."
+    },
+    {
+     "see": "Forgets the corner dot of the new column.",
+     "means": "This is the likely slip, since there is one more row now.",
+     "next": "Run a finger down the new column."
+    },
+    {
+     "see": "Counts every dot again.",
+     "means": "That is right and safe.",
+     "next": "Ask, \"Which dots are new?\""
+    }
+   ],
+   "values": {
+    "12 dots at first | one more row adds 4: 16 | then one more column adds 4, not 3, because there are 4 rows now: 20": "12 dots at first. One more row adds 4: 16. Then one more column adds 4, not 3, because there are 4 rows now: 20.",
+    "12 dots at first | one more row adds 6: 18 | then one more column adds 3, not 2, because there are 3 rows now: 21": "12 dots at first. One more row adds 6: 18. Then one more column adds 3, not 2, because there are 3 rows now: 21.",
+    "20 dots at first | one more row adds 5: 25 | then one more column adds 5, not 4, because there are 5 rows now: 30": "20 dots at first. One more row adds 5: 25. Then one more column adds 5, not 4, because there are 5 rows now: 30.",
+    "15 dots at first | one more row adds 3: 18 | then one more column adds 6, not 5, because there are 6 rows now: 24": "15 dots at first. One more row adds 3: 18. Then one more column adds 6, not 5, because there are 6 rows now: 24.",
+    "21 dots at first | one more row adds 7: 28 | then one more column adds 4, not 3, because there are 4 rows now: 32": "21 dots at first. One more row adds 7: 28. Then one more column adds 4, not 3, because there are 4 rows now: 32."
+   }
+  },
+  "chairs-for-a-show": {
+   "title": "Chairs for a show",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Say, \"{n} chairs are to stand in straight rows, the same number in every row, none left over.\"",
+   "say": "\"But {cond}.\" Ask, \"How can they stand?\" \"Draw it, one square for each chair.\" Ask, \"How do you know that it works? Write it with ×. Is there another way, or only this one?\" Answer: {ok}{only}.",
+   "watch": [
+    {
+     "see": "Checks both the number and the rule.",
+     "means": "Your child may use × to plan.",
+     "next": "Ask your child to make a new rule for you."
+    },
+    {
+     "see": "Has the right number, but breaks the rule.",
+     "means": "Your child may keep only one thing in mind.",
+     "next": "Read the rule again and point to a row."
+    },
+    {
+     "see": "Leaves some over or makes one short row.",
+     "means": "Your child may fit the rule and forget the number.",
+     "next": "Ask, \"Are all rows the same?\""
+    },
+    {
+     "see": "Writes the number in a row first.",
+     "means": "That is fine.",
+     "next": "Ask, \"How many rows, and how many in a row?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "which": "This is about a full array. What does the number tell you? Tap one. Then tap the check mark.",
+  "which.rows": "Rows lie one under another. When you count down one column, you meet each row once.",
+  "which.cols": "Columns stand side by side. When you count along one row, you meet each column once."
+ }
+}

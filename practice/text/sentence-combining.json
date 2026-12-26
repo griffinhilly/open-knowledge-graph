@@ -1,0 +1,206 @@
+{
+ "title": "Joining short sentences",
+ "intro": "Your child is learning to make one good sentence out of several short ones, keeping each fact and adding none. Longer is not always better.",
+ "errors": {
+  "loses-a-fact": {
+   "means": "The short one sounds smooth, so your child may miss a lost fact.",
+   "next": "Tick off each fact with a finger."
+  },
+  "adds-something": {
+   "means": "Your child's mind may have filled in a story.",
+   "next": "Ask, \"Where does it say that?\""
+  },
+  "changes-the-link": {
+   "means": "The words are the same, so it may look right to your child.",
+   "next": "Ask, \"Which came first? Who did it? Is it a reason?\""
+  },
+  "hangs-on-the-wrong-word": {
+   "means": "A describing word may have slipped to a neighbor.",
+   "next": "Ask, \"What is green, the frog or the thumb?\""
+  },
+  "overlooks-a-change": {
+   "means": "Your child may be reading fast.",
+   "next": "Read the short ones again and look for each fact."
+  },
+  "finds-a-change-too-many": {
+   "means": "The new order of the words may look like a change to your child.",
+   "next": "Ask, \"Which fact is missing or new?\""
+  }
+ },
+ "tasks": {
+  "keep-every-fact": {
+   "title": "Keep every fact",
+   "about": "This checks whether your child can pick the sentence that keeps all facts and how they belong together."
+  },
+  "same-or-changed": {
+   "title": "Same or changed?",
+   "about": "This checks whether your child can see if joining changed the facts."
+  },
+  "two-ways-to-join": {
+   "title": "Two ways to join",
+   "materials": "Paper strips and a pencil.",
+   "setup": "Write each short sentence on a strip: {k}",
+   "say": "\"Make one sentence, then another one in a different way.\" Your child reads both aloud and ticks off each fact. Two ways: \"{x}\" \"{y}\" Ask, \"Did we claim something new, such as a reason or a surprise? Which one do you like better, and for which story?\" Then your child cuts a long sentence of yours into short ones.",
+   "watch": [
+    {
+     "see": "Moves describing words in front of the noun.",
+     "means": "This is a neat tool.",
+     "next": "Offer \"who,\" \"that\" or \"although\" as the next tool."
+    },
+    {
+     "see": "Joins all with \"and.\"",
+     "means": "Your child keeps the facts, which is a start.",
+     "next": "Ask, \"Which two belong together most? How?\""
+    },
+    {
+     "see": "Claims a reason that was not told.",
+     "means": "The mind makes stories.",
+     "next": "Ask, \"Do we know that?\" Say it with \"and\" or \"but.\""
+    },
+    {
+     "see": "Leaves a strip over.",
+     "means": "A fact is easy to lose.",
+     "next": "Lay the strips under the new sentence and tick them off."
+    }
+   ]
+  },
+  "listen-to-the-beat": {
+   "title": "Listen to the beat",
+   "materials": "Paper and pencil.",
+   "setup": "Read this aloud in a normal voice: \"{t}\"",
+   "say": "Ask, \"Where did you run out of breath? Where did it hop?\" Your child joins what belongs together, cuts what is too long and leaves one short sentence on purpose. One way: \"{one}\" A thought: {h}. Read both aloud and ask, \"What changed for the listener?\" Then, if your child wants to, do the same with a few lines that your child wrote.",
+   "watch": [
+    {
+     "see": "Leaves a short sentence on purpose.",
+     "means": "Your child knows that short can be strong.",
+     "next": "Ask, \"What does it do to the listener?\""
+    },
+    {
+     "see": "Makes all of it long.",
+     "means": "Long is often praised at school.",
+     "next": "Read it in one breath and laugh together."
+    },
+    {
+     "see": "Likes the first version better.",
+     "means": "Taste counts here.",
+     "next": "Ask, \"For what kind of story would it be right?\""
+    },
+    {
+     "see": "Does not want their own text changed.",
+     "means": "The text belongs to your child.",
+     "next": "Use a made-up text."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "one.q1": "Which sentence keeps both facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q1.why": "Old moved in front of dog. Both facts are there.",
+  "one.q2": "Which sentence keeps both facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q2.why": "Pink moved to the shell.",
+  "one.q3": "Which sentence keeps both facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q3.why": "\"Who lives in Peru\" tells about the uncle. Nobody said that he sails there.",
+  "one.q4": "Which sentence keeps both facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q4.why": "The bell comes first.",
+  "one.q5": "Which sentence keeps both facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q5.why": "Being sick is the reason, so it follows because.",
+  "one.q6": "Which sentence keeps the facts and the surprise? Tap one. Then tap the check mark.",
+  "one.q6.why": "Although shows the surprise.",
+  "one.q7": "Which sentence keeps all three facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q7.why": "One Kai is enough for three verbs.",
+  "one.q8": "Which sentence keeps all the facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q8.why": "High goes to the shelf, and onto tells where it landed.",
+  "one.q9": "Which sentence keeps both facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q9.why": "Our coach, between commas, tells who Ms. Reyes is. Nobody said that she rides to a coach or that the bike is old.",
+  "one.q10": "Which sentence keeps all three facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q10.why": "Hot and good both moved to the soup.",
+  "one.q11": "Which sentence keeps the facts and their order? Tap one. Then tap the check mark.",
+  "one.q11.why": "The lamp breaks first.",
+  "one.q12": "Which sentence keeps both facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q12.why": "The fox limps, not the road.",
+  "one.q13": "Which sentence keeps both facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q13.why": "\"That was in the blue bowl\" tells which plum.",
+  "one.q14": "Which sentence keeps all of it? Tap one. Then tap the check mark.",
+  "one.q14.why": "Either or keeps the choice.",
+  "one.q15": "Which sentence keeps the facts and the surprise? Tap one. Then tap the check mark.",
+  "one.q15.why": "Yet shows that nobody had thought so. So and because would make the wind the reason that the tent stood.",
+  "one.q16": "Which sentence keeps both facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q16.why": "\"Standing on the bridge\" tells what Rosa was doing.",
+  "one.q17": "Which sentence keeps both facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q17.why": "Nobody said that the goats opened it, and the gate was open before they got out.",
+  "one.q18": "Which sentence keeps all three facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q18.why": "Brother, name and work are all there.",
+  "one.q19": "Which sentence keeps the maybe? Tap one. Then tap the check mark.",
+  "one.q19.why": "If keeps the maybe.",
+  "one.q20": "Which sentence keeps both facts and the time? Tap one. Then tap the check mark.",
+  "one.q20.why": "While: both at one time.",
+  "one.q21": "Which sentence keeps all three facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q21.why": "Tiny and green both belong to the frog.",
+  "one.q22": "Which sentence keeps both facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q22.why": "About a whale tells what story.",
+  "one.q23": "Which sentence keeps all of it? Tap one. Then tap the check mark.",
+  "one.q23.why": "No key and a locked door are the reason. Nobody told of getting a key.",
+  "one.q24": "Which sentence keeps both facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q24.why": "From his aunt tells who gave it.",
+  "one.q25": "Which sentence keeps both facts and how they belong together? Tap one. Then tap the check mark.",
+  "one.q25.why": "The full bus is the reason.",
+  "one.q26": "Which sentence keeps all three facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q26.why": "Seven is her age, not the number of songs.",
+  "one.q27": "Which sentence keeps the reason? Tap one. Then tap the check mark.",
+  "one.q27.why": "The melted snow made the brook loud.",
+  "one.q28": "Which sentence keeps all three facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q28.why": "Strange belongs to the noise.",
+  "one.q29": "Which sentence keeps both facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q29.why": "\"That can count\" tells about the parrot.",
+  "one.q30": "Which sentence keeps both facts? Tap one. Then tap the check mark.",
+  "one.q30.why": "Neither nor says no to both.",
+  "one.q31": "Which sentence keeps all three facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q31.why": "Small and red moved to the chair.",
+  "one.q32": "Which sentence keeps all of it? Tap one. Then tap the check mark.",
+  "one.q32.why": "Slowly tells how it rose.",
+  "one.q33": "Which sentence keeps both facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q33.why": "Dad hums, not the pot.",
+  "one.q34": "Which sentence keeps the order? Tap one. Then tap the check mark.",
+  "one.q34.why": "Washing comes first in both.",
+  "one.q35": "Which sentence keeps both facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q35.why": "Who planted it, and whose it is, are both there.",
+  "one.q36": "Which sentence keeps both facts? Tap one. Then tap the check mark.",
+  "one.q36.why": "But shows the turn.",
+  "one.q37": "Which sentence keeps all three facts and nothing new? Tap one. Then tap the check mark.",
+  "one.q37.why": "With no stamp tells about the letter.",
+  "one.q38": "Which sentence keeps all three facts? Tap one. Then tap the check mark.",
+  "one.q38.why": "Every day, short and steep are all there.",
+  "one.q39": "Which sentence keeps all of it and nothing new? Tap one. Then tap the check mark.",
+  "one.q39.why": "Gold belongs to the button, and Ella only opened the tin.",
+  "one.q40": "Which sentence keeps the reason? Tap one. Then tap the check mark.",
+  "one.q40.why": "The sneeze came first and made the baby laugh.",
+  "one.q41": "Which sentence keeps all three facts? Tap one. Then tap the check mark.",
+  "one.q41.why": "Old, leaning and safe are all there.",
+  "one.q42": "Which sentence keeps all three facts? Tap one. Then tap the check mark.",
+  "one.q42.why": "The ink is blue, not the island.",
+  "kept": "First short sentences, then one long one. Does the long one tell the same? Tap one. Then tap the check mark.",
+  "kept.y": "Each fact is there, how they belong together is the same, and nothing was added.",
+  "kept.n": "A fact was lost, added or turned round.",
+  "kept.r6": "After we ate says that eating came first.",
+  "kept.r21": "Because makes the rain the reason. The rain only came later.",
+  "kept.r22": "Brave became shy.",
+  "kept.r23": "Before turns the order round.",
+  "kept.r24": "Nobody said that she cooks there.",
+  "kept.r25": "Old moved from the man to the hat.",
+  "kept.r26": "Nine is her age, not the time.",
+  "kept.r27": "Small was not the reason.",
+  "kept.r28": "Nobody said who shut it.",
+  "kept.r29": "White is lost.",
+  "kept.r30": "Maybe became a fact.",
+  "kept.r31": "A not came in.",
+  "kept.r32": "Red moved to the box.",
+  "kept.r33": "Walking on became sitting down.",
+  "kept.r34": "The two traded places.",
+  "kept.r35": "Both are ready, not just one.",
+  "kept.r36": "Somebody became nobody.",
+  "kept.r37": "They did get home.",
+  "kept.r38": "On the hill told where she was.",
+  "kept.r39": "All became some.",
+  "kept.r40": "Nobody said that the singing was the reason."
+ }
+}

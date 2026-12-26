@@ -1,0 +1,135 @@
+{
+ "title": "LED loops on paper",
+ "intro": "Your child is learning, with drawings and paper, that an LED lets current through one way only and needs a resistor in its loop.",
+ "errors": {
+  "misses-the-loop": {
+   "means": "The way round has many places to look at, so your child may overlook a gap, or see one where there is none.",
+   "next": "Go round with a finger from plus to minus."
+  },
+  "fears-each-new-part": {
+   "means": "Your child may call a sound loop dangerous. Careful is good.",
+   "next": "Now look closer. Ask, \"Is there a resistor? Is there a gap? Which way does the LED sit?\""
+  },
+  "resistor-place": {
+   "means": "The resistor seems to have to protect what comes after it, so your child may think it must come first.",
+   "next": "Ask, \"Is the current in the loop different in different places?\""
+  },
+  "direction-does-not-matter": {
+   "means": "An old bulb does not mind, so your child may overlook that the LED sits the wrong way round.",
+   "next": "Ask, \"At which leg does the current come in?\""
+  },
+  "forgets-the-resistor": {
+   "means": "A lamp needs no such part, so your child may overlook that nothing holds the current down.",
+   "next": "Ask, \"What in this loop holds the current back?\""
+  },
+  "broken-at-once": {
+   "means": "Dark looks broken, so your child may say at once that the LED is broken.",
+   "next": "Ask, \"What could be wrong that costs nothing?\""
+  },
+  "led-is-a-tiny-bulb": {
+   "means": "Both shine, so your child may think an LED works like an old bulb.",
+   "next": "Ask, \"Does it have a wire that glows?\""
+  },
+  "opens-it": {
+   "means": "One wants to see how it works, so your child may want to open a light-up toy or card.",
+   "next": "Say, \"It stays shut. The small battery in it is very dangerous if swallowed.\""
+  }
+ },
+ "tasks": {
+  "light-dark-or-too-much": {
+   "title": "Light, dark or too much?",
+   "about": "This checks, on drawn loops, whether your child can tell what an LED would do."
+  },
+  "why-is-it-dark-or-gone": {
+   "title": "Why is it dark?",
+   "about": "This checks whether your child can explain what an LED and a resistor do in a loop."
+  },
+  "a-loop-with-a-gate": {
+   "title": "A loop with a gate",
+   "materials": "Paper slips: one battery pack with plus and minus, two LEDs with a big arrow from the long leg to the short leg, and two resistors. Also six pieces of string as long as a hand. Use no real battery and no real LED.",
+   "setup": "Put the slips and strings on the table. The job: {job}.",
+   "say": "Your child lays the loop. You are the current: your finger starts at plus and walks. At an LED you may only pass along the arrow, and at a gap you stop. Ask, \"Did I get home? Did I pass a resistor?\" Answer: {ans}. Then change one thing while your child looks away: turn an LED, take the resistor out or open a gap. Your child finds it and says what would happen.",
+   "watch": [
+    {
+     "see": "Checks three things: whole loop, direction, resistor.",
+     "means": "Your child has a method.",
+     "next": "Ask, \"In what order would you check twenty LEDs?\""
+    },
+    {
+     "see": "Turns the arrow round without seeing that it matters.",
+     "means": "An old bulb has no direction.",
+     "next": "Walk your finger against the arrow and stop: the gate is shut."
+    },
+    {
+     "see": "Leaves out the resistor.",
+     "means": "It does nothing one can see.",
+     "next": "Say, \"Now a crowd rushes through the gate. What happens to it?\""
+    },
+    {
+     "see": "Says the resistor must come first.",
+     "means": "It sounds right.",
+     "next": "Ask, \"Is there more current before it than after it?\" There is not: it is one loop."
+    }
+   ],
+   "safety": "Use paper only, with no battery, no LED and no wire on the table. Never put string around a neck, wrist or finger, and put it away after. Small slips are a choking risk for a child under 3 or one who mouths things, so keep them from a child who puts things in the mouth."
+  },
+  "lights-around-the-house": {
+   "title": "Lights around the house",
+   "materials": "Paper and a pencil.",
+   "setup": "Look from where you stand: {place}. Begin with: {look}.",
+   "say": "Your child writes or draws five lights. For each ask, \"Is it a tiny point, a panel or a glowing wire?\" Ask, \"Why did the makers take this kind?\" For you: {ans}. Ask, \"Which light in the house may still be an old bulb? How could we find out without touching?\" Read the box.",
+   "watch": [
+    {
+     "see": "Names energy, warmth or long life as a reason.",
+     "means": "Your child has the use of it.",
+     "next": "Ask, \"When would the warmth of an old bulb be welcome?\""
+    },
+    {
+     "see": "Calls every small light an LED.",
+     "means": "Most are today.",
+     "next": "Ask, \"How could you be sure?\""
+    },
+    {
+     "see": "Wants to touch a lamp or open a toy.",
+     "means": "Your child is curious.",
+     "next": "Say, \"Hands off. A lamp can burn, and a toy may hold a button battery.\""
+    }
+   ],
+   "safety": "Look only: do not touch lamps, do not open anything and do not climb. Do not look into a bright LED or flashlight from close by. Light-up cards, badges and toys often hold a button or coin battery: do not open them. If a battery comes out, a grown-up takes it at once. Swallowed, or maybe swallowed: emergency room at once, do not wait for signs. National Battery Ingestion Hotline 1-800-498-8666."
+  }
+ },
+ "lines": {
+  "led": "In this drawing there is a 3 volt battery pack and one LED. Go round from plus to minus. What would happen? Tap one. Then tap the check mark.",
+  "led.y": "The loop is whole, a resistor is in it, and the long leg is toward plus.",
+  "led.d": "No current gets round.",
+  "led.h": "Nothing in the way round holds the current down.",
+  "led.place": "The resistor may sit before or after the LED. The current is the same all round.",
+  "led.back": "The current would have to come in at the short leg, and the LED blocks it.",
+  "led.gap": "The way from plus to minus has a gap, such as an open switch, wood, plastic, string or a missing piece.",
+  "led.short": "Plus and minus are joined by metal alone. That is a short circuit: wire and battery get hot and can burn.",
+  "lwy.dark": "What is the likeliest reason? Tap one. Then tap the check mark.",
+  "lwy.dark.why": "It sits the wrong way round, and an LED lets current through one way only.",
+  "lwy.turn": "What now? Tap one. Then tap the check mark.",
+  "lwy.turn.why": "A glowing wire works both ways, an LED one way only.",
+  "lwy.two": "What do you see? Tap one. Then tap the check mark.",
+  "lwy.two.why": "One shut gate stops the whole loop.",
+  "lwy.job": "What is its job? Tap one. Then tap the check mark.",
+  "lwy.job.why": "Too much current makes an LED burn out, often in a moment.",
+  "lwy.place": "Does it still protect the LED? Tap one. Then tap the check mark.",
+  "lwy.place.why": "The current is the same all round the loop.",
+  "lwy.card": "What is right? Tap one. Then tap the check mark.",
+  "lwy.card.why": "It holds a button battery, which is deadly if swallowed.",
+  "lwy.warm": "Which takes in less energy? Tap one. Then tap the check mark.",
+  "lwy.warm.why": "The old bulb turns most of its energy into warmth.",
+  "lwy.own": "What about the other? Tap one. Then tap the check mark.",
+  "lwy.own.why": "Its own loop is still whole.",
+  "lwy.legs": "What does the long one tell? Tap one. Then tap the check mark.",
+  "lwy.legs.why": "Current comes in at the long leg and leaves at the short one.",
+  "lwy.wire": "What is a good reason? Tap one. Then tap the check mark.",
+  "lwy.wire.why": "They turn more of the energy into light and need changing less often."
+ },
+ "words": {
+  "The drawing is a whole loop with a resistor. The real LED, built by a grown-up, stays dark. The batteries are new.": "A drawing shows a whole loop with a resistor. In the story, the LED stays dark. The batteries are new.",
+  "An old bulb and an LED, each in its own loop, both shine. In both loops the battery is turned round.": "In a drawing, an old bulb and an LED, each in its own loop, both shine. Then both batteries are drawn the other way round."
+ }
+}

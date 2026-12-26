@@ -1,0 +1,640 @@
+{
+ "topic": "measurement-conversions-customary",
+ "understand": {
+  "smaller": "to a smaller unit: multiply, because it takes more of them; to a larger unit: divide",
+  "table": "12 inches a foot, 3 feet a yard; 16 ounces a pound, 2,000 pounds a ton; 2 cups a pint, 2 pints a quart, 4 quarts a gallon",
+  "same": "only the number and the name change, not the thing"
+ },
+ "can": {
+  "weigh": {
+   "claim": "produce",
+   "does": "changes lengths and weights both ways"
+  },
+  "pour": {
+   "claim": "produce",
+   "does": "changes cups, pints, quarts and gallons both ways"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds out what went wrong in a change of units"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "finds the number of cups from a drawing of a gallon"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "compares two amounts in different units"
+  }
+ },
+ "errors": {
+  "keeps-the-number": {
+   "looks": "gives the same number with the new unit",
+   "suggests": "may think that only the word changes",
+   "next": "draw one large unit filled with small ones"
+  },
+  "goes-the-wrong-way": {
+   "looks": "multiplies where sharing out is needed, or the other way round",
+   "suggests": "may not picture which unit is larger",
+   "next": "ask: which unit is smaller? of the smaller one it takes more"
+  },
+  "adds-or-takes-instead": {
+   "looks": "adds or takes away the number that links the units",
+   "suggests": "may know the number, not what to do with it",
+   "next": "draw one large unit, then a second one"
+  },
+  "one-place-off": {
+   "looks": "a zero too many or too few",
+   "suggests": "may know the way but lose a place",
+   "next": "say the link first, then count up in that step"
+  },
+  "misses-the-slip": {
+   "looks": "takes a wrong change for right",
+   "suggests": "may check only one of the two things: way or number",
+   "next": "ask: more or fewer? and then: how many go into one?"
+  },
+  "doubts-a-right-change": {
+   "looks": "doubts a change that is right",
+   "suggests": "may not be sure of the number that links them",
+   "next": "look it up in your own table"
+  },
+  "finds-another-slip": {
+   "looks": "sees that it is wrong, but not why",
+   "suggests": "may look at one thing only",
+   "next": "ask first: did the number go the right way, up or down?"
+  }
+ },
+ "lines": {
+  "did": "Kim changed the unit: what did Kim do?",
+  "did.right": "the number goes the right way, and the link between the units is right",
+  "did.way": "the number goes the wrong way: a smaller unit needs a larger number, a larger unit a smaller one",
+  "did.num": "the number goes the right way, but the two units are linked by another number"
+ },
+ "tasks": [
+  {
+   "id": "inches-pounds-and-tons",
+   "can": "weigh",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "changeUnits",
+   "params": {
+    "pairs": [
+     {
+      "big": "pounds",
+      "small": "ounces",
+      "k": 16
+     },
+     {
+      "big": "tons",
+      "small": "pounds",
+      "k": 2000
+     },
+     {
+      "big": "feet",
+      "small": "inches",
+      "k": 12
+     },
+     {
+      "big": "yards",
+      "small": "inches",
+      "k": 36
+     },
+     {
+      "big": "yards",
+      "small": "feet",
+      "k": 3
+     }
+    ],
+    "max": 9
+   },
+   "items": 8
+  },
+  {
+   "id": "cups-to-gallons",
+   "can": "pour",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "changeUnits",
+   "params": {
+    "pairs": [
+     {
+      "big": "gallons",
+      "small": "quarts",
+      "k": 4
+     },
+     {
+      "big": "quarts",
+      "small": "pints",
+      "k": 2
+     },
+     {
+      "big": "pints",
+      "small": "cups",
+      "k": 2
+     },
+     {
+      "big": "quarts",
+      "small": "cups",
+      "k": 4
+     },
+     {
+      "big": "gallons",
+      "small": "pints",
+      "k": 8
+     },
+     {
+      "big": "gallons",
+      "small": "cups",
+      "k": 16
+     }
+    ],
+    "max": 9
+   },
+   "items": 8
+  },
+  {
+   "id": "what-did-kim-do",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "did",
+    "groups": {
+     "right": "Kim is right",
+     "way": "went the wrong way",
+     "num": "took a wrong number"
+    },
+    "items": [
+     {
+      "t": "96 cups = 6 gallons",
+      "g": "right",
+      "e": {
+       "way": "doubts-a-right-change",
+       "num": "doubts-a-right-change"
+      }
+     },
+     {
+      "t": "6 pounds = 96 ounces",
+      "g": "right",
+      "e": {
+       "way": "doubts-a-right-change",
+       "num": "doubts-a-right-change"
+      }
+     },
+     {
+      "t": "96 inches = 8 feet",
+      "g": "right",
+      "e": {
+       "way": "doubts-a-right-change",
+       "num": "doubts-a-right-change"
+      }
+     },
+     {
+      "t": "7 quarts = 28 cups",
+      "g": "right",
+      "e": {
+       "way": "doubts-a-right-change",
+       "num": "doubts-a-right-change"
+      }
+     },
+     {
+      "t": "24 inches = 2 feet",
+      "g": "right",
+      "e": {
+       "way": "doubts-a-right-change",
+       "num": "doubts-a-right-change"
+      }
+     },
+     {
+      "t": "7 gallons = 56 pints",
+      "g": "right",
+      "e": {
+       "way": "doubts-a-right-change",
+       "num": "doubts-a-right-change"
+      }
+     },
+     {
+      "t": "4 pints = 8 cups",
+      "g": "right",
+      "e": {
+       "way": "doubts-a-right-change",
+       "num": "doubts-a-right-change"
+      }
+     },
+     {
+      "t": "20 quarts = 5 gallons",
+      "g": "right",
+      "e": {
+       "way": "doubts-a-right-change",
+       "num": "doubts-a-right-change"
+      }
+     },
+     {
+      "t": "64 pints = 8 gallons",
+      "g": "right",
+      "e": {
+       "way": "doubts-a-right-change",
+       "num": "doubts-a-right-change"
+      }
+     },
+     {
+      "t": "6 pints = 12 cups",
+      "g": "right",
+      "e": {
+       "way": "doubts-a-right-change",
+       "num": "doubts-a-right-change"
+      }
+     },
+     {
+      "t": "48 feet = 16 yards",
+      "g": "right",
+      "e": {
+       "way": "doubts-a-right-change",
+       "num": "doubts-a-right-change"
+      }
+     },
+     {
+      "t": "32 pints = 4 gallons",
+      "g": "right",
+      "e": {
+       "way": "doubts-a-right-change",
+       "num": "doubts-a-right-change"
+      }
+     },
+     {
+      "t": "24 feet = 8 yards",
+      "g": "right",
+      "e": {
+       "way": "doubts-a-right-change",
+       "num": "doubts-a-right-change"
+      }
+     },
+     {
+      "t": "28 cups = 7 quarts",
+      "g": "right",
+      "e": {
+       "way": "doubts-a-right-change",
+       "num": "doubts-a-right-change"
+      }
+     },
+     {
+      "t": "8 gallons = 1 pint",
+      "g": "way",
+      "e": {
+       "right": "misses-the-slip",
+       "num": "finds-another-slip"
+      }
+     },
+     {
+      "t": "16 quarts = 64 gallons",
+      "g": "way",
+      "e": {
+       "right": "misses-the-slip",
+       "num": "finds-another-slip"
+      }
+     },
+     {
+      "t": "36 feet = 108 yards",
+      "g": "way",
+      "e": {
+       "right": "misses-the-slip",
+       "num": "finds-another-slip"
+      }
+     },
+     {
+      "t": "60 inches = 720 feet",
+      "g": "way",
+      "e": {
+       "right": "misses-the-slip",
+       "num": "finds-another-slip"
+      }
+     },
+     {
+      "t": "6 pints = 3 cups",
+      "g": "way",
+      "e": {
+       "right": "misses-the-slip",
+       "num": "finds-another-slip"
+      }
+     },
+     {
+      "t": "48 cups = 96 pints",
+      "g": "way",
+      "e": {
+       "right": "misses-the-slip",
+       "num": "finds-another-slip"
+      }
+     },
+     {
+      "t": "24 feet = 2 inches",
+      "g": "way",
+      "e": {
+       "right": "misses-the-slip",
+       "num": "finds-another-slip"
+      }
+     },
+     {
+      "t": "9 yards = 3 feet",
+      "g": "way",
+      "e": {
+       "right": "misses-the-slip",
+       "num": "finds-another-slip"
+      }
+     },
+     {
+      "t": "24 inches = 288 feet",
+      "g": "way",
+      "e": {
+       "right": "misses-the-slip",
+       "num": "finds-another-slip"
+      }
+     },
+     {
+      "t": "28 cups = 56 pints",
+      "g": "way",
+      "e": {
+       "right": "misses-the-slip",
+       "num": "finds-another-slip"
+      }
+     },
+     {
+      "t": "12 cups = 48 quarts",
+      "g": "way",
+      "e": {
+       "right": "misses-the-slip",
+       "num": "finds-another-slip"
+      }
+     },
+     {
+      "t": "8 gallons = 2 quarts",
+      "g": "way",
+      "e": {
+       "right": "misses-the-slip",
+       "num": "finds-another-slip"
+      }
+     },
+     {
+      "t": "4 cups = 16 quarts",
+      "g": "way",
+      "e": {
+       "right": "misses-the-slip",
+       "num": "finds-another-slip"
+      }
+     },
+     {
+      "t": "48 pounds = 3 ounces",
+      "g": "way",
+      "e": {
+       "right": "misses-the-slip",
+       "num": "finds-another-slip"
+      }
+     },
+     {
+      "t": "8 quarts = 64 cups",
+      "g": "num",
+      "e": {
+       "right": "misses-the-slip",
+       "way": "finds-another-slip"
+      }
+     },
+     {
+      "t": "16 quarts = 8 gallons",
+      "g": "num",
+      "e": {
+       "right": "misses-the-slip",
+       "way": "finds-another-slip"
+      }
+     },
+     {
+      "t": "16 pints = 4 gallons",
+      "g": "num",
+      "e": {
+       "right": "misses-the-slip",
+       "way": "finds-another-slip"
+      }
+     },
+     {
+      "t": "4 cups = 1 pint",
+      "g": "num",
+      "e": {
+       "right": "misses-the-slip",
+       "way": "finds-another-slip"
+      }
+     },
+     {
+      "t": "3 pints = 12 cups",
+      "g": "num",
+      "e": {
+       "right": "misses-the-slip",
+       "way": "finds-another-slip"
+      }
+     },
+     {
+      "t": "16 yards = 160 feet",
+      "g": "num",
+      "e": {
+       "right": "misses-the-slip",
+       "way": "finds-another-slip"
+      }
+     },
+     {
+      "t": "6 gallons = 24 pints",
+      "g": "num",
+      "e": {
+       "right": "misses-the-slip",
+       "way": "finds-another-slip"
+      }
+     },
+     {
+      "t": "16 cups = 4 pints",
+      "g": "num",
+      "e": {
+       "right": "misses-the-slip",
+       "way": "finds-another-slip"
+      }
+     },
+     {
+      "t": "4 pounds = 40 ounces",
+      "g": "num",
+      "e": {
+       "right": "misses-the-slip",
+       "way": "finds-another-slip"
+      }
+     },
+     {
+      "t": "5 yards = 60 inches",
+      "g": "num",
+      "e": {
+       "right": "misses-the-slip",
+       "way": "finds-another-slip"
+      }
+     },
+     {
+      "t": "4 yards = 40 feet",
+      "g": "num",
+      "e": {
+       "right": "misses-the-slip",
+       "way": "finds-another-slip"
+      }
+     },
+     {
+      "t": "32 cups = 16 quarts",
+      "g": "num",
+      "e": {
+       "right": "misses-the-slip",
+       "way": "finds-another-slip"
+      }
+     },
+     {
+      "t": "3 gallons = 12 cups",
+      "g": "num",
+      "e": {
+       "right": "misses-the-slip",
+       "way": "finds-another-slip"
+      }
+     },
+     {
+      "t": "14 pounds = 140 ounces",
+      "g": "num",
+      "e": {
+       "right": "misses-the-slip",
+       "way": "finds-another-slip"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "draw-a-gallon",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "2 quarts",
+      "a": "8 cups"
+     },
+     {
+      "t": "half a gallon",
+      "a": "8 cups"
+     },
+     {
+      "t": "3 pints",
+      "a": "6 cups"
+     },
+     {
+      "t": "1 gallon and 1 quart",
+      "a": "20 cups"
+     },
+     {
+      "t": "2 quarts and 1 pint",
+      "a": "10 cups"
+     }
+    ]
+   },
+   "materials": "a large sheet of paper | pencil",
+   "setup": "your child draws one large box for a gallon, 4 quart boxes in it, 2 pint boxes in each quart, 2 cup boxes in each pint",
+   "ask": "ask: how many cups are in the whole gallon? | then: show me {t} on your drawing; how many cups is that? | cover the drawing: can you still find it? how? | answer: 16 cups in a gallon; {t}: {a}",
+   "watch": [
+    {
+     "see": "reads it from the boxes and says how it goes on",
+     "means": "sees how the units lie in each other",
+     "next": "ask: how many cups in 3 gallons?"
+    },
+    {
+     "see": "counts all cups one by one",
+     "means": "right, but slow",
+     "next": "ask: how many cups in one quart? use that"
+    },
+    {
+     "see": "draws 4 pints in a quart",
+     "means": "may mix up 2 and 4",
+     "next": "say it aloud: 2 cups a pint, 2 pints a quart, 4 quarts a gallon"
+    },
+    {
+     "see": "asks about ounces",
+     "means": "fluid ounces measure liquid, 8 to a cup; the ounces of a pound measure weight",
+     "next": "write them in two separate lists"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  },
+  {
+   "id": "more-less-or-the-same",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "48 ounces weigh more than 3 pounds, because 48 is more than 3.",
+      "a": "no: 3 pounds are 48 ounces, so they are the same"
+     },
+     {
+      "c": "5 quarts are more than a gallon.",
+      "a": "yes: a gallon is 4 quarts"
+     },
+     {
+      "c": "100 inches are longer than 3 yards.",
+      "a": "no: 3 yards are 108 inches"
+     },
+     {
+      "c": "2 tons are less than 3,000 pounds, because 2 is a small number.",
+      "a": "no: 2 tons are 4,000 pounds"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write what Kim says: {c}",
+   "ask": "ask: is that so? bring both to the same unit | then your child writes one for you, true or false | answer: {a}",
+   "watch": [
+    {
+     "see": "changes one of them, then compares",
+     "means": "knows what has to come first",
+     "next": "ask: does it matter which one you change?"
+    },
+    {
+     "see": "compares the bare numbers",
+     "means": "may not look at the units",
+     "next": "ask: which is larger, one of the first unit or one of the second?"
+    },
+    {
+     "see": "chooses the larger unit each time",
+     "means": "may think that the unit decides alone",
+     "next": "write both in the smaller unit"
+    },
+    {
+     "see": "mixes up the links",
+     "means": "they have to be learned",
+     "next": "keep your own table beside you"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  }
+ ],
+ "left_out": {
+  "meters, grams, liters": "measurement-conversions-metric",
+  "several steps": "measurement-conversions-5th",
+  "miles in feet": "the numbers get large; the lesson names 5,280"
+ },
+ "sources": [
+  "https://www.nist.gov/document/2026-nist-handbook-44-appendix-c"
+ ]
+}

@@ -1,0 +1,950 @@
+{
+ "topic": "multi-step-word-problems-mixed-operations-3rd",
+ "understand": {
+  "plan": "plan first: what is asked, what must be known before that, which sign for each step",
+  "order": "the steps follow the story, not the order of the numbers",
+  "each": "takes 4 from the whole amount is not the same as takes 4 from each group",
+  "check": "right reckoning with a wrong plan still gives a wrong answer"
+ },
+ "can": {
+  "answer": {
+   "claim": "transfer",
+   "does": "answers stories with × or ÷ and + or −"
+  },
+  "first": {
+   "claim": "recognize",
+   "does": "says which step comes first"
+  },
+  "plan": {
+   "claim": "explain",
+   "does": "makes the plan before any number is known"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the wrong plan behind right reckoning"
+  }
+ },
+ "errors": {
+  "stops-after-one-step": {
+   "looks": "gives the number in the middle",
+   "suggests": "may stop after the first step",
+   "next": "read the question again: is that what it asks?"
+  },
+  "does-it-to-every-group": {
+   "looks": "changes each group, though it happened only once",
+   "suggests": "may tie the last number to the groups",
+   "next": "draw the groups and show where the last number belongs"
+  },
+  "adds-all-the-numbers": {
+   "looks": "adds all the numbers it sees",
+   "suggests": "may not see the equal groups",
+   "next": "draw one group; how many like that are there?"
+  },
+  "changes-the-order": {
+   "looks": "does the second step first",
+   "suggests": "may go by the order that feels easier",
+   "next": "act it out: what happens first?"
+  },
+  "counts-one-kind-only": {
+   "looks": "counts one kind of group and leaves out the other",
+   "suggests": "may lose part of the story",
+   "next": "cross out each part of the story when it is done"
+  },
+  "goes-by-the-first-number": {
+   "looks": "begins with the numbers that come first",
+   "suggests": "may read a story like a line of sums",
+   "next": "ask: what must you know before you can do that?"
+  },
+  "takes-the-other-of-the-pair": {
+   "looks": "takes × for ÷, or the other way",
+   "suggests": "may see equal groups, but not whether the total is known",
+   "next": "ask: do you know how many there are altogether?"
+  },
+  "turns-a-step-round": {
+   "looks": "adds the ones that went away",
+   "suggests": "may mix up the direction",
+   "next": "ask: are there more or fewer afterward?"
+  },
+  "leaves-out-the-sharing": {
+   "looks": "adds the extra ones to the whole amount",
+   "suggests": "may skip the equal sharing",
+   "next": "ask: how many does one have before the extra ones come?"
+  }
+ },
+ "lines": {
+  "mix.gone-1": "How many rolls are left?",
+  "mix.gone-1.why": "3 × 7 = 21, then 21 − 6 = 15",
+  "mix.gone-2": "How many pens are left?",
+  "mix.gone-2.why": "5 × 8 = 40, then 40 − 2 = 38",
+  "mix.gone-3": "How many rolls are left?",
+  "mix.gone-3.why": "3 × 7 = 21, then 21 − 2 = 19",
+  "mix.gone-4": "How many pens are left?",
+  "mix.gone-4.why": "3 × 7 = 21, then 21 − 6 = 15",
+  "mix.gone-5": "How many rolls are left?",
+  "mix.gone-5.why": "4 × 7 = 28, then 28 − 4 = 24",
+  "mix.gone-6": "How many pens are left?",
+  "mix.gone-6.why": "3 × 9 = 27, then 27 − 8 = 19",
+  "mix.gone-7": "How many pens are left?",
+  "mix.gone-7.why": "3 × 5 = 15, then 15 − 2 = 13",
+  "mix.twokinds-1": "How many pens are there?",
+  "mix.twokinds-1.why": "4 × 5 = 20, 9 × 6 = 54, then 20 + 54 = 74",
+  "mix.twokinds-2": "How many chairs are there?",
+  "mix.twokinds-2.why": "5 × 4 = 20, 2 × 7 = 14, then 20 + 14 = 34",
+  "mix.twokinds-3": "How many pens are there?",
+  "mix.twokinds-3.why": "4 × 9 = 36, 2 × 7 = 14, then 36 + 14 = 50",
+  "mix.twokinds-4": "How many chairs are there?",
+  "mix.twokinds-4.why": "6 × 4 = 24, 7 × 5 = 35, then 24 + 35 = 59",
+  "mix.twokinds-5": "How many pens are there?",
+  "mix.twokinds-5.why": "4 × 6 = 24, 2 × 3 = 6, then 24 + 6 = 30",
+  "mix.twokinds-6": "How many chairs are there?",
+  "mix.twokinds-6.why": "8 × 6 = 48, 7 × 5 = 35, then 48 + 35 = 83",
+  "mix.twokinds-7": "How many pens are there?",
+  "mix.twokinds-7.why": "7 × 5 = 35, 9 × 6 = 54, then 35 + 54 = 89",
+  "mix.loose-1": "How many cards are there?",
+  "mix.loose-1.why": "7 × 8 = 56, then 56 + 2 = 58",
+  "mix.loose-2": "How many books are there altogether?",
+  "mix.loose-2.why": "6 × 5 = 30, then 30 + 2 = 32",
+  "mix.loose-3": "How many cards are there?",
+  "mix.loose-3.why": "5 × 6 = 30, then 30 + 5 = 35",
+  "mix.loose-4": "How many books are there altogether?",
+  "mix.loose-4.why": "7 × 8 = 56, then 56 + 6 = 62",
+  "mix.loose-5": "How many cards are there?",
+  "mix.loose-5.why": "3 × 9 = 27, then 27 + 2 = 29",
+  "mix.loose-6": "How many books are there altogether?",
+  "mix.loose-6.why": "3 × 4 = 12, then 12 + 2 = 14",
+  "mix.loose-7": "How many cards are there?",
+  "mix.loose-7.why": "5 × 4 = 20, then 20 + 8 = 28",
+  "mix.share-1": "How many children are in a team?",
+  "mix.share-1.why": "84 − 14 = 70, then 70 ÷ 7 = 10",
+  "mix.share-2": "How many plums are in a bowl?",
+  "mix.share-2.why": "56 − 14 = 42, then 42 ÷ 7 = 6",
+  "mix.share-3": "How many children are in a team?",
+  "mix.share-3.why": "66 − 12 = 54, then 54 ÷ 6 = 9",
+  "mix.share-4": "How many children are in a team?",
+  "mix.share-4.why": "36 − 9 = 27, then 27 ÷ 3 = 9",
+  "mix.share-5": "How many plums are in a bowl?",
+  "mix.share-5.why": "56 − 21 = 35, then 35 ÷ 7 = 5",
+  "mix.share-6": "How many plums are in a bowl?",
+  "mix.share-6.why": "33 − 9 = 24, then 24 ÷ 3 = 8",
+  "mix.share-7": "How many children are in a team?",
+  "mix.share-7.why": "44 − 12 = 32, then 32 ÷ 4 = 8",
+  "mix.then-1": "How many cards has one player now?",
+  "mix.then-1.why": "63 ÷ 7 = 9, then 9 + 5 = 14",
+  "mix.then-2": "How many beads are on one string now?",
+  "mix.then-2.why": "30 ÷ 6 = 5, then 5 + 3 = 8",
+  "mix.then-3": "How many cards has one player now?",
+  "mix.then-3.why": "40 ÷ 8 = 5, then 5 + 9 = 14",
+  "mix.then-4": "How many beads are on one string now?",
+  "mix.then-4.why": "36 ÷ 4 = 9, then 9 + 7 = 16",
+  "mix.then-5": "How many cards has one player now?",
+  "mix.then-5.why": "27 ÷ 3 = 9, then 9 + 3 = 12",
+  "mix.then-6": "How many beads are on one string now?",
+  "mix.then-6.why": "24 ÷ 3 = 8, then 8 + 5 = 13",
+  "mix.then-7": "How many cards has one player now?",
+  "mix.then-7.why": "45 ÷ 5 = 9, then 9 + 2 = 11",
+  "first": "what must you find out first?",
+  "first.mul": "you need the number in all the equal groups before the next step",
+  "first.div": "you need one share, or the number of groups, before the next step",
+  "first.pm": "the amount changes, or two amounts come together, before anything is shared"
+ },
+ "tasks": [
+  {
+   "id": "two-steps-with-times",
+   "can": "answer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mix",
+    "items": [
+     {
+      "id": "gone-1",
+      "show": "3 bags hold 7 rolls each. 6 rolls get eaten.",
+      "a": "15",
+      "no": {
+       "21": "stops-after-one-step",
+       "3": "does-it-to-every-group",
+       "16": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "gone-2",
+      "show": "2 pens are lost from 5 boxes with 8 pens each.",
+      "a": "38",
+      "no": {
+       "40": "stops-after-one-step",
+       "30": "does-it-to-every-group",
+       "15": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "gone-3",
+      "show": "3 bags hold 7 rolls each. 2 rolls get eaten.",
+      "a": "19",
+      "no": {
+       "21": "stops-after-one-step",
+       "15": "does-it-to-every-group",
+       "12": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "gone-4",
+      "show": "6 pens are lost from 3 boxes with 7 pens each.",
+      "a": "15",
+      "no": {
+       "21": "stops-after-one-step",
+       "3": "does-it-to-every-group",
+       "16": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "gone-5",
+      "show": "4 bags hold 7 rolls each. 4 rolls get eaten.",
+      "a": "24",
+      "no": {
+       "28": "stops-after-one-step",
+       "12": "does-it-to-every-group",
+       "15": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "gone-6",
+      "show": "8 pens are lost from 3 boxes with 9 pens each.",
+      "a": "19",
+      "no": {
+       "27": "stops-after-one-step",
+       "3": "does-it-to-every-group",
+       "20": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "gone-7",
+      "show": "2 pens are lost from 3 boxes with 5 pens each.",
+      "a": "13",
+      "no": {
+       "15": "stops-after-one-step",
+       "9": "does-it-to-every-group",
+       "10": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "twokinds-1",
+      "show": "4 boxes with 5 pens each and 9 boxes with 6 pens each.",
+      "a": "74",
+      "no": {
+       "20": "counts-one-kind-only",
+       "54": "counts-one-kind-only",
+       "24": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "twokinds-2",
+      "show": "5 rows of 4 red chairs and 2 rows of 7 blue chairs.",
+      "a": "34",
+      "no": {
+       "20": "counts-one-kind-only",
+       "14": "counts-one-kind-only",
+       "18": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "twokinds-3",
+      "show": "4 boxes with 9 pens each and 2 boxes with 7 pens each.",
+      "a": "50",
+      "no": {
+       "36": "counts-one-kind-only",
+       "14": "counts-one-kind-only",
+       "22": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "twokinds-4",
+      "show": "6 rows of 4 red chairs and 7 rows of 5 blue chairs.",
+      "a": "59",
+      "no": {
+       "24": "counts-one-kind-only",
+       "35": "counts-one-kind-only",
+       "22": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "twokinds-5",
+      "show": "4 boxes with 6 pens each and 2 boxes with 3 pens each.",
+      "a": "30",
+      "no": {
+       "24": "counts-one-kind-only",
+       "6": "counts-one-kind-only",
+       "15": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "twokinds-6",
+      "show": "8 rows of 6 red chairs and 7 rows of 5 blue chairs.",
+      "a": "83",
+      "no": {
+       "48": "counts-one-kind-only",
+       "35": "counts-one-kind-only",
+       "26": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "twokinds-7",
+      "show": "7 boxes with 5 pens each and 9 boxes with 6 pens each.",
+      "a": "89",
+      "no": {
+       "35": "counts-one-kind-only",
+       "54": "counts-one-kind-only",
+       "27": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "loose-1",
+      "show": "7 packs with 8 cards each, and 2 loose cards.",
+      "a": "58",
+      "no": {
+       "56": "stops-after-one-step",
+       "70": "does-it-to-every-group",
+       "17": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "loose-2",
+      "show": "2 books lie on a table. 6 shelves hold 5 books each.",
+      "a": "32",
+      "no": {
+       "30": "stops-after-one-step",
+       "42": "does-it-to-every-group",
+       "13": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "loose-3",
+      "show": "5 packs with 6 cards each, and 5 loose cards.",
+      "a": "35",
+      "no": {
+       "30": "stops-after-one-step",
+       "55": "does-it-to-every-group",
+       "16": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "loose-4",
+      "show": "6 books lie on a table. 7 shelves hold 8 books each.",
+      "a": "62",
+      "no": {
+       "56": "stops-after-one-step",
+       "98": "does-it-to-every-group",
+       "21": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "loose-5",
+      "show": "3 packs with 9 cards each, and 2 loose cards.",
+      "a": "29",
+      "no": {
+       "27": "stops-after-one-step",
+       "33": "does-it-to-every-group",
+       "14": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "loose-6",
+      "show": "2 books lie on a table. 3 shelves hold 4 books each.",
+      "a": "14",
+      "no": {
+       "12": "stops-after-one-step",
+       "18": "does-it-to-every-group",
+       "9": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "loose-7",
+      "show": "5 packs with 4 cards each, and 8 loose cards.",
+      "a": "28",
+      "no": {
+       "20": "stops-after-one-step",
+       "60": "does-it-to-every-group",
+       "17": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "share-1",
+      "show": "84 children come to a game. 14 go home. The others make 7 equal teams.",
+      "a": "10",
+      "no": {
+       "70": "stops-after-one-step",
+       "105": "adds-all-the-numbers",
+       "14": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "share-2",
+      "show": "Of 56 plums, 14 are bad. The good ones go into 7 bowls, the same number in each.",
+      "a": "6",
+      "no": {
+       "42": "stops-after-one-step",
+       "77": "adds-all-the-numbers",
+       "10": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "share-3",
+      "show": "66 children come to a game. 12 go home. The others make 6 equal teams.",
+      "a": "9",
+      "no": {
+       "54": "stops-after-one-step",
+       "84": "adds-all-the-numbers",
+       "13": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "share-4",
+      "show": "36 children come to a game. 9 go home. The others make 3 equal teams.",
+      "a": "9",
+      "no": {
+       "27": "stops-after-one-step",
+       "48": "adds-all-the-numbers",
+       "3": "changes-the-order"
+      }
+     },
+     {
+      "id": "share-5",
+      "show": "Of 56 plums, 21 are bad. The good ones go into 7 bowls, the same number in each.",
+      "a": "5",
+      "no": {
+       "35": "stops-after-one-step",
+       "84": "adds-all-the-numbers",
+       "11": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "share-6",
+      "show": "Of 33 plums, 9 are bad. The good ones go into 3 bowls, the same number in each.",
+      "a": "8",
+      "no": {
+       "24": "stops-after-one-step",
+       "45": "adds-all-the-numbers",
+       "2": "changes-the-order"
+      }
+     },
+     {
+      "id": "share-7",
+      "show": "44 children come to a game. 12 go home. The others make 4 equal teams.",
+      "a": "8",
+      "no": {
+       "32": "stops-after-one-step",
+       "60": "adds-all-the-numbers",
+       "14": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "then-1",
+      "show": "63 cards are dealt equally to 7 players. Then each player takes 5 more.",
+      "a": "14",
+      "no": {
+       "9": "stops-after-one-step",
+       "68": "leaves-out-the-sharing",
+       "75": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "then-2",
+      "show": "30 beads go on 6 strings, the same number on each. Then 3 more beads go on every string.",
+      "a": "8",
+      "no": {
+       "5": "stops-after-one-step",
+       "33": "leaves-out-the-sharing",
+       "39": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "then-3",
+      "show": "40 cards are dealt equally to 8 players. Then each player takes 9 more.",
+      "a": "14",
+      "no": {
+       "5": "stops-after-one-step",
+       "49": "leaves-out-the-sharing",
+       "57": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "then-4",
+      "show": "36 beads go on 4 strings, the same number on each. Then 7 more beads go on every string.",
+      "a": "16",
+      "no": {
+       "9": "stops-after-one-step",
+       "43": "leaves-out-the-sharing",
+       "47": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "then-5",
+      "show": "27 cards are dealt equally to 3 players. Then each player takes 3 more.",
+      "a": "12",
+      "no": {
+       "9": "stops-after-one-step",
+       "30": "leaves-out-the-sharing",
+       "33": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "then-6",
+      "show": "24 beads go on 3 strings, the same number on each. Then 5 more beads go on every string.",
+      "a": "13",
+      "no": {
+       "8": "stops-after-one-step",
+       "29": "leaves-out-the-sharing",
+       "32": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "then-7",
+      "show": "45 cards are dealt equally to 5 players. Then each player takes 2 more.",
+      "a": "11",
+      "no": {
+       "9": "stops-after-one-step",
+       "47": "leaves-out-the-sharing",
+       "52": "adds-all-the-numbers"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-comes-first",
+   "can": "first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "first",
+    "groups": {
+     "mul": "first ×",
+     "div": "first ÷",
+     "pm": "first + or −"
+    },
+    "items": [
+     {
+      "t": "Maya gives away 9 pens from 4 boxes of 8. How many are left?",
+      "g": "mul",
+      "e": {
+       "div": "takes-the-other-of-the-pair",
+       "pm": "goes-by-the-first-number"
+      }
+     },
+     {
+      "t": "5 loose cards and 6 packs of 7. How many cards?",
+      "g": "mul",
+      "e": {
+       "div": "takes-the-other-of-the-pair",
+       "pm": "goes-by-the-first-number"
+      }
+     },
+     {
+      "t": "12 rolls are eaten; there were 5 bags of 6. How many are left?",
+      "g": "mul",
+      "e": {
+       "div": "takes-the-other-of-the-pair",
+       "pm": "goes-by-the-first-number"
+      }
+     },
+     {
+      "t": "3 rows of 9 chairs, 4 are broken. How many can be used?",
+      "g": "mul",
+      "e": {
+       "div": "takes-the-other-of-the-pair",
+       "pm": "goes-by-the-first-number"
+      }
+     },
+     {
+      "t": "8 red beads and 5 strings of 10 beads. How many beads?",
+      "g": "mul",
+      "e": {
+       "div": "takes-the-other-of-the-pair",
+       "pm": "goes-by-the-first-number"
+      }
+     },
+     {
+      "t": "7 weeks and 3 days: how many days?",
+      "g": "mul",
+      "e": {
+       "div": "takes-the-other-of-the-pair",
+       "pm": "goes-by-the-first-number"
+      }
+     },
+     {
+      "t": "Of 6 nets with 9 balls each, 10 balls are flat. How many are good?",
+      "g": "mul",
+      "e": {
+       "div": "takes-the-other-of-the-pair",
+       "pm": "goes-by-the-first-number"
+      }
+     },
+     {
+      "t": "2 cups stand apart, 4 trays hold 6 cups each. How many cups?",
+      "g": "mul",
+      "e": {
+       "div": "takes-the-other-of-the-pair",
+       "pm": "goes-by-the-first-number"
+      }
+     },
+     {
+      "t": "11 books are lent; 8 shelves held 7 each. How many are there now?",
+      "g": "mul",
+      "e": {
+       "div": "takes-the-other-of-the-pair",
+       "pm": "goes-by-the-first-number"
+      }
+     },
+     {
+      "t": "9 tables with 4 chairs each, and 3 more chairs. How many chairs?",
+      "g": "mul",
+      "e": {
+       "div": "takes-the-other-of-the-pair",
+       "pm": "goes-by-the-first-number"
+      }
+     },
+     {
+      "t": "15 plums are sold from 5 bowls of 8. How many are left?",
+      "g": "mul",
+      "e": {
+       "div": "takes-the-other-of-the-pair",
+       "pm": "goes-by-the-first-number"
+      }
+     },
+     {
+      "t": "6 teams of 5 and 1 referee. How many people?",
+      "g": "mul",
+      "e": {
+       "div": "takes-the-other-of-the-pair",
+       "pm": "goes-by-the-first-number"
+      }
+     },
+     {
+      "t": "24 cards for 6 players, all alike; Ana then finds 2 more. How many has Ana?",
+      "g": "div",
+      "e": {
+       "mul": "takes-the-other-of-the-pair",
+       "pm": "changes-the-order"
+      }
+     },
+     {
+      "t": "35 plums, evenly in 5 bowls; Ana eats 3 from her bowl. How many are in it now?",
+      "g": "div",
+      "e": {
+       "mul": "takes-the-other-of-the-pair",
+       "pm": "changes-the-order"
+      }
+     },
+     {
+      "t": "40 pens in 5 equal boxes; 2 fall out of the red box. How many are in it now?",
+      "g": "div",
+      "e": {
+       "mul": "takes-the-other-of-the-pair",
+       "pm": "changes-the-order"
+      }
+     },
+     {
+      "t": "18 beads, evenly on 3 strings; the long one gets 4 more. How many are on it?",
+      "g": "div",
+      "e": {
+       "mul": "takes-the-other-of-the-pair",
+       "pm": "changes-the-order"
+      }
+     },
+     {
+      "t": "45 chairs in 9 equal rows; 1 chair is taken from the first row. How many are in it?",
+      "g": "div",
+      "e": {
+       "mul": "takes-the-other-of-the-pair",
+       "pm": "changes-the-order"
+      }
+     },
+     {
+      "t": "28 players in 4 equal teams; 2 more join the first team. How many are in it?",
+      "g": "div",
+      "e": {
+       "mul": "takes-the-other-of-the-pair",
+       "pm": "changes-the-order"
+      }
+     },
+     {
+      "t": "32 stamps, evenly on 4 pages; 3 come off page one. How many are left on it?",
+      "g": "div",
+      "e": {
+       "mul": "takes-the-other-of-the-pair",
+       "pm": "changes-the-order"
+      }
+     },
+     {
+      "t": "54 balls, evenly in 6 nets; one net gets 5 more. How many are in it?",
+      "g": "div",
+      "e": {
+       "mul": "takes-the-other-of-the-pair",
+       "pm": "changes-the-order"
+      }
+     },
+     {
+      "t": "42 roses, 7 in a vase, and 1 empty vase. How many vases?",
+      "g": "div",
+      "e": {
+       "mul": "takes-the-other-of-the-pair",
+       "pm": "changes-the-order"
+      }
+     },
+     {
+      "t": "30 rolls, 5 in a bag, and 4 bags of nuts. How many bags?",
+      "g": "div",
+      "e": {
+       "mul": "takes-the-other-of-the-pair",
+       "pm": "changes-the-order"
+      }
+     },
+     {
+      "t": "48 books, evenly on 8 shelves; the top one gets 3 more. How many are on it?",
+      "g": "div",
+      "e": {
+       "mul": "takes-the-other-of-the-pair",
+       "pm": "changes-the-order"
+      }
+     },
+     {
+      "t": "36 eggs, 6 in a box, and 2 empty boxes. How many boxes?",
+      "g": "div",
+      "e": {
+       "mul": "takes-the-other-of-the-pair",
+       "pm": "changes-the-order"
+      }
+     },
+     {
+      "t": "26 children, 2 go home, the others make teams of 6. How many teams?",
+      "g": "pm",
+      "e": {
+       "mul": "goes-by-the-first-number",
+       "div": "changes-the-order"
+      }
+     },
+     {
+      "t": "17 red and 13 blue beads, 6 on a string. How many strings?",
+      "g": "pm",
+      "e": {
+       "mul": "goes-by-the-first-number",
+       "div": "changes-the-order"
+      }
+     },
+     {
+      "t": "25 plums, 4 are bad, 3 bowls share the good ones. How many in a bowl?",
+      "g": "pm",
+      "e": {
+       "mul": "goes-by-the-first-number",
+       "div": "changes-the-order"
+      }
+     },
+     {
+      "t": "19 girls and 16 boys, 5 in a tent. How many tents?",
+      "g": "pm",
+      "e": {
+       "mul": "goes-by-the-first-number",
+       "div": "changes-the-order"
+      }
+     },
+     {
+      "t": "50 pens, 8 are dry, the good ones go into 7 equal boxes. How many in a box?",
+      "g": "pm",
+      "e": {
+       "mul": "goes-by-the-first-number",
+       "div": "changes-the-order"
+      }
+     },
+     {
+      "t": "14 old and 22 new books, 9 on a shelf. How many shelves?",
+      "g": "pm",
+      "e": {
+       "mul": "goes-by-the-first-number",
+       "div": "changes-the-order"
+      }
+     },
+     {
+      "t": "31 cards, 3 are lost, 4 players share the rest. How many each?",
+      "g": "pm",
+      "e": {
+       "mul": "goes-by-the-first-number",
+       "div": "changes-the-order"
+      }
+     },
+     {
+      "t": "11 men and 13 women, 4 in a car. How many cars?",
+      "g": "pm",
+      "e": {
+       "mul": "goes-by-the-first-number",
+       "div": "changes-the-order"
+      }
+     },
+     {
+      "t": "44 eggs, 4 are cracked, the whole ones go 10 in a box. How many boxes?",
+      "g": "pm",
+      "e": {
+       "mul": "goes-by-the-first-number",
+       "div": "changes-the-order"
+      }
+     },
+     {
+      "t": "23 cups and 9 mugs, 8 on a tray. How many trays?",
+      "g": "pm",
+      "e": {
+       "mul": "goes-by-the-first-number",
+       "div": "changes-the-order"
+      }
+     },
+     {
+      "t": "38 chairs, 2 are broken, the others stand in 4 equal rows. How many in a row?",
+      "g": "pm",
+      "e": {
+       "mul": "goes-by-the-first-number",
+       "div": "changes-the-order"
+      }
+     },
+     {
+      "t": "29 stamps and 7 more, 6 on a page. How many pages?",
+      "g": "pm",
+      "e": {
+       "mul": "goes-by-the-first-number",
+       "div": "changes-the-order"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-plan-without-numbers",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "There are some boxes with the same number of crayons in each. Maya gives some crayons away. How many are left?",
+      "p": "first × for all the crayons, then −",
+      "n": "4 boxes, 8 in each, 9 given away",
+      "a": "4 × 8 = 32, 32 − 9 = 23 crayons"
+     },
+     {
+      "q": "Some cards are dealt out equally to some players. Then each player gets a few more. How many has one player?",
+      "p": "first ÷ for one share, then +",
+      "n": "24 cards, 6 players, 3 more each",
+      "a": "24 ÷ 6 = 4, 4 + 3 = 7 cards"
+     },
+     {
+      "q": "There are some red beads and some blue ones. They all go on strings, the same number on each. How many strings are full?",
+      "p": "first + for all the beads, then ÷",
+      "n": "17 red, 13 blue, 6 on a string",
+      "a": "17 + 13 = 30, 30 ÷ 6 = 5 strings"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it out; there are no numbers in it: {q}",
+   "ask": "ask: what do we want to know? what would you have to find out first? with which sign? and then? | your child writes the plan in words or draws it | only then give the numbers: {n} | ask: did the plan work? | answer: {p}; {a}",
+   "watch": [
+    {
+     "see": "asks for the numbers at once",
+     "means": "may choose the sign by looking at the numbers",
+     "next": "say: you get them when the plan is ready"
+    },
+    {
+     "see": "names one step only",
+     "means": "may not see the middle number",
+     "next": "ask: do we know how many there are altogether?"
+    },
+    {
+     "see": "plans another way that works too",
+     "means": "just as right",
+     "next": "try both with the numbers and compare"
+    },
+    {
+     "see": "has the plan and slips in the reckoning",
+     "means": "the plan is what counts here",
+     "next": "check that one step together"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "right-sums-wrong-plan",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "There are 5 bags with 6 rolls each. 4 rolls are eaten. How many are left?",
+      "w": "6 − 4 = 2, 5 × 2 = 10",
+      "a": "5 × 6 = 30, 30 − 4 = 26 rolls",
+      "h": "this takes 4 from every bag"
+     },
+     {
+      "q": "There are 28 children. 4 go home. The others make teams of 6. How many teams?",
+      "w": "28 ÷ 4 = 7",
+      "a": "28 − 4 = 24, 24 ÷ 6 = 4 teams",
+      "h": "this shares out by the ones who went home; the teams of 6 are left out"
+     },
+     {
+      "q": "There are 3 boxes with 8 pens each, and 5 loose pens. How many pens?",
+      "w": "8 + 5 = 13, 3 × 13 = 39",
+      "a": "3 × 8 = 24, 24 + 5 = 29 pens",
+      "h": "this puts 5 extra pens into every box"
+     },
+     {
+      "q": "4 friends pick 9 pears each. Together they eat 2 of them. How many pears are left?",
+      "w": "4 × 9 = 36, 36 + 2 = 38",
+      "a": "4 × 9 = 36, 36 − 2 = 34 pears",
+      "h": "there cannot be more pears after eating"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it out: {q} | show the work of somebody: {w}",
+   "ask": "say: every sum here is reckoned right; is the answer right too? | ask: what story would fit this work? | your child writes a plan that fits the real story | answer: {a}; {h}",
+   "watch": [
+    {
+     "see": "checks only the reckoning and says it is right",
+     "means": "may think right sums make a right answer",
+     "next": "ask: point to each number in the story; what does it do there?"
+    },
+    {
+     "see": "works it out new and sees another answer",
+     "means": "a good check",
+     "next": "ask: and where did the other one leave the story?"
+    },
+    {
+     "see": "tells a story that fits the wrong work",
+     "means": "may see what each step means",
+     "next": "let your child make up such a trap for you"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "only + and −": "multi-step-word-problems-3rd",
+  "writing it as one line": "order-of-operations-intro-4th-grade"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/lesson-21/lesson.html",
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-3/lesson-19/lesson.html"
+ ]
+}

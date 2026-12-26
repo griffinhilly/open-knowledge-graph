@@ -1,0 +1,152 @@
+{
+ "title": "Mechanical advantage",
+ "intro": "Your child is learning the number that tells how many times stronger a machine makes a push, and that the hand pays for it with a longer way.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and work it out again, slowly."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "uses-one-row-only": {
+   "means": "Your child may have found a rule that fits one row only, or may add where the machine multiplies.",
+   "next": "Try the rule on a second row."
+  },
+  "one-off": {
+   "means": "A small slip in the sum may leave your child one too many or too few.",
+   "next": "Check it with the rule once more."
+  },
+  "runs-it-the-wrong-way": {
+   "means": "Your child may not see that the way back is asked, and multiply where dividing is needed.",
+   "next": "Ask, \"Is the missing number the push or the lift?\""
+  },
+  "looks-down-the-column": {
+   "means": "Number rows are read that way, so your child may go on down the column and not look across.",
+   "next": "Cover all but one row with a hand."
+  },
+  "something-for-nothing": {
+   "means": "The easy push is felt and the longer way is not, so your child may want less force and no longer way.",
+   "next": "Ask, \"How far did your hand go?\""
+  },
+  "less-work": {
+   "means": "Easier feels like less, so your child may think the work gets less.",
+   "next": "Ask, \"Less force, but how much farther?\""
+  },
+  "takes-away-instead": {
+   "means": "More by how much and how many times are easily mixed, so your child may subtract the two forces.",
+   "next": "Ask, \"How many times does the small push fit into the big one?\""
+  },
+  "turns-it-round": {
+   "means": "With two numbers in two orders, your child may divide or compare the wrong way round.",
+   "next": "Ask, \"Which force is yours, and which one comes out?\""
+  },
+  "forgets-rubbing": {
+   "means": "Sums come out clean and machines do not, so your child may expect exactly the number of the sum.",
+   "next": "Ask, \"Where does it rub?\""
+  },
+  "bigger-is-better": {
+   "means": "Larger sounds better, so your child may take the largest number for every job.",
+   "next": "Ask, \"How far would you have to pull for it?\""
+  }
+ },
+ "tasks": {
+  "how-many-times": {
+   "title": "How many times?",
+   "about": "This checks whether your child can work out the number from two forces or two ways."
+  },
+  "push-in-lift-out": {
+   "title": "Push in, lift out",
+   "about": "This checks whether your child can find the rule of a machine and use it on more numbers."
+  },
+  "how-far-must-the-hand-go": {
+   "title": "How far must the hand go?",
+   "about": "This checks whether your child can work out how far the hand moves for a given lift."
+  },
+  "what-is-the-catch": {
+   "title": "What is the catch?",
+   "about": "This checks whether your child can explain what a machine gives and what it costs."
+  },
+  "two-ends-of-a-ruler": {
+   "title": "Two ends of a ruler",
+   "materials": "A stiff 12 inch ruler, a fat marker, tape, a second ruler to measure with and an eraser as the load, taped on.",
+   "setup": "Tape the marker to the table and lay the ruler across it, with the marker {at}. Tape the eraser to that end.",
+   "say": "Rest the load end on the table and measure how high the other end stands. Press that end slowly down to the table and measure how high the load end stands. Divide the first number by the second. Usual result: {r}. Ask, \"Which force did we measure?\" None: the two ways told us. Ask, \"What would you do for 5 times?\"",
+   "watch": [
+    {
+     "see": "Divides the two ways and says what it means for the push.",
+     "means": "Your child joins force and way.",
+     "next": "Ask, \"And if the marker stood near your hand?\""
+    },
+    {
+     "see": "Takes one number from the other.",
+     "means": "The difference is easy to see.",
+     "next": "Ask, \"How often does the small way fit into the big one?\""
+    },
+    {
+     "see": "Gets 2 and a half in place of 3.",
+     "means": "Measuring is rough, and the thick marker shifts things.",
+     "next": "About 3 is good enough. Measure twice."
+    },
+    {
+     "see": "Bangs the ruler down.",
+     "means": "It is fun, and the ruler can fly up.",
+     "next": "Stop, and say, \"Slow press only.\""
+    }
+   ],
+   "safety": "Press slowly and never hit the end: a ruler can fly up. Tape the eraser down. Keep faces away from above it and fingers out from under it. The eraser and other small pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "too-good-to-be-true": {
+   "title": "Too good to be true?",
+   "materials": "Paper and a pencil.",
+   "setup": "Read this advertisement aloud with a salesman’s voice: \"{ad}\"",
+   "say": "Ask, \"Can that be? Show me with numbers.\" Do not help for a while. For you: {ans}. Ask, \"What would you measure to find out?\" Then your child writes an advertisement, true or false, and you must find out which.",
+   "watch": [
+    {
+     "see": "Asks, \"How far must I pull?\"",
+     "means": "Your child knows where the catch sits.",
+     "next": "Ask, \"And what about rubbing?\""
+    },
+    {
+     "see": "Trusts the big number.",
+     "means": "That is what advertisements are made for.",
+     "next": "Ask, \"What does it not tell you?\""
+    },
+    {
+     "see": "Calls the tool with less force nonsense.",
+     "means": "Force is only half of the story.",
+     "next": "Ask, \"Would you eat noodles with a nutcracker?\""
+    }
+   ],
+   "safety": "This is talking and drawing only."
+  }
+ },
+ "lines": {
+  "mad": "Leave out rubbing. How many times does the machine multiply your push? Tap one. Then tap the check mark.",
+  "mad.why": "Divide the force that comes out by the force you put in.",
+  "mad.way": "Divide the way of your hand by the way of the load. As many times farther means so many times stronger.",
+  "mpr": "How far does your hand have to move? Tap one. Then tap the check mark.",
+  "mpr.why": "As many times stronger means so many times farther, so multiply.",
+  "mct.ad": "What do you say? Tap one. Then tap the check mark.",
+  "mct.ad.why": "Ten times the force asks for ten times the way.",
+  "mct.half": "What about the work he does? Tap one. Then tap the check mark.",
+  "mct.half.why": "It is half the force over twice the way. Rubbing even adds a bit.",
+  "mct.one": "What comes out, without rubbing? Tap one. Then tap the check mark.",
+  "mct.one.why": "Times 1 changes nothing, but it may still turn the push round.",
+  "mct.rub": "What is the likeliest reason? Tap one. Then tap the check mark.",
+  "mct.rub.why": "Rubbing eats part of the push, so real machines give less than the sum.",
+  "mct.diff": "What is the mechanical advantage? Tap one. Then tap the check mark.",
+  "mct.diff.why": "Ask how many times 5 fits into 20.",
+  "mct.rev": "What is this tool good for? Tap one. Then tap the check mark.",
+  "mct.rev.why": "Less force comes out, but the tip moves 3 times as far.",
+  "mct.long": "Which one has the greater mechanical advantage? Tap one. Then tap the check mark.",
+  "mct.long.why": "Twice as long for the same height means about half the push.",
+  "mct.big": "Why may somebody take the first? Tap one. Then tap the check mark.",
+  "mct.big.why": "The second needs ten times as much way for the same lift.",
+  "mct.knob": "Is that a machine with a mechanical advantage? Tap one. Then tap the check mark.",
+  "mct.knob.why": "The hand goes a longer way round than the rod does.",
+  "mct.same": "What comes out? Tap one. Then tap the check mark.",
+  "mct.same.why": "18 is 3 times 6, so take 3 times 10."
+ }
+}

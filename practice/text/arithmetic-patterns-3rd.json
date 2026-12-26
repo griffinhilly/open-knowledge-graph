@@ -1,0 +1,139 @@
+{
+ "title": "Number patterns: plus rules and times rules",
+ "intro": "Your child is learning to tell which rows of numbers add the same number each time, which multiply by the same number, and which do neither. A rule has to be tested on every step.",
+ "errors": {
+  "counts-on-by-one": {
+   "means": "Your child may not be looking for the step between the numbers.",
+   "next": "Ask, \"How do you get from one number to the next?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may be reading the row from the wrong end.",
+   "next": "Read the row aloud together and ask, \"Does it grow or shrink?\""
+  },
+  "adds-the-first-step-again": {
+   "means": "Your child may be looking at the first two numbers only.",
+   "next": "Write each jump under the row and ask, \"Are they all alike?\""
+  },
+  "gives-the-step": {
+   "means": "Your child may stop before using the size of the jump.",
+   "next": "Ask, \"And where does that jump land?\""
+  },
+  "looks-at-the-first-pair": {
+   "means": "Your child may not be testing the rule on the next step.",
+   "next": "Write the jump under each step. Then try times."
+  },
+  "misses-the-rule": {
+   "means": "Your child may be trying only one kind of rule.",
+   "next": "Test both together. Is the same number added each time? Is each number multiplied by the same number?"
+  }
+ },
+ "tasks": {
+  "fill-the-gap": {
+   "title": "Fill the gap",
+   "about": "This checks whether your child can find the missing number in a row that adds, takes away or doubles."
+  },
+  "plus-times-or-neither": {
+   "title": "Plus, times or neither",
+   "about": "This checks whether your child can tell an adding rule from a times rule and from neither."
+  },
+  "same-start-two-rules": {
+   "title": "Same start, two rules",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write two rows, one under the other. Both begin {a}, {b}.",
+   "say": "Say, \"The top row adds {s} each time. The bottom row multiplies by {k} each time.\" Before any writing, ask, \"Which one will be ahead at the 6th number? By a little or by a lot?\" Your child writes six numbers in each row. Ask, \"Why does the bottom row run away?\" Answer: the top row is {x}. The bottom row is {y}. The bottom one is {d} ahead at the 6th number. Its jumps grow, because each jump depends on a bigger number.",
+   "watch": [
+    {
+     "see": "Expects the rows to stay close.",
+     "means": "Your child may be thinking of both rules as adding.",
+     "next": "Write the jumps under each row and compare them."
+    },
+    {
+     "see": "Says the jumps in the bottom row get bigger.",
+     "means": "Your child may see what a times rule does.",
+     "next": "Ask, \"How big will the next jump be?\""
+    },
+    {
+     "see": "Adds {s} in the bottom row too.",
+     "means": "Your child may be going by the first two numbers.",
+     "next": "Say the rule aloud before each step: \"times {k}.\""
+    },
+    {
+     "see": "Has the right rule and one slip in the reckoning.",
+     "means": "The rule is there, and a fact slipped.",
+     "next": "Check that one step together."
+    }
+   ]
+  },
+  "one-up-one-down": {
+   "title": "One up, one down",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write {s} × {s} = {q}, and below it {a} × {b} = ?",
+   "say": "Say, \"One number went up by one. The other went down by one. Guess first: is the result more, less or the same?\" Your child works it out. Do the same with 6 × 6 and with 10 × 10. Ask, \"What do you see each time?\" Draw {s} rows of {s} dots. Cross out one row and draw its dots again as a new column. Ask, \"Which dot is left without a place?\" Answer: {a} × {b} = {p}, one less than {q}, and so it goes each time. The row has {s} dots, and the new column needs only {b}.",
+   "watch": [
+    {
+     "see": "Says it must be the same.",
+     "means": "Your child may think that one up and one down cancel out, as in adding.",
+     "next": "Let your child work it out for two squares."
+    },
+    {
+     "see": "Sees one less each time and stops.",
+     "means": "Your child may see the pattern, not yet the reason.",
+     "next": "Go to the drawing and ask, \"How many dots does the new column need?\""
+    },
+    {
+     "see": "Explains the dot that is left.",
+     "means": "Your child may see why it holds for every square.",
+     "next": "Ask, \"What happens with two up and two down?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "kind": "One rule must fit every step. Which kind is it? Tap one. Then tap the check mark.",
+  "kind.plus": "Every jump is the same size.",
+  "kind.times": "Every number is the one before it times the same number.",
+  "kind.no": "The jumps differ, and no one times number fits every step.",
+  "kind.p2-6": "Each jump is 4. Times 3 would give 18 after 6.",
+  "kind.t2-6": "Each number is the one before times 3. The jumps are 4, 12, 36, not the same.",
+  "kind.n2-6": "The jumps are 4, 6, 8, so not the same. 2 × 3 = 6, but 6 × 3 = 18, not 12.",
+  "kind.p3-6": "Each jump is 3. Times 2 would give 12 after 6.",
+  "kind.t3-6": "Each number is the one before times 2. The jumps are 3, 6, 12, not the same.",
+  "kind.n3-6": "The jumps are 3, 4, 5, so not the same. 3 × 2 = 6, but 6 × 2 = 12, not 10.",
+  "kind.p1-4": "Each jump is 3. Times 4 would give 16 after 4.",
+  "kind.t1-4": "Each number is the one before times 4. The jumps are 3, 12, 48, not the same.",
+  "kind.n1-4": "The jumps are 3, 5, 7, so not the same. 1 × 4 = 4, but 4 × 4 = 16, not 9.",
+  "kind.p5-10": "Each jump is 5. Times 2 would give 20 after 10.",
+  "kind.t5-10": "Each number is the one before times 2. The jumps are 5, 10, 20, not the same.",
+  "kind.n5-10": "The jumps are 5, 6, 7, so not the same. 5 × 2 = 10, but 10 × 2 = 20, not 16.",
+  "kind.p1-3": "Each jump is 2. Times 3 would give 9 after 3.",
+  "kind.t1-3": "Each number is the one before times 3. The jumps are 2, 6, 18, not the same.",
+  "kind.n1-3": "The jumps are 2, 3, 4, so not the same. 1 × 3 = 3, but 3 × 3 = 9, not 6.",
+  "kind.p2-8": "Each jump is 6. Times 4 would give 32 after 8.",
+  "kind.t2-8": "Each number is the one before times 4. The jumps are 6, 24, 96, not the same.",
+  "kind.n2-8": "The jumps are 6, 2, 6, so not the same. 2 × 4 = 8, but 8 × 4 = 32, not 10.",
+  "kind.p1-5": "Each jump is 4. Times 5 would give 25 after 5.",
+  "kind.t1-5": "Each number is the one before times 5. The jumps are 4, 20, 100, not the same.",
+  "kind.n1-5": "The jumps are 4, 1, 4, so not the same. 1 × 5 = 5, but 5 × 5 = 25, not 6.",
+  "kind.p4-12": "Each jump is 8. Times 3 would give 36 after 12.",
+  "kind.t4-12": "Each number is the one before times 3. The jumps are 8, 24, 72, not the same.",
+  "kind.n4-12": "The jumps are 8, 3, 8, so not the same. 4 × 3 = 12, but 12 × 3 = 36, not 15.",
+  "kind.p2-10": "Each jump is 8. Times 5 would give 50 after 10.",
+  "kind.t2-10": "Each number is the one before times 5. The jumps are 8, 40, 200, not the same.",
+  "kind.n2-10": "The jumps are 8, 3, 8, so not the same. 2 × 5 = 10, but 10 × 5 = 50, not 13.",
+  "kind.p7-14": "Each jump is 7. Times 2 would give 28 after 14.",
+  "kind.t7-14": "Each number is the one before times 2. The jumps are 7, 14, 28, not the same.",
+  "kind.n7-14": "The jumps are 7, 2, 7, so not the same. 7 × 2 = 14, but 14 × 2 = 28, not 16.",
+  "kind.p10-20": "Each jump is 10. Times 2 would give 40 after 20.",
+  "kind.t10-20": "Each number is the one before times 2. The jumps are 10, 20, 40, not the same.",
+  "kind.n10-20": "The jumps are 10, 5, 10, so not the same. 10 × 2 = 20, but 20 × 2 = 40, not 25.",
+  "kind.p3-9": "Each jump is 6. Times 3 would give 27 after 9.",
+  "kind.t3-9": "Each number is the one before times 3. The jumps are 6, 18, 54, not the same.",
+  "kind.n3-9": "The jumps are 6, 3, 6, so not the same. 3 × 3 = 9, but 9 × 3 = 27, not 12.",
+  "kind.p6-12": "Each jump is 6. Times 2 would give 24 after 12.",
+  "kind.t6-12": "Each number is the one before times 2. The jumps are 6, 12, 24, not the same.",
+  "kind.n6-12": "The jumps are 6, 8, 10, so not the same. 6 × 2 = 12, but 12 × 2 = 24, not 20.",
+  "kind.p1-2": "Each jump is 1. Times 2 would give 4 after 2.",
+  "kind.t1-2": "Each number is the one before times 2. The jumps are 1, 2, 4, not the same.",
+  "kind.n1-2": "The jumps are 1, 2, 3, so not the same. 1 × 2 = 2, but 2 × 2 = 4 and then 4 × 2 = 8, not 7."
+ }
+}

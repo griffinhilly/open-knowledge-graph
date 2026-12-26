@@ -1,0 +1,867 @@
+{
+ "topic": "thermal-expansion-intro",
+ "understand": {
+  "grow": "most things get a tiny bit bigger when they warm up and a tiny bit smaller when they cool",
+  "why": "the particles jiggle more and take up more room; no new ones come, and each one stays the same size",
+  "how": "gases grow most, liquids less, solids least",
+  "long": "the longer the thing and the more it warms, the more it grows",
+  "room": "builders leave room: gaps and sliding plates in bridges, slack in power lines",
+  "water": "water is odd: cooling from about 4 degrees Celsius down, and above all freezing, makes it bigger; ice takes about one tenth more room and floats",
+  "cut": "the grooves in a sidewalk mostly tell cracks where to go; wider joints with soft filler give room"
+ },
+ "can": {
+  "which": {
+   "claim": "explain",
+   "does": "says how size changes with warmth"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out how much a long thing grows"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains gaps, thermometers and odd water"
+  },
+  "film": {
+   "claim": "explain",
+   "does": "sees air grow as it warms and shrink as it cools"
+  },
+  "bridge": {
+   "claim": "transfer",
+   "does": "plans the gap for a bridge in summer and winter"
+  }
+ },
+ "errors": {
+  "warm-and-cold-swapped": {
+   "looks": "says that warm things shrink, or cold things grow",
+   "suggests": "clothes shrink in a hot wash, which may mislead",
+   "next": "ask: does the liquid in a thermometer go up or down on a hot day?"
+  },
+  "water-is-like-the-rest": {
+   "looks": "thinks freezing water shrinks",
+   "suggests": "most things do shrink in the cold",
+   "next": "ask: does ice float or sink?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and work it out again, slowly"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "new-stuff-comes-in": {
+   "looks": "thinks something is added when a thing grows",
+   "suggests": "bigger often means more",
+   "next": "ask: where would the new stuff come from?"
+  },
+  "particles-swell": {
+   "looks": "thinks the particles themselves grow",
+   "suggests": "it is the nearest picture",
+   "next": "ask: what changes, the dancers or the room between them?"
+  },
+  "solids-stay-put": {
+   "looks": "thinks solid things keep their size",
+   "suggests": "one cannot see it",
+   "next": "ask: why do bridges have gaps?"
+  },
+  "every-gap-is-for-heat": {
+   "looks": "explains any gap with heat",
+   "suggests": "the rule is new and handy",
+   "next": "ask: what else could a gap be for?"
+  },
+  "too-small-to-matter": {
+   "looks": "thinks such a small change does nothing",
+   "suggests": "a hair’s width seems like nothing",
+   "next": "ask: and if the bridge is very long?"
+  }
+ },
+ "lines": {
+  "big": "the change in size may be tiny. what happens to it?",
+  "big.b": "warmer: its particles jiggle more and take up more room",
+  "big.s": "cooler: its particles jiggle less and take up less room",
+  "big.ice": "water is the odd one: as ice it takes about one tenth more room",
+  "big.melt": "ice takes more room than the water it came from",
+  "lon": "steel: 100 meters grow by about 1 millimeter for each degree Celsius. how much longer does it get?",
+  "lon.why": "degrees times the number of hundreds of meters",
+  "gro.part": "what happened inside?",
+  "gro.part.why": "the same particles, with a bit more room for each",
+  "gro.scale": "what does the scale show?",
+  "gro.scale.why": "nothing came in and nothing went out",
+  "gro.joint": "in which season is the gap widest?",
+  "gro.joint.why": "in the cold the bridge is shortest, so more gap is left",
+  "gro.sag": "what may go wrong in winter?",
+  "gro.sag.why": "cooling makes the wire shorter, so it needs some slack",
+  "gro.groove": "what are they mostly for?",
+  "gro.groove.why": "concrete shrinks as it dries and cools; the thin places crack first, where nobody sees it",
+  "gro.gas": "which one grows most?",
+  "gro.gas.why": "gases grow most, liquids less, solids least",
+  "gro.float": "what does that tell about ice?",
+  "gro.float.why": "the same stuff spread over more room is lighter for its size",
+  "gro.bottle": "what may happen?",
+  "gro.bottle.why": "ice needs more room than water; so never freeze a full or closed bottle",
+  "gro.long": "which one grows more?",
+  "gro.long.why": "each meter grows a little, and the rail has a hundred of them",
+  "gro.tight": "what may happen on a very hot day?",
+  "gro.tight.why": "it wants to grow and has no room"
+ },
+ "tasks": [
+  {
+   "id": "bigger-or-smaller",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "groups": {
+     "b": "it gets a little bigger",
+     "s": "it gets a little smaller"
+    },
+    "items": [
+     {
+      "t": "A steel bridge from winter to summer",
+      "g": "b",
+      "e": {
+       "s": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "A railroad rail in the midday sun",
+      "g": "b",
+      "e": {
+       "s": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "The liquid in a thermometer as the day warms up",
+      "g": "b",
+      "e": {
+       "s": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "A closed balloon carried from snow into a warm room",
+      "g": "b",
+      "e": {
+       "s": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "A metal roof when the sun comes out",
+      "g": "b",
+      "e": {
+       "s": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "A power line on a hot afternoon",
+      "g": "b",
+      "e": {
+       "s": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "A metal ring that lies in warm water",
+      "g": "b",
+      "e": {
+       "s": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "A concrete road slab in a heat wave",
+      "g": "b",
+      "e": {
+       "s": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "The air in a ball left in the sun",
+      "g": "b",
+      "e": {
+       "s": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "A copper pipe as warm water starts to flow",
+      "g": "b",
+      "e": {
+       "s": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "An iron gate on a summer noon",
+      "g": "b",
+      "e": {
+       "s": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "Lake water that warms from 15 to 25 degrees Celsius",
+      "g": "b",
+      "e": {
+       "s": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "An airplane’s skin that warms up after landing",
+      "g": "b",
+      "e": {
+       "s": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "A cup of water that freezes to ice",
+      "g": "b",
+      "e": {
+       "s": "water-is-like-the-rest"
+      },
+      "w": "ice"
+     },
+     {
+      "t": "Water in a pipe that freezes on a cold night",
+      "g": "b",
+      "e": {
+       "s": "water-is-like-the-rest"
+      },
+      "w": "ice"
+     },
+     {
+      "t": "A glass jar standing in warm water",
+      "g": "b",
+      "e": {
+       "s": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "A steel bridge from summer to winter",
+      "g": "s",
+      "e": {
+       "b": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "A railroad rail in an icy night",
+      "g": "s",
+      "e": {
+       "b": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "The liquid in a thermometer as the night cools",
+      "g": "s",
+      "e": {
+       "b": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "A closed balloon carried from a warm room into snow",
+      "g": "s",
+      "e": {
+       "b": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "A metal roof when the sun has set",
+      "g": "s",
+      "e": {
+       "b": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "A power line on a freezing morning",
+      "g": "s",
+      "e": {
+       "b": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "A metal ring that lies in cold water",
+      "g": "s",
+      "e": {
+       "b": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "A concrete road slab in a cold snap",
+      "g": "s",
+      "e": {
+       "b": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "The air in a ball left out in the frost",
+      "g": "s",
+      "e": {
+       "b": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "A copper pipe after the warm water stops",
+      "g": "s",
+      "e": {
+       "b": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "An iron gate on a winter night",
+      "g": "s",
+      "e": {
+       "b": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "Lake water that cools from 25 to 15 degrees Celsius",
+      "g": "s",
+      "e": {
+       "b": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "An oven rack that cools down after baking",
+      "g": "s",
+      "e": {
+       "b": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "t": "An ice cube that melts to water",
+      "g": "s",
+      "e": {
+       "b": "water-is-like-the-rest"
+      },
+      "w": "melt"
+     },
+     {
+      "t": "Snow in a closed cup that melts to water",
+      "g": "s",
+      "e": {
+       "b": "water-is-like-the-rest"
+      },
+      "w": "melt"
+     },
+     {
+      "t": "The air in a soft, closed bottle put into the refrigerator",
+      "g": "s",
+      "e": {
+       "b": "warm-and-cold-swapped"
+      }
+     }
+    ],
+    "ask": "big"
+   },
+   "items": 10
+  },
+  {
+   "id": "how-much-longer",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "matchUp",
+   "params": {
+    "ask": "lon",
+    "pairs": [
+     {
+      "q": "100 meters of steel get 5 degrees warmer.",
+      "a": "about 5 millimeters",
+      "near": [
+       "about 15 millimeters",
+       "about 10 millimeters"
+      ]
+     },
+     {
+      "q": "100 meters of steel get 10 degrees warmer.",
+      "a": "about 10 millimeters",
+      "near": [
+       "about 20 millimeters",
+       "about 15 millimeters"
+      ]
+     },
+     {
+      "q": "100 meters of steel get 15 degrees warmer.",
+      "a": "about 15 millimeters",
+      "near": [
+       "about 10 millimeters",
+       "about 5 millimeters"
+      ]
+     },
+     {
+      "q": "100 meters of steel get 20 degrees warmer.",
+      "a": "about 20 millimeters",
+      "near": [
+       "about 15 millimeters",
+       "about 30 millimeters"
+      ]
+     },
+     {
+      "q": "100 meters of steel get 25 degrees warmer.",
+      "a": "about 25 millimeters",
+      "near": [
+       "about 50 millimeters",
+       "about 30 millimeters"
+      ]
+     },
+     {
+      "q": "100 meters of steel get 30 degrees warmer.",
+      "a": "about 30 millimeters",
+      "near": [
+       "about 25 millimeters",
+       "about 20 millimeters"
+      ]
+     },
+     {
+      "q": "100 meters of steel get 40 degrees warmer.",
+      "a": "about 40 millimeters",
+      "near": [
+       "about 30 millimeters",
+       "about 50 millimeters"
+      ]
+     },
+     {
+      "q": "200 meters of steel get 5 degrees warmer.",
+      "a": "about 10 millimeters",
+      "near": [
+       "about 30 millimeters",
+       "about 15 millimeters"
+      ]
+     },
+     {
+      "q": "200 meters of steel get 10 degrees warmer.",
+      "a": "about 20 millimeters",
+      "near": [
+       "about 10 millimeters",
+       "about 15 millimeters"
+      ]
+     },
+     {
+      "q": "200 meters of steel get 15 degrees warmer.",
+      "a": "about 30 millimeters",
+      "near": [
+       "about 15 millimeters",
+       "about 50 millimeters"
+      ]
+     },
+     {
+      "q": "200 meters of steel get 20 degrees warmer.",
+      "a": "about 40 millimeters",
+      "near": [
+       "about 60 millimeters",
+       "about 45 millimeters"
+      ]
+     },
+     {
+      "q": "200 meters of steel get 25 degrees warmer.",
+      "a": "about 50 millimeters",
+      "near": [
+       "about 25 millimeters",
+       "about 45 millimeters"
+      ]
+     },
+     {
+      "q": "200 meters of steel get 30 degrees warmer.",
+      "a": "about 60 millimeters",
+      "near": [
+       "about 30 millimeters",
+       "about 80 millimeters"
+      ]
+     },
+     {
+      "q": "200 meters of steel get 40 degrees warmer.",
+      "a": "about 80 millimeters",
+      "near": [
+       "about 100 millimeters",
+       "about 120 millimeters"
+      ]
+     },
+     {
+      "q": "300 meters of steel get 5 degrees warmer.",
+      "a": "about 15 millimeters",
+      "near": [
+       "about 5 millimeters",
+       "about 10 millimeters"
+      ]
+     },
+     {
+      "q": "300 meters of steel get 10 degrees warmer.",
+      "a": "about 30 millimeters",
+      "near": [
+       "about 10 millimeters",
+       "about 60 millimeters"
+      ]
+     },
+     {
+      "q": "300 meters of steel get 15 degrees warmer.",
+      "a": "about 45 millimeters",
+      "near": [
+       "about 75 millimeters",
+       "about 60 millimeters"
+      ]
+     },
+     {
+      "q": "300 meters of steel get 20 degrees warmer.",
+      "a": "about 60 millimeters",
+      "near": [
+       "about 20 millimeters",
+       "about 50 millimeters"
+      ]
+     },
+     {
+      "q": "300 meters of steel get 25 degrees warmer.",
+      "a": "about 75 millimeters",
+      "near": [
+       "about 25 millimeters",
+       "about 100 millimeters"
+      ]
+     },
+     {
+      "q": "300 meters of steel get 30 degrees warmer.",
+      "a": "about 90 millimeters",
+      "near": [
+       "about 120 millimeters",
+       "about 100 millimeters"
+      ]
+     },
+     {
+      "q": "300 meters of steel get 40 degrees warmer.",
+      "a": "about 120 millimeters",
+      "near": [
+       "about 40 millimeters",
+       "about 100 millimeters"
+      ]
+     },
+     {
+      "q": "400 meters of steel get 5 degrees warmer.",
+      "a": "about 20 millimeters",
+      "near": [
+       "about 5 millimeters",
+       "about 60 millimeters"
+      ]
+     },
+     {
+      "q": "400 meters of steel get 10 degrees warmer.",
+      "a": "about 40 millimeters",
+      "near": [
+       "about 80 millimeters",
+       "about 50 millimeters"
+      ]
+     },
+     {
+      "q": "400 meters of steel get 15 degrees warmer.",
+      "a": "about 60 millimeters",
+      "near": [
+       "about 15 millimeters",
+       "about 50 millimeters"
+      ]
+     },
+     {
+      "q": "400 meters of steel get 20 degrees warmer.",
+      "a": "about 80 millimeters",
+      "near": [
+       "about 20 millimeters",
+       "about 120 millimeters"
+      ]
+     },
+     {
+      "q": "400 meters of steel get 25 degrees warmer.",
+      "a": "about 100 millimeters",
+      "near": [
+       "about 125 millimeters",
+       "about 120 millimeters"
+      ]
+     },
+     {
+      "q": "400 meters of steel get 30 degrees warmer.",
+      "a": "about 120 millimeters",
+      "near": [
+       "about 30 millimeters",
+       "about 100 millimeters"
+      ]
+     },
+     {
+      "q": "400 meters of steel get 40 degrees warmer.",
+      "a": "about 160 millimeters",
+      "near": [
+       "about 40 millimeters",
+       "about 200 millimeters"
+      ]
+     },
+     {
+      "q": "500 meters of steel get 5 degrees warmer.",
+      "a": "about 25 millimeters",
+      "near": [
+       "about 75 millimeters",
+       "about 30 millimeters"
+      ]
+     },
+     {
+      "q": "500 meters of steel get 10 degrees warmer.",
+      "a": "about 50 millimeters",
+      "near": [
+       "about 10 millimeters",
+       "about 45 millimeters"
+      ]
+     },
+     {
+      "q": "500 meters of steel get 15 degrees warmer.",
+      "a": "about 75 millimeters",
+      "near": [
+       "about 15 millimeters",
+       "about 125 millimeters"
+      ]
+     },
+     {
+      "q": "500 meters of steel get 20 degrees warmer.",
+      "a": "about 100 millimeters",
+      "near": [
+       "about 150 millimeters",
+       "about 120 millimeters"
+      ]
+     },
+     {
+      "q": "500 meters of steel get 25 degrees warmer.",
+      "a": "about 125 millimeters",
+      "near": [
+       "about 25 millimeters",
+       "about 120 millimeters"
+      ]
+     },
+     {
+      "q": "500 meters of steel get 30 degrees warmer.",
+      "a": "about 150 millimeters",
+      "near": [
+       "about 30 millimeters",
+       "about 200 millimeters"
+      ]
+     },
+     {
+      "q": "500 meters of steel get 40 degrees warmer.",
+      "a": "about 200 millimeters",
+      "near": [
+       "about 40 millimeters",
+       "about 160 millimeters"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "room-to-grow",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "gro",
+    "items": [
+     {
+      "id": "part",
+      "show": "A rod gets longer as it warms up.",
+      "a": "Its particles keep more distance",
+      "no": {
+       "New particles moved in from the warm air": "new-stuff-comes-in",
+       "Each particle swelled": "particles-swell"
+      }
+     },
+     {
+      "id": "scale",
+      "show": "The rod is weighed cold, and weighed again when warm and longer.",
+      "a": "The same as before",
+      "no": {
+       "A little more, since the rod has grown longer": "new-stuff-comes-in",
+       "A little less": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "id": "joint",
+      "show": "A long bridge has a gap with steel teeth that slide into one another.",
+      "a": "In the coldest weeks of winter",
+      "no": {
+       "In the hottest weeks": "warm-and-cold-swapped",
+       "It never changes": "solids-stay-put"
+      }
+     },
+     {
+      "id": "sag",
+      "show": "Workers hang a new power line on a hot day and pull it quite tight.",
+      "a": "It shrinks, and it may snap",
+      "no": {
+       "It hangs down to the ground": "warm-and-cold-swapped",
+       "Nothing, wire keeps its length": "solids-stay-put"
+      }
+     },
+     {
+      "id": "groove",
+      "show": "A sidewalk has shallow straight grooves every few feet. They do not go all the way through.",
+      "a": "A crack will follow the groove",
+      "no": {
+       "They let the slab grow": "every-gap-is-for-heat",
+       "They carry the rain away": "every-gap-is-for-heat"
+      }
+     },
+     {
+      "id": "gas",
+      "show": "Air, water and steel are warmed by the same few degrees. Each had the same size before.",
+      "a": "The air, by far",
+      "no": {
+       "The steel": "solids-stay-put",
+       "All of them grow the same": "too-small-to-matter"
+      }
+     },
+     {
+      "id": "float",
+      "show": "An ice cube floats in a glass of water.",
+      "a": "It takes more room than its water did",
+      "no": {
+       "It has more stuff in it than water": "new-stuff-comes-in",
+       "It got smaller when it froze": "water-is-like-the-rest"
+      }
+     },
+     {
+      "id": "bottle",
+      "show": "A full, closed bottle of water is put into the freezer.",
+      "a": "It bursts as the water freezes",
+      "no": {
+       "It gets loose, since the water shrinks": "water-is-like-the-rest",
+       "Nothing, water never changes its size": "solids-stay-put"
+      }
+     },
+     {
+      "id": "long",
+      "show": "A 1 meter rod and a 100 meter rail of the same steel get equally warm.",
+      "a": "The rail, it is far longer",
+      "no": {
+       "Both by the same millimeters": "too-small-to-matter",
+       "The rod, as it is thin": "warm-and-cold-swapped"
+      }
+     },
+     {
+      "id": "tight",
+      "show": "Two steel bridges are equal. One was built with no gap at either end.",
+      "a": "It pushes on both ends and may bend",
+      "no": {
+       "It shrinks away from the banks": "warm-and-cold-swapped",
+       "It just gets a little warmer, no more": "too-small-to-matter"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-film-that-rises",
+   "can": "film",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "first": "the bottle has stood open in the refrigerator for half an hour",
+      "then": "it now stands in the warm room; nobody touches it",
+      "r": "the film slowly rises into a dome; it may burst: dip again"
+     },
+     {
+      "first": "the bottle has stood open in the warm room",
+      "then": "you stand it in a bowl of cold tap water and hold it by the neck",
+      "r": "the film sinks down into the neck"
+     }
+    ]
+   },
+   "materials": "an empty, dry plastic bottle, stiff, without its cap | a flat plastic saucer with water and a good squirt of dish soap | for the second version a plastic bowl of cold tap water",
+   "setup": "the start: {first}",
+   "ask": "your child bets: will the soap film rise, sink or stay? | dip the mouth of the bottle into the soap water, so that a flat film closes it | now: {then} | wait a minute or two; look from the side, not from above | usual result: {r} | ask: did any air get in or out? no, the film shuts it in | ask: so what changed? | do it once more the other way round",
+   "watch": [
+    {
+     "see": "says: the same air takes more room",
+     "means": "has the idea",
+     "next": "ask: what do its particles do differently?"
+    },
+    {
+     "see": "says: warm air rises, and that is why",
+     "means": "a good thought: it often is so",
+     "next": "ask: what if the bottle lay on its side? try it: the film moves out there too"
+    },
+    {
+     "see": "the film moves when the bottle is squeezed",
+     "means": "a hand squeezes and warms at once",
+     "next": "let it stand by itself; then nobody can say it was the hand"
+    },
+    {
+     "see": "the film bursts at once",
+     "means": "dry rim or too little soap",
+     "next": "wet the rim first and add more soap"
+    }
+   ],
+   "safety": "plastic, not glass | cold and room-warm only: no hot water, no flame | soap water: not for drinking; in the eyes: rinse with lukewarm water | stay beside your child; empty saucer and bowl at once after and wipe the floor"
+  },
+  {
+   "id": "a-bridge-for-all-seasons",
+   "can": "bridge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "day": "built on a mild spring day",
+      "ans": "a middle-sized gap: room to grow in summer, and it opens wider in winter"
+     },
+     {
+      "day": "built on the hottest day of the year",
+      "ans": "a narrow gap is enough: it is at its longest now, and the gap opens in winter"
+     },
+     {
+      "day": "built on the coldest day of the year",
+      "ans": "a wide gap: it is at its shortest now and will grow"
+     }
+    ]
+   },
+   "materials": "a strip of stiff paper as the bridge, two books as banks lying flat | paper to draw on",
+   "setup": "the bridge is {day}",
+   "ask": "your child lays the strip between the banks and leaves the gap they think right | then you name a season, and your child shows with hands and strip what the bridge does | ask: what happens if there is no gap? push the strip gently from both ends: it bends up | answer: {ans} | then your child draws the same place twice, in January and in July",
+   "watch": [
+    {
+     "see": "asks on which day it is measured",
+     "means": "thinks of warm and cold as before and after",
+     "next": "ask: what else grows and shrinks at your house?"
+    },
+    {
+     "see": "leaves the widest gap for the hot day",
+     "means": "easily mixed up",
+     "next": "ask: is the bridge long or short today?"
+    },
+    {
+     "see": "thinks the gap is a fault",
+     "means": "gaps look unfinished",
+     "next": "ask: what would a car feel, and why did they leave it anyway?"
+    }
+   ],
+   "safety": "paper model only | real joints: look at photos, never from the roadway or near rails"
+  }
+ ],
+ "left_out": {
+  "a balloon on a bottle": "latex balloons and pieces choke children under 8; a soap film shows the same",
+  "ball and ring, heated metal": "left out: burns",
+  "sums with the exact coefficient": "later; the game uses a rounded one"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Thermal_expansion",
+  "https://www.concrete.org/frequentlyaskedquestions.aspx?faqid=864",
+  "https://en.wikipedia.org/wiki/Eiffel_Tower",
+  "https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size (summary only, page refused)"
+ ]
+}

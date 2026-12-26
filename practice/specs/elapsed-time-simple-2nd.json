@@ -1,0 +1,482 @@
+{
+ "topic": "elapsed-time-simple-2nd",
+ "understand": {
+  "two": "when is a place on the clock; how long is the stretch between two places",
+  "hop": "the long hand takes five minutes from one number to the next, so count its hops, not the numbers it touches",
+  "stay": "inside one hour the hour stays the same"
+ },
+ "can": {
+  "hops": {
+   "claim": "produce",
+   "does": "finds the minutes between two times in the same hour"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells a time on the clock from a length of time"
+  },
+  "hand": {
+   "claim": "produce",
+   "does": "moves the long hand and counts hops by five"
+  },
+  "set": {
+   "claim": "transfer",
+   "does": "makes a start and an end for a given length"
+  }
+ },
+ "errors": {
+  "reads-the-end-time": {
+   "looks": "gives the minutes of the end time",
+   "suggests": "may take when it ends for how long it takes",
+   "next": "ask: how much of that had gone by before the start?"
+  },
+  "one-step-off": {
+   "looks": "one step too many or too few",
+   "suggests": "may count the starting mark, or lose one",
+   "next": "stand on the start and say nothing; count only when you hop"
+  },
+  "takes-when-for-how-long": {
+   "looks": "takes a time on the clock for a length of time",
+   "suggests": "may take a moment for a length of time",
+   "next": "ask: could you point to it on a clock?"
+  },
+  "takes-how-long-for-when": {
+   "looks": "takes a length of time for a time on the clock",
+   "suggests": "may go by the numbers",
+   "next": "ask: does this tell you the moment, or how much time goes by?"
+  }
+ },
+ "lines": {
+  "kind": "what does this tell you?",
+  "kind.when": "it names one moment; you can point to it on a clock",
+  "kind.long": "it tells how much time goes by; you cannot point to one place on a clock"
+ },
+ "tasks": [
+  {
+   "id": "hops-in-one-hour",
+   "can": "hops",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "timeBetween",
+   "params": {
+    "step": 5,
+    "long": [
+     10,
+     45
+    ],
+    "over": 0
+   },
+   "items": 8
+  },
+  {
+   "id": "when-or-how-long",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "when": "a time on the clock",
+     "long": "how long something takes"
+    },
+    "items": [
+     {
+      "t": "The film starts at 3:20.",
+      "g": "when",
+      "e": {
+       "long": "takes-when-for-how-long"
+      }
+     },
+     {
+      "t": "Recess is over at 10:45.",
+      "g": "when",
+      "e": {
+       "long": "takes-when-for-how-long"
+      }
+     },
+     {
+      "t": "10 minutes past 4",
+      "g": "when",
+      "e": {
+       "long": "takes-when-for-how-long"
+      }
+     },
+     {
+      "t": "Half past 2",
+      "g": "when",
+      "e": {
+       "long": "takes-when-for-how-long"
+      }
+     },
+     {
+      "t": "The bell rings at 8:05.",
+      "g": "when",
+      "e": {
+       "long": "takes-when-for-how-long"
+      }
+     },
+     {
+      "t": "5 minutes before 9",
+      "g": "when",
+      "e": {
+       "long": "takes-when-for-how-long"
+      }
+     },
+     {
+      "t": "The bus comes at 7:55.",
+      "g": "when",
+      "e": {
+       "long": "takes-when-for-how-long"
+      }
+     },
+     {
+      "t": "Twenty minutes to six",
+      "g": "when",
+      "e": {
+       "long": "takes-when-for-how-long"
+      }
+     },
+     {
+      "t": "The cake was done at 4:40.",
+      "g": "when",
+      "e": {
+       "long": "takes-when-for-how-long"
+      }
+     },
+     {
+      "t": "The game began at 1:15.",
+      "g": "when",
+      "e": {
+       "long": "takes-when-for-how-long"
+      }
+     },
+     {
+      "t": "25 minutes after 12",
+      "g": "when",
+      "e": {
+       "long": "takes-when-for-how-long"
+      }
+     },
+     {
+      "t": "The shop shuts at 6:00.",
+      "g": "when",
+      "e": {
+       "long": "takes-when-for-how-long"
+      }
+     },
+     {
+      "t": "15 minutes past 11",
+      "g": "when",
+      "e": {
+       "long": "takes-when-for-how-long"
+      }
+     },
+     {
+      "t": "The rain stopped at 2:25.",
+      "g": "when",
+      "e": {
+       "long": "takes-when-for-how-long"
+      }
+     },
+     {
+      "t": "A quarter past 5",
+      "g": "when",
+      "e": {
+       "long": "takes-when-for-how-long"
+      }
+     },
+     {
+      "t": "Lunch begins at 12:10.",
+      "g": "when",
+      "e": {
+       "long": "takes-when-for-how-long"
+      }
+     },
+     {
+      "t": "20 minutes before 3",
+      "g": "when",
+      "e": {
+       "long": "takes-when-for-how-long"
+      }
+     },
+     {
+      "t": "The film runs for 40 minutes.",
+      "g": "long",
+      "e": {
+       "when": "takes-how-long-for-when"
+      }
+     },
+     {
+      "t": "Recess lasts 20 minutes.",
+      "g": "long",
+      "e": {
+       "when": "takes-how-long-for-when"
+      }
+     },
+     {
+      "t": "10 minutes of reading",
+      "g": "long",
+      "e": {
+       "when": "takes-how-long-for-when"
+      }
+     },
+     {
+      "t": "Half an hour",
+      "g": "long",
+      "e": {
+       "when": "takes-how-long-for-when"
+      }
+     },
+     {
+      "t": "The walk took 15 minutes.",
+      "g": "long",
+      "e": {
+       "when": "takes-how-long-for-when"
+      }
+     },
+     {
+      "t": "5 minutes in a line",
+      "g": "long",
+      "e": {
+       "when": "takes-how-long-for-when"
+      }
+     },
+     {
+      "t": "The bus ride takes 25 minutes.",
+      "g": "long",
+      "e": {
+       "when": "takes-how-long-for-when"
+      }
+     },
+     {
+      "t": "Twenty minutes of drawing",
+      "g": "long",
+      "e": {
+       "when": "takes-how-long-for-when"
+      }
+     },
+     {
+      "t": "The cake bakes for 35 minutes.",
+      "g": "long",
+      "e": {
+       "when": "takes-how-long-for-when"
+      }
+     },
+     {
+      "t": "The game went on for 50 minutes.",
+      "g": "long",
+      "e": {
+       "when": "takes-how-long-for-when"
+      }
+     },
+     {
+      "t": "25 minutes on the swings",
+      "g": "long",
+      "e": {
+       "when": "takes-how-long-for-when"
+      }
+     },
+     {
+      "t": "Six hops of 5 minutes",
+      "g": "long",
+      "e": {
+       "when": "takes-how-long-for-when"
+      }
+     },
+     {
+      "t": "15 minutes of music",
+      "g": "long",
+      "e": {
+       "when": "takes-how-long-for-when"
+      }
+     },
+     {
+      "t": "It rained for 45 minutes.",
+      "g": "long",
+      "e": {
+       "when": "takes-how-long-for-when"
+      }
+     },
+     {
+      "t": "A quarter of an hour",
+      "g": "long",
+      "e": {
+       "when": "takes-how-long-for-when"
+      }
+     },
+     {
+      "t": "Lunch takes 30 minutes.",
+      "g": "long",
+      "e": {
+       "when": "takes-how-long-for-when"
+      }
+     },
+     {
+      "t": "20 minutes on a train",
+      "g": "long",
+      "e": {
+       "when": "takes-how-long-for-when"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "hop-the-long-hand",
+   "can": "hand",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "2:10",
+      "e": "2:40",
+      "h": "6 hops",
+      "n": "30 minutes",
+      "m": "7 hops, 35 minutes",
+      "l": "2",
+      "k": "8"
+     },
+     {
+      "s": "4:15",
+      "e": "4:50",
+      "h": "7 hops",
+      "n": "35 minutes",
+      "m": "8 hops, 40 minutes",
+      "l": "3",
+      "k": "10"
+     },
+     {
+      "s": "9:05",
+      "e": "9:30",
+      "h": "5 hops",
+      "n": "25 minutes",
+      "m": "6 hops, 30 minutes",
+      "l": "1",
+      "k": "6"
+     },
+     {
+      "s": "1:20",
+      "e": "1:55",
+      "h": "7 hops",
+      "n": "35 minutes",
+      "m": "8 hops, 40 minutes",
+      "l": "4",
+      "k": "11"
+     },
+     {
+      "s": "11:25",
+      "e": "11:45",
+      "h": "4 hops",
+      "n": "20 minutes",
+      "m": "5 hops, 25 minutes",
+      "l": "5",
+      "k": "9"
+     }
+    ]
+   },
+   "materials": "a paper clock with all twelve numbers | one long and one short paper hand, loose",
+   "setup": "lay the hands to show {s} | the short hand may stay a little off; look at the long one",
+   "ask": "say: it starts at {s} and ends at {e} | ask: how many minutes is that? | your child moves the long hand from the {l} to the {k}, one number at a time, and counts 5, 10, 15 with each hop | answer: {h}, {n}",
+   "watch": [
+    {
+     "see": "moves first and says 5 when the hand lands on the next number",
+     "means": "counts the time that went by",
+     "next": "ask: what if it had ended 5 minutes later?"
+    },
+    {
+     "see": "says 5 while the hand still stands on the start: {m}",
+     "means": "may count numbers touched, not hops",
+     "next": "say: no time has gone by yet; hop, then count"
+    },
+    {
+     "see": "gives the end time, or its minutes",
+     "means": "may answer when it ended",
+     "next": "ask: that is when; how much time went by?"
+    },
+    {
+     "see": "loses count",
+     "means": "moving and counting at once is a lot",
+     "next": "you move the hand, your child counts; then change"
+    }
+   ],
+   "safety": "paper hands lie loose, no pin and no paper fastener; paper hands: not for a child who mouths things"
+  },
+  {
+   "id": "set-two-clocks-for-me",
+   "can": "set",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "20 minutes",
+      "x": "3:10 and 3:30",
+      "h": "4 hops"
+     },
+     {
+      "n": "35 minutes",
+      "x": "6:05 and 6:40",
+      "h": "7 hops"
+     },
+     {
+      "n": "15 minutes",
+      "x": "8:30 and 8:45",
+      "h": "3 hops"
+     },
+     {
+      "n": "50 minutes",
+      "x": "1:05 and 1:55",
+      "h": "10 hops"
+     }
+    ]
+   },
+   "materials": "paper with two clock faces drawn on it | pencil",
+   "setup": "draw two circles with the numbers 1 to 12",
+   "ask": "say: something took {n}; show me when it began and when it ended | your child draws or tells both times | ask: can you find another start? how many could there be? | answer: many are right, such as {x}; check by hopping: {h}",
+   "watch": [
+    {
+     "see": "chooses a start and hops on",
+     "means": "uses how long to find the end",
+     "next": "ask: now choose the end first"
+    },
+    {
+     "see": "draws only one clock",
+     "means": "may take how long for a time on the clock",
+     "next": "ask: did it begin or end there? where was the hand at the other moment?"
+    },
+    {
+     "see": "the end lies in the next hour, and it fits",
+     "means": "right too, and harder",
+     "next": "ask: how did you count past the 12?"
+    },
+    {
+     "see": "one hop too many or too few",
+     "means": "may count the start as a hop",
+     "next": "hop with a finger from the start and count again"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  }
+ ],
+ "left_out": {
+  "times that end in other numbers than 0 and 5": "elapsed-time-within-hour-3rd",
+  "over the full hour": "elapsed-time-calculation-3rd"
+ },
+ "sources": [
+  "https://www.cambridgemaths.org/Images/espresso_32_developing_concepts_of_time.pdf"
+ ]
+}

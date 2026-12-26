@@ -24,61 +24,75 @@ status: validated
 # Division Word Problems
 
 ## Core Idea
-Division word problems take two forms: 'How many in each group?' (sharing) or 'How many groups?' (grouping). Both use division, but the language differs. Drawing pictures helps clarify which operation and structure the problem represents.
+You need to know two of the three numbers: the total, the groups and the size of a group. With only one of them, nobody can tell. Drawing helps: for sharing you begin with the groups, and for packing you fill one group after another. So 24 ÷ 6 = 4 can mean 4 for each friend, or it can mean 4 bags. Always say what your answer counts.
 
 ## How It's Best Learned
-Give the learner a mixed set of short story problems, some calling for multiplication and some for division. For each one, they underline the total if it is given, circle what is unknown, and write an equation with a blank, such as 30 ÷ 5 = ___. They finish by writing the answer as a sentence with a label, such as "We need 6 bags."
+1. Draw 12 cookies for 3 friends. Draw three plates first, then deal out the cookies.
+2. Draw 12 cookies with 3 in a bag. Fill one bag, then the next one.
+3. Write 12 ÷ 3 = 4 under both drawings and say what the 4 counts.
+4. Before you work, check that two of the three numbers are told: the total, the groups, the size. "6 shelves, 2 of them new" is not enough.
+5. Test your answer. Can 42 days be 294 weeks?
+6. Ask your own questions about 24 sheets of paper.
+
+If you are stuck, draw the first group. What do you know about it?
 
 ## Common Misconceptions
-- The word "each" means the problem is division. ("Each" also appears in multiplication stories, such as "5 bags with 6 cookies each." Decide by asking which quantity is unknown.)
-- Any story with one big number and one small number is a division problem. (If the story gives the number of groups and the size of each group and asks for the total, it calls for multiplication.)
-- The answer is just a number, so it does not need a label. (The label tells what the quotient counts, such as 6 cookies per friend or 6 bags, and that depends on the story.)
+- You may think that every story can be solved. Take 63 pens in equal boxes: how many boxes are there? You need one more number.
+- You may think that the same sum always has the same picture. 24 ÷ 6 can be six groups of 4, or four groups of 6.
+- You may think that the word each means divide. With 5 bags with 6 cookies each, you multiply for the total.
+- You may think that 6 is a full answer. 6 what? It could be bags, or cookies for each friend.
 
 ## Questions
 
 ```yaml
-- question: "Problem A: '30 cookies are shared equally among 5 friends. How many does each friend get?' Problem B: '30 cookies are put into bags with 5 cookies each. How many bags are needed?' Which of the following is true?"
+- question: "30 cookies go into bags of 5. What does 30 ÷ 5 = 6 tell?"
   type: multiple-choice
   options:
-    - "These are different problems requiring different operations."
-    - "Both use 30 ÷ 5 = 6, but in Problem A the 6 means cookies per friend; in Problem B the 6 means number of bags."
-    - "Problem A uses division; Problem B uses multiplication."
-    - "These are the same problem — when numbers are identical, the answer always means the same thing."
+    - "6 cookies in each bag"
+    - "6 bags"
+    - "6 cookies left over at the end"
   answer: 1
-  explanation: "Same numbers, same equation, same answer — but the quotient means something entirely different in each case. In Problem A (equal sharing), you know the number of groups and find how many go in each. In Problem B (equal grouping), you know the group size and find how many groups. Recognizing which type you're solving tells you what your answer represents in the real world."
+  explanation: "The 5 is the number in one bag. The 6 counts how many bags you fill."
 
-- question: "A student solves this problem by drawing 24 dots and circling groups of 6: '24 children need to sit at tables with 6 children per table. How many tables are needed?' Which type of division problem is this?"
+- question: "Which story cannot be solved?"
   type: multiple-choice
   options:
-    - "Equal sharing — they are dividing the children among a known number of tables."
-    - "Equal grouping — they know the group size (6 per table) and are counting how many groups of that size fit into 24."
-    - "This is a multiplication problem, not division."
-    - "Neither type — this problem does not involve equal groups."
-  answer: 1
-  explanation: "In this problem, the group size is known (6 per table) and the total is known (24 children), but the number of groups (tables) is what you're finding — that's equal grouping. Drawing circles of 6 until you reach 24 and then counting the circles confirms it. The picture makes visible which quantity is the answer: number of groups."
+    - "32 roses, 8 in each vase. How many vases?"
+    - "4 vases with 8 roses each. How many roses?"
+    - "32 roses in equal vases. How many vases?"
+  answer: 2
+  explanation: "Only the total is told. You also need how many roses stand in one vase."
 
-- question: "Both 'equal sharing' and 'equal grouping' division problems can be solved using the same division equation, even though the stories describe different situations."
+- question: "24 stickers for 6 friends, and 24 stickers with 6 on a page: both stories are 24 ÷ 6."
   type: true-false
   answer: true
-  explanation: "24 ÷ 6 = 4 represents both '24 items shared among 6 groups' and '24 items put into groups of 6.' The arithmetic is identical; what differs is the interpretation of the quotient — group size in one case, number of groups in the other. This is why reading the problem carefully and drawing a picture are essential: the equation alone does not tell you what your answer means."
+  explanation: "Both are 24 ÷ 6 = 4. In the first story the 4 tells how many stickers each friend gets. In the second it tells how many pages you fill."
 
-- question: "If you know the total and the number of groups in a division word problem, you are solving an 'equal grouping' problem."
+- question: "42 days are 294 weeks."
   type: true-false
   answer: false
-  explanation: "Knowing the total and the NUMBER of groups is the setup for equal SHARING — you are finding how many go in each group. Equal grouping is when you know the total and the GROUP SIZE, and you are finding how many groups there are. Students often mix these definitions. The key question is: 'What am I missing — the group size, or the number of groups?' Whichever is unknown is what you are solving for."
+  explanation: "A week is 7 days long, so there are fewer weeks than days: 42 ÷ 7 = 6."
 
-- question: "How can two division problems with exactly the same numbers require you to draw completely different pictures?"
+- question: "Two stories are both 30 ÷ 6. How can their pictures be different?"
   type: short-answer
-  answer: "The two story types build groups in opposite directions. In equal sharing, you draw the groups first (for example, 5 circles for 5 friends) and then distribute items one by one until each group is even. In equal grouping, you start placing items into groups of a fixed size (for example, bundles of 6) until you run out, then count how many groups you made. The pictures look different because you're constructing different things — and the picture shows you what the answer represents: items per group versus number of groups."
-  explanation: "A student who can draw two different pictures for the same equation truly understands what division means in context, not just as a calculation. This skill directly prepares them for multi-step problems where choosing the right operation depends on understanding what each quantity in the problem represents."
+  answer: "If 6 friends share 30 things, I draw 6 rings first and deal out 5 to each. If 6 things go into a bag, I fill one bag after another and get 5 bags."
+  explanation: "When you share, you know the groups. When you pack, you know the size of a group. Your picture shows what the 5 counts."
 ```
 
 ## Explainer
 
-You know your division facts — 24 ÷ 6 = 4, 35 ÷ 7 = 5, and so on. Division word problems ask you to recognize when a real-world situation calls for that operation, and then figure out what the answer actually means in context.
+You have 24 stickers for 6 friends. Draw 6 rings and deal the stickers out. Each ring gets 4.
 
-There are two distinct story types. The first is **equal sharing**: a total is split into a known number of groups, and you need to find how many go in each group. "24 stickers are shared equally among 6 friends. How many does each friend get?" You know the total (24) and the number of groups (6), and you're finding the group size (4). The second type is **equal grouping**: you know the total and the size of each group, and you need to find how many groups there are. "You have 24 stickers and want to put 6 in each bag. How many bags do you need?" Same numbers, same answer — but the story is different. Both write as 24 ÷ 6 = 4.
+Now you have 24 stickers, with 6 on a page. Draw a page with 6, and then another, until you reach 24. You get 4 pages.
 
-Reading the problem carefully — and drawing a picture — is how you keep them straight. In a sharing problem, draw the groups first (6 circles for 6 friends) and distribute dots until they're even. In a grouping problem, draw groups of 6 until you've used up 24. The picture shows you what the quotient represents: in sharing, it's the number in each group; in grouping, it's the number of groups.
+Both stories are 24 ÷ 6 = 4. In the first, the 4 counts stickers. In the second, it counts pages.
 
-The reason this matters is that word problems test whether you understand division as a concept, not just as a calculation. When you encounter multi-step problems later, you'll need to decide which operation fits the situation. Asking "do I know the number of groups or the group size?" is a reliable guide. If you know both and want the total, it's multiplication. If you know the total and one of the two, it's division — and whether you're finding groups or group size tells you which type of division story you're in.
+Before you start, ask: is enough told? If you know the total and the groups, yes. If you know the total and the size, yes. If you know the groups and the size, yes, but then you multiply. If you know only one number, no.
+
+Here is one: there are 9 chairs in each row. How many chairs are there? Nobody can tell. You need to know how many rows there are.
+
+A silly answer shows a slip. Can 42 days be 294 weeks? A week is longer than a day, so there must be fewer weeks than days: 42 ÷ 7 = 6.
+
+With 35 campers and 5 in a tent, the answer is 7 tents, not 7 campers.
+
+At the end, write a whole sentence. Then read the question again.

@@ -19,13 +19,22 @@ status: validated
 # Energy Conversion
 
 ## Core Idea
-Energy conversion happens when energy changes from one form to another. A light bulb converts electrical energy into light and heat. Your body converts chemical energy from food into motion and heat. A solar panel converts light energy into electrical energy. Energy is never created or destroyed during a conversion — it simply changes its form.
+Energy changes its form. When you switch on a lamp, it turns electrical energy into light and warmth. Your body turns the food you eat into motion and warmth. A solar panel turns light into electrical energy. The amount stays the same, and some of it nearly always ends as warmth.
 
 ## How It's Best Learned
-Track the energy chain in everyday devices: battery (chemical) to flashlight (electrical to light and heat). Rub hands together (kinetic to heat). Eat a snack and run (chemical to kinetic). Create energy chain posters that show each conversion step.
+1. Pick one change and say it in one line: from what, to what? Rubbing your hands is motion to warmth.
+2. Write two slips: sunlight, and a boy kicks a ball. Fill in what comes between: plants, food, muscles.
+3. At each arrow ask: how does it get from here to there?
+4. Stand ten light, empty boxes in a row on the floor. Tell the story of the energy first, then give the first box a light push: stored, motion, sound, a bit of warmth.
+5. Look for partners that go opposite ways: motor and generator, speaker and microphone.
+6. For each device ask: what comes out that nobody wanted? Mostly warmth.
+
+Stuck? Ask what goes in and what comes out, then what lies between.
+
+Never touch a lamp to feel whether it is hot, and take no device apart. Small slips are a choking risk for a child under 3 or one who mouths things. Clear the floor after, so that nobody trips.
 
 ## Common Misconceptions
-- Energy conversions are 100% efficient. (Some energy always becomes heat during conversion, even if heat is not the goal.)
+- The wrong idea: all the energy ends up where we want it. Right: some nearly always turns into warmth that nobody asked for. Only in a heater is warmth the goal.
 - Energy conversion means energy is used up. (The energy changes form but the total amount stays the same.)
 - Only machines convert energy. (Your body, plants, and even the Sun convert energy.)
 - Each device converts energy in only one step. (Many devices involve chains of conversions — a car converts chemical to heat to kinetic energy.)
@@ -33,11 +42,11 @@ Track the energy chain in everyday devices: battery (chemical) to flashlight (el
 ## Questions
 
 ```yaml
-- question: "What energy conversion happens when you turn on a lamp?"
+- question: "Which change of energy is a lamp made for?"
   type: multiple-choice
-  options: ["Light to chemical", "Kinetic to sound", "Electrical to light and heat", "Sound to electrical"]
-  answer: 2
-  explanation: "A lamp converts electrical energy into light energy and heat energy. If you touch a light bulb that has been on, you can feel the heat."
+  options: ["Light to electrical", "Electrical to light", "Motion to sound", "Sound to electrical energy"]
+  answer: 1
+  explanation: "Electrical energy goes in, light comes out, and warmth as well. That is why a bulb can be hot enough to burn: never touch one to find out."
 
 - question: "Your body converts chemical energy from food into kinetic energy when you run."
   type: true-false
@@ -55,6 +64,6 @@ Every useful device you can think of is really just an **energy converter** — 
 
 Many devices involve not just one conversion but a whole **chain** of conversions. Think about listening to music on a speaker. The power plant burns fuel (chemical to heat), which spins a turbine (heat to kinetic), which runs a generator (kinetic to electrical). That electricity travels to your speaker, which converts it to sound. That is five forms of energy in one chain. Following the chain from start to finish helps you understand how technology really works.
 
-One important detail is that no energy conversion is perfect. Whenever energy changes form, some of it ends up as **heat** that spreads out into the surroundings. A light bulb is supposed to make light, but it also gets hot — that heat is wasted energy. An old-fashioned incandescent bulb turns only about 10% of its electrical energy into light; the other 90% becomes heat. LED bulbs are better because they convert a larger fraction of electricity into light and waste less as heat.
+Hardly any change is perfect: some energy ends as **warmth** that spreads out. A lamp is for light, but it gets warm too. An old bulb with a glowing wire turns fewer than 5 of every 100 units into light you can see. The rest is warmth. An LED lamp turns a much larger part into light, so it needs far less energy for the same brightness. Never touch a bulb to feel it: it can burn you.
 
-Even though energy changes form, the total amount of energy before and after the conversion is always the same. If a battery starts with 100 units of chemical energy, the flashlight might produce 20 units of light and 80 units of heat — but the total is still 100. No energy was created and none was destroyed. This is one of the most fundamental rules in science, and it applies to every energy conversion in the universe.
+The form changes, but the amount does not. Here is a made-up example: 100 units leave the battery of a flashlight. 20 become light and 80 become warmth. Together that is 100 again. Nothing was made and nothing was lost. The energy is only spread out and hard to use again. This rule has held in every test so far.

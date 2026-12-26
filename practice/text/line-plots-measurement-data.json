@@ -1,0 +1,187 @@
+{
+ "title": "Line plots",
+ "intro": "Your child is learning to show measurements on a line, with one X for each thing above its length.",
+ "errors": {
+  "one-mark-off": {
+   "means": "Your child may be slipping along the line.",
+   "next": "Put a finger on the number, then go up."
+  },
+  "reads-the-number-below": {
+   "means": "Your child may be taking the length for how many.",
+   "next": "Ask, \"What does one X stand for?\""
+  },
+  "counts-every-cross": {
+   "means": "Your child may not be looking at the one place.",
+   "next": "Cover the other stacks with your hands."
+  },
+  "counts-the-places": {
+   "means": "Your child may be taking a stack for one thing.",
+   "next": "Ask, \"How many leaves are in this stack?\""
+  },
+  "counts-the-marks-on-the-line": {
+   "means": "Your child may be counting empty places too.",
+   "next": "Ask, \"Is there an X above it?\""
+  },
+  "one-off": {
+   "means": "Your child may be losing one while counting.",
+   "next": "Write the number above each stack, then add."
+  },
+  "gives-how-many-times": {
+   "means": "Your child may be taking the height of the stack for the length.",
+   "next": "Ask, \"How long are those leaves?\""
+  },
+  "takes-the-longest": {
+   "means": "Your child may think that most means longest.",
+   "next": "Ask, \"How many leaves are that long?\""
+  },
+  "takes-the-shortest": {
+   "means": "Your child may be starting at the small end and stopping there.",
+   "next": "Make a small mark for each number."
+  },
+  "takes-the-last-one": {
+   "means": "Your child may be remembering what came last.",
+   "next": "Cross out each number when you have marked it."
+  },
+  "takes-the-first-one": {
+   "means": "Your child may be stopping too early.",
+   "next": "Cross out each number when you have marked it."
+  }
+ },
+ "tasks": {
+  "read-the-crosses": {
+   "title": "Read the X",
+   "about": "This checks whether your child can count the X at one place and in all."
+  },
+  "the-tallest-stack": {
+   "title": "The tallest stack",
+   "about": "This checks whether your child can find the most common length."
+  },
+  "ten-things-ten-crosses": {
+   "title": "Ten things, ten X",
+   "materials": "A ruler with inches, paper and a pencil.",
+   "setup": "This time you measure {x}.",
+   "say": "Your child measures each to the nearest whole inch and says the number, and one of you writes it down. Then your child draws a line with even steps, from the shortest to the longest, and one X for each thing. Ask, \"How many X must there be? Which length came most often? Where is nothing?\" There are ten X. The rest are your own numbers.",
+   "watch": [
+    {
+     "see": "Checks that there are ten X.",
+     "means": "Your child knows that each thing gets one.",
+     "next": "Ask, \"What if one more thing comes, as long as the longest?\""
+    },
+    {
+     "see": "Writes the number down once and forgets the second time.",
+     "means": "Your child may think that a length needs only one X.",
+     "next": "Ask, \"Where is the X for this one?\""
+    },
+    {
+     "see": "Leaves out numbers with no X.",
+     "means": "The steps are not even any more.",
+     "next": "Ask, \"How far apart are these two really?\""
+    },
+    {
+     "see": "Makes a bar for each thing.",
+     "means": "That is another kind of graph.",
+     "next": "Ask, \"Which things are alike? Can their X stand together?\""
+    }
+   ],
+   "safety": "This needs only paper, books and a ruler."
+  },
+  "big-crosses-small-crosses": {
+   "title": "Big X, small X",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a line with 4, 5, 6 and 7 in even steps. Then {d}. Say, \"Each X is one leaf. The numbers are inches.\"",
+   "say": "Ask at first sight, \"Which length came more often?\" Then say, \"Look again. How do you know?\" Ask, \"What would you change, so that nobody is fooled?\" Your child draws it again. Answer: {a}. All X must have the same size.",
+   "watch": [
+    {
+     "see": "Counts, and does not go by the height.",
+     "means": "Your child knows what an X stands for.",
+     "next": "Ask, \"When can one go by the height?\""
+    },
+    {
+     "see": "Takes the higher stack.",
+     "means": "Your child may be going by the look.",
+     "next": "Ask, \"How many leaves are in each stack?\""
+    },
+    {
+     "see": "Draws it again with X that wander.",
+     "means": "Drawing evenly is hard.",
+     "next": "Use squared paper, one X in each square."
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  }
+ },
+ "lines": {
+  "most.l9-9-11-12-9-8-13-10": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l9-9-11-12-9-8-13-10.why": "9 comes 3 times, more often than any other.",
+  "most.l4-7-5-7-5-3-5": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l4-7-5-7-5-3-5.why": "5 comes 3 times, more often than any other.",
+  "most.l10-9-12-9-12-10-13-14-10": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l10-9-12-9-12-10-13-14-10.why": "10 comes 3 times, more often than any other.",
+  "most.l7-3-8-5-6-6-6-5-8": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l7-3-8-5-6-6-6-5-8.why": "6 comes 3 times, more often than any other.",
+  "most.l9-8-8-10-7-8-11-7-12": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l9-8-8-10-7-8-11-7-12.why": "8 comes 3 times, more often than any other.",
+  "most.l7-7-3-2-6-7-3-7-2": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l7-7-3-2-6-7-3-7-2.why": "7 comes 4 times, more often than any other.",
+  "most.l12-12-10-10-14-10-13-9": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l12-12-10-10-14-10-13-9.why": "10 comes 3 times, more often than any other.",
+  "most.l12-13-12-8-8-12-12": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l12-13-12-8-8-12-12.why": "12 comes 4 times, more often than any other.",
+  "most.l12-13-9-12-8-9-8-12-12": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l12-13-9-12-8-9-8-12-12.why": "12 comes 4 times, more often than any other.",
+  "most.l11-7-9-9-10-9-10": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l11-7-9-9-10-9-10.why": "9 comes 3 times, more often than any other.",
+  "most.l13-13-13-9-11-11-11-11": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l13-13-13-9-11-11-11-11.why": "11 comes 4 times, more often than any other.",
+  "most.l12-13-13-13-11-12-12-13-11": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l12-13-13-13-11-12-12-13-11.why": "13 comes 4 times, more often than any other.",
+  "most.l6-5-2-7-2-6-3-5-5": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l6-5-2-7-2-6-3-5-5.why": "5 comes 3 times, more often than any other.",
+  "most.l7-9-7-5-8-4-8-8-6": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l7-9-7-5-8-4-8-8-6.why": "8 comes 3 times, more often than any other.",
+  "most.l11-9-8-12-9-11-11-11": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l11-9-8-12-9-11-11-11.why": "11 comes 4 times, more often than any other.",
+  "most.l6-4-4-4-7-6-7": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l6-4-4-4-7-6-7.why": "4 comes 3 times, more often than any other.",
+  "most.l12-12-9-9-9-13-11-13": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l12-12-9-9-9-13-11-13.why": "9 comes 3 times, more often than any other.",
+  "most.l13-14-13-13-14-9-11-10-11": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l13-14-13-13-14-9-11-10-11.why": "13 comes 3 times, more often than any other.",
+  "most.l9-7-8-8-10-7-8-9-6": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l9-7-8-8-10-7-8-9-6.why": "8 comes 3 times, more often than any other.",
+  "most.l7-11-10-9-7-7-11-12": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l7-11-10-9-7-7-11-12.why": "7 comes 3 times, more often than any other.",
+  "most.l6-7-6-7-7-4-9": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l6-7-6-7-7-4-9.why": "7 comes 3 times, more often than any other.",
+  "most.l4-5-7-3-3-3-5-8-3": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l4-5-7-3-3-3-5-8-3.why": "3 comes 4 times, more often than any other.",
+  "most.l13-12-12-11-10-10-10": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l13-12-12-11-10-10-10.why": "10 comes 3 times, more often than any other.",
+  "most.l6-10-6-8-10-9-7-10": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l6-10-6-8-10-9-7-10.why": "10 comes 3 times, more often than any other.",
+  "most.l10-10-12-8-10-9-11-11": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l10-10-12-8-10-9-11-11.why": "10 comes 3 times, more often than any other.",
+  "most.l6-7-8-10-7-6-6-6": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l6-7-8-10-7-6-6-6.why": "6 comes 4 times, more often than any other.",
+  "most.l6-6-8-5-8-8-3-4-4": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l6-6-8-5-8-8-3-4-4.why": "8 comes 3 times, more often than any other.",
+  "most.l2-4-2-6-2-7-6": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l2-4-2-6-2-7-6.why": "2 comes 3 times, more often than any other.",
+  "most.l7-8-7-7-9-9-7-8": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l7-8-7-7-9-9-7-8.why": "7 comes 4 times, more often than any other.",
+  "most.l9-7-9-5-8-9-6": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l9-7-9-5-8-9-6.why": "9 comes 3 times, more often than any other.",
+  "most.l5-2-3-7-3-2-3": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l5-2-3-7-3-2-3.why": "3 comes 3 times, more often than any other.",
+  "most.l14-10-14-10-9-9-14-9-9": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l14-10-14-10-9-9-14-9-9.why": "9 comes 4 times, more often than any other.",
+  "most.l9-13-13-9-11-8-11-11": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l9-13-13-9-11-8-11-11.why": "11 comes 3 times, more often than any other.",
+  "most.l9-5-7-5-8-5-8": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l9-5-7-5-8-5-8.why": "5 comes 3 times, more often than any other.",
+  "most.l13-9-8-11-9-10-10-9-12": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l13-9-8-11-9-10-10-9-12.why": "9 comes 3 times, more often than any other.",
+  "most.l9-8-7-10-6-8-11-8": "Which length has the tallest stack of X? Tap one. Then tap the check mark.",
+  "most.l9-8-7-10-6-8-11-8.why": "8 comes 3 times, more often than any other."
+ }
+}

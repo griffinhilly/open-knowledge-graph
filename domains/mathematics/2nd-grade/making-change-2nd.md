@@ -24,10 +24,19 @@ status: validated
 # Making Change
 
 ## Core Idea
-Making change means returning money after a transaction. If a purchase costs 15¢ and the customer pays 25¢, change is 10¢. Finding change involves subtracting cost from amount paid, a practical application of subtraction.
+When you pay with more than the price, you get the rest back. That is your change. The change is as much as the way from the price up to what was paid, so from 15¢ to 25¢ it is 10¢. You can take away, 25 − 15, or count up with coins. Both give the same.
 
 ## How It's Best Learned
-Set up a pretend store with price tags under $1 and real or play coins. The cashier counts up from the price, saying each new total aloud: for a 37¢ item paid with 50¢, "38, 39, 40" with pennies, then "50" with a dime. The buyer checks by subtracting 50 − 37 = 13. Start with prices close to the amount paid so the counts stay short.
+1. Play shop with kitchen things and price tags under 100 cents. It is play money, and nobody talks about how much money a real family has.
+2. Your child is the cashier: say the price, lay down coins and count up. For 37¢ paid with 50¢: "38, 39, 40, 50."
+3. Ask, "How much altogether?" It is 13¢, not the last number or the number of coins.
+4. The buyer checks: 50 − 37 = 13.
+5. Change roles and give wrong change on purpose.
+6. Later ask why somebody would pay 52¢ for a thing of 32¢. The change is two dimes.
+
+If your child is stuck, count up on a line first, without coins.
+
+Coins are a choking risk for a child under 3 or one who mouths things. Count them out and back in, and wash hands after. A swallowed coin, or maybe swallowed: call a doctor at once, also when your child seems fine. It could have been a button battery: emergency room at once. Trouble breathing, or cannot cough or talk: call 911 at once.
 
 ## Common Misconceptions
 - When counting up, you count the coins: "1, 2, 3, 4" for 3 pennies and a dime. (Counting up tracks the running total, "38, 39, 40, 50," and the change is the 13¢ that was added.)
@@ -37,17 +46,17 @@ Set up a pretend store with price tags under $1 and real or play coins. The cash
 ## Questions
 
 ```yaml
-- question: "A pencil costs 23¢ and you pay with a quarter (25¢). Student A subtracts: 25 − 23 = 2, so 2¢ change. Student B counts up from 23¢: '24¢, 25¢' — two pennies. Which approach is correct?"
+- question: "A pencil costs 23¢, and you pay 25¢. Ana works out 25 − 23 = 2. Ben counts: 24, 25, and lays down 2 pennies. Who is right?"
   type: multiple-choice
   options:
-    - "Only Student A — subtraction is the only correct method for making change"
-    - "Only Student B — counting up is the only method cashiers should use"
-    - "Both students are correct; subtraction and counting up are two strategies for the same calculation"
-    - "Neither — you need to count all the coins in your hand to find the change"
+    - "Only Ana, because change is a minus sum"
+    - "Only Ben, because shops always count up with coins"
+    - "Both; they find the same 2¢"
+    - "Neither"
   answer: 2
-  explanation: "Both methods work and reach the same answer (2¢) because they are two ways of computing the same thing: the difference between what was paid and what was owed. Subtraction computes it directly. Counting up reframes it as 'how much more is needed to get from 23¢ to 25¢?' Both are valid, and counting up is often faster with physical coins because you can stop as soon as you reach the amount paid."
+  explanation: "Both look for the way from 23 to 25. Taking away gives it at once. Counting up lays the coins down on the way."
 
-- question: "An item costs 37¢ and the customer pays with two quarters (50¢). Which combination gives correct change using the fewest coins?"
+- question: "Something costs 37¢, and you pay with two quarters, 50¢. Which is the right change with the fewest coins?"
   type: multiple-choice
   options:
     - "13 pennies"
@@ -55,30 +64,40 @@ Set up a pretend store with price tags under $1 and real or play coins. The cash
     - "2 nickels and 3 pennies"
     - "1 nickel and 8 pennies"
   answer: 1
-  explanation: "Change is 50 − 37 = 13¢. The fewest coins: 1 dime (10¢) + 3 pennies (3¢) = 4 coins. Counting up from 37¢ naturally leads here: 'go to 40¢ (3 pennies), then to 50¢ (1 dime)' — 4 coins total. The 13-penny option uses the right total but the most coins. Using fewest coins is the practical goal because it is easier to count and verify, and it's what cashiers and vending machines aim for."
+  explanation: "The change is 50 − 37 = 13¢. A dime and 3 pennies are 13¢, and that is only 4 coins. The others are 13¢ too, but they need 5, 9 or 13 coins."
 
-- question: "The only correct way to calculate change is to write out the subtraction problem (amount paid minus cost) before deciding which coins to return."
+- question: "You can find the change only by writing a minus sum."
   type: true-false
   answer: false
-  explanation: "Counting up from the price to the amount paid is a completely valid — and often faster — strategy. Starting at the cost and adding coins until you reach the amount paid gives the exact same answer as subtraction, without needing paper or mental arithmetic. In real transactions, cashiers often count up by instinct: 'Your total is 83¢, you gave me a dollar — 84, 85, 90, one dollar' (2 pennies, 1 nickel, 1 dime = 17¢ change). The counting-up method also often leads to the fewest coins."
+  explanation: "You can also count up from the price. Something costs 83¢, and you pay 100¢: 84, 85, 90, 100. That is 2 pennies, 1 nickel and 1 dime, so 17¢. And 100 − 83 is 17 too."
 
-- question: "Change equals the amount paid minus the cost of the item."
+- question: "The change is what was paid minus the price."
   type: true-false
   answer: true
-  explanation: "This is the core equation: change = amount paid − cost. If an item costs 15¢ and you pay 25¢, change = 25 − 15 = 10¢. This is always true regardless of which calculation strategy you use. Counting up from 15¢ to 25¢ also gives 10¢ — it is the same calculation approached from a different direction (addition instead of subtraction), but the relationship is always amount paid − cost = change."
+  explanation: "Something costs 15¢, and you pay 25¢. The change is 25 − 15 = 10¢. Count up from 15 to 25, and you get 10¢ too."
 
-- question: "How does counting up from the price help you give back change in fewer coins? Walk through the example of an item costing 47¢ when the customer pays with a dollar."
+- question: "Something costs 47¢, and somebody pays with a dollar. How do you count up with few coins? How much is the change?"
   type: short-answer
-  answer: "Counting up naturally guides you toward friendly numbers (multiples of 5 and 10), which minimizes coins. Starting at 47¢: add 3 pennies to reach 50¢, then 2 quarters to reach $1.00. Total change: 3 pennies + 2 quarters = 53¢ in 5 coins. A direct subtraction gives $1.00 − $0.47 = 53¢, but doesn't tell you which coins to use. Counting up to the next 5¢ or 10¢ increment first naturally finds the efficient coin combination."
-  explanation: "The counting-up strategy works because it exploits the structure of our coin system — values are at 1¢, 5¢, 10¢, 25¢, 50¢, $1.00. Moving to the nearest 'friendly' value (next multiple of 5 or 10) with small coins, then jumping with larger coins, minimizes the count. This is the same reasoning as rounding to a friendly number when estimating — you work toward round targets to keep the math simple and the coin count low."
+  answer: "Three pennies: 48, 49, 50. Then two quarters: 75, 100. That is 53¢ in 5 coins"
+  explanation: "First go to a round number with small coins, then go on with large ones. Whoever goes on with dimes gets 53¢ too, only with more coins."
 ```
 
 ## Explainer
 
-You already know the values of coins — a quarter is 25¢, a dime is 10¢, a nickel is 5¢, a penny is 1¢ — and how to count up a collection of coins to find a total. Making change uses both those skills together in a real-world transaction: someone pays more than something costs, and the cashier returns the difference.
+Sometimes you pay more than something costs. Then you get money back. That money is your change.
 
-The core calculation is subtraction. If a pencil costs 17¢ and you pay with a quarter (25¢), the change is 25 − 17 = 8¢. But in real life, people rarely calculate change by doing the subtraction on paper. Instead, they **count up** from the price to the amount paid. Starting at 17¢, you might say: "18¢ (one penny), 19¢ (another penny), 20¢ (a third penny), 25¢ (a nickel)." That gives you 3 pennies and 1 nickel — which is 8¢. Counting up is often easier because you're working with physical coins that have specific values, and you can stop as soon as you reach the amount paid.
+The US makes no new pennies for everyday use. Old ones still count as money. If you pay with coins and bills, a shop without pennies may round the total to the nearest 5 cents.
 
-There's a strategy that makes this even smoother: use **fewest coins**. If change is 8¢, you could hand back 8 pennies — but a nickel and 3 pennies is much easier for everyone. Think of it as building to a nice number: go to the next 5¢ or 10¢ first, then keep going to the total paid. This is exactly the same thinking as rounding to a friendly number when you estimate.
+A quarter is 25¢, a dime is 10¢, a nickel is 5¢ and a penny is 1¢.
 
-The key question to ask yourself in any change problem is: "How much MORE does the customer need to go from the price to what they paid?" That reframes subtraction as an addition problem — and addition is often easier to think through with coins. Change = amount paid − price. Both ways of thinking lead to the same answer.
+A pencil costs 17¢. You pay with a quarter, which is 25¢.
+
+You can take away: 25 − 17 = 8. Your change is 8¢.
+
+You can also count up with coins. Start at 17¢. Say "18" and lay down a penny. Say "19" and lay down a penny. Say "20" and lay down one more. Then say "25" and lay down a nickel. You have 3 pennies and 1 nickel. That is 8¢.
+
+Stop when you get to what was paid.
+
+Try to use few coins. You could give 8 pennies. But 1 nickel and 3 pennies is much easier. Go to the next 5¢ or 10¢ first, then go on to what was paid.
+
+Ask yourself: how much MORE is it from the price to what was paid? Taking away and counting up both give the same change.

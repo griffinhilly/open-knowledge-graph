@@ -26,61 +26,76 @@ status: validated
 # Multi-Step Word Problems
 
 ## Core Idea
-Multi-step problems require two or more operations. For example: 'Maria has 24 stickers, gives 6 to a friend, and buys 10 more. How many now?' requires subtraction then addition (24 − 6 + 10 = 28). Drawing pictures and identifying the sequence of steps are key strategies.
+Some stories need two steps. The first step gives you a number in the middle that nobody told you. Maria has 24 stickers, gives 6 away and gets 10, so you work out 24 − 6 = 18 and then 18 + 10 = 28. Count the steps the question needs, not the numbers in the story.
 
 ## How It's Best Learned
-Start from one two-step story: "Jake had 30 cards, gave 8 to his sister, then bought 5 more." The learner draws a picture or bar for each event, writes one equation per step (30 − 8 = 22, then 22 + 5 = 27), and circles the in-between number. Then they write their own two-step story for an expression such as 4 × 5 + 3.
+1. Act out a story. Take 10 pencils, take 3 away and add 5. Say the number after each step.
+2. Write one line for each step, and draw a ring around the number in the middle.
+3. Read the question again. Does it ask for the middle or for the end?
+4. Find stories with a number that nobody needs.
+5. Walk back from the end. After giving 8 away and getting 5, you have 27. How many did you have?
+6. Make up a story with 22 in the middle and 27 at the end.
+
+If you are stuck, cover all but the first sentence. Do that part, and then uncover the next one.
 
 ## Common Misconceptions
-- You can solve it by combining the first and last numbers you see. (Adding 30 + 5 skips the 8 cards Jake gave away. Each event in the story needs a step: 30 − 8 = 22, then 22 + 5 = 27.)
-- The result of the first step is the final answer. (The first result, such as 22 cards, is often an in-between amount that the next step uses.)
-- Every number in the problem has to be used. (Some problems include extra information. The question decides which numbers you need.)
+- You may think that three numbers mean two steps. Ana is 9, has 34 shells and finds 12. That takes one step, and the 9 does not matter.
+- You may think that the first result is the answer. Read the question again: is that what it asks?
+- You may think that you may write 30 − 8 = 22 + 5 = 27. That says 30 − 8 is 27. Use two lines.
+- You may think that a story must be done from its beginning. If the start is missing, go back from the end.
 
 ## Questions
 
 ```yaml
-- question: "Jake had 30 cards. He gave 8 to his sister and then bought 5 more. How many cards does Jake have now? A student calculates 30 + 5 = 35 and stops. What error did this student make?"
+- question: "Jake has 30 cards, gives 8 away and then gets 5. Sam says 35. What did Sam leave out?"
   type: multiple-choice
   options:
-    - "The student used addition when they should have used subtraction for the whole problem"
-    - "The student used the wrong numbers — they should have used 8 and 5, not 30 and 5"
-    - "The student skipped the first step — they needed to subtract 8 from 30 first (getting 22), then add 5 to that intermediate result"
-    - "The student made an arithmetic error: 30 + 5 is not 35"
-  answer: 2
-  explanation: "The student went directly from the original 30 to adding 5, bypassing the first event in the story (giving away 8 cards). The correct sequence: 30 − 8 = 22, then 22 + 5 = 27. The intermediate result (22) is a hidden quantity — it's neither given in the problem nor the final answer, but it must be calculated first. Using the wrong starting number for the second operation is the most common error in multi-step problems."
+    - "the 8 cards that Jake gave away"
+    - "the 5 cards that Jake got at the end of the story"
+    - "the 30 cards at the start"
+  answer: 0
+  explanation: "30 + 5 = 35 jumps over a part of the story. 30 − 8 = 22, then 22 + 5 = 27."
 
-- question: "What is a 'hidden quantity' in a multi-step word problem?"
+- question: "Leo has 25 cards. Mia has 7 more. How many do they have together?"
   type: multiple-choice
   options:
-    - "A number given in the problem that turns out not to be needed for the answer"
-    - "The final answer that the problem is asking you to find"
-    - "An intermediate result that must be calculated before you can find the final answer — it is neither given in the problem nor the final goal"
-    - "A number that is too large to compute mentally and requires written work"
-  answer: 2
-  explanation: "Hidden quantities are the intermediate steps — the results of earlier operations that become the inputs for later ones. In the sticker example (24 stickers, give away 6, buy 10 more), the result after giving away 6 (18 stickers) is the hidden quantity. It is 'hidden' because the problem doesn't state it; you must discover it. Recognizing that a hidden quantity exists — that you can't go directly from the given numbers to the final answer — is the key insight of multi-step problem solving."
+    - "32"
+    - "57"
+    - "50"
+    - "18"
+  answer: 1
+  explanation: "First find what Mia has: 25 + 7 = 32. Then put both together: 25 + 32 = 57. 32 is only the number in the middle."
 
-- question: "In a multi-step word problem, performing the operations in the wrong order can produce a wrong answer."
-  type: true-false
-  answer: true
-  explanation: "Order matters in multi-step problems when the result of one step is the starting point for the next. If Jake gives away 8 cards first and then buys 5, the sequence is 30 − 8 = 22, then 22 + 5 = 27. If you add first: 30 + 5 = 35, then 35 − 8 = 27 — in this case the order happens not to matter, because adding 5 and taking away 8 give the same total in either order. But in many problems (especially those with multiplication), order is critical. The habit of following the story's sequence is always correct."
-
-- question: "Multi-step word problems test whether students can perform harder arithmetic than single-step problems."
+- question: "A story with three numbers always needs two steps."
   type: true-false
   answer: false
-  explanation: "The arithmetic operations themselves are exactly the same difficulty — the same addition, subtraction, and multiplication students already know. What multi-step problems test is whether a student can organize a sequence of operations correctly: identifying the right order, finding the hidden intermediate quantity, and making sure the final answer addresses what was actually asked. The challenge is comprehension and planning, not computational difficulty. This is why drawing pictures and writing separate equations for each step are emphasized as strategies."
+  explanation: "Ana is 9, has 34 shells and finds 12 more: 34 + 12 = 46. One step is enough; the 9 is not needed."
 
-- question: "What is the most important first step when you encounter a multi-step word problem, and why does doing this before calculating help you find the right answer?"
+- question: "A story with two steps always needs harder sums than a story with one step."
+  type: true-false
+  answer: false
+  explanation: "The sums are easy. The work is finding the number in the middle. In 24 − 6 = 18 and 18 + 10 = 28, that number is 18."
+
+- question: "Why should you read the whole story before you work anything out?"
   type: short-answer
-  answer: "Read the entire problem before calculating anything. This lets you identify all the given quantities, understand the complete sequence of events in the story, and figure out what the final question is actually asking. If you start calculating at the first number you see, you may skip steps, use the wrong starting value for a later operation, or solve the wrong question entirely."
-  explanation: "Reading first builds a mental model of the whole problem before any numbers are committed to paper. Once you understand the full story, you can identify the hidden intermediate quantities and plan the correct sequence of steps. Re-reading the original question at the end — to verify your final answer actually addresses what was asked — is the complementary habit that catches errors after the fact."
+  answer: "Then I know what happens and what is asked. If I just take the first two numbers, I may leave out a step or answer another question."
+  explanation: "Read the whole story first, so you know what is asked. Then you can find the number in the middle, such as 30 − 8 = 22 before 22 + 5 = 27."
 ```
 
 ## Explainer
 
-When you first learned word problems — "Maria has 8 apples and gets 5 more; how many does she have?" — each problem required exactly one operation. You identified what was happening, chose an operation, and solved. **Multi-step word problems** follow the same pattern, but the story requires at least two operations before you reach the final answer. The challenge is not harder arithmetic — it is figuring out what to do first, and in what order.
+Jake has 30 cards. He gives 8 away, and then he gets 5. How many does he have now?
 
-The most useful first move is to **read the whole problem before calculating anything**. Identify every quantity given and the quantity being asked for. Then ask: can I calculate the final answer directly from the given numbers? Usually not — there is a missing piece in the middle. In the sticker example (24 stickers, give away 6, buy 10 more), the question asks for the final count. You cannot get there from 24 and 10 directly — you must first find the count after giving some away (24 − 6 = 18), which becomes the input for the second step (18 + 10 = 28). That intermediate result is called a **hidden quantity** — it is neither given in the problem nor the final answer, but you must find it along the way.
+First work out 30 − 8 = 22. Then work out 22 + 5 = 27.
 
-A reliable strategy is **drawing a picture for each step of the story**. Show the 24 stickers, cross out 6, then draw 10 being added. Visuals turn abstract words into a concrete scene, making it easier to see what you know and what you still need to find. Another strategy is **writing a separate equation for each step** rather than trying to capture everything in one equation. Treat the problem like a story with chapters: one equation per chapter, using the previous chapter's answer as the next chapter's starting number.
+The 22 is the number in the middle. Nobody told it to you, and nobody asks for it, but you need it.
 
-Your earlier work on addition word problems and multiplication word problems gave you the individual operations — you already know how to add, subtract, and multiply. Multi-step problems are testing whether you can **organize a sequence of operations correctly**, not whether you can do harder individual calculations. After you finish, re-read the original question and check that your final answer actually addresses what was asked, not just the last calculation you did. This habit catches most errors before they happen.
+Is it one step or two? That depends on the question. "How many cards are left after giving 8 away?" takes one step: 30 − 8 = 22. "How many does Jake have at the end?" takes two steps, and the answer is 27.
+
+An extra number can stand in a story, too. Jake's age does not change how many cards he has.
+
+Here is another kind. Leo has 25 cards, and Mia has 7 more than Leo. How many do they have together? First find Mia's cards: 25 + 7 = 32. Then add both: 25 + 32 = 57.
+
+You can also go back from the end. You have 27 cards now. The last thing was getting 5, and before that 8 went away. So go back: 27 − 5 = 22, and 22 + 8 = 30. You had 30 at the start.
+
+To check, tell the story again with your numbers. When you write, give each step its own line.

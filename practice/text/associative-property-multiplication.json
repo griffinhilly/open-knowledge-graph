@@ -1,0 +1,119 @@
+{
+ "title": "Grouping three numbers",
+ "intro": "Your child is learning that with three numbers and only ×, any two neighbors may be multiplied first. Swapping moves a number, while grouping moves only the parentheses.",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "Your child picked one that has little to do with the question. It may be a guess.",
+   "next": "Draw it with dots, then look again."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child left one number out, added the last one instead of multiplying, or was one group off. They may lose the third number.",
+   "next": "Write down the first product. Then ask, \"Which number is not used yet?\""
+  },
+  "swap-for-group": {
+   "means": "Your child called it a swap, though only the parentheses moved. They may look at the signs and not at where the numbers stand.",
+   "next": "Read the numbers aloud from left to right, both times."
+  },
+  "group-for-swap": {
+   "means": "Your child called it a new grouping, though the numbers changed places. They may see any change as the same thing.",
+   "next": "Read the numbers aloud from left to right, both times."
+  },
+  "misses-a-change": {
+   "means": "Your child said it is still the same, though the product changed. They may not check the sign or how often each number is used.",
+   "next": "Work out both sides together."
+  },
+  "thinks-it-changed": {
+   "means": "Your child said the product changed, though it did not. They may think that parentheses always matter.",
+   "next": "Work out both sides together."
+  }
+ },
+ "tasks": {
+  "what-has-changed": {
+   "title": "What has changed",
+   "about": "This checks whether your child can tell grouping from swapping, and both from a change that spoils the product."
+  },
+  "three-numbers": {
+   "title": "Three numbers",
+   "about": "This checks whether your child can find the product of three numbers."
+  },
+  "a-box-from-two-sides": {
+   "title": "A box, two ways",
+   "materials": "{n} toy blocks of the same size, or a drawing of each layer on squared paper.",
+   "setup": "Your child builds a solid block: {r} rows with {c} blocks in each, {h} layers high.",
+   "say": "\"Lift off the top layer. How many are in one layer? How many layers? How many blocks?\" Put it back. \"Look from the side and take off one end slice. How many in a slice? How many slices?\" Write both with parentheses. Ask, \"Why must both give the same?\" Answer: {ans}",
+   "watch": [
+    {
+     "see": "Counts one layer, then the layers, and does the same with slices.",
+     "means": "Your child may see why you may begin with the first two or the last two.",
+     "next": "Ask, \"Is there a third way to slice it?\""
+    },
+    {
+     "see": "Counts only the blocks that can be seen.",
+     "means": "The hidden ones are easy to forget.",
+     "next": "Take the box apart into layers."
+    },
+    {
+     "see": "Counts one by one.",
+     "means": "It is right.",
+     "next": "Ask, \"How many are in this layer? Are all layers the same?\""
+    },
+    {
+     "see": "Finds the third way to slice.",
+     "means": "That way uses a swap as well.",
+     "next": "Write that one down too."
+    }
+   ],
+   "safety": "Small things are a choking risk for a child under 3 or one who mouths things. Count them out and back in.",
+   "values": {
+    "layers: 2 layers with 3 × 4 = 12 each, 2 × 12 = 24 | slices from the side: 4 slices with 2 × 3 = 6 each, 6 × 4 = 24": "Layers: 2 layers with 3 × 4 = 12 each, 2 × 12 = 24. Slices from the side: 4 slices with 2 × 3 = 6 each, 6 × 4 = 24.",
+    "layers: 3 layers with 2 × 4 = 8 each, 3 × 8 = 24 | slices from the side: 4 slices with 3 × 2 = 6 each, 6 × 4 = 24": "Layers: 3 layers with 2 × 4 = 8 each, 3 × 8 = 24. Slices from the side: 4 slices with 3 × 2 = 6 each, 6 × 4 = 24.",
+    "layers: 2 layers with 2 × 5 = 10 each, 2 × 10 = 20 | slices from the side: 5 slices with 2 × 2 = 4 each, 4 × 5 = 20": "Layers: 2 layers with 2 × 5 = 10 each, 2 × 10 = 20. Slices from the side: 5 slices with 2 × 2 = 4 each, 4 × 5 = 20.",
+    "layers: 2 layers with 3 × 3 = 9 each, 2 × 9 = 18 | slices from the side: 3 slices with 2 × 3 = 6 each, 6 × 3 = 18": "Layers: 2 layers with 3 × 3 = 9 each, 2 × 9 = 18. Slices from the side: 3 slices with 2 × 3 = 6 each, 6 × 3 = 18."
+   }
+  },
+  "what-did-you-count-first": {
+   "title": "What did you count",
+   "materials": "Paper and a pencil.",
+   "setup": "Say and write: {st}.",
+   "say": "Ask, \"How many {q} are there altogether?\" Then, \"What did your first × count? Could you have begun with the other pair? What would that count?\" Answer: {ans}",
+   "watch": [
+    {
+     "see": "Says what each first step counts.",
+     "means": "Your child may see the grouping in the story, not only in the signs.",
+     "next": "Ask your child to tell you a story with three numbers."
+    },
+    {
+     "see": "Gets the total but cannot say what the first step counted.",
+     "means": "Your child may multiply whatever comes.",
+     "next": "Draw one part of the story."
+    },
+    {
+     "see": "Adds two of the numbers.",
+     "means": "Your child may miss that the story says each.",
+     "next": "Draw the first one with all that belongs to it."
+    },
+    {
+     "see": "Begins with the first and the last number.",
+     "means": "The total is right, but that pair counts nothing in this story.",
+     "next": "Ask, \"What would that number tell us?\""
+    }
+   ],
+   "values": {
+    "2 × 3 = 6 counts all the boxes; 6 × 4 = 24 | 3 × 4 = 12 counts the cars for one shelf; 2 × 12 = 24": "2 × 3 = 6 counts all the boxes; 6 × 4 = 24. 3 × 4 = 12 counts the cars for one shelf; 2 × 12 = 24.",
+    "3 × 2 = 6 counts all the walks; 6 × 5 = 30 | 2 × 5 = 10 counts the miles for one day; 3 × 10 = 30": "3 × 2 = 6 counts all the walks; 6 × 5 = 30. 2 × 5 = 10 counts the miles for one day; 3 × 10 = 30.",
+    "4 × 2 = 8 counts all the plates; 8 × 6 = 48 | 2 × 6 = 12 counts the rolls for one table; 4 × 12 = 48": "4 × 2 = 8 counts all the plates; 8 × 6 = 48. 2 × 6 = 12 counts the rolls for one table; 4 × 12 = 48.",
+    "2 × 5 = 10 counts all the houses; 10 × 3 = 30 | 5 × 3 = 15 counts the trees for one street; 2 × 15 = 30": "2 × 5 = 10 counts all the houses; 10 × 3 = 30. 5 × 3 = 15 counts the trees for one street; 2 × 15 = 30."
+   }
+  }
+ },
+ "lines": {
+  "changed": "Look from the first to the second. What has changed? Tap one. Then tap the check mark.",
+  "changed.group": "The numbers stand in the same order. Another pair is worked out first, and the product stays.",
+  "changed.swap": "At least one number stands in another place now. The product still stays.",
+  "changed.other": "It is not equal any more.",
+  "changed.sign": "A × has become a +, so the product is another one.",
+  "changed.twice": "One number is used twice now, so the product is larger.",
+  "three": "Multiply all three. What is the product? Tap one. Then tap the check mark.",
+  "three.why": "Begin with the first two or the last two. Then multiply by the number that is left. Use each number once."
+ }
+}

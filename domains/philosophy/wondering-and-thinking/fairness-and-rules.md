@@ -20,61 +20,84 @@ status: draft
 # Fairness and Rules
 
 ## Core Idea
-Rules are everywhere -- at home, at school, in games, and in society. But why do we have them? Rules exist to help people live together fairly, to keep people safe, and to make sure everyone knows what to expect. But not all rules are fair, and sometimes rules need to change. Thinking about why rules exist and whether they are fair is an important part of being a good thinker and a good citizen.
+Rules help people live, play and work together. You can test a rule: can everybody tell what it means? Does it hold for all, unless there is a good reason? Does it do what it is for? People make rules, so people can mend them, with reasons. No rule can make you keep quiet when somebody hurts you, so tell a grown-up you trust.
 
 ## How It's Best Learned
-Have students design rules for a new classroom game. Then play the game and discuss: Were the rules fair? Did anyone feel left out? What rules would you change? Compare this to real rules in the school and community. Discuss examples of rules that were once considered fair but later changed.
+1. Make a rule for a game: “Everyone draws one line on the picture.”
+2. Ask somebody to keep it in the silliest way they can find.
+3. Did they break it? Go by the words of the rule.
+4. Say what the rule is for.
+5. Write it again, short, so that the trick no longer works.
+6. Test it. Can all tell what it means? Does it favor anybody? Does it do what it is for?
+7. Try it on two cases that look different. Does the difference matter for this rule?
+
+Stuck? Pretend that you are the one who comes off worst.
+
+Use rules about play. Safety rules stay as they are.
 
 ## Common Misconceptions
-- That all rules are automatically fair just because they are rules -- rules can be unfair, and questioning them is important.
-- That life without any rules would be more fun -- without rules, people could not play games, share fairly, or trust each other.
-- That rules can never change -- rules are made by people and can be changed when there are good reasons.
+- You may think: it is a rule, so it is fair. Test it. Is it clear, does it favor anybody, does it work?
+- You may think: a fair rule always treats everybody the same. Somebody with an arm in a cast cannot carry a box. A good reason may count.
+- You may think: I had a reason, so I did not break it. You did break it. The reason may still count for what happens next.
+- You may think: I kept the words, so all is well. If you miss what the rule is for, somebody will mend it.
+- You may think: rules cannot be changed. People made them, and people can change them, with reasons.
+- You may think: a grown-up said that our rule is to tell nobody. No rule can do that when somebody hurts you. Tell a grown-up you trust.
 
 ## Questions
 
 ```yaml
-- question: "Why do we have rules?"
+- question: "The rule in the library is: “Be normal.” What is wrong with it?"
   type: multiple-choice
   options:
-    - "Only to punish people who misbehave"
-    - "To help people live together fairly, stay safe, and know what to expect"
-    - "Because adults enjoy telling kids what to do"
-    - "Because life would be more boring without them"
+    - "It favors people who like to read long books."
+    - "Nobody can tell what it means."
+    - "It is too short."
   answer: 1
-  explanation: "Rules serve important purposes: they help people cooperate, stay safe, and have fair expectations. While enforcement is part of rules, their main purpose is to help groups of people function well together."
+  explanation: "One person whispers, another one sings, and both find it normal. A rule needs words that all understand in the same way."
 
 - question: "A rule is automatically fair just because it is a rule."
   type: true-false
   answer: false
   explanation: "Rules are made by people, and people can make mistakes. Some rules might be unfair, outdated, or poorly designed. Questioning whether a rule is fair is an important kind of thinking."
 
-- question: "A group of kids wants to play a game, but one kid keeps changing the rules to help themselves win. Why is this a problem?"
+- question: "The rule: bring a pencil and a ruler. Who breaks it?"
   type: multiple-choice
   options:
-    - "It is fine -- the smartest person should make the rules"
-    - "It is unfair because rules should apply equally to everyone, not be changed to benefit one person"
-    - "It is only a problem if the other kids notice"
-    - "Games do not need rules anyway"
+    - "Ana brings a pencil, a ruler and an eraser."
+    - "Ida brings two pencils and a sharp eraser."
+    - "Ben brings a red pencil and an old ruler."
   answer: 1
-  explanation: "One of the most basic ideas of fairness is that rules should apply to everyone equally. Changing rules to benefit yourself defeats the whole purpose of having rules in the first place."
+  explanation: "The word “and” asks for both. Ida has no ruler. More than both, or old and red, is not forbidden."
 
 - question: "Rules should never be changed because they exist for a reason."
   type: true-false
   answer: false
   explanation: "Rules can and should be changed when there are good reasons. Throughout history, many rules that people once accepted have been changed because they were unfair. Rules are tools made by people, and tools can be improved."
 
-- question: "Think of a rule at school or at home. Explain why it exists and whether you think it is fair. If you think it could be improved, how would you change it?"
+- question: "Make up a rule for a game. Test it: is it clear? Does it favor anybody? Does it do what it is for?"
   type: short-answer
-  answer: "A good answer identifies a specific rule, explains its purpose, evaluates whether it is fair, and if suggesting a change, gives a reason. For example: 'At school we have to walk in the hallways. This exists to keep people safe from running into each other. I think it is fair because everyone follows it. But I think we could have an exception during fire drills when we need to move quickly.'"
-  explanation: "A strong answer shows the ability to think about a rule's purpose, evaluate its fairness, and suggest thoughtful improvements with reasoning."
+  answer: "Everybody draws one line. It is clear, and it holds for all. But one long line can fill the sheet. Better: one line, no longer than your hand."
+  explanation: "All three tests are used, and the rule was mended by thinking of what it is for."
 ```
 
 ## Explainer
 
-Imagine trying to play a board game with no rules. Nobody knows whose turn it is, nobody agrees on how to win, and everyone just does whatever they want. It would not be fun for long, would it? That is because **rules make games possible**. Without them, there is no game -- just chaos. And here is the thing: life is the same way. Rules make it possible for people to live together, share things, and trust each other.
+A game has a rule: “Everyone draws one line.” Leo draws one line that goes on and on and fills the whole sheet. Did he break the rule?
 
-But here is the interesting question: **who decides what the rules are?** In a game, the rules come in the box or the players agree on them together. In a family, parents help set the rules. In a school, teachers and administrators create them. In a country, citizens and leaders make laws. In every case, the rules are made by people -- and that means they can be questioned, discussed, and changed.
+By the words, no. So the rule has a gap. What is it for? It is there so that all have room. Mend it: “Everyone draws one line, no longer than your hand.”
 
-Not all rules are fair. Throughout history, there have been rules that treated some people much worse than others. People who questioned those unfair rules and worked to change them are some of the bravest and most important people in history. **Questioning a rule does not mean you are a troublemaker -- it means you are thinking carefully.** The key is that when you question a rule, you should be ready to explain why you think it should be different and what would be better.
+**Small words count.** Look for *at most two*, *only members*, *a dollar or a cake* and *unless it is an emergency*. Each one changes what the rule allows.
 
-Good rules share some important qualities: they **apply to everyone equally**, they have a **clear purpose** (like keeping people safe or making things fair), and they **can be understood** by the people who have to follow them. When you are thinking about whether a rule is good, ask yourself: Does this rule treat everyone fairly? Does it serve a real purpose? Would most people agree that it makes sense? If the answer to any of those is "no," it might be a rule worth discussing.
+There are **three tests** for any rule:
+
+1. Can everybody tell what it means? “Be normal” fails.
+2. Does it hold for all, unless there is a good reason? “All sweep, except the captain’s friends” fails.
+3. Does it do what it is for? “For being on time, cover the clocks” fails.
+
+A good reason for treating somebody differently has to do with the rule. An arm in a cast counts when the job is carrying boxes. Being the coach’s daughter does not.
+
+People made the rules. If one does not work, say what goes wrong and bring a better one. Until it is changed, talk about it rather than cheat.
+
+Safety rules stay. Ask a grown-up what they are for.
+
+No rule can make you keep quiet when somebody hurts you or is in danger. Tell a grown-up you trust, and the next one if the first does not help. In danger, call 911.

@@ -1,0 +1,98 @@
+{
+ "title": "Using times facts",
+ "intro": "Your child is learning the facts from 1 × 1 to 10 × 10, finding whichever number is missing and using a fact inside a longer task.",
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "means": "Your child multiplied the two numbers in sight, such as 144 for ? × 6 = 24. They may do the sign without asking what is missing.",
+   "next": "Read it aloud: \"How many sixes make 24?\""
+  },
+  "one-off": {
+   "means": "Your child was one too many or too few. It may be a slip in the count.",
+   "next": "Put the number in and work it out again."
+  },
+  "adds-instead": {
+   "means": "Your child gave the sum of the two numbers, such as 9 for 3 × 6. They may add the numbers in sight.",
+   "next": "Draw 3 rows with 6 dots in each. Ask, \"Is that 9 dots?\""
+  },
+  "one-group-off": {
+   "means": "Your child had one group too many or too few, such as 32 or 16 for 3 × 8. They may lose track of the groups while counting on.",
+   "next": "Write the total so far after each group. Then count the groups."
+  },
+  "adds-or-takes-first": {
+   "means": "Your child did the + or − first, such as 36 for 4 × 6 + 3. They may pass over the × that comes first.",
+   "next": "Say it as bags: 4 bags of 6, and 3 loose ones."
+  }
+ },
+ "tasks": {
+  "whatever-is-missing": {
+   "title": "Whatever is missing",
+   "about": "This checks whether your child can find whichever number is missing."
+  },
+  "a-fact-inside-a-longer-sum": {
+   "title": "A fact inside",
+   "about": "This checks whether your child can use a fact inside a longer sum."
+  },
+  "all-the-facts-for-one-number": {
+   "title": "All facts, one number",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {n} in the middle of the paper.",
+   "say": "\"Find every × fact that makes this number, with numbers from 1 to 10.\" Ask, \"How do you know that none is missing?\" Answer: {ans}, and each one turned round. With larger numbers there is also {big}.",
+   "watch": [
+    {
+     "see": "Tries 1, 2, 3 and so on in order.",
+     "means": "Your child may have a way that misses nothing.",
+     "next": "Ask, \"When can you stop trying?\""
+    },
+    {
+     "see": "Finds one or two and says done.",
+     "means": "Your child may go by memory only.",
+     "next": "Ask, \"Did you try 3? And 4?\""
+    },
+    {
+     "see": "Names a fact with a number over 10.",
+     "means": "It is right, though outside this table.",
+     "next": "Write it down in another corner."
+    },
+    {
+     "see": "Writes a fact and the same one turned round.",
+     "means": "That is fine. It is two ways of saying one fact.",
+     "next": "Join the twins with a line."
+    }
+   ]
+  },
+  "is-the-bill-right": {
+   "title": "Is the bill right",
+   "materials": "Paper and a pencil.",
+   "setup": "Say and write: {o}.",
+   "say": "\"This is pretend. You are at the stand and the seller says {wrong} dollars.\" Ask, \"Is that right? Work it out. What may have happened? What do you say to the seller?\" Answer: {ans}. {why}",
+   "watch": [
+    {
+     "see": "Works out both parts, adds them and finds the slip.",
+     "means": "Your child may use facts inside a longer task.",
+     "next": "Change places: your child is the seller and may slip on purpose."
+    },
+    {
+     "see": "Works out one part and stops.",
+     "means": "Your child may forget the second thing.",
+     "next": "Read the order again and put a mark on each part."
+    },
+    {
+     "see": "Adds all four numbers.",
+     "means": "Your child may take the price for an amount to add.",
+     "next": "Draw one of the things with its price, then all of them."
+    },
+    {
+     "see": "Agrees with the seller.",
+     "means": "Your child may not check when someone sounds sure.",
+     "next": "Say, \"Anybody can slip, sellers too.\""
+    }
+   ],
+   "values": {
+    "49 is 4 dollars too much: 7 jars of jam were counted": "49 is 4 dollars too much: 7 jars of jam were counted.",
+    "45 is 3 dollars too much: 9 juices were counted": "45 is 3 dollars too much: 9 juices were counted.",
+    "64 is 5 dollars too much: 8 plants were counted": "64 is 5 dollars too much: 8 plants were counted.",
+    "68 is 2 dollars too much: 10 cards were counted": "68 is 2 dollars too much: 10 cards were counted."
+   }
+  }
+ }
+}

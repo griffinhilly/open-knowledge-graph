@@ -19,15 +19,26 @@ status: validated
 # Line Plots for Measurement Data
 
 ## Core Idea
-A line plot organizes measurement data on a number line using X marks. Each X represents one measurement. Line plots help identify the range of measurements and which measurement appears most frequently.
+A line plot shows many measurements at once. You draw a line with numbers in even steps and put one X above the number for each thing you measured. The tallest stack shows the length that came most often. The first X on the left is the shortest thing, and the last on the right is the longest.
 
 ## How It's Best Learned
-Measure the same type of object (like pencil length) multiple times. Record each measurement on a number line by marking an X. Discuss patterns (cluster, gap, mode) that emerge.
+1. Fetch ten things, such as books, envelopes or torn strips of paper.
+2. Your child measures each one to the nearest whole inch, and you write the numbers in a list.
+3. Draw a line from the smallest to the largest number, all steps the same, none left out.
+4. Go through the list: one X above its number for each thing. Cross the number out.
+5. Count the X. There must be ten.
+6. Ask: which length came most often? Where is nothing? How many are longer than 5 inches?
+
+Squared paper keeps the X the same size, one in each square.
+
+If your child is stuck, measure one thing, put its X at once, and only then take the next.
 
 ## Common Misconceptions
-- Marking X marks at inconsistent heights on the number line.
-- Not clearly identifying the scale on the number line.
-- Confusing line plots with other types of graphs.
+- Your child says the tallest stack is the longest thing. Explain that it is the length that came most often.
+- Your child puts one X for a length that three pencils have. Ask for one X for each thing: three pencils of 5 inches need three X.
+- Your child draws X of different sizes. Use squared paper, since a few big ones can look like many.
+- Your child leaves out a number that nobody measured. Keep its place on the line, with no X.
+- Your child mixes up the two numbers. How high a stack is tells how many, and the number below it tells how long.
 
 ## Questions
 
@@ -38,19 +49,19 @@ Measure the same type of object (like pencil length) multiple times. Record each
     - "4 — it appears first on the number line"
     - "5 — it appears most often in the data"
     - "6 — it is the largest value"
-    - "The tallest column shows the range of the data"
+    - "8 — it is the number of pencils"
   answer: 1
-  explanation: "The tallest column shows the mode — the value that appears most often. The number 5 appears four times (more than any other), so it will have four X marks stacked above it, making it the tallest column. Option D confuses mode with range; the range is the spread from smallest to largest value (4 to 6), not a column height."
+  explanation: "The tallest column shows the mode — the value that appears most often. The number 5 appears four times (more than any other), so it will have four X marks stacked above it, making it the tallest column. 8 is how many pencils were measured, not a number under the tallest column."
 
-- question: "What makes a line plot especially well-suited for measurement data, compared to a bar graph?"
+- question: "Nobody measured 7 inches, but there are things of 6 and of 8 inches. What do you do with the 7 on the line?"
   type: multiple-choice
   options:
-    - "Line plots use X marks instead of bars, which are easier and faster to draw"
-    - "Line plots can only show one category at a time, keeping the display simple"
-    - "The positions on a line plot sit on a real number line, so the spacing between values is meaningful"
-    - "Line plots automatically sort data from smallest to largest for you"
+    - "Leave it out, so that the line gets shorter"
+    - "Put an X there, so that there is no empty place"
+    - "Write it, and leave the place above it empty"
+    - "Write the 8 there and move all the others along"
   answer: 2
-  explanation: "On a line plot, every position corresponds to an actual measured value on the number line, so the gap between 5 and 6 inches is the same size as the gap between 6 and 7 inches. This makes it easy to see clustering, gaps, and spread at a glance. A bar graph can display categories in any order; the spacing between bars carries no mathematical meaning."
+  explanation: "The steps on the line must stay even. The empty place shows that nothing was 7 inches long."
 
 - question: "In a line plot, the tallest column of X marks identifies the mode — the measurement value that appears most often."
   type: true-false
@@ -70,10 +81,12 @@ Measure the same type of object (like pencil length) multiple times. Record each
 
 ## Explainer
 
-You already know how to measure lengths in inches or centimeters. Now imagine you measure the length of ten pencils and get these results: 5 in, 6 in, 5 in, 7 in, 6 in, 5 in, 6 in, 8 in, 6 in, 5 in. You have ten numbers, but staring at a list does not easily tell you much. A **line plot** solves this by placing each measurement on a number line, so the data takes on a visual shape.
+You measure eleven pencils. In inches you get 5, 6, 5, 7, 6, 5, 6, 8, 6, 5, 6. A list like that is hard to read, so make a picture.
 
-To build a line plot, draw a number line that covers the range of your measurements — in this case, from 5 to 8. Each time a measurement occurs, place an X above that number. After placing all ten X marks, the column above 6 will be tallest (four pencils were 6 inches), and the column above 8 will be shortest (only one). At a glance, the shape of the X marks tells you where measurements **cluster** and where there are **gaps**.
+Draw a line and write 5, 6, 7, 8 in even steps. Go through the list and put one X above its number for each pencil. X on top of X makes a stack.
 
-Three key things to read from a line plot: the **range** (the spread from smallest to largest measurement), the **mode** (the value with the most X marks — the tallest column), and any gaps or unusual values that stand out. In the pencil example, the mode is 6 inches, the range spans from 5 to 8, and there are no gaps. If only one pencil measured 8 inches while all others were 5–6, that lone X would jump out as unusual.
+Now look. Above 6 the stack is tallest, with five X. So 6 inches came most often. That does not mean that 6 is the longest. The longest pencil is on the right, at 8. Above 5 there are four X, and above 7 and 8 there is one each. Count all: eleven X, one for each pencil.
 
-Line plots are different from bar graphs even though they both use height to show frequency. A line plot uses the actual number line as its base, so every position has a real measurement value — you can see that 6 is between 5 and 7, and that the gap between 7 and 8 is the same size as between 5 and 6. This makes line plots especially natural for measurement data, where the spacing between values matters.
+The length that comes most often has a name: the mode. The lengths go from 5 to 8. Those 3 inches are called the range.
+
+If nobody has a pencil of 7 inches, the 7 stays on the line with nothing above it. Draw all X the same size. Then you can see at once which stack is the largest.

@@ -1,0 +1,989 @@
+{
+ "topic": "ship-of-theseus-for-kids",
+ "understand": {
+  "story": "an old Greek story, told by Plutarch: the Athenians kept the ship of Theseus and put in new planks for the rotten ones; thinkers argued whether it was still the same ship; much later, in 1655, Thomas Hobbes added a second ship, built from the old planks",
+  "three": "three things one can go by: what it is made of; whether it goes on without a gap; its shape and what it does",
+  "pull": "mostly the three agree; in the puzzle they pull apart, and that makes it hard",
+  "follow": "from each view one can work out what it says about a case, whether or not one shares it",
+  "open": "which view is right is open; one can weigh them, and it may depend on why one asks: to sail, to put it in a museum, to say who owns it",
+  "body": "bodies change, too: skin and blood are renewed again and again, many brain cells stay for a whole life; so it is not true that all of you is new after seven years"
+ },
+ "can": {
+  "goby": {
+   "claim": "recognize",
+   "does": "tells what a reason goes by"
+  },
+  "says": {
+   "claim": "recognize",
+   "does": "works out what a view says about a case"
+  },
+  "swap": {
+   "claim": "explain",
+   "does": "says at which change the answer tips, and why"
+  },
+  "label": {
+   "claim": "produce",
+   "does": "writes a true label for a changed thing"
+  },
+  "how": {
+   "claim": "transfer",
+   "does": "tests whether slow or sudden makes a difference"
+  }
+ },
+ "errors": {
+  "stuff-or-story": {
+   "looks": "mixes what a thing is made of with how it went on",
+   "suggests": "new parts come in while it goes on, so both are there",
+   "next": "ask: does the sentence speak of the material, or of the time in between?"
+  },
+  "stuff-or-shape": {
+   "looks": "mixes what a thing is made of with its looks or its work",
+   "suggests": "one sees both at once",
+   "next": "ask: could another material look or work the same?"
+  },
+  "story-or-shape": {
+   "looks": "mixes how a thing went on with its looks or its work",
+   "suggests": "both can stay while the parts change",
+   "next": "ask: does it speak of a time without a gap, or of how it looks and works?"
+  },
+  "the-other-view": {
+   "looks": "gives what the other view says",
+   "suggests": "one view feels more natural",
+   "next": "say the view in your own words, then look only at that"
+  },
+  "view-is-not-used": {
+   "looks": "thinks that nothing follows from the view",
+   "suggests": "the puzzle is known to be open",
+   "next": "say: which view is right is open; what this view says here is not"
+  },
+  "fills-the-gap-by-guessing": {
+   "looks": "decides, though a fact is missing",
+   "suggests": "one likes to have an answer",
+   "next": "ask: what would this view have to know? does the story say it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-reason-go-by",
+   "can": "goby",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "goby",
+    "groups": {
+     "s": "what it is made of",
+     "g": "going on without a gap",
+     "f": "its looks or its work"
+    },
+    "items": [
+     {
+      "t": "Not one old board is left in it.",
+      "g": "s",
+      "e": {
+       "g": "stuff-or-story",
+       "f": "stuff-or-shape"
+      }
+     },
+     {
+      "t": "The wood is the wood from back then.",
+      "g": "s",
+      "e": {
+       "g": "stuff-or-story",
+       "f": "stuff-or-shape"
+      }
+     },
+     {
+      "t": "Its iron was once in the first gate.",
+      "g": "s",
+      "e": {
+       "g": "stuff-or-story",
+       "f": "stuff-or-shape"
+      }
+     },
+     {
+      "t": "All its wool comes from the first scarf.",
+      "g": "s",
+      "e": {
+       "g": "stuff-or-story",
+       "f": "stuff-or-shape"
+      }
+     },
+     {
+      "t": "These are the very stones that stood here.",
+      "g": "s",
+      "e": {
+       "g": "stuff-or-story",
+       "f": "stuff-or-shape"
+      }
+     },
+     {
+      "t": "Every screw in it is new.",
+      "g": "s",
+      "e": {
+       "g": "stuff-or-story",
+       "f": "stuff-or-shape"
+      }
+     },
+     {
+      "t": "They used the old bricks again.",
+      "g": "s",
+      "e": {
+       "g": "stuff-or-story",
+       "f": "stuff-or-shape"
+      }
+     },
+     {
+      "t": "There is no crumb of the first clay in it.",
+      "g": "s",
+      "e": {
+       "g": "stuff-or-story",
+       "f": "stuff-or-shape"
+      }
+     },
+     {
+      "t": "Nine of its ten strings are from last week.",
+      "g": "s",
+      "e": {
+       "g": "stuff-or-story",
+       "f": "stuff-or-shape"
+      }
+     },
+     {
+      "t": "It is still the cloth that Grandma wove.",
+      "g": "s",
+      "e": {
+       "g": "stuff-or-story",
+       "f": "stuff-or-shape"
+      }
+     },
+     {
+      "t": "You can still touch the old leather.",
+      "g": "s",
+      "e": {
+       "g": "stuff-or-story",
+       "f": "stuff-or-shape"
+      }
+     },
+     {
+      "t": "There was never a day without it.",
+      "g": "g",
+      "e": {
+       "s": "stuff-or-story",
+       "f": "story-or-shape"
+      }
+     },
+     {
+      "t": "It never left the harbor in all those years.",
+      "g": "g",
+      "e": {
+       "s": "stuff-or-story",
+       "f": "story-or-shape"
+      }
+     },
+     {
+      "t": "Each owner handed it on to the next.",
+      "g": "g",
+      "e": {
+       "s": "stuff-or-story",
+       "f": "story-or-shape"
+      }
+     },
+     {
+      "t": "It was mended on Monday and out again on Tuesday.",
+      "g": "g",
+      "e": {
+       "s": "stuff-or-story",
+       "f": "story-or-shape"
+      }
+     },
+     {
+      "t": "They kept it going, year after year.",
+      "g": "g",
+      "e": {
+       "s": "stuff-or-story",
+       "f": "story-or-shape"
+      }
+     },
+     {
+      "t": "For ten years there was nothing, only a heap.",
+      "g": "g",
+      "e": {
+       "s": "stuff-or-story",
+       "f": "story-or-shape"
+      }
+     },
+     {
+      "t": "Somebody looked after it all the way through.",
+      "g": "g",
+      "e": {
+       "s": "stuff-or-story",
+       "f": "story-or-shape"
+      }
+     },
+     {
+      "t": "From the first day until now nothing breaks off.",
+      "g": "g",
+      "e": {
+       "s": "stuff-or-story",
+       "f": "story-or-shape"
+      }
+     },
+     {
+      "t": "The new one was begun when the old one was long gone.",
+      "g": "g",
+      "e": {
+       "s": "stuff-or-story",
+       "f": "story-or-shape"
+      }
+     },
+     {
+      "t": "You could follow it through time like a thread.",
+      "g": "g",
+      "e": {
+       "s": "stuff-or-story",
+       "f": "story-or-shape"
+      }
+     },
+     {
+      "t": "Between the old one and this one lie five empty years.",
+      "g": "g",
+      "e": {
+       "s": "stuff-or-story",
+       "f": "story-or-shape"
+      }
+     },
+     {
+      "t": "It still sweeps as well as ever.",
+      "g": "f",
+      "e": {
+       "s": "stuff-or-shape",
+       "g": "story-or-shape"
+      }
+     },
+     {
+      "t": "It has the same curve and the same red sail.",
+      "g": "f",
+      "e": {
+       "s": "stuff-or-shape",
+       "g": "story-or-shape"
+      }
+     },
+     {
+      "t": "It sounds just as it did before.",
+      "g": "f",
+      "e": {
+       "s": "stuff-or-shape",
+       "g": "story-or-shape"
+      }
+     },
+     {
+      "t": "You could not tell the two apart.",
+      "g": "f",
+      "e": {
+       "s": "stuff-or-shape",
+       "g": "story-or-shape"
+      }
+     },
+     {
+      "t": "It still carries people across the lake.",
+      "g": "f",
+      "e": {
+       "s": "stuff-or-shape",
+       "g": "story-or-shape"
+      }
+     },
+     {
+      "t": "The pattern is the same, stitch for stitch.",
+      "g": "f",
+      "e": {
+       "s": "stuff-or-shape",
+       "g": "story-or-shape"
+      }
+     },
+     {
+      "t": "It still opens the garden gate.",
+      "g": "f",
+      "e": {
+       "s": "stuff-or-shape",
+       "g": "story-or-shape"
+      }
+     },
+     {
+      "t": "It used to be a door, and now one eats at it.",
+      "g": "f",
+      "e": {
+       "s": "stuff-or-shape",
+       "g": "story-or-shape"
+      }
+     },
+     {
+      "t": "With the blue paint it looks quite different.",
+      "g": "f",
+      "e": {
+       "s": "stuff-or-shape",
+       "g": "story-or-shape"
+      }
+     },
+     {
+      "t": "It keeps the rain off, as it always did.",
+      "g": "f",
+      "e": {
+       "s": "stuff-or-shape",
+       "g": "story-or-shape"
+      }
+     },
+     {
+      "t": "It is as tall and as crooked as the first one.",
+      "g": "f",
+      "e": {
+       "s": "stuff-or-shape",
+       "g": "story-or-shape"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-this-view-say",
+   "can": "says",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "says",
+    "items": [
+     {
+      "id": "boat1",
+      "show": "One view: it is the same one as long as it is made of the same stuff. All the planks of the boat in the harbor were changed, one by one. From the old ones somebody built a second boat in the shed.",
+      "a": "in the shed",
+      "no": {
+       "in the harbor": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "boat2",
+      "show": "One view: it is the same one as long as it goes on without a gap. All the planks of the boat in the harbor were changed, one by one. From the old ones somebody built a second boat in the shed.",
+      "a": "in the harbor",
+      "no": {
+       "in the shed": "the-other-view",
+       "nowhere": "view-is-not-used"
+      }
+     },
+     {
+      "id": "boat3",
+      "show": "One view: it is the same one as long as it is made of the same stuff. Over the years every plank of the boat was changed for a new one. It was in use all the time.",
+      "a": "no",
+      "no": {
+       "yes": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "boat4",
+      "show": "One view: it is the same one as long as it goes on without a gap. The boat was taken apart. For three years its parts lay in boxes. Then the very same parts were put together again.",
+      "a": "no",
+      "no": {
+       "yes": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "wagon1",
+      "show": "One view: it is the same one as long as it is made of the same stuff. All the boards of the wagon in the yard were changed, one by one. From the old ones somebody built a second wagon in the barn.",
+      "a": "in the barn",
+      "no": {
+       "in the yard": "the-other-view",
+       "nowhere": "view-is-not-used"
+      }
+     },
+     {
+      "id": "wagon2",
+      "show": "One view: it is the same one as long as it goes on without a gap. All the boards of the wagon in the yard were changed, one by one. From the old ones somebody built a second wagon in the barn.",
+      "a": "in the yard",
+      "no": {
+       "in the barn": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "wagon3",
+      "show": "One view: it is the same one as long as it is made of the same stuff. The wagon was taken apart. For three years its parts lay in boxes. Then the very same parts were put together again.",
+      "a": "yes",
+      "no": {
+       "no": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "wagon4",
+      "show": "One view: it is the same one as long as it goes on without a gap. Over the years every board of the wagon was changed for a new one. It was in use all the time.",
+      "a": "yes",
+      "no": {
+       "no": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "quilt1",
+      "show": "One view: it is the same one as long as it is made of the same stuff. All the patches of the quilt on the bed were changed, one by one. From the old ones somebody built a second quilt in the attic.",
+      "a": "in the attic",
+      "no": {
+       "on the bed": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "quilt2",
+      "show": "One view: it is the same one as long as it goes on without a gap. All the patches of the quilt on the bed were changed, one by one. From the old ones somebody built a second quilt in the attic.",
+      "a": "on the bed",
+      "no": {
+       "in the attic": "the-other-view",
+       "nowhere": "view-is-not-used"
+      }
+     },
+     {
+      "id": "quilt3",
+      "show": "One view: it is the same one as long as it is made of the same stuff. Over the years every patch of the quilt was changed for a new one. It was in use all the time.",
+      "a": "no",
+      "no": {
+       "yes": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "quilt4",
+      "show": "One view: it is the same one as long as it goes on without a gap. The quilt was taken apart. For three years its parts lay in boxes. Then the very same parts were put together again.",
+      "a": "no",
+      "no": {
+       "yes": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "clock1",
+      "show": "One view: it is the same one as long as it is made of the same stuff. All the parts of the clock on the tower were changed, one by one. From the old ones somebody built a second clock in the cellar.",
+      "a": "in the cellar",
+      "no": {
+       "on the tower": "the-other-view",
+       "nowhere": "view-is-not-used"
+      }
+     },
+     {
+      "id": "clock2",
+      "show": "One view: it is the same one as long as it goes on without a gap. All the parts of the clock on the tower were changed, one by one. From the old ones somebody built a second clock in the cellar.",
+      "a": "on the tower",
+      "no": {
+       "in the cellar": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "clock3",
+      "show": "One view: it is the same one as long as it is made of the same stuff. The clock was taken apart. For three years its parts lay in boxes. Then the very same parts were put together again.",
+      "a": "yes",
+      "no": {
+       "no": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "clock4",
+      "show": "One view: it is the same one as long as it goes on without a gap. Over the years every part of the clock was changed for a new one. It was in use all the time.",
+      "a": "yes",
+      "no": {
+       "no": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "fence1",
+      "show": "One view: it is the same one as long as it is made of the same stuff. All the slats of the fence by the road were changed, one by one. From the old ones somebody built a second fence by the brook.",
+      "a": "by the brook",
+      "no": {
+       "by the road": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "fence2",
+      "show": "One view: it is the same one as long as it goes on without a gap. All the slats of the fence by the road were changed, one by one. From the old ones somebody built a second fence by the brook.",
+      "a": "by the road",
+      "no": {
+       "by the brook": "the-other-view",
+       "nowhere": "view-is-not-used"
+      }
+     },
+     {
+      "id": "fence3",
+      "show": "One view: it is the same one as long as it is made of the same stuff. Over the years every slat of the fence was changed for a new one. It was in use all the time.",
+      "a": "no",
+      "no": {
+       "yes": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "fence4",
+      "show": "One view: it is the same one as long as it goes on without a gap. The fence was taken apart. For three years its parts lay in boxes. Then the very same parts were put together again.",
+      "a": "no",
+      "no": {
+       "yes": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "bridge1",
+      "show": "One view: it is the same one as long as it is made of the same stuff. All the beams of the bridge over the stream were changed, one by one. From the old ones somebody built a second bridge in the park.",
+      "a": "in the park",
+      "no": {
+       "over the stream": "the-other-view",
+       "nowhere": "view-is-not-used"
+      }
+     },
+     {
+      "id": "bridge2",
+      "show": "One view: it is the same one as long as it goes on without a gap. All the beams of the bridge over the stream were changed, one by one. From the old ones somebody built a second bridge in the park.",
+      "a": "over the stream",
+      "no": {
+       "in the park": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "bridge3",
+      "show": "One view: it is the same one as long as it is made of the same stuff. The bridge was taken apart. For three years its parts lay in boxes. Then the very same parts were put together again.",
+      "a": "yes",
+      "no": {
+       "no": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "bridge4",
+      "show": "One view: it is the same one as long as it goes on without a gap. Over the years every beam of the bridge was changed for a new one. It was in use all the time.",
+      "a": "yes",
+      "no": {
+       "no": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "bike1",
+      "show": "One view: it is the same one as long as it is made of the same stuff. All the parts of the bike by the door were changed, one by one. From the old ones somebody built a second bike in the garage.",
+      "a": "in the garage",
+      "no": {
+       "by the door": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "bike2",
+      "show": "One view: it is the same one as long as it goes on without a gap. All the parts of the bike by the door were changed, one by one. From the old ones somebody built a second bike in the garage.",
+      "a": "by the door",
+      "no": {
+       "in the garage": "the-other-view",
+       "nowhere": "view-is-not-used"
+      }
+     },
+     {
+      "id": "bike3",
+      "show": "One view: it is the same one as long as it is made of the same stuff. Over the years every part of the bike was changed for a new one. It was in use all the time.",
+      "a": "no",
+      "no": {
+       "yes": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "bike4",
+      "show": "One view: it is the same one as long as it goes on without a gap. The bike was taken apart. For three years its parts lay in boxes. Then the very same parts were put together again.",
+      "a": "no",
+      "no": {
+       "yes": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "guitar1",
+      "show": "One view: it is the same one as long as it is made of the same stuff. All the parts of the guitar on the stage were changed, one by one. From the old ones somebody built a second guitar in the closet.",
+      "a": "in the closet",
+      "no": {
+       "on the stage": "the-other-view",
+       "nowhere": "view-is-not-used"
+      }
+     },
+     {
+      "id": "guitar2",
+      "show": "One view: it is the same one as long as it goes on without a gap. All the parts of the guitar on the stage were changed, one by one. From the old ones somebody built a second guitar in the closet.",
+      "a": "on the stage",
+      "no": {
+       "in the closet": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "guitar3",
+      "show": "One view: it is the same one as long as it is made of the same stuff. The guitar was taken apart. For three years its parts lay in boxes. Then the very same parts were put together again.",
+      "a": "yes",
+      "no": {
+       "no": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "guitar4",
+      "show": "One view: it is the same one as long as it goes on without a gap. Over the years every part of the guitar was changed for a new one. It was in use all the time.",
+      "a": "yes",
+      "no": {
+       "no": "the-other-view",
+       "the story does not say enough": "view-is-not-used"
+      }
+     },
+     {
+      "id": "boat5",
+      "show": "One view: it is the same one as long as it goes on without a gap. Every plank of the boat is an old one. Nobody knows whether it lay in pieces for a while.",
+      "a": "the story does not say enough",
+      "no": {
+       "yes": "the-other-view",
+       "no": "fills-the-gap-by-guessing"
+      }
+     },
+     {
+      "id": "wagon5",
+      "show": "One view: it is the same one as long as it is made of the same stuff. The wagon was in use every day for a hundred years. Nobody knows whether any board was ever changed.",
+      "a": "the story does not say enough",
+      "no": {
+       "yes": "the-other-view",
+       "no": "fills-the-gap-by-guessing"
+      }
+     },
+     {
+      "id": "quilt5",
+      "show": "One view: it is the same one as long as it goes on without a gap. Every patch of the quilt is an old one. Nobody knows whether it lay in pieces for a while.",
+      "a": "the story does not say enough",
+      "no": {
+       "yes": "the-other-view",
+       "no": "fills-the-gap-by-guessing"
+      }
+     },
+     {
+      "id": "clock5",
+      "show": "One view: it is the same one as long as it is made of the same stuff. The clock was in use every day for a hundred years. Nobody knows whether any part was ever changed.",
+      "a": "the story does not say enough",
+      "no": {
+       "yes": "the-other-view",
+       "no": "fills-the-gap-by-guessing"
+      }
+     },
+     {
+      "id": "fence5",
+      "show": "One view: it is the same one as long as it goes on without a gap. Every slat of the fence is an old one. Nobody knows whether it lay in pieces for a while.",
+      "a": "the story does not say enough",
+      "no": {
+       "yes": "the-other-view",
+       "no": "fills-the-gap-by-guessing"
+      }
+     },
+     {
+      "id": "bridge5",
+      "show": "One view: it is the same one as long as it is made of the same stuff. The bridge was in use every day for a hundred years. Nobody knows whether any beam was ever changed.",
+      "a": "the story does not say enough",
+      "no": {
+       "yes": "the-other-view",
+       "no": "fills-the-gap-by-guessing"
+      }
+     },
+     {
+      "id": "bike5",
+      "show": "One view: it is the same one as long as it goes on without a gap. Every part of the bike is an old one. Nobody knows whether it lay in pieces for a while.",
+      "a": "the story does not say enough",
+      "no": {
+       "yes": "the-other-view",
+       "no": "fills-the-gap-by-guessing"
+      }
+     },
+     {
+      "id": "guitar5",
+      "show": "One view: it is the same one as long as it is made of the same stuff. The guitar was in use every day for a hundred years. Nobody knows whether any part was ever changed.",
+      "a": "the story does not say enough",
+      "no": {
+       "yes": "the-other-view",
+       "no": "fills-the-gap-by-guessing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-piece-at-a-time",
+   "can": "swap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "thing": [
+      "a boat",
+      "a tower",
+      "a little house",
+      "a robot"
+     ],
+     "name": [
+      "Star",
+      "Old Tom",
+      "Lucky",
+      "Number One"
+     ]
+    }
+   },
+   "materials": "about ten blocks in one color and ten in another color; or two colors of paper shapes | a strip of paper with a line from yes to no",
+   "setup": "your child builds {thing} from ten pieces of one color and gives it a name, such as {name}",
+   "ask": "take out one piece, put in one of the other color; lay the old piece aside | each time ask: is it still {name}? each of you puts a finger on the line between yes and no | go on until all ten are new | ask: did your finger move? at which piece, and why there? | now build a second one from the old pieces, in the same shape | ask: where is {name} now? | each of you gives the best reason for one of the two, then for the other one | ask: which would you want in a museum? which would you play on with? is that the same question?",
+   "watch": [
+    {
+     "see": "says yes to the end and gives a reason",
+     "means": "goes by the slow change",
+     "next": "ask: and what do you say to the pile of old pieces?"
+    },
+    {
+     "see": "says no from the first piece on",
+     "means": "goes strictly by the stuff",
+     "next": "ask: is a bike with a new bell another bike?"
+    },
+    {
+     "see": "tips over at the half",
+     "means": "half is a place where one can hold on",
+     "next": "ask: why does one more piece change so much?"
+    },
+    {
+     "see": "says: both of them!",
+     "means": "a thought that thinkers have had, too",
+     "next": "ask: can one thing be in two places at once?"
+    },
+    {
+     "see": "asks for the right answer",
+     "means": "would like it settled",
+     "next": "say: people have argued about it for about two thousand years; which reason holds best for you?"
+    }
+   ],
+   "safety": "small blocks: away from a child under 3 or one who mouths things"
+  },
+  {
+   "id": "a-label-for-the-museum",
+   "can": "label",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a fire engine from long ago",
+      "facts": "new tires, new paint, the first engine; twenty years in a barn",
+      "one": "fire engine; engine from the first day, tires and paint new; stood still for twenty years"
+     },
+     {
+      "thing": "the violin of a famous player",
+      "facts": "the body is old; strings, bow and pegs have been changed many times",
+      "one": "violin; body as the player had it; strings, bow and pegs changed since then"
+     },
+     {
+      "thing": "a wooden temple that is taken down and built anew, in the same shape, again and again",
+      "facts": "the wood is new; the plan and the way of building are very old",
+      "one": "temple, built after a very old plan; the wood is new"
+     },
+     {
+      "thing": "a school that moved into a new building",
+      "facts": "the name, the teachers and the children came along; the old house is a shop today",
+      "one": "the school goes on; the house is new; the first house still stands and is a shop"
+     }
+    ]
+   },
+   "materials": "slips of paper, pencil",
+   "setup": "you run a museum; this comes in: {thing} | what is known: {facts}",
+   "ask": "a visitor asks: is that the real one? | your child writes a label that is wholly true and hides nothing: what is old, what is new, was there a gap? | one label: {one} | you are the visitor and ask: so is it the old one or not? | your child answers with a reason: I go by ... | ask: does the word real mean the same to each visitor?",
+   "watch": [
+    {
+     "see": "names what is old and what is new",
+     "means": "can tell the facts apart from the open question",
+     "next": "ask: which facts would all visitors agree on?"
+    },
+    {
+     "see": "writes only: real",
+     "means": "a short label is tempting",
+     "next": "ask: would a visitor feel fooled on hearing about the new parts?"
+    },
+    {
+     "see": "writes: fake",
+     "means": "goes by the new parts",
+     "next": "ask: did somebody want to fool people here?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "slowly-or-all-at-once",
+   "can": "how",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a broom",
+      "slow": "first it gets a new head, years later a new handle",
+      "fast": "on one day it gets a new head and a new handle"
+     },
+     {
+      "thing": "a choir",
+      "slow": "each year two singers leave and two new ones come, until all are new",
+      "fast": "on one day all leave, and quite new people take the name"
+     },
+     {
+      "thing": "a song",
+      "slow": "each singer changes one word, until every word is another one",
+      "fast": "somebody writes wholly new words to the old tune"
+     },
+     {
+      "thing": "a village",
+      "slow": "house after house is built anew over two hundred years",
+      "fast": "everybody moves, and builds a village of the same name ten miles away"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "think of {thing} | first way: {slow} | second way: {fast}",
+   "ask": "ask for each way: is it still the same one? | write the two answers side by side | ask: at the end nearly everything is new both times; so why might one answer differently? | your child finds what makes the difference: is it the slowness, that new and old were there together, or that somebody handed it on? | test it: change just that one thing and ask again | ask: does it work for something of your own, too: a team, a game, a street?",
+   "watch": [
+    {
+     "see": "finds: the new ones learned it from the old ones",
+     "means": "goes by what is handed on",
+     "next": "ask: could that happen in one day, too?"
+    },
+    {
+     "see": "gives the same answer to both",
+     "means": "can be right",
+     "next": "ask: which reason holds for both?"
+    },
+    {
+     "see": "says: it depends",
+     "means": "a good beginning",
+     "next": "ask: on what? try to say it in one word"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what makes a person the same; memory and body": "what-makes-you-you",
+  "which ship is the true one": "open; never scored",
+  "teams and rivers through time": "what-makes-you-you has the card"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ship_of_Theseus (opened: Plutarch, Hobbes 1655)",
+  "https://plato.stanford.edu/entries/identity-time/ (opened in part: views differ)",
+  "https://cordis.europa.eu/article/id/24286 (opened by the batch of what-makes-you-you: cells in the outer brain as old as the person)",
+  "each answer of the second game follows from the view named in the item"
+ ],
+ "lines": {
+  "goby": "is it still the old one? what does this reason go by?",
+  "goby.s": "it speaks of the material or the parts",
+  "goby.g": "it speaks of the time from then to now, and whether there is a gap in it",
+  "goby.f": "it speaks of how it looks, sounds or works",
+  "says.boat1": "where is the old boat, by this view?",
+  "says.boat1.why": "the old stuff is in the shed now; for this view it does not matter that the other one went on without a gap",
+  "says.boat2": "where is the old boat, by this view?",
+  "says.boat2.why": "the one in the harbor was there all the time, day after day; the other one began when it was put together",
+  "says.boat3": "is it still the old boat, by this view?",
+  "says.boat3.why": "nothing of the old stuff is left in it; for this view it does not matter that it was always in use",
+  "says.boat4": "is it still the old boat, by this view?",
+  "says.boat4.why": "for three years there was no such thing, only parts in boxes; that is a gap",
+  "says.wagon1": "where is the old wagon, by this view?",
+  "says.wagon1.why": "the old stuff is in the barn now; for this view it does not matter that the other one went on without a gap",
+  "says.wagon2": "where is the old wagon, by this view?",
+  "says.wagon2.why": "the one in the yard was there all the time, day after day; the other one began when it was put together",
+  "says.wagon3": "is it still the old wagon, by this view?",
+  "says.wagon3.why": "every part is the old part; for this view the three years in boxes do not matter",
+  "says.wagon4": "is it still the old wagon, by this view?",
+  "says.wagon4.why": "there was never a gap; for this view new parts do not matter",
+  "says.quilt1": "where is the old quilt, by this view?",
+  "says.quilt1.why": "the old stuff is in the attic now; for this view it does not matter that the other one went on without a gap",
+  "says.quilt2": "where is the old quilt, by this view?",
+  "says.quilt2.why": "the one on the bed was there all the time, day after day; the other one began when it was put together",
+  "says.quilt3": "is it still the old quilt, by this view?",
+  "says.quilt3.why": "nothing of the old stuff is left in it; for this view it does not matter that it was always in use",
+  "says.quilt4": "is it still the old quilt, by this view?",
+  "says.quilt4.why": "for three years there was no such thing, only parts in boxes; that is a gap",
+  "says.clock1": "where is the old clock, by this view?",
+  "says.clock1.why": "the old stuff is in the cellar now; for this view it does not matter that the other one went on without a gap",
+  "says.clock2": "where is the old clock, by this view?",
+  "says.clock2.why": "the one on the tower was there all the time, day after day; the other one began when it was put together",
+  "says.clock3": "is it still the old clock, by this view?",
+  "says.clock3.why": "every part is the old part; for this view the three years in boxes do not matter",
+  "says.clock4": "is it still the old clock, by this view?",
+  "says.clock4.why": "there was never a gap; for this view new parts do not matter",
+  "says.fence1": "where is the old fence, by this view?",
+  "says.fence1.why": "the old stuff is by the brook now; for this view it does not matter that the other one went on without a gap",
+  "says.fence2": "where is the old fence, by this view?",
+  "says.fence2.why": "the one by the road was there all the time, day after day; the other one began when it was put together",
+  "says.fence3": "is it still the old fence, by this view?",
+  "says.fence3.why": "nothing of the old stuff is left in it; for this view it does not matter that it was always in use",
+  "says.fence4": "is it still the old fence, by this view?",
+  "says.fence4.why": "for three years there was no such thing, only parts in boxes; that is a gap",
+  "says.bridge1": "where is the old bridge, by this view?",
+  "says.bridge1.why": "the old stuff is in the park now; for this view it does not matter that the other one went on without a gap",
+  "says.bridge2": "where is the old bridge, by this view?",
+  "says.bridge2.why": "the one over the stream was there all the time, day after day; the other one began when it was put together",
+  "says.bridge3": "is it still the old bridge, by this view?",
+  "says.bridge3.why": "every part is the old part; for this view the three years in boxes do not matter",
+  "says.bridge4": "is it still the old bridge, by this view?",
+  "says.bridge4.why": "there was never a gap; for this view new parts do not matter",
+  "says.bike1": "where is the old bike, by this view?",
+  "says.bike1.why": "the old stuff is in the garage now; for this view it does not matter that the other one went on without a gap",
+  "says.bike2": "where is the old bike, by this view?",
+  "says.bike2.why": "the one by the door was there all the time, day after day; the other one began when it was put together",
+  "says.bike3": "is it still the old bike, by this view?",
+  "says.bike3.why": "nothing of the old stuff is left in it; for this view it does not matter that it was always in use",
+  "says.bike4": "is it still the old bike, by this view?",
+  "says.bike4.why": "for three years there was no such thing, only parts in boxes; that is a gap",
+  "says.guitar1": "where is the old guitar, by this view?",
+  "says.guitar1.why": "the old stuff is in the closet now; for this view it does not matter that the other one went on without a gap",
+  "says.guitar2": "where is the old guitar, by this view?",
+  "says.guitar2.why": "the one on the stage was there all the time, day after day; the other one began when it was put together",
+  "says.guitar3": "is it still the old guitar, by this view?",
+  "says.guitar3.why": "every part is the old part; for this view the three years in boxes do not matter",
+  "says.guitar4": "is it still the old guitar, by this view?",
+  "says.guitar4.why": "there was never a gap; for this view new parts do not matter",
+  "says.boat5": "is it still the old boat, by this view?",
+  "says.boat5.why": "for this view one has to know whether there was a gap, and nobody knows; that the parts are old is what the other view asks",
+  "says.wagon5": "is it still the old wagon, by this view?",
+  "says.wagon5.why": "for this view one has to know what it is made of now, and nobody knows; that it was always in use is what the other view asks",
+  "says.quilt5": "is it still the old quilt, by this view?",
+  "says.quilt5.why": "for this view one has to know whether there was a gap, and nobody knows; that the parts are old is what the other view asks",
+  "says.clock5": "is it still the old clock, by this view?",
+  "says.clock5.why": "for this view one has to know what it is made of now, and nobody knows; that it was always in use is what the other view asks",
+  "says.fence5": "is it still the old fence, by this view?",
+  "says.fence5.why": "for this view one has to know whether there was a gap, and nobody knows; that the parts are old is what the other view asks",
+  "says.bridge5": "is it still the old bridge, by this view?",
+  "says.bridge5.why": "for this view one has to know what it is made of now, and nobody knows; that it was always in use is what the other view asks",
+  "says.bike5": "is it still the old bike, by this view?",
+  "says.bike5.why": "for this view one has to know whether there was a gap, and nobody knows; that the parts are old is what the other view asks",
+  "says.guitar5": "is it still the old guitar, by this view?",
+  "says.guitar5.why": "for this view one has to know what it is made of now, and nobody knows; that it was always in use is what the other view asks"
+ }
+}

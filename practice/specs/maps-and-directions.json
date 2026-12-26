@@ -1,0 +1,1087 @@
+{
+ "topic": "maps-and-directions",
+ "understand": {
+  "two": "north, south, east and west stay fixed; left and right turn with you",
+  "full": "a good direction says which way and where to stop",
+  "back": "the way back: last part first, and each part turned round",
+  "cancel": "steps north and south cancel out, east and west too",
+  "grid": "on straight streets all ways that never turn back are equally long",
+  "scale": "the scale says how much one inch stands for",
+  "map": "a map leaves things out; the key tells what the signs mean",
+  "safe": "a map or a way with your real home on it is not for strangers, and a child does not walk a route alone"
+ },
+ "can": {
+  "route": {
+   "claim": "recognize",
+   "does": "follows a route in the head: place, facing, way back, length"
+  },
+  "clear": {
+   "claim": "recognize",
+   "does": "finds what is missing in a direction"
+  },
+  "robot": {
+   "claim": "produce",
+   "does": "gives directions that a stubborn robot can follow"
+  },
+  "short": {
+   "claim": "explain",
+   "does": "compares routes and says why one is better for somebody"
+  }
+ },
+ "errors": {
+  "forgets-the-way-back": {
+   "looks": "adds up all the steps",
+   "suggests": "may not see that north and south cancel out",
+   "next": "draw it on squared paper"
+  },
+  "swaps-two-sides": {
+   "looks": "names the opposite or another side",
+   "suggests": "left and right or east and west get mixed up",
+   "next": "north at the top: W and E stand as in the word WE"
+  },
+  "stops-after-one-turn": {
+   "looks": "does only the first turn",
+   "suggests": "two turns are a lot to hold in mind",
+   "next": "turn a small arrow of paper at each step"
+  },
+  "turns-the-other-way": {
+   "looks": "turns to the other side",
+   "suggests": "left and right change when one faces south",
+   "next": "lay the arrow in the way it is going, then turn it"
+  },
+  "forgets-to-turn": {
+   "looks": "keeps left and right as they were before",
+   "suggests": "may think that they are fixed places",
+   "next": "stand up and turn round: where is the window now?"
+  },
+  "way-there-not-back": {
+   "looks": "goes on in place of back",
+   "suggests": "has the parts, not the turning round",
+   "next": "trace it backward with a finger"
+  },
+  "keeps-the-old-order": {
+   "looks": "turns the parts round but not their order",
+   "suggests": "half of the way back is right",
+   "next": "ask: where are you standing now? which street are you on?"
+  },
+  "counts-one-side": {
+   "looks": "counts only the longer part",
+   "suggests": "may forget the second part",
+   "next": "tap each block"
+  },
+  "counts-one-off": {
+   "looks": "is off by one",
+   "suggests": "may count corners in place of blocks",
+   "next": "count the lines between the corners"
+  },
+  "goes-a-longer-way": {
+   "looks": "counts a way with a detour",
+   "suggests": "may not have looked for the shortest",
+   "next": "ask: did you ever go back?"
+  },
+  "does-not-use-the-scale": {
+   "looks": "takes a number as it stands or doubles it",
+   "suggests": "the key may be new",
+   "next": "lay a strip of one inch along the path again and again"
+  },
+  "adds-instead": {
+   "looks": "adds the inches and the miles",
+   "suggests": "may grab the two numbers",
+   "next": "ask: how long is 1 inch, really? and 2 inches?"
+  },
+  "finds-a-gap-too-many": {
+   "looks": "finds something missing where nothing is",
+   "suggests": "reads with much care",
+   "next": "try it on the drawing: could you do it?"
+  },
+  "overlooks-the-gap": {
+   "looks": "does not notice that something is missing",
+   "suggests": "fills the gap without noticing",
+   "next": "play a robot that does nothing on its own"
+  },
+  "names-another-gap": {
+   "looks": "sees a gap, but names the other one",
+   "suggests": "is on the way",
+   "next": "ask: do I know which way? do I know when to stop?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "follow-it-in-your-head",
+   "can": "route",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "route",
+    "items": [
+     {
+      "id": "q1",
+      "show": "Start at the well. Go 5 blocks north, 3 blocks east, then 2 blocks south.",
+      "a": "3 north, 3 east",
+      "no": {
+       "7 north, 3 east": "forgets-the-way-back",
+       "3 north, 3 west": "swaps-two-sides"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "Start at the mill. Go 4 blocks south, 2 blocks west, then 1 block north.",
+      "a": "3 south, 2 west",
+      "no": {
+       "5 south, 2 west": "forgets-the-way-back",
+       "3 south, 2 east": "swaps-two-sides"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "Start at the tower. Go 6 blocks east, 1 block north, then 4 blocks west.",
+      "a": "2 east, 1 north",
+      "no": {
+       "10 east, 1 north": "forgets-the-way-back",
+       "2 east, 1 south": "swaps-two-sides"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "Start at the pond. Go 7 blocks west, 4 blocks south, then 3 blocks east.",
+      "a": "4 west, 4 south",
+      "no": {
+       "10 west, 4 south": "forgets-the-way-back",
+       "4 west, 4 north": "swaps-two-sides"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "Start at the barn. Go 3 blocks north, 5 blocks west, then 1 block south.",
+      "a": "2 north, 5 west",
+      "no": {
+       "4 north, 5 west": "forgets-the-way-back",
+       "2 north, 5 east": "swaps-two-sides"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "Start at the gate. Go 8 blocks south, 2 blocks east, then 5 blocks north.",
+      "a": "3 south, 2 east",
+      "no": {
+       "13 south, 2 east": "forgets-the-way-back",
+       "3 south, 2 west": "swaps-two-sides"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "Start at the oak. Go 5 blocks east, 3 blocks south, then 4 blocks west.",
+      "a": "1 east, 3 south",
+      "no": {
+       "9 east, 3 south": "forgets-the-way-back",
+       "1 east, 3 north": "swaps-two-sides"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "Start at the fountain. Go 6 blocks west, 2 blocks north, then 2 blocks east.",
+      "a": "4 west, 2 north",
+      "no": {
+       "8 west, 2 north": "forgets-the-way-back",
+       "4 west, 2 south": "swaps-two-sides"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "Start at the bakery. Go 4 blocks north, 6 blocks east, then 3 blocks south.",
+      "a": "1 north, 6 east",
+      "no": {
+       "7 north, 6 east": "forgets-the-way-back",
+       "1 north, 6 west": "swaps-two-sides"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "Start at the statue. Go 9 blocks south, 1 block west, then 6 blocks north.",
+      "a": "3 south, 1 west",
+      "no": {
+       "15 south, 1 west": "forgets-the-way-back",
+       "3 south, 1 east": "swaps-two-sides"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "A robot rolls east. It turns left and rolls 3 blocks. It turns right and rolls 2 blocks.",
+      "a": "east",
+      "no": {
+       "north": "stops-after-one-turn",
+       "west": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "A robot rolls south. It turns right and rolls 1 block. It turns right and rolls 4 blocks.",
+      "a": "north",
+      "no": {
+       "west": "stops-after-one-turn",
+       "south": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "A robot rolls west. It turns right and rolls 2 blocks. It turns left and rolls 2 blocks.",
+      "a": "west",
+      "no": {
+       "north": "stops-after-one-turn",
+       "east": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "A robot rolls north. It turns left and rolls 4 blocks. It turns left and rolls 1 block.",
+      "a": "south",
+      "no": {
+       "west": "stops-after-one-turn",
+       "north": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "A robot rolls east. It turns right and rolls 2 blocks. It turns right and rolls 3 blocks.",
+      "a": "west",
+      "no": {
+       "south": "stops-after-one-turn",
+       "east": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "A robot rolls south. It turns left and rolls 5 blocks. It turns right and rolls 1 block.",
+      "a": "south",
+      "no": {
+       "east": "stops-after-one-turn",
+       "north": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "A robot rolls west. It turns left and rolls 3 blocks. It turns left and rolls 3 blocks.",
+      "a": "east",
+      "no": {
+       "south": "stops-after-one-turn",
+       "west": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "A robot rolls north. It turns right and rolls 1 block. It turns right and rolls 2 blocks.",
+      "a": "south",
+      "no": {
+       "east": "stops-after-one-turn",
+       "north": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "A robot rolls south. It turns left and rolls 2 blocks. It turns left and rolls 5 blocks.",
+      "a": "north",
+      "no": {
+       "east": "stops-after-one-turn",
+       "south": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "A robot rolls west. It turns right and rolls 4 blocks. It turns right and rolls 2 blocks.",
+      "a": "east",
+      "no": {
+       "north": "stops-after-one-turn",
+       "west": "turns-the-other-way"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "On a drawn town you came 3 north, then 2 east.",
+      "a": "2 west, then 3 south",
+      "no": {
+       "2 east, then 3 north": "way-there-not-back",
+       "3 south, then 2 west": "keeps-the-old-order"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "On a drawn town you came 4 west, then 1 south.",
+      "a": "1 north, then 4 east",
+      "no": {
+       "1 south, then 4 west": "way-there-not-back",
+       "4 east, then 1 north": "keeps-the-old-order"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "On a drawn town you came 2 south, then 5 west.",
+      "a": "5 east, then 2 north",
+      "no": {
+       "5 west, then 2 south": "way-there-not-back",
+       "2 north, then 5 east": "keeps-the-old-order"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "On a drawn town you came 6 east, then 3 north.",
+      "a": "3 south, then 6 west",
+      "no": {
+       "3 north, then 6 east": "way-there-not-back",
+       "6 west, then 3 south": "keeps-the-old-order"
+      }
+     },
+     {
+      "id": "q25",
+      "show": "On a drawn town you came 1 north, then 4 west.",
+      "a": "4 east, then 1 south",
+      "no": {
+       "4 west, then 1 north": "way-there-not-back",
+       "1 south, then 4 east": "keeps-the-old-order"
+      }
+     },
+     {
+      "id": "q26",
+      "show": "On a drawn town you came 5 south, then 2 east.",
+      "a": "2 west, then 5 north",
+      "no": {
+       "2 east, then 5 south": "way-there-not-back",
+       "5 north, then 2 west": "keeps-the-old-order"
+      }
+     },
+     {
+      "id": "q27",
+      "show": "On a drawn town you came 3 east, then 3 south.",
+      "a": "3 north, then 3 west",
+      "no": {
+       "3 south, then 3 east": "way-there-not-back",
+       "3 west, then 3 north": "keeps-the-old-order"
+      }
+     },
+     {
+      "id": "q28",
+      "show": "On a drawn town you came 2 west, then 6 north.",
+      "a": "6 south, then 2 east",
+      "no": {
+       "6 north, then 2 west": "way-there-not-back",
+       "2 east, then 6 south": "keeps-the-old-order"
+      }
+     },
+     {
+      "id": "q29",
+      "show": "On a drawn town the library is 4 blocks east and 3 blocks north of the pond. All streets run straight, and you may only walk on streets.",
+      "a": "7 blocks",
+      "no": {
+       "8 blocks": "counts-one-off",
+       "9 blocks": "goes-a-longer-way"
+      }
+     },
+     {
+      "id": "q30",
+      "show": "On a drawn town the harbor is 2 blocks west and 6 blocks south of the pond. All streets run straight, and you may only walk on streets.",
+      "a": "8 blocks",
+      "no": {
+       "6 blocks": "counts-one-side",
+       "7 blocks": "counts-one-off"
+      }
+     },
+     {
+      "id": "q31",
+      "show": "On a drawn town the theater is 5 blocks north and 5 blocks east of the pond. All streets run straight, and you may only walk on streets.",
+      "a": "10 blocks",
+      "no": {
+       "5 blocks": "counts-one-side",
+       "11 blocks": "counts-one-off"
+      }
+     },
+     {
+      "id": "q32",
+      "show": "On a drawn town the market is 7 blocks south and 1 block west of the pond. All streets run straight, and you may only walk on streets.",
+      "a": "8 blocks",
+      "no": {
+       "9 blocks": "counts-one-off",
+       "10 blocks": "goes-a-longer-way"
+      }
+     },
+     {
+      "id": "q33",
+      "show": "On a drawn town the zoo is 3 blocks west and 5 blocks north of the pond. All streets run straight, and you may only walk on streets.",
+      "a": "8 blocks",
+      "no": {
+       "5 blocks": "counts-one-side",
+       "7 blocks": "counts-one-off"
+      }
+     },
+     {
+      "id": "q34",
+      "show": "On a drawn town the station is 6 blocks east and 2 blocks south of the pond. All streets run straight, and you may only walk on streets.",
+      "a": "8 blocks",
+      "no": {
+       "6 blocks": "counts-one-side",
+       "9 blocks": "counts-one-off"
+      }
+     },
+     {
+      "id": "q35",
+      "show": "The key of a map says: 1 inch on the map stands for 2 miles. The path is 3 inches long on the map.",
+      "a": "6 miles",
+      "no": {
+       "9 miles": "does-not-use-the-scale",
+       "12 miles": "does-not-use-the-scale"
+      }
+     },
+     {
+      "id": "q36",
+      "show": "The key of a map says: 1 inch on the map stands for 5 miles. The path is 4 inches long on the map.",
+      "a": "20 miles",
+      "no": {
+       "9 miles": "adds-instead",
+       "5 miles": "does-not-use-the-scale"
+      }
+     },
+     {
+      "id": "q37",
+      "show": "The key of a map says: 2 inches on the map stand for 10 steps. The path is 6 inches long on the map.",
+      "a": "30 steps",
+      "no": {
+       "10 steps": "does-not-use-the-scale",
+       "60 steps": "does-not-use-the-scale"
+      }
+     },
+     {
+      "id": "q38",
+      "show": "The key of a map says: 1 inch on the map stands for 100 feet. The path is 7 inches long on the map.",
+      "a": "700 feet",
+      "no": {
+       "107 feet": "adds-instead",
+       "1400 feet": "does-not-use-the-scale"
+      }
+     },
+     {
+      "id": "q39",
+      "show": "The key of a map says: 2 inches on the map stand for 3 miles. The path is 8 inches long on the map.",
+      "a": "12 miles",
+      "no": {
+       "11 miles": "adds-instead",
+       "3 miles": "does-not-use-the-scale"
+      }
+     },
+     {
+      "id": "q40",
+      "show": "The key of a map says: 3 inches on the map stand for 30 steps. The path is 9 inches long on the map.",
+      "a": "90 steps",
+      "no": {
+       "30 steps": "does-not-use-the-scale",
+       "270 steps": "does-not-use-the-scale"
+      }
+     },
+     {
+      "id": "q41",
+      "show": "You walk north. The mill is on your left. You turn round and walk back south.",
+      "a": "On your right",
+      "no": {
+       "On your left": "forgets-to-turn",
+       "Behind you": "swaps-two-sides"
+      }
+     },
+     {
+      "id": "q42",
+      "show": "You and Ana face each other. Ana points to her left.",
+      "a": "Your right",
+      "no": {
+       "Your left": "forgets-to-turn",
+       "Behind you": "swaps-two-sides"
+      }
+     },
+     {
+      "id": "q43",
+      "show": "You ride south. The lake lies east of the road.",
+      "a": "On the left",
+      "no": {
+       "On the right": "turns-the-other-way",
+       "In front of you": "swaps-two-sides"
+      }
+     },
+     {
+      "id": "q44",
+      "show": "The helper by phone says: \"Turn left at the bridge.\" You came from the other side of the bridge than she thinks.",
+      "a": "From which side, please?",
+      "no": {
+       "Left is always left.": "forgets-to-turn",
+       "I will just guess.": "swaps-two-sides"
+      }
+     },
+     {
+      "id": "q45",
+      "show": "Two people walk to the drawn castle. One goes 3 north, 2 east. One goes 2 east, 3 north.",
+      "a": "At the same corner",
+      "no": {
+       "Two blocks apart": "keeps-the-old-order",
+       "Five blocks apart": "swaps-two-sides"
+      }
+     },
+     {
+      "id": "q46",
+      "show": "Go 2 north, 2 east, 2 south, 2 west on a drawn town.",
+      "a": "Where you began",
+      "no": {
+       "Eight blocks away": "forgets-the-way-back",
+       "Two blocks away": "counts-one-off"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-missing",
+   "can": "clear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "dir",
+    "groups": {
+     "o": "nothing is missing",
+     "f": "where to stop is missing",
+     "s": "which way is missing"
+    },
+    "items": [
+     {
+      "t": "Go 3 blocks north.",
+      "g": "o",
+      "e": {
+       "f": "finds-a-gap-too-many",
+       "s": "finds-a-gap-too-many"
+      }
+     },
+     {
+      "t": "Walk east until you reach the bridge.",
+      "g": "o",
+      "e": {
+       "f": "finds-a-gap-too-many",
+       "s": "finds-a-gap-too-many"
+      }
+     },
+     {
+      "t": "Turn left at the church and go 1 block.",
+      "g": "o",
+      "e": {
+       "f": "finds-a-gap-too-many",
+       "s": "finds-a-gap-too-many"
+      }
+     },
+     {
+      "t": "Take the second street on the right and go to its end.",
+      "g": "o",
+      "e": {
+       "f": "finds-a-gap-too-many",
+       "s": "finds-a-gap-too-many"
+      }
+     },
+     {
+      "t": "Go south as far as the pond.",
+      "g": "o",
+      "e": {
+       "f": "finds-a-gap-too-many",
+       "s": "finds-a-gap-too-many"
+      }
+     },
+     {
+      "t": "Turn to face west, then take 10 steps.",
+      "g": "o",
+      "e": {
+       "f": "finds-a-gap-too-many",
+       "s": "finds-a-gap-too-many"
+      }
+     },
+     {
+      "t": "Follow the river north to the mill.",
+      "g": "o",
+      "e": {
+       "f": "finds-a-gap-too-many",
+       "s": "finds-a-gap-too-many"
+      }
+     },
+     {
+      "t": "With the tower behind you, walk 5 steps ahead.",
+      "g": "o",
+      "e": {
+       "f": "finds-a-gap-too-many",
+       "s": "finds-a-gap-too-many"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Go right along the wall until the wall ends.",
+      "g": "o",
+      "e": {
+       "f": "finds-a-gap-too-many",
+       "s": "finds-a-gap-too-many"
+      }
+     },
+     {
+      "t": "From the oak go 2 blocks south.",
+      "g": "o",
+      "e": {
+       "f": "finds-a-gap-too-many",
+       "s": "finds-a-gap-too-many"
+      }
+     },
+     {
+      "t": "Cross the bridge, then go left to the first house.",
+      "g": "o",
+      "e": {
+       "f": "finds-a-gap-too-many",
+       "s": "finds-a-gap-too-many"
+      }
+     },
+     {
+      "t": "Go up the stairs and stop at the third door on the left.",
+      "g": "o",
+      "e": {
+       "f": "finds-a-gap-too-many",
+       "s": "finds-a-gap-too-many"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Go north for a while.",
+      "g": "f",
+      "e": {
+       "o": "overlooks-the-gap",
+       "s": "names-another-gap"
+      }
+     },
+     {
+      "t": "Turn right and keep walking.",
+      "g": "f",
+      "e": {
+       "o": "overlooks-the-gap",
+       "s": "names-another-gap"
+      }
+     },
+     {
+      "t": "Walk toward the hill for some time.",
+      "g": "f",
+      "e": {
+       "o": "overlooks-the-gap",
+       "s": "names-another-gap"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Head west, not too far.",
+      "g": "f",
+      "e": {
+       "o": "overlooks-the-gap",
+       "s": "names-another-gap"
+      }
+     },
+     {
+      "t": "Take the street on the left and go on.",
+      "g": "f",
+      "e": {
+       "o": "overlooks-the-gap",
+       "s": "names-another-gap"
+      }
+     },
+     {
+      "t": "Go south a few blocks.",
+      "g": "f",
+      "e": {
+       "o": "overlooks-the-gap",
+       "s": "names-another-gap"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Turn left at the church, then go a little way.",
+      "g": "f",
+      "e": {
+       "o": "overlooks-the-gap",
+       "s": "names-another-gap"
+      }
+     },
+     {
+      "t": "Follow the river north.",
+      "g": "f",
+      "e": {
+       "o": "overlooks-the-gap",
+       "s": "names-another-gap"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Go straight on past the shop.",
+      "g": "f",
+      "e": {
+       "o": "overlooks-the-gap",
+       "s": "names-another-gap"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Face east and walk, but not all day.",
+      "g": "f",
+      "e": {
+       "o": "overlooks-the-gap",
+       "s": "names-another-gap"
+      }
+     },
+     {
+      "t": "Go down the long road on the right.",
+      "g": "f",
+      "e": {
+       "o": "overlooks-the-gap",
+       "s": "names-another-gap"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Walk away from the tower for a bit.",
+      "g": "f",
+      "e": {
+       "o": "overlooks-the-gap",
+       "s": "names-another-gap"
+      }
+     },
+     {
+      "t": "Go 3 blocks.",
+      "g": "s",
+      "e": {
+       "o": "overlooks-the-gap",
+       "f": "names-another-gap"
+      }
+     },
+     {
+      "t": "Turn at the church and go 1 block.",
+      "g": "s",
+      "e": {
+       "o": "overlooks-the-gap",
+       "f": "names-another-gap"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Take 10 steps from the oak.",
+      "g": "s",
+      "e": {
+       "o": "overlooks-the-gap",
+       "f": "names-another-gap"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Walk 2 blocks, turn, walk 2 more.",
+      "g": "s",
+      "e": {
+       "o": "overlooks-the-gap",
+       "f": "names-another-gap"
+      }
+     },
+     {
+      "t": "Go along the river for 4 blocks.",
+      "g": "s",
+      "e": {
+       "o": "overlooks-the-gap",
+       "f": "names-another-gap"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "At the crossing take the other street to its end.",
+      "g": "s",
+      "e": {
+       "o": "overlooks-the-gap",
+       "f": "names-another-gap"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "It is 5 blocks from the well.",
+      "g": "s",
+      "e": {
+       "o": "overlooks-the-gap",
+       "f": "names-another-gap"
+      }
+     },
+     {
+      "t": "Leave the square and walk 6 blocks.",
+      "g": "s",
+      "e": {
+       "o": "overlooks-the-gap",
+       "f": "names-another-gap"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Turn twice, then stop after 1 block.",
+      "g": "s",
+      "e": {
+       "o": "overlooks-the-gap",
+       "f": "names-another-gap"
+      }
+     },
+     {
+      "t": "Go around the corner and stop at the first door.",
+      "g": "s",
+      "e": {
+       "o": "overlooks-the-gap",
+       "f": "names-another-gap"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "Walk 20 steps along the wall.",
+      "g": "s",
+      "e": {
+       "o": "overlooks-the-gap",
+       "f": "names-another-gap"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "From the bridge it is just 2 blocks.",
+      "g": "s",
+      "e": {
+       "o": "overlooks-the-gap",
+       "f": "names-another-gap"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "stubborn-robot",
+   "can": "robot",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "from": "the well",
+      "to": "the castle",
+      "rule": "only north, south, east and west",
+      "why": "they never change, but the robot needs a map with an arrow for north"
+     },
+     {
+      "from": "the castle",
+      "to": "the harbor",
+      "rule": "only left, right and ahead",
+      "why": "the robot must know which way it faces at the start"
+     },
+     {
+      "from": "the harbor",
+      "to": "the well",
+      "rule": "only landmarks, such as: go to the mill",
+      "why": "easy to remember, but no good if two mills are drawn"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil | a paper arrow as the robot",
+   "setup": "your child draws a made-up town on the squares: a well, a castle, a harbor, a mill, some streets, an arrow for north",
+   "ask": "your child brings the robot from {from} to {to} | allowed: {rule} | you move the arrow and do just what is said: no number, no move; no turn, no turn | your child mends the directions until it arrives | ask: what is good and what is hard about these words? | one answer: {why} | then: give the way back",
+   "watch": [
+    {
+     "see": "says which way and how far",
+     "means": "gives a full direction",
+     "next": "ask: could you do it in fewer steps?"
+    },
+    {
+     "see": "points with the finger or says there",
+     "means": "knows the way; the words are missing",
+     "next": "turn your back to the paper: now only words count"
+    },
+    {
+     "see": "mixes up left and right when the robot comes toward them",
+     "means": "very common",
+     "next": "let your child turn the sheet, so that the robot points away from them"
+    },
+    {
+     "see": "gives the way back in the old order",
+     "means": "half of it is right",
+     "next": "ask: which street is the robot on now?"
+    }
+   ],
+   "safety": "the town is made up: no real address, school or way home, and nobody puts such a map online or shows it to strangers"
+  },
+  {
+   "id": "the-best-way-for-whom",
+   "can": "short",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "who": [
+      "somebody with a stroller, who cannot take stairs",
+      "somebody in a hurry",
+      "a visitor who has never been there",
+      "somebody who uses a wheelchair and wants smooth ground",
+      "a dog that loves water"
+     ]
+    }
+   },
+   "materials": "squared paper, colored pencils",
+   "setup": "draw a made-up park together: gate, lake, hill with stairs, bumpy path, smooth path, café | the walker: {who}",
+   "ask": "your child draws two ways from the gate to the café in two colors | counts the squares of each | chooses the better one for this walker and says why | asks: what would the walker have to know that the map does not show? | then your child writes the way in numbered steps | ask: would a map or the words be better here?",
+   "watch": [
+    {
+     "see": "thinks of the walker, not only of the length",
+     "means": "knows that best depends on for whom",
+     "next": "change the walker: does the choice change?"
+    },
+    {
+     "see": "always takes the shortest",
+     "means": "the usual meaning of best",
+     "next": "ask: what does the walker need?"
+    },
+    {
+     "see": "adds a sign to the key",
+     "means": "understands what maps leave out",
+     "next": "ask: for whom else would that sign help?"
+    },
+    {
+     "see": "draws the real park or the way to school",
+     "means": "real places are more fun",
+     "next": "say: for this game we make one up; a real way is only for us at home"
+    }
+   ],
+   "safety": "on paper only: a child walks no route alone, and a grown-up goes along on every real walk | no real address on the paper"
+  }
+ ],
+ "left_out": {
+  "one turn, one compass, view from above": "maps-and-directions-basics",
+  "old maps and whose view they show": "maps-of-where-i-live",
+  "pairs of numbers on a grid": "plotting-ordered-pairs",
+  "a real walk by a child alone": "a grown-up goes along"
+ },
+ "sources": [
+  "https://www.ldeo.columbia.edu/~kastens/spatial/mapskills/index.html",
+  "https://en.wikipedia.org/wiki/Cardinal_direction (opened for the twin topic, not again)"
+ ],
+ "lines": {
+  "route.q1": "where are you now, seen from the well?",
+  "route.q1.why": "2 blocks south take back 2 of the 5 north: 5 − 2 = 3; the 3 east stay",
+  "route.q2": "where are you now, seen from the mill?",
+  "route.q2.why": "1 block north take back 1 of the 4 south: 4 − 1 = 3; the 2 west stay",
+  "route.q3": "where are you now, seen from the tower?",
+  "route.q3.why": "4 blocks west take back 4 of the 6 east: 6 − 4 = 2; the 1 north stay",
+  "route.q4": "where are you now, seen from the pond?",
+  "route.q4.why": "3 blocks east take back 3 of the 7 west: 7 − 3 = 4; the 4 south stay",
+  "route.q5": "where are you now, seen from the barn?",
+  "route.q5.why": "1 block south take back 1 of the 3 north: 3 − 1 = 2; the 5 west stay",
+  "route.q6": "where are you now, seen from the gate?",
+  "route.q6.why": "5 blocks north take back 5 of the 8 south: 8 − 5 = 3; the 2 east stay",
+  "route.q7": "where are you now, seen from the oak?",
+  "route.q7.why": "4 blocks west take back 4 of the 5 east: 5 − 4 = 1; the 3 south stay",
+  "route.q8": "where are you now, seen from the fountain?",
+  "route.q8.why": "2 blocks east take back 2 of the 6 west: 6 − 2 = 4; the 2 north stay",
+  "route.q9": "where are you now, seen from the bakery?",
+  "route.q9.why": "3 blocks south take back 3 of the 4 north: 4 − 3 = 1; the 6 east stay",
+  "route.q10": "where are you now, seen from the statue?",
+  "route.q10.why": "6 blocks north take back 6 of the 9 south: 9 − 6 = 3; the 1 west stay",
+  "route.q11": "which way is the robot rolling now?",
+  "route.q11.why": "rolling east, left is north; rolling north, right is east",
+  "route.q12": "which way is the robot rolling now?",
+  "route.q12.why": "rolling south, right is west; rolling west, right is north",
+  "route.q13": "which way is the robot rolling now?",
+  "route.q13.why": "rolling west, right is north; rolling north, left is west",
+  "route.q14": "which way is the robot rolling now?",
+  "route.q14.why": "rolling north, left is west; rolling west, left is south",
+  "route.q15": "which way is the robot rolling now?",
+  "route.q15.why": "rolling east, right is south; rolling south, right is west",
+  "route.q16": "which way is the robot rolling now?",
+  "route.q16.why": "rolling south, left is east; rolling east, right is south",
+  "route.q17": "which way is the robot rolling now?",
+  "route.q17.why": "rolling west, left is south; rolling south, left is east",
+  "route.q18": "which way is the robot rolling now?",
+  "route.q18.why": "rolling north, right is east; rolling east, right is south",
+  "route.q19": "which way is the robot rolling now?",
+  "route.q19.why": "rolling south, left is east; rolling east, left is north",
+  "route.q20": "which way is the robot rolling now?",
+  "route.q20.why": "rolling west, right is north; rolling north, right is east",
+  "route.q21": "which way leads back along the same streets?",
+  "route.q21.why": "the last part comes first, and each part is turned round: west, then south",
+  "route.q22": "which way leads back along the same streets?",
+  "route.q22.why": "the last part comes first, and each part is turned round: north, then east",
+  "route.q23": "which way leads back along the same streets?",
+  "route.q23.why": "the last part comes first, and each part is turned round: east, then north",
+  "route.q24": "which way leads back along the same streets?",
+  "route.q24.why": "the last part comes first, and each part is turned round: south, then west",
+  "route.q25": "which way leads back along the same streets?",
+  "route.q25.why": "the last part comes first, and each part is turned round: east, then south",
+  "route.q26": "which way leads back along the same streets?",
+  "route.q26.why": "the last part comes first, and each part is turned round: west, then north",
+  "route.q27": "which way leads back along the same streets?",
+  "route.q27.why": "the last part comes first, and each part is turned round: north, then west",
+  "route.q28": "which way leads back along the same streets?",
+  "route.q28.why": "the last part comes first, and each part is turned round: south, then east",
+  "route.q29": "how many blocks is the shortest way?",
+  "route.q29.why": "4 + 3 = 7; each way that never turns back is just as long",
+  "route.q30": "how many blocks is the shortest way?",
+  "route.q30.why": "2 + 6 = 8; each way that never turns back is just as long",
+  "route.q31": "how many blocks is the shortest way?",
+  "route.q31.why": "5 + 5 = 10; each way that never turns back is just as long",
+  "route.q32": "how many blocks is the shortest way?",
+  "route.q32.why": "7 + 1 = 8; each way that never turns back is just as long",
+  "route.q33": "how many blocks is the shortest way?",
+  "route.q33.why": "3 + 5 = 8; each way that never turns back is just as long",
+  "route.q34": "how many blocks is the shortest way?",
+  "route.q34.why": "6 + 2 = 8; each way that never turns back is just as long",
+  "route.q35": "how long is the real path?",
+  "route.q35.why": "3 times 2 is 6",
+  "route.q36": "how long is the real path?",
+  "route.q36.why": "4 times 5 is 20",
+  "route.q37": "how long is the real path?",
+  "route.q37.why": "2 inches go into 6 inches 3 times; 3 times 10 is 30",
+  "route.q38": "how long is the real path?",
+  "route.q38.why": "7 times 100 is 700",
+  "route.q39": "how long is the real path?",
+  "route.q39.why": "2 inches go into 8 inches 4 times; 4 times 3 is 12",
+  "route.q40": "how long is the real path?",
+  "route.q40.why": "3 inches go into 9 inches 3 times; 3 times 30 is 90",
+  "route.q41": "on which side is the mill now?",
+  "route.q41.why": "the mill stayed where it was, west of the road; you turned, and so did your left and right",
+  "route.q42": "to which side of you does she point?",
+  "route.q42.why": "she faces the other way, so her left is on your right side",
+  "route.q43": "on which side of you is the lake?",
+  "route.q43.why": "riding south, east is at your left hand",
+  "route.q44": "what is the best thing to say?",
+  "route.q44.why": "left depends on where you come from; a compass word or a landmark would not",
+  "route.q45": "where do they end?",
+  "route.q45.why": "the ways differ, and the end is the same",
+  "route.q46": "where are you?",
+  "route.q46.why": "north and south cancel out, and so do east and west",
+  "dir": "can somebody follow this in a drawn town, or is something missing?",
+  "dir.o": "it says which way, and also where to stop",
+  "dir.f": "it says which way, but not how far or where to stop",
+  "dir.s": "it does not say which way to go or to turn",
+  "dir.r8": "with the tower at your back there is only one way ahead",
+  "dir.r12": "up is a way, and the third door is the end",
+  "dir.r15": "toward the hill is a way, but nobody knows when to stop",
+  "dir.r18": "a few can be two or five",
+  "dir.r20": "a river is long",
+  "dir.r21": "past it, and then how far?",
+  "dir.r23": "it does not say where to leave the road",
+  "dir.r26": "left or right?",
+  "dir.r27": "10 steps, but toward what?",
+  "dir.r29": "a river has two ways to go: up and down",
+  "dir.r30": "which one is the other?",
+  "dir.r32": "a square has many ways out",
+  "dir.r34": "each house has more than one corner",
+  "dir.r35": "along a wall one can go two ways"
+ }
+}

@@ -24,16 +24,25 @@ status: validated
 # Mechanical Advantage: Doing More with Less
 
 ## Core Idea
-Mechanical advantage tells you how much a simple machine multiplies your force. If a machine has a mechanical advantage of 3, it turns your push into a force 3 times stronger. You find it by comparing the force the machine puts out to the force you put in. The trade-off is always the same: you gain force but have to move your end a longer distance. No machine gives you something for nothing.
+The **mechanical advantage** of a machine tells how many times stronger it makes your push. Divide what comes out by what you put in: with 5 pounds in and 20 pounds out, that is 4. The price is that your hand must move 4 times as far as the load. No machine gives you something for nothing.
 
 ## How It's Best Learned
-Use a lever with a spring scale to measure the effort needed to lift a known weight at different fulcrum positions. Calculate the mechanical advantage each time. Compare mechanical advantages of ramps with different slopes. Discuss why there is always a trade-off.
+1. Tape a fat marker to the table. Lay a stiff 12 inch ruler across it, 3 inches from one end. Tape an eraser to that end.
+2. Let the eraser end rest on the table. Measure how high the other end stands.
+3. Press that end slowly down. Measure how high the eraser end stands now.
+4. Divide the first number by the second: about 3. Your push gets about 3 times stronger, and your hand moves 3 times as far.
+5. Do it with the marker 4 inches from the end, then in the middle. What comes out? About 2, then 1.
+6. Then try sums: 5 pounds in, 20 out, so 20 ÷ 5.
+
+Stuck? Ask: how many times does the small number fit into the big one?
+
+Press slowly and never hit the end. Keep faces away from above and fingers out from under. The eraser is a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
 - Simple machines reduce the total amount of work. (They reduce the force needed but increase the distance, keeping total work roughly the same.)
 - A higher mechanical advantage is always better. (Higher mechanical advantage means less force but more distance, which may not always be practical.)
 - Mechanical advantage means getting free energy. (Energy is conserved; machines just rearrange how it is applied.)
-- Only big complicated machines have mechanical advantage. (Every simple machine — even a doorknob or a bottle opener — has a mechanical advantage.)
+- The wrong idea: only big machines have a mechanical advantage. Right: each simple machine has one, also a doorknob. Your hand goes a longer way round than the thin rod inside.
 
 ## Questions
 
@@ -44,10 +53,10 @@ Use a lever with a spring scale to measure the effort needed to lift a known wei
   answer: 1
   explanation: "Mechanical advantage = output force ÷ input force = 20 ÷ 5 = 4."
 
-- question: "A machine with a mechanical advantage of 2 lets you use half the force but you must push twice as far."
+- question: "Leave out rubbing. A machine doubles your push. Then your hand must move twice as far as the load."
   type: true-false
   answer: true
-  explanation: "Machines trade force for distance. With a mechanical advantage of 2, the force is halved, but the distance you push doubles."
+  explanation: "Force gained, way paid: twice the force, half the way for the load."
 
 - question: "What does mechanical advantage measure?"
   type: short-answer
@@ -60,6 +69,6 @@ Every simple machine you have learned about — levers, ramps, pulleys, screws, 
 
 To find the mechanical advantage, you divide the force that comes out of the machine by the force you put in. If you push with 10 pounds of force and the machine lifts 30 pounds, the mechanical advantage is 30 divided by 10, which equals 3. That means the machine makes your force three times stronger. A ramp with a mechanical advantage of 5 turns 1 pound of pushing force into 5 pounds of lifting force.
 
-Here is the important catch: you never get something for nothing. When a machine multiplies your force, it always makes you move your end a longer distance. Think about a long, gentle ramp. You barely have to push, but you walk a long way to get to the top. A shorter, steeper ramp saves distance but takes much more force. The total amount of **work** — force times distance — stays about the same either way. Simple machines rearrange work; they do not reduce it.
+The catch is that nothing is free. If a machine multiplies your force, your hand moves farther than the load. With a long, gentle ramp you give an easy push over a long way. With a short, steep one you give a hard push over a short way. **Work** is force times distance. Without rubbing it is the same both ways, and with rubbing you do a little more. Some tools go the other way: tweezers give less force and more movement.
 
-This idea connects all the simple machines. A lever with a long effort arm and a short load arm has a high mechanical advantage — great for prying open a stuck lid. A compound pulley with four wheels has a mechanical advantage of four — great for lifting heavy loads on a construction site. Even a screwdriver has a mechanical advantage because the handle (the wheel) is bigger than the shaft (the axle). Understanding mechanical advantage helps you pick the right tool for any job and explains why simple machines have been the foundation of human invention for thousands of years.
+One idea joins all simple machines. A lever with a long side for the hand and a short side for the load has a high number, which is good for prying up a lid. With ropes and pulleys, count the rope parts that hold the load: four parts give about 4 times, whatever the number of wheels. In a screwdriver, the thick handle is the wheel and the thin shaft is the axle. The number helps you choose the right tool.

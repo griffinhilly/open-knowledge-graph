@@ -1,0 +1,658 @@
+{
+ "topic": "reading-scaled-pictographs-3rd",
+ "understand": {
+  "key": "the key tells what one picture is worth; read it before you count",
+  "part": "a part of a picture is worth that part of the key, so half a picture is not always the same",
+  "change": "with a larger key the row needs fewer pictures, and the number of people stays"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "compares and adds rows with a large key and half pictures"
+  },
+  "change": {
+   "claim": "explain",
+   "does": "finds how a row changes with a new key"
+  },
+  "quarter": {
+   "claim": "transfer",
+   "does": "reads and draws quarter pictures"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "counts something, chooses a key and draws the graph"
+  }
+ },
+ "errors": {
+  "counts-the-pictures": {
+   "looks": "counts pictures, not what they are worth",
+   "suggests": "may not look at the key",
+   "next": "ask: what does the key say?"
+  },
+  "counts-a-half-as-whole": {
+   "looks": "counts half a star as a full one",
+   "suggests": "may count pieces",
+   "next": "cover half of a full star: how much is left?"
+  },
+  "leaves-the-half-out": {
+   "looks": "leaves the half star out",
+   "suggests": "may count only full ones",
+   "next": "ask: does the half star mean nothing?"
+  },
+  "adds-instead": {
+   "looks": "adds the two rows",
+   "suggests": "may not notice: how many more",
+   "next": "match the stars one by one: which are left?"
+  },
+  "reads-one-row": {
+   "looks": "gives only one row",
+   "suggests": "may stop halfway",
+   "next": "ask: and the other row?"
+  },
+  "leaves-a-row-out": {
+   "looks": "leaves one row out",
+   "suggests": "may lose track while adding",
+   "next": "write the number beside each row"
+  },
+  "one-picture-off": {
+   "looks": "one picture too many or too few",
+   "suggests": "may lose one while counting by the key",
+   "next": "write a number under each picture"
+  },
+  "keeps-the-pictures": {
+   "looks": "leaves the row as it was",
+   "suggests": "may think that the pictures count, not the people",
+   "next": "ask: how many people were there? are they all still there?"
+  },
+  "gives-the-people": {
+   "looks": "gives the number of people",
+   "suggests": "may stop after the first step",
+   "next": "ask: how many people does one picture take now?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "makes more pictures for a larger key, or fewer for a smaller one",
+   "suggests": "may link a larger key with more pictures",
+   "next": "ask: if each picture shows more people, do we need more pictures?"
+  }
+ },
+ "lines": {
+  "new.n24k8k4": "how many pictures does the row need now?",
+  "new.n24k8k4.why": "3 × 8 = 24 people, and 6 × 4 = 24",
+  "new.n60k6k10": "how many pictures does the row need now?",
+  "new.n60k6k10.why": "10 × 6 = 60 people, and 6 × 10 = 60",
+  "new.n36k6k3": "how many pictures does the row need now?",
+  "new.n36k6k3.why": "6 × 6 = 36 people, and 12 × 3 = 36",
+  "new.n60k10k5": "how many pictures does the row need now?",
+  "new.n60k10k5.why": "6 × 10 = 60 people, and 12 × 5 = 60",
+  "new.n12k3k2": "how many pictures does the row need now?",
+  "new.n12k3k2.why": "4 × 3 = 12 people, and 6 × 2 = 12",
+  "new.n24k6k4": "how many pictures does the row need now?",
+  "new.n24k6k4.why": "4 × 6 = 24 people, and 6 × 4 = 24",
+  "new.n20k2k10": "how many pictures does the row need now?",
+  "new.n20k2k10.why": "10 × 2 = 20 people, and 2 × 10 = 20",
+  "new.n40k4k10": "how many pictures does the row need now?",
+  "new.n40k4k10.why": "10 × 4 = 40 people, and 4 × 10 = 40",
+  "new.n10k5k2": "how many pictures does the row need now?",
+  "new.n10k5k2.why": "2 × 5 = 10 people, and 5 × 2 = 10",
+  "new.n48k6k12": "how many pictures does the row need now?",
+  "new.n48k6k12.why": "8 × 6 = 48 people, and 4 × 12 = 48",
+  "new.n40k8k4": "how many pictures does the row need now?",
+  "new.n40k8k4.why": "5 × 8 = 40 people, and 10 × 4 = 40",
+  "new.n12k6k3": "how many pictures does the row need now?",
+  "new.n12k6k3.why": "2 × 6 = 12 people, and 4 × 3 = 12",
+  "new.n18k6k3": "how many pictures does the row need now?",
+  "new.n18k6k3.why": "3 × 6 = 18 people, and 6 × 3 = 18",
+  "new.n40k10k8": "how many pictures does the row need now?",
+  "new.n40k10k8.why": "4 × 10 = 40 people, and 5 × 8 = 40",
+  "new.n50k10k5": "how many pictures does the row need now?",
+  "new.n50k10k5.why": "5 × 10 = 50 people, and 10 × 5 = 50",
+  "new.n40k8k10": "how many pictures does the row need now?",
+  "new.n40k8k10.why": "5 × 8 = 40 people, and 4 × 10 = 40",
+  "new.n40k8k5": "how many pictures does the row need now?",
+  "new.n40k8k5.why": "5 × 8 = 40 people, and 8 × 5 = 40",
+  "new.n30k10k6": "how many pictures does the row need now?",
+  "new.n30k10k6.why": "3 × 10 = 30 people, and 5 × 6 = 30",
+  "new.n30k6k5": "how many pictures does the row need now?",
+  "new.n30k6k5.why": "5 × 6 = 30 people, and 6 × 5 = 30",
+  "new.n8k4k2": "how many pictures does the row need now?",
+  "new.n8k4k2.why": "2 × 4 = 8 people, and 4 × 2 = 8",
+  "new.n48k6k4": "how many pictures does the row need now?",
+  "new.n48k6k4.why": "8 × 6 = 48 people, and 12 × 4 = 48",
+  "new.n24k6k2": "how many pictures does the row need now?",
+  "new.n24k6k2.why": "4 × 6 = 24 people, and 12 × 2 = 24",
+  "new.n18k6k2": "how many pictures does the row need now?",
+  "new.n18k6k2.why": "3 × 6 = 18 people, and 9 × 2 = 18",
+  "new.n30k10k3": "how many pictures does the row need now?",
+  "new.n30k10k3.why": "3 × 10 = 30 people, and 10 × 3 = 30",
+  "new.n48k8k4": "how many pictures does the row need now?",
+  "new.n48k8k4.why": "6 × 8 = 48 people, and 12 × 4 = 48",
+  "new.n16k8k4": "how many pictures does the row need now?",
+  "new.n16k8k4.why": "2 × 8 = 16 people, and 4 × 4 = 16",
+  "new.n12k4k2": "how many pictures does the row need now?",
+  "new.n12k4k2.why": "3 × 4 = 12 people, and 6 × 2 = 12",
+  "new.n18k3k2": "how many pictures does the row need now?",
+  "new.n18k3k2.why": "6 × 3 = 18 people, and 9 × 2 = 18",
+  "new.n24k3k8": "how many pictures does the row need now?",
+  "new.n24k3k8.why": "8 × 3 = 24 people, and 3 × 8 = 24",
+  "new.n24k4k2": "how many pictures does the row need now?",
+  "new.n24k4k2.why": "6 × 4 = 24 people, and 12 × 2 = 24",
+  "new.n6k2k3": "how many pictures does the row need now?",
+  "new.n6k2k3.why": "3 × 2 = 6 people, and 2 × 3 = 6",
+  "new.n36k4k12": "how many pictures does the row need now?",
+  "new.n36k4k12.why": "9 × 4 = 36 people, and 3 × 12 = 36",
+  "new.n16k4k2": "how many pictures does the row need now?",
+  "new.n16k4k2.why": "4 × 4 = 16 people, and 8 × 2 = 16",
+  "new.n12k6k2": "how many pictures does the row need now?",
+  "new.n12k6k2.why": "2 × 6 = 12 people, and 6 × 2 = 12",
+  "new.n24k3k6": "how many pictures does the row need now?",
+  "new.n24k3k6.why": "8 × 3 = 24 people, and 4 × 6 = 24",
+  "new.n15k5k3": "how many pictures does the row need now?",
+  "new.n15k5k3.why": "3 × 5 = 15 people, and 5 × 3 = 15"
+ },
+ "tasks": [
+  {
+   "id": "tens-twelves-and-twenties",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "starGraph",
+   "params": {
+    "labels": [
+     "maps",
+     "books",
+     "games",
+     "songs",
+     "films",
+     "plays"
+    ],
+    "worth": [
+     10,
+     12,
+     20
+    ],
+    "tall": [
+     2,
+     5
+    ],
+    "asks": [
+     "more",
+     "all"
+    ],
+    "half": true
+   },
+   "items": 8
+  },
+  {
+   "id": "new-key-same-people",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "new",
+    "items": [
+     {
+      "id": "n24k8k4",
+      "show": "One picture is 8 people. A row has 3 pictures. Now one picture will be 4 people.",
+      "a": "6 pictures",
+      "no": {
+       "24 pictures": "gives-the-people",
+       "7 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n60k6k10",
+      "show": "One picture is 6 people. A row has 10 pictures. Now one picture will be 10 people.",
+      "a": "6 pictures",
+      "no": {
+       "60 pictures": "gives-the-people",
+       "5 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n36k6k3",
+      "show": "One picture is 6 people. A row has 6 pictures. Now one picture will be 3 people.",
+      "a": "12 pictures",
+      "no": {
+       "6 pictures": "keeps-the-pictures",
+       "3 pictures": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "n60k10k5",
+      "show": "One picture is 10 people. A row has 6 pictures. Now one picture will be 5 people.",
+      "a": "12 pictures",
+      "no": {
+       "60 pictures": "gives-the-people",
+       "13 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n12k3k2",
+      "show": "One picture is 3 people. A row has 4 pictures. Now one picture will be 2 people.",
+      "a": "6 pictures",
+      "no": {
+       "4 pictures": "keeps-the-pictures",
+       "12 pictures": "gives-the-people"
+      }
+     },
+     {
+      "id": "n24k6k4",
+      "show": "One picture is 6 people. A row has 4 pictures. Now one picture will be 4 people.",
+      "a": "6 pictures",
+      "no": {
+       "4 pictures": "keeps-the-pictures",
+       "5 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n20k2k10",
+      "show": "One picture is 2 people. A row has 10 pictures. Now one picture will be 10 people.",
+      "a": "2 pictures",
+      "no": {
+       "10 pictures": "keeps-the-pictures",
+       "50 pictures": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "n40k4k10",
+      "show": "One picture is 4 people. A row has 10 pictures. Now one picture will be 10 people.",
+      "a": "4 pictures",
+      "no": {
+       "10 pictures": "keeps-the-pictures",
+       "3 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n10k5k2",
+      "show": "One picture is 5 people. A row has 2 pictures. Now one picture will be 2 people.",
+      "a": "5 pictures",
+      "no": {
+       "2 pictures": "keeps-the-pictures",
+       "4 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n48k6k12",
+      "show": "One picture is 6 people. A row has 8 pictures. Now one picture will be 12 people.",
+      "a": "4 pictures",
+      "no": {
+       "8 pictures": "keeps-the-pictures",
+       "5 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n40k8k4",
+      "show": "One picture is 8 people. A row has 5 pictures. Now one picture will be 4 people.",
+      "a": "10 pictures",
+      "no": {
+       "5 pictures": "keeps-the-pictures",
+       "40 pictures": "gives-the-people"
+      }
+     },
+     {
+      "id": "n12k6k3",
+      "show": "One picture is 6 people. A row has 2 pictures. Now one picture will be 3 people.",
+      "a": "4 pictures",
+      "no": {
+       "2 pictures": "keeps-the-pictures",
+       "3 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n18k6k3",
+      "show": "One picture is 6 people. A row has 3 pictures. Now one picture will be 3 people.",
+      "a": "6 pictures",
+      "no": {
+       "18 pictures": "gives-the-people",
+       "7 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n40k10k8",
+      "show": "One picture is 10 people. A row has 4 pictures. Now one picture will be 8 people.",
+      "a": "5 pictures",
+      "no": {
+       "4 pictures": "keeps-the-pictures",
+       "40 pictures": "gives-the-people"
+      }
+     },
+     {
+      "id": "n50k10k5",
+      "show": "One picture is 10 people. A row has 5 pictures. Now one picture will be 5 people.",
+      "a": "10 pictures",
+      "no": {
+       "5 pictures": "keeps-the-pictures",
+       "9 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n40k8k10",
+      "show": "One picture is 8 people. A row has 5 pictures. Now one picture will be 10 people.",
+      "a": "4 pictures",
+      "no": {
+       "5 pictures": "keeps-the-pictures",
+       "40 pictures": "gives-the-people"
+      }
+     },
+     {
+      "id": "n40k8k5",
+      "show": "One picture is 8 people. A row has 5 pictures. Now one picture will be 5 people.",
+      "a": "8 pictures",
+      "no": {
+       "40 pictures": "gives-the-people",
+       "7 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n30k10k6",
+      "show": "One picture is 10 people. A row has 3 pictures. Now one picture will be 6 people.",
+      "a": "5 pictures",
+      "no": {
+       "3 pictures": "keeps-the-pictures",
+       "4 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n30k6k5",
+      "show": "One picture is 6 people. A row has 5 pictures. Now one picture will be 5 people.",
+      "a": "6 pictures",
+      "no": {
+       "30 pictures": "gives-the-people",
+       "7 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n8k4k2",
+      "show": "One picture is 4 people. A row has 2 pictures. Now one picture will be 2 people.",
+      "a": "4 pictures",
+      "no": {
+       "2 pictures": "keeps-the-pictures",
+       "5 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n48k6k4",
+      "show": "One picture is 6 people. A row has 8 pictures. Now one picture will be 4 people.",
+      "a": "12 pictures",
+      "no": {
+       "8 pictures": "keeps-the-pictures",
+       "11 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n24k6k2",
+      "show": "One picture is 6 people. A row has 4 pictures. Now one picture will be 2 people.",
+      "a": "12 pictures",
+      "no": {
+       "24 pictures": "gives-the-people",
+       "13 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n18k6k2",
+      "show": "One picture is 6 people. A row has 3 pictures. Now one picture will be 2 people.",
+      "a": "9 pictures",
+      "no": {
+       "18 pictures": "gives-the-people",
+       "8 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n30k10k3",
+      "show": "One picture is 10 people. A row has 3 pictures. Now one picture will be 3 people.",
+      "a": "10 pictures",
+      "no": {
+       "3 pictures": "keeps-the-pictures",
+       "9 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n48k8k4",
+      "show": "One picture is 8 people. A row has 6 pictures. Now one picture will be 4 people.",
+      "a": "12 pictures",
+      "no": {
+       "48 pictures": "gives-the-people",
+       "13 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n16k8k4",
+      "show": "One picture is 8 people. A row has 2 pictures. Now one picture will be 4 people.",
+      "a": "4 pictures",
+      "no": {
+       "16 pictures": "gives-the-people",
+       "3 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n12k4k2",
+      "show": "One picture is 4 people. A row has 3 pictures. Now one picture will be 2 people.",
+      "a": "6 pictures",
+      "no": {
+       "3 pictures": "keeps-the-pictures",
+       "5 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n18k3k2",
+      "show": "One picture is 3 people. A row has 6 pictures. Now one picture will be 2 people.",
+      "a": "9 pictures",
+      "no": {
+       "18 pictures": "gives-the-people",
+       "10 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n24k3k8",
+      "show": "One picture is 3 people. A row has 8 pictures. Now one picture will be 8 people.",
+      "a": "3 pictures",
+      "no": {
+       "24 pictures": "gives-the-people",
+       "2 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n24k4k2",
+      "show": "One picture is 4 people. A row has 6 pictures. Now one picture will be 2 people.",
+      "a": "12 pictures",
+      "no": {
+       "3 pictures": "goes-the-wrong-way",
+       "11 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n6k2k3",
+      "show": "One picture is 2 people. A row has 3 pictures. Now one picture will be 3 people.",
+      "a": "2 pictures",
+      "no": {
+       "3 pictures": "keeps-the-pictures",
+       "6 pictures": "gives-the-people"
+      }
+     },
+     {
+      "id": "n36k4k12",
+      "show": "One picture is 4 people. A row has 9 pictures. Now one picture will be 12 people.",
+      "a": "3 pictures",
+      "no": {
+       "27 pictures": "goes-the-wrong-way",
+       "2 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n16k4k2",
+      "show": "One picture is 4 people. A row has 4 pictures. Now one picture will be 2 people.",
+      "a": "8 pictures",
+      "no": {
+       "2 pictures": "goes-the-wrong-way",
+       "7 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n12k6k2",
+      "show": "One picture is 6 people. A row has 2 pictures. Now one picture will be 2 people.",
+      "a": "6 pictures",
+      "no": {
+       "12 pictures": "gives-the-people",
+       "7 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n24k3k6",
+      "show": "One picture is 3 people. A row has 8 pictures. Now one picture will be 6 people.",
+      "a": "4 pictures",
+      "no": {
+       "16 pictures": "goes-the-wrong-way",
+       "3 pictures": "one-picture-off"
+      }
+     },
+     {
+      "id": "n15k5k3",
+      "show": "One picture is 5 people. A row has 3 pictures. Now one picture will be 3 people.",
+      "a": "5 pictures",
+      "no": {
+       "3 pictures": "keeps-the-pictures",
+       "4 pictures": "one-picture-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-quarter-of-a-picture",
+   "can": "quarter",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "8 pizzas",
+      "r": "2 full circles and one quarter of a circle",
+      "a": "18 pizzas: 2 × 8 = 16, and 2 more",
+      "h": "2",
+      "m": "20",
+      "w": "17"
+     },
+     {
+      "k": "12 pizzas",
+      "r": "1 full circle and three quarters of a circle",
+      "a": "21 pizzas: 1 × 12 = 12, and 9 more",
+      "h": "3",
+      "m": "24",
+      "w": "13"
+     },
+     {
+      "k": "20 pizzas",
+      "r": "2 full circles and three quarters of a circle",
+      "a": "55 pizzas: 2 × 20 = 40, and 15 more",
+      "h": "5",
+      "m": "60",
+      "w": "41"
+     },
+     {
+      "k": "16 pizzas",
+      "r": "1 full circle and one quarter of a circle",
+      "a": "20 pizzas: 1 × 16 = 16, and 4 more",
+      "h": "4",
+      "m": "24",
+      "w": "17"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write the key: one circle is {k} | draw a row: {r}",
+   "ask": "ask: how many pizzas does the row show? what is the small piece worth here? | then your child draws a row for one quarter circle more | ask: what is it now? | answer: {a}; one quarter of a circle is worth {h}; with one more quarter it is {m}",
+   "watch": [
+    {
+     "see": "shares the key into four parts",
+     "means": "sees that the piece depends on the key",
+     "next": "ask: and if the circle were worth twice as much?"
+    },
+    {
+     "see": "says {w}",
+     "means": "may count the piece as one",
+     "next": "draw a full circle, cut it into quarters with a pencil: how many pizzas go into each part?"
+    },
+    {
+     "see": "counts the piece as a full circle, or leaves it out",
+     "means": "may count pieces",
+     "next": "ask: is it as large as the others?"
+    },
+    {
+     "see": "draws quarters that are not alike",
+     "means": "the drawing need not be perfect",
+     "next": "say: fold a paper circle twice to see a quarter"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  },
+  {
+   "id": "letters-on-a-page",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "five lines of a storybook",
+      "l": "e, a, m and k"
+     },
+     {
+      "x": "five lines of a newspaper or a leaflet",
+      "l": "t, o, d and w"
+     },
+     {
+      "x": "a poem or a song with about eight lines",
+      "l": "n, i, g and b"
+     }
+    ]
+   },
+   "materials": "something printed | paper | pencil",
+   "setup": "choose {x} | your child counts how often each of these comes, with tally marks: {l}",
+   "ask": "ask before counting: which will come most often? | then: which key keeps every row under ten pictures? | your child draws the graph with key, names and title, half pictures where they fit | ask: which numbers could you not show exactly? what did you do? | answer: your own numbers; check that pictures times key comes near each count",
+   "watch": [
+    {
+     "see": "tries a key out before drawing",
+     "means": "plans ahead",
+     "next": "ask: which key would have been too large?"
+    },
+    {
+     "see": "chooses a key that hides the small rows",
+     "means": "the key may be too large for the small numbers",
+     "next": "ask: can one see the smallest letter at all?"
+    },
+    {
+     "see": "forgets the key",
+     "means": "nobody else can read it then",
+     "next": "say: I see six pictures, so six letters; is that right?"
+    },
+    {
+     "see": "numbers that do not come out even",
+     "means": "normal with real counts",
+     "next": "say: write about beside the row, or the number itself"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  }
+ ],
+ "left_out": {
+  "finding the key, half pictures one by one": "picture-graphs-3rd and scaled-picture-graphs",
+  "from pictures to bars": "scaled-graphs-reading"
+ },
+ "sources": [
+  "https://www.cuemath.com/maths/3rd-grade-math/graphs-and-line-plots/"
+ ]
+}

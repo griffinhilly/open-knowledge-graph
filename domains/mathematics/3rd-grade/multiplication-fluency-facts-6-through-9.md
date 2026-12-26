@@ -24,28 +24,37 @@ status: validated
 # Multiplication Facts: 6s Through 9s
 
 ## Core Idea
-Multiplication facts for 6, 7, 8, and 9 extend the model of equal groups and arrays. These are typically the hardest facts for students to automatize, but pattern recognition and prior knowledge of smaller facts help.
+Only ten facts have both numbers from 6 to 9, because 6 × 8 and 8 × 6 are one. You can reach each of them from a neighbor. 7 × 7 = 49, and one more 7 is 56, so 7 × 8 = 56. From the other side, 8 × 8 = 64, and one 8 less is 56.
 
 ## How It's Best Learned
-Use known facts to derive unknowns (e.g., 6 × 7 = 5 × 7 + 7). Practice with manipulatives first, then move to mental strategies. Distribute practice over multiple weeks with regular review of easier facts.
+1. Write the ten facts: 6 × 6, 6 × 7, 6 × 8, 6 × 9, 7 × 7, 7 × 8, 7 × 9, 8 × 8, 8 × 9 and 9 × 9. Cross out those you are sure of.
+2. Begin with the equal ones: 36, 49, 64 and 81. Draw them as squares on squared paper.
+3. Add one row to 7 × 7. With 7 more squares you have 56, which is 7 × 8.
+4. Take one row off 8 × 8. With 8 fewer squares you have 56 again.
+5. Keep mixed-up numbers apart: 54 is 6 × 9 and 56 is 7 × 8. 63 is 7 × 9 and 64 is 8 × 8.
+6. Do two or three facts a day, for a few minutes. Come back after a day, three days and a week.
+7. Be sure first and quick later. Use no clock.
+
+If you are stuck, go to the nearest equal fact and take one step.
 
 ## Common Misconceptions
-- Mixing up 6 × 7 and 7 × 6 in terms of which one you've memorized.
-- Relying solely on counting by ones rather than using strategies.
-- Forgetting facts that haven't been reviewed regularly.
+- You give the product of a neighbor, such as 54 for 7 × 8. Check from 7 × 7 = 49: one 7 more is 56.
+- You take the wrong step. From 7 × 7 to 7 × 8 it is 7 more, not 8 more. Draw the row.
+- You count by ones or begin at 0 each time. Start from a fact that you know.
+- You forget a fact after some days. That happens to everyone. Find it again and come back tomorrow.
 
 ## Questions
 
 ```yaml
-- question: "A student cannot immediately recall 7 × 8. Which strategy best uses known facts to derive the answer?"
+- question: "You are not sure about 7 × 8, but you know 7 × 7 = 49. What is the shortest way?"
   type: multiple-choice
   options:
-    - "Count by 7 eight times from 0: 7, 14, 21, 28, 35, 42, 49, 56"
-    - "Use 7 × 7 = 49 (a known fact) and add one more group of 7: 49 + 7 = 56"
-    - "Write 7 × 8 on a flashcard and memorize it by repetition"
-    - "Skip it for now — harder facts cannot be derived from easier ones"
-  answer: 1
-  explanation: "The near-facts strategy uses a known fact as a launching point. 7 × 7 = 49 is typically learned before 7 × 8. Since 7 × 8 is one more group of 7 than 7 × 7, add 7: 49 + 7 = 56. This is faster than counting by 7 eight times from scratch, and it builds a connected web of facts. The commutative property also gives a second route: 8 × 8 = 64, subtract one group of 8: 64 − 8 = 56."
+    - "Add one more 7, which gives 56"
+    - "Add one more 8, which gives 57"
+    - "Count by 7s from the start until you have 8 of them"
+    - "Add just 1 more, which gives 50"
+  answer: 0
+  explanation: "7 × 8 is one 7 more than 7 × 7: 49 + 7 = 56. Counting from the start works too but is long. Adding 8 or 1 is the wrong step."
 
 - question: "To find 9 × 6 quickly, a student thinks: '10 × 6 = 60, so 9 × 6 = 60 − 6 = 54.' Is this reasoning correct?"
   type: multiple-choice
@@ -55,30 +64,34 @@ Use known facts to derive unknowns (e.g., 6 × 7 = 5 × 7 + 7). Practice with ma
     - "No — 9 × 6 = 56, not 54"
     - "Yes, but this strategy only works when the multiplier is even"
   answer: 1
-  explanation: "The anchor-to-tens strategy is fully valid: 9 × n = 10 × n − n. Here, 10 × 6 = 60, and removing one group of 6 gives 9 × 6 = 54. This works for any multiplier and is especially powerful for the 9s because 10 × n is always trivial. You can verify with the digit-sum check: 5 + 4 = 9, confirming the answer is a multiple of 9. (Note: 56 is 7 × 8, a common confusion.)"
+  explanation: "10 sixes are 60, and 9 sixes are one six less: 60 − 6 = 54. It works for every 9s fact. For example, 9 × 7 is 70 − 7 = 63. The number 56 belongs to 7 × 8."
 
 - question: "The only reliable way to achieve fluency with multiplication facts for 6s through 9s is to memorize each fact individually through repetition, without using strategies."
   type: true-false
   answer: false
-  explanation: "Using strategies — near facts, anchor-to-tens, digit-sum patterns — builds more durable and flexible memory than isolated rote repetition. When you derive 8 × 7 from 8 × 8 − 8 = 56, you connect the new fact to one you already know, creating a network of relationships. If you blank on a fact, a strategy gives you a recovery path. Strategies and distributed practice work together; rote repetition alone leaves you with nothing when memory fails under pressure."
+  explanation: "You can also find a fact from one you know: 8 × 8 = 64, and one 8 less is 56, so 8 × 7 = 56. If you forget a fact, a way back helps. Saying it over and over alone gives you no way back."
 
 - question: "Because multiplication is commutative, knowing 6 × 9 = 54 means you automatically also know 9 × 6 = 54."
   type: true-false
   answer: true
-  explanation: "The commutative property states that a × b = b × a for all numbers. Every multiplication fact has a 'twin' — a version with the factors swapped — that gives the same product. This cuts the number of unique facts to learn roughly in half, and it provides two different near-fact entry points for any unknown: to find 8 × 7, you can approach from 8 × 8 − 8 or from 7 × 7 + 7. Both routes are valid because of commutativity."
+  explanation: "In × the two numbers may change places. 6 rows of 9 are 54, and when you turn the paper you see 9 rows of 6. A fact with two different numbers has such a twin."
 
 - question: "Explain the 'near facts' strategy and show how it can be used to find 8 × 7 without recalling it directly."
   type: short-answer
   answer: "The near-facts strategy uses a known fact one step away from the target. For 8 × 7: since 8 × 8 = 64, and 8 × 7 is one fewer group of 8, subtract: 64 − 8 = 56. Alternatively, since 7 × 7 = 49, and 8 × 7 is one more group of 7, add: 49 + 7 = 56. Both give the correct answer."
-  explanation: "Near facts work because multiplication is repeated addition: 8 × 7 is just 8 × 8 with one group of 8 removed, or 7 × 7 with one group of 7 added. This strategy transforms a hard-to-recall fact into a known fact plus simple addition or subtraction. Students who learn strategies are more resilient under pressure than those who rely on rote recall alone — because when memory fails, the strategy still works."
+  explanation: "8 × 7 is 8 × 8 with one 8 taken away, or 7 × 7 with one 7 added. When you forget a fact, this gives you a way back."
 ```
 
 ## Explainer
 
-You've built solid fluency with the 2s, 3s, 4s, and 5s. The 6s through 9s are the same operation — equal groups, the same product structure — but most students find them harder to automate because the numbers are bigger and the patterns less obvious. The goal here is **automaticity**: retrieving 7 × 8 in under two seconds without reconstructing the answer from scratch each time. That speed matters because these facts appear inside every multi-digit multiplication, division, and fraction problem you'll encounter for years to come.
+You know the 2s, 3s, 4s and 5s. The 6s through 9s mean the same thing: equal groups. The numbers are just bigger.
 
-The most important strategy is using known facts to derive unknown ones. If you know 6 × 6 = 36, then 6 × 7 is just one more group of 6 added on: 36 + 6 = 42. This **near facts** strategy transforms a hard recall problem into a quick addition. Similarly, 7 × 8 = 7 × 7 + 7 = 49 + 7 = 56, or approaching from the other side, 7 × 8 = 8 × 8 − 8 = 64 − 8 = 56. The commutative property from your prerequisite work gives you two different "angles of attack" on every fact, so you can always choose the easier entry point.
+The best help is a fact you already know. Start there and take one step.
 
-Many students find the 9s surprisingly manageable once they notice the **nines digit-sum pattern**: the digits of any 9-times product always sum to 9 (9, 18, 27, 36, 45, 54, 63, 72, 81). You can also anchor 9s to 10s: 9 × 7 = 10 × 7 − 7 = 70 − 7 = 63. The 8s are often the last to be mastered, but the near-facts approach still works: 8 × 7 = 8 × 8 − 8 = 56, or 8 × 7 = 7 × 7 + 7 = 56. Having multiple routes to the same answer builds more durable memory than rote repetition alone.
+Here is one example: 7 × 8. Picture 7 rows of 7 squares. That is 49. Put one more column of 7 squares beside it. Now you have 7 rows of 8, and 49 + 7 = 56. So 7 × 8 = 56.
 
-Distributed practice — 5 to 10 minutes per day over several weeks — builds long-term retention far more effectively than one long cramming session. As facts become automatic, you'll notice multi-digit multiplication becoming noticeably faster, because each step inside the algorithm requires finding a basic product, and that step no longer demands deliberate effort. Fluency in the 6s through 9s is the last piece that makes arithmetic above it feel smooth.
+You can also come from the other side. 8 rows of 8 squares make 64. Take one row of 8 away, and 64 − 8 = 56. Both ways end at the same number. A fact also works turned round, so 8 × 7 is 56 too.
+
+The 9s have a pattern. From 9 × 1 to 9 × 10 the digits of the answer add up to 9: 18, 27, 36 and so on. Further on it is not always so, because 9 × 11 = 99. You can also start from the 10s: 10 × 7 = 70, and one 7 less is 63, so 9 × 7 = 63.
+
+Practice a little on many days, about 5 to 10 minutes each time. That works much better than one long sitting. The goal is to be sure, and in time to know these facts by heart. Working one out is always allowed.

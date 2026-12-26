@@ -24,16 +24,27 @@ status: validated
 # Physical Changes vs Chemical Changes
 
 ## Core Idea
-A physical change alters the form or appearance of matter without creating a new substance — cutting paper, melting ice, and dissolving sugar are all physical changes because the material itself stays the same. A chemical change transforms matter into one or more new substances with different properties — burning wood, cooking an egg, and rusting iron are chemical changes because what you end up with is fundamentally different from what you started with. The key question is always: is the same substance still there, or has something new been created?
+One question decides: is the same stuff still there, or is there a new one? In a physical change the stuff stays the same and gets a new shape, size or state, as with cut paper, melted ice or sugar in water. In a chemical change a new substance (one kind of stuff) is there, as ash from wood or rust from iron. A new look alone does not tell you which one it is.
 
 ## How It's Best Learned
-Give students a list of 15-20 changes and have them sort each into "physical" or "chemical" using a decision tree: Can you reverse it easily? Is the same substance still present? Are there signs of chemical change (gas production, color change, temperature change, new smell)? Discuss tricky cases where students disagree.
+Work with slips only: nothing is mixed, tasted, broken or lit.
+
+1. Write ten changes on slips, some that you saw today and some from books.
+2. Ask of each one: what is it made of afterward?
+3. Make two piles: same stuff, new stuff.
+4. Then look for clues to a new substance: a gas, warmth or light that nobody put in, a new smell, a color that nobody added.
+5. Ask of each clue: could it come from something else?
+6. For a hard one, argue for one side, and then for the other.
+
+Stuck? Compare it with cut paper and burned paper.
 
 ## Common Misconceptions
-- Thinking any change in appearance means a chemical change (cutting, crushing, and coloring are physical changes).
-- Believing physical changes are always easy to reverse (smashing a glass is physical but hard to undo).
-- Confusing dissolving (usually physical) with a chemical reaction.
-- Thinking the words "physical" and "chemical" refer to how dramatic the change looks.
+- The wrong idea: a new look means a new substance. Right: cut, crushed or painted things are what they were.
+- The wrong idea: what cannot be undone is chemical. Right: a broken plate is still made of clay.
+- The wrong idea: dissolved sugar is gone or has become something new. Right: let the water dry up, and the sugar is there.
+- The wrong idea: heat always makes a new substance. Right: ice melts to water.
+- The wrong idea: bubbles, light or color always prove it. Right: boiling water bubbles, a bulb glows and paint colors things.
+- The wrong idea: chemical means dangerous or dramatic. Right: growing and rusting are chemical too.
 
 ## Questions
 
@@ -48,10 +59,10 @@ Give students a list of 15-20 changes and have them sort each into "physical" or
   answer: 1
   explanation: "Cutting is a physical change. The aluminum foil is still aluminum — same material, same properties, just in smaller pieces. No new substance was created. The shape and size changed, but the identity of the material did not."
 
-- question: "All physical changes can be easily reversed."
+- question: "If a change cannot be undone, it must be a chemical change."
   type: true-false
   answer: false
-  explanation: "False. While many physical changes are easy to reverse (melting ice can be refrozen), some are very difficult to undo. Smashing a glass into pieces is a physical change — the glass is still glass — but putting it back together perfectly is nearly impossible. The change is still physical because no new substance was created."
+  explanation: "A torn letter or a broken plate cannot be made whole again, yet the bits are still paper or clay. The test is whether a new substance is there."
 
 - question: "How can you tell whether a change is physical or chemical?"
   type: short-answer
@@ -61,12 +72,16 @@ Give students a list of 15-20 changes and have them sort each into "physical" or
 
 ## Explainer
 
-By now, you have seen lots of different changes — ice melting, sugar dissolving, eggs cooking, iron rusting, and wood burning. It is time to pull all of that together into one clean framework. Every change that matter undergoes falls into one of two categories: **physical changes** and **chemical changes**.
+You have seen many changes: ice melts, sugar dissolves, eggs cook, iron rusts and wood burns. Most changes can be put into one of two groups. Some cases sit between.
 
-A **physical change** alters the form or appearance of a substance without turning it into something new. The substance keeps its identity. When you melt ice, you still have water — just in a different state. When you cut a piece of paper, you still have paper — just in smaller pieces. When you dissolve salt in water, the salt is still salt — you can get it back by evaporating the water. The material looks different, but a close examination reveals it is the same stuff. Physical changes include cutting, tearing, crushing, bending, melting, freezing, boiling, condensing, and dissolving.
+To decide, ask one question: is it still the same substance? A substance is one kind of stuff.
 
-A **chemical change** transforms one or more substances into entirely new substances with different properties. When iron rusts, the shiny gray iron becomes flaky reddish-brown rust — a completely different material. When you burn a match, the wood becomes ash, carbon dioxide, and water vapor — none of which resemble wood. When you cook an egg, the proteins rearrange permanently into a new structure. In each case, what you end up with is fundamentally different from what you started with, and you cannot easily get the original material back.
+In a **physical change**, the substance is still there. It may get a new shape, size or state. You cut paper, and it is still paper. Ice melts, and it is still water. The shape may be lost for good: a torn sheet stays torn.
 
-Here is a decision guide you can use. First, ask: **is the same substance still there?** If you melted a candle and the wax is still wax, it is physical. If the candle burned and created ash, soot, and gas, it is chemical. Second, **look for signs of chemical change**: gas bubbles at room temperature, unexpected color changes, temperature changes you did not cause, new smells, or light production. Third, **check reversibility**: physical changes are often (but not always) easy to reverse, while chemical changes are usually difficult or impossible to reverse.
+In a **chemical change**, a new substance is there. Iron rusts, and the rust is not iron. Wood burns, and you get ash and gases that are not wood.
 
-The distinction matters because physical and chemical changes have different consequences. If a change is physical, your material is still intact and recoverable. If it is chemical, new substances have been created and the original is gone. A chef melting chocolate (physical) knows the chocolate is still chocolate and can be remolded. A chef burning chocolate (chemical) knows the chocolate is gone and cannot be recovered. Understanding which type of change you are dealing with helps you predict what will happen and decide what to do next.
+You can look for clues: bubbles without boiling, a color nobody added, warmth nobody put in, a new smell or light. A clue is not a proof. Soda bubbles and a glowing bulb make nothing new.
+
+Can you get the old thing back? That is only a clue too. A broken plate does not go back, and it is still made of clay.
+
+Here is one worked example, a candle. Some wax runs down the side and sets. Is it still the same substance? Yes, it is still wax, so this is a physical change. Other wax feeds the flame. It becomes gases and a little soot. Is it still the same substance? No, so this is a chemical change. Both kinds can happen in one place.

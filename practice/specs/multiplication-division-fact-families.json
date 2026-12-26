@@ -1,0 +1,966 @@
+{
+ "topic": "multiplication-division-fact-families",
+ "understand": {
+  "one-picture": "dots in 3 rows of 4 tell four sentences: 3 × 4 = 12, 4 × 3 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3",
+  "total": "in the two divisions the total comes first",
+  "member": "a true sentence belongs only if it has the same three numbers"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "picks the sentence of the family that answers a question"
+  },
+  "member": {
+   "claim": "recognize",
+   "does": "sorts sentences: in the family, true but from another, not true"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "reads four sentences from one rectangle"
+  },
+  "thing": {
+   "claim": "transfer",
+   "does": "says four sentences in words about a real thing in rows"
+  }
+ },
+ "errors": {
+  "finds-the-other-number": {
+   "looks": "picks the division that answers the other question",
+   "suggests": "may mix up the rows and what is in one row",
+   "next": "ask: do you want to know how many rows, or how many in one?"
+  },
+  "answers-for-the-total": {
+   "looks": "picks a × sentence, though the total is told",
+   "suggests": "may see rows and think of ×",
+   "next": "ask: which number do we not know yet?"
+  },
+  "splits-though-nothing-is-split": {
+   "looks": "picks a ÷ sentence, though the total is asked",
+   "suggests": "may take the largest number for something told",
+   "next": "ask: which number do we not know yet?"
+  },
+  "puts-the-total-last": {
+   "looks": "picks a line that splits the smaller number",
+   "suggests": "may swap the numbers as with ×",
+   "next": "ask: what is split up here?"
+  },
+  "takes-a-visitor-for-family": {
+   "looks": "puts a true sentence with another number into the family",
+   "suggests": "may check only whether it is true",
+   "next": "write the three numbers; is each number in the sentence one of them?"
+  },
+  "does-not-check": {
+   "looks": "takes a wrong sentence for a true one",
+   "suggests": "may look only at whether the numbers belong",
+   "next": "read it aloud and work it out: can that be?"
+  },
+  "does-not-know-its-own": {
+   "looks": "leaves out a sentence of the family",
+   "suggests": "may know only one or two of the four",
+   "next": "draw the dots; turn the sheet; cover all but one row"
+  },
+  "calls-it-false": {
+   "looks": "says a true sentence is false",
+   "suggests": "may be a slip in a fact",
+   "next": "work it out once more"
+  }
+ },
+ "lines": {
+  "which.t3x7": "How many chairs are there? Which sentence tells it?",
+  "which.t3x7.why": "the total is not known, so multiply",
+  "which.e3x7": "How many are in one row? Which sentence tells it?",
+  "which.e3x7.why": "the 21 are split into 3 rows, 7 in each",
+  "which.r3x7": "How many rows are there? Which sentence tells it?",
+  "which.r3x7.why": "the 21 are put into rows of 7; that makes 3 rows",
+  "which.t4x6": "How many plants are there? Which sentence tells it?",
+  "which.t4x6.why": "the total is not known, so multiply",
+  "which.e4x6": "How many are in one row? Which sentence tells it?",
+  "which.e4x6.why": "the 24 are split into 4 rows, 6 in each",
+  "which.r4x6": "How many rows are there? Which sentence tells it?",
+  "which.r4x6.why": "the 24 are put into rows of 6; that makes 4 rows",
+  "which.t4x8": "How many stamps are there? Which sentence tells it?",
+  "which.t4x8.why": "the total is not known, so multiply",
+  "which.e4x8": "How many are in one row? Which sentence tells it?",
+  "which.e4x8.why": "the 32 are split into 4 rows, 8 in each",
+  "which.r4x8": "How many rows are there? Which sentence tells it?",
+  "which.r4x8.why": "the 32 are put into rows of 8; that makes 4 rows",
+  "which.t5x7": "How many eggs are there? Which sentence tells it?",
+  "which.t5x7.why": "the total is not known, so multiply",
+  "which.e5x7": "How many are in one row? Which sentence tells it?",
+  "which.e5x7.why": "the 35 are split into 5 rows, 7 in each",
+  "which.r5x7": "How many rows are there? Which sentence tells it?",
+  "which.r5x7.why": "the 35 are put into rows of 7; that makes 5 rows",
+  "which.t6x8": "How many tiles are there? Which sentence tells it?",
+  "which.t6x8.why": "the total is not known, so multiply",
+  "which.e6x8": "How many are in one row? Which sentence tells it?",
+  "which.e6x8.why": "the 48 are split into 6 rows, 8 in each",
+  "which.r6x8": "How many rows are there? Which sentence tells it?",
+  "which.r6x8.why": "the 48 are put into rows of 8; that makes 6 rows",
+  "which.t3x9": "How many cups are there? Which sentence tells it?",
+  "which.t3x9.why": "the total is not known, so multiply",
+  "which.e3x9": "How many are in one row? Which sentence tells it?",
+  "which.e3x9.why": "the 27 are split into 3 rows, 9 in each",
+  "which.r3x9": "How many rows are there? Which sentence tells it?",
+  "which.r3x9.why": "the 27 are put into rows of 9; that makes 3 rows",
+  "which.t6x7": "How many chairs are there? Which sentence tells it?",
+  "which.t6x7.why": "the total is not known, so multiply",
+  "which.e6x7": "How many are in one row? Which sentence tells it?",
+  "which.e6x7.why": "the 42 are split into 6 rows, 7 in each",
+  "which.r6x7": "How many rows are there? Which sentence tells it?",
+  "which.r6x7.why": "the 42 are put into rows of 7; that makes 6 rows",
+  "which.t5x9": "How many plants are there? Which sentence tells it?",
+  "which.t5x9.why": "the total is not known, so multiply",
+  "which.e5x9": "How many are in one row? Which sentence tells it?",
+  "which.e5x9.why": "the 45 are split into 5 rows, 9 in each",
+  "which.r5x9": "How many rows are there? Which sentence tells it?",
+  "which.r5x9.why": "the 45 are put into rows of 9; that makes 5 rows",
+  "which.t4x9": "How many stamps are there? Which sentence tells it?",
+  "which.t4x9.why": "the total is not known, so multiply",
+  "which.e4x9": "How many are in one row? Which sentence tells it?",
+  "which.e4x9.why": "the 36 are split into 4 rows, 9 in each",
+  "which.r4x9": "How many rows are there? Which sentence tells it?",
+  "which.r4x9.why": "the 36 are put into rows of 9; that makes 4 rows",
+  "which.t7x8": "How many tiles are there? Which sentence tells it?",
+  "which.t7x8.why": "the total is not known, so multiply",
+  "which.e7x8": "How many are in one row? Which sentence tells it?",
+  "which.e7x8.why": "the 56 are split into 7 rows, 8 in each",
+  "which.r7x8": "How many rows are there? Which sentence tells it?",
+  "which.r7x8.why": "the 56 are put into rows of 8; that makes 7 rows",
+  "which.t3x8": "How many cars are there? Which sentence tells it?",
+  "which.t3x8.why": "the total is not known, so multiply",
+  "which.e3x8": "How many are in one row? Which sentence tells it?",
+  "which.e3x8.why": "the 24 are split into 3 rows, 8 in each",
+  "which.r3x8": "How many rows are there? Which sentence tells it?",
+  "which.r3x8.why": "the 24 are put into rows of 8; that makes 3 rows",
+  "which.t6x9": "How many trees are there? Which sentence tells it?",
+  "which.t6x9.why": "the total is not known, so multiply",
+  "which.e6x9": "How many are in one row? Which sentence tells it?",
+  "which.e6x9.why": "the 54 are split into 6 rows, 9 in each",
+  "which.r6x9": "How many rows are there? Which sentence tells it?",
+  "which.r6x9.why": "the 54 are put into rows of 9; that makes 6 rows",
+  "member": "look at the family of three; what about the sentence after it?",
+  "member.fam": "it is true and uses just the three numbers",
+  "member.other": "it is true, but it does not use just these three numbers",
+  "member.no": "work it out: it is not true"
+ },
+ "tasks": [
+  {
+   "id": "which-sentence-answers",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "which",
+    "items": [
+     {
+      "id": "t3x7",
+      "show": "3 rows with 7 chairs in each",
+      "a": "3 × 7 = 21",
+      "no": {
+       "21 ÷ 3 = 7": "splits-though-nothing-is-split",
+       "21 ÷ 7 = 3": "splits-though-nothing-is-split",
+       "3 ÷ 21 = 7": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "e3x7",
+      "show": "21 chairs in 3 equal rows",
+      "a": "21 ÷ 3 = 7",
+      "no": {
+       "21 ÷ 7 = 3": "finds-the-other-number",
+       "3 × 7 = 21": "answers-for-the-total",
+       "3 ÷ 21 = 7": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "r3x7",
+      "show": "21 chairs, 7 in every row",
+      "a": "21 ÷ 7 = 3",
+      "no": {
+       "21 ÷ 3 = 7": "finds-the-other-number",
+       "3 × 7 = 21": "answers-for-the-total",
+       "7 ÷ 21 = 3": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "t4x6",
+      "show": "4 rows with 6 plants in each",
+      "a": "4 × 6 = 24",
+      "no": {
+       "24 ÷ 4 = 6": "splits-though-nothing-is-split",
+       "24 ÷ 6 = 4": "splits-though-nothing-is-split",
+       "4 ÷ 24 = 6": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "e4x6",
+      "show": "24 plants in 4 equal rows",
+      "a": "24 ÷ 4 = 6",
+      "no": {
+       "24 ÷ 6 = 4": "finds-the-other-number",
+       "4 × 6 = 24": "answers-for-the-total",
+       "4 ÷ 24 = 6": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "r4x6",
+      "show": "24 plants, 6 in every row",
+      "a": "24 ÷ 6 = 4",
+      "no": {
+       "24 ÷ 4 = 6": "finds-the-other-number",
+       "4 × 6 = 24": "answers-for-the-total",
+       "6 ÷ 24 = 4": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "t4x8",
+      "show": "4 rows with 8 stamps in each",
+      "a": "4 × 8 = 32",
+      "no": {
+       "32 ÷ 4 = 8": "splits-though-nothing-is-split",
+       "32 ÷ 8 = 4": "splits-though-nothing-is-split",
+       "4 ÷ 32 = 8": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "e4x8",
+      "show": "32 stamps in 4 equal rows",
+      "a": "32 ÷ 4 = 8",
+      "no": {
+       "32 ÷ 8 = 4": "finds-the-other-number",
+       "4 × 8 = 32": "answers-for-the-total",
+       "4 ÷ 32 = 8": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "r4x8",
+      "show": "32 stamps, 8 in every row",
+      "a": "32 ÷ 8 = 4",
+      "no": {
+       "32 ÷ 4 = 8": "finds-the-other-number",
+       "4 × 8 = 32": "answers-for-the-total",
+       "8 ÷ 32 = 4": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "t5x7",
+      "show": "5 rows with 7 eggs in each",
+      "a": "5 × 7 = 35",
+      "no": {
+       "35 ÷ 5 = 7": "splits-though-nothing-is-split",
+       "35 ÷ 7 = 5": "splits-though-nothing-is-split",
+       "5 ÷ 35 = 7": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "e5x7",
+      "show": "35 eggs in 5 equal rows",
+      "a": "35 ÷ 5 = 7",
+      "no": {
+       "35 ÷ 7 = 5": "finds-the-other-number",
+       "5 × 7 = 35": "answers-for-the-total",
+       "5 ÷ 35 = 7": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "r5x7",
+      "show": "35 eggs, 7 in every row",
+      "a": "35 ÷ 7 = 5",
+      "no": {
+       "35 ÷ 5 = 7": "finds-the-other-number",
+       "5 × 7 = 35": "answers-for-the-total",
+       "7 ÷ 35 = 5": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "t6x8",
+      "show": "6 rows with 8 tiles in each",
+      "a": "6 × 8 = 48",
+      "no": {
+       "48 ÷ 6 = 8": "splits-though-nothing-is-split",
+       "48 ÷ 8 = 6": "splits-though-nothing-is-split",
+       "6 ÷ 48 = 8": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "e6x8",
+      "show": "48 tiles in 6 equal rows",
+      "a": "48 ÷ 6 = 8",
+      "no": {
+       "48 ÷ 8 = 6": "finds-the-other-number",
+       "6 × 8 = 48": "answers-for-the-total",
+       "6 ÷ 48 = 8": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "r6x8",
+      "show": "48 tiles, 8 in every row",
+      "a": "48 ÷ 8 = 6",
+      "no": {
+       "48 ÷ 6 = 8": "finds-the-other-number",
+       "6 × 8 = 48": "answers-for-the-total",
+       "8 ÷ 48 = 6": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "t3x9",
+      "show": "3 rows with 9 cups in each",
+      "a": "3 × 9 = 27",
+      "no": {
+       "27 ÷ 3 = 9": "splits-though-nothing-is-split",
+       "27 ÷ 9 = 3": "splits-though-nothing-is-split",
+       "3 ÷ 27 = 9": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "e3x9",
+      "show": "27 cups in 3 equal rows",
+      "a": "27 ÷ 3 = 9",
+      "no": {
+       "27 ÷ 9 = 3": "finds-the-other-number",
+       "3 × 9 = 27": "answers-for-the-total",
+       "3 ÷ 27 = 9": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "r3x9",
+      "show": "27 cups, 9 in every row",
+      "a": "27 ÷ 9 = 3",
+      "no": {
+       "27 ÷ 3 = 9": "finds-the-other-number",
+       "3 × 9 = 27": "answers-for-the-total",
+       "9 ÷ 27 = 3": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "t6x7",
+      "show": "6 rows with 7 chairs in each",
+      "a": "6 × 7 = 42",
+      "no": {
+       "42 ÷ 6 = 7": "splits-though-nothing-is-split",
+       "42 ÷ 7 = 6": "splits-though-nothing-is-split",
+       "6 ÷ 42 = 7": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "e6x7",
+      "show": "42 chairs in 6 equal rows",
+      "a": "42 ÷ 6 = 7",
+      "no": {
+       "42 ÷ 7 = 6": "finds-the-other-number",
+       "6 × 7 = 42": "answers-for-the-total",
+       "6 ÷ 42 = 7": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "r6x7",
+      "show": "42 chairs, 7 in every row",
+      "a": "42 ÷ 7 = 6",
+      "no": {
+       "42 ÷ 6 = 7": "finds-the-other-number",
+       "6 × 7 = 42": "answers-for-the-total",
+       "7 ÷ 42 = 6": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "t5x9",
+      "show": "5 rows with 9 plants in each",
+      "a": "5 × 9 = 45",
+      "no": {
+       "45 ÷ 5 = 9": "splits-though-nothing-is-split",
+       "45 ÷ 9 = 5": "splits-though-nothing-is-split",
+       "5 ÷ 45 = 9": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "e5x9",
+      "show": "45 plants in 5 equal rows",
+      "a": "45 ÷ 5 = 9",
+      "no": {
+       "45 ÷ 9 = 5": "finds-the-other-number",
+       "5 × 9 = 45": "answers-for-the-total",
+       "5 ÷ 45 = 9": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "r5x9",
+      "show": "45 plants, 9 in every row",
+      "a": "45 ÷ 9 = 5",
+      "no": {
+       "45 ÷ 5 = 9": "finds-the-other-number",
+       "5 × 9 = 45": "answers-for-the-total",
+       "9 ÷ 45 = 5": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "t4x9",
+      "show": "4 rows with 9 stamps in each",
+      "a": "4 × 9 = 36",
+      "no": {
+       "36 ÷ 4 = 9": "splits-though-nothing-is-split",
+       "36 ÷ 9 = 4": "splits-though-nothing-is-split",
+       "4 ÷ 36 = 9": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "e4x9",
+      "show": "36 stamps in 4 equal rows",
+      "a": "36 ÷ 4 = 9",
+      "no": {
+       "36 ÷ 9 = 4": "finds-the-other-number",
+       "4 × 9 = 36": "answers-for-the-total",
+       "4 ÷ 36 = 9": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "r4x9",
+      "show": "36 stamps, 9 in every row",
+      "a": "36 ÷ 9 = 4",
+      "no": {
+       "36 ÷ 4 = 9": "finds-the-other-number",
+       "4 × 9 = 36": "answers-for-the-total",
+       "9 ÷ 36 = 4": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "t7x8",
+      "show": "7 rows with 8 tiles in each",
+      "a": "7 × 8 = 56",
+      "no": {
+       "56 ÷ 7 = 8": "splits-though-nothing-is-split",
+       "56 ÷ 8 = 7": "splits-though-nothing-is-split",
+       "7 ÷ 56 = 8": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "e7x8",
+      "show": "56 tiles in 7 equal rows",
+      "a": "56 ÷ 7 = 8",
+      "no": {
+       "56 ÷ 8 = 7": "finds-the-other-number",
+       "7 × 8 = 56": "answers-for-the-total",
+       "7 ÷ 56 = 8": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "r7x8",
+      "show": "56 tiles, 8 in every row",
+      "a": "56 ÷ 8 = 7",
+      "no": {
+       "56 ÷ 7 = 8": "finds-the-other-number",
+       "7 × 8 = 56": "answers-for-the-total",
+       "8 ÷ 56 = 7": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "t3x8",
+      "show": "3 rows with 8 cars in each",
+      "a": "3 × 8 = 24",
+      "no": {
+       "24 ÷ 3 = 8": "splits-though-nothing-is-split",
+       "24 ÷ 8 = 3": "splits-though-nothing-is-split",
+       "3 ÷ 24 = 8": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "e3x8",
+      "show": "24 cars in 3 equal rows",
+      "a": "24 ÷ 3 = 8",
+      "no": {
+       "24 ÷ 8 = 3": "finds-the-other-number",
+       "3 × 8 = 24": "answers-for-the-total",
+       "3 ÷ 24 = 8": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "r3x8",
+      "show": "24 cars, 8 in every row",
+      "a": "24 ÷ 8 = 3",
+      "no": {
+       "24 ÷ 3 = 8": "finds-the-other-number",
+       "3 × 8 = 24": "answers-for-the-total",
+       "8 ÷ 24 = 3": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "t6x9",
+      "show": "6 rows with 9 trees in each",
+      "a": "6 × 9 = 54",
+      "no": {
+       "54 ÷ 6 = 9": "splits-though-nothing-is-split",
+       "54 ÷ 9 = 6": "splits-though-nothing-is-split",
+       "6 ÷ 54 = 9": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "e6x9",
+      "show": "54 trees in 6 equal rows",
+      "a": "54 ÷ 6 = 9",
+      "no": {
+       "54 ÷ 9 = 6": "finds-the-other-number",
+       "6 × 9 = 54": "answers-for-the-total",
+       "6 ÷ 54 = 9": "puts-the-total-last"
+      }
+     },
+     {
+      "id": "r6x9",
+      "show": "54 trees, 9 in every row",
+      "a": "54 ÷ 9 = 6",
+      "no": {
+       "54 ÷ 6 = 9": "finds-the-other-number",
+       "6 × 9 = 54": "answers-for-the-total",
+       "9 ÷ 54 = 6": "puts-the-total-last"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "does-it-belong",
+   "can": "member",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "member",
+    "groups": {
+     "fam": "in the family",
+     "other": "true, but not in the family",
+     "no": "not true"
+    },
+    "items": [
+     {
+      "t": "7, 8, 56:  8 × 7 = 56",
+      "g": "fam",
+      "e": {
+       "other": "does-not-know-its-own",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "7, 8, 56:  56 ÷ 4 = 14",
+      "g": "other",
+      "e": {
+       "fam": "takes-a-visitor-for-family",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "7, 8, 56:  56 ÷ 8 = 6",
+      "g": "no",
+      "e": {
+       "fam": "does-not-check",
+       "other": "does-not-check"
+      }
+     },
+     {
+      "t": "6, 9, 54:  54 ÷ 6 = 9",
+      "g": "fam",
+      "e": {
+       "other": "does-not-know-its-own",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "6, 9, 54:  6 × 6 = 36",
+      "g": "other",
+      "e": {
+       "fam": "takes-a-visitor-for-family",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "6, 9, 54:  6 ÷ 54 = 9",
+      "g": "no",
+      "e": {
+       "fam": "does-not-check",
+       "other": "does-not-check"
+      }
+     },
+     {
+      "t": "4, 7, 28:  28 ÷ 7 = 4",
+      "g": "fam",
+      "e": {
+       "other": "does-not-know-its-own",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "4, 7, 28:  28 ÷ 2 = 14",
+      "g": "other",
+      "e": {
+       "fam": "takes-a-visitor-for-family",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "4, 7, 28:  7 × 28 = 4",
+      "g": "no",
+      "e": {
+       "fam": "does-not-check",
+       "other": "does-not-check"
+      }
+     },
+     {
+      "t": "5, 8, 40:  5 × 8 = 40",
+      "g": "fam",
+      "e": {
+       "other": "does-not-know-its-own",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "5, 8, 40:  40 ÷ 4 = 10",
+      "g": "other",
+      "e": {
+       "fam": "takes-a-visitor-for-family",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "5, 8, 40:  40 ÷ 8 = 6",
+      "g": "no",
+      "e": {
+       "fam": "does-not-check",
+       "other": "does-not-check"
+      }
+     },
+     {
+      "t": "3, 9, 27:  9 × 3 = 27",
+      "g": "fam",
+      "e": {
+       "other": "does-not-know-its-own",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "3, 9, 27:  3 + 9 = 12",
+      "g": "other",
+      "e": {
+       "fam": "takes-a-visitor-for-family",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "3, 9, 27:  9 ÷ 27 = 3",
+      "g": "no",
+      "e": {
+       "fam": "does-not-check",
+       "other": "does-not-check"
+      }
+     },
+     {
+      "t": "6, 8, 48:  48 ÷ 6 = 8",
+      "g": "fam",
+      "e": {
+       "other": "does-not-know-its-own",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "6, 8, 48:  48 ÷ 4 = 12",
+      "g": "other",
+      "e": {
+       "fam": "takes-a-visitor-for-family",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "6, 8, 48:  8 × 48 = 6",
+      "g": "no",
+      "e": {
+       "fam": "does-not-check",
+       "other": "does-not-check"
+      }
+     },
+     {
+      "t": "7, 9, 63:  63 ÷ 9 = 7",
+      "g": "fam",
+      "e": {
+       "other": "does-not-know-its-own",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "7, 9, 63:  9 × 9 = 81",
+      "g": "other",
+      "e": {
+       "fam": "takes-a-visitor-for-family",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "7, 9, 63:  63 ÷ 7 = 8",
+      "g": "no",
+      "e": {
+       "fam": "does-not-check",
+       "other": "does-not-check"
+      }
+     },
+     {
+      "t": "4, 6, 24:  4 × 6 = 24",
+      "g": "fam",
+      "e": {
+       "other": "does-not-know-its-own",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "4, 6, 24:  3 × 8 = 24",
+      "g": "other",
+      "e": {
+       "fam": "takes-a-visitor-for-family",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "4, 6, 24:  6 ÷ 24 = 4",
+      "g": "no",
+      "e": {
+       "fam": "does-not-check",
+       "other": "does-not-check"
+      }
+     },
+     {
+      "t": "5, 9, 45:  9 × 5 = 45",
+      "g": "fam",
+      "e": {
+       "other": "does-not-know-its-own",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "5, 9, 45:  9 × 6 = 54",
+      "g": "other",
+      "e": {
+       "fam": "takes-a-visitor-for-family",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "5, 9, 45:  45 ÷ 9 = 4",
+      "g": "no",
+      "e": {
+       "fam": "does-not-check",
+       "other": "does-not-check"
+      }
+     },
+     {
+      "t": "3, 8, 24:  24 ÷ 3 = 8",
+      "g": "fam",
+      "e": {
+       "other": "does-not-know-its-own",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "3, 8, 24:  24 ÷ 6 = 4",
+      "g": "other",
+      "e": {
+       "fam": "takes-a-visitor-for-family",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "3, 8, 24:  3 ÷ 24 = 8",
+      "g": "no",
+      "e": {
+       "fam": "does-not-check",
+       "other": "does-not-check"
+      }
+     },
+     {
+      "t": "8, 9, 72:  72 ÷ 9 = 8",
+      "g": "fam",
+      "e": {
+       "other": "does-not-know-its-own",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "8, 9, 72:  72 ÷ 6 = 12",
+      "g": "other",
+      "e": {
+       "fam": "takes-a-visitor-for-family",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "8, 9, 72:  72 ÷ 9 = 7",
+      "g": "no",
+      "e": {
+       "fam": "does-not-check",
+       "other": "does-not-check"
+      }
+     },
+     {
+      "t": "4, 9, 36:  4 × 9 = 36",
+      "g": "fam",
+      "e": {
+       "other": "does-not-know-its-own",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "4, 9, 36:  36 ÷ 6 = 6",
+      "g": "other",
+      "e": {
+       "fam": "takes-a-visitor-for-family",
+       "no": "calls-it-false"
+      }
+     },
+     {
+      "t": "4, 9, 36:  4 × 36 = 9",
+      "g": "no",
+      "e": {
+       "fam": "does-not-check",
+       "other": "does-not-check"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "read-it-four-ways",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 3,
+      "b": 5,
+      "n": 15
+     },
+     {
+      "a": 4,
+      "b": 6,
+      "n": 24
+     },
+     {
+      "a": 2,
+      "b": 7,
+      "n": 14
+     },
+     {
+      "a": 3,
+      "b": 8,
+      "n": 24
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "your child draws dots in {a} even rows with {b} in each",
+   "ask": "say: this one picture holds four sentences, two with × and two with ÷; show me each one with your finger or your hand | help: read it by rows; turn the sheet; circle one row; circle one column | write each sentence next to what you showed | answer: {a} × {b} = {n}, {b} × {a} = {n}, {n} ÷ {a} = {b}, {n} ÷ {b} = {a}",
+   "watch": [
+    {
+     "see": "says the sentences from memory and shows nothing",
+     "means": "may know the pattern without the picture",
+     "next": "ask: where in the picture is the {n}? where is the answer {b}?"
+    },
+    {
+     "see": "writes {a} ÷ {n}",
+     "means": "may swap the numbers as with ×",
+     "next": "ask: what do we split up here, the {n} dots or the {a}?"
+    },
+    {
+     "see": "finds the two with × only",
+     "means": "may not see splitting in the picture",
+     "next": "circle each row and ask: {n} dots in {a} rows; how many in one?"
+    },
+    {
+     "see": "shows all four",
+     "means": "may see one thing told in four ways",
+     "next": "ask: what would a picture with only two sentences look like?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "four-sentences-about-a-thing",
+   "can": "thing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "an egg carton for 12, or 2 rows of 6 drawn on paper",
+      "a": 2,
+      "b": 6,
+      "n": 12,
+      "x": "eggs",
+      "r": "rows"
+     },
+     {
+      "p": "a calendar page; look at four full weeks",
+      "a": 4,
+      "b": 7,
+      "n": 28,
+      "x": "days",
+      "r": "weeks"
+     },
+     {
+      "p": "a muffin tin with 12 cups, or 3 rows of 4 drawn on paper",
+      "a": 3,
+      "b": 4,
+      "n": 12,
+      "x": "cups",
+      "r": "rows"
+     },
+     {
+      "p": "squares of paper laid in 3 rows of 6, or tiles on a wall",
+      "a": 3,
+      "b": 6,
+      "n": 18,
+      "x": "squares",
+      "r": "rows"
+     }
+    ]
+   },
+   "materials": "{p}",
+   "setup": "look at it together and count the {r}: {a}",
+   "ask": "say: tell me four sentences about it, two with × and two with ÷; use the words {x} and {r}, not only numbers | point to each part while it is said | then you say one that is wrong, such as {a} {x} split into {n} {r}: does your child notice? | answer: {a} {r} of {b} {x} are {n} {x}: {a} × {b} = {n} | seen the other way: {b} × {a} = {n} | {n} {x} in {a} {r} are {b} in each: {n} ÷ {a} = {b} | {n} {x}, {b} in each, make {a} {r}: {n} ÷ {b} = {a}",
+   "watch": [
+    {
+     "see": "says the numbers without the words",
+     "means": "may know the pattern by heart",
+     "next": "ask: {b} what? where do you see them?"
+    },
+    {
+     "see": "finds the two × sentences only",
+     "means": "may not think of splitting when the thing is whole",
+     "next": "say: imagine that we empty it and put everything back in"
+    },
+    {
+     "see": "tells all four with the right words",
+     "means": "may see one thing in four ways",
+     "next": "let your child find another thing in even rows"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which three numbers make a family, doubles": "fact-families-multiplication-and-division-3rd",
+  "checking": "multiplication-division-relationship"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/lesson-8/lesson.html",
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/lesson-9/lesson.html"
+ ]
+}

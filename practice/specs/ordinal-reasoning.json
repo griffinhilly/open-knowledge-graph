@@ -1,0 +1,1164 @@
+{
+ "topic": "ordinal-reasoning",
+ "understand": {
+  "place": "first, second, third tell which place; one, two, three tell how many",
+  "before": "the one in place 7 has 6 before it",
+  "ends": "a place needs an end to count from: 3rd from the left can be 8th from the right",
+  "between": "between the 4th and the 9th lie 4 places, not 5",
+  "twice": "counted from both ends, one person is counted twice",
+  "rel": "before and after are told from something: say from what",
+  "name": "some numbers are only names: bus 12, a shirt with a 9"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "works out places from the front, the back and between"
+  },
+  "num": {
+   "claim": "recognize",
+   "does": "tells how many, which place and a mere name apart"
+  },
+  "clue": {
+   "claim": "explain",
+   "does": "finds an order from clues and says when it is not sure"
+  },
+  "own": {
+   "claim": "transfer",
+   "does": "makes order riddles with an answer that is sure"
+  }
+ },
+ "errors": {
+  "counts-the-one-asked-about": {
+   "looks": "counts the person or thing itself too",
+   "suggests": "the most common slip with places",
+   "next": "draw dots in a row, circle the one, count only the others"
+  },
+  "one-off": {
+   "looks": "is off by one or two",
+   "suggests": "may have counted an end that does not belong",
+   "next": "try the same with a line of three"
+  },
+  "looks-from-the-other-end": {
+   "looks": "counts from the wrong end",
+   "suggests": "the question changed ends",
+   "next": "put a finger on the end from which you count"
+  },
+  "takes-the-place-in-front": {
+   "looks": "says that passing the third makes you second",
+   "suggests": "sounds right until you draw it",
+   "next": "draw the runners as dots and move one"
+  },
+  "moves-the-wrong-way": {
+   "looks": "goes up when it goes down, or the other way round",
+   "suggests": "a larger place number means farther back",
+   "next": "ask: are there more in front now?"
+  },
+  "mixes-before-and-after": {
+   "looks": "turns before and after round",
+   "suggests": "may follow the order of telling",
+   "next": "write each name on a slip and lay them out"
+  },
+  "takes-count-for-place": {
+   "looks": "takes how many for which place",
+   "suggests": "the same digits serve both",
+   "next": "ask: could you count them?"
+  },
+  "takes-count-for-name": {
+   "looks": "takes how many for a name",
+   "suggests": "may be guessing",
+   "next": "ask: could you count them?"
+  },
+  "takes-place-for-count": {
+   "looks": "takes a place for how many",
+   "suggests": "the same digits serve both",
+   "next": "ask: is it one thing or many?"
+  },
+  "takes-place-for-name": {
+   "looks": "takes a place for a name",
+   "suggests": "may not see the order behind it",
+   "next": "ask: what comes right before it?"
+  },
+  "takes-name-for-number": {
+   "looks": "takes a name for a count or a place",
+   "suggests": "it looks like a number",
+   "next": "ask: what would change if it were called 13?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-place-now",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "place",
+    "items": [
+     {
+      "id": "q1",
+      "show": "Mia is 7th in line at the bakery, counted from the front.",
+      "a": "6",
+      "no": {
+       "7": "counts-the-one-asked-about",
+       "8": "one-off"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "Tomas is 12th in line at the museum, counted from the front.",
+      "a": "11",
+      "no": {
+       "10": "one-off",
+       "12": "counts-the-one-asked-about"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "Aisha is 15th in line for the slide, counted from the front.",
+      "a": "14",
+      "no": {
+       "12": "one-off",
+       "13": "one-off"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "Jun is 9th in line at the bus stop, counted from the front.",
+      "a": "8",
+      "no": {
+       "9": "counts-the-one-asked-about",
+       "10": "one-off"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "Lena is 21st in line at the fair, counted from the front.",
+      "a": "20",
+      "no": {
+       "19": "one-off",
+       "21": "counts-the-one-asked-about"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "Omar is 11th in line for tickets, counted from the front.",
+      "a": "10",
+      "no": {
+       "8": "one-off",
+       "9": "one-off"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "A train has 14 cars. The red one is 5th from the left.",
+      "a": "9",
+      "no": {
+       "8": "one-off",
+       "10": "counts-the-one-asked-about"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "A shelf holds 20 books. The green one is 8th from the left.",
+      "a": "12",
+      "no": {
+       "7": "looks-from-the-other-end",
+       "11": "one-off"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "A string has 17 beads. The gold one is 12th from the left.",
+      "a": "5",
+      "no": {
+       "6": "counts-the-one-asked-about",
+       "11": "looks-from-the-other-end"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "A fence has 25 boards. The broken one is 9th from the left.",
+      "a": "16",
+      "no": {
+       "15": "one-off",
+       "17": "counts-the-one-asked-about"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "A row has 13 seats. The wet one is 4th from the left.",
+      "a": "9",
+      "no": {
+       "3": "looks-from-the-other-end",
+       "8": "one-off"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "A tray holds 18 seed pots in one row. The empty one is 11th from the left.",
+      "a": "7",
+      "no": {
+       "8": "counts-the-one-asked-about",
+       "10": "looks-from-the-other-end"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "A line has 10 ducks. The white duck is 3rd from the left.",
+      "a": "8th",
+      "no": {
+       "9th": "one-off",
+       "10th": "one-off"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "A line has 16 trucks. The blue truck is 7th from the left.",
+      "a": "10th",
+      "no": {
+       "9th": "one-off",
+       "11th": "one-off"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "A line has 12 flags. The torn flag is 9th from the left.",
+      "a": "4th",
+      "no": {
+       "5th": "one-off",
+       "9th": "looks-from-the-other-end"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "A line has 22 lamps. The dark lamp is 6th from the left.",
+      "a": "17th",
+      "no": {
+       "16th": "one-off",
+       "6th": "looks-from-the-other-end"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "A line has 15 hats. The tall hat is 8th from the left.",
+      "a": "8th",
+      "no": {
+       "7th": "one-off",
+       "9th": "one-off"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "A line has 19 stones. The flat stone is 13th from the left.",
+      "a": "7th",
+      "no": {
+       "8th": "one-off",
+       "13th": "looks-from-the-other-end"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "A line has 11 cups. The chipped cup is 2nd from the left.",
+      "a": "10th",
+      "no": {
+       "9th": "one-off",
+       "2nd": "looks-from-the-other-end"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "Think of bus stops in order: the 4th and the 9th.",
+      "a": "4",
+      "no": {
+       "3": "one-off",
+       "5": "one-off"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "Think of floors of a tower in order: the 3rd and the 11th.",
+      "a": "7",
+      "no": {
+       "5": "one-off",
+       "6": "one-off"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "Think of pages of a book in order: the 16th and the 20th.",
+      "a": "3",
+      "no": {
+       "4": "one-off",
+       "5": "counts-the-one-asked-about"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "Think of steps of a stair in order: the 7th and the 13th.",
+      "a": "5",
+      "no": {
+       "4": "one-off",
+       "6": "one-off"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "Think of tents in a row in order: the 2nd and the 8th.",
+      "a": "5",
+      "no": {
+       "3": "one-off",
+       "4": "one-off"
+      }
+     },
+     {
+      "id": "q25",
+      "show": "Think of days of a month in order: the 12th and the 19th.",
+      "a": "6",
+      "no": {
+       "7": "one-off",
+       "8": "counts-the-one-asked-about"
+      }
+     },
+     {
+      "id": "q26",
+      "show": "Think of mailboxes in a row in order: the 10th and the 14th.",
+      "a": "3",
+      "no": {
+       "2": "one-off",
+       "4": "one-off"
+      }
+     },
+     {
+      "id": "q27",
+      "show": "Ben is 4th from the front of a line and 6th from the back.",
+      "a": "9",
+      "no": {
+       "7": "one-off",
+       "8": "one-off"
+      }
+     },
+     {
+      "id": "q28",
+      "show": "Cleo is 8th from the front of a line and 5th from the back.",
+      "a": "12",
+      "no": {
+       "13": "counts-the-one-asked-about",
+       "14": "one-off"
+      }
+     },
+     {
+      "id": "q29",
+      "show": "Dina is 3rd from the front of a line and 3rd from the back.",
+      "a": "5",
+      "no": {
+       "4": "one-off",
+       "6": "counts-the-one-asked-about"
+      }
+     },
+     {
+      "id": "q30",
+      "show": "Eli is 10th from the front of a line and 7th from the back.",
+      "a": "16",
+      "no": {
+       "14": "one-off",
+       "15": "one-off"
+      }
+     },
+     {
+      "id": "q31",
+      "show": "Fay is 2nd from the front of a line and 9th from the back.",
+      "a": "10",
+      "no": {
+       "11": "counts-the-one-asked-about",
+       "12": "one-off"
+      }
+     },
+     {
+      "id": "q32",
+      "show": "Gus is 6th from the front of a line and 6th from the back.",
+      "a": "11",
+      "no": {
+       "10": "one-off",
+       "12": "counts-the-one-asked-about"
+      }
+     },
+     {
+      "id": "q33",
+      "show": "Hana is 11th from the front of a line and 4th from the back.",
+      "a": "14",
+      "no": {
+       "12": "one-off",
+       "13": "one-off"
+      }
+     },
+     {
+      "id": "q34",
+      "show": "In a race Ivy passes the runner who is 5th. Nobody else changes places.",
+      "a": "5th",
+      "no": {
+       "6th": "one-off",
+       "7th": "one-off"
+      }
+     },
+     {
+      "id": "q35",
+      "show": "In a race Kofi passes the runner who is 3rd. Nobody else changes places.",
+      "a": "3rd",
+      "no": {
+       "2nd": "takes-the-place-in-front",
+       "4th": "one-off"
+      }
+     },
+     {
+      "id": "q36",
+      "show": "In a race Lou passes the runner who is 8th. Nobody else changes places.",
+      "a": "8th",
+      "no": {
+       "9th": "one-off",
+       "10th": "one-off"
+      }
+     },
+     {
+      "id": "q37",
+      "show": "In a race Mei passes the runner who is 6th. Nobody else changes places.",
+      "a": "6th",
+      "no": {
+       "5th": "takes-the-place-in-front",
+       "7th": "one-off"
+      }
+     },
+     {
+      "id": "q38",
+      "show": "Nora is 4th in a race. Then 2 runners pass Nora.",
+      "a": "6th",
+      "no": {
+       "2nd": "moves-the-wrong-way",
+       "5th": "one-off"
+      }
+     },
+     {
+      "id": "q39",
+      "show": "Pablo is 9th in a race. Then 3 runners pass Pablo.",
+      "a": "12th",
+      "no": {
+       "6th": "moves-the-wrong-way",
+       "11th": "one-off"
+      }
+     },
+     {
+      "id": "q40",
+      "show": "Rae is 7th in a race. Then 4 runners pass Rae.",
+      "a": "11th",
+      "no": {
+       "12th": "one-off",
+       "13th": "one-off"
+      }
+     },
+     {
+      "id": "q41",
+      "show": "Sol is 5th in a race. Then one runner passes Sol.",
+      "a": "6th",
+      "no": {
+       "4th": "moves-the-wrong-way",
+       "7th": "one-off"
+      }
+     },
+     {
+      "id": "q42",
+      "show": "The alphabet runs A, B, C, D, E, F, G, H, I, J.",
+      "a": "G",
+      "no": {
+       "F": "counts-the-one-asked-about",
+       "H": "one-off"
+      }
+     },
+     {
+      "id": "q43",
+      "show": "The alphabet runs A, B, C, D, E, F, G, H, I, J.",
+      "a": "F",
+      "no": {
+       "G": "one-off",
+       "J": "moves-the-wrong-way"
+      }
+     },
+     {
+      "id": "q44",
+      "show": "The meeting is the day after the day before Friday.",
+      "a": "Friday",
+      "no": {
+       "Thursday": "one-off",
+       "Saturday": "one-off"
+      }
+     },
+     {
+      "id": "q45",
+      "show": "Ana came home before Ben. Cy came home after Ben.",
+      "a": "Ben",
+      "no": {
+       "Ana": "mixes-before-and-after",
+       "Cy": "mixes-before-and-after"
+      }
+     },
+     {
+      "id": "q46",
+      "show": "Dot finished before Eve. Fred finished before Dot.",
+      "a": "Fred",
+      "no": {
+       "Dot": "mixes-before-and-after",
+       "Eve": "mixes-before-and-after"
+      }
+     },
+     {
+      "id": "q47",
+      "show": "Gil sits right behind Hal. Ira sits right behind Gil.",
+      "a": "Hal",
+      "no": {
+       "Gil": "mixes-before-and-after",
+       "Ira": "mixes-before-and-after"
+      }
+     },
+     {
+      "id": "q48",
+      "show": "Five kites hang in a row. The striped one is third from the left.",
+      "a": "third",
+      "no": {
+       "second": "one-off",
+       "fourth": "one-off"
+      }
+     },
+     {
+      "id": "q49",
+      "show": "A line has 6 people. Jo is last.",
+      "a": "6th",
+      "no": {
+       "1st": "looks-from-the-other-end",
+       "5th": "one-off"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-place-or-name",
+   "can": "num",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "num",
+    "groups": {
+     "h": "how many",
+     "p": "which place in an order",
+     "l": "only a name"
+    },
+    "items": [
+     {
+      "t": "12 eggs lie in the box.",
+      "g": "h",
+      "e": {
+       "p": "takes-count-for-place",
+       "l": "takes-count-for-name"
+      }
+     },
+     {
+      "t": "The spider has 8 legs.",
+      "g": "h",
+      "e": {
+       "p": "takes-count-for-place",
+       "l": "takes-count-for-name"
+      }
+     },
+     {
+      "t": "We need 3 more chairs.",
+      "g": "h",
+      "e": {
+       "p": "takes-count-for-place",
+       "l": "takes-count-for-name"
+      }
+     },
+     {
+      "t": "There are 26 children on the bus.",
+      "g": "h",
+      "e": {
+       "p": "takes-count-for-place",
+       "l": "takes-count-for-name"
+      }
+     },
+     {
+      "t": "The tower has 9 floors.",
+      "g": "h",
+      "e": {
+       "p": "takes-count-for-place",
+       "l": "takes-count-for-name"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The book has 80 pages.",
+      "g": "h",
+      "e": {
+       "p": "takes-count-for-place",
+       "l": "takes-count-for-name"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "She scored 2 goals.",
+      "g": "h",
+      "e": {
+       "p": "takes-count-for-place",
+       "l": "takes-count-for-name"
+      }
+     },
+     {
+      "t": "A week has 7 days.",
+      "g": "h",
+      "e": {
+       "p": "takes-count-for-place",
+       "l": "takes-count-for-name"
+      }
+     },
+     {
+      "t": "He ate 4 plums.",
+      "g": "h",
+      "e": {
+       "p": "takes-count-for-place",
+       "l": "takes-count-for-name"
+      }
+     },
+     {
+      "t": "The team won 5 games.",
+      "g": "h",
+      "e": {
+       "p": "takes-count-for-place",
+       "l": "takes-count-for-name"
+      }
+     },
+     {
+      "t": "10 runners started the race.",
+      "g": "h",
+      "e": {
+       "p": "takes-count-for-place",
+       "l": "takes-count-for-name"
+      }
+     },
+     {
+      "t": "I have 6 cousins.",
+      "g": "h",
+      "e": {
+       "p": "takes-count-for-place",
+       "l": "takes-count-for-name"
+      }
+     },
+     {
+      "t": "We live on floor 9.",
+      "g": "p",
+      "e": {
+       "h": "takes-place-for-count",
+       "l": "takes-place-for-name"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Open the book at page 80.",
+      "g": "p",
+      "e": {
+       "h": "takes-place-for-count",
+       "l": "takes-place-for-name"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "She came 2nd in the race.",
+      "g": "p",
+      "e": {
+       "h": "takes-place-for-count",
+       "l": "takes-place-for-name"
+      }
+     },
+     {
+      "t": "Today is May 7.",
+      "g": "p",
+      "e": {
+       "h": "takes-place-for-count",
+       "l": "takes-place-for-name"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "It is his 4th try.",
+      "g": "p",
+      "e": {
+       "h": "takes-place-for-count",
+       "l": "takes-place-for-name"
+      }
+     },
+     {
+      "t": "Turn at the 3rd light.",
+      "g": "p",
+      "e": {
+       "h": "takes-place-for-count",
+       "l": "takes-place-for-name"
+      }
+     },
+     {
+      "t": "Chapter 5 is the scary one.",
+      "g": "p",
+      "e": {
+       "h": "takes-place-for-count",
+       "l": "takes-place-for-name"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "They sit in row 12.",
+      "g": "p",
+      "e": {
+       "h": "takes-place-for-count",
+       "l": "takes-place-for-name"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Step 6: let it dry.",
+      "g": "p",
+      "e": {
+       "h": "takes-place-for-count",
+       "l": "takes-place-for-name"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "This is her 10th birthday.",
+      "g": "p",
+      "e": {
+       "h": "takes-place-for-count",
+       "l": "takes-place-for-name"
+      }
+     },
+     {
+      "t": "Look at line 8 of the poem.",
+      "g": "p",
+      "e": {
+       "h": "takes-place-for-count",
+       "l": "takes-place-for-name"
+      }
+     },
+     {
+      "t": "He is number 26 in the line.",
+      "g": "p",
+      "e": {
+       "h": "takes-place-for-count",
+       "l": "takes-place-for-name"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The player with number 9 on her shirt waves.",
+      "g": "l",
+      "e": {
+       "h": "takes-name-for-number",
+       "p": "takes-name-for-number"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Bus 12 goes to the zoo.",
+      "g": "l",
+      "e": {
+       "h": "takes-name-for-number",
+       "p": "takes-name-for-number"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The code for the gate is 8026.",
+      "g": "l",
+      "e": {
+       "h": "takes-name-for-number",
+       "p": "takes-name-for-number"
+      }
+     },
+     {
+      "t": "The robot is called R7.",
+      "g": "l",
+      "e": {
+       "h": "takes-name-for-number",
+       "p": "takes-name-for-number"
+      }
+     },
+     {
+      "t": "Channel 4 shows the game.",
+      "g": "l",
+      "e": {
+       "h": "takes-name-for-number",
+       "p": "takes-name-for-number"
+      }
+     },
+     {
+      "t": "My phone number ends in 80.",
+      "g": "l",
+      "e": {
+       "h": "takes-name-for-number",
+       "p": "takes-name-for-number"
+      }
+     },
+     {
+      "t": "Locker 26 has a blue door.",
+      "g": "l",
+      "e": {
+       "h": "takes-name-for-number",
+       "p": "takes-name-for-number"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The boat is named Lucky 7.",
+      "g": "l",
+      "e": {
+       "h": "takes-name-for-number",
+       "p": "takes-name-for-number"
+      }
+     },
+     {
+      "t": "Take highway 10 to the lake.",
+      "g": "l",
+      "e": {
+       "h": "takes-name-for-number",
+       "p": "takes-name-for-number"
+      }
+     },
+     {
+      "t": "Paint color 5 is a dark red.",
+      "g": "l",
+      "e": {
+       "h": "takes-name-for-number",
+       "p": "takes-name-for-number"
+      }
+     },
+     {
+      "t": "Horse number 3 ran last.",
+      "g": "l",
+      "e": {
+       "h": "takes-name-for-number",
+       "p": "takes-name-for-number"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "The password is star6.",
+      "g": "l",
+      "e": {
+       "h": "takes-name-for-number",
+       "p": "takes-name-for-number"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "line-them-up",
+   "can": "clue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "The fox stands right behind the owl. The hen is last. The cat is in front of the owl.",
+      "a": "cat, owl, fox, hen; there is only one way",
+      "n": "four"
+     },
+     {
+      "c": "The owl is second. The hen is right before the fox.",
+      "a": "cat, owl, hen, fox; the hen and the fox need two places side by side after the owl",
+      "n": "four"
+     },
+     {
+      "c": "The cat is first. The hen is somewhere behind the owl.",
+      "a": "three ways: cat, owl, hen, fox; cat, owl, fox, hen; cat, fox, owl, hen; one more clue is needed",
+      "n": "four"
+     },
+     {
+      "c": "The fox is second from the front and third from the back. The hen is last. The cat is not first.",
+      "a": "owl, fox, cat, hen; second from the front and third from the back means four in line",
+      "n": "four"
+     }
+    ]
+   },
+   "materials": "{n} slips of paper: cat, owl, fox, hen",
+   "setup": "say which end is the front | read the clues, as often as wished: {c}",
+   "ask": "your child lays the slips in a line | asks after each clue: does it still fit? | at the end: is there another way? try to find one | answer: {a} | ask: which place does the fox have from the front, and which from the back?",
+   "watch": [
+    {
+     "see": "tries to find a second way",
+     "means": "knows that one fitting order is no proof",
+     "next": "ask: which clue would settle it?"
+    },
+    {
+     "see": "lays them in the order in which they were said",
+     "means": "takes telling for standing",
+     "next": "ask: what does right behind mean?"
+    },
+    {
+     "see": "turns front and back round",
+     "means": "needs a marked end",
+     "next": "lay a pencil at the front"
+    },
+    {
+     "see": "says that it cannot be solved",
+     "means": "can be right for one of the versions",
+     "next": "ask: how many ways did you find?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "make-an-order-riddle",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "what": [
+      "five runners in a race",
+      "five things on a shelf",
+      "five things somebody did in one morning",
+      "a tower of five blocks"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "your child draws in secret: {what}, in an order of their choice",
+   "ask": "your child writes clues with these words: before, after, between, from the front or from the bottom | no clue may name the place of more than one thing | you solve it aloud and lay slips | if two orders fit, show both, and your child adds one clue | then ask: can you take a clue away, and it still works? | swap",
+   "watch": [
+    {
+     "see": "uses between or counts from the other end",
+     "means": "knows more than first and last",
+     "next": "ask for a clue with not in it"
+    },
+    {
+     "see": "gives a clue that fits two orders",
+     "means": "normal at the start",
+     "next": "lay both orders and ask: how would I know?"
+    },
+    {
+     "see": "writes only first, second, third",
+     "means": "gives the answer away",
+     "next": "say: no numbers this time"
+    },
+    {
+     "see": "finds a clue that nobody needs",
+     "means": "thinks about the whole set",
+     "next": "ask: how do you know that it can go?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-same-line-from-behind",
+   "can": "place",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "seven",
+      "k": "third",
+      "o": "fifth",
+      "b": "two",
+      "f": "four"
+     },
+     {
+      "n": "eight",
+      "k": "second",
+      "o": "seventh",
+      "b": "one",
+      "f": "six"
+     },
+     {
+      "n": "nine",
+      "k": "fifth",
+      "o": "fifth",
+      "b": "four",
+      "f": "four"
+     },
+     {
+      "n": "ten",
+      "k": "fourth",
+      "o": "seventh",
+      "b": "three",
+      "f": "six"
+     }
+    ]
+   },
+   "materials": "spoons, books or paper slips: {n} of them",
+   "setup": "lay {n} in a row | turn the {k} one from the left",
+   "ask": "ask before anybody counts: which place does it have from the right? | your child guesses, then counts | answer: {o} | ask: how many lie to the left of it, and how many to the right? | answer: {b} and {f} | ask: how do the two numbers and the turned one make {n}? | look for a rule and try it with another row",
+   "watch": [
+    {
+     "see": "adds left, right and one",
+     "means": "has seen how it hangs together",
+     "next": "ask: and if I tell you only the two places?"
+    },
+    {
+     "see": "adds the two places and gets one too many",
+     "means": "the turned one is counted twice",
+     "next": "touch it at each count: how often did you touch it?"
+    },
+    {
+     "see": "counts from the left again",
+     "means": "needs a sign for the end",
+     "next": "sit on the other side of the table"
+    },
+    {
+     "see": "finds the rule and cannot say it",
+     "means": "knows it in the hands",
+     "next": "ask: what would you tell somebody on the phone?"
+    }
+   ],
+   "safety": "no small things if a child under 3 or one who mouths things is near"
+  }
+ ],
+ "left_out": {
+  "first to tenth as words": "ordinal-numbers-first-through-tenth and ordinal-position-language",
+  "who is older or faster": "logical-puzzles",
+  "steps in a job": "step-by-step-instructions"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ordinal_numeral"
+ ],
+ "lines": {
+  "place.q1": "how many people are in front of Mia?",
+  "place.q1.why": "the 7th has 6 before: places 1 to 6",
+  "place.q2": "how many people are in front of Tomas?",
+  "place.q2.why": "the 12th has 11 before: places 1 to 11",
+  "place.q3": "how many people are in front of Aisha?",
+  "place.q3.why": "the 15th has 14 before: places 1 to 14",
+  "place.q4": "how many people are in front of Jun?",
+  "place.q4.why": "the 9th has 8 before: places 1 to 8",
+  "place.q5": "how many people are in front of Lena?",
+  "place.q5.why": "the 21st has 20 before: places 1 to 20",
+  "place.q6": "how many people are in front of Omar?",
+  "place.q6.why": "the 11th has 10 before: places 1 to 10",
+  "place.q7": "how many cars are to the right of it?",
+  "place.q7.why": "14 in all, and 5 are used up when you reach it: 14 − 5 = 9",
+  "place.q8": "how many books are to the right of it?",
+  "place.q8.why": "20 in all, and 8 are used up when you reach it: 20 − 8 = 12",
+  "place.q9": "how many beads are to the right of it?",
+  "place.q9.why": "17 in all, and 12 are used up when you reach it: 17 − 12 = 5",
+  "place.q10": "how many boards are to the right of it?",
+  "place.q10.why": "25 in all, and 9 are used up when you reach it: 25 − 9 = 16",
+  "place.q11": "how many seats are to the right of it?",
+  "place.q11.why": "13 in all, and 4 are used up when you reach it: 13 − 4 = 9",
+  "place.q12": "how many pots are to the right of it?",
+  "place.q12.why": "18 in all, and 11 are used up when you reach it: 18 − 11 = 7",
+  "place.q13": "which place does it have from the right?",
+  "place.q13.why": "7 stand to the right of it, so it is number 8 from that end",
+  "place.q14": "which place does it have from the right?",
+  "place.q14.why": "9 stand to the right of it, so it is number 10 from that end",
+  "place.q15": "which place does it have from the right?",
+  "place.q15.why": "3 stand to the right of it, so it is number 4 from that end",
+  "place.q16": "which place does it have from the right?",
+  "place.q16.why": "16 stand to the right of it, so it is number 17 from that end",
+  "place.q17": "which place does it have from the right?",
+  "place.q17.why": "7 stand to the right of it, so it is number 8 from that end",
+  "place.q18": "which place does it have from the right?",
+  "place.q18.why": "6 stand to the right of it, so it is number 7 from that end",
+  "place.q19": "which place does it have from the right?",
+  "place.q19.why": "9 stand to the right of it, so it is number 10 from that end",
+  "place.q20": "how many lie between the two, without them?",
+  "place.q20.why": "from the 5th to the 8th: that makes 4",
+  "place.q21": "how many lie between the two, without them?",
+  "place.q21.why": "from the 4th to the 10th: that makes 7",
+  "place.q22": "how many lie between the two, without them?",
+  "place.q22.why": "from the 17th to the 19th: that makes 3",
+  "place.q23": "how many lie between the two, without them?",
+  "place.q23.why": "from the 8th to the 12th: that makes 5",
+  "place.q24": "how many lie between the two, without them?",
+  "place.q24.why": "from the 3rd to the 7th: that makes 5",
+  "place.q25": "how many lie between the two, without them?",
+  "place.q25.why": "from the 13th to the 18th: that makes 6",
+  "place.q26": "how many lie between the two, without them?",
+  "place.q26.why": "from the 11th to the 13th: that makes 3",
+  "place.q27": "how many people are in the line?",
+  "place.q27.why": "4 + 6 counts Ben twice, so take 1 away: 9",
+  "place.q28": "how many people are in the line?",
+  "place.q28.why": "8 + 5 counts Cleo twice, so take 1 away: 12",
+  "place.q29": "how many people are in the line?",
+  "place.q29.why": "3 + 3 counts Dina twice, so take 1 away: 5",
+  "place.q30": "how many people are in the line?",
+  "place.q30.why": "10 + 7 counts Eli twice, so take 1 away: 16",
+  "place.q31": "how many people are in the line?",
+  "place.q31.why": "2 + 9 counts Fay twice, so take 1 away: 10",
+  "place.q32": "how many people are in the line?",
+  "place.q32.why": "6 + 6 counts Gus twice, so take 1 away: 11",
+  "place.q33": "how many people are in the line?",
+  "place.q33.why": "11 + 4 counts Hana twice, so take 1 away: 14",
+  "place.q34": "which place does Ivy have now?",
+  "place.q34.why": "Ivy takes the place of the one passed, and that is 5th; the 4th runner is still in front",
+  "place.q35": "which place does Kofi have now?",
+  "place.q35.why": "Kofi takes the place of the one passed, and that is 3rd; the 2nd runner is still in front",
+  "place.q36": "which place does Lou have now?",
+  "place.q36.why": "Lou takes the place of the one passed, and that is 8th; the 7th runner is still in front",
+  "place.q37": "which place does Mei have now?",
+  "place.q37.why": "Mei takes the place of the one passed, and that is 6th; the 5th runner is still in front",
+  "place.q38": "which place does Nora have now?",
+  "place.q38.why": "2 more are in front now: 4 + 2 = 6",
+  "place.q39": "which place does Pablo have now?",
+  "place.q39.why": "3 more are in front now: 9 + 3 = 12",
+  "place.q40": "which place does Rae have now?",
+  "place.q40.why": "4 more are in front now: 7 + 4 = 11",
+  "place.q41": "which place does Sol have now?",
+  "place.q41.why": "1 more is in front now: 5 + 1 = 6",
+  "place.q42": "which letter is the third one after D?",
+  "place.q42.why": "E, F, G: do not count D",
+  "place.q43": "which letter is the second one before H?",
+  "place.q43.why": "before means toward A: G, then F",
+  "place.q44": "on which day is it?",
+  "place.q44.why": "one day back and one day on: you are where you began",
+  "place.q45": "who came home between the other two?",
+  "place.q45.why": "the order is Ana, Ben, Cy",
+  "place.q46": "who was first?",
+  "place.q46.why": "Fred, Dot, Eve: the order of telling is not the order of finishing",
+  "place.q47": "who sits in front?",
+  "place.q47.why": "front to back: Hal, Gil, Ira",
+  "place.q48": "which place does it have from the right?",
+  "place.q48.why": "in the middle of five, both ends are equally far",
+  "place.q49": "which place does Jo have from the front?",
+  "place.q49.why": "the last of six is the sixth",
+  "num": "what does the number tell you here?",
+  "num.h": "you could count them, and this is what you would get",
+  "num.p": "something comes before it or after it in an order",
+  "num.l": "it only tells one from another: it counts nothing and shows no place in a line",
+  "num.r5": "you could count all its floors",
+  "num.r6": "this is the size of the whole book",
+  "num.r13": "eight floors are below it",
+  "num.r14": "page 79 comes before it",
+  "num.r16": "six days of May came before",
+  "num.r19": "four chapters come before it",
+  "num.r20": "the rows are numbered from the front",
+  "num.r21": "five steps come before it",
+  "num.r24": "25 people wait before him",
+  "num.r25": "it does not say that eight players are better or come first",
+  "num.r26": "bus 11 need not come before it; the number names the route",
+  "num.r31": "here it is a name for the door; you need not know what stands beside it",
+  "num.r35": "its number did not tell its place in the race"
+ }
+}

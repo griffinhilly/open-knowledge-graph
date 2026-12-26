@@ -1,0 +1,991 @@
+{
+ "topic": "multiples-of-a-number",
+ "understand": {
+  "multiple": "a multiple of 6 is 6 times a whole number: 0, 6, 12, 18 and on without end",
+  "factor": "a factor of 6 divides 6 with nothing left: 1, 2, 3, 6; there are only a few",
+  "both": "a number can be a multiple of two numbers: 12 is one of 3 and one of 4",
+  "inside": "every multiple of 6 is one of 3, since a 6 is two threes; not the other way round"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "tells a multiple from a factor"
+  },
+  "both": {
+   "claim": "recognize",
+   "does": "finds numbers that are multiples of 3, of 4, of both"
+  },
+  "meet": {
+   "claim": "transfer",
+   "does": "foretells when two beats meet"
+  },
+  "near": {
+   "claim": "produce",
+   "does": "finds multiples near a number without counting from the start"
+  },
+  "always": {
+   "claim": "explain",
+   "does": "tests a claim about multiples"
+  }
+ },
+ "errors": {
+  "mixes-multiple-and-factor": {
+   "looks": "takes a multiple for a factor, or the other way",
+   "suggests": "may know that the two belong together, but not which is which",
+   "next": "ask: do you count up to it in steps, or does it fit into the number?"
+  },
+  "sees-no-link": {
+   "looks": "says neither, though one goes into the other",
+   "suggests": "may not have tried to divide",
+   "next": "divide the larger by the smaller: is anything left?"
+  },
+  "takes-near-for-exact": {
+   "looks": "says yes, though something is left over",
+   "suggests": "may stop at a number that is close",
+   "next": "count in steps: do you land on it?"
+  },
+  "checks-one-number-only": {
+   "looks": "finds one of the two tables and stops",
+   "suggests": "may forget the second question",
+   "next": "ask both: is it one of 3? is it one of 4?"
+  },
+  "sees-one-too-many": {
+   "looks": "puts it into a table where it does not belong",
+   "suggests": "may be a slip in the fact",
+   "next": "count in steps to it"
+  }
+ },
+ "lines": {
+  "which": "look at the first number; what is it for the second one?",
+  "which.mul": "the first number is the second one times a whole number",
+  "which.fac": "the first number goes into the second one with nothing left",
+  "which.no": "whichever way you divide, something is left",
+  "both": "is it a multiple of 3, of 4, of both, or of neither?",
+  "both.three": "it is 3 times a whole number, but not 4 times one",
+  "both.four": "it is 4 times a whole number, but not 3 times one",
+  "both.both": "it is 3 times a whole number and also 4 times one; such numbers are 12 apart",
+  "both.none": "neither 3 nor 4 goes into it with nothing left"
+ },
+ "tasks": [
+  {
+   "id": "multiple-or-factor",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "which",
+    "groups": {
+     "mul": "a multiple of it",
+     "fac": "a factor of it",
+     "no": "neither"
+    },
+    "items": [
+     {
+      "t": "18, for 6",
+      "g": "mul",
+      "e": {
+       "fac": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "24, for 8",
+      "g": "mul",
+      "e": {
+       "fac": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "35, for 7",
+      "g": "mul",
+      "e": {
+       "fac": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "27, for 9",
+      "g": "mul",
+      "e": {
+       "fac": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "20, for 4",
+      "g": "mul",
+      "e": {
+       "fac": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "42, for 6",
+      "g": "mul",
+      "e": {
+       "fac": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "36, for 12",
+      "g": "mul",
+      "e": {
+       "fac": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "45, for 5",
+      "g": "mul",
+      "e": {
+       "fac": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "56, for 8",
+      "g": "mul",
+      "e": {
+       "fac": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "30, for 10",
+      "g": "mul",
+      "e": {
+       "fac": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "48, for 6",
+      "g": "mul",
+      "e": {
+       "fac": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "21, for 3",
+      "g": "mul",
+      "e": {
+       "fac": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "63, for 9",
+      "g": "mul",
+      "e": {
+       "fac": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "32, for 4",
+      "g": "mul",
+      "e": {
+       "fac": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "6, for 24",
+      "g": "fac",
+      "e": {
+       "mul": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "3, for 27",
+      "g": "fac",
+      "e": {
+       "mul": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "5, for 40",
+      "g": "fac",
+      "e": {
+       "mul": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "4, for 28",
+      "g": "fac",
+      "e": {
+       "mul": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "7, for 21",
+      "g": "fac",
+      "e": {
+       "mul": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "8, for 32",
+      "g": "fac",
+      "e": {
+       "mul": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "9, for 54",
+      "g": "fac",
+      "e": {
+       "mul": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "2, for 14",
+      "g": "fac",
+      "e": {
+       "mul": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "6, for 36",
+      "g": "fac",
+      "e": {
+       "mul": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "10, for 50",
+      "g": "fac",
+      "e": {
+       "mul": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "3, for 12",
+      "g": "fac",
+      "e": {
+       "mul": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "7, for 49",
+      "g": "fac",
+      "e": {
+       "mul": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "4, for 36",
+      "g": "fac",
+      "e": {
+       "mul": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "9, for 72",
+      "g": "fac",
+      "e": {
+       "mul": "mixes-multiple-and-factor",
+       "no": "sees-no-link"
+      }
+     },
+     {
+      "t": "16, for 6",
+      "g": "no",
+      "e": {
+       "mul": "takes-near-for-exact",
+       "fac": "takes-near-for-exact"
+      }
+     },
+     {
+      "t": "26, for 8",
+      "g": "no",
+      "e": {
+       "mul": "takes-near-for-exact",
+       "fac": "takes-near-for-exact"
+      }
+     },
+     {
+      "t": "34, for 7",
+      "g": "no",
+      "e": {
+       "mul": "takes-near-for-exact",
+       "fac": "takes-near-for-exact"
+      }
+     },
+     {
+      "t": "29, for 9",
+      "g": "no",
+      "e": {
+       "mul": "takes-near-for-exact",
+       "fac": "takes-near-for-exact"
+      }
+     },
+     {
+      "t": "22, for 4",
+      "g": "no",
+      "e": {
+       "mul": "takes-near-for-exact",
+       "fac": "takes-near-for-exact"
+      }
+     },
+     {
+      "t": "6, for 20",
+      "g": "no",
+      "e": {
+       "mul": "takes-near-for-exact",
+       "fac": "takes-near-for-exact"
+      }
+     },
+     {
+      "t": "5, for 32",
+      "g": "no",
+      "e": {
+       "mul": "takes-near-for-exact",
+       "fac": "takes-near-for-exact"
+      }
+     },
+     {
+      "t": "4, for 30",
+      "g": "no",
+      "e": {
+       "mul": "takes-near-for-exact",
+       "fac": "takes-near-for-exact"
+      }
+     },
+     {
+      "t": "7, for 24",
+      "g": "no",
+      "e": {
+       "mul": "takes-near-for-exact",
+       "fac": "takes-near-for-exact"
+      }
+     },
+     {
+      "t": "8, for 36",
+      "g": "no",
+      "e": {
+       "mul": "takes-near-for-exact",
+       "fac": "takes-near-for-exact"
+      }
+     },
+     {
+      "t": "9, for 48",
+      "g": "no",
+      "e": {
+       "mul": "takes-near-for-exact",
+       "fac": "takes-near-for-exact"
+      }
+     },
+     {
+      "t": "46, for 6",
+      "g": "no",
+      "e": {
+       "mul": "takes-near-for-exact",
+       "fac": "takes-near-for-exact"
+      }
+     },
+     {
+      "t": "10, for 45",
+      "g": "no",
+      "e": {
+       "mul": "takes-near-for-exact",
+       "fac": "takes-near-for-exact"
+      }
+     },
+     {
+      "t": "3, for 25",
+      "g": "no",
+      "e": {
+       "mul": "takes-near-for-exact",
+       "fac": "takes-near-for-exact"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "three-four-or-both",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "both",
+    "groups": {
+     "three": "only of 3",
+     "four": "only of 4",
+     "both": "of both",
+     "none": "of neither"
+    },
+    "items": [
+     {
+      "t": "9",
+      "g": "three",
+      "e": {
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "15",
+      "g": "three",
+      "e": {
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "21",
+      "g": "three",
+      "e": {
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "27",
+      "g": "three",
+      "e": {
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "33",
+      "g": "three",
+      "e": {
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "39",
+      "g": "three",
+      "e": {
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "45",
+      "g": "three",
+      "e": {
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "51",
+      "g": "three",
+      "e": {
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "57",
+      "g": "three",
+      "e": {
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "63",
+      "g": "three",
+      "e": {
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "8",
+      "g": "four",
+      "e": {
+       "three": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "16",
+      "g": "four",
+      "e": {
+       "three": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "20",
+      "g": "four",
+      "e": {
+       "three": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "28",
+      "g": "four",
+      "e": {
+       "three": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "32",
+      "g": "four",
+      "e": {
+       "three": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "40",
+      "g": "four",
+      "e": {
+       "three": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "44",
+      "g": "four",
+      "e": {
+       "three": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "52",
+      "g": "four",
+      "e": {
+       "three": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "56",
+      "g": "four",
+      "e": {
+       "three": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "64",
+      "g": "four",
+      "e": {
+       "three": "sees-one-too-many",
+       "both": "sees-one-too-many",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "12",
+      "g": "both",
+      "e": {
+       "three": "checks-one-number-only",
+       "four": "checks-one-number-only",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "24",
+      "g": "both",
+      "e": {
+       "three": "checks-one-number-only",
+       "four": "checks-one-number-only",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "36",
+      "g": "both",
+      "e": {
+       "three": "checks-one-number-only",
+       "four": "checks-one-number-only",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "48",
+      "g": "both",
+      "e": {
+       "three": "checks-one-number-only",
+       "four": "checks-one-number-only",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "60",
+      "g": "both",
+      "e": {
+       "three": "checks-one-number-only",
+       "four": "checks-one-number-only",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "72",
+      "g": "both",
+      "e": {
+       "three": "checks-one-number-only",
+       "four": "checks-one-number-only",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "84",
+      "g": "both",
+      "e": {
+       "three": "checks-one-number-only",
+       "four": "checks-one-number-only",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "96",
+      "g": "both",
+      "e": {
+       "three": "checks-one-number-only",
+       "four": "checks-one-number-only",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "108",
+      "g": "both",
+      "e": {
+       "three": "checks-one-number-only",
+       "four": "checks-one-number-only",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "120",
+      "g": "both",
+      "e": {
+       "three": "checks-one-number-only",
+       "four": "checks-one-number-only",
+       "none": "sees-no-link"
+      }
+     },
+     {
+      "t": "10",
+      "g": "none",
+      "e": {
+       "three": "sees-one-too-many",
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many"
+      }
+     },
+     {
+      "t": "14",
+      "g": "none",
+      "e": {
+       "three": "sees-one-too-many",
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many"
+      }
+     },
+     {
+      "t": "22",
+      "g": "none",
+      "e": {
+       "three": "sees-one-too-many",
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many"
+      }
+     },
+     {
+      "t": "25",
+      "g": "none",
+      "e": {
+       "three": "sees-one-too-many",
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many"
+      }
+     },
+     {
+      "t": "26",
+      "g": "none",
+      "e": {
+       "three": "sees-one-too-many",
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many"
+      }
+     },
+     {
+      "t": "34",
+      "g": "none",
+      "e": {
+       "three": "sees-one-too-many",
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many"
+      }
+     },
+     {
+      "t": "35",
+      "g": "none",
+      "e": {
+       "three": "sees-one-too-many",
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many"
+      }
+     },
+     {
+      "t": "38",
+      "g": "none",
+      "e": {
+       "three": "sees-one-too-many",
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many"
+      }
+     },
+     {
+      "t": "46",
+      "g": "none",
+      "e": {
+       "three": "sees-one-too-many",
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many"
+      }
+     },
+     {
+      "t": "50",
+      "g": "none",
+      "e": {
+       "three": "sees-one-too-many",
+       "four": "sees-one-too-many",
+       "both": "sees-one-too-many"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-clappers",
+   "can": "meet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 2,
+      "b": 3,
+      "m": "6, 12, 18",
+      "d": 6,
+      "x": "the first place is 2 × 3"
+     },
+     {
+      "a": 3,
+      "b": 4,
+      "m": "12, 24, 36",
+      "d": 12,
+      "x": "the first place is 3 × 4"
+     },
+     {
+      "a": 4,
+      "b": 6,
+      "m": "12, 24, 36",
+      "d": 12,
+      "x": "earlier than 4 × 6 = 24, because 12 is already a multiple of both"
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "count aloud together, slowly: 1, 2, 3 and on | you clap on the multiples of {a}, your child on the multiples of {b}",
+   "ask": "ask before you begin: on which numbers will we both clap? | count to 36 and listen | ask: how far apart are they? where would the next one be? | answer: {m}; always {d} apart; {x}",
+   "watch": [
+    {
+     "see": "waits and finds out by clapping",
+     "means": "fine for the first round",
+     "next": "ask for the next place before you go on"
+    },
+    {
+     "see": "writes both lists and looks for the same numbers",
+     "means": "a sure way",
+     "next": "ask: can you go on from the first one without the lists?"
+    },
+    {
+     "see": "says it is always the two numbers multiplied",
+     "means": "that number is always shared, but not always the first",
+     "next": "try 4 and 6"
+    },
+    {
+     "see": "loses the beat",
+     "means": "may be busy with the rhythm; that says nothing about multiples",
+     "next": "one of you counts, the other taps, slower"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-nearest-one",
+   "can": "near",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": 7,
+      "n": 50,
+      "lo": 49,
+      "hi": 56,
+      "big": 105
+     },
+     {
+      "k": 6,
+      "n": 50,
+      "lo": 48,
+      "hi": 54,
+      "big": 102
+     },
+     {
+      "k": 8,
+      "n": 60,
+      "lo": 56,
+      "hi": 64,
+      "big": 104
+     },
+     {
+      "k": 9,
+      "n": 70,
+      "lo": 63,
+      "hi": 72,
+      "big": 108
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: multiples of {k}",
+   "ask": "ask: which multiple of {k} comes just before {n}? which one just after? do it without counting from the start | then: which is the first one past 100? | then: is there a last one? | answer: {lo} and {hi}; {big} is the first past 100; there is no last one, you can always add {k} more",
+   "watch": [
+    {
+     "see": "counts all the way up",
+     "means": "sure, but slow",
+     "next": "ask: how much is 5 × {k}? 10 × {k}? begin there"
+    },
+    {
+     "see": "uses 10 × {k} and goes on or back",
+     "means": "may use facts as stepping stones",
+     "next": "ask for the first one past 200"
+    },
+    {
+     "see": "says there is a last one",
+     "means": "may think that the times table ends the list",
+     "next": "let your child name it, then add {k}"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-that-always-so",
+   "can": "always",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "every multiple of 6 is a multiple of 3",
+      "a": "yes, always: each 6 is two threes"
+     },
+     {
+      "c": "every multiple of 3 is a multiple of 6",
+      "a": "no: 9 is one of 3 and not of 6; one example is enough to show it"
+     },
+     {
+      "c": "a multiple of 5 is always larger than 5",
+      "a": "no: 1 × 5 is 5 itself, and 0 × 5 is 0"
+     },
+     {
+      "c": "if you add two multiples of 4, you get a multiple of 4",
+      "a": "yes, always: some fours and some more fours are fours"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it out: somebody says that {c}",
+   "ask": "ask: is that so? how could you find out? | your child tries some numbers | ask: are you sure for all of them? why? | answer: {a}",
+   "watch": [
+    {
+     "see": "tries two numbers and says always",
+     "means": "may think that a few examples prove it",
+     "next": "ask: why must it be so? draw the groups"
+    },
+    {
+     "see": "finds one that does not fit",
+     "means": "that settles it: the claim is false",
+     "next": "ask: how could we change the sentence so that it is true?"
+    },
+    {
+     "see": "gives a reason with groups",
+     "means": "may see why it holds for all",
+     "next": "let your child make up a claim for you"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "skip counting": "skip-counting-patterns-3rd",
+  "least common multiple": "later pages"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-4/unit-1/lesson-1/lesson.html",
+  "https://ncetm.org.uk/media/cjlpwvoe/2021_01_26_mathscpdchat-_summary.pdf"
+ ]
+}

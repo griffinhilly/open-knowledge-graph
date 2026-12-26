@@ -1,0 +1,866 @@
+{
+ "topic": "screws",
+ "understand": {
+  "ramp": "a screw thread is a ramp wound round a rod",
+  "turn": "each full turn moves it along by the same small step",
+  "close": "threads close together: small steps, many turns, an easy turn; far apart: fewer turns, a harder turn",
+  "grip": "rubbing holds it: that is why a screw stays in, and why turning it takes more work than the sum says",
+  "nail": "a nail is a wedge that is driven straight in; a screw can be turned out again",
+  "more": "lids, bulb feet, hose ends, vises, glue sticks and jacks use threads",
+  "way": "most screws and lids: clockwise closes, counterclockwise opens; a few are made the other way"
+ },
+ "can": {
+  "find": {
+   "claim": "recognize",
+   "does": "finds screw threads in everyday things"
+  },
+  "step": {
+   "claim": "produce",
+   "does": "works out how far a screw moves"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains what threads do"
+  },
+  "measure": {
+   "claim": "transfer",
+   "does": "measures the step of a thread"
+  },
+  "print": {
+   "claim": "explain",
+   "does": "sees the slope of a thread and tells it from rings"
+  }
+ },
+ "errors": {
+  "only-toolbox-screws": {
+   "looks": "misses a thread because it is no metal screw",
+   "suggests": "the word brings a toolbox to mind",
+   "next": "ask: what do you feel on the neck of the bottle?"
+  },
+  "turning-is-enough": {
+   "looks": "calls anything that turns a screw",
+   "suggests": "turning is what one sees",
+   "next": "ask: does it move along while it turns? where is the ridge?"
+  },
+  "spiral-is-enough": {
+   "looks": "takes a spiral for a screw",
+   "suggests": "the look is alike",
+   "next": "ask: when you turn it, does it climb?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and work it out again, slowly"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "saves-everything": {
+   "looks": "thinks close threads or a screw give something for free",
+   "suggests": "the turning feels easy",
+   "next": "ask: how many turns more is that?"
+  },
+  "nail-is-the-same": {
+   "looks": "takes nails and screws for the same thing",
+   "suggests": "both hold wood",
+   "next": "ask: which one can you take out again and use once more?"
+  },
+  "forgets-rubbing": {
+   "looks": "leaves out that threads rub",
+   "suggests": "one does not see it",
+   "next": "ask: why does it not slide out by itself?"
+  },
+  "wrong-way-round": {
+   "looks": "turns the wrong way or mixes up open and shut",
+   "suggests": "it looks different from the other side",
+   "next": "say: right is tight, left is loose, seen from the end you turn"
+  },
+  "counts-turns-only": {
+   "looks": "leaves out how far one turn moves",
+   "suggests": "turns are easy to count",
+   "next": "ask: how far does one turn take it?"
+  }
+ },
+ "lines": {
+  "thr": "does it work with a screw thread?",
+  "thr.y": "a ridge or groove winds round, and turning moves something along",
+  "thr.n": "no winding ridge pushes it along as it turns, or it does not turn at all",
+  "thr.stripe": "the stripe winds round, but it is only color: nothing climbs along it",
+  "thr.spring": "it winds round like a screw, but it is squeezed and stretched, not turned to move along",
+  "scr": "how far does the screw move?",
+  "scr.why": "each full turn is the same step: turns times step",
+  "nsr.close": "what is true for that one?",
+  "nsr.close.why": "a gentler ramp: longer way, less push",
+  "nsr.hold": "why does a screw hold better than a smooth nail?",
+  "nsr.hold.why": "wood lies between the threads, so the screw cannot slide straight out",
+  "nsr.out": "nails or screws?",
+  "nsr.out.why": "turn it the other way and it climbs out",
+  "nsr.work": "what is the price of the easy turning?",
+  "nsr.work.why": "the thread is a long ramp, and it rubs all along",
+  "nsr.back": "what holds it?",
+  "nsr.back.why": "the ramp is so gentle that the load cannot slide down it",
+  "nsr.open": "which way opens it?",
+  "nsr.open.why": "most threads close with the clock and open against it",
+  "nsr.climb": "what is a screw, then?",
+  "nsr.climb.why": "follow the ridge with a finger: it climbs all the way",
+  "nsr.rings": "what happens when the rod is turned in wood?",
+  "nsr.rings.why": "closed rings have no slope, so turning takes them nowhere",
+  "nsr.half": "how far does it move?",
+  "nsr.half.why": "half a turn, half the step",
+  "nsr.stair": "what does it share with a screw?",
+  "nsr.stair.why": "you go up little by little on a long way round"
+ },
+ "tasks": [
+  {
+   "id": "is-there-a-thread",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "groups": {
+     "y": "yes, a screw thread",
+     "n": "no, no screw thread"
+    },
+    "items": [
+     {
+      "t": "The lid of a jam jar that you twist",
+      "g": "y",
+      "e": {
+       "n": "only-toolbox-screws"
+      }
+     },
+     {
+      "t": "The twist cap of a water bottle",
+      "g": "y",
+      "e": {
+       "n": "only-toolbox-screws"
+      }
+     },
+     {
+      "t": "A bolt with its nut",
+      "g": "y",
+      "e": {
+       "n": "only-toolbox-screws"
+      }
+     },
+     {
+      "t": "The foot of a light bulb that is turned in",
+      "g": "y",
+      "e": {
+       "n": "only-toolbox-screws"
+      }
+     },
+     {
+      "t": "A piano stool that rises when you spin its seat",
+      "g": "y",
+      "e": {
+       "n": "only-toolbox-screws"
+      }
+     },
+     {
+      "t": "A garden hose that you twist onto a tap",
+      "g": "y",
+      "e": {
+       "n": "only-toolbox-screws"
+      }
+     },
+     {
+      "t": "The cap you twist off a toothpaste tube",
+      "g": "y",
+      "e": {
+       "n": "only-toolbox-screws"
+      }
+     },
+     {
+      "t": "A glue stick that rises when you turn its end",
+      "g": "y",
+      "e": {
+       "n": "only-toolbox-screws"
+      }
+     },
+     {
+      "t": "A vise that shuts when its handle is turned",
+      "g": "y",
+      "e": {
+       "n": "only-toolbox-screws"
+      }
+     },
+     {
+      "t": "A clamp with a handle that you turn",
+      "g": "y",
+      "e": {
+       "n": "only-toolbox-screws"
+      }
+     },
+     {
+      "t": "A hook that is twisted into a wooden post",
+      "g": "y",
+      "e": {
+       "n": "only-toolbox-screws"
+      }
+     },
+     {
+      "t": "A car jack with a crank that turns a long rod",
+      "g": "y",
+      "e": {
+       "n": "only-toolbox-screws"
+      }
+     },
+     {
+      "t": "A flashlight whose end you twist off",
+      "g": "y",
+      "e": {
+       "n": "only-toolbox-screws"
+      }
+     },
+     {
+      "t": "A wrench whose jaw moves when a small wheel turns",
+      "g": "y",
+      "e": {
+       "n": "only-toolbox-screws"
+      }
+     },
+     {
+      "t": "A lid that you twist off a thermos bottle",
+      "g": "y",
+      "e": {
+       "n": "only-toolbox-screws"
+      }
+     },
+     {
+      "t": "A meat grinder that pushes meat along as it turns",
+      "g": "y",
+      "e": {
+       "n": "only-toolbox-screws"
+      }
+     },
+     {
+      "t": "A nail",
+      "g": "n",
+      "e": {
+       "y": "turning-is-enough"
+      }
+     },
+     {
+      "t": "A push pin",
+      "g": "n",
+      "e": {
+       "y": "turning-is-enough"
+      }
+     },
+     {
+      "t": "A doorknob that you turn",
+      "g": "n",
+      "e": {
+       "y": "turning-is-enough"
+      }
+     },
+     {
+      "t": "A zipper that you pull shut",
+      "g": "n",
+      "e": {
+       "y": "turning-is-enough"
+      }
+     },
+     {
+      "t": "A lid that snaps onto a lunch box",
+      "g": "n",
+      "e": {
+       "y": "turning-is-enough"
+      }
+     },
+     {
+      "t": "A clothespin",
+      "g": "n",
+      "e": {
+       "y": "turning-is-enough"
+      }
+     },
+     {
+      "t": "The wheel of a wagon",
+      "g": "n",
+      "e": {
+       "y": "turning-is-enough"
+      }
+     },
+     {
+      "t": "The hand of a clock",
+      "g": "n",
+      "e": {
+       "y": "turning-is-enough"
+      }
+     },
+     {
+      "t": "A top that spins when you twist it",
+      "g": "n",
+      "e": {
+       "y": "turning-is-enough"
+      }
+     },
+     {
+      "t": "A button on a shirt",
+      "g": "n",
+      "e": {
+       "y": "turning-is-enough"
+      }
+     },
+     {
+      "t": "A pair of salad tongs",
+      "g": "n",
+      "e": {
+       "y": "turning-is-enough"
+      }
+     },
+     {
+      "t": "A door that swings open",
+      "g": "n",
+      "e": {
+       "y": "turning-is-enough"
+      }
+     },
+     {
+      "t": "A wet towel that you twist",
+      "g": "n",
+      "e": {
+       "y": "turning-is-enough"
+      }
+     },
+     {
+      "t": "A bicycle pedal that you push round",
+      "g": "n",
+      "e": {
+       "y": "turning-is-enough"
+      }
+     },
+     {
+      "t": "The red and white stripe round a candy cane",
+      "g": "n",
+      "e": {
+       "y": "spiral-is-enough"
+      },
+      "w": "stripe"
+     },
+     {
+      "t": "The spring in a ballpoint pen",
+      "g": "n",
+      "e": {
+       "y": "spiral-is-enough"
+      },
+      "w": "spring"
+     }
+    ],
+    "ask": "thr"
+   },
+   "items": 10
+  },
+  {
+   "id": "how-far-in",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "scr",
+    "pairs": [
+     {
+      "q": "One full turn moves the screw 1 millimeter. You give it 2 full turns.",
+      "a": "2 millimeters",
+      "near": [
+       "3 millimeters",
+       "4 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 1 millimeter. You give it 3 full turns.",
+      "a": "3 millimeters",
+      "near": [
+       "4 millimeters",
+       "5 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 1 millimeter. You give it 4 full turns.",
+      "a": "4 millimeters",
+      "near": [
+       "5 millimeters",
+       "3 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 1 millimeter. You give it 5 full turns.",
+      "a": "5 millimeters",
+      "near": [
+       "6 millimeters",
+       "4 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 1 millimeter. You give it 6 full turns.",
+      "a": "6 millimeters",
+      "near": [
+       "8 millimeters",
+       "9 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 1 millimeter. You give it 8 full turns.",
+      "a": "8 millimeters",
+      "near": [
+       "9 millimeters",
+       "6 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 1 millimeter. You give it 10 full turns.",
+      "a": "10 millimeters",
+      "near": [
+       "9 millimeters",
+       "12 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 2 millimeters. You give it 2 full turns.",
+      "a": "4 millimeters",
+      "near": [
+       "6 millimeters",
+       "5 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 2 millimeters. You give it 3 full turns.",
+      "a": "6 millimeters",
+      "near": [
+       "5 millimeters",
+       "4 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 2 millimeters. You give it 4 full turns.",
+      "a": "8 millimeters",
+      "near": [
+       "6 millimeters",
+       "10 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 2 millimeters. You give it 5 full turns.",
+      "a": "10 millimeters",
+      "near": [
+       "12 millimeters",
+       "15 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 2 millimeters. You give it 6 full turns.",
+      "a": "12 millimeters",
+      "near": [
+       "8 millimeters",
+       "10 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 2 millimeters. You give it 8 full turns.",
+      "a": "16 millimeters",
+      "near": [
+       "10 millimeters",
+       "18 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 2 millimeters. You give it 10 full turns.",
+      "a": "20 millimeters",
+      "near": [
+       "12 millimeters",
+       "24 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 3 millimeters. You give it 2 full turns.",
+      "a": "6 millimeters",
+      "near": [
+       "5 millimeters",
+       "3 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 3 millimeters. You give it 3 full turns.",
+      "a": "9 millimeters",
+      "near": [
+       "6 millimeters",
+       "12 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 3 millimeters. You give it 4 full turns.",
+      "a": "12 millimeters",
+      "near": [
+       "15 millimeters",
+       "16 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 3 millimeters. You give it 5 full turns.",
+      "a": "15 millimeters",
+      "near": [
+       "8 millimeters",
+       "12 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 3 millimeters. You give it 6 full turns.",
+      "a": "18 millimeters",
+      "near": [
+       "9 millimeters",
+       "20 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 3 millimeters. You give it 8 full turns.",
+      "a": "24 millimeters",
+      "near": [
+       "25 millimeters",
+       "30 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 3 millimeters. You give it 10 full turns.",
+      "a": "30 millimeters",
+      "near": [
+       "10 millimeters",
+       "25 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 4 millimeters. You give it 2 full turns.",
+      "a": "8 millimeters",
+      "near": [
+       "6 millimeters",
+       "12 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 4 millimeters. You give it 3 full turns.",
+      "a": "12 millimeters",
+      "near": [
+       "16 millimeters",
+       "15 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 4 millimeters. You give it 4 full turns.",
+      "a": "16 millimeters",
+      "near": [
+       "8 millimeters",
+       "12 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 4 millimeters. You give it 5 full turns.",
+      "a": "20 millimeters",
+      "near": [
+       "9 millimeters",
+       "24 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 4 millimeters. You give it 6 full turns.",
+      "a": "24 millimeters",
+      "near": [
+       "10 millimeters",
+       "25 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 4 millimeters. You give it 8 full turns.",
+      "a": "32 millimeters",
+      "near": [
+       "12 millimeters",
+       "8 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 4 millimeters. You give it 10 full turns.",
+      "a": "40 millimeters",
+      "near": [
+       "10 millimeters",
+       "50 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 5 millimeters. You give it 2 full turns.",
+      "a": "10 millimeters",
+      "near": [
+       "15 millimeters",
+       "12 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 5 millimeters. You give it 3 full turns.",
+      "a": "15 millimeters",
+      "near": [
+       "8 millimeters",
+       "10 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 5 millimeters. You give it 4 full turns.",
+      "a": "20 millimeters",
+      "near": [
+       "9 millimeters",
+       "25 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 5 millimeters. You give it 5 full turns.",
+      "a": "25 millimeters",
+      "near": [
+       "10 millimeters",
+       "30 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 5 millimeters. You give it 6 full turns.",
+      "a": "30 millimeters",
+      "near": [
+       "25 millimeters",
+       "6 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 5 millimeters. You give it 8 full turns.",
+      "a": "40 millimeters",
+      "near": [
+       "8 millimeters",
+       "50 millimeters"
+      ]
+     },
+     {
+      "q": "One full turn moves the screw 5 millimeters. You give it 10 full turns.",
+      "a": "50 millimeters",
+      "near": [
+       "15 millimeters",
+       "10 millimeters"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "nail-screw-or-ramp",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "nsr",
+    "items": [
+     {
+      "id": "close",
+      "show": "Two screws are equally long and thick. The threads of one lie much closer together.",
+      "a": "More turns, each one easier",
+      "no": {
+       "Fewer turns, each one easier": "saves-everything",
+       "More turns, each one harder": "saves-everything"
+      }
+     },
+     {
+      "id": "hold",
+      "show": "A shelf is pulled forward again and again.",
+      "a": "Wood lies between all its ridges",
+      "no": {
+       "It is always longer than a nail": "nail-is-the-same",
+       "It is glued in by the heat of turning": "forgets-rubbing"
+      }
+     },
+     {
+      "id": "out",
+      "show": "Somebody may want to take the box apart next year.",
+      "a": "Screws, they can be turned out",
+      "no": {
+       "Nails, they slide out easily by themselves": "nail-is-the-same",
+       "No difference at all": "nail-is-the-same"
+      }
+     },
+     {
+      "id": "work",
+      "show": "A screw is turned in with little force, a nail is driven in with hard blows.",
+      "a": "The hand goes a much longer way",
+      "no": {
+       "Nothing, screws save work": "saves-everything",
+       "The screw gets weaker with each turn": "saves-everything"
+      }
+     },
+     {
+      "id": "back",
+      "show": "A jack has lifted a load. The hand lets go of the crank, and the load stays up.",
+      "a": "Rubbing between the threads",
+      "no": {
+       "The load is now lighter": "forgets-rubbing",
+       "The crank remembers the turns": "forgets-rubbing"
+      }
+     },
+     {
+      "id": "open",
+      "show": "You look down on a usual jar lid.",
+      "a": "Against the clock",
+      "no": {
+       "With the clock": "wrong-way-round",
+       "Either way, a lid has no direction": "wrong-way-round"
+      }
+     },
+     {
+      "id": "climb",
+      "show": "A paper strip shows one turn of a thread. Unrolled, it is a slope.",
+      "a": "A long ramp, wound round a thin rod",
+      "no": {
+       "A wheel with a very thick axle": "turning-is-enough",
+       "A row of rings, one above the other": "spiral-is-enough"
+      }
+     },
+     {
+      "id": "rings",
+      "show": "On a rod sit ten separate rings. None of them winds on to the next.",
+      "a": "It just turns on the spot",
+      "no": {
+       "It climbs in like a screw": "spiral-is-enough",
+       "It climbs twice as fast": "spiral-is-enough"
+      }
+     },
+     {
+      "id": "half",
+      "show": "One full turn moves a lid 4 millimeters. You turn it half way round.",
+      "a": "2 millimeters",
+      "no": {
+       "4 millimeters": "counts-turns-only",
+       "8 millimeters": "counts-turns-only"
+      }
+     },
+     {
+      "id": "stair",
+      "show": "A staircase winds round a pole in a tower.",
+      "a": "A slope wound round a middle",
+      "no": {
+       "It turns when you walk on it": "turning-is-enough",
+       "It pulls you up without any work": "saves-everything"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-turn-how-high",
+   "can": "measure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a glue stick that is twisted up",
+      "see": "the top of the glue",
+      "r": "it rises a little with each turn, always about as much"
+     },
+     {
+      "thing": "an empty plastic bottle with a wide twist cap",
+      "see": "the lower rim of the cap",
+      "r": "one turn lifts it a few millimeters, and then it is often off"
+     },
+     {
+      "thing": "an empty plastic jar with a twist lid",
+      "see": "the lower rim of the lid",
+      "r": "less than one turn, and it is off: several threads start side by side"
+     }
+    ]
+   },
+   "materials": "{thing} | a ruler with millimeters | a washable marker",
+   "setup": "make a dot on the part that turns and one just above it on the part that stays | start with it shut",
+   "ask": "your child bets: how far will one full turn move it? | turn slowly, one full turn or as far as it goes, until the dots meet again; measure at {see} | usual result: {r} | do it again: the same step? | ask: how far would ten turns go, if the thread were long enough? | ask: where is the ramp? follow the ridge with a finger",
+   "watch": [
+    {
+     "see": "multiplies one step by ten",
+     "means": "sees that all steps are alike",
+     "next": "ask: how many turns for the whole width of your hand?"
+    },
+    {
+     "see": "turns it the wrong way",
+     "means": "normal; it depends on the side you look from",
+     "next": "ask: which way shuts it? so which way opens it?"
+    },
+    {
+     "see": "gets another number each time",
+     "means": "the dots were not met exactly",
+     "next": "measure two turns and halve it, if it turns that far"
+    }
+   ],
+   "safety": "plastic only, no glass | glue stick: not for eating, cap on after | small caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "a-print-of-the-thread",
+   "can": "print",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "the neck of an empty plastic bottle, rolled over the dough",
+      "r": "slanting lines",
+      "b": "the rim of the cap, rolled on its side",
+      "r2": "straight lines, or fine lines across; none that climbs"
+     },
+     {
+      "a": "the neck of an empty plastic bottle, pressed upright into the dough and turned out like a screw",
+      "r": "a hole with a winding groove",
+      "b": "a smooth pencil, pressed in and pulled out",
+      "r2": "a smooth hole"
+     }
+    ]
+   },
+   "materials": "playdough from a shop: a flat piece a finger thick for rolling, a lump three fingers thick for pressing | an empty plastic bottle with a twist cap | {b}",
+   "setup": "the dough lies on a tray",
+   "ask": "first: {a} | look: {r} | then: {b} | look: {r2} | your child draws both prints | ask: which one would hold better if you pulled it straight out? why? | ask: how do the slanting lines show that a thread is a ramp?",
+   "watch": [
+    {
+     "see": "traces the slope and says it climbs",
+     "means": "has the ramp in the screw",
+     "next": "ask: what would the lines look like if the threads were steeper?"
+    },
+    {
+     "see": "says: they are just rings",
+     "means": "the slope is slight",
+     "next": "lay a ruler beside one line: does it stay level?"
+    },
+    {
+     "see": "the dough sticks or tears",
+     "means": "too soft or too warm",
+     "next": "let it lie open for a while; press less deep"
+    }
+   ],
+   "safety": "playdough from a shop, not for eating; many contain wheat: check for allergy; keep it from pets | small caps: choking risk for a child under 3 or one who mouths things | wash the bottle neck after"
+  }
+ ],
+ "left_out": {
+  "winding a paper triangle round a pencil": "a card in inclined-planes-in-building; the lesson may still show it",
+  "real screws, screwdrivers, nails": "in basic-hand-tools and fastening-methods, with a grown-up"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Screw_(simple_machine)"
+ ]
+}

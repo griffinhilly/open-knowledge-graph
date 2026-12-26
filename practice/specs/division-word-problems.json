@@ -1,0 +1,574 @@
+{
+ "topic": "division-word-problems",
+ "understand": {
+  "three": "three numbers belong to such a story: the total, how many groups, how many in each group; one of them is missing",
+  "which": "the total is missing: multiply; one of the other two is missing: divide the total",
+  "order": "the total comes first in the division: 48 books on 6 shelves is 48 ÷ 6",
+  "means": "48 ÷ 6 can ask how many are on each of 6 shelves, or how many shelves of 6 there are"
+ },
+ "can": {
+  "missing": {
+   "claim": "recognize",
+   "does": "says which of the three numbers is missing"
+  },
+  "rate": {
+   "claim": "produce",
+   "does": "finds how much belongs to one"
+  },
+  "hide": {
+   "claim": "transfer",
+   "does": "tells the same facts so that another number is missing"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds what is wrong with somebody’s sum"
+  }
+ },
+ "errors": {
+  "repeats-a-number": {
+   "looks": "gives a number that stands in the question",
+   "suggests": "may be a guess",
+   "next": "ask: what do we want to find out?"
+  },
+  "one-off": {
+   "looks": "is one too many or too few",
+   "suggests": "may be a slip in the fact",
+   "next": "put the answer in and work the line out"
+  },
+  "goes-the-wrong-way": {
+   "looks": "multiplies the two numbers",
+   "suggests": "may not see that the total is known",
+   "next": "ask: is that for all hours, or for one?"
+  },
+  "adds-or-takes-instead": {
+   "looks": "takes one number from the other",
+   "suggests": "may read a splitting story as taking away",
+   "next": "draw one box for each hour and share the miles out"
+  },
+  "mixes-up-groups-and-size": {
+   "looks": "mixes up how many groups and how many in each",
+   "suggests": "may see the total and stop reading",
+   "next": "ask: do we know how many are in one group?"
+  },
+  "looks-for-what-is-told": {
+   "looks": "says the total is missing though it is told, or the other way",
+   "suggests": "may take a number for something else",
+   "next": "ask: is there a number that counts all of them?"
+  }
+ },
+ "lines": {
+  "missing": "what does the story not tell yet?",
+  "missing.total": "you know the groups and how many are in each, so all together is missing: multiply",
+  "missing.groups": "you know all of them and how many are in one group, so the number of groups is missing: divide",
+  "missing.size": "you know all of them and how many groups there are, so the number in each is missing: divide"
+ },
+ "tasks": [
+  {
+   "id": "how-far-in-one-hour",
+   "can": "rate",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "perOne",
+   "params": {
+    "kind": "speed",
+    "per": [
+     12,
+     24
+    ],
+    "many": [
+     2,
+     5
+    ]
+   },
+   "items": 6
+  },
+  {
+   "id": "what-is-missing",
+   "can": "missing",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "missing",
+    "groups": {
+     "total": "how many altogether",
+     "groups": "how many groups",
+     "size": "how many in each group"
+    },
+    "items": [
+     {
+      "t": "6 shelves, 8 books on each shelf",
+      "g": "total",
+      "e": {
+       "groups": "looks-for-what-is-told",
+       "size": "looks-for-what-is-told"
+      }
+     },
+     {
+      "t": "48 books, the same number on each shelf: 8",
+      "g": "groups",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "size": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "48 books on 6 shelves, the same number on each",
+      "g": "size",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "groups": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "7 boxes, all alike, 9 pens in each box",
+      "g": "total",
+      "e": {
+       "groups": "looks-for-what-is-told",
+       "size": "looks-for-what-is-told"
+      }
+     },
+     {
+      "t": "boxes, all alike, 9 pens in each, 63 pens in all",
+      "g": "groups",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "size": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "7 boxes, all alike, 63 pens in all",
+      "g": "size",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "groups": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "5 rows, 9 chairs in each row",
+      "g": "total",
+      "e": {
+       "groups": "looks-for-what-is-told",
+       "size": "looks-for-what-is-told"
+      }
+     },
+     {
+      "t": "45 chairs, the same number in each row: 9",
+      "g": "groups",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "size": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "45 chairs in 5 rows, the same number in each",
+      "g": "size",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "groups": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "4 teams, all alike, 6 players in each",
+      "g": "total",
+      "e": {
+       "groups": "looks-for-what-is-told",
+       "size": "looks-for-what-is-told"
+      }
+     },
+     {
+      "t": "teams, all alike, 6 players in each, 24 in all",
+      "g": "groups",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "size": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "4 teams, all alike, 24 players in all",
+      "g": "size",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "groups": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "8 bags, 7 apples in each bag",
+      "g": "total",
+      "e": {
+       "groups": "looks-for-what-is-told",
+       "size": "looks-for-what-is-told"
+      }
+     },
+     {
+      "t": "56 apples, 7 in each bag",
+      "g": "groups",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "size": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "56 apples in 8 bags, the same number in each",
+      "g": "size",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "groups": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "9 pages, all alike, 4 stamps on each",
+      "g": "total",
+      "e": {
+       "groups": "looks-for-what-is-told",
+       "size": "looks-for-what-is-told"
+      }
+     },
+     {
+      "t": "pages, all alike, 4 stamps on each, 36 in all",
+      "g": "groups",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "size": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "9 pages, all alike, 36 stamps in all",
+      "g": "size",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "groups": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "3 jars, 12 buttons in each jar",
+      "g": "total",
+      "e": {
+       "groups": "looks-for-what-is-told",
+       "size": "looks-for-what-is-told"
+      }
+     },
+     {
+      "t": "36 buttons, 12 in each jar",
+      "g": "groups",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "size": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "36 buttons in 3 jars, the same number in each",
+      "g": "size",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "groups": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "5 plates on each table, 7 tables",
+      "g": "total",
+      "e": {
+       "groups": "looks-for-what-is-told",
+       "size": "looks-for-what-is-told"
+      }
+     },
+     {
+      "t": "5 plates on each table, 35 plates in all",
+      "g": "groups",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "size": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "7 tables, all alike, 35 plates in all",
+      "g": "size",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "groups": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "6 nets, the same number in each: 9 balls",
+      "g": "total",
+      "e": {
+       "groups": "looks-for-what-is-told",
+       "size": "looks-for-what-is-told"
+      }
+     },
+     {
+      "t": "54 balls, 9 in each net",
+      "g": "groups",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "size": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "54 balls in 6 nets, the same number in each",
+      "g": "size",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "groups": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "8 roses in each vase, 4 vases",
+      "g": "total",
+      "e": {
+       "groups": "looks-for-what-is-told",
+       "size": "looks-for-what-is-told"
+      }
+     },
+     {
+      "t": "8 roses in each vase, 32 roses in all",
+      "g": "groups",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "size": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "4 vases, all alike, 32 roses in all",
+      "g": "size",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "groups": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "5 strings, the same number on each: 11 beads",
+      "g": "total",
+      "e": {
+       "groups": "looks-for-what-is-told",
+       "size": "looks-for-what-is-told"
+      }
+     },
+     {
+      "t": "55 beads, 11 on each string",
+      "g": "groups",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "size": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "55 beads on 5 strings, the same number on each",
+      "g": "size",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "groups": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "6 campers in each tent, 8 tents",
+      "g": "total",
+      "e": {
+       "groups": "looks-for-what-is-told",
+       "size": "looks-for-what-is-told"
+      }
+     },
+     {
+      "t": "6 campers in each tent, 48 campers in all",
+      "g": "groups",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "size": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "8 tents, all alike, 48 campers in all",
+      "g": "size",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "groups": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "3 trays, 9 rolls on each tray",
+      "g": "total",
+      "e": {
+       "groups": "looks-for-what-is-told",
+       "size": "looks-for-what-is-told"
+      }
+     },
+     {
+      "t": "27 rolls, 9 on each tray",
+      "g": "groups",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "size": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "27 rolls on 3 trays, the same number on each",
+      "g": "size",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "groups": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "24 photos in each album, 2 albums",
+      "g": "total",
+      "e": {
+       "groups": "looks-for-what-is-told",
+       "size": "looks-for-what-is-told"
+      }
+     },
+     {
+      "t": "24 photos in each album, 48 photos in all",
+      "g": "groups",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "size": "mixes-up-groups-and-size"
+      }
+     },
+     {
+      "t": "2 albums, all alike, 48 photos in all",
+      "g": "size",
+      "e": {
+       "total": "looks-for-what-is-told",
+       "groups": "mixes-up-groups-and-size"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "hide-one-of-the-three",
+   "can": "hide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": 7,
+      "s": 8,
+      "n": 56,
+      "w": "tables",
+      "x": "children at each table"
+     },
+     {
+      "g": 6,
+      "s": 9,
+      "n": 54,
+      "w": "shelves",
+      "x": "books on each shelf"
+     },
+     {
+      "g": 4,
+      "s": 12,
+      "n": 48,
+      "w": "boxes",
+      "x": "pens in each box"
+     },
+     {
+      "g": 5,
+      "s": 7,
+      "n": 35,
+      "w": "weeks",
+      "x": "days in each week"
+     }
+    ]
+   },
+   "materials": "three slips of paper and a pencil",
+   "setup": "write one fact on each slip: {g} {w} | {s} {x} | {n} altogether",
+   "ask": "your child hides one slip and tells a story with the other two, so that it asks for the hidden one | you say which sum finds it; then turn the slip over | do it for all three | ask: when did we multiply? when did we divide? which number stands first when we divide? | answer: altogether hidden: {g} × {s} = {n} | the others: {n} ÷ {s} = {g} and {n} ÷ {g} = {s}",
+   "watch": [
+    {
+     "see": "gives the hidden number away in the story",
+     "means": "may forget what the listener knows",
+     "next": "say: tell it to somebody who has not seen the slips"
+    },
+    {
+     "see": "asks for all together each time",
+     "means": "may know times stories best",
+     "next": "hide one of the small numbers yourself and tell the story"
+    },
+    {
+     "see": "says how the three stories differ",
+     "means": "may see one picture behind all three",
+     "next": "let your child make up three new slips"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-sum",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "56 chairs stand in 7 equal rows. How many are in one row?",
+      "w": "7 ÷ 56 = 8",
+      "a": "56 ÷ 7 = 8 chairs",
+      "h": "the total must come first"
+     },
+     {
+      "q": "45 beads, 9 on each string. How many strings?",
+      "w": "45 − 9 = 36",
+      "a": "45 ÷ 9 = 5 strings",
+      "h": "that takes off one string only; the question is how many times you can do it"
+     },
+     {
+      "q": "6 packs hold 9 cards each. How many cards?",
+      "w": "54 ÷ 6 = 9",
+      "a": "6 × 9 = 54 cards",
+      "h": "that finds the 9 that was told already; the total is asked"
+     },
+     {
+      "q": "32 plums are shared equally by 4 people. How many does each get?",
+      "w": "32 × 4 = 128",
+      "a": "32 ÷ 4 = 8 plums",
+      "h": "sharing makes it less, and there are only 32 plums"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it out: {q} | show what somebody wrote: {w}",
+   "ask": "ask: does that answer the question? what did this person think? | your child writes it as it should be and says what the answer counts | then: what question would fit the wrong line? | answer: {a}; {h}",
+   "watch": [
+    {
+     "see": "sees at once that it is wrong, but not why",
+     "means": "may trust the feel",
+     "next": "ask: draw the story; where is each number?"
+    },
+    {
+     "see": "says it is right because the numbers fit",
+     "means": "may look at the numbers, not at the question",
+     "next": "read the last sentence of the story again"
+    },
+    {
+     "see": "mends it and tells what went wrong",
+     "means": "may understand the story and the sign",
+     "next": "let your child write a wrong one for you"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "is enough told, what does the answer mean": "division-word-problems-3rd",
+  "something is left over": "remainders-and-quotients-3rd"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/lesson-4/lesson.html",
+  "https://www.doe.mass.edu/frameworks/math/2017-06qrg-common-mult-divide.pdf"
+ ]
+}

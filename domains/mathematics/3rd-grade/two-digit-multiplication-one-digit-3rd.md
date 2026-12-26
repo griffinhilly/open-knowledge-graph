@@ -26,61 +26,82 @@ status: validated
 # Multiplying Two-Digit by One-Digit Numbers
 
 ## Core Idea
-Multiplying a two-digit number by a one-digit number can be done by decomposing the two-digit number into tens and ones, multiplying each part, and adding: 24 × 3 = (20 × 3) + (4 × 3) = 60 + 12 = 72. Arrays and area models support this understanding.
+To multiply a larger number, cut it into parts, multiply each part and add. For 24 × 3, you work out 20 × 3 = 60 and 4 × 3 = 12, then 60 + 12 = 72. This answer is exact, not only near. You may cut as you like: 28 is 20 + 8, or 25 + 3, or 30 less 2.
 
 ## How It's Best Learned
-Have learners build 24 three times with base-ten blocks, then count the rods (6 tens = 60) and the cubes (12 ones). Trading 10 cubes for a rod shows 72. Next, draw the area model and write (20 × 3) + (4 × 3) under the blocks. Ask for an estimate first: 24 is near 25, and 25 × 3 = 75, so 72 is reasonable.
+1. Build 24 with 2 strips for tens and 4 small squares for ones. Make it three times.
+2. Count 6 tens and 12 ones. Trade 10 ones for a ten, and you have 7 tens and 2 ones.
+3. Write it: 60 + 12 = 72.
+4. Draw a rectangle 3 high and cut it into 20 and 4.
+5. Find another cut, such as 12 + 12, and compare.
+6. For 28 or 49, use the next full ten and take some off.
+
+If you are stuck, do the tens first. 2 tens three times are 6 tens.
+
+Small things are a choking risk for a child under 3 or one who mouths things. Count them out and back in. Keep them away from little children and pets.
 
 ## Common Misconceptions
-- For 24 × 3, I get 2 × 3 = 6 and 4 × 3 = 12, so the answer is 612. (The 2 is 2 tens, so 2 × 3 is 6 tens, or 60. Then 60 + 12 = 72.)
-- Splitting 24 into 20 + 4 is only a way to get close to the answer. (The parts add up to exactly 24, so 20 × 3 + 4 × 3 is exactly 24 × 3.)
-- 20 × 3 is a new fact I have to memorize. (20 is 2 tens, so 20 × 3 is 6 tens, or 60, from the fact 2 × 3 = 6.)
+- You may think that 6 and 12 stand side by side as 612. The 6 means 6 tens: 60 + 12 = 72.
+- You may think that cutting gives only a near answer. The parts make the whole number, so the answer is exact.
+- You may think that only the tens are multiplied, as in 6 × 20 + 8. The 8 also comes 6 times: 120 + 48 = 168.
+- You may think that 6 × 28 is 6 × 30 less 2. Each of the 6 groups was 2 too long, so take away 12.
 
 ## Questions
 
 ```yaml
-- question: "To compute 36 × 4, a student thinks: '30 × 4 = 120, and 6 × 4 = 24, so 36 × 4 = 144.' Why does this method always work?"
+- question: "Which line is the same as 6 × 28?"
   type: multiple-choice
   options:
-    - "It works because you can always split the second number in multiplication"
-    - "It works because multiplying by 10 is easy"
-    - "It works because 36 = 30 + 6, and multiplying each part by 4 then adding gives the same result as multiplying 36 × 4 directly — this is the distributive property"
-    - "It works by coincidence for this particular problem"
+    - "6 × 20 + 8"
+    - "6 × 30 − 2"
+    - "6 × 20 + 6 × 8"
+    - "6 × 2 + 6 × 8 + 10"
   answer: 2
-  explanation: "This is the distributive property: a × (b + c) = (a × b) + (a × c). Because 36 = 30 + 6, computing 4 × 30 and 4 × 6 separately then adding gives the correct total. This is not a trick — it works for any two-digit multiplication because any two-digit number can be decomposed into its tens and ones. Understanding why it works (not just how) is what makes it extendable to larger numbers."
+  explanation: "Both parts of 28 come 6 times: 120 + 48 = 168. 6 × 30 − 2 takes off too little; 12 must come off."
 
-- question: "A student computes 47 × 6 by thinking '40 × 6 = 240' but writes 240 as her final answer, forgetting to add anything else. What error did she make?"
+- question: "You know 4 × 50 = 200. How do you get 4 × 49?"
   type: multiple-choice
   options:
-    - "She multiplied by the wrong number"
-    - "She forgot to also multiply the ones digit (7 × 6 = 42) and add it to the tens product"
-    - "She should have multiplied 47 by 60 instead of 6"
-    - "She rounded 47 incorrectly"
+    - "take away 1"
+    - "take away 4"
+    - "take away 49, since that is one group"
   answer: 1
-  explanation: "When decomposing 47 into 40 + 7, you must multiply BOTH parts by 6: 40 × 6 = 240 AND 7 × 6 = 42. The final answer is 240 + 42 = 282. Computing only the tens partial product (240) and stopping is the most common error with this strategy — the ones partial product is always required."
+  explanation: "Each of the 4 groups is 1 smaller. 200 − 4 = 196."
 
-- question: "24 × 3 = (20 × 3) + (4 × 3) because any two-digit number can be broken into its tens and ones, and each part can be multiplied independently."
+- question: "24 × 3 is the same as 20 × 3 and 4 × 3 added together."
   type: true-false
   answer: true
-  explanation: "Correct. 24 = 20 + 4, so 24 × 3 = (20 + 4) × 3 = (20 × 3) + (4 × 3) = 60 + 12 = 72. This decomposition works because our number system is built on place value, and the distributive property guarantees that multiplying each part then adding equals multiplying the whole."
+  explanation: "24 is 20 and 4, and both parts come 3 times: 60 + 12 = 72."
 
-- question: "Decomposing a two-digit number into tens and ones before multiplying is mainly necessary when you cannot remember the answer."
+- question: "Cutting 28 into 20 and 8 gives only a near answer for 6 × 28."
   type: true-false
   answer: false
-  explanation: "Decomposing is not a memory workaround — it is the fundamental strategy that scales to all larger multiplications. Understanding why it works (place value + distributive property) is more important than any specific answer, because the identical method extends to two-digit by two-digit, three-digit by two-digit, and beyond. The strategy IS the mathematical understanding."
+  explanation: "20 and 8 make exactly 28, so 6 × 20 and 6 × 8 make exactly 6 × 28: 168."
 
-- question: "Explain why multiplying 34 × 7 gives the same answer whether you compute it directly or by decomposing as (30 × 7) + (4 × 7)."
+- question: "Why does 34 × 7 give the same answer as 30 × 7 and 4 × 7 added together?"
   type: short-answer
-  answer: "34 = 30 + 4, and the distributive property states that a × (b + c) = (a × b) + (a × c). So 34 × 7 = (30 + 4) × 7 = (30 × 7) + (4 × 7) = 210 + 28 = 238. Both methods multiply the same total by 7 — the decomposition just breaks it into two simpler pieces using 34's place-value structure. Because the parts add up to the whole number, their products add up to the whole product."
-  explanation: "The distributive property is the mathematical guarantee that this always works. You are not approximating — you are computing the exact same multiplication in two steps instead of one. This is why the decomposition strategy is not just a shortcut but a genuine method that produces exact results for any two-digit multiplication."
+  answer: "30 and 4 make exactly 34. So 7 groups of 30 and 7 groups of 4 are the same as 7 groups of 34."
+  explanation: "The answer is exact, not only near. 30 × 7 = 210 and 4 × 7 = 28, and 210 + 28 = 238."
 ```
 
 ## Explainer
 
-You know your multiplication facts up to 10 × 10. Now the question is: how do you multiply when one of the numbers is bigger than 10? The answer is to use **place value** to break the bigger number apart, multiply each piece using facts you already know, and add the results back together.
+There are three rows with 24 seats in each. How many seats are there?
 
-Take 24 × 3. You can think of 24 as 20 + 4. Multiplying each part by 3: 20 × 3 = 60, and 4 × 3 = 12. Then add: 60 + 12 = 72. This strategy is called **decomposing** the two-digit number into its tens and ones. You're not doing anything new — just applying your existing multiplication facts to smaller pieces.
+Cut each row after 20 seats. Then 3 × 20 = 60 and 3 × 4 = 12. Together, 60 + 12 = 72.
 
-The area model makes this visual. Draw a rectangle that is 24 units wide and 3 units tall. Split the width into two sections: 20 and 4. Now you have two smaller rectangles. The first is 20 × 3 = 60. The second is 4 × 3 = 12. The total area — the total product — is 60 + 12 = 72. This is the same calculation, just drawn as a picture. The area model works because area itself is multiplication (length × width), which is why your soft prerequisite connects here.
+Full tens are easy. 3 × 2 tens = 6 tens.
 
-This decomposition strategy is the foundation of all multi-digit multiplication. In later grades, you'll use it to multiply two-digit numbers by two-digit numbers, or even larger. Every time, the idea is the same: break numbers into place-value parts, multiply each part, add up the partial products. Learning it well now — including understanding *why* it works, not just *how* to do it — will make all future multiplication much more approachable.
+You can trade, too. 12 ones are 1 ten and 2 ones. So you have 7 tens and 2 ones.
+
+Other cuts work as well. For 6 × 28, work out 6 × 25 = 150 and 6 × 3 = 18. Together they make 168.
+
+Or go over and come back. 6 × 30 = 180, and you take off 6 × 2 = 12. That is 168.
+
+Or start with one group less. 5 × 28 = 140, and one more 28 makes 168.
+
+All these ways give the same, since the seats stay the same seats.
+
+There is a trap. In 6 × 20 + 8, somebody forgot that the 8 also comes 6 times.
+
+An estimate tells you whether the size is right. For 6 × 28, the answer should be near 6 × 30 = 180.

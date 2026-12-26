@@ -27,23 +27,34 @@ status: validated
 Multiplication and division are inverse operations. If 3 × 4 = 12, then 12 ÷ 3 = 4 and 12 ÷ 4 = 3. Division 'undoes' multiplication.
 
 ## How It's Best Learned
-Use fact families: 3, 4, 12 creates four related facts (3 × 4, 4 × 3, 12 ÷ 3, 12 ÷ 4).
+1. Think of a number, multiply it by 4, then divide by 4. You are back where you began: 7, 28, 7.
+2. Play it as a game. Someone thinks of a number, multiplies it by 6 and says only 48. You find 8.
+3. For 56 ÷ 7, write 7 × ? = 56. You know 7 × 8, so the answer is 8.
+4. Write the four facts for 7, 8 and 56. Then write the facts for 6, 6 and 36. There are only two.
+5. Check each division: multiply back.
+6. Try 0. 6 × ? = 0 works, so 0 ÷ 6 = 0. 0 × ? = 6 has no answer, so 6 ÷ 0 cannot be done.
+
+If you are stuck, count up by the number you divide by and count the jumps.
 
 ## Common Misconceptions
-Not seeing the connection; confusing which number is the divisor.
+- You divide the wrong way round. 12 ÷ 3 is 4, but 3 ÷ 12 is less than 1. In these facts the total comes first.
+- You write the number you divide by, as in 42 ÷ 6 = 6. Multiply back: 6 × 6 is 36, not 42.
+- You take away instead. 42 ÷ 6 is not 36. Ask yourself: 6 times what is 42?
+- You look for four facts with 6, 6 and 36. There are only two: 6 × 6 = 36 and 36 ÷ 6 = 6.
+- You say that 6 ÷ 0 is 0 or 6. But 0 times any number is 0, never 6. So it cannot be done.
 
 ## Questions
 
 ```yaml
-- question: "A student needs to solve 28 ÷ 4. Which thinking strategy best uses the relationship between multiplication and division?"
+- question: "Which question helps you most with 28 ÷ 4, if you know your × facts?"
   type: multiple-choice
   options:
-    - "Subtract 4 from 28 repeatedly and count the subtractions"
-    - "Think: what number times 4 equals 28? Since 7 × 4 = 28, the answer is 7"
-    - "Divide 28 by 2 to get 14, then divide by 2 again to get 7"
-    - "Count up from 4 until you reach 28, recording each step"
-  answer: 1
-  explanation: "The 'think multiplication' strategy reframes 28 ÷ 4 as the missing-factor problem '? × 4 = 28.' Using multiplication knowledge (7 × 4 = 28), the answer is immediately 7. Options A and C can give correct answers but don't use the inverse relationship. Option B happens to work for this problem but isn't a general division strategy — it's a coincidence of halving."
+    - "What is 28 take away 4?"
+    - "What is 4 times 28?"
+    - "4 times what is 28?"
+    - "How many ones are in 28 when I count them all?"
+  answer: 2
+  explanation: "4 × 7 = 28, so 28 ÷ 4 = 7. Taking 4 from 28 leaves 24 and takes only one group away. 4 × 28 = 112 goes the wrong way."
 
 - question: "From the single fact 5 × 6 = 30, how many division equations can be written?"
   type: multiple-choice
@@ -53,30 +64,39 @@ Not seeing the connection; confusing which number is the divisor.
     - "Three: 30 ÷ 5, 30 ÷ 6, and 30 ÷ 30"
     - "None — you need to learn division facts separately"
   answer: 1
-  explanation: "The three numbers 5, 6, and 30 form a fact family with exactly two division equations: 30 ÷ 5 = 6 and 30 ÷ 6 = 5. Both come directly from rearranging the multiplication fact. This is why a single multiplication fact is worth two division facts — the fact family always contains two multiplication equations and two division equations."
+  explanation: "The numbers 5, 6 and 30 give two ÷ facts: 30 ÷ 5 = 6 and 30 ÷ 6 = 5. It is two because 5 and 6 are different. With two equal numbers, such as 6, 6 and 36, there is only one."
 
 - question: "The division problem 42 ÷ 6 can be solved by asking: 'What number times 6 equals 42?'"
   type: true-false
   answer: true
-  explanation: "This is the inverse-relationship strategy in action. Division 'undoes' multiplication, so any division problem a ÷ b can be rephrased as '? × b = a.' Knowing 7 × 6 = 42 directly answers 42 ÷ 6 = 7. This reframing lets students use their multiplication fluency to answer division questions."
+  explanation: "Division undoes multiplication. You know that 7 × 6 = 42, so 42 ÷ 6 = 7."
 
 - question: "Division facts must be memorized completely separately from multiplication facts because the two operations are unrelated."
   type: true-false
   answer: false
-  explanation: "Multiplication and division are inverse operations — they are deeply related, not separate. Every division fact is a rearrangement of a multiplication fact. Because of this, students who know their multiplication tables already know all their division facts; they just need to learn to access them from the other direction. Treating them as unrelated means doing twice the memorization work unnecessarily."
+  explanation: "They belong together, because ÷ undoes ×. If you know 8 × 7 = 56, you can find 56 ÷ 7. Ask: what number times 7 makes 56? It is 8."
 
 - question: "What does it mean for multiplication and division to be 'inverse operations'?"
   type: short-answer
   answer: "It means each operation undoes the other. If you multiply a number by 4 and then divide by 4, you return to the original number. The same three numbers always relate the same way: multiply two factors to get the product, or divide the product by one factor to get the other."
-  explanation: "Inverse operations cancel each other out. Multiplication builds a total from groups; division breaks the total back into groups. Recognizing this symmetry is what allows the 'think multiplication' strategy: a division problem is just a multiplication problem with one factor unknown. This pattern — paired inverse operations — repeats in all of mathematics, from arithmetic through algebra."
+  explanation: "× puts groups together, and ÷ takes the total apart into groups again. In the same way, − undoes +."
 ```
 
 ## Explainer
 
-You've already met division as **equal sharing** — splitting 12 apples equally among 3 friends gives 4 each. And you know multiplication as **equal groups** — 3 groups of 4 gives 12 total. Now you're seeing that these two operations are deeply connected: each one undoes the other. This relationship is so tight that multiplication and division are called **inverse operations**.
+You know **equal sharing**: 12 apples shared by 3 friends give 4 apples each. You also know **equal groups**: 3 groups of 4 make 12. These two belong together, because ÷ undoes ×. They are called **inverse operations**.
 
-The cleanest way to see this is through a **fact family**. The three numbers 3, 4, and 12 are related in four ways: 3 × 4 = 12, 4 × 3 = 12, 12 ÷ 3 = 4, and 12 ÷ 4 = 3. All four equations describe the same situation — the same relationship between groups, items per group, and total — just phrased differently. Multiplication builds the total; division breaks the total back down. The fact family reveals the structure that ties them together.
+Here is one example, with the numbers 3, 4 and 12. They make a **fact family**:
 
-This inverse relationship makes division learnable from multiplication. "What is 35 ÷ 7?" becomes "What number times 7 equals 35?" If you know 5 × 7 = 35, you immediately know 35 ÷ 7 = 5. This **think multiplication** strategy is the fastest reliable path to division fluency — you're not learning new facts, you're looking up answers you already know from a different angle. Notice that there are two division questions in every fact family: 12 ÷ 3 asks "how many in each group if 12 is split into 3 groups?" and 12 ÷ 4 asks "how many groups of 4 fit in 12?" Both use the same multiplication fact.
+3 × 4 = 12
+4 × 3 = 12
+12 ÷ 3 = 4
+12 ÷ 4 = 3
 
-The word "inverse" means the operations cancel each other out: if you multiply a number by 4 and then divide by 4, you return to exactly where you started (12 × 4 ÷ 4 = 12). Addition and subtraction work the same way — adding 5 and then subtracting 5 returns you to the start. Seeing operations as paired inverses is one of the fundamental patterns of arithmetic, and it extends all the way through algebra, where solving equations means applying inverse operations to isolate an unknown.
+Look at the two ÷ facts. 12 ÷ 3 can ask: 12 things go into 3 groups, so how many are in each? 12 ÷ 4 can ask: how many groups of 4 fit into 12? One × fact helps you with both.
+
+A family has two ÷ facts when the two numbers below the total are different. With 6, 6 and 36 there is only one: 36 ÷ 6 = 6.
+
+So you can find a ÷ fact by thinking of ×. For 35 ÷ 7, ask: what number times 7 makes 35? You know that 5 × 7 = 35, so 35 ÷ 7 = 5. This is called **think multiplication**.
+
+Undoing means that you get back to where you began. Start with 12, multiply by 4 and you have 48. Divide by 4 and you are at 12 again. Adding 5 and then taking away 5 works in the same way.

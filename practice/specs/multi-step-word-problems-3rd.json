@@ -1,0 +1,934 @@
+{
+ "topic": "multi-step-word-problems-3rd",
+ "understand": {
+  "middle": "there is a number in the middle that nobody tells you: 24 − 6 = 18, then 18 + 10 = 28",
+  "steps": "count the steps the question needs, not the numbers in the story",
+  "back": "to find the start, walk the story back and undo each step",
+  "end": "read the question once more at the end: is that what was asked?"
+ },
+ "can": {
+  "end": {
+   "claim": "transfer",
+   "does": "answers a story with two steps"
+  },
+  "count": {
+   "claim": "recognize",
+   "does": "says whether one step or two are needed"
+  },
+  "back": {
+   "claim": "transfer",
+   "does": "finds the start from the end"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "builds a story round a number in the middle"
+  },
+  "ask": {
+   "claim": "explain",
+   "does": "sees that the question decides the steps"
+  }
+ },
+ "errors": {
+  "stops-after-one-step": {
+   "looks": "gives the number in the middle",
+   "suggests": "may stop after the first step",
+   "next": "read the question again: is that what it asks?"
+  },
+  "leaves-a-step-out": {
+   "looks": "jumps over one thing that happens",
+   "suggests": "may take the first and the last number only",
+   "next": "cross out each part of the story when it is done"
+  },
+  "adds-all-the-numbers": {
+   "looks": "adds all the numbers it sees",
+   "suggests": "may not picture what happens",
+   "next": "act it out: does it grow or shrink here?"
+  },
+  "turns-a-step-round": {
+   "looks": "adds where something goes away, or the other way",
+   "suggests": "may mix up the direction",
+   "next": "ask: are there more or fewer afterward?"
+  },
+  "counts-the-numbers": {
+   "looks": "says two steps because there are three numbers",
+   "suggests": "may think every number must be used",
+   "next": "ask: which numbers does the question need?"
+  },
+  "sees-a-step-too-many": {
+   "looks": "says two steps, though one sum does it",
+   "suggests": "may be unsure what a step is",
+   "next": "write the sum: is it done after one line?"
+  },
+  "misses-the-middle-number": {
+   "looks": "says one step, though a number is missing in between",
+   "suggests": "may do the first sum that comes to mind",
+   "next": "ask: which two numbers would you use? do you have both?"
+  }
+ },
+ "lines": {
+  "end.both-1": "How many shells do they have together?",
+  "end.both-1.why": "Ben has 32 + 7 = 39; together 32 + 39 = 71",
+  "end.both-2": "How many beads do they have together?",
+  "end.both-2.why": "Ben has 31 + 5 = 36; together 31 + 36 = 67",
+  "end.both-3": "How many stamps do they have together?",
+  "end.both-3.why": "Ben has 34 + 8 = 42; together 34 + 42 = 76",
+  "end.both-4": "How many stamps do they have together?",
+  "end.both-4.why": "Ben has 27 + 18 = 45; together 27 + 45 = 72",
+  "end.both-5": "How many shells do they have together?",
+  "end.both-5.why": "Ben has 35 + 16 = 51; together 35 + 51 = 86",
+  "end.both-6": "How many beads do they have together?",
+  "end.both-6.why": "Ben has 22 + 5 = 27; together 22 + 27 = 49",
+  "end.both-7": "How many marbles do they have together?",
+  "end.both-7.why": "Ben has 30 + 6 = 36; together 30 + 36 = 66",
+  "end.both-8": "How many shells do they have together?",
+  "end.both-8.why": "Ben has 40 + 17 = 57; together 40 + 57 = 97",
+  "end.both-9": "How many marbles do they have together?",
+  "end.both-9.why": "Ben has 26 + 12 = 38; together 26 + 38 = 64",
+  "end.rest-1": "How many shells are green?",
+  "end.rest-1.why": "7 + 11 = 18, then 59 − 18 = 41",
+  "end.rest-2": "How many beads are green?",
+  "end.rest-2.why": "16 + 9 = 25, then 37 − 25 = 12",
+  "end.rest-3": "How many marbles are green?",
+  "end.rest-3.why": "18 + 11 = 29, then 35 − 29 = 6",
+  "end.rest-4": "How many stamps are green?",
+  "end.rest-4.why": "11 + 15 = 26, then 58 − 26 = 32",
+  "end.rest-5": "How many stickers are green?",
+  "end.rest-5.why": "10 + 7 = 17, then 27 − 17 = 10",
+  "end.rest-6": "How many pens are green?",
+  "end.rest-6.why": "7 + 9 = 16, then 41 − 16 = 25",
+  "end.rest-7": "How many stones are green?",
+  "end.rest-7.why": "14 + 18 = 32, then 46 − 32 = 14",
+  "end.rest-8": "How many marbles are green?",
+  "end.rest-8.why": "13 + 6 = 19, then 57 − 19 = 38",
+  "end.rest-9": "How many cards are green?",
+  "end.rest-9.why": "14 + 12 = 26, then 48 − 26 = 22",
+  "end.down-up-1": "How many cards does Leo have now?",
+  "end.down-up-1.why": "30 − 15 = 15, then 15 + 11 = 26",
+  "end.down-up-2": "How many beads does Mia have now?",
+  "end.down-up-2.why": "31 − 11 = 20, then 20 + 16 = 36",
+  "end.down-up-3": "How many marbles does Sam have now?",
+  "end.down-up-3.why": "35 − 17 = 18, then 18 + 8 = 26",
+  "end.down-up-4": "How many stamps does Tom have now?",
+  "end.down-up-4.why": "32 − 8 = 24, then 24 + 11 = 35",
+  "end.down-up-5": "How many buttons does Eva have now?",
+  "end.down-up-5.why": "39 − 17 = 22, then 22 + 6 = 28",
+  "end.down-up-6": "How many stickers does Ana have now?",
+  "end.down-up-6.why": "44 − 18 = 26, then 26 + 7 = 33",
+  "end.down-up-7": "How many cards does Tom have now?",
+  "end.down-up-7.why": "36 − 5 = 31, then 31 + 9 = 40",
+  "end.down-up-8": "How many marbles does Ana have now?",
+  "end.down-up-8.why": "47 − 7 = 40, then 40 + 11 = 51",
+  "end.down-up-9": "How many stamps does Leo have now?",
+  "end.down-up-9.why": "48 − 9 = 39, then 39 + 12 = 51",
+  "end.up-down-1": "How many people are on the bus now?",
+  "end.up-down-1.why": "60 + 9 = 69, then 69 − 16 = 53",
+  "end.up-down-2": "How many people are on the bus now?",
+  "end.up-down-2.why": "52 + 17 = 69, then 69 − 11 = 58",
+  "end.up-down-3": "How many people are on the bus now?",
+  "end.up-down-3.why": "50 + 6 = 56, then 56 − 16 = 40",
+  "end.up-down-4": "How many people are on the bus now?",
+  "end.up-down-4.why": "38 + 10 = 48, then 48 − 6 = 42",
+  "end.up-down-5": "How many people are on the bus now?",
+  "end.up-down-5.why": "31 + 17 = 48, then 48 − 10 = 38",
+  "end.up-down-6": "How many people are on the bus now?",
+  "end.up-down-6.why": "53 + 6 = 59, then 59 − 18 = 41",
+  "end.up-down-7": "How many people are on the bus now?",
+  "end.up-down-7.why": "43 + 18 = 61, then 61 − 15 = 46",
+  "end.up-down-8": "How many people are on the bus now?",
+  "end.up-down-8.why": "24 + 12 = 36, then 36 − 7 = 29",
+  "end.up-down-9": "How many people are on the bus now?",
+  "end.up-down-9.why": "40 + 6 = 46, then 46 − 15 = 31",
+  "count": "how many steps does the question need?",
+  "count.one": "one sum with two of the numbers is enough",
+  "count.two": "a number in the middle must be found first"
+ },
+ "tasks": [
+  {
+   "id": "how-many-at-the-end",
+   "can": "end",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "end",
+    "items": [
+     {
+      "id": "both-1",
+      "show": "Ana has 32 shells. Ben has 7 more than Ana.",
+      "a": "71",
+      "no": {
+       "39": "stops-after-one-step",
+       "64": "leaves-a-step-out",
+       "57": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "both-2",
+      "show": "Mia has 31 beads. Ben has 5 more than Mia.",
+      "a": "67",
+      "no": {
+       "36": "stops-after-one-step",
+       "62": "leaves-a-step-out",
+       "57": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "both-3",
+      "show": "Tom has 34 stamps. Ben has 8 more than Tom.",
+      "a": "76",
+      "no": {
+       "42": "stops-after-one-step",
+       "68": "leaves-a-step-out",
+       "60": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "both-4",
+      "show": "Sam has 27 stamps. Ben has 18 more than Sam.",
+      "a": "72",
+      "no": {
+       "45": "stops-after-one-step",
+       "54": "leaves-a-step-out",
+       "36": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "both-5",
+      "show": "Sam has 35 shells. Ben has 16 more than Sam.",
+      "a": "86",
+      "no": {
+       "51": "stops-after-one-step",
+       "70": "leaves-a-step-out",
+       "54": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "both-6",
+      "show": "Ana has 22 beads. Ben has 5 more than Ana.",
+      "a": "49",
+      "no": {
+       "27": "stops-after-one-step",
+       "44": "leaves-a-step-out",
+       "39": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "both-7",
+      "show": "Leo has 30 marbles. Ben has 6 more than Leo.",
+      "a": "66",
+      "no": {
+       "36": "stops-after-one-step",
+       "60": "leaves-a-step-out",
+       "54": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "both-8",
+      "show": "Mia has 40 shells. Ben has 17 more than Mia.",
+      "a": "97",
+      "no": {
+       "57": "stops-after-one-step",
+       "80": "leaves-a-step-out",
+       "63": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "both-9",
+      "show": "Ana has 26 marbles. Ben has 12 more than Ana.",
+      "a": "64",
+      "no": {
+       "38": "stops-after-one-step",
+       "52": "leaves-a-step-out",
+       "40": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "rest-1",
+      "show": "Ana has 59 shells: 7 are red, 11 are blue and the others are green.",
+      "a": "41",
+      "no": {
+       "52": "stops-after-one-step",
+       "48": "leaves-a-step-out",
+       "18": "stops-after-one-step"
+      }
+     },
+     {
+      "id": "rest-2",
+      "show": "Mia has 37 beads: 16 are red, 9 are blue and the others are green.",
+      "a": "12",
+      "no": {
+       "28": "leaves-a-step-out",
+       "25": "stops-after-one-step",
+       "30": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "rest-3",
+      "show": "Sam has 35 marbles: 18 are red, 11 are blue and the others are green.",
+      "a": "6",
+      "no": {
+       "17": "stops-after-one-step",
+       "24": "leaves-a-step-out",
+       "28": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "rest-4",
+      "show": "Tom has 58 stamps: 11 are red, 15 are blue and the others are green.",
+      "a": "32",
+      "no": {
+       "47": "stops-after-one-step",
+       "26": "stops-after-one-step",
+       "62": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "rest-5",
+      "show": "Ana has 27 stickers: 10 are red, 7 are blue and the others are green.",
+      "a": "10",
+      "no": {
+       "17": "stops-after-one-step",
+       "20": "leaves-a-step-out",
+       "24": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "rest-6",
+      "show": "Tom has 41 pens: 7 are red, 9 are blue and the others are green.",
+      "a": "25",
+      "no": {
+       "32": "leaves-a-step-out",
+       "16": "stops-after-one-step",
+       "43": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "rest-7",
+      "show": "Mia has 46 stones: 14 are red, 18 are blue and the others are green.",
+      "a": "14",
+      "no": {
+       "32": "stops-after-one-step",
+       "28": "leaves-a-step-out",
+       "50": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "rest-8",
+      "show": "Sam has 57 marbles: 13 are red, 6 are blue and the others are green.",
+      "a": "38",
+      "no": {
+       "51": "leaves-a-step-out",
+       "19": "stops-after-one-step",
+       "50": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "rest-9",
+      "show": "Tom has 48 cards: 14 are red, 12 are blue and the others are green.",
+      "a": "22",
+      "no": {
+       "34": "stops-after-one-step",
+       "26": "stops-after-one-step",
+       "46": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "down-up-1",
+      "show": "Leo has 30 cards, gives 15 away and then finds 11 more.",
+      "a": "26",
+      "no": {
+       "15": "stops-after-one-step",
+       "56": "adds-all-the-numbers",
+       "4": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "down-up-2",
+      "show": "Mia has 31 beads, gives 11 away and then finds 16 more.",
+      "a": "36",
+      "no": {
+       "20": "stops-after-one-step",
+       "47": "leaves-a-step-out",
+       "4": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "down-up-3",
+      "show": "Sam has 35 marbles, gives 17 away and then finds 8 more.",
+      "a": "26",
+      "no": {
+       "18": "stops-after-one-step",
+       "60": "adds-all-the-numbers",
+       "10": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "down-up-4",
+      "show": "Tom has 32 stamps, gives 8 away and then finds 11 more.",
+      "a": "35",
+      "no": {
+       "24": "stops-after-one-step",
+       "51": "adds-all-the-numbers",
+       "13": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "down-up-5",
+      "show": "Eva has 39 buttons, gives 17 away and then finds 6 more.",
+      "a": "28",
+      "no": {
+       "22": "stops-after-one-step",
+       "62": "adds-all-the-numbers",
+       "16": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "down-up-6",
+      "show": "Ana has 44 stickers, gives 18 away and then finds 7 more.",
+      "a": "33",
+      "no": {
+       "26": "stops-after-one-step",
+       "51": "leaves-a-step-out",
+       "69": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "down-up-7",
+      "show": "Tom has 36 cards, gives 5 away and then finds 9 more.",
+      "a": "40",
+      "no": {
+       "31": "stops-after-one-step",
+       "45": "leaves-a-step-out",
+       "50": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "down-up-8",
+      "show": "Ana has 47 marbles, gives 7 away and then finds 11 more.",
+      "a": "51",
+      "no": {
+       "40": "stops-after-one-step",
+       "65": "adds-all-the-numbers",
+       "29": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "down-up-9",
+      "show": "Leo has 48 stamps, gives 9 away and then finds 12 more.",
+      "a": "51",
+      "no": {
+       "39": "stops-after-one-step",
+       "60": "leaves-a-step-out",
+       "27": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "up-down-1",
+      "show": "60 people are on a bus. At one stop 9 get on and 16 get off.",
+      "a": "53",
+      "no": {
+       "69": "stops-after-one-step",
+       "85": "adds-all-the-numbers",
+       "67": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "up-down-2",
+      "show": "52 people are on a bus. At one stop 17 get on and 11 get off.",
+      "a": "58",
+      "no": {
+       "69": "stops-after-one-step",
+       "41": "leaves-a-step-out",
+       "80": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "up-down-3",
+      "show": "50 people are on a bus. At one stop 6 get on and 16 get off.",
+      "a": "40",
+      "no": {
+       "56": "stops-after-one-step",
+       "72": "adds-all-the-numbers",
+       "60": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "up-down-4",
+      "show": "38 people are on a bus. At one stop 10 get on and 6 get off.",
+      "a": "42",
+      "no": {
+       "32": "leaves-a-step-out",
+       "54": "adds-all-the-numbers",
+       "34": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "up-down-5",
+      "show": "31 people are on a bus. At one stop 17 get on and 10 get off.",
+      "a": "38",
+      "no": {
+       "48": "stops-after-one-step",
+       "21": "leaves-a-step-out",
+       "58": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "up-down-6",
+      "show": "53 people are on a bus. At one stop 6 get on and 18 get off.",
+      "a": "41",
+      "no": {
+       "59": "stops-after-one-step",
+       "77": "adds-all-the-numbers",
+       "65": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "up-down-7",
+      "show": "43 people are on a bus. At one stop 18 get on and 15 get off.",
+      "a": "46",
+      "no": {
+       "28": "leaves-a-step-out",
+       "76": "adds-all-the-numbers",
+       "40": "turns-a-step-round"
+      }
+     },
+     {
+      "id": "up-down-8",
+      "show": "24 people are on a bus. At one stop 12 get on and 7 get off.",
+      "a": "29",
+      "no": {
+       "36": "stops-after-one-step",
+       "17": "leaves-a-step-out",
+       "43": "adds-all-the-numbers"
+      }
+     },
+     {
+      "id": "up-down-9",
+      "show": "40 people are on a bus. At one stop 6 get on and 15 get off.",
+      "a": "31",
+      "no": {
+       "46": "stops-after-one-step",
+       "61": "adds-all-the-numbers",
+       "49": "turns-a-step-round"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-step-or-two",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "count",
+    "groups": {
+     "one": "one step",
+     "two": "two steps"
+    },
+    "items": [
+     {
+      "t": "Ana is 9. She has 34 shells and finds 12. How many shells now?",
+      "g": "one",
+      "e": {
+       "two": "counts-the-numbers"
+      }
+     },
+     {
+      "t": "40 people and 3 dogs are on a ship. 15 people leave. How many people stay?",
+      "g": "one",
+      "e": {
+       "two": "counts-the-numbers"
+      }
+     },
+     {
+      "t": "Leo has 25 cards, Mia 18, Sam 30. How many more does Sam have than Mia?",
+      "g": "one",
+      "e": {
+       "two": "counts-the-numbers"
+      }
+     },
+     {
+      "t": "52 pages in a book, 20 are read. How many are left?",
+      "g": "one",
+      "e": {
+       "two": "sees-a-step-too-many"
+      }
+     },
+     {
+      "t": "A bus has 48 seats. 31 people sit, 6 stand. How many seats are free?",
+      "g": "one",
+      "e": {
+       "two": "counts-the-numbers"
+      }
+     },
+     {
+      "t": "17 red and 26 blue cups stand on 2 tables. How many cups?",
+      "g": "one",
+      "e": {
+       "two": "counts-the-numbers"
+      }
+     },
+     {
+      "t": "Tom has 60 stamps and 8 albums. He gives 14 stamps away. How many stamps now?",
+      "g": "one",
+      "e": {
+       "two": "counts-the-numbers"
+      }
+     },
+     {
+      "t": "A rope is 45 feet long. 12 feet are cut off. How long is it now?",
+      "g": "one",
+      "e": {
+       "two": "sees-a-step-too-many"
+      }
+     },
+     {
+      "t": "33 girls, 28 boys and 5 teachers. How many children?",
+      "g": "one",
+      "e": {
+       "two": "counts-the-numbers"
+      }
+     },
+     {
+      "t": "At 9 o’clock 22 cars are parked, 13 more come. How many cars?",
+      "g": "one",
+      "e": {
+       "two": "counts-the-numbers"
+      }
+     },
+     {
+      "t": "Eva reads 16 pages on Monday, 21 on Tuesday, 9 on Friday. How many on the first two days?",
+      "g": "one",
+      "e": {
+       "two": "counts-the-numbers"
+      }
+     },
+     {
+      "t": "70 trees; 24 are oaks, 10 are birches. How many are not oaks?",
+      "g": "one",
+      "e": {
+       "two": "counts-the-numbers"
+      }
+     },
+     {
+      "t": "Sam finds 11 stones, then 19. How many stones?",
+      "g": "one",
+      "e": {
+       "two": "sees-a-step-too-many"
+      }
+     },
+     {
+      "t": "A shelf holds 38 books, another 27, a third 15. How many fewer on the third than on the first?",
+      "g": "one",
+      "e": {
+       "two": "counts-the-numbers"
+      }
+     },
+     {
+      "t": "56 tickets; 23 are sold for Friday, 14 seats are broken. How many tickets are left?",
+      "g": "one",
+      "e": {
+       "two": "counts-the-numbers"
+      }
+     },
+     {
+      "t": "Mia is 7 and has 42 beads. She loses 16. How many beads now?",
+      "g": "one",
+      "e": {
+       "two": "counts-the-numbers"
+      }
+     },
+     {
+      "t": "Ana has 34 shells, finds 12 and gives 9 away. How many now?",
+      "g": "two",
+      "e": {
+       "one": "misses-the-middle-number"
+      }
+     },
+     {
+      "t": "40 people are on a ship. 15 leave, 8 come. How many now?",
+      "g": "two",
+      "e": {
+       "one": "misses-the-middle-number"
+      }
+     },
+     {
+      "t": "Leo has 25 cards. Mia has 7 more. How many together?",
+      "g": "two",
+      "e": {
+       "one": "misses-the-middle-number"
+      }
+     },
+     {
+      "t": "52 pages; 20 are read today, 11 tomorrow. How many are left then?",
+      "g": "two",
+      "e": {
+       "one": "misses-the-middle-number"
+      }
+     },
+     {
+      "t": "48 seats; 19 women and 14 men sit. How many seats are free?",
+      "g": "two",
+      "e": {
+       "one": "misses-the-middle-number"
+      }
+     },
+     {
+      "t": "17 red cups and 5 more blue ones than red. How many cups?",
+      "g": "two",
+      "e": {
+       "one": "misses-the-middle-number"
+      }
+     },
+     {
+      "t": "Tom has 60 stamps. He gives 14 to Eva and 9 to Sam. How many now?",
+      "g": "two",
+      "e": {
+       "one": "misses-the-middle-number"
+      }
+     },
+     {
+      "t": "A rope is 45 feet long. 12 feet are cut off, later 6. How long is it now?",
+      "g": "two",
+      "e": {
+       "one": "misses-the-middle-number"
+      }
+     },
+     {
+      "t": "33 girls and 28 boys; 9 go home. How many children stay?",
+      "g": "two",
+      "e": {
+       "one": "misses-the-middle-number"
+      }
+     },
+     {
+      "t": "22 cars are parked, 13 come, 7 leave. How many now?",
+      "g": "two",
+      "e": {
+       "one": "misses-the-middle-number"
+      }
+     },
+     {
+      "t": "Eva reads 16 pages on Monday and 5 more on Tuesday. How many on both days?",
+      "g": "two",
+      "e": {
+       "one": "misses-the-middle-number"
+      }
+     },
+     {
+      "t": "70 trees: 24 oaks, 10 birches, the others are pines. How many pines?",
+      "g": "two",
+      "e": {
+       "one": "misses-the-middle-number"
+      }
+     },
+     {
+      "t": "Sam finds 11 stones, then 19, and drops 6. How many now?",
+      "g": "two",
+      "e": {
+       "one": "misses-the-middle-number"
+      }
+     },
+     {
+      "t": "One shelf holds 38 books, the next 9 fewer. How many on both?",
+      "g": "two",
+      "e": {
+       "one": "misses-the-middle-number"
+      }
+     },
+     {
+      "t": "56 tickets; 23 are sold, 4 come back. How many are there now?",
+      "g": "two",
+      "e": {
+       "one": "misses-the-middle-number"
+      }
+     },
+     {
+      "t": "Mia has 42 beads. She loses 16 and finds 5. How many now?",
+      "g": "two",
+      "e": {
+       "one": "misses-the-middle-number"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "walk-it-back",
+   "can": "back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Leo has some cards. He gives 8 away, then he gets 5. Now he has 27.",
+      "b": "27 − 5 = 22, 22 + 8 = 30",
+      "a": 30
+     },
+     {
+      "q": "Some people are on a bus. 9 get on, then 14 get off. Now there are 20.",
+      "b": "20 + 14 = 34, 34 − 9 = 25",
+      "a": 25
+     },
+     {
+      "q": "Mia has some beads. She finds 12, then she loses 7. Now she has 40.",
+      "b": "40 + 7 = 47, 47 − 12 = 35",
+      "a": 35
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it out: {q}",
+   "ask": "ask: how many were there at first? | say: draw the story with arrows, a box for each number; which boxes can you fill? | then walk back from the end | check: tell the story from the start with your number | answer: {a}; back: {b}",
+   "watch": [
+    {
+     "see": "does the steps in the order they are told",
+     "means": "may walk forward from the end number",
+     "next": "ask: was that before or after this happened?"
+    },
+    {
+     "see": "undoes the steps in the wrong order",
+     "means": "with + and − alone the result is the same; the middle number is not",
+     "next": "tell the story from the start and look at the middle number"
+    },
+    {
+     "see": "tries a start and mends it",
+     "means": "a good way too",
+     "next": "ask: what did your first try tell you?"
+    },
+    {
+     "see": "checks by telling the story from the start",
+     "means": "may know how to be sure without you",
+     "next": "let your child make one for you"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "build-round-the-middle",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": 22,
+      "e": 27,
+      "x": "30 cards, 8 are given away, 5 come back: 30 − 8 = 22, 22 + 5 = 27"
+     },
+     {
+      "m": 50,
+      "e": 35,
+      "x": "32 people and 18 more, then 15 leave: 32 + 18 = 50, 50 − 15 = 35"
+     },
+     {
+      "m": 18,
+      "e": 40,
+      "x": "25 birds, 7 fly off, 22 come: 25 − 7 = 18, 18 + 22 = 40"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: middle {m}, end {e}",
+   "ask": "say: make up a story with two steps; after the first step there are {m}, at the end {e} | your child writes one line for each step | then tells the story to you without the {m} | you find it | many stories are right, for example {x}",
+   "watch": [
+    {
+     "see": "says the {m} aloud in the story",
+     "means": "may not see that it must stay hidden",
+     "next": "ask: could I solve it in one step now?"
+    },
+    {
+     "see": "writes both steps as one line, such as 30 − 8 = 22 + 5 = 27",
+     "means": "the thinking is right; the line says that 22 + 5 is 30 − 8",
+     "next": "write each step on a line of its own"
+    },
+    {
+     "see": "finds many starts for the same middle",
+     "means": "may see that the middle can be reached in many ways",
+     "next": "ask: can you reach it with a plus and with a minus?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-story-three-questions",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "Maya has 34 shells, finds 18 more and gives 9 away",
+      "w": "Maya",
+      "m": "34 + 18 = 52",
+      "e": "52 − 9 = 43",
+      "d": "9 more (18 came, 9 went)"
+     },
+     {
+      "s": "Sam has 45 stickers, finds 12 more and gives 20 away",
+      "w": "Sam",
+      "m": "45 + 12 = 57",
+      "e": "57 − 20 = 37",
+      "d": "8 fewer (12 came, 20 went)"
+     },
+     {
+      "s": "Eva has 26 stones, finds 30 more and gives 14 away",
+      "w": "Eva",
+      "m": "26 + 30 = 56",
+      "e": "56 − 14 = 42",
+      "d": "16 more (30 came, 14 went)"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell the story, with no question yet: {s}",
+   "ask": "ask one after the other: how many has {w} after finding some? how many at the end? how many more or fewer than at the start? | after each ask: how many steps did that need? which numbers did you use? | answer: after finding: {m}, one step | at the end: {e}, two steps | against the start: {d}; the first number is not needed",
+   "watch": [
+    {
+     "see": "gives the end number each time",
+     "means": "may work before hearing the question",
+     "next": "say: tell me the question in your own words first"
+    },
+    {
+     "see": "uses the start number for the last question",
+     "means": "a longer way that is right too",
+     "next": "ask: would it change if the start were 100?"
+    },
+    {
+     "see": "sees that the last question needs no start",
+     "means": "may see how the question picks the numbers",
+     "next": "let your child ask you a fourth question"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "× and ÷ in the story": "multi-step-word-problems-mixed-operations-3rd",
+  "one step": "addition-word-problems-2nd"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-3/lesson-19/lesson.html",
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/lesson-21/lesson.html"
+ ]
+}

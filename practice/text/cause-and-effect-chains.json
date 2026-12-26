@@ -1,0 +1,232 @@
+{
+ "title": "Chains of cause and effect",
+ "intro": "Your child is learning that one thing can make the next happen, and that one the next. The first link can be far from the last, and breaking a needed link can stop the end.",
+ "errors": {
+  "forgets-the-link": {
+   "means": "Your child may be looking only at the first cause.",
+   "next": "Say the chain with \"so\" between the links, and stop at the gap."
+  },
+  "breaks-what-does-not-matter": {
+   "means": "Any change may feel like a break to your child.",
+   "next": "Ask, \"Which link does that touch?\""
+  },
+  "jumps-a-link": {
+   "means": "Your child may have the story, but not yet each step.",
+   "next": "Touch one link after the other."
+  },
+  "turns-the-arrow": {
+   "means": "Your child may be going by the order of telling.",
+   "next": "Ask, \"Which had to be there first?\""
+  },
+  "not-a-link": {
+   "means": "Your child may be guessing.",
+   "next": "Ask, \"How would that lead to the next thing?\""
+  },
+  "after-is-because": {
+   "means": "Your child may take what came before for the cause. People of all ages do.",
+   "next": "Take the first thing away and ask, \"Does the second still happen?\""
+  },
+  "one-cause-only": {
+   "means": "The last push is the easiest to see, so your child may stop there.",
+   "next": "Ask, \"Would that alone have done it?\""
+  },
+  "wrong-place-to-help": {
+   "means": "Your child may be going for what is nearest.",
+   "next": "Ask, \"Will it come back?\""
+  },
+  "breaks-the-wrong-link": {
+   "means": "Your child may mix up a cause with something near it.",
+   "next": "Ask, \"Does that need the first link?\""
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be reading the chain from the end.",
+   "next": "Ask, \"Which one could happen with nothing before it?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child is close.",
+   "next": "Put \"so\" between the two links and listen together."
+  }
+ },
+ "tasks": {
+  "does-it-still-happen": {
+   "title": "Does it still happen?",
+   "about": "This checks whether your child can tell if breaking a link stops the end."
+  },
+  "link-by-link": {
+   "title": "Link by link",
+   "about": "This checks whether your child can put the links of a chain in order."
+  },
+  "look-for-the-link": {
+   "title": "Look for the link",
+   "about": "This checks whether your child can find missing links, other causes and mere chance."
+  },
+  "the-book-line": {
+   "title": "The book line",
+   "materials": "Eight or more thin books or empty boxes that stand by themselves, and a spoon.",
+   "setup": "Stand them in a line on the floor, a hand apart, so that the last one falls on the spoon.",
+   "say": "\"Before we start, tell me the chain: what makes what fall?\" Your child pushes the first one. Then change one thing: {ch}. Ask, \"How far will it go now?\" Try it. Usual result: {r}. Next: {c} Last, ask, \"What is needed for the end to come?\"",
+   "watch": [
+    {
+     "see": "Points at the link where it will stop.",
+     "means": "Your child sees the chain and not only its start.",
+     "next": "Ask, \"Where else could you stop it?\""
+    },
+    {
+     "see": "Says that the first push does it all.",
+     "means": "Your child may be forgetting the middle.",
+     "next": "Take one out and push again."
+    },
+    {
+     "see": "Is surprised by the result.",
+     "means": "This is the best moment.",
+     "next": "Ask, \"What did you think would happen, and what was different?\""
+    },
+    {
+     "see": "Builds longer and longer.",
+     "means": "That is fine.",
+     "next": "Ask, \"Which spot is the weakest?\""
+    }
+   ],
+   "safety": "On the floor, no heavy books and none falling from a table. Fingers out of the line. No small blocks or dominoes if a child under 3 or one who mouths things is near.",
+   "values": {
+    "a shorter gap: can the push still get across?": "try a shorter gap. Can the push still get across?",
+    "put it at the start: what happens now?": "put the box at the start. What happens now?",
+    "take a book out of one line: does the end still fall?": "take a book out of one line. Does the end still fall?"
+   }
+  },
+  "where-would-you-help": {
+   "title": "Where would you help?",
+   "materials": "Paper strips and tape, or a drawn chain.",
+   "setup": "Read this: \"{p}\" Your child writes each link on a strip and joins the strips into rings.",
+   "say": "At each ring ask, \"Could we break it here? How?\" Find ideas for at least two rings. Some ideas: {a}. An idea that does not help for long: {w}. Choose the best place, tear that ring open and say why there. Ask, \"Which link can nobody change?\" Then try a small chain from your own week.",
+   "watch": [
+    {
+     "see": "Finds more than one place.",
+     "means": "Your child sees that the first cause is not the only place.",
+     "next": "Ask, \"Which is the cheapest? Which lasts longest?\""
+    },
+    {
+     "see": "Wants to change the first link only.",
+     "means": "This is a common thought.",
+     "next": "Ask, \"And if we cannot? Nobody can stop the rain.\""
+    },
+    {
+     "see": "Blames somebody.",
+     "means": "Chains often get told that way.",
+     "next": "Ask, \"What could be changed so that it does not happen to anybody?\""
+    },
+    {
+     "see": "Asks whether it is really because of that.",
+     "means": "That is an excellent question.",
+     "next": "Ask, \"What else could have led there?\""
+    }
+   ],
+   "safety": "If something painful from home or school comes up, listen and thank your child, and do not use it as practice."
+  }
+ },
+ "lines": {
+  "stop": "Somebody steps in. Does the last thing still happen? Tap one. Then tap the check mark.",
+  "stop.x": "A needed link is gone. Nothing else in the story leads to the end.",
+  "stop.y": "The links that lead to the end are all still there.",
+  "stop.r1": "The water runs off, so the tub does not fill up.",
+  "stop.r2": "No plants, so no flowers for the bees.",
+  "stop.r4": "The cup still falls, but nothing is in it.",
+  "stop.r5": "The snow falls, but the road is open.",
+  "stop.r6": "No ring, and the story gives no other way to wake him.",
+  "stop.r10": "The push cannot jump the gap.",
+  "stop.r11": "The river rises, and people can still cross.",
+  "stop.r14": "The lamp is out, but he sees the step.",
+  "stop.r18": "The window is no part of the chain.",
+  "stop.r21": "Two things could wake the baby, and one is left.",
+  "stop.r26": "More rain only makes the river higher.",
+  "stop.r27": "Ann is not in the chain.",
+  "stop.r28": "Too late: it has happened by then.",
+  "stop.r29": "It takes longer, but one hose is enough.",
+  "stop.r30": "Spring is too late for that cold day.",
+  "stop.r32": "The rooster does not make the sun come out.",
+  "chain.q1": "What made the boat drift off, right before? Tap one. Then tap the check mark.",
+  "chain.q1.why": "The old rope is one link farther back.",
+  "chain.q2": "Which link is missing between the last two? Tap one. Then tap the check mark.",
+  "chain.q2.why": "A dog on the path does not dirty a rug until it comes in.",
+  "chain.q3": "What is the first cause that the story tells? Tap one. Then tap the check mark.",
+  "chain.q3.why": "Go back link by link until the story gives no earlier one.",
+  "chain.q4": "What is true? Tap one. Then tap the check mark.",
+  "chain.q4.why": "Take the rooster away: the sun comes up all the same.",
+  "chain.q5": "How could one test whether the socks did it? Tap one. Then tap the check mark.",
+  "chain.q5.why": "One time proves nothing. Compare many times.",
+  "chain.q6": "What is behind both? Tap one. Then tap the check mark.",
+  "chain.q6.why": "One cause, two effects: sunshine sells ice cream and burns skin.",
+  "chain.q7": "What does this picture look like? Tap one. Then tap the check mark.",
+  "chain.q7.why": "The dark lamp did not stop the clock.",
+  "chain.q8": "What does this picture look like? Tap one. Then tap the check mark.",
+  "chain.q8.why": "With one of them missing, it may not have happened.",
+  "chain.q9": "Tell it forward: what comes first? Tap one. Then tap the check mark.",
+  "chain.q9.why": "The story was told backward.",
+  "chain.q10": "Where did it begin? Tap one. Then tap the check mark.",
+  "chain.q10.why": "Follow each because one step back.",
+  "chain.q11": "A helper wants to see the fish again soon. Which link comes first? Tap one. Then tap the check mark.",
+  "chain.q11.why": "The dirt comes back as long as the pump is broken.",
+  "chain.q12": "Where can the gardener break the chain? Tap one. Then tap the check mark.",
+  "chain.q12.why": "Then the beans get the water.",
+  "chain.q13": "Who was helped by the fallen sign? Tap one. Then tap the check mark.",
+  "chain.q13.why": "A chain can lead from bad luck to good luck.",
+  "chain.q14": "Did the milk make the tire flat? Tap one. Then tap the check mark.",
+  "chain.q14.why": "Nothing leads from the milk to the tire.",
+  "chain.q15": "Why did it grow just then? Tap one. Then tap the check mark.",
+  "chain.q15.why": "The seed was ready. The last cause was the rain.",
+  "chain.q16": "What did the ducks really come for? Tap one. Then tap the check mark.",
+  "chain.q16.why": "The bell only told them of the food.",
+  "chain.q17": "What if there is little snow this winter? Tap one. Then tap the check mark.",
+  "chain.q17.why": "Less at the start, less at the end.",
+  "chain.q18": "What would show that the pan did it? Tap one. Then tap the check mark.",
+  "chain.q18.why": "One needs a link between the two, and not just the same moment.",
+  "chain.q19": "What did the birds have to do with wolves? Tap one. Then tap the check mark.",
+  "chain.q19.why": "The two are three links apart.",
+  "chain.q20": "Is what Max says wrong? Tap one. Then tap the check mark.",
+  "chain.q20.why": "The nearest cause and an earlier cause can both be true.",
+  "chain.q21": "If the door had been shut, what is sure? Tap one. Then tap the check mark.",
+  "chain.q21.why": "The kitten was there anyway. Only her way to it is gone.",
+  "chain.q22": "What would have been a good question? Tap one. Then tap the check mark.",
+  "chain.q22.why": "Too much water can harm roots. Then more of it makes things worse.",
+  "chain.q23": "What is the fairest reading? Tap one. Then tap the check mark.",
+  "chain.q23.why": "Most quarrels have more than one cause.",
+  "chain.q24": "Which is the best answer to why? Tap one. Then tap the check mark.",
+  "chain.q24.why": "The last push is easy to see. The weak spot was there before.",
+  "chain.q25": "What do you need to know before you say that birds bring rain? Tap one. Then tap the check mark.",
+  "chain.q25.why": "Coming before is not enough. How should it work?",
+  "chain.q26": "Which link did the class make itself? Tap one. Then tap the check mark.",
+  "chain.q26.why": "The first link was theirs, and the rest came of it.",
+  "chain.q27": "Why does oil help the baby to sleep? Tap one. Then tap the check mark.",
+  "chain.q27.why": "Without the middle link it sounds like magic.",
+  "chain.q28": "What should he try next? Tap one. Then tap the check mark.",
+  "chain.q28.why": "Count the times it does not rain, too.",
+  "chain.q29": "What would help the island next winter? Tap one. Then tap the check mark.",
+  "chain.q29.why": "One can break a chain at its end, too, when the start cannot be changed.",
+  "chain.q30": "Must A have happened? Tap one. Then tap the check mark.",
+  "chain.q30.why": "Wet grass can come from rain or from a hose.",
+  "link1": "What leads to what? The story begins with a gust of wind. Tap them in order. Then tap the check mark.",
+  "link1.why": "Tell it with the word so between the parts. Each thing has to happen before it can cause the next.",
+  "link2": "What leads to what? The story begins with heavy rain in the hills. Tap them in order. Then tap the check mark.",
+  "link2.why": "Tell it with the word so between the parts. Each thing has to happen before it can cause the next.",
+  "link3": "What leads to what? The story begins with a sleepy baker. Tap them in order. Then tap the check mark.",
+  "link3.why": "Tell it with the word so between the parts. Each thing has to happen before it can cause the next.",
+  "link4": "What leads to what? The story begins with a warm spring. Tap them in order. Then tap the check mark.",
+  "link4.why": "Tell it with the word so between the parts. Each thing has to happen before it can cause the next.",
+  "link5": "What leads to what? The story begins with a squirrel. Tap them in order. Then tap the check mark.",
+  "link5.why": "Tell it with the word so between the parts. Each thing has to happen before it can cause the next.",
+  "link6": "What leads to what? The story begins with a loose button. Tap them in order. Then tap the check mark.",
+  "link6.why": "Tell it with the word so between the parts. Each thing has to happen before it can cause the next.",
+  "link7": "What leads to what? The story begins with a lost glove. Tap them in order. Then tap the check mark.",
+  "link7.why": "Tell it with the word so between the parts. Each thing has to happen before it can cause the next.",
+  "link8": "What leads to what? The story begins with a dry summer. Tap them in order. Then tap the check mark.",
+  "link8.why": "Tell it with the word so between the parts. Each thing has to happen before it can cause the next.",
+  "link9": "What leads to what? The story begins with a new bridge. Tap them in order. Then tap the check mark.",
+  "link9.why": "Tell it with the word so between the parts. Each thing has to happen before it can cause the next.",
+  "link10": "What leads to what? The story begins with a spelling mistake. Tap them in order. Then tap the check mark.",
+  "link10.why": "Tell it with the word so between the parts. Each thing has to happen before it can cause the next.",
+  "link11": "What leads to what? The story begins with a cold night. Tap them in order. Then tap the check mark.",
+  "link11.why": "Tell it with the word so between the parts. Each thing has to happen before it can cause the next.",
+  "link12": "What leads to what? The story begins with a curious goat. Tap them in order. Then tap the check mark.",
+  "link12.why": "Tell it with the word so between the parts. Each thing has to happen before it can cause the next."
+ }
+}

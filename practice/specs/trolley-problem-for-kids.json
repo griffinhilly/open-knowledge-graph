@@ -1,0 +1,851 @@
+{
+ "topic": "trolley-problem-for-kids",
+ "understand": {
+  "shape": "the shape: something bad is on its way to many; one can turn it aside, and then it hits one; doing nothing is possible, too",
+  "story": "our story: blue paint runs down the yard toward five pictures that lie there to dry; with a board you can turn it; then it runs over one other picture; there is no time for anything else",
+  "sides": "reasons for turning it: fewer are lost; reasons against: then I do it to the one; both have been held by careful people, and nobody has settled it",
+  "knob": "change one thing and watch the answer: how many, whose they are, how sure it is, what one has to do",
+  "use": "to turn the paint aside, and to throw one picture into it as a dam: the same count, and for many people not the same thing",
+  "real": "it is a thought, not a plan: in real life one looks for a third way and asks for help; in real danger a child gets away and fetches a grown-up, and never has to choose who gets hurt"
+ },
+ "can": {
+  "reason": {
+   "claim": "recognize",
+   "does": "tells what a reason looks at"
+  },
+  "knob": {
+   "claim": "recognize",
+   "does": "finds what has been changed in the story"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "gives the best reason for each side"
+  },
+  "rule": {
+   "claim": "transfer",
+   "does": "tests a rule on other versions"
+  },
+  "real": {
+   "claim": "explain",
+   "does": "knows the difference between a thought and a real emergency"
+  }
+ },
+ "errors": {
+  "count-or-doing": {
+   "looks": "mixes how much is lost with what one does",
+   "suggests": "both come up in the same breath",
+   "next": "ask: is there a number or an amount in it, or somebody who acts?"
+  },
+  "count-or-owner": {
+   "looks": "mixes how much is lost with whose it is",
+   "suggests": "both are about the pictures",
+   "next": "ask: does it matter in this sentence whose picture it is?"
+  },
+  "doing-or-owner": {
+   "looks": "mixes what one does with whose it is",
+   "suggests": "both say: I may not",
+   "next": "ask: is it about my hand, or about a yes from the owner?"
+  },
+  "misses-the-knob": {
+   "looks": "names something that has stayed the same",
+   "suggests": "the story is long, and the change is small",
+   "next": "tell the first story once more, then the new one; which word is new?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-this-reason-count",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "weigh",
+    "groups": {
+     "n": "how much is lost",
+     "d": "what I do or let happen",
+     "w": "whose it is, and what they say"
+    },
+    "items": [
+     {
+      "t": "One spoiled picture is less than five.",
+      "g": "n",
+      "e": {
+       "d": "count-or-doing",
+       "w": "count-or-owner"
+      }
+     },
+     {
+      "t": "Five children would be sad instead of one.",
+      "g": "n",
+      "e": {
+       "d": "count-or-doing",
+       "w": "count-or-owner"
+      }
+     },
+     {
+      "t": "The less is ruined, the better.",
+      "g": "n",
+      "e": {
+       "d": "count-or-doing",
+       "w": "count-or-owner"
+      }
+     },
+     {
+      "t": "Four more pictures would be saved.",
+      "g": "n",
+      "e": {
+       "d": "count-or-doing",
+       "w": "count-or-owner"
+      }
+     },
+     {
+      "t": "Add it up: which way costs less?",
+      "g": "n",
+      "e": {
+       "d": "count-or-doing",
+       "w": "count-or-owner"
+      }
+     },
+     {
+      "t": "In the end more is still there.",
+      "g": "n",
+      "e": {
+       "d": "count-or-doing",
+       "w": "count-or-owner"
+      }
+     },
+     {
+      "t": "With one on each side it would be all the same.",
+      "g": "n",
+      "e": {
+       "d": "count-or-doing",
+       "w": "count-or-owner"
+      }
+     },
+     {
+      "t": "Five against one: the sum decides.",
+      "g": "n",
+      "e": {
+       "d": "count-or-doing",
+       "w": "count-or-owner"
+      }
+     },
+     {
+      "t": "What counts is what the yard looks like afterward.",
+      "g": "n",
+      "e": {
+       "d": "count-or-doing",
+       "w": "count-or-owner"
+      }
+     },
+     {
+      "t": "The smaller loss is the better way.",
+      "g": "n",
+      "e": {
+       "d": "count-or-doing",
+       "w": "count-or-owner"
+      }
+     },
+     {
+      "t": "If there were fifty, it would be clearer still.",
+      "g": "n",
+      "e": {
+       "d": "count-or-doing",
+       "w": "count-or-owner"
+      }
+     },
+     {
+      "t": "The board would be my doing. The paint is not.",
+      "g": "d",
+      "e": {
+       "n": "count-or-doing",
+       "w": "doing-or-owner"
+      }
+     },
+     {
+      "t": "If I stand still, I have not spoiled anything.",
+      "g": "d",
+      "e": {
+       "n": "count-or-doing",
+       "w": "doing-or-owner"
+      }
+     },
+     {
+      "t": "Just watching is a choice, too.",
+      "g": "d",
+      "e": {
+       "n": "count-or-doing",
+       "w": "doing-or-owner"
+      },
+      "w": "by"
+     },
+     {
+      "t": "I would be the one who sends it over there.",
+      "g": "d",
+      "e": {
+       "n": "count-or-doing",
+       "w": "doing-or-owner"
+      }
+     },
+     {
+      "t": "To let it happen is one thing, to make it happen is another.",
+      "g": "d",
+      "e": {
+       "n": "count-or-doing",
+       "w": "doing-or-owner"
+      }
+     },
+     {
+      "t": "My hand would ruin a picture that was safe.",
+      "g": "d",
+      "e": {
+       "n": "count-or-doing",
+       "w": "doing-or-owner"
+      }
+     },
+     {
+      "t": "Not helping can be wrong as well.",
+      "g": "d",
+      "e": {
+       "n": "count-or-doing",
+       "w": "doing-or-owner"
+      },
+      "w": "by"
+     },
+     {
+      "t": "I do not throw a picture into the paint to stop it.",
+      "g": "d",
+      "e": {
+       "n": "count-or-doing",
+       "w": "doing-or-owner"
+      }
+     },
+     {
+      "t": "Turning it aside is not the same as aiming at somebody.",
+      "g": "d",
+      "e": {
+       "n": "count-or-doing",
+       "w": "doing-or-owner"
+      }
+     },
+     {
+      "t": "Afterward I would have to say: I did that.",
+      "g": "d",
+      "e": {
+       "n": "count-or-doing",
+       "w": "doing-or-owner"
+      }
+     },
+     {
+      "t": "Who can help and does nothing has a part in it.",
+      "g": "d",
+      "e": {
+       "n": "count-or-doing",
+       "w": "doing-or-owner"
+      },
+      "w": "by"
+     },
+     {
+      "t": "Nobody has asked Kim, and it is Kim’s picture.",
+      "g": "w",
+      "e": {
+       "n": "count-or-owner",
+       "d": "doing-or-owner"
+      }
+     },
+     {
+      "t": "Kim might say: take mine, it is all right.",
+      "g": "w",
+      "e": {
+       "n": "count-or-owner",
+       "d": "doing-or-owner"
+      }
+     },
+     {
+      "t": "I cannot give away what is not mine.",
+      "g": "w",
+      "e": {
+       "n": "count-or-owner",
+       "d": "doing-or-owner"
+      }
+     },
+     {
+      "t": "My own picture I would give, but not hers.",
+      "g": "w",
+      "e": {
+       "n": "count-or-owner",
+       "d": "doing-or-owner"
+      }
+     },
+     {
+      "t": "The five trusted me to watch theirs.",
+      "g": "w",
+      "e": {
+       "n": "count-or-owner",
+       "d": "doing-or-owner"
+      }
+     },
+     {
+      "t": "I promised Kim to look after hers.",
+      "g": "w",
+      "e": {
+       "n": "count-or-owner",
+       "d": "doing-or-owner"
+      }
+     },
+     {
+      "t": "Each child has a right to their own picture.",
+      "g": "w",
+      "e": {
+       "n": "count-or-owner",
+       "d": "doing-or-owner"
+      }
+     },
+     {
+      "t": "If Kim says yes, it looks different to me.",
+      "g": "w",
+      "e": {
+       "n": "count-or-owner",
+       "d": "doing-or-owner"
+      }
+     },
+     {
+      "t": "First I would want to know what Kim says.",
+      "g": "w",
+      "e": {
+       "n": "count-or-owner",
+       "d": "doing-or-owner"
+      }
+     },
+     {
+      "t": "It is hers, so she decides.",
+      "g": "w",
+      "e": {
+       "n": "count-or-owner",
+       "d": "doing-or-owner"
+      }
+     },
+     {
+      "t": "The others have no right to Kim’s picture.",
+      "g": "w",
+      "e": {
+       "n": "count-or-owner",
+       "d": "doing-or-owner"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-knob-was-turned",
+   "can": "knob",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "knob",
+    "groups": {
+     "q": "how many",
+     "w": "whose they are",
+     "s": "how sure it is",
+     "a": "what one has to do"
+    },
+    "items": [
+     {
+      "t": "Three lie on each side.",
+      "g": "q",
+      "e": {
+       "w": "misses-the-knob",
+       "s": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "Twenty lie in the way of the paint.",
+      "g": "q",
+      "e": {
+       "w": "misses-the-knob",
+       "s": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "Now there are two on the other side.",
+      "g": "q",
+      "e": {
+       "w": "misses-the-knob",
+       "s": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "One here, one there: that is all.",
+      "g": "q",
+      "e": {
+       "w": "misses-the-knob",
+       "s": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "The other side is empty.",
+      "g": "q",
+      "e": {
+       "w": "misses-the-knob",
+       "s": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "A whole row lies in the way: fifty.",
+      "g": "q",
+      "e": {
+       "w": "misses-the-knob",
+       "s": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "Four are here and five over there.",
+      "g": "q",
+      "e": {
+       "w": "misses-the-knob",
+       "s": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "Now six would be hit here, and seven there.",
+      "g": "q",
+      "e": {
+       "w": "misses-the-knob",
+       "s": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "Now the one picture is your own.",
+      "g": "w",
+      "e": {
+       "q": "misses-the-knob",
+       "s": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "The one is your brother’s.",
+      "g": "w",
+      "e": {
+       "q": "misses-the-knob",
+       "s": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "Now all five are yours.",
+      "g": "w",
+      "e": {
+       "q": "misses-the-knob",
+       "s": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "The one belongs to somebody who calls: go ahead, take mine!",
+      "g": "w",
+      "e": {
+       "q": "misses-the-knob",
+       "s": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "The five were painted by your own class.",
+      "g": "w",
+      "e": {
+       "q": "misses-the-knob",
+       "s": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "The one was painted by somebody you do not like.",
+      "g": "w",
+      "e": {
+       "q": "misses-the-knob",
+       "s": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "The five were thrown away, and nobody wants them any more.",
+      "g": "w",
+      "e": {
+       "q": "misses-the-knob",
+       "s": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "All six were painted by the same child.",
+      "g": "w",
+      "e": {
+       "q": "misses-the-knob",
+       "s": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "Perhaps the paint will stop by itself.",
+      "g": "s",
+      "e": {
+       "q": "misses-the-knob",
+       "w": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "Now the board may be too short.",
+      "g": "s",
+      "e": {
+       "q": "misses-the-knob",
+       "w": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "You cannot see whether anything lies over there.",
+      "g": "s",
+      "e": {
+       "q": "misses-the-knob",
+       "w": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "The paint might not get as far as the one.",
+      "g": "s",
+      "e": {
+       "q": "misses-the-knob",
+       "w": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "The five may be under a sheet of foil; you cannot tell.",
+      "g": "s",
+      "e": {
+       "q": "misses-the-knob",
+       "w": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "The board holds back paint only one time in two.",
+      "g": "s",
+      "e": {
+       "q": "misses-the-knob",
+       "w": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "Somebody told you about the paint; you have not seen it.",
+      "g": "s",
+      "e": {
+       "q": "misses-the-knob",
+       "w": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "It may start to rain at any moment, or it may not.",
+      "g": "s",
+      "e": {
+       "q": "misses-the-knob",
+       "w": "misses-the-knob",
+       "a": "misses-the-knob"
+      }
+     },
+     {
+      "t": "Only Kim’s picture itself, thrown into the paint as a dam, can stop it.",
+      "g": "a",
+      "e": {
+       "q": "misses-the-knob",
+       "w": "misses-the-knob",
+       "s": "misses-the-knob"
+      }
+     },
+     {
+      "t": "The board lies there already; to change anything you take it away.",
+      "g": "a",
+      "e": {
+       "q": "misses-the-knob",
+       "w": "misses-the-knob",
+       "s": "misses-the-knob"
+      }
+     },
+     {
+      "t": "There is no board but a button, and you press it.",
+      "g": "a",
+      "e": {
+       "q": "misses-the-knob",
+       "w": "misses-the-knob",
+       "s": "misses-the-knob"
+      }
+     },
+     {
+      "t": "Now you ask somebody else to lay the board.",
+      "g": "a",
+      "e": {
+       "q": "misses-the-knob",
+       "w": "misses-the-knob",
+       "s": "misses-the-knob"
+      }
+     },
+     {
+      "t": "The way to turn the paint is to tip out a second bucket.",
+      "g": "a",
+      "e": {
+       "q": "misses-the-knob",
+       "w": "misses-the-knob",
+       "s": "misses-the-knob"
+      }
+     },
+     {
+      "t": "You carry Kim’s picture over and put it down in front of the paint.",
+      "g": "a",
+      "e": {
+       "q": "misses-the-knob",
+       "w": "misses-the-knob",
+       "s": "misses-the-knob"
+      }
+     },
+     {
+      "t": "To get to the board you break a promise to stay on the bench.",
+      "g": "a",
+      "e": {
+       "q": "misses-the-knob",
+       "w": "misses-the-knob",
+       "s": "misses-the-knob"
+      }
+     },
+     {
+      "t": "No board is needed: a loud shout is enough.",
+      "g": "a",
+      "e": {
+       "q": "misses-the-knob",
+       "w": "misses-the-knob",
+       "s": "misses-the-knob"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-paint-is-coming",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "second": "the one picture is thrown into the paint as a dam; the five stay dry",
+      "gap": "the count is the same; now the one is used as a tool"
+     },
+     {
+      "second": "the board already lies there, and the paint runs toward the one; you could take it away, and then it runs to the five",
+      "gap": "now doing nothing saves the five"
+     },
+     {
+      "second": "Kim, whose picture is the one, calls: take mine, it is all right!",
+      "gap": "now the owner has said yes"
+     },
+     {
+      "second": "on the other side lie four, not one",
+      "gap": "now the numbers are close: five or four"
+     }
+    ]
+   },
+   "materials": "six small drawings or slips of paper | a blue strip of paper or a blue scarf for the paint | a ruler for the board",
+   "setup": "five slips on one side, one on the other | the blue strip comes down toward the five | the ruler can turn it to the one | in this thought there is no time for anything else",
+   "ask": "your child shows both ways: ruler or no ruler | ask: which would you choose, and what is your strongest reason? | then your child gives the best reason for the other way | now the second story: {second} | ask: do you choose the same as before? | what has changed: {gap} | ask: if your answer has changed, what was it about, then? if it has not, what holds it? | you say what you would do; it may be something else",
+   "watch": [
+    {
+     "see": "gives a real reason for each side",
+     "means": "can think with a view that is not one’s own",
+     "next": "ask: which reason would the owner of the one picture want to hear?"
+    },
+    {
+     "see": "looks for a way out: I pick them all up!",
+     "means": "a good idea in life",
+     "next": "say: great, in life do just that; now suppose there is no time"
+    },
+    {
+     "see": "changes the answer and is unsure about it",
+     "means": "has noticed that numbers are not all",
+     "next": "say: that is just what thinkers have found hard"
+    },
+    {
+     "see": "asks for the right answer",
+     "means": "would like it settled",
+     "next": "say: careful people differ here; which reason is strongest for you?"
+    },
+    {
+     "see": "turns it into a story in which people get hurt",
+     "means": "may have heard of such a version",
+     "next": "say: we do it with pictures; the question is the same"
+    }
+   ],
+   "safety": "paper only, no real paint | nobody gets hurt in this story, and no roads, rails or fast things come into it"
+  },
+  {
+   "id": "my-rule-on-trial",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "always do what saves the most",
+      "hard": "a big class wants your lunch box for its game; twenty would be glad, and only you would be sad",
+      "mend": "save the most, but do not simply take from one what is theirs"
+     },
+     {
+      "rule": "never do anything that spoils something for somebody",
+      "hard": "paint runs toward a hundred pictures; laying the board would spoil one empty sheet",
+      "mend": "do not spoil anything for somebody, unless very much more would be lost, and then tell them and make up for it"
+     },
+     {
+      "rule": "if I do nothing, I have nothing to do with it",
+      "hard": "the tap is running over; you stand beside it and could turn it off",
+      "mend": "if I can help easily and safely, standing by is my doing, too"
+     },
+     {
+      "rule": "the owner decides, always",
+      "hard": "the owner is not there, and there is one minute left",
+      "mend": "the owner decides; if they cannot be asked, do what they would most likely want, and tell them afterward"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody has a rule: {rule}",
+   "ask": "ask: what is good about it? | try it on the paint story: what does it say there? | then on a hard case: {hard} | ask: does it still say the right thing, as you see it? | your child mends it, only as much as needed | one way: {mend} | then you look for the next hard case | ask: which rule would you like others to go by, when it is your picture?",
+   "watch": [
+    {
+     "see": "mends the rule and keeps what was good in it",
+     "means": "can test a rule",
+     "next": "ask: whom does the new rule protect?"
+    },
+    {
+     "see": "says: then there are no rules",
+     "means": "one hole looks like the end of it",
+     "next": "ask: which of the two rules would you rather live with?"
+    },
+    {
+     "see": "finds another mending than ours",
+     "means": "fine",
+     "next": "try the hard case on it"
+    }
+   ],
+   "safety": "cases about things, not about people getting hurt"
+  },
+  {
+   "id": "a-thought-is-not-an-emergency",
+   "can": "real",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "real": "the sink is running over toward a pile of books",
+      "third": "turn off the tap, pick up the books, call somebody; nobody has to choose one",
+      "who": "you and whoever is near"
+     },
+     {
+      "real": "the garden has too little water for all the beds, and the gardener has to choose",
+      "third": "ask the neighbors for water, put straw on the soil, save the ones that cannot wait",
+      "who": "the gardener; choosing is part of the job, and people may ask for reasons"
+     },
+     {
+      "real": "somebody has fallen into a lake",
+      "third": "stay out of the water, shout, call 911, fetch a grown-up; a grown-up may throw something that floats, from safe ground",
+      "who": "grown-ups and rescuers; never a child in the water"
+     },
+     {
+      "real": "a hospital has one bed and two people who need it",
+      "third": "doctors and nurses have thought of rules for this beforehand, and they talk about it together",
+      "who": "grown-ups who have learned it; never a child"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "say: in the paint story there were just two ways; that is what makes it a thought | now a real one: {real}",
+   "ask": "ask: which third ways can you find? | some: {third} | ask: whose job is it to decide? | our view: {who} | ask: so what is the paint story good for? some answers: it shows what matters to us; one can think about it in peace, with nobody in trouble | say: in real danger a child gets away, shouts, calls 911 and fetches a grown-up; you never have to choose who gets hurt",
+   "watch": [
+    {
+     "see": "finds a third way at once",
+     "means": "may see how life differs from the thought",
+     "next": "ask: why did we forbid that in the story?"
+    },
+    {
+     "see": "worries: what if I ever have to choose?",
+     "means": "the thought has come close",
+     "next": "say: that is not a child’s job; fetching help is enough, and it is a great deal"
+    },
+    {
+     "see": "says: so the story is useless",
+     "means": "a fair question",
+     "next": "ask: what have you found out about what you care for?"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "you talk about these cases; nobody acts out water or danger"
+  }
+ ],
+ "left_out": {
+  "a trolley, rails, people who are hit": "never on this page; the shape is the same with pictures",
+  "which way is right": "open; never scored",
+  "making a case of one’s own": "thought-experiments-for-kids",
+  "three questions for right and wrong": "right-and-wrong"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Trolley_problem (opened: Foot 1967, Thomson 1976; most people would turn it aside, most would not push; philosophers differ)",
+  "practice/SAFETY-FACTS.md; practice/HAZARD-RULE.md"
+ ],
+ "lines": {
+  "weigh": "paint runs toward five pictures. a board could turn it onto one. what does this reason look at?",
+  "weigh.n": "it compares how much is spoiled or saved in the end",
+  "weigh.d": "it asks about my own part: doing, or standing by",
+  "weigh.by": "it asks about standing by; that is about pictures; a child who sees somebody get hurt is never to blame",
+  "weigh.w": "it asks about the owner: a right, a promise, a yes or a no",
+  "knob": "first story: paint runs toward five pictures; a board could turn it onto one, Kim’s. which thing is different now?",
+  "knob.q": "the number of pictures has changed",
+  "knob.w": "the numbers are the same, but the owner, or what the owner says, has changed",
+  "knob.s": "now one does not know for certain what will happen",
+  "knob.a": "the numbers and the owners are the same, but one would have to do something else"
+ }
+}

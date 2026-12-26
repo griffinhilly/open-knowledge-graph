@@ -31,45 +31,65 @@ status: validated
 # Introduction to Long Division
 
 ## Core Idea
-Long division is a procedure for dividing a multi-digit number by a one- or two-digit divisor, finding both the quotient and remainder. The algorithm works place by place from left to right: at each step you ask "how many groups of the divisor fit into this portion of the dividend?", multiply, subtract, and bring down the next digit. Division is the inverse of multiplication, so every division step can be checked by multiplying the quotient by the divisor and adding the remainder. At fourth grade, students focus on dividing up to four-digit dividends by one-digit divisors, with remainders.
+Long division shares a large number place by place, starting from the left. At each place you divide, multiply, subtract and bring down the next digit. In 156 ÷ 4, the 4 does not fit into 1, so you take 15 tens: that is 3 tens each with 3 tens left, and with the 6 they make 36 ones, or 9 each, so the answer is 39. If the divisor, the number you divide by, does not fit at a place in the middle, write a 0 there.
 
 ## How It's Best Learned
-Begin with concrete sharing situations: distribute 156 items equally among 4 groups. Use base-ten blocks to physically partition hundreds, tens, and ones. Transition to partial quotients (subtracting manageable chunks) before introducing the standard long division algorithm. Emphasizing the "divide, multiply, subtract, bring down" cycle as a repeated loop helps students see the algorithm as systematic rather than arbitrary.
+1. Draw 156 as 1 square for the hundred, 5 strips for the tens and 6 dots. Share it among 4, and trade what cannot be shared.
+2. Write each step beside your drawing.
+3. Before you begin, ask at which place the answer starts. For 156 ÷ 4 it starts at the tens. For 642 ÷ 3 it starts at the hundreds.
+4. Put the steps on slips, mix them, and lay them in order.
+5. Do 612 ÷ 6 and look out for the 0.
+6. Check your answer: multiply it by the divisor and add what is left.
+
+If you are stuck, say what the digits are. It is not just 15, it is 15 tens.
 
 ## Common Misconceptions
-- Not knowing where to start (which digit to divide first).
-- Forgetting to bring down the next digit.
-- Writing a 0 in the quotient when the divisor does not fit into the current portion -- students skip the place instead.
-- Remainders larger than the divisor (indicating the quotient digit is too small).
+- You may think that the first digit always gives a digit of the answer. In 156 ÷ 4 the 4 does not fit into 1 hundred. Take 15 tens.
+- You may think that if it does not fit, you just go on. In 612 ÷ 6 it does not fit into 1 ten, so write 0. The answer is 102, not 12.
+- You may think that what is left may be larger than the divisor. Then one more fits. 87 ÷ 5 = 16 R7 must be 17 R2.
+- You may think that bringing down is only a trick. The 3 tens that are left join the 6 ones and make 36 ones.
 
 ## Questions
 
 ```yaml
-- question: "When dividing 156 ÷ 4 using long division, you divide 15 by 4 and get 3 with remainder 3. What is the correct next step?"
+- question: "156 ÷ 4: you have 3 tens in the answer, and 3 tens are left. What comes next?"
   type: multiple-choice
-  options: ["Write 3 as the final remainder and stop", "Bring down the 6 to make 36, then divide 36 ÷ 4", "Start the problem over with a different estimate", "Divide 3 ÷ 4 and record 0 in the quotient"]
+  options:
+    - "Write 3 as what is left over and stop"
+    - "Bring down the 6: 36 ones"
+    - "Write a 0 in the answer"
   answer: 1
-  explanation: "After dividing and subtracting at the tens place, you bring down the next digit (6) to join the remainder (3), forming 36. Then ask how many times 4 goes into 36 (9 times). This is the 'bring down' step in the divide–multiply–subtract–bring down cycle."
+  explanation: "The 3 tens and the 6 ones are 36 ones. 36 ÷ 4 = 9, so the answer is 39."
 
-- question: "A remainder can be larger than the divisor."
+- question: "612 ÷ 6 = 12."
   type: true-false
   answer: false
-  explanation: "If the remainder is larger than the divisor, the quotient digit is too small — at least one more group could have been taken out. The remainder must always be less than the divisor; this is the check that confirms the quotient digit is correct."
+  explanation: "6 × 12 is only 72. The 6 does not fit into 1 ten, so a 0 must stand in the tens place: 102."
 
-- question: "How can you verify that your long division answer is correct?"
+- question: "How can you check a long division?"
   type: short-answer
-  answer: "Multiply the quotient by the divisor, then add the remainder. The result should equal the original dividend."
-  explanation: "Division and multiplication are inverse operations. If 156 ÷ 4 = 39 with no remainder, then 39 × 4 must equal 156. With a remainder r, the check is: quotient × divisor + remainder = dividend. This catches both quotient errors and arithmetic slips."
+  answer: "I multiply my answer by the number I divided by and add what is left. That must give the number I started with."
+  explanation: "Multiply back: 39 × 4 = 156. With 157 there is 1 left, so check 39 × 4 + 1 = 157."
 ```
 
 ## Explainer
 
-Division answers the question: how many equal groups can I make? If you have 156 stickers to share equally among 4 friends, how many does each get? Long division is the systematic procedure for answering this when the numbers are too large to solve in your head.
+You have 156 stickers to share among 4 friends.
 
-The algorithm works from left to right, one place value at a time. Start with the leftmost digit: "How many times does 4 go into 1?" Zero times — so look at the first two digits together: "How many times does 4 go into 15?" Three times (3 × 4 = 12), with 3 left over. Write 3 in the quotient above the 5. Subtract 12 from 15 to get 3, then bring down the next digit (6) to make 36. Now ask: "How many times does 4 go into 36?" Nine times exactly (9 × 4 = 36). Write 9. The answer is 39.
+Start on the left. There is 1 hundred, and it cannot be shared among 4. So it becomes 10 tens. With the 5 tens, that makes 15 tens.
 
-The loop you repeat at every step is: **divide → multiply → subtract → bring down**. That is the entire algorithm. The "bring down" step is where students most often make mistakes — if the divisor does not fit into the current partial dividend, you must write a 0 in the quotient and bring down the next digit anyway. Skipping that 0 shifts every remaining digit and produces a wrong answer.
+Now divide: each friend gets 3 tens. Multiply: 3 × 4 = 12. Subtract: 15 − 12 = 3, so 3 tens are left.
 
-One rule keeps you on track: the remainder at each step must always be smaller than the divisor. If your remainder is equal to or larger than the divisor, your quotient digit was too small — try the next higher digit and redo the subtraction.
+Next, bring down the 6. The 3 tens and 6 ones are 36 ones.
 
-You can always verify your answer by multiplying back: quotient × divisor + remainder = dividend. If 156 ÷ 4 = 39, then 39 × 4 = 156. This check connects division back to multiplication and makes errors immediately visible.
+Divide again: 36 ÷ 4 = 9. Nothing is left, and the answer is 39.
+
+Check it: 39 × 4 = 156.
+
+Where does an answer begin? If the divisor fits into the first digit, it begins right there. So 642 ÷ 3 begins with 2 hundreds.
+
+Now watch for the 0. Take 612 ÷ 6. The 6 hundreds give 1 each. Then there is 1 ten, and 6 does not fit into it, so write 0. That leaves 12 ones, which give 2 each. The answer is 102.
+
+Could it be 12? If each of 6 albums had 12 stickers, that would be only 72. So 12 cannot be right.
+
+Sometimes something is left. 157 ÷ 4 = 39 R1. The R means what is left. It must be less than 4.

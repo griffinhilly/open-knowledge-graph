@@ -1,0 +1,939 @@
+{
+ "topic": "associative-property-multiplication",
+ "understand": {
+  "group": "with three numbers and only ×, you may multiply any two neighbors first",
+  "swap-or-group": "swapping moves a number; grouping moves only the parentheses",
+  "once": "each number is used once",
+  "box": "a box of blocks can be counted in layers or in slices"
+ },
+ "can": {
+  "changed": {
+   "claim": "recognize",
+   "does": "tells grouping from swapping, and both from a change that spoils the product"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "finds the product of three numbers"
+  },
+  "box": {
+   "claim": "explain",
+   "does": "counts a box of blocks in two ways"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "says what each first step counts in a story"
+  }
+ },
+ "errors": {
+  "does-not-know-it-yet": {
+   "looks": "chooses one that has little to do with the question",
+   "suggests": "may guess",
+   "next": "draw it with dots, then look again"
+  },
+  "mixes-up-near-ones": {
+   "looks": "leaves one number out, adds the last one instead of multiplying, or is one group off",
+   "suggests": "may lose the third number",
+   "next": "write down the first product, then ask: which number is not used yet?"
+  },
+  "swap-for-group": {
+   "looks": "calls it a swap though only the parentheses moved",
+   "suggests": "may look at the signs and not at the places of the numbers",
+   "next": "read the numbers aloud from left to right, both times"
+  },
+  "group-for-swap": {
+   "looks": "calls it a new grouping though the numbers changed places",
+   "suggests": "may see any change as the same thing",
+   "next": "read the numbers aloud from left to right, both times"
+  },
+  "misses-a-change": {
+   "looks": "says that it is still the same though the product changed",
+   "suggests": "may check the numbers and not the sign or how often each is used",
+   "next": "work out both sides"
+  },
+  "thinks-it-changed": {
+   "looks": "says that the product changed though it did not",
+   "suggests": "may think that parentheses always matter",
+   "next": "work out both sides"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-has-changed",
+   "can": "changed",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "changed",
+    "groups": {
+     "group": "only the parentheses moved",
+     "swap": "numbers changed places",
+     "other": "it is another product now"
+    },
+    "items": [
+     {
+      "t": "(2 × 3) × 4 → 2 × (3 × 4)",
+      "g": "group",
+      "e": {
+       "swap": "swap-for-group",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "2 × (3 × 4) → (2 × 3) × 4",
+      "g": "group",
+      "e": {
+       "swap": "swap-for-group",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(2 × 3) × 4 → (3 × 2) × 4",
+      "g": "swap",
+      "e": {
+       "group": "group-for-swap",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(2 × 3) × 4 → 4 × (2 × 3)",
+      "g": "swap",
+      "e": {
+       "group": "group-for-swap",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(5 × 2) × 7 → 5 × (2 × 7)",
+      "g": "group",
+      "e": {
+       "swap": "swap-for-group",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "5 × (2 × 7) → (5 × 2) × 7",
+      "g": "group",
+      "e": {
+       "swap": "swap-for-group",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(5 × 2) × 7 → (2 × 5) × 7",
+      "g": "swap",
+      "e": {
+       "group": "group-for-swap",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(5 × 2) × 7 → 7 × (5 × 2)",
+      "g": "swap",
+      "e": {
+       "group": "group-for-swap",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(3 × 2) × 6 → 3 × (2 × 6)",
+      "g": "group",
+      "e": {
+       "swap": "swap-for-group",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "3 × (2 × 6) → (3 × 2) × 6",
+      "g": "group",
+      "e": {
+       "swap": "swap-for-group",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(3 × 2) × 6 → (2 × 3) × 6",
+      "g": "swap",
+      "e": {
+       "group": "group-for-swap",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(3 × 2) × 6 → 6 × (3 × 2)",
+      "g": "swap",
+      "e": {
+       "group": "group-for-swap",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(4 × 5) × 3 → 4 × (5 × 3)",
+      "g": "group",
+      "e": {
+       "swap": "swap-for-group",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "4 × (5 × 3) → (4 × 5) × 3",
+      "g": "group",
+      "e": {
+       "swap": "swap-for-group",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(4 × 5) × 3 → (5 × 4) × 3",
+      "g": "swap",
+      "e": {
+       "group": "group-for-swap",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(4 × 5) × 3 → 3 × (4 × 5)",
+      "g": "swap",
+      "e": {
+       "group": "group-for-swap",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(2 × 6) × 5 → 2 × (6 × 5)",
+      "g": "group",
+      "e": {
+       "swap": "swap-for-group",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "2 × (6 × 5) → (2 × 6) × 5",
+      "g": "group",
+      "e": {
+       "swap": "swap-for-group",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(2 × 6) × 5 → (6 × 2) × 5",
+      "g": "swap",
+      "e": {
+       "group": "group-for-swap",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(2 × 6) × 5 → 5 × (2 × 6)",
+      "g": "swap",
+      "e": {
+       "group": "group-for-swap",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(3 × 4) × 2 → 3 × (4 × 2)",
+      "g": "group",
+      "e": {
+       "swap": "swap-for-group",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "3 × (4 × 2) → (3 × 4) × 2",
+      "g": "group",
+      "e": {
+       "swap": "swap-for-group",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(3 × 4) × 2 → (4 × 3) × 2",
+      "g": "swap",
+      "e": {
+       "group": "group-for-swap",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(3 × 4) × 2 → 2 × (3 × 4)",
+      "g": "swap",
+      "e": {
+       "group": "group-for-swap",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(6 × 2) × 3 → 6 × (2 × 3)",
+      "g": "group",
+      "e": {
+       "swap": "swap-for-group",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "6 × (2 × 3) → (6 × 2) × 3",
+      "g": "group",
+      "e": {
+       "swap": "swap-for-group",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(6 × 2) × 3 → (2 × 6) × 3",
+      "g": "swap",
+      "e": {
+       "group": "group-for-swap",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(6 × 2) × 3 → 3 × (6 × 2)",
+      "g": "swap",
+      "e": {
+       "group": "group-for-swap",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(2 × 5) × 9 → 2 × (5 × 9)",
+      "g": "group",
+      "e": {
+       "swap": "swap-for-group",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "2 × (5 × 9) → (2 × 5) × 9",
+      "g": "group",
+      "e": {
+       "swap": "swap-for-group",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(2 × 5) × 9 → (5 × 2) × 9",
+      "g": "swap",
+      "e": {
+       "group": "group-for-swap",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(2 × 5) × 9 → 9 × (2 × 5)",
+      "g": "swap",
+      "e": {
+       "group": "group-for-swap",
+       "other": "thinks-it-changed"
+      }
+     },
+     {
+      "t": "(2 × 3) × 4 → (2 × 3) + 4",
+      "g": "other",
+      "w": "sign",
+      "e": {
+       "group": "misses-a-change",
+       "swap": "misses-a-change"
+      }
+     },
+     {
+      "t": "2 × (3 × 4) → 2 × (3 + 4)",
+      "g": "other",
+      "w": "sign",
+      "e": {
+       "group": "misses-a-change",
+       "swap": "misses-a-change"
+      }
+     },
+     {
+      "t": "(5 × 2) × 7 → (5 × 2) × (5 × 7)",
+      "g": "other",
+      "w": "twice",
+      "e": {
+       "group": "misses-a-change",
+       "swap": "misses-a-change"
+      }
+     },
+     {
+      "t": "5 × (2 × 7) → (5 × 2) × (5 × 7)",
+      "g": "other",
+      "w": "twice",
+      "e": {
+       "group": "misses-a-change",
+       "swap": "misses-a-change"
+      }
+     },
+     {
+      "t": "(3 × 2) × 6 → (3 × 2) + 6",
+      "g": "other",
+      "w": "sign",
+      "e": {
+       "group": "misses-a-change",
+       "swap": "misses-a-change"
+      }
+     },
+     {
+      "t": "3 × (2 × 6) → 3 × (2 + 6)",
+      "g": "other",
+      "w": "sign",
+      "e": {
+       "group": "misses-a-change",
+       "swap": "misses-a-change"
+      }
+     },
+     {
+      "t": "(4 × 5) × 3 → (4 × 5) × (4 × 3)",
+      "g": "other",
+      "w": "twice",
+      "e": {
+       "group": "misses-a-change",
+       "swap": "misses-a-change"
+      }
+     },
+     {
+      "t": "4 × (5 × 3) → (4 × 5) × (4 × 3)",
+      "g": "other",
+      "w": "twice",
+      "e": {
+       "group": "misses-a-change",
+       "swap": "misses-a-change"
+      }
+     },
+     {
+      "t": "(2 × 6) × 5 → (2 × 6) + 5",
+      "g": "other",
+      "w": "sign",
+      "e": {
+       "group": "misses-a-change",
+       "swap": "misses-a-change"
+      }
+     },
+     {
+      "t": "2 × (6 × 5) → 2 × (6 + 5)",
+      "g": "other",
+      "w": "sign",
+      "e": {
+       "group": "misses-a-change",
+       "swap": "misses-a-change"
+      }
+     },
+     {
+      "t": "(3 × 4) × 2 → (3 × 4) × (3 × 2)",
+      "g": "other",
+      "w": "twice",
+      "e": {
+       "group": "misses-a-change",
+       "swap": "misses-a-change"
+      }
+     },
+     {
+      "t": "3 × (4 × 2) → (3 × 4) × (3 × 2)",
+      "g": "other",
+      "w": "twice",
+      "e": {
+       "group": "misses-a-change",
+       "swap": "misses-a-change"
+      }
+     },
+     {
+      "t": "(6 × 2) × 3 → (6 × 2) + 3",
+      "g": "other",
+      "w": "sign",
+      "e": {
+       "group": "misses-a-change",
+       "swap": "misses-a-change"
+      }
+     },
+     {
+      "t": "6 × (2 × 3) → 6 × (2 + 3)",
+      "g": "other",
+      "w": "sign",
+      "e": {
+       "group": "misses-a-change",
+       "swap": "misses-a-change"
+      }
+     },
+     {
+      "t": "(2 × 5) × 9 → (2 × 5) × (2 × 9)",
+      "g": "other",
+      "w": "twice",
+      "e": {
+       "group": "misses-a-change",
+       "swap": "misses-a-change"
+      }
+     },
+     {
+      "t": "2 × (5 × 9) → (2 × 5) × (2 × 9)",
+      "g": "other",
+      "w": "twice",
+      "e": {
+       "group": "misses-a-change",
+       "swap": "misses-a-change"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "three-numbers",
+   "can": "three",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "three",
+    "pairs": [
+     {
+      "q": "2 × 2 × 8",
+      "a": "32",
+      "near": [
+       "36",
+       "48"
+      ]
+     },
+     {
+      "q": "2 × 3 × 7",
+      "a": "42",
+      "near": [
+       "48",
+       "56"
+      ]
+     },
+     {
+      "q": "2 × 4 × 6",
+      "a": "48",
+      "near": [
+       "24",
+       "36"
+      ]
+     },
+     {
+      "q": "2 × 6 × 4",
+      "a": "48",
+      "near": [
+       "56",
+       "60"
+      ]
+     },
+     {
+      "q": "2 × 6 × 8",
+      "a": "96",
+      "near": [
+       "48",
+       "80"
+      ]
+     },
+     {
+      "q": "2 × 7 × 3",
+      "a": "42",
+      "near": [
+       "48",
+       "56"
+      ]
+     },
+     {
+      "q": "3 × 2 × 4",
+      "a": "24",
+      "near": [
+       "30",
+       "32"
+      ]
+     },
+     {
+      "q": "3 × 2 × 6",
+      "a": "36",
+      "near": [
+       "42",
+       "48"
+      ]
+     },
+     {
+      "q": "3 × 4 × 3",
+      "a": "36",
+      "near": [
+       "24",
+       "30"
+      ]
+     },
+     {
+      "q": "3 × 4 × 5",
+      "a": "60",
+      "near": [
+       "48",
+       "80"
+      ]
+     },
+     {
+      "q": "3 × 4 × 7",
+      "a": "84",
+      "near": [
+       "56",
+       "96"
+      ]
+     },
+     {
+      "q": "3 × 5 × 6",
+      "a": "90",
+      "near": [
+       "30",
+       "42"
+      ]
+     },
+     {
+      "q": "3 × 7 × 3",
+      "a": "63",
+      "near": [
+       "24",
+       "84"
+      ]
+     },
+     {
+      "q": "3 × 8 × 2",
+      "a": "48",
+      "near": [
+       "24",
+       "32"
+      ]
+     },
+     {
+      "q": "3 × 8 × 4",
+      "a": "96",
+      "near": [
+       "24",
+       "32"
+      ]
+     },
+     {
+      "q": "4 × 2 × 7",
+      "a": "56",
+      "near": [
+       "30",
+       "84"
+      ]
+     },
+     {
+      "q": "4 × 3 × 2",
+      "a": "24",
+      "near": [
+       "30",
+       "32"
+      ]
+     },
+     {
+      "q": "4 × 3 × 4",
+      "a": "48",
+      "near": [
+       "32",
+       "60"
+      ]
+     },
+     {
+      "q": "4 × 3 × 8",
+      "a": "96",
+      "near": [
+       "24",
+       "32"
+      ]
+     },
+     {
+      "q": "4 × 6 × 2",
+      "a": "48",
+      "near": [
+       "56",
+       "60"
+      ]
+     },
+     {
+      "q": "4 × 7 × 3",
+      "a": "84",
+      "near": [
+       "56",
+       "96"
+      ]
+     },
+     {
+      "q": "4 × 8 × 3",
+      "a": "96",
+      "near": [
+       "24",
+       "32"
+      ]
+     },
+     {
+      "q": "5 × 2 × 3",
+      "a": "30",
+      "near": [
+       "24",
+       "36"
+      ]
+     },
+     {
+      "q": "5 × 3 × 2",
+      "a": "30",
+      "near": [
+       "24",
+       "36"
+      ]
+     },
+     {
+      "q": "5 × 4 × 3",
+      "a": "60",
+      "near": [
+       "48",
+       "80"
+      ]
+     },
+     {
+      "q": "5 × 6 × 2",
+      "a": "60",
+      "near": [
+       "30",
+       "90"
+      ]
+     },
+     {
+      "q": "6 × 2 × 4",
+      "a": "48",
+      "near": [
+       "56",
+       "60"
+      ]
+     },
+     {
+      "q": "6 × 5 × 2",
+      "a": "60",
+      "near": [
+       "30",
+       "90"
+      ]
+     },
+     {
+      "q": "6 × 8 × 2",
+      "a": "96",
+      "near": [
+       "48",
+       "80"
+      ]
+     },
+     {
+      "q": "7 × 2 × 3",
+      "a": "42",
+      "near": [
+       "48",
+       "56"
+      ]
+     },
+     {
+      "q": "7 × 3 × 3",
+      "a": "63",
+      "near": [
+       "24",
+       "84"
+      ]
+     },
+     {
+      "q": "7 × 4 × 2",
+      "a": "56",
+      "near": [
+       "60",
+       "84"
+      ]
+     },
+     {
+      "q": "8 × 2 × 5",
+      "a": "80",
+      "near": [
+       "90",
+       "96"
+      ]
+     },
+     {
+      "q": "8 × 3 × 2",
+      "a": "48",
+      "near": [
+       "24",
+       "32"
+      ]
+     },
+     {
+      "q": "8 × 3 × 4",
+      "a": "96",
+      "near": [
+       "24",
+       "32"
+      ]
+     },
+     {
+      "q": "8 × 4 × 3",
+      "a": "96",
+      "near": [
+       "24",
+       "32"
+      ]
+     },
+     {
+      "q": "8 × 6 × 2",
+      "a": "96",
+      "near": [
+       "48",
+       "80"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-box-from-two-sides",
+   "can": "box",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": 2,
+      "r": 3,
+      "c": 4,
+      "n": 24,
+      "ans": "layers: 2 layers with 3 × 4 = 12 each, 2 × 12 = 24 | slices from the side: 4 slices with 2 × 3 = 6 each, 6 × 4 = 24"
+     },
+     {
+      "h": 3,
+      "r": 2,
+      "c": 4,
+      "n": 24,
+      "ans": "layers: 3 layers with 2 × 4 = 8 each, 3 × 8 = 24 | slices from the side: 4 slices with 3 × 2 = 6 each, 6 × 4 = 24"
+     },
+     {
+      "h": 2,
+      "r": 2,
+      "c": 5,
+      "n": 20,
+      "ans": "layers: 2 layers with 2 × 5 = 10 each, 2 × 10 = 20 | slices from the side: 5 slices with 2 × 2 = 4 each, 4 × 5 = 20"
+     },
+     {
+      "h": 2,
+      "r": 3,
+      "c": 3,
+      "n": 18,
+      "ans": "layers: 2 layers with 3 × 3 = 9 each, 2 × 9 = 18 | slices from the side: 3 slices with 2 × 3 = 6 each, 6 × 3 = 18"
+     }
+    ]
+   },
+   "materials": "{n} toy blocks of the same size, or a drawing of each layer on squared paper",
+   "setup": "your child builds a solid block: {r} rows with {c} blocks in each, {h} layers high",
+   "ask": "say: lift off the top layer | ask: how many are in one layer? how many layers? how many blocks? | put it back and look from the side; take off one slice at the end | ask: how many are in one slice? how many slices? | write both with parentheses | ask: why must both give the same? | answer: {ans}",
+   "watch": [
+    {
+     "see": "counts one layer, then the layers, and does the same with slices",
+     "means": "may see why you may begin with the first two or the last two",
+     "next": "ask: is there a third way to slice it?"
+    },
+    {
+     "see": "counts only the blocks that can be seen",
+     "means": "the hidden ones are easy to forget",
+     "next": "take the box apart into layers"
+    },
+    {
+     "see": "counts one by one",
+     "means": "right",
+     "next": "ask: how many are in this layer? are all layers the same?"
+    },
+    {
+     "see": "finds the third way to slice",
+     "means": "that uses a swap as well",
+     "next": "write that one down too"
+    }
+   ],
+   "safety": "small things: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  },
+  {
+   "id": "what-did-you-count-first",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "st": "2 shelves, 3 boxes on each shelf, 4 cars in each box",
+      "q": "cars",
+      "ans": "2 × 3 = 6 counts all the boxes; 6 × 4 = 24 | 3 × 4 = 12 counts the cars for one shelf; 2 × 12 = 24"
+     },
+     {
+      "st": "3 days, 2 walks each day, 5 miles on each walk",
+      "q": "miles",
+      "ans": "3 × 2 = 6 counts all the walks; 6 × 5 = 30 | 2 × 5 = 10 counts the miles for one day; 3 × 10 = 30"
+     },
+     {
+      "st": "4 tables, 2 plates on each table, 6 rolls on each plate",
+      "q": "rolls",
+      "ans": "4 × 2 = 8 counts all the plates; 8 × 6 = 48 | 2 × 6 = 12 counts the rolls for one table; 4 × 12 = 48"
+     },
+     {
+      "st": "2 streets, 5 houses in each street, 3 trees at each house",
+      "q": "trees",
+      "ans": "2 × 5 = 10 counts all the houses; 10 × 3 = 30 | 5 × 3 = 15 counts the trees for one street; 2 × 15 = 30"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say and write: {st}",
+   "ask": "ask: how many {q} are there altogether? | then: what did your first × count? | ask: could you have begun with the other pair? what would that count? | answer: {ans}",
+   "watch": [
+    {
+     "see": "says what each first step counts",
+     "means": "may see the grouping in the story, not only in the signs",
+     "next": "your child tells a story with three numbers for you"
+    },
+    {
+     "see": "gets the total, cannot say what the first step counted",
+     "means": "may multiply whatever comes",
+     "next": "draw one part of the story"
+    },
+    {
+     "see": "adds two of the numbers",
+     "means": "may miss that it says each",
+     "next": "draw the first one with all that belongs to it"
+    },
+    {
+     "see": "begins with the first and the last number",
+     "means": "the total is right | that pair counts nothing in this story",
+     "next": "ask: what would that number tell us?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "choosing the pair that makes a full ten": "associative-property-multiplication-3rd",
+  "what happens with − and ÷": "associative-property-multiplication-3rd",
+  "two numbers": "commutative-property-multiplication"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/K5/teachers/grade-3/unit-4/lesson-11/lesson.html",
+  "https://www.ncetm.org.uk/media/ibwedpdp/pska-mult-q4.pdf"
+ ],
+ "lines": {
+  "changed": "Look from the first to the second. What has changed?",
+  "changed.group": "the numbers stand in the same order; another pair is worked out first; the product stays",
+  "changed.swap": "at least one number stands in another place now; the product still stays",
+  "changed.other": "it is not equal any more",
+  "changed.sign": "a × has become a +, so the product is another one",
+  "changed.twice": "one number is used twice now, so the product is larger",
+  "three": "Multiply all three. What is the product?",
+  "three.why": "begin with the first two or the last two; then multiply by the number that is left; use each number once"
+ }
+}

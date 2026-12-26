@@ -1,0 +1,254 @@
+{
+ "title": "The number line to 1,000",
+ "intro": "Your child is learning that equal steps in numbers are equal steps on the line. It helps to find out what one part is worth before counting parts.",
+ "errors": {
+  "counts-each-part-as-one": {
+   "means": "Your child adds 1 for each part. Your child may count marks and not their worth.",
+   "next": "Ask, \"How far is it from one mark to the next?\""
+  },
+  "counts-each-part-as-ten": {
+   "means": "Your child adds 10 for each part, whatever the line. Your child may know one kind of line only.",
+   "next": "Count along with that number and ask, \"Do you land on the end of the line?\""
+  },
+  "counts-each-part-as-a-hundred": {
+   "means": "Your child adds 100 for each part, whatever the line. Your child may take every line for one from 0 to 1000.",
+   "next": "Read both ends of the line first."
+  },
+  "counts-from-the-wrong-end": {
+   "means": "Your child counts from the right end. Your child may not have looked where the numbers begin.",
+   "next": "Put a finger on the smaller end and count from there."
+  },
+  "one-part-off": {
+   "means": "Your child's number is one part too far or not far enough. Your child may count the first mark as one.",
+   "next": "Count the jumps, not the marks."
+  },
+  "gives-one-part-only": {
+   "means": "Your child gives the size of one part. Your child stopped halfway, at the step.",
+   "next": "Say, \"Good, that is one part. Now go on from the start of the line.\""
+  },
+  "goes-by-the-first-digit": {
+   "means": "Your child takes a number for nearer because of how it begins, such as 590 for nearer to 500 than 480. Your child may look at the first digit only.",
+   "next": "Work out both gaps and ask, \"How far is it to each?\""
+  },
+  "does-not-measure-both-gaps": {
+   "means": "Your child picks without comparing the gaps. Your child may have looked at one of them only.",
+   "next": "Write how far each one is."
+  },
+  "counts-each-mark-as-one": {
+   "means": "On the jug, your child adds 1 for each small mark. Your child may count marks and not their worth.",
+   "next": "Count the marks from one number to the next and ask, \"What is each worth?\""
+  },
+  "counts-each-mark-as-ten": {
+   "means": "On the jug, your child adds 10 for each small mark. Your child may know one kind of scale only.",
+   "next": "Count along by that number and ask, \"Do you reach the next number?\""
+  },
+  "reads-the-nearest-number": {
+   "means": "Your child gives a number that is printed on the scale. Your child may not use the small marks.",
+   "next": "Point to the top of the water and ask, \"Is it just at that number?\""
+  },
+  "one-mark-off": {
+   "means": "Your child's number is one small mark too high or too low. Your child may have lost count.",
+   "next": "Count again from the number below."
+  }
+ },
+ "tasks": {
+  "where-is-the-dot": {
+   "title": "Where is the dot?",
+   "about": "This checks whether your child can name the number at a point of a cut line."
+  },
+  "which-is-nearer": {
+   "title": "Which is nearer?",
+   "about": "This checks whether your child can find which of two numbers is nearer."
+  },
+  "a-smaller-jug": {
+   "title": "A small jug",
+   "about": "This checks whether your child can read a jug where each small mark is worth 20."
+  },
+  "a-line-that-stands-up": {
+   "title": "A line that stands up",
+   "about": "This checks whether your child can read a scale that stands upright."
+  },
+  "fold-a-line": {
+   "title": "Fold a line",
+   "materials": "A strip of paper about as long as your arm, and a pencil.",
+   "setup": "Write 0 at the left end and 1000 at the right end.",
+   "say": "Ask, \"Where is {n}?\" Your child puts a dot there by eye. Then fold the strip in half, open it and write the number at the fold. Fold each half once more. Ask, \"Does your dot still look right? Move it if you like.\" Then ask, \"Which fold helped you most?\" Answer: the folds are at 250, 500 and 750. {n} is {w}.",
+   "watch": [
+    {
+     "see": "Writes 500, 250 and 750 at the folds.",
+     "means": "Your child may see halves of numbers in halves of the line.",
+     "next": "Ask, \"What would the next folds be?\" They are 125, 375, 625 and 875."
+    },
+    {
+     "see": "Puts a small number far to the right, such as 150 near the middle.",
+     "means": "This is very common on a line this long.",
+     "next": "Ask, \"What is in the middle? Is {n} more or less than that?\""
+    },
+    {
+     "see": "Starts at 0 and counts little steps.",
+     "means": "Your child may not use the length of the line.",
+     "next": "Ask, \"What must be left for the numbers after {n}?\""
+    },
+    {
+     "see": "Is a little off.",
+     "means": "By eye that is fine.",
+     "next": "Ask, \"Is it on the right side of the nearest fold?\""
+    }
+   ]
+  },
+  "zoom-in": {
+   "title": "Zoom in",
+   "materials": "Paper and pencil.",
+   "setup": "Draw three lines of the same length, one below the other, with ten equal parts on each. The ends are 0 and 1000, then {h} and {h2}, then {t} and {t2}.",
+   "say": "Your child puts {n} on each line. Ask, \"Where is it exact, and where only about? How much is one part on each line? Which digit helps you on which line?\" Answer: one part is 100, then 10, then 1. On the first line it is between {h} and {h2}. On the second it is after {d} parts and a bit more, between {t} and {t2}. On the third it is just at the end of part {o}.",
+   "watch": [
+    {
+     "see": "Says that the same number sits in three different places.",
+     "means": "Your child may see that the place depends on the ends.",
+     "next": "Ask, \"What would a line from {t} to {h2} look like?\""
+    },
+    {
+     "see": "Puts it at the same spot on all three.",
+     "means": "Your child may not look at the ends.",
+     "next": "Read both ends of each line aloud."
+    },
+    {
+     "see": "Uses one digit for each line.",
+     "means": "Your child joins places and digits.",
+     "next": "Ask, \"What if the last digit were 0?\""
+    },
+    {
+     "see": "Finds ten equal parts hard to draw.",
+     "means": "The drawing is not the point.",
+     "next": "Make the marks for your child."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "dot.n01": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n01.why": "Each part is 100. Go on from 0: 100, 200.",
+  "dot.n02": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n02.why": "Each part is 250. Go on from 0: 250.",
+  "dot.n03": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n03.why": "Each part is 200. Go on from 0: 200, 400, 600, 800.",
+  "dot.n04": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n04.why": "Each part is 10. Go on from 400: 410, 420, 430, 440, 450, 460.",
+  "dot.n05": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n05.why": "Each part is 100. Go on from 0: 100, 200, 300, 400, 500.",
+  "dot.n06": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n06.why": "Each part is 20. Go on from 300: 320, 340, 360.",
+  "dot.n07": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n07.why": "Each part is 200. Go on from 100: 300.",
+  "dot.n08": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n08.why": "Each part is 100. Go on from 0: 100, 200, 300.",
+  "dot.n09": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n09.why": "Each part is 50. Go on from 500: 550, 600.",
+  "dot.n10": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n10.why": "Each part is 20. Go on from 0: 20, 40.",
+  "dot.n11": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n11.why": "Each part is 25. Go on from 800: 825, 850.",
+  "dot.n12": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n12.why": "Each part is 10. Go on from 700: 710, 720, 730, 740, 750, 760.",
+  "dot.n13": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n13.why": "Each part is 20. Go on from 0: 20, 40, 60, 80, 100.",
+  "dot.n14": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n14.why": "Each part is 20. Go on from 300: 320, 340.",
+  "dot.n15": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n15.why": "Each part is 100. Go on from 200: 300.",
+  "dot.n16": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n16.why": "Each part is 100. Go on from 0: 100, 200, 300.",
+  "dot.n17": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n17.why": "Each part is 25. Go on from 800: 825.",
+  "dot.n18": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n18.why": "Each part is 100. Go on from 0: 100, 200, 300.",
+  "dot.n19": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n19.why": "Each part is 100. Go on from 0: 100, 200, 300, 400.",
+  "dot.n20": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n20.why": "Each part is 250. Go on from 0: 250, 500.",
+  "dot.n21": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n21.why": "Each part is 200. Go on from 0: 200, 400.",
+  "dot.n22": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n22.why": "Each part is 10. Go on from 400: 410, 420, 430, 440.",
+  "dot.n23": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n23.why": "Each part is 50. Go on from 200: 250, 300, 350.",
+  "dot.n24": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n24.why": "Each part is 50. Go on from 200: 250, 300.",
+  "dot.n25": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n25.why": "Each part is 20. Go on from 300: 320.",
+  "dot.n26": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n26.why": "Each part is 100. Go on from 200: 300, 400, 500.",
+  "dot.n27": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n27.why": "Each part is 50. Go on from 500: 550, 600, 650, 700, 750, 800, 850, 900.",
+  "dot.n28": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n28.why": "Each part is 20. Go on from 300: 320, 340.",
+  "dot.n29": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n29.why": "Each part is 100. Go on from 0: 100, 200, 300, 400, 500, 600.",
+  "dot.n30": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n30.why": "Each part is 200. Go on from 100: 300, 500.",
+  "dot.n31": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n31.why": "Each part is 20. Go on from 0: 20, 40, 60.",
+  "dot.n32": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n32.why": "Each part is 20. Go on from 600: 620, 640, 660, 680, 700.",
+  "dot.n33": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n33.why": "Each part is 10. Go on from 400: 410, 420, 430, 440, 450, 460, 470, 480.",
+  "dot.n34": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n34.why": "Each part is 50. Go on from 0: 50, 100, 150, 200, 250, 300, 350, 400.",
+  "dot.n35": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n35.why": "Each part is 20. Go on from 300: 320, 340, 360.",
+  "dot.n36": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n36.why": "Each part is 100. Go on from 0: 100.",
+  "dot.n37": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n37.why": "Each part is 10. Go on from 400: 410, 420, 430.",
+  "dot.n38": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n38.why": "Each part is 10. Go on from 700: 710.",
+  "dot.n39": "Which number is at the dot? Tap one. Then tap the check mark.",
+  "dot.n39.why": "Each part is 200. Go on from 0: 200.",
+  "near": "Which number is nearer? Tap one. Then tap the check mark.",
+  "near.n01": "From 570 to 600 it is 30. From 630 to 600 it is 30.",
+  "near.n02": "From 425 to 500 it is 75. From 540 to 500 it is 40.",
+  "near.n03": "From 885 to 900 it is 15. From 940 to 900 it is 40.",
+  "near.n04": "From 150 to 200 it is 50. From 270 to 200 it is 70.",
+  "near.n05": "From 225 to 200 it is 25. From 185 to 200 it is 15.",
+  "near.n06": "From 830 to 900 it is 70. From 970 to 900 it is 70.",
+  "near.n07": "From 470 to 400 it is 70. From 360 to 400 it is 40.",
+  "near.n08": "From 290 to 300 it is 10. From 330 to 300 it is 30.",
+  "near.n09": "From 430 to 400 it is 30. From 345 to 400 it is 55.",
+  "near.n10": "From 190 to 200 it is 10. From 220 to 200 it is 20.",
+  "near.n11": "From 950 to 900 it is 50. From 850 to 900 it is 50.",
+  "near.n12": "From 460 to 400 it is 60. From 340 to 400 it is 60.",
+  "near.n13": "From 520 to 500 it is 20. From 480 to 500 it is 20.",
+  "near.n14": "From 885 to 800 it is 85. From 730 to 800 it is 70.",
+  "near.n15": "From 270 to 200 it is 70. From 130 to 200 it is 70.",
+  "near.n16": "From 540 to 600 it is 60. From 635 to 600 it is 35.",
+  "near.n17": "From 265 to 300 it is 35. From 355 to 300 it is 55.",
+  "near.n18": "From 390 to 400 it is 10. From 440 to 400 it is 40.",
+  "near.n19": "From 640 to 700 it is 60. From 760 to 700 it is 60.",
+  "near.n20": "From 550 to 600 it is 50. From 660 to 600 it is 60.",
+  "near.n21": "From 625 to 700 it is 75. From 750 to 700 it is 50.",
+  "near.n22": "From 185 to 200 it is 15. From 225 to 200 it is 25.",
+  "near.n23": "From 555 to 500 it is 55. From 430 to 500 it is 70.",
+  "near.n24": "From 865 to 800 it is 65. From 750 to 800 it is 50.",
+  "near.n25": "From 490 to 400 it is 90. From 340 to 400 it is 60.",
+  "near.n26": "From 750 to 800 it is 50. From 815 to 800 it is 15.",
+  "near.n27": "From 235 to 300 it is 65. From 365 to 300 it is 65.",
+  "near.n28": "From 355 to 300 it is 55. From 275 to 300 it is 25.",
+  "near.n29": "From 680 to 600 it is 80. From 530 to 600 it is 70.",
+  "near.n30": "From 555 to 500 it is 55. From 470 to 500 it is 30.",
+  "near.n31": "From 690 to 700 it is 10. From 710 to 700 it is 10.",
+  "near.n32": "From 415 to 400 it is 15. From 360 to 400 it is 40.",
+  "near.n33": "From 720 to 700 it is 20. From 650 to 700 it is 50.",
+  "near.n34": "From 540 to 600 it is 60. From 660 to 600 it is 60.",
+  "near.n35": "From 775 to 800 it is 25. From 840 to 800 it is 40.",
+  "near.n36": "From 350 to 400 it is 50. From 425 to 400 it is 25.",
+  "near.n37": "From 240 to 300 it is 60. From 360 to 300 it is 60.",
+  "near.n38": "From 715 to 700 it is 15. From 685 to 700 it is 15.",
+  "near.n39": "From 760 to 700 it is 60. From 640 to 700 it is 60.",
+  "near.n40": "From 370 to 300 it is 70. From 230 to 300 it is 70.",
+  "near.n41": "From 860 to 900 it is 40. From 965 to 900 it is 65.",
+  "near.n42": "From 340 to 300 it is 40. From 290 to 300 it is 10.",
+  "near.n43": "From 455 to 400 it is 55. From 330 to 400 it is 70.",
+  "near.n44": "From 725 to 700 it is 25. From 690 to 700 it is 10.",
+  "near.n45": "From 720 to 700 it is 20. From 680 to 700 it is 20."
+ }
+}

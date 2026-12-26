@@ -1,0 +1,1185 @@
+{
+ "topic": "number-line-to-1000",
+ "understand": {
+  "even": "equal steps in numbers are equal steps on the line",
+  "part": "find out what one part is worth before you count parts",
+  "gap": "near and far go by the gap, not by the first digit",
+  "marks": "500 is in the middle of 0 and 1000; 250 and 750 halve the halves"
+ },
+ "can": {
+  "dot": {
+   "claim": "produce",
+   "does": "names the number at a point of a cut line"
+  },
+  "near": {
+   "claim": "recognize",
+   "does": "finds which of two numbers is nearer"
+  },
+  "jug": {
+   "claim": "transfer",
+   "does": "reads a scale that stands upright"
+  },
+  "fold": {
+   "claim": "produce",
+   "does": "puts numbers on a line with no marks"
+  },
+  "zoom": {
+   "claim": "explain",
+   "does": "finds one number on three lines, each a closer look"
+  }
+ },
+ "errors": {
+  "counts-each-part-as-one": {
+   "looks": "adds 1 for each part",
+   "suggests": "may count marks and not their worth",
+   "next": "ask: how far is it from one mark to the next?"
+  },
+  "counts-each-part-as-ten": {
+   "looks": "adds 10 for each part, whatever the line",
+   "suggests": "may know one kind of line only",
+   "next": "count along with your number: do you land on the end of the line?"
+  },
+  "counts-each-part-as-a-hundred": {
+   "looks": "adds 100 for each part, whatever the line",
+   "suggests": "may take every line for one from 0 to 1000",
+   "next": "read both ends of the line first"
+  },
+  "counts-from-the-wrong-end": {
+   "looks": "counts from the right end",
+   "suggests": "may not have looked where the numbers begin",
+   "next": "put a finger on the smaller end and count from there"
+  },
+  "one-part-off": {
+   "looks": "is one part too far or not far enough",
+   "suggests": "may count the first mark as one",
+   "next": "count the jumps, not the marks"
+  },
+  "gives-one-part-only": {
+   "looks": "gives the size of one part",
+   "suggests": "stopped halfway: that is the step",
+   "next": "say: good, that is one part; now go on from the start of the line"
+  },
+  "goes-by-the-first-digit": {
+   "looks": "takes 590 for nearer to 500 than 480",
+   "suggests": "may look at the first digit only",
+   "next": "work out both gaps: how far is it to each?"
+  },
+  "does-not-measure-both-gaps": {
+   "looks": "picks without comparing the gaps",
+   "suggests": "may have looked at one of them only",
+   "next": "write how far each one is"
+  },
+  "counts-each-mark-as-one": {
+   "looks": "adds 1 for each small mark",
+   "suggests": "may count marks and not their worth",
+   "next": "count the marks from one number to the next: what is each worth?"
+  },
+  "counts-each-mark-as-ten": {
+   "looks": "adds 10 for each small mark",
+   "suggests": "may know one kind of scale only",
+   "next": "count along by your number: do you reach the next number?"
+  },
+  "reads-the-nearest-number": {
+   "looks": "gives a number that is printed on the scale",
+   "suggests": "may not use the small marks",
+   "next": "point to the top of the water: is it just at that number?"
+  },
+  "one-mark-off": {
+   "looks": "is one small mark too high or too low",
+   "suggests": "may have lost count",
+   "next": "count again from the number below"
+  }
+ },
+ "lines": {
+  "dot.n01": "Which number is at the dot?",
+  "dot.n01.why": "each part is 100; go on from 0: 100, 200",
+  "dot.n02": "Which number is at the dot?",
+  "dot.n02.why": "each part is 250; go on from 0: 250",
+  "dot.n03": "Which number is at the dot?",
+  "dot.n03.why": "each part is 200; go on from 0: 200, 400, 600, 800",
+  "dot.n04": "Which number is at the dot?",
+  "dot.n04.why": "each part is 10; go on from 400: 410, 420, 430, 440, 450, 460",
+  "dot.n05": "Which number is at the dot?",
+  "dot.n05.why": "each part is 100; go on from 0: 100, 200, 300, 400, 500",
+  "dot.n06": "Which number is at the dot?",
+  "dot.n06.why": "each part is 20; go on from 300: 320, 340, 360",
+  "dot.n07": "Which number is at the dot?",
+  "dot.n07.why": "each part is 200; go on from 100: 300",
+  "dot.n08": "Which number is at the dot?",
+  "dot.n08.why": "each part is 100; go on from 0: 100, 200, 300",
+  "dot.n09": "Which number is at the dot?",
+  "dot.n09.why": "each part is 50; go on from 500: 550, 600",
+  "dot.n10": "Which number is at the dot?",
+  "dot.n10.why": "each part is 20; go on from 0: 20, 40",
+  "dot.n11": "Which number is at the dot?",
+  "dot.n11.why": "each part is 25; go on from 800: 825, 850",
+  "dot.n12": "Which number is at the dot?",
+  "dot.n12.why": "each part is 10; go on from 700: 710, 720, 730, 740, 750, 760",
+  "dot.n13": "Which number is at the dot?",
+  "dot.n13.why": "each part is 20; go on from 0: 20, 40, 60, 80, 100",
+  "dot.n14": "Which number is at the dot?",
+  "dot.n14.why": "each part is 20; go on from 300: 320, 340",
+  "dot.n15": "Which number is at the dot?",
+  "dot.n15.why": "each part is 100; go on from 200: 300",
+  "dot.n16": "Which number is at the dot?",
+  "dot.n16.why": "each part is 100; go on from 0: 100, 200, 300",
+  "dot.n17": "Which number is at the dot?",
+  "dot.n17.why": "each part is 25; go on from 800: 825",
+  "dot.n18": "Which number is at the dot?",
+  "dot.n18.why": "each part is 100; go on from 0: 100, 200, 300",
+  "dot.n19": "Which number is at the dot?",
+  "dot.n19.why": "each part is 100; go on from 0: 100, 200, 300, 400",
+  "dot.n20": "Which number is at the dot?",
+  "dot.n20.why": "each part is 250; go on from 0: 250, 500",
+  "dot.n21": "Which number is at the dot?",
+  "dot.n21.why": "each part is 200; go on from 0: 200, 400",
+  "dot.n22": "Which number is at the dot?",
+  "dot.n22.why": "each part is 10; go on from 400: 410, 420, 430, 440",
+  "dot.n23": "Which number is at the dot?",
+  "dot.n23.why": "each part is 50; go on from 200: 250, 300, 350",
+  "dot.n24": "Which number is at the dot?",
+  "dot.n24.why": "each part is 50; go on from 200: 250, 300",
+  "dot.n25": "Which number is at the dot?",
+  "dot.n25.why": "each part is 20; go on from 300: 320",
+  "dot.n26": "Which number is at the dot?",
+  "dot.n26.why": "each part is 100; go on from 200: 300, 400, 500",
+  "dot.n27": "Which number is at the dot?",
+  "dot.n27.why": "each part is 50; go on from 500: 550, 600, 650, 700, 750, 800, 850, 900",
+  "dot.n28": "Which number is at the dot?",
+  "dot.n28.why": "each part is 20; go on from 300: 320, 340",
+  "dot.n29": "Which number is at the dot?",
+  "dot.n29.why": "each part is 100; go on from 0: 100, 200, 300, 400, 500, 600",
+  "dot.n30": "Which number is at the dot?",
+  "dot.n30.why": "each part is 200; go on from 100: 300, 500",
+  "dot.n31": "Which number is at the dot?",
+  "dot.n31.why": "each part is 20; go on from 0: 20, 40, 60",
+  "dot.n32": "Which number is at the dot?",
+  "dot.n32.why": "each part is 20; go on from 600: 620, 640, 660, 680, 700",
+  "dot.n33": "Which number is at the dot?",
+  "dot.n33.why": "each part is 10; go on from 400: 410, 420, 430, 440, 450, 460, 470, 480",
+  "dot.n34": "Which number is at the dot?",
+  "dot.n34.why": "each part is 50; go on from 0: 50, 100, 150, 200, 250, 300, 350, 400",
+  "dot.n35": "Which number is at the dot?",
+  "dot.n35.why": "each part is 20; go on from 300: 320, 340, 360",
+  "dot.n36": "Which number is at the dot?",
+  "dot.n36.why": "each part is 100; go on from 0: 100",
+  "dot.n37": "Which number is at the dot?",
+  "dot.n37.why": "each part is 10; go on from 400: 410, 420, 430",
+  "dot.n38": "Which number is at the dot?",
+  "dot.n38.why": "each part is 10; go on from 700: 710",
+  "dot.n39": "Which number is at the dot?",
+  "dot.n39.why": "each part is 200; go on from 0: 200",
+  "near": "Which number is nearer?",
+  "near.n01": "from 570 to 600 it is 30, from 630 to 600 it is 30",
+  "near.n02": "from 425 to 500 it is 75, from 540 to 500 it is 40",
+  "near.n03": "from 885 to 900 it is 15, from 940 to 900 it is 40",
+  "near.n04": "from 150 to 200 it is 50, from 270 to 200 it is 70",
+  "near.n05": "from 225 to 200 it is 25, from 185 to 200 it is 15",
+  "near.n06": "from 830 to 900 it is 70, from 970 to 900 it is 70",
+  "near.n07": "from 470 to 400 it is 70, from 360 to 400 it is 40",
+  "near.n08": "from 290 to 300 it is 10, from 330 to 300 it is 30",
+  "near.n09": "from 430 to 400 it is 30, from 345 to 400 it is 55",
+  "near.n10": "from 190 to 200 it is 10, from 220 to 200 it is 20",
+  "near.n11": "from 950 to 900 it is 50, from 850 to 900 it is 50",
+  "near.n12": "from 460 to 400 it is 60, from 340 to 400 it is 60",
+  "near.n13": "from 520 to 500 it is 20, from 480 to 500 it is 20",
+  "near.n14": "from 885 to 800 it is 85, from 730 to 800 it is 70",
+  "near.n15": "from 270 to 200 it is 70, from 130 to 200 it is 70",
+  "near.n16": "from 540 to 600 it is 60, from 635 to 600 it is 35",
+  "near.n17": "from 265 to 300 it is 35, from 355 to 300 it is 55",
+  "near.n18": "from 390 to 400 it is 10, from 440 to 400 it is 40",
+  "near.n19": "from 640 to 700 it is 60, from 760 to 700 it is 60",
+  "near.n20": "from 550 to 600 it is 50, from 660 to 600 it is 60",
+  "near.n21": "from 625 to 700 it is 75, from 750 to 700 it is 50",
+  "near.n22": "from 185 to 200 it is 15, from 225 to 200 it is 25",
+  "near.n23": "from 555 to 500 it is 55, from 430 to 500 it is 70",
+  "near.n24": "from 865 to 800 it is 65, from 750 to 800 it is 50",
+  "near.n25": "from 490 to 400 it is 90, from 340 to 400 it is 60",
+  "near.n26": "from 750 to 800 it is 50, from 815 to 800 it is 15",
+  "near.n27": "from 235 to 300 it is 65, from 365 to 300 it is 65",
+  "near.n28": "from 355 to 300 it is 55, from 275 to 300 it is 25",
+  "near.n29": "from 680 to 600 it is 80, from 530 to 600 it is 70",
+  "near.n30": "from 555 to 500 it is 55, from 470 to 500 it is 30",
+  "near.n31": "from 690 to 700 it is 10, from 710 to 700 it is 10",
+  "near.n32": "from 415 to 400 it is 15, from 360 to 400 it is 40",
+  "near.n33": "from 720 to 700 it is 20, from 650 to 700 it is 50",
+  "near.n34": "from 540 to 600 it is 60, from 660 to 600 it is 60",
+  "near.n35": "from 775 to 800 it is 25, from 840 to 800 it is 40",
+  "near.n36": "from 350 to 400 it is 50, from 425 to 400 it is 25",
+  "near.n37": "from 240 to 300 it is 60, from 360 to 300 it is 60",
+  "near.n38": "from 715 to 700 it is 15, from 685 to 700 it is 15",
+  "near.n39": "from 760 to 700 it is 60, from 640 to 700 it is 60",
+  "near.n40": "from 370 to 300 it is 70, from 230 to 300 it is 70",
+  "near.n41": "from 860 to 900 it is 40, from 965 to 900 it is 65",
+  "near.n42": "from 340 to 300 it is 40, from 290 to 300 it is 10",
+  "near.n43": "from 455 to 400 it is 55, from 330 to 400 it is 70",
+  "near.n44": "from 725 to 700 it is 25, from 690 to 700 it is 10",
+  "near.n45": "from 720 to 700 it is 20, from 680 to 700 it is 20"
+ },
+ "tasks": [
+  {
+   "id": "where-is-the-dot",
+   "can": "dot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "dot",
+    "items": [
+     {
+      "id": "n01",
+      "show": "A line goes from 0 to 1000. It is cut into 10 equal parts. A dot stands at the end of part 2.",
+      "a": "200",
+      "no": {
+       "300": "one-part-off",
+       "800": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "n02",
+      "show": "A line goes from 0 to 1000. It is cut into 4 equal parts. A dot stands at the end of part 1.",
+      "a": "250",
+      "no": {
+       "10": "counts-each-part-as-ten",
+       "500": "one-part-off"
+      }
+     },
+     {
+      "id": "n03",
+      "show": "A line goes from 0 to 1000. It is cut into 5 equal parts. A dot stands at the end of part 4.",
+      "a": "800",
+      "no": {
+       "4": "counts-each-part-as-one",
+       "200": "gives-one-part-only"
+      }
+     },
+     {
+      "id": "n04",
+      "show": "A line goes from 400 to 500. It is cut into 10 equal parts. A dot stands at the end of part 6.",
+      "a": "460",
+      "no": {
+       "470": "one-part-off",
+       "1000": "counts-each-part-as-a-hundred"
+      }
+     },
+     {
+      "id": "n05",
+      "show": "A line goes from 0 to 1000. It is cut into 10 equal parts. A dot stands at the end of part 5.",
+      "a": "500",
+      "no": {
+       "100": "gives-one-part-only",
+       "600": "one-part-off"
+      }
+     },
+     {
+      "id": "n06",
+      "show": "A line goes from 300 to 400. It is cut into 5 equal parts. A dot stands at the end of part 3.",
+      "a": "360",
+      "no": {
+       "20": "gives-one-part-only",
+       "340": "one-part-off"
+      }
+     },
+     {
+      "id": "n07",
+      "show": "A line goes from 100 to 900. It is cut into 4 equal parts. A dot stands at the end of part 1.",
+      "a": "300",
+      "no": {
+       "500": "one-part-off",
+       "700": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "n08",
+      "show": "A line goes from 0 to 500. It is cut into 5 equal parts. A dot stands at the end of part 3.",
+      "a": "300",
+      "no": {
+       "200": "one-part-off",
+       "400": "one-part-off"
+      }
+     },
+     {
+      "id": "n09",
+      "show": "A line goes from 500 to 1000. It is cut into 10 equal parts. A dot stands at the end of part 2.",
+      "a": "600",
+      "no": {
+       "50": "gives-one-part-only",
+       "502": "counts-each-part-as-one"
+      }
+     },
+     {
+      "id": "n10",
+      "show": "A line goes from 0 to 200. It is cut into 10 equal parts. A dot stands at the end of part 2.",
+      "a": "40",
+      "no": {
+       "60": "one-part-off",
+       "160": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "n11",
+      "show": "A line goes from 800 to 900. It is cut into 4 equal parts. A dot stands at the end of part 2.",
+      "a": "850",
+      "no": {
+       "820": "counts-each-part-as-ten",
+       "875": "one-part-off"
+      }
+     },
+     {
+      "id": "n12",
+      "show": "A line goes from 700 to 800. It is cut into 10 equal parts. A dot stands at the end of part 6.",
+      "a": "760",
+      "no": {
+       "706": "counts-each-part-as-one",
+       "750": "one-part-off"
+      }
+     },
+     {
+      "id": "n13",
+      "show": "A line goes from 0 to 200. It is cut into 10 equal parts. A dot stands at the end of part 5.",
+      "a": "100",
+      "no": {
+       "500": "counts-each-part-as-a-hundred",
+       "120": "one-part-off"
+      }
+     },
+     {
+      "id": "n14",
+      "show": "A line goes from 300 to 500. It is cut into 10 equal parts. A dot stands at the end of part 2.",
+      "a": "340",
+      "no": {
+       "320": "one-part-off",
+       "460": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "n15",
+      "show": "A line goes from 200 to 700. It is cut into 5 equal parts. A dot stands at the end of part 1.",
+      "a": "300",
+      "no": {
+       "210": "counts-each-part-as-ten",
+       "100": "gives-one-part-only"
+      }
+     },
+     {
+      "id": "n16",
+      "show": "A line goes from 0 to 1000. It is cut into 10 equal parts. A dot stands at the end of part 3.",
+      "a": "300",
+      "no": {
+       "400": "one-part-off",
+       "700": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "n17",
+      "show": "A line goes from 800 to 900. It is cut into 4 equal parts. A dot stands at the end of part 1.",
+      "a": "825",
+      "no": {
+       "801": "counts-each-part-as-one",
+       "850": "one-part-off"
+      }
+     },
+     {
+      "id": "n18",
+      "show": "A line goes from 0 to 400. It is cut into 4 equal parts. A dot stands at the end of part 3.",
+      "a": "300",
+      "no": {
+       "3": "counts-each-part-as-one",
+       "200": "one-part-off"
+      }
+     },
+     {
+      "id": "n19",
+      "show": "A line goes from 0 to 1000. It is cut into 10 equal parts. A dot stands at the end of part 4.",
+      "a": "400",
+      "no": {
+       "500": "one-part-off",
+       "600": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "n20",
+      "show": "A line goes from 0 to 1000. It is cut into 4 equal parts. A dot stands at the end of part 2.",
+      "a": "500",
+      "no": {
+       "2": "counts-each-part-as-one",
+       "750": "one-part-off"
+      }
+     },
+     {
+      "id": "n21",
+      "show": "A line goes from 0 to 1000. It is cut into 5 equal parts. A dot stands at the end of part 2.",
+      "a": "400",
+      "no": {
+       "200": "gives-one-part-only",
+       "2": "counts-each-part-as-one"
+      }
+     },
+     {
+      "id": "n22",
+      "show": "A line goes from 400 to 500. It is cut into 10 equal parts. A dot stands at the end of part 4.",
+      "a": "440",
+      "no": {
+       "800": "counts-each-part-as-a-hundred",
+       "460": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "n23",
+      "show": "A line goes from 200 to 400. It is cut into 4 equal parts. A dot stands at the end of part 3.",
+      "a": "350",
+      "no": {
+       "300": "one-part-off",
+       "500": "counts-each-part-as-a-hundred"
+      }
+     },
+     {
+      "id": "n24",
+      "show": "A line goes from 200 to 400. It is cut into 4 equal parts. A dot stands at the end of part 2.",
+      "a": "300",
+      "no": {
+       "50": "gives-one-part-only",
+       "202": "counts-each-part-as-one"
+      }
+     },
+     {
+      "id": "n25",
+      "show": "A line goes from 300 to 400. It is cut into 5 equal parts. A dot stands at the end of part 1.",
+      "a": "320",
+      "no": {
+       "340": "one-part-off",
+       "380": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "n26",
+      "show": "A line goes from 200 to 700. It is cut into 5 equal parts. A dot stands at the end of part 3.",
+      "a": "500",
+      "no": {
+       "400": "one-part-off",
+       "600": "one-part-off"
+      }
+     },
+     {
+      "id": "n27",
+      "show": "A line goes from 500 to 1000. It is cut into 10 equal parts. A dot stands at the end of part 8.",
+      "a": "900",
+      "no": {
+       "50": "gives-one-part-only",
+       "508": "counts-each-part-as-one"
+      }
+     },
+     {
+      "id": "n28",
+      "show": "A line goes from 300 to 400. It is cut into 5 equal parts. A dot stands at the end of part 2.",
+      "a": "340",
+      "no": {
+       "360": "one-part-off",
+       "500": "counts-each-part-as-a-hundred"
+      }
+     },
+     {
+      "id": "n29",
+      "show": "A line goes from 0 to 1000. It is cut into 10 equal parts. A dot stands at the end of part 6.",
+      "a": "600",
+      "no": {
+       "500": "one-part-off",
+       "700": "one-part-off"
+      }
+     },
+     {
+      "id": "n30",
+      "show": "A line goes from 100 to 900. It is cut into 4 equal parts. A dot stands at the end of part 2.",
+      "a": "500",
+      "no": {
+       "102": "counts-each-part-as-one",
+       "300": "one-part-off"
+      }
+     },
+     {
+      "id": "n31",
+      "show": "A line goes from 0 to 200. It is cut into 10 equal parts. A dot stands at the end of part 3.",
+      "a": "60",
+      "no": {
+       "300": "counts-each-part-as-a-hundred",
+       "80": "one-part-off"
+      }
+     },
+     {
+      "id": "n32",
+      "show": "A line goes from 600 to 800. It is cut into 10 equal parts. A dot stands at the end of part 5.",
+      "a": "700",
+      "no": {
+       "20": "gives-one-part-only",
+       "720": "one-part-off"
+      }
+     },
+     {
+      "id": "n33",
+      "show": "A line goes from 400 to 500. It is cut into 10 equal parts. A dot stands at the end of part 8.",
+      "a": "480",
+      "no": {
+       "408": "counts-each-part-as-one",
+       "470": "one-part-off"
+      }
+     },
+     {
+      "id": "n34",
+      "show": "A line goes from 0 to 500. It is cut into 10 equal parts. A dot stands at the end of part 8.",
+      "a": "400",
+      "no": {
+       "800": "counts-each-part-as-a-hundred",
+       "450": "one-part-off"
+      }
+     },
+     {
+      "id": "n35",
+      "show": "A line goes from 300 to 500. It is cut into 10 equal parts. A dot stands at the end of part 3.",
+      "a": "360",
+      "no": {
+       "330": "counts-each-part-as-ten",
+       "600": "counts-each-part-as-a-hundred"
+      }
+     },
+     {
+      "id": "n36",
+      "show": "A line goes from 0 to 400. It is cut into 4 equal parts. A dot stands at the end of part 1.",
+      "a": "100",
+      "no": {
+       "1": "counts-each-part-as-one",
+       "10": "counts-each-part-as-ten"
+      }
+     },
+     {
+      "id": "n37",
+      "show": "A line goes from 400 to 500. It is cut into 10 equal parts. A dot stands at the end of part 3.",
+      "a": "430",
+      "no": {
+       "700": "counts-each-part-as-a-hundred",
+       "470": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "n38",
+      "show": "A line goes from 700 to 800. It is cut into 10 equal parts. A dot stands at the end of part 1.",
+      "a": "710",
+      "no": {
+       "701": "counts-each-part-as-one",
+       "790": "counts-from-the-wrong-end"
+      }
+     },
+     {
+      "id": "n39",
+      "show": "A line goes from 0 to 1000. It is cut into 5 equal parts. A dot stands at the end of part 1.",
+      "a": "200",
+      "no": {
+       "10": "counts-each-part-as-ten",
+       "1": "counts-each-part-as-one"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-is-nearer",
+   "can": "near",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "near",
+    "groups": {
+     "first": "the first number",
+     "second": "the second number",
+     "same": "both are just as near"
+    },
+    "items": [
+     {
+      "t": "Nearer to 600: 570 or 630?",
+      "g": "same",
+      "e": {
+       "first": "does-not-measure-both-gaps",
+       "second": "goes-by-the-first-digit"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "Nearer to 500: 425 or 540?",
+      "g": "second",
+      "e": {
+       "first": "does-not-measure-both-gaps",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "Nearer to 900: 885 or 940?",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "Nearer to 200: 150 or 270?",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "Nearer to 200: 225 or 185?",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "Nearer to 900: 830 or 970?",
+      "g": "same",
+      "e": {
+       "first": "does-not-measure-both-gaps",
+       "second": "goes-by-the-first-digit"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "Nearer to 400: 470 or 360?",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "Nearer to 300: 290 or 330?",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "Nearer to 400: 430 or 345?",
+      "g": "first",
+      "e": {
+       "second": "does-not-measure-both-gaps",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "Nearer to 200: 190 or 220?",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "Nearer to 900: 950 or 850?",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-first-digit",
+       "second": "does-not-measure-both-gaps"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "Nearer to 400: 460 or 340?",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-first-digit",
+       "second": "does-not-measure-both-gaps"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "Nearer to 500: 520 or 480?",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-first-digit",
+       "second": "does-not-measure-both-gaps"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "Nearer to 800: 885 or 730?",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "Nearer to 200: 270 or 130?",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-first-digit",
+       "second": "does-not-measure-both-gaps"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "Nearer to 600: 540 or 635?",
+      "g": "second",
+      "e": {
+       "first": "does-not-measure-both-gaps",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "Nearer to 300: 265 or 355?",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "Nearer to 400: 390 or 440?",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "Nearer to 700: 640 or 760?",
+      "g": "same",
+      "e": {
+       "first": "does-not-measure-both-gaps",
+       "second": "goes-by-the-first-digit"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "Nearer to 600: 550 or 660?",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "Nearer to 700: 625 or 750?",
+      "g": "second",
+      "e": {
+       "first": "does-not-measure-both-gaps",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "Nearer to 200: 185 or 225?",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "Nearer to 500: 555 or 430?",
+      "g": "first",
+      "e": {
+       "second": "does-not-measure-both-gaps",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "Nearer to 800: 865 or 750?",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "Nearer to 400: 490 or 340?",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "Nearer to 800: 750 or 815?",
+      "g": "second",
+      "e": {
+       "first": "does-not-measure-both-gaps",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "Nearer to 300: 235 or 365?",
+      "g": "same",
+      "e": {
+       "first": "does-not-measure-both-gaps",
+       "second": "goes-by-the-first-digit"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "Nearer to 300: 355 or 275?",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "Nearer to 600: 680 or 530?",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "Nearer to 500: 555 or 470?",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "Nearer to 700: 690 or 710?",
+      "g": "same",
+      "e": {
+       "first": "does-not-measure-both-gaps",
+       "second": "goes-by-the-first-digit"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "Nearer to 400: 415 or 360?",
+      "g": "first",
+      "e": {
+       "second": "does-not-measure-both-gaps",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "Nearer to 700: 720 or 650?",
+      "g": "first",
+      "e": {
+       "second": "does-not-measure-both-gaps",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "Nearer to 600: 540 or 660?",
+      "g": "same",
+      "e": {
+       "first": "does-not-measure-both-gaps",
+       "second": "goes-by-the-first-digit"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "Nearer to 800: 775 or 840?",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "Nearer to 400: 350 or 425?",
+      "g": "second",
+      "e": {
+       "first": "does-not-measure-both-gaps",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n36"
+     },
+     {
+      "t": "Nearer to 300: 240 or 360?",
+      "g": "same",
+      "e": {
+       "first": "does-not-measure-both-gaps",
+       "second": "goes-by-the-first-digit"
+      },
+      "w": "n37"
+     },
+     {
+      "t": "Nearer to 700: 715 or 685?",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-first-digit",
+       "second": "does-not-measure-both-gaps"
+      },
+      "w": "n38"
+     },
+     {
+      "t": "Nearer to 700: 760 or 640?",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-first-digit",
+       "second": "does-not-measure-both-gaps"
+      },
+      "w": "n39"
+     },
+     {
+      "t": "Nearer to 300: 370 or 230?",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-first-digit",
+       "second": "does-not-measure-both-gaps"
+      },
+      "w": "n40"
+     },
+     {
+      "t": "Nearer to 900: 860 or 965?",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n41"
+     },
+     {
+      "t": "Nearer to 300: 340 or 290?",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n42"
+     },
+     {
+      "t": "Nearer to 400: 455 or 330?",
+      "g": "first",
+      "e": {
+       "second": "does-not-measure-both-gaps",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n43"
+     },
+     {
+      "t": "Nearer to 700: 725 or 690?",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-first-digit",
+       "same": "does-not-measure-both-gaps"
+      },
+      "w": "n44"
+     },
+     {
+      "t": "Nearer to 700: 720 or 680?",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-first-digit",
+       "second": "does-not-measure-both-gaps"
+      },
+      "w": "n45"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-smaller-jug",
+   "can": "jug",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "jug",
+   "params": {
+    "max": 500,
+    "label": 100,
+    "step": 20,
+    "unit": "milliliters"
+   },
+   "items": 8
+  },
+  {
+   "id": "a-line-that-stands-up",
+   "can": "jug",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "jug",
+   "params": {
+    "max": 1000,
+    "label": 250,
+    "step": 50,
+    "unit": "milliliters"
+   },
+   "items": 8
+  },
+  {
+   "id": "fold-a-line",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 150,
+      "w": "between 0 and 250, 100 from 250"
+     },
+     {
+      "n": 480,
+      "w": "between 250 and 500, 20 from 500"
+     },
+     {
+      "n": 730,
+      "w": "between 500 and 750, 20 from 750"
+     },
+     {
+      "n": 920,
+      "w": "between 750 and 1000, 80 from 1000"
+     }
+    ]
+   },
+   "materials": "a strip of paper about as long as your arm | pencil",
+   "setup": "write 0 at the left end and 1000 at the right end",
+   "ask": "ask: where is {n}? put a dot there by eye | then fold the strip in half, open it and write the number at the fold; fold each half once more | ask: does your dot still look right? move it if you like | ask: which fold helped you most? | answer: folds at 250, 500 and 750 | {n} is {w}",
+   "watch": [
+    {
+     "see": "writes 500, 250 and 750 at the folds",
+     "means": "may see halves of numbers in halves of the line",
+     "next": "ask: what would the next folds be? (125, 375, 625, 875)"
+    },
+    {
+     "see": "puts a small number far to the right, such as 150 near the middle",
+     "means": "very common on a line this long",
+     "next": "ask: what is in the middle? is {n} more or less than that?"
+    },
+    {
+     "see": "starts at 0 and counts little steps",
+     "means": "may not use the length of the line",
+     "next": "ask: what must be left for the numbers after {n}?"
+    },
+    {
+     "see": "is a little off",
+     "means": "by eye that is fine",
+     "next": "ask: is it on the right side of the nearest fold?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "zoom-in",
+   "can": "zoom",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 437,
+      "h": 400,
+      "h2": 500,
+      "t": 430,
+      "t2": 440,
+      "d": 3,
+      "o": 7
+     },
+     {
+      "n": 268,
+      "h": 200,
+      "h2": 300,
+      "t": 260,
+      "t2": 270,
+      "d": 6,
+      "o": 8
+     },
+     {
+      "n": 851,
+      "h": 800,
+      "h2": 900,
+      "t": 850,
+      "t2": 860,
+      "d": 5,
+      "o": 1
+     },
+     {
+      "n": 574,
+      "h": 500,
+      "h2": 600,
+      "t": 570,
+      "t2": 580,
+      "d": 7,
+      "o": 4
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw three lines of the same length, one below the other | ends of the first: 0 and 1000, of the second: {h} and {h2}, of the third: {t} and {t2} | ten equal parts on each",
+   "ask": "child puts {n} on each of the three lines | ask: where is it exact, and where only about? | ask: how much is one part on each line? | ask: which digit helps you on which line? | answer: one part is 100, then 10, then 1 | first line: between {h} and {h2}; second: after {d} parts and a bit more, between {t} and {t2}; third: just at the end of part {o}",
+   "watch": [
+    {
+     "see": "says that the same number sits in three different places",
+     "means": "may see that the place depends on the ends",
+     "next": "ask: what would a line from {t} to {h2} look like?"
+    },
+    {
+     "see": "puts it at the same spot on all three",
+     "means": "may not look at the ends",
+     "next": "read both ends of each line aloud"
+    },
+    {
+     "see": "uses one digit for each line",
+     "means": "joins places and digits",
+     "next": "ask: what if the last digit were 0?"
+    },
+    {
+     "see": "finds ten equal parts hard to draw",
+     "means": "the drawing is not the point",
+     "next": "make the marks for your child"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "rounding to a hundred": "rounding-nearest-hundred-3rd",
+  "steps of a hundred": "skip-counting-by-100s"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/K5/teachers/grade-2/unit-5/lesson-12/lesson.html",
+  "https://ies.ed.gov/use-work/awards/improving-childrens-pure-numerical-estimation",
+  "https://www.cs.cmu.edu/~jlbooth/booth-sieg06.pdf (opened 2026-12-25: on a line from 0 to 1,000 most second graders place small numbers too far to the right; far fewer do in fourth grade)"
+ ]
+}

@@ -1,0 +1,732 @@
+{
+ "topic": "order-of-operations-intro-4th-grade",
+ "understand": {
+  "levels": "parentheses first; then × and ÷; then + and −",
+  "ties": "× and ÷ stand on one level, + and − stand on one level; there you go from left to right",
+  "agree": "people agreed on it, so that one line means one thing to everybody",
+  "write": "work out one part, write the whole line again, look anew"
+ },
+ "can": {
+  "first": {
+   "claim": "recognize",
+   "does": "says which sign is worked first"
+  },
+  "value": {
+   "claim": "produce",
+   "does": "works out a line with two signs"
+  },
+  "long": {
+   "claim": "produce",
+   "does": "works through a line with three signs step by step"
+  },
+  "land": {
+   "claim": "explain",
+   "does": "says what an agreement does, by trying another one"
+  },
+  "twos": {
+   "claim": "transfer",
+   "does": "builds lines with a chosen value"
+  }
+ },
+ "errors": {
+  "works-left-to-right": {
+   "looks": "goes from the left though a later part comes first",
+   "suggests": "may read the line like a sentence",
+   "next": "ring the part that comes first"
+  },
+  "adds-or-takes-first": {
+   "looks": "does + or − before a × or ÷",
+   "suggests": "may think the order does not matter",
+   "next": "ring the × or ÷ first"
+  },
+  "skips-the-parentheses": {
+   "looks": "does the part outside the parentheses first",
+   "suggests": "may not know what they tell",
+   "next": "cover all but the inside"
+  },
+  "adds-before-it-takes-away": {
+   "looks": "does + before − in 10 − 3 + 2",
+   "suggests": "may think that + always comes before −",
+   "next": "they stand on one level: go from the left"
+  },
+  "multiplies-before-it-divides": {
+   "looks": "does × before ÷ in 20 ÷ 4 × 2",
+   "suggests": "may think that × always comes before ÷",
+   "next": "they stand on one level: go from the left"
+  },
+  "names-a-sign-that-is-not-there": {
+   "looks": "chooses a sign that is not in the line",
+   "suggests": "may be a slip of the finger",
+   "next": "read the line aloud, sign by sign"
+  }
+ },
+ "lines": {
+  "first": "which sign is worked out first?",
+  "first.mul": "it stands in parentheses, or × comes before + and −",
+  "first.div": "÷ comes before + and −; beside a × the one further left comes first",
+  "first.add": "the parentheses tell that this part comes first",
+  "first.sub": "it stands in parentheses, or it is the one further left on the same level as +",
+  "first.e1": "× comes before +: 3 + 4 × 2, then 3 + 8, then 11",
+  "first.e2": "× comes before +: 5 × 2 + 6, then 10 + 6, then 16",
+  "first.e3": "× comes before −: 20 − 3 × 4, then 20 − 12, then 8",
+  "first.e4": "× comes before −: 4 × 5 − 6, then 20 − 6, then 14",
+  "first.e5": "the part in the parentheses comes first: 24 ÷ (2 × 3), then 24 ÷ 6, then 4",
+  "first.e6": "× comes before +: 9 + 2 × 7, then 9 + 14, then 23",
+  "first.e7": "× comes before −: 30 − 5 × 2, then 30 − 10, then 20",
+  "first.e8": "the part in the parentheses comes first: 40 ÷ (5 × 2), then 40 ÷ 10, then 4",
+  "first.e9": "× comes before −: 7 × 3 − 9, then 21 − 9, then 12",
+  "first.e10": "× comes before +: 6 + 8 × 3, then 6 + 24, then 30",
+  "first.e11": "× and ÷ stand on one level, so go from the left: 20 ÷ 4 × 2, then 5 × 2, then 10",
+  "first.e12": "÷ comes before +: 12 + 8 ÷ 4, then 12 + 2, then 14",
+  "first.e13": "÷ comes before −: 20 − 12 ÷ 4, then 20 − 3, then 17",
+  "first.e14": "÷ comes before +: 18 ÷ 3 + 6, then 6 + 6, then 12",
+  "first.e15": "÷ comes before −: 18 ÷ 3 − 2, then 6 − 2, then 4",
+  "first.e16": "× and ÷ stand on one level, so go from the left: 36 ÷ 6 × 3, then 6 × 3, then 18",
+  "first.e17": "÷ comes before +: 10 + 15 ÷ 5, then 10 + 3, then 13",
+  "first.e18": "× and ÷ stand on one level, so go from the left: 24 ÷ 4 × 2, then 6 × 2, then 12",
+  "first.e19": "÷ comes before −: 30 − 10 ÷ 2, then 30 − 5, then 25",
+  "first.e20": "÷ comes before +: 40 ÷ 8 + 2, then 5 + 2, then 7",
+  "first.e21": "the part in the parentheses comes first: (3 + 4) × 2, then 7 × 2, then 14",
+  "first.e22": "the part in the parentheses comes first: 5 × (2 + 6), then 5 × 8, then 40",
+  "first.e23": "the part in the parentheses comes first: 20 − (3 + 4), then 20 − 7, then 13",
+  "first.e24": "the part in the parentheses comes first: 24 ÷ (2 + 6), then 24 ÷ 8, then 3",
+  "first.e25": "the part in the parentheses comes first: (8 + 4) ÷ 2, then 12 ÷ 2, then 6",
+  "first.e26": "the part in the parentheses comes first: 7 × (1 + 3), then 7 × 4, then 28",
+  "first.e27": "the part in the parentheses comes first: 30 − (9 + 6), then 30 − 15, then 15",
+  "first.e28": "the part in the parentheses comes first: (5 + 7) ÷ 3, then 12 ÷ 3, then 4",
+  "first.e29": "the part in the parentheses comes first: 18 ÷ (4 + 2), then 18 ÷ 6, then 3",
+  "first.e30": "the part in the parentheses comes first: (9 + 6) × 2, then 15 × 2, then 30",
+  "first.e31": "+ and − stand on one level, so go from the left: 10 − 3 + 2, then 7 + 2, then 9",
+  "first.e32": "the part in the parentheses comes first: (9 − 4) × 2, then 5 × 2, then 10",
+  "first.e33": "the part in the parentheses comes first: 3 × (8 − 2), then 3 × 6, then 18",
+  "first.e34": "the part in the parentheses comes first: 20 − (9 − 4), then 20 − 5, then 15",
+  "first.e35": "the part in the parentheses comes first: 18 ÷ (9 − 3), then 18 ÷ 6, then 3",
+  "first.e36": "+ and − stand on one level, so go from the left: 15 − 6 + 4, then 9 + 4, then 13",
+  "first.e37": "the part in the parentheses comes first: (20 − 8) ÷ 4, then 12 ÷ 4, then 3",
+  "first.e38": "the part in the parentheses comes first: 6 × (7 − 5), then 6 × 2, then 12",
+  "first.e39": "+ and − stand on one level, so go from the left: 30 − 12 + 5, then 18 + 5, then 23",
+  "first.e40": "+ and − stand on one level, so go from the left: 25 − 9 + 6, then 16 + 6, then 22"
+ },
+ "tasks": [
+  {
+   "id": "which-sign-comes-first",
+   "can": "first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "first",
+    "groups": {
+     "mul": "×",
+     "div": "÷",
+     "add": "+",
+     "sub": "−"
+    },
+    "items": [
+     {
+      "t": "3 + 4 × 2",
+      "g": "mul",
+      "w": "e1",
+      "e": {
+       "div": "names-a-sign-that-is-not-there",
+       "add": "works-left-to-right",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "5 × 2 + 6",
+      "g": "mul",
+      "w": "e2",
+      "e": {
+       "div": "names-a-sign-that-is-not-there",
+       "add": "adds-or-takes-first",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "20 − 3 × 4",
+      "g": "mul",
+      "w": "e3",
+      "e": {
+       "div": "names-a-sign-that-is-not-there",
+       "add": "names-a-sign-that-is-not-there",
+       "sub": "works-left-to-right"
+      }
+     },
+     {
+      "t": "4 × 5 − 6",
+      "g": "mul",
+      "w": "e4",
+      "e": {
+       "div": "names-a-sign-that-is-not-there",
+       "add": "names-a-sign-that-is-not-there",
+       "sub": "adds-or-takes-first"
+      }
+     },
+     {
+      "t": "24 ÷ (2 × 3)",
+      "g": "mul",
+      "w": "e5",
+      "e": {
+       "div": "skips-the-parentheses",
+       "add": "names-a-sign-that-is-not-there",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "9 + 2 × 7",
+      "g": "mul",
+      "w": "e6",
+      "e": {
+       "div": "names-a-sign-that-is-not-there",
+       "add": "works-left-to-right",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "30 − 5 × 2",
+      "g": "mul",
+      "w": "e7",
+      "e": {
+       "div": "names-a-sign-that-is-not-there",
+       "add": "names-a-sign-that-is-not-there",
+       "sub": "works-left-to-right"
+      }
+     },
+     {
+      "t": "40 ÷ (5 × 2)",
+      "g": "mul",
+      "w": "e8",
+      "e": {
+       "div": "skips-the-parentheses",
+       "add": "names-a-sign-that-is-not-there",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "7 × 3 − 9",
+      "g": "mul",
+      "w": "e9",
+      "e": {
+       "div": "names-a-sign-that-is-not-there",
+       "add": "names-a-sign-that-is-not-there",
+       "sub": "adds-or-takes-first"
+      }
+     },
+     {
+      "t": "6 + 8 × 3",
+      "g": "mul",
+      "w": "e10",
+      "e": {
+       "div": "names-a-sign-that-is-not-there",
+       "add": "works-left-to-right",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "20 ÷ 4 × 2",
+      "g": "div",
+      "w": "e11",
+      "e": {
+       "mul": "multiplies-before-it-divides",
+       "add": "names-a-sign-that-is-not-there",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "12 + 8 ÷ 4",
+      "g": "div",
+      "w": "e12",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "add": "works-left-to-right",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "20 − 12 ÷ 4",
+      "g": "div",
+      "w": "e13",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "add": "names-a-sign-that-is-not-there",
+       "sub": "works-left-to-right"
+      }
+     },
+     {
+      "t": "18 ÷ 3 + 6",
+      "g": "div",
+      "w": "e14",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "add": "adds-or-takes-first",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "18 ÷ 3 − 2",
+      "g": "div",
+      "w": "e15",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "add": "names-a-sign-that-is-not-there",
+       "sub": "adds-or-takes-first"
+      }
+     },
+     {
+      "t": "36 ÷ 6 × 3",
+      "g": "div",
+      "w": "e16",
+      "e": {
+       "mul": "multiplies-before-it-divides",
+       "add": "names-a-sign-that-is-not-there",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "10 + 15 ÷ 5",
+      "g": "div",
+      "w": "e17",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "add": "works-left-to-right",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "24 ÷ 4 × 2",
+      "g": "div",
+      "w": "e18",
+      "e": {
+       "mul": "multiplies-before-it-divides",
+       "add": "names-a-sign-that-is-not-there",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "30 − 10 ÷ 2",
+      "g": "div",
+      "w": "e19",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "add": "names-a-sign-that-is-not-there",
+       "sub": "works-left-to-right"
+      }
+     },
+     {
+      "t": "40 ÷ 8 + 2",
+      "g": "div",
+      "w": "e20",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "add": "adds-or-takes-first",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "(3 + 4) × 2",
+      "g": "add",
+      "w": "e21",
+      "e": {
+       "mul": "skips-the-parentheses",
+       "div": "names-a-sign-that-is-not-there",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "5 × (2 + 6)",
+      "g": "add",
+      "w": "e22",
+      "e": {
+       "mul": "skips-the-parentheses",
+       "div": "names-a-sign-that-is-not-there",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "20 − (3 + 4)",
+      "g": "add",
+      "w": "e23",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "div": "names-a-sign-that-is-not-there",
+       "sub": "skips-the-parentheses"
+      }
+     },
+     {
+      "t": "24 ÷ (2 + 6)",
+      "g": "add",
+      "w": "e24",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "div": "skips-the-parentheses",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "(8 + 4) ÷ 2",
+      "g": "add",
+      "w": "e25",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "div": "skips-the-parentheses",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "7 × (1 + 3)",
+      "g": "add",
+      "w": "e26",
+      "e": {
+       "mul": "skips-the-parentheses",
+       "div": "names-a-sign-that-is-not-there",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "30 − (9 + 6)",
+      "g": "add",
+      "w": "e27",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "div": "names-a-sign-that-is-not-there",
+       "sub": "skips-the-parentheses"
+      }
+     },
+     {
+      "t": "(5 + 7) ÷ 3",
+      "g": "add",
+      "w": "e28",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "div": "skips-the-parentheses",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "18 ÷ (4 + 2)",
+      "g": "add",
+      "w": "e29",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "div": "skips-the-parentheses",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "(9 + 6) × 2",
+      "g": "add",
+      "w": "e30",
+      "e": {
+       "mul": "skips-the-parentheses",
+       "div": "names-a-sign-that-is-not-there",
+       "sub": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "10 − 3 + 2",
+      "g": "sub",
+      "w": "e31",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "div": "names-a-sign-that-is-not-there",
+       "add": "adds-before-it-takes-away"
+      }
+     },
+     {
+      "t": "(9 − 4) × 2",
+      "g": "sub",
+      "w": "e32",
+      "e": {
+       "mul": "skips-the-parentheses",
+       "div": "names-a-sign-that-is-not-there",
+       "add": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "3 × (8 − 2)",
+      "g": "sub",
+      "w": "e33",
+      "e": {
+       "mul": "skips-the-parentheses",
+       "div": "names-a-sign-that-is-not-there",
+       "add": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "20 − (9 − 4)",
+      "g": "sub",
+      "w": "e34",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "div": "names-a-sign-that-is-not-there",
+       "add": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "18 ÷ (9 − 3)",
+      "g": "sub",
+      "w": "e35",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "div": "skips-the-parentheses",
+       "add": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "15 − 6 + 4",
+      "g": "sub",
+      "w": "e36",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "div": "names-a-sign-that-is-not-there",
+       "add": "adds-before-it-takes-away"
+      }
+     },
+     {
+      "t": "(20 − 8) ÷ 4",
+      "g": "sub",
+      "w": "e37",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "div": "skips-the-parentheses",
+       "add": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "6 × (7 − 5)",
+      "g": "sub",
+      "w": "e38",
+      "e": {
+       "mul": "skips-the-parentheses",
+       "div": "names-a-sign-that-is-not-there",
+       "add": "names-a-sign-that-is-not-there"
+      }
+     },
+     {
+      "t": "30 − 12 + 5",
+      "g": "sub",
+      "w": "e39",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "div": "names-a-sign-that-is-not-there",
+       "add": "adds-before-it-takes-away"
+      }
+     },
+     {
+      "t": "25 − 9 + 6",
+      "g": "sub",
+      "w": "e40",
+      "e": {
+       "mul": "names-a-sign-that-is-not-there",
+       "div": "names-a-sign-that-is-not-there",
+       "add": "adds-before-it-takes-away"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-signs",
+   "can": "value",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "expr",
+   "params": {
+    "kinds": [
+     "a−b+c",
+     "a÷b×c",
+     "a−b×c",
+     "a×b−c",
+     "(a−b)×c",
+     "a×(b−c)"
+    ],
+    "nums": [
+     3,
+     9
+    ],
+    "max": 90
+   },
+   "items": 8
+  },
+  {
+   "id": "ring-it-and-write-it-again",
+   "can": "long",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "3 + 4 × 2 − 5",
+      "a": "3 + 8 − 5 | 11 − 5 | 6"
+     },
+     {
+      "s": "20 ÷ 4 × 2 + 1",
+      "a": "5 × 2 + 1 | 10 + 1 | 11"
+     },
+     {
+      "s": "2 × (9 − 4) + 6",
+      "a": "2 × 5 + 6 | 10 + 6 | 16"
+     },
+     {
+      "s": "18 − 12 ÷ 3 × 2",
+      "a": "18 − 4 × 2 | 18 − 8 | 10"
+     },
+     {
+      "s": "30 − (4 + 2) × 3",
+      "a": "30 − 6 × 3 | 30 − 18 | 12"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {s} at the top of a sheet",
+   "ask": "say: ring the one part that comes first; work out only that part; write the whole line again below | go on until one number is left | ask at every line: why this part? | answer, line by line: {a}",
+   "watch": [
+    {
+     "see": "leaves out the rest of the line when writing it again",
+     "means": "may think of one part only",
+     "next": "say: copy everything that you have not touched"
+    },
+    {
+     "see": "starts from the left each time",
+     "means": "may read it like a sentence",
+     "next": "ask: which signs do you see? which stand on the higher level?"
+    },
+    {
+     "see": "writes equals signs in a chain that is not true, such as 4 × 2 = 8 + 3 = 11",
+     "means": "the thinking may be right; the line says 4 × 2 is 11",
+     "next": "write each new line below the last one"
+    },
+    {
+     "see": "explains why each part comes first",
+     "means": "may know the rule, not only the result",
+     "next": "let your child make a line with three signs for you"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-land-that-reads-from-the-left",
+   "can": "land",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "3 + 4 × 2",
+      "u": 11,
+      "th": 14,
+      "x": "(3 + 4) × 2",
+      "y": "4 × 2 + 3"
+     },
+     {
+      "s": "20 − 4 × 3",
+      "u": 8,
+      "th": 48,
+      "x": "(20 − 4) × 3",
+      "y": "20 − (4 × 3)"
+     },
+     {
+      "s": "6 + 12 ÷ 3",
+      "u": 10,
+      "th": 6,
+      "x": "(6 + 12) ÷ 3",
+      "y": "12 ÷ 3 + 6"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell: in Leftland people always work from left to right; only parentheses come first there, as they do here",
+   "ask": "write {s} | ask: what is it here? what is it in Leftland? | then: a friend from Leftland means {th}; how must we write that here? | and we mean {u}; how do we write it so that they get {u} too? | ask: is their way wrong? what would happen if everybody had a way of their own? | answer: here {u}, there {th} | for us: {x} | for them, for example {y}",
+   "watch": [
+    {
+     "see": "says that Leftland is just wrong",
+     "means": "may take the order for a law of nature",
+     "next": "ask: on which side of the road do cars drive? is it the same in every country?"
+    },
+    {
+     "see": "writes the same line for both",
+     "means": "may not see that a line depends on the agreement",
+     "next": "work it out the Leftland way, one step at a time"
+    },
+    {
+     "see": "puts in parentheses or changes the order of the parts",
+     "means": "may use the rules as tools",
+     "next": "let your child send you a line in Leftland writing"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "four-twos",
+   "can": "twos",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "1, then 6",
+      "a": "2 ÷ 2 + 2 − 2 = 1; 2 × 2 × 2 − 2 = 6"
+     },
+     {
+      "g": "2, then 5",
+      "a": "2 ÷ 2 + 2 ÷ 2 = 2; 2 × 2 + 2 ÷ 2 = 5"
+     },
+     {
+      "g": "3, then 8",
+      "a": "2 × 2 − 2 ÷ 2 = 3; 2 + 2 + 2 × 2 = 8"
+     },
+     {
+      "g": "4, then 10",
+      "a": "2 + 2 + 2 − 2 = 4; 2 × 2 × 2 + 2 = 10"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write 2   2   2   2 with wide gaps",
+   "ask": "say: put signs between the four twos so that the line gives {g} | parentheses are allowed | your child works each line out in the agreed order before saying that it is done | ask: what does your line give to somebody who works from the left? | answer: for example {a} | other lines count too, if they give the number",
+   "watch": [
+    {
+     "see": "works its own line from the left",
+     "means": "may forget the order while building",
+     "next": "ask: ring the part that comes first"
+    },
+    {
+     "see": "tries signs without a plan",
+     "means": "fine for a start",
+     "next": "say: write down every value you find; which ones are close?"
+    },
+    {
+     "see": "changes one sign at a time to get nearer",
+     "means": "may see what each sign does",
+     "next": "ask: which numbers up to 10 can you make?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "powers, parentheses inside parentheses": "order-of-operations",
+  "first steps, stories with parentheses": "order-of-operations-intro"
+ },
+ "sources": [
+  "https://jnc.psychopen.eu/index.php/jnc/article/download/14103/14103.html?inline=1"
+ ]
+}

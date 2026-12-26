@@ -21,61 +21,79 @@ status: draft
 # Responsibility and Blame
 
 ## Core Idea
-Responsibility means that your actions belong to you -- when you do something, you are the one who made it happen. Blame is what happens when someone is held accountable for something that went wrong. But figuring out who is responsible is not always simple. What if it was an accident? What if someone else told you to do it? What if you did not know it would cause a problem? Thinking carefully about responsibility helps you be fair to others and honest with yourself.
+When something goes wrong, ask what made it happen. Then ask: was it on purpose, careless, or could nobody know? The harm can be the same, but the blame is not. You can help to put something right, also when you are not to blame. A child is never to blame for what a grown-up does to them, for parents who part, or for an illness or a death.
 
 ## How It's Best Learned
-Present scenarios with varying levels of responsibility: an accident, a mistake made from ignorance, following a friend's bad suggestion, and an intentional choice. Have students discuss who is responsible in each case and how much blame is fair. Use a "responsibility scale" from 0 (not responsible at all) to 10 (fully responsible).
+1. Take a made-up story. Max has the idea to play ball indoors, Kim throws, and Leo sees the lamp wobble and says nothing. The lamp breaks.
+2. What made it break? Go back step by step.
+3. Ask of each one: did they want it? Could they have known? Did they have a choice?
+4. Share out ten beans. The more blame, the more beans.
+5. Give your reason, and let somebody else lay the beans too.
+6. Change one thing. What if Kim had aimed at the lamp?
+7. Who can help to put it right?
+
+Stuck? Ask, “What did they know at that moment?”
+
+Use only made-up stories. If you wonder whether something bad was your fault, ask a grown-up you trust.
 
 ## Common Misconceptions
-- That responsibility and blame are the same thing -- you can be responsible for something without deserving blame (like an honest accident).
-- That if someone told you to do it, you are not responsible -- you are still partly responsible for your own choices, even when influenced by others.
-- That admitting responsibility is always a bad thing -- taking responsibility is actually a sign of maturity and strength.
+- You may think: it came right after, so it came from that. Ana wished for rain, and it rained. The wish did nothing.
+- You may think: it is broken, so somebody is to blame. Sometimes nobody could know.
+- You may think: I did not mean it, so I have nothing to do with it. Perhaps you could have looked. And you can help to put it right.
+- You may think: the prank was my friend’s idea, so it was not me. You both have a share.
+- You may think: somebody big made me do it, so I am to blame. If they scared, forced or tricked you, or gave you presents for it, it is their fault. Tell a grown-up you trust.
+- You may think: my parents parted, or somebody fell ill, because of me. No. No child makes that happen.
+- You may think: a grown-up hurt me, so I must have done something. No. It is never your fault.
 
 ## Questions
 
 ```yaml
-- question: "What is the difference between responsibility and blame?"
+- question: "Mia leans on a wall. The paint is wet, and there is no sign. What fits best?"
   type: multiple-choice
   options:
-    - "They are exactly the same thing"
-    - "Responsibility means your actions belong to you; blame is being held accountable for something that went wrong"
-    - "Blame is for kids and responsibility is for adults"
-    - "Responsibility is about good things and blame is about bad things"
+    - "She did it on purpose, for the print is there."
+    - "She could not have known."
+    - "She was careless."
   answer: 1
-  explanation: "Responsibility means owning your actions -- good or bad. Blame specifically involves being held accountable when something goes wrong. You can be responsible without being blameworthy, such as when an honest accident occurs."
+  explanation: "Nothing told her that the paint was wet. With a big sign it would have been careless. She can still help to clean up."
 
-- question: "If a friend tells you to do something wrong and you do it, you have no responsibility because it was their idea."
+- question: "Two big boys say to small Sam: take the cookies, or we will hit you. Sam takes them. So Sam is to blame."
   type: true-false
   answer: false
-  explanation: "You are still partly responsible for your own choices, even when someone else suggests them. The friend shares responsibility for the bad idea, but you chose to go along with it."
+  explanation: "They scared him into it, so the blame is theirs. Sam should get help from a grown-up he trusts. When a friend only has an idea for a prank, and you join in freely, you do have a share."
 
-- question: "A student accidentally knocks over a paint cup and it spills on another student's project. Who is responsible?"
+- question: "Ana wishes for rain. The next day it rains. What is true?"
   type: multiple-choice
   options:
-    - "Nobody -- accidents just happen and nobody is responsible"
-    - "The student who knocked it over is responsible for the accident, even though they did not mean to do it"
-    - "The student whose project was ruined is responsible for putting it too close to the paint"
-    - "The teacher is responsible for having paint in the classroom"
+    - "She made it rain, for it came right after the wish."
+    - "The wish only came before."
+    - "She should say sorry."
   answer: 1
-  explanation: "The student who knocked over the paint is responsible because it was their action that caused the spill. However, because it was an accident, the level of blame is lower than if they had done it on purpose. Being responsible does not always mean you deserve harsh consequences."
+  explanation: "No path leads from a wish to the clouds. Thoughts and wishes make nothing happen out in the world."
 
 - question: "Taking responsibility for a mistake is a sign of maturity and strength."
   type: true-false
   answer: true
   explanation: "Admitting when you made a mistake shows honesty, courage, and respect for others. It is much harder than making excuses or blaming someone else, which is why it is a sign of strength."
 
-- question: "Describe a situation where someone is responsible but does not deserve much blame. Explain the difference."
+- question: "Make up two stories with the same harm: one careless, one in which nobody could know."
   type: short-answer
-  answer: "A good answer describes a scenario like an accident or an honest mistake. For example: 'If you are playing catch and you accidentally throw the ball through a window, you are responsible because your throw caused the damage. But you do not deserve harsh blame because you were not trying to break anything. You should still offer to help fix it, but people should understand it was an accident.'"
-  explanation: "A strong answer clearly distinguishes between being the cause of something (responsibility) and deserving punishment or criticism for it (blame), showing that the two can come apart."
+  answer: "Careless: Zoe puts a glass at the very edge, and it falls. Could not know: Tom puts a glass on a shelf, and a hidden screw breaks."
+  explanation: "In both a glass is broken. Only Zoe could have seen it coming. Both can help to clear up, and a grown-up picks up the pieces."
 ```
 
 ## Explainer
 
-Have you ever heard someone say "it wasn't my fault"? Maybe you have even said it yourself. Figuring out whose "fault" something is -- or more precisely, who is **responsible** -- is one of the trickiest kinds of thinking there is. And it matters a lot, because how we assign responsibility affects how we treat each other.
+Three glasses are broken. Ben threw his down in anger. Zoe had put hers at the very edge. Tom’s stood on a shelf, and a screw in the shelf broke.
 
-Let's start with a basic idea: **when you do something, that action belongs to you.** If you throw a ball and it breaks a window, you broke the window. That is responsibility. But here is where it gets interesting: should you be **blamed** the same way if it was an accident versus if you aimed at the window on purpose? Most people would say no. And they are right. **Responsibility and blame are not the same thing.** You can be responsible for something (you caused it) without deserving the same level of blame as someone who did it intentionally.
+The harm is the same three times: **on purpose**, **careless**, and **could not know**. So the blame is not the same. To find out, ask: Did they want it? Could they have known? Did they have a choice?
 
-Philosophers think about several things when deciding how much someone is to blame. **Did they mean to do it?** An intentional action deserves more blame than an accident. **Did they know it might cause a problem?** If you had no way of knowing, that reduces blame. **Did someone else pressure them?** If a friend dared you to do something wrong, you are both responsible -- you for doing it, and your friend for pushing you. **Could they have made a different choice?** If you had a real choice and chose poorly, that is more blameworthy than if you had no good options.
+Before that comes another question: what made it happen? Ana wished for rain, and it rained. The wish only came before.
 
-Here is one more important idea: **taking responsibility is actually a powerful and good thing.** When you say "I did that, and I'm sorry," you are showing that you are honest, brave, and respectful. It is much harder than making excuses or pointing fingers at someone else. People respect those who own their actions -- mistakes and all. Taking responsibility also helps you learn and grow, because you cannot fix what you will not admit. **The strongest people are not the ones who never make mistakes. They are the ones who own up when they do.**
+Often several people have a part. One had the idea, one threw, and one saw it and said nothing. My share does not get smaller because you have one too. If somebody bigger scares, forces or tricks you, the blame is theirs.
+
+You need not be to blame to help put something right. Tom can help too, and a grown-up picks up the glass. When it was you, say so, and do something about it. That is hard, and others can trust you afterward.
+
+**Some things are never the fault of a child.** It is not your fault that parents part, or that somebody falls ill or dies. It is not your fault if a grown-up or a bigger child hits, scares or touches you. It is not because of a thought, a quarrel or a present you took. It is not because you saw it, kept quiet about it or did not say no.
+
+If you carry such a thought, tell a grown-up you trust, and the next one if the first does not help. In danger, call 911.

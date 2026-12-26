@@ -1,0 +1,231 @@
+{
+ "title": "Taking away two-digit numbers",
+ "intro": "Your child is learning that a minus also asks how far it is from one number to the other. The answer and the number taken away together give the first number.",
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "means": "Your child does the sign with the two numbers in sight. Your child may not be looking at which number is missing.",
+   "next": "Say it as a story and ask, \"Which part do we not know yet?\""
+  },
+  "one-off": {
+   "means": "Your child's answer is one too many or one too few. Your child may have a slip in counting.",
+   "next": "Put the answer into the empty place and work it out together."
+  },
+  "leaves-out-a-jump": {
+   "means": "Your child leaves out the first or the last jump. Your child may add only the jumps that are easy to see.",
+   "next": "Write the size of each jump above it, then add them all."
+  },
+  "one-ten-off": {
+   "means": "Your child's answer is ten too high or too low. Your child may count the tens on the line and not the steps between them.",
+   "next": "Count the big jump in tens and ask, \"How many steps of ten?\""
+  },
+  "gives-the-last-number": {
+   "means": "Your child gives the last number on the line. Your child may take the place for the way.",
+   "next": "Ask, \"How much did we go, from the start?\""
+  },
+  "misses-the-slip": {
+   "means": "Your child says that a wrong answer is right. Your child may not have checked.",
+   "next": "Add the answer and the number taken away and ask, \"Do you get the first number?\""
+  },
+  "sees-a-slip-that-is-not-there": {
+   "means": "Your child finds a slip in a right answer. Your child may have a slip in the check.",
+   "next": "Add once more, ones first."
+  },
+  "looks-the-wrong-way": {
+   "means": "Your child sees that an answer is wrong, but not whether it is too large or too small. Your child may mix up what the two mean here.",
+   "next": "Add the answer and the number taken away and ask, \"Is it more or less than the first number?\""
+  }
+ },
+ "tasks": {
+  "what-was-there-at-the-start": {
+   "title": "What was there at first?",
+   "about": "This checks whether your child can find the number at the start."
+  },
+  "add-up-the-jumps": {
+   "title": "Add up the jumps",
+   "about": "This checks whether your child can read the answer off the jumps."
+  },
+  "can-that-be": {
+   "title": "Can that be?",
+   "about": "This checks whether your child can say whether an answer is right, too large or too small."
+  },
+  "three-people-three-ways": {
+   "title": "Three people, three ways",
+   "materials": "Paper and pencil.",
+   "setup": "Write {a} − {b}. Tell your child, \"{x}. {y}. {z}.\"",
+   "say": "Ask, \"Can they all be right? Who has a slip, if anybody? How do you know?\" Your child mends it, or says why all is well. Answer: {n}. About a slip: {s}.",
+   "watch": [
+    {
+     "see": "Checks each answer with plus.",
+     "means": "Your child has a check that always works.",
+     "next": "Ask, \"Does it also tell you what the slip was?\""
+    },
+    {
+     "see": "Goes by the answer that most have.",
+     "means": "That is no proof.",
+     "next": "Ask, \"Could two people make the same slip?\""
+    },
+    {
+     "see": "Says that Cleo cheats by taking another number.",
+     "means": "Your child may not see that it is put right after.",
+     "next": "Ask, \"Did Cleo take too much or too little? How is that mended?\""
+    },
+    {
+     "see": "Names the slip in own words.",
+     "means": "That is right if it fits.",
+     "next": "Ask, \"What would you tell this person?\""
+    }
+   ],
+   "values": {
+    "nobody: all three are right": "nobody has one, because all three are right"
+   }
+  },
+  "how-much-is-still-to-come": {
+   "title": "How much is still to come?",
+   "materials": "Paper and pencil.",
+   "setup": "Tell your child, \"{w}\"",
+   "say": "Ask, \"How many {u}?\" Your child draws jumps from {b} to {a}. Ask, \"Where in your drawing is the answer? How can you check it?\" Answer: {n}. One way is {j}.",
+   "watch": [
+    {
+     "see": "Goes to the next full ten first.",
+     "means": "Your child uses the tens as stops.",
+     "next": "Ask, \"Could you do it with only two jumps?\""
+    },
+    {
+     "see": "Writes it as a minus.",
+     "means": "That is just as good.",
+     "next": "Ask, \"Do the jumps give the same?\""
+    },
+    {
+     "see": "Gives the last number, {a}.",
+     "means": "Your child may read the end of the line.",
+     "next": "Ask, \"How much did you jump altogether?\""
+    },
+    {
+     "see": "Counts {b} as well.",
+     "means": "Your child may count the number and not the step.",
+     "next": "Say, \"You have {b} already. What is the first new one?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "far.n01": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n01.why": "1 + 10 + 6 = 17.",
+  "far.n02": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n02.why": "3 + 60 + 4 = 67.",
+  "far.n03": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n03.why": "6 + 20 + 3 = 29.",
+  "far.n04": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n04.why": "5 + 70 + 4 = 79.",
+  "far.n05": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n05.why": "1 + 40 + 3 = 44.",
+  "far.n06": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n06.why": "6 + 30 + 1 = 37.",
+  "far.n07": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n07.why": "4 + 60 + 3 = 67.",
+  "far.n08": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n08.why": "5 + 20 + 3 = 28.",
+  "far.n09": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n09.why": "6 + 40 + 2 = 48.",
+  "far.n10": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n10.why": "2 + 50 + 5 = 57.",
+  "far.n11": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n11.why": "3 + 20 + 2 = 25.",
+  "far.n12": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n12.why": "2 + 50 + 2 = 54.",
+  "far.n13": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n13.why": "4 + 40 + 2 = 46.",
+  "far.n14": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n14.why": "8 + 10 + 1 = 19.",
+  "far.n15": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n15.why": "1 + 50 + 6 = 57.",
+  "far.n16": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n16.why": "4 + 20 + 3 = 27.",
+  "far.n17": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n17.why": "6 + 30 + 1 = 37.",
+  "far.n18": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n18.why": "5 + 40 + 3 = 48.",
+  "far.n19": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n19.why": "8 + 10 + 1 = 19.",
+  "far.n20": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n20.why": "6 + 60 + 1 = 67.",
+  "far.n21": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n21.why": "3 + 60 + 3 = 66.",
+  "far.n22": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n22.why": "4 + 20 + 1 = 25.",
+  "far.n23": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n23.why": "5 + 40 + 2 = 47.",
+  "far.n24": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n24.why": "3 + 10 + 2 = 15.",
+  "far.n25": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n25.why": "4 + 60 + 2 = 66.",
+  "far.n26": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n26.why": "2 + 20 + 5 = 27.",
+  "far.n27": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n27.why": "3 + 20 + 6 = 29.",
+  "far.n28": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n28.why": "6 + 50 + 3 = 59.",
+  "far.n29": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n29.why": "1 + 10 + 5 = 16.",
+  "far.n30": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n30.why": "7 + 30 + 2 = 39.",
+  "far.n31": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n31.why": "1 + 40 + 1 = 42.",
+  "far.n32": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n32.why": "4 + 20 + 2 = 26.",
+  "far.n33": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n33.why": "1 + 10 + 7 = 18.",
+  "far.n34": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n34.why": "1 + 10 + 3 = 14.",
+  "far.n35": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n35.why": "2 + 30 + 2 = 34.",
+  "far.n36": "How far is it from the first number to the last? Tap one. Then tap the check mark.",
+  "far.n36.why": "3 + 10 + 4 = 17.",
+  "judge": "Check it with plus. Is the answer right? Tap one. Then tap the check mark.",
+  "judge.n01": "55 + 29 = 84, not 94. The right answer is 65.",
+  "judge.n02": "28 + 54 = 82, the first number.",
+  "judge.n03": "27 + 15 = 42, not 52. The right answer is 37.",
+  "judge.n04": "76 + 16 = 92, the first number.",
+  "judge.n05": "25 + 49 = 74, the first number.",
+  "judge.n06": "45 + 28 = 73, the first number.",
+  "judge.n07": "33 + 46 = 79, the first number.",
+  "judge.n08": "66 + 18 = 84, not 72. The right answer is 54.",
+  "judge.n09": "37 + 17 = 54, the first number.",
+  "judge.n10": "25 + 42 = 67, not 77. The right answer is 35.",
+  "judge.n11": "70 + 16 = 86, not 96. The right answer is 80.",
+  "judge.n12": "14 + 63 = 77, not 87. The right answer is 24.",
+  "judge.n13": "63 + 43 = 106, not 96. The right answer is 53.",
+  "judge.n14": "25 + 48 = 73, not 83. The right answer is 35.",
+  "judge.n15": "63 + 35 = 98, not 92. The right answer is 57.",
+  "judge.n16": "38 + 55 = 93, the first number.",
+  "judge.n17": "56 + 32 = 88, not 78. The right answer is 46.",
+  "judge.n18": "46 + 38 = 84, the first number.",
+  "judge.n19": "33 + 15 = 48, not 42. The right answer is 27.",
+  "judge.n20": "32 + 41 = 73, not 83. The right answer is 42.",
+  "judge.n21": "51 + 36 = 87, the first number.",
+  "judge.n22": "13 + 58 = 71, not 81. The right answer is 23.",
+  "judge.n23": "42 + 22 = 64, the first number.",
+  "judge.n24": "25 + 64 = 89, the first number.",
+  "judge.n25": "23 + 51 = 74, the first number.",
+  "judge.n26": "48 + 21 = 69, not 59. The right answer is 38.",
+  "judge.n27": "18 + 13 = 31, not 41. The right answer is 28.",
+  "judge.n28": "31 + 33 = 64, not 74. The right answer is 41.",
+  "judge.n29": "54 + 15 = 69, not 61. The right answer is 46.",
+  "judge.n30": "34 + 47 = 81, not 71. The right answer is 24.",
+  "judge.n31": "58 + 37 = 95, not 85. The right answer is 48.",
+  "judge.n32": "36 + 65 = 101, not 91. The right answer is 26.",
+  "judge.n33": "49 + 15 = 64, not 54. The right answer is 39.",
+  "judge.n34": "25 + 13 = 38, not 48. The right answer is 35.",
+  "judge.n35": "40 + 24 = 64, the first number.",
+  "judge.n36": "61 + 19 = 80, not 70. The right answer is 51.",
+  "judge.n37": "56 + 31 = 87, not 77. The right answer is 46.",
+  "judge.n38": "42 + 14 = 56, not 52. The right answer is 38.",
+  "judge.n39": "46 + 49 = 95, the first number.",
+  "judge.n40": "62 + 15 = 77, not 87. The right answer is 72.",
+  "judge.n41": "67 + 17 = 84, the first number.",
+  "judge.n42": "39 + 13 = 52, not 62. The right answer is 49.",
+  "judge.n43": "27 + 53 = 80, not 90. The right answer is 37.",
+  "judge.n44": "53 + 25 = 78, not 72. The right answer is 47.",
+  "judge.n45": "21 + 45 = 66, not 76. The right answer is 31."
+ }
+}

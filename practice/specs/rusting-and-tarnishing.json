@@ -1,0 +1,963 @@
+{
+ "topic": "rusting-and-tarnishing",
+ "understand": {
+  "rust": "rust is a new substance: iron joined with oxygen and water; it is brown, weak and flaky",
+  "three": "it needs all three: iron, oxygen and water; salt speeds it up",
+  "only": "only iron and steel rust; copper turns brown and green, silver turns black: that is tarnish; gold stays bright",
+  "shield": "tarnish on copper is tight and shields what is under it; rust flakes off, so it goes on",
+  "weight": "a rusted nail with all its rust weighs more than before",
+  "stop": "paint, oil, zinc or keeping it dry holds water and air off",
+  "safe": "rusty things can be sharp: look, do not touch"
+ },
+ "can": {
+  "coat": {
+   "claim": "recognize",
+   "does": "tells what can rust, what tarnishes and what does neither"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains and predicts rust from iron, oxygen and water"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "reads a made-up test and finds the fair comparison"
+  },
+  "keep": {
+   "claim": "transfer",
+   "does": "gives advice that keeps a steel thing from rusting"
+  }
+ },
+ "errors": {
+  "all-metals-rust": {
+   "looks": "says that copper, silver or some other thing rusts",
+   "suggests": "the word rust is used for each brown coat",
+   "next": "ask: is there iron in it?"
+  },
+  "all-coats-are-alike": {
+   "looks": "mixes up rust and tarnish",
+   "suggests": "both dull a metal",
+   "next": "compare the colors: iron brown and flaky, copper green, silver black"
+  },
+  "misses-the-iron": {
+   "looks": "does not see that steel is mostly iron",
+   "suggests": "steel has another name and often a coat",
+   "next": "say: steel is iron with a little carbon"
+  },
+  "misses-the-coat": {
+   "looks": "thinks that such a metal never changes",
+   "suggests": "may know it only when it is polished",
+   "next": "look at pictures of an old copper roof"
+  },
+  "water-or-air-alone": {
+   "looks": "forgets one of the three things rust needs",
+   "suggests": "rust is seen after rain, so water gets the blame",
+   "next": "count on three fingers: iron, oxygen, water"
+  },
+  "rust-eats-iron": {
+   "looks": "says that a rusted nail weighs less",
+   "suggests": "it looks eaten; a third of older students say so",
+   "next": "ask: what joined the iron?"
+  },
+  "rust-was-there": {
+   "looks": "says that rust was inside before, or grows like a mold",
+   "suggests": "it seems to come out",
+   "next": "ask: where do air and water meet the iron?"
+  },
+  "rust-is-dirt": {
+   "looks": "takes rust or tarnish for dirt",
+   "suggests": "it rubs off a little",
+   "next": "ask: what is it made of?"
+  },
+  "unfair-test": {
+   "looks": "takes a test for fair in which two things differ",
+   "suggests": "sees the result first",
+   "next": "ask: what else was different?"
+  },
+  "touches-rusty-things": {
+   "looks": "would handle a rusty nail or hide a wound",
+   "suggests": "it looks harmless",
+   "next": "say: leave it, tell a grown-up; any stab is shown at once"
+  },
+  "does-not-use-the-text": {
+   "looks": "picks something that does not follow",
+   "suggests": "may be guessing",
+   "next": "read again: where are iron, oxygen and water here?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "rust-or-another-coat",
+   "can": "coat",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "coat",
+    "groups": {
+     "r": "it can rust",
+     "t": "another coat grows, not rust",
+     "n": "no rust, and no other metal coat"
+    },
+    "items": [
+     {
+      "t": "a plain iron nail",
+      "g": "r",
+      "e": {
+       "t": "all-coats-are-alike",
+       "n": "misses-the-iron"
+      }
+     },
+     {
+      "t": "the steel chain of an old bike",
+      "g": "r",
+      "e": {
+       "t": "all-coats-are-alike",
+       "n": "misses-the-iron"
+      }
+     },
+     {
+      "t": "a cast-iron frying pan",
+      "g": "r",
+      "e": {
+       "t": "all-coats-are-alike",
+       "n": "misses-the-iron"
+      }
+     },
+     {
+      "t": "a steel bridge with worn paint",
+      "g": "r",
+      "e": {
+       "t": "all-coats-are-alike",
+       "n": "misses-the-iron"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "a tin can with a deep scratch",
+      "g": "r",
+      "e": {
+       "t": "all-coats-are-alike",
+       "n": "misses-the-iron"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "a plain steel paper clip, its coat rubbed off",
+      "g": "r",
+      "e": {
+       "t": "all-coats-are-alike",
+       "n": "misses-the-iron"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "railroad tracks",
+      "g": "r",
+      "e": {
+       "t": "all-coats-are-alike",
+       "n": "misses-the-iron"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "a horseshoe in a wet field",
+      "g": "r",
+      "e": {
+       "t": "all-coats-are-alike",
+       "n": "misses-the-iron"
+      }
+     },
+     {
+      "t": "the blade of an old garden shovel",
+      "g": "r",
+      "e": {
+       "t": "all-coats-are-alike",
+       "n": "misses-the-iron"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "a ship's anchor",
+      "g": "r",
+      "e": {
+       "t": "all-coats-are-alike",
+       "n": "misses-the-iron"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "a barbed-wire fence with its zinc worn off",
+      "g": "r",
+      "e": {
+       "t": "all-coats-are-alike",
+       "n": "misses-the-iron"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "the steel hoops of an old barrel",
+      "g": "r",
+      "e": {
+       "t": "all-coats-are-alike",
+       "n": "misses-the-iron"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "a copper roof",
+      "g": "t",
+      "e": {
+       "r": "all-metals-rust",
+       "n": "misses-the-coat"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "a silver spoon",
+      "g": "t",
+      "e": {
+       "r": "all-metals-rust",
+       "n": "misses-the-coat"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "a bronze bell",
+      "g": "t",
+      "e": {
+       "r": "all-metals-rust",
+       "n": "misses-the-coat"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "a brass doorknob",
+      "g": "t",
+      "e": {
+       "r": "all-metals-rust",
+       "n": "misses-the-coat"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "the skin of the Statue of Liberty",
+      "g": "t",
+      "e": {
+       "r": "all-metals-rust",
+       "n": "misses-the-coat"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "a silver ring in a drawer",
+      "g": "t",
+      "e": {
+       "r": "all-metals-rust",
+       "n": "misses-the-coat"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "a copper pipe",
+      "g": "t",
+      "e": {
+       "r": "all-metals-rust",
+       "n": "misses-the-coat"
+      }
+     },
+     {
+      "t": "a brass trumpet without lacquer",
+      "g": "t",
+      "e": {
+       "r": "all-metals-rust",
+       "n": "misses-the-coat"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "a bronze statue in a park",
+      "g": "t",
+      "e": {
+       "r": "all-metals-rust",
+       "n": "misses-the-coat"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "a silver cup from a race",
+      "g": "t",
+      "e": {
+       "r": "all-metals-rust",
+       "n": "misses-the-coat"
+      }
+     },
+     {
+      "t": "an old penny made of copper",
+      "g": "t",
+      "e": {
+       "r": "all-metals-rust",
+       "n": "misses-the-coat"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "a copper kettle on a shelf",
+      "g": "t",
+      "e": {
+       "r": "all-metals-rust",
+       "n": "misses-the-coat"
+      }
+     },
+     {
+      "t": "a glass bottle",
+      "g": "n",
+      "e": {
+       "r": "all-metals-rust",
+       "t": "all-coats-are-alike"
+      }
+     },
+     {
+      "t": "a plastic bucket",
+      "g": "n",
+      "e": {
+       "r": "all-metals-rust",
+       "t": "all-coats-are-alike"
+      }
+     },
+     {
+      "t": "a clay flowerpot",
+      "g": "n",
+      "e": {
+       "r": "all-metals-rust",
+       "t": "all-coats-are-alike"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "a wooden spoon",
+      "g": "n",
+      "e": {
+       "r": "all-metals-rust",
+       "t": "all-coats-are-alike"
+      }
+     },
+     {
+      "t": "a rubber boot",
+      "g": "n",
+      "e": {
+       "r": "all-metals-rust",
+       "t": "all-coats-are-alike"
+      }
+     },
+     {
+      "t": "a china plate",
+      "g": "n",
+      "e": {
+       "r": "all-metals-rust",
+       "t": "all-coats-are-alike"
+      }
+     },
+     {
+      "t": "a brown leather belt",
+      "g": "n",
+      "e": {
+       "r": "all-metals-rust",
+       "t": "all-coats-are-alike"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "a red brick",
+      "g": "n",
+      "e": {
+       "r": "all-metals-rust",
+       "t": "all-coats-are-alike"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "a wool scarf",
+      "g": "n",
+      "e": {
+       "r": "all-metals-rust",
+       "t": "all-coats-are-alike"
+      }
+     },
+     {
+      "t": "a cardboard box",
+      "g": "n",
+      "e": {
+       "r": "all-metals-rust",
+       "t": "all-coats-are-alike"
+      }
+     },
+     {
+      "t": "a pebble from the river",
+      "g": "n",
+      "e": {
+       "r": "all-metals-rust",
+       "t": "all-coats-are-alike"
+      }
+     },
+     {
+      "t": "a candle",
+      "g": "n",
+      "e": {
+       "r": "all-metals-rust",
+       "t": "all-coats-are-alike"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "iron-oxygen-water",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "rust",
+    "items": [
+     {
+      "id": "q1",
+      "show": "Three nails in a lab: one in dry air, one in damp air, one under oil. A week goes by.",
+      "a": "The one in damp air",
+      "no": {
+       "The one in dry air": "water-or-air-alone",
+       "The one under oil": "water-or-air-alone"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "A nail lies in water that was boiled to drive out the air. A layer of oil keeps new air out.",
+      "a": "Hardly any rust",
+      "no": {
+       "More rust than all others": "water-or-air-alone",
+       "Green all over": "all-coats-are-alike"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "A steel tool is left in the desert. After years it looks nearly new.",
+      "a": "Water",
+      "no": {
+       "The iron": "misses-the-iron",
+       "Fresh air": "water-or-air-alone"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "Two steel gates of one age: one by the sea, one far inland. The one by the sea is much rustier.",
+      "a": "Salt speeds rust up.",
+      "no": {
+       "Waves scrape the gate.": "does-not-use-the-text",
+       "Sea air has no oxygen.": "water-or-air-alone"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "A nail is weighed. It rusts, and nothing falls off. It is weighed again.",
+      "a": "A bit more",
+      "no": {
+       "A bit less": "rust-eats-iron",
+       "Nothing at all": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "Ed says: \"The rust was inside the nail all the time and came out.\"",
+      "a": "Rust is made at the surface.",
+      "no": {
+       "Yes, nails are filled with it.": "rust-was-there",
+       "Yes, each metal has some.": "rust-was-there"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "Fay says: \"Rust is brown dirt. Just wash it off.\"",
+      "a": "Rust is iron turned into new stuff.",
+      "no": {
+       "Soap changes it back to iron.": "rust-is-dirt",
+       "It is mud from the rain.": "rust-is-dirt"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "The paint on a steel gate has a scratch. A brown spot grows there, also under the paint.",
+      "a": "Air and water got in.",
+      "no": {
+       "The paint turned to rust.": "does-not-use-the-text",
+       "The scratch let iron out.": "rust-was-there"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "Copper roofs turn green, and then they last for hundreds of years.",
+      "a": "It shields the copper below.",
+      "no": {
+       "It eats up the copper.": "all-coats-are-alike",
+       "It turns copper into iron.": "all-coats-are-alike"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "A rusty car door has a hole. A copper roof has none.",
+      "a": "It flakes off, and more iron is bare.",
+      "no": {
+       "It is a germ that spreads.": "rust-was-there",
+       "It is heavier than any roof.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "A silver spoon turned black. No water touched it.",
+      "a": "Sulfur",
+      "no": {
+       "House dust": "rust-is-dirt",
+       "Sunlight": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "A gold coin lay in the sea for 300 years. It shines.",
+      "a": "Gold hardly reacts.",
+      "no": {
+       "Gold is painted.": "does-not-use-the-text",
+       "Salt water cleans rust.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "An aluminum window frame stands in the rain for years. It does not turn brown.",
+      "a": "It has no iron in it.",
+      "no": {
+       "Windows are kept clean.": "rust-is-dirt",
+       "Air cannot reach a frame.": "water-or-air-alone"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "A bike chain gets a drop of oil each month.",
+      "a": "It keeps water and air off.",
+      "no": {
+       "It turns the rust back to steel.": "rust-is-dirt",
+       "It makes the chain cold.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "Steel buckets are often dipped in zinc.",
+      "a": "It takes the attack itself.",
+      "no": {
+       "It makes the steel sweet.": "does-not-use-the-text",
+       "It is a kind of rust.": "all-coats-are-alike"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "Stainless steel forks hold iron, and yet they stay bright.",
+      "a": "A thin coat from chromium",
+      "no": {
+       "Washing and drying them each day": "rust-is-dirt",
+       "A layer of clear glass": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "Rust colors a rock on Mars red.",
+      "a": "There is iron in it.",
+      "no": {
+       "A nail lies on it.": "does-not-use-the-text",
+       "It is a hot rock.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "A steel ship lies in deep, cold water with hardly any oxygen.",
+      "a": "Slowly",
+      "no": {
+       "At once": "water-or-air-alone",
+       "Never, water cleans it": "rust-is-dirt"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "In a lab, a heap of fine steel threads rusts in days. A thick steel bar of the same weight takes far longer.",
+      "a": "Thin threads have more surface.",
+      "no": {
+       "Threads are always softer than a bar.": "does-not-use-the-text",
+       "The bar has no iron in it.": "misses-the-iron"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "Ann keeps her skates in a wet bag. Bo wipes his dry.",
+      "a": "Ann's are browner.",
+      "no": {
+       "Bo's are browner.": "water-or-air-alone",
+       "Both are green.": "all-coats-are-alike"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "Iron ore is rock with iron and oxygen joined. In a very hot furnace, coal takes the oxygen away.",
+      "a": "Iron",
+      "no": {
+       "Rust": "does-not-use-the-text",
+       "Copper": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "Polish makes a black silver cup bright. Each time the cup gets a tiny bit thinner.",
+      "a": "The black layer held some silver.",
+      "no": {
+       "Polish turns silver into water.": "does-not-use-the-text",
+       "The cup was only dusty.": "rust-is-dirt"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "The Statue of Liberty was brown when it was new. About twenty years later it was green.",
+      "a": "New stuff made from its copper",
+      "no": {
+       "Green paint that the city put on": "rust-is-dirt",
+       "Moss that grows on metal": "rust-is-dirt"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "A test: nail A is wet and warm, nail B is dry and cold. A rusts more.",
+      "a": "Nothing sure: two things differ.",
+      "no": {
+       "Water alone made the rust here.": "unfair-test",
+       "All rust needs heat.": "unfair-test"
+      }
+     },
+     {
+      "id": "q25",
+      "show": "You find a rusty nail on the path.",
+      "a": "Leave it and tell a grown-up.",
+      "no": {
+       "Pick it up by the head.": "touches-rusty-things",
+       "Kick it into the grass.": "touches-rusty-things"
+      }
+     },
+     {
+      "id": "q26",
+      "show": "A rusty nail went through Lou's shoe into the foot.",
+      "a": "Tell a grown-up at once.",
+      "no": {
+       "Wait until it hurts more.": "touches-rusty-things",
+       "Hide it, it is only small.": "touches-rusty-things"
+      }
+     },
+     {
+      "id": "q27",
+      "show": "An iron pan is washed and left wet in the sink overnight.",
+      "a": "Orange spots of rust",
+      "no": {
+       "A green coat": "all-coats-are-alike",
+       "A black silver coat": "all-coats-are-alike"
+      }
+     },
+     {
+      "id": "q28",
+      "show": "A cook dries the iron pan and rubs it with oil.",
+      "a": "So that no water sits on it",
+      "no": {
+       "So that the pan gets lighter": "does-not-use-the-text",
+       "So that the iron turns to steel": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q29",
+      "show": "Old bridges are painted again and again.",
+      "a": "Rust would weaken the steel.",
+      "no": {
+       "The steel would turn green like copper.": "all-coats-are-alike",
+       "The bridge would melt.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q30",
+      "show": "Rust and burning are alike in one way.",
+      "a": "Oxygen joins something.",
+      "no": {
+       "Both make a bright flame.": "does-not-use-the-text",
+       "Both need a match.": "does-not-use-the-text"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-rust-notebook",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "day 7: cup A dry air, no rust; cup B wet paper, brown spots; cup C wet paper with salt, brown all over",
+      "fair": "A and B differ only in water; B and C differ only in salt",
+      "bad": "A and C differ in two things",
+      "next": "a cup with salt and no water"
+     },
+     {
+      "t": "day 7: nail A painted, no rust; nail B painted with a scratch, rust at the scratch; nail C bare, rust all over; all three stood in the rain",
+      "fair": "A and B differ only in the scratch; A and C only in the paint",
+      "bad": "none; but there is only one nail of each, so chance may play a part",
+      "next": "three nails of each kind"
+     },
+     {
+      "t": "day 7: nail A in the wet garden, brown; nail B in the dry kitchen, bright; A was old, B was new",
+      "fair": "no pair is fair",
+      "bad": "A and B differ in water, place and age",
+      "next": "two new nails, one wet and one dry, in one room"
+     }
+    ]
+   },
+   "materials": "paper and pencil | no real nails",
+   "setup": "say: these are notes from a made-up lab; all nails are plain iron | write them out as a table: {t}",
+   "ask": "ask: which two can be compared fairly, to learn one thing? | answer: {fair} | ask: which pair is not fair, and why? | answer: {bad} | ask: what does the table show, and what does it not show? | your child plans one more test for the lab | one idea: {next}",
+   "watch": [
+    {
+     "see": "looks for pairs in which only one thing differs",
+     "means": "has the idea of a fair test",
+     "next": "ask: how many nails of each would you want?"
+    },
+    {
+     "see": "says that water makes rust",
+     "means": "half of it: air was there too",
+     "next": "ask: how could the lab keep the air away?"
+    },
+    {
+     "see": "goes by the brownest one",
+     "means": "reads the result, not the plan",
+     "next": "ask: what was different about it? count the things"
+    },
+    {
+     "see": "wants to try it at home",
+     "means": "a good wish",
+     "next": "draw the plan now; watch a real gate or a chain outdoors over some weeks without touching it"
+    }
+   ],
+   "safety": "table work with paper only: nobody tests real metal at home"
+  },
+  {
+   "id": "rust-watch",
+   "can": "coat",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "where": [
+      "a playground or a park",
+      "a street with fences, bikes and signs",
+      "a photo book, or pictures of old bridges, ships and roofs"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "place: {where} | outdoors you go together and keep to the path",
+   "ask": "find three metal things that have changed and draw them | write the color of each coat | ask: is there iron in it? how can you tell? brown and flaky means iron or steel; green means copper or bronze | ask: where on the thing did it begin? edges, screws, scratches, places where water stays | find one metal thing with no rust: what protects it?",
+   "watch": [
+    {
+     "see": "looks for places where water stays",
+     "means": "thinks of what rust needs",
+     "next": "ask: what would you change about the thing?"
+    },
+    {
+     "see": "calls a brown wall or brown paint rust",
+     "means": "goes by color",
+     "next": "ask: is it metal? is the brown stuff flaky?"
+    },
+    {
+     "see": "says that all metals rust",
+     "means": "a common idea",
+     "next": "look for a gutter, a coin or a window frame that is not brown"
+    },
+    {
+     "see": "wants to scratch or pick at it",
+     "means": "curious hands",
+     "next": "say: we look; flakes and edges can cut"
+    }
+   ],
+   "safety": "look only: rusty things are not touched, climbed or picked up; they can be sharp | a nail or a can on the ground: leave it, a grown-up clears it away | a cut or a stab: tell a grown-up at once, who washes it and calls the doctor about tetanus shots | keep away from the street"
+  },
+  {
+   "id": "advice-for-the-owner",
+   "can": "keep",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a bike that stands outdoors all winter",
+      "tip": "dry place or a roof, wiped dry, oil on the chain, paint on scratches",
+      "no": "a tight plastic wrap with water inside keeps it wet"
+     },
+     {
+      "w": "an iron gate by the sea",
+      "tip": "good paint, scratches mended soon, salt rinsed off with clean water",
+      "no": "once painted does not last forever"
+     },
+     {
+      "w": "a set of garden tools",
+      "tip": "dirt off, wiped dry, a thin coat of oil, hung up in a dry shed",
+      "no": "damp soil on the blade holds the water there"
+     },
+     {
+      "w": "a silver spoon and a copper bowl on a shelf",
+      "tip": "silver in a closed bag or box, since sulfur in the air blackens it; the copper coat does no harm",
+      "no": "paint would spoil them, and they cannot rust anyway"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you play the owner of {w} | you know nothing about rust",
+   "ask": "your child asks you three questions about the thing, then gives you advice | each piece of advice says what it keeps away: water, air or salt | some good advice: {tip} | say yes to a bad idea and let your child object | the bad idea: {no} | last: your child draws a small sign for the owner",
+   "watch": [
+    {
+     "see": "says what each step keeps away",
+     "means": "uses the three things rust needs",
+     "next": "ask: what if you could do only one of them?"
+    },
+    {
+     "see": "asks what it is made of",
+     "means": "the best first question",
+     "next": "ask: and what if the owner does not know?"
+    },
+    {
+     "see": "says only clean it",
+     "means": "may take rust for dirt",
+     "next": "ask: will it be back next month? why?"
+    },
+    {
+     "see": "gives the same advice for every metal",
+     "means": "mixes rust and tarnish",
+     "next": "ask: can silver rust?"
+    }
+   ],
+   "safety": "talk and drawing only: a grown-up does any oiling, painting or work on tools"
+  }
+ ],
+ "left_out": {
+  "nails or steel wool in cups at home": "sharp points and splinters; steel wool with vinegar in a closed jar can build up gas; made-up notes teach the fair test",
+  "cleaning coins": "no mixing of household chemicals",
+  "oxidation as a word": "later"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rust",
+  "https://en.wikipedia.org/wiki/Tarnish",
+  "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+  "https://www.curriculumtopicstudy2.org/152-153",
+  "https://edu.rsc.org/resources/students-ideas-about-open-system-chemical-events-beyond-appearances/4017791.article",
+  "https://en.wikipedia.org/wiki/Stainless_steel"
+ ],
+ "lines": {
+  "coat": "left in damp air for years: what happens to it?",
+  "coat.r": "there is iron in it, and rust is what iron becomes with oxygen and water",
+  "coat.t": "it is a metal without iron; it can grow a dull or colored coat, but that is not rust",
+  "coat.n": "it is no metal",
+  "coat.r4": "where the paint is gone, air and water reach the steel",
+  "coat.r5": "a tin can is steel under a thin coat of tin",
+  "coat.r6": "steel is mostly iron",
+  "coat.r7": "they are steel; where no train runs, they turn brown",
+  "coat.r9": "it is steel",
+  "coat.r10": "it is steel or iron, and salt water speeds it up",
+  "coat.r11": "the zinc protected the steel; now it is bare",
+  "coat.r12": "the hoops are bare steel, and rain sits on them",
+  "coat.r13": "it turns brown and later green",
+  "coat.r14": "it turns yellowish and then black, from sulfur in the air",
+  "coat.r15": "bronze is copper and tin",
+  "coat.r16": "brass is copper and zinc",
+  "coat.r17": "it is copper, once brown and now green",
+  "coat.r18": "air gets into a drawer too",
+  "coat.r20": "bare brass goes dull",
+  "coat.r21": "its coat is brown or green",
+  "coat.r23": "it goes brown, and in wet places green",
+  "coat.r27": "clay is no metal; its red color does come from rust-like stuff that was in the clay",
+  "coat.r31": "its brown color has nothing to do with rust",
+  "coat.r32": "iron stuff in the clay made it red; that happened long ago, and no iron metal is in it",
+  "rust.q1": "which one is brown?",
+  "rust.q1.why": "rust needs iron, oxygen and water; only the damp nail had all three",
+  "rust.q2": "what does it look like after a week?",
+  "rust.q2.why": "there is water but hardly any oxygen",
+  "rust.q3": "what was missing?",
+  "rust.q3.why": "dry air has oxygen, but rust needs water as well",
+  "rust.q4": "why?",
+  "rust.q4.why": "salt water and salty spray make iron rust faster",
+  "rust.q5": "what does the scale show?",
+  "rust.q5.why": "oxygen and water joined the iron, and their weight counts",
+  "rust.q6": "what is right?",
+  "rust.q6.why": "bare iron meets air and water there, and new stuff forms",
+  "rust.q7": "what is right?",
+  "rust.q7.why": "washing takes off loose bits; the iron in them is lost to the nail",
+  "rust.q8": "why there?",
+  "rust.q8.why": "paint works as long as it has no gap; rust lets water through and creeps on",
+  "rust.q9": "what does the green coat do?",
+  "rust.q9.why": "the green coat is tight; rust is loose and flaky and shields nothing",
+  "rust.q10": "what is different about rust?",
+  "rust.q10.why": "a loose crust lets air and water through to the next layer",
+  "rust.q11": "what in the air did it?",
+  "rust.q11.why": "a little sulfur gas in the air joins with silver; eggs and rubber give off sulfur too",
+  "rust.q12": "why?",
+  "rust.q12.why": "gold does not join with oxygen, water or salt",
+  "rust.q13": "why?",
+  "rust.q13.why": "aluminum gets a thin, tight, clear coat at once, which shields it",
+  "rust.q14": "how does the oil help?",
+  "rust.q14.why": "the same idea as paint: keep the three apart; it also helps the chain to run",
+  "rust.q15": "what does the zinc do?",
+  "rust.q15.why": "it covers the steel, and even at a scratch the zinc reacts first",
+  "rust.q16": "what protects them?",
+  "rust.q16.why": "the chromium in the steel joins with oxygen and makes a tight coat nobody can see",
+  "rust.q17": "what does that tell about the rock?",
+  "rust.q17.why": "rust-red substances are iron joined with oxygen",
+  "rust.q18": "how fast does it rust there?",
+  "rust.q18.why": "little oxygen means slow rust, though there is plenty of water",
+  "rust.q19": "why?",
+  "rust.q19.why": "air and water can only reach the outside",
+  "rust.q20": "what will the blades look like in spring?",
+  "rust.q20.why": "water stayed on Ann's blades, and air was there too",
+  "rust.q21": "what comes out?",
+  "rust.q21.why": "a chemical change can be turned back by another one; washing cannot do that",
+  "rust.q22": "why?",
+  "rust.q22.why": "the black stuff is made of silver and sulfur; it is rubbed off",
+  "rust.q23": "what is the green?",
+  "rust.q23.why": "air, water and other substances in the air changed the outside of the copper",
+  "rust.q24": "what does the test prove about water?",
+  "rust.q24.why": "in a fair test only one thing differs",
+  "rust.q25": "what do you do?",
+  "rust.q25.why": "a sharp point can go through skin and shoe; a grown-up clears it away",
+  "rust.q26": "what is right?",
+  "rust.q26.why": "a grown-up washes it and calls the doctor: germs in dirt can cause tetanus, not the rust itself",
+  "rust.q27": "what is on it in the morning?",
+  "rust.q27.why": "iron, water and air were together all night",
+  "rust.q28": "why?",
+  "rust.q28.why": "the oil keeps water and air away from the iron",
+  "rust.q29": "what would happen without the paint?",
+  "rust.q29.why": "rust is weak and crumbly; it replaces strong steel",
+  "rust.q30": "which way?",
+  "rust.q30.why": "rusting is slow and burning is fast; in both, oxygen joins in"
+ }
+}

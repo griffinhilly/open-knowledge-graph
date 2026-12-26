@@ -1,0 +1,194 @@
+{
+ "title": "Hundreds, tens and ones",
+ "intro": "Your child is learning that what a digit is worth depends on its place. Ten ones make a ten, ten tens make a hundred and ten hundreds make a thousand.",
+ "errors": {
+  "goes-the-wrong-way": {
+   "means": "Your child counts back where the row goes on, or on where it goes back. Your child may have read the row from the right.",
+   "next": "Read the row aloud from the left."
+  },
+  "gives-the-step": {
+   "means": "Your child types 1. Your child may have answered how much is added.",
+   "next": "Say, \"Yes, that is the step. Which number stands there?\""
+  },
+  "says-the-digit": {
+   "means": "Your child says 2 when the hundreds or tens changed by 2. Your child may read the digit, not its worth.",
+   "next": "Ask, \"Two what?\""
+  },
+  "one-place-off": {
+   "means": "Your child mixes up 2, 20 and 200. Your child may mix up the places.",
+   "next": "Cover all digits but the one that changed and ask, \"Which place is it?\""
+  },
+  "stops-before-the-end": {
+   "means": "Your child says that two amounts are the same when they are not. Your child may stop after the first kind.",
+   "next": "Write both as plain numbers."
+  },
+  "does-not-trade-ten-for-one": {
+   "means": "Your child goes by how many pieces there are, or by the first word. Your child may not trade ten tens for a hundred.",
+   "next": "Ask, \"How many tens make one hundred?\""
+  }
+ },
+ "tasks": {
+  "past-the-full-hundred": {
+   "title": "Past the full hundred",
+   "about": "This checks whether your child can count on and back past a full ten or hundred."
+  },
+  "one-digit-changed": {
+   "title": "One digit changed",
+   "about": "This checks whether your child can say how much a changed digit adds or takes."
+  },
+  "which-heap-is-more": {
+   "title": "Which is more?",
+   "about": "This checks whether your child can compare amounts packed in different ways."
+  },
+  "kim-and-ben": {
+   "title": "Kim and Ben",
+   "materials": "Paper strips of ten squares and squares of a hundred, or paper and pencil.",
+   "setup": "Write {n}. Tell your child, \"Kim says there are {d} tens in {n}. Ben says no, there are {a}.\"",
+   "say": "Ask, \"What does Kim mean? What does Ben mean? Is one of them wrong?\" Your child shows both with paper or a drawing. Ask, \"How could each say it so that the other agrees?\" Answer: both are right, to two questions. Kim reads the tens place: {x}. Ben counts all full tens, also those inside the hundreds: {y}.",
+   "watch": [
+    {
+     "see": "Says that both are right and why.",
+     "means": "Your child may keep the two questions apart.",
+     "next": "Ask, \"How many full tens are in 1,000?\""
+    },
+    {
+     "see": "Takes Kim's side.",
+     "means": "Your child may see only the tens digit.",
+     "next": "Ask, \"Are there no tens in a hundred?\""
+    },
+    {
+     "see": "Takes Ben's side.",
+     "means": "Your child may think that the tens place counts all tens.",
+     "next": "Ask, \"What does the digit in the tens place tell?\""
+    },
+    {
+     "see": "Says {n} tens.",
+     "means": "Your child may mix up tens and ones.",
+     "next": "Ask, \"How many ones are in one ten?\""
+    }
+   ]
+  },
+  "how-many-squares": {
+   "title": "How many squares?",
+   "materials": "Squared paper, at least 31 squares wide and 16 high. Colored pencils.",
+   "setup": "Draw a box on the squared paper, {w} squares wide and {h} squares high.",
+   "say": "Ask, \"About how many squares are in it? Write your guess.\" Say, \"Ring as many big blocks of 10 by 10 as you can, then strips of ten, then count the single squares.\" Ask, \"How many hundreds, tens and ones? Can you trade? How near was your guess?\" Answer: {x}. After trading: {y}, which is {n}.",
+   "watch": [
+    {
+     "see": "Starts with the big blocks.",
+     "means": "Your child may see that hundreds save counting.",
+     "next": "Ask, \"How many strips would one block be?\""
+    },
+    {
+     "see": "Counts every square.",
+     "means": "This takes long, and a slip is likely.",
+     "next": "Ring one block of ten by ten together and ask, \"How many are inside?\""
+    },
+    {
+     "see": "Rings in another way.",
+     "means": "That is right if every square is counted once.",
+     "next": "Ask, \"Do you get the same number?\""
+    },
+    {
+     "see": "Leaves more than nine tens or ones as they are.",
+     "means": "The amount is right, but it is not yet a plain number.",
+     "next": "Ask, \"What can you trade ten of them for?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "change": "By how much did the number change? Tap one. Then tap the check mark.",
+  "change.n01": "The tens go from 6 to 4, so it is 20 less.",
+  "change.n02": "The tens go from 8 to 6, so it is 20 less.",
+  "change.n03": "The hundreds go from 5 to 3, so it is 200 less.",
+  "change.n04": "The hundreds go from 4 to 2, so it is 200 less.",
+  "change.n05": "The tens go from 5 to 7, so it is 20 more.",
+  "change.n06": "The ones go from 7 to 9, so it is 2 more.",
+  "change.n07": "The ones go from 6 to 4, so it is 2 less.",
+  "change.n08": "The ones go from 1 to 3, so it is 2 more.",
+  "change.n09": "The ones go from 1 to 3, so it is 2 more.",
+  "change.n10": "The hundreds go from 8 to 6, so it is 200 less.",
+  "change.n11": "The ones go from 3 to 1, so it is 2 less.",
+  "change.n12": "The hundreds go from 5 to 3, so it is 200 less.",
+  "change.n13": "The hundreds go from 3 to 5, so it is 200 more.",
+  "change.n14": "The hundreds go from 7 to 9, so it is 200 more.",
+  "change.n15": "The tens go from 1 to 3, so it is 20 more.",
+  "change.n16": "The ones go from 2 to 4, so it is 2 more.",
+  "change.n17": "The ones go from 5 to 7, so it is 2 more.",
+  "change.n18": "The tens go from 2 to 4, so it is 20 more.",
+  "change.n19": "The ones go from 7 to 5, so it is 2 less.",
+  "change.n20": "The tens go from 7 to 5, so it is 20 less.",
+  "change.n21": "The ones go from 0 to 2, so it is 2 more.",
+  "change.n22": "The hundreds go from 4 to 6, so it is 200 more.",
+  "change.n23": "The tens go from 6 to 8, so it is 20 more.",
+  "change.n24": "The ones go from 5 to 3, so it is 2 less.",
+  "change.n25": "The ones go from 9 to 7, so it is 2 less.",
+  "change.n26": "The hundreds go from 3 to 1, so it is 200 less.",
+  "change.n27": "The tens go from 4 to 6, so it is 20 more.",
+  "change.n28": "The tens go from 5 to 3, so it is 20 less.",
+  "change.n29": "The tens go from 8 to 6, so it is 20 less.",
+  "change.n30": "The hundreds go from 1 to 3, so it is 200 more.",
+  "change.n31": "The tens go from 7 to 5, so it is 20 less.",
+  "change.n32": "The hundreds go from 8 to 6, so it is 200 less.",
+  "change.n33": "The ones go from 3 to 5, so it is 2 more.",
+  "change.n34": "The tens go from 5 to 3, so it is 20 less.",
+  "change.n35": "The ones go from 2 to 0, so it is 2 less.",
+  "change.n36": "The tens go from 7 to 9, so it is 20 more.",
+  "change.n37": "The hundreds go from 3 to 5, so it is 200 more.",
+  "change.n38": "The hundreds go from 1 to 3, so it is 200 more.",
+  "change.n39": "The tens go from 6 to 8, so it is 20 more.",
+  "change.n40": "The hundreds go from 4 to 6, so it is 200 more.",
+  "change.n41": "The ones go from 6 to 8, so it is 2 more.",
+  "change.n42": "The ones go from 8 to 6, so it is 2 less.",
+  "change.n43": "The hundreds go from 4 to 6, so it is 200 more.",
+  "change.n44": "The hundreds go from 3 to 1, so it is 200 less.",
+  "change.n45": "The tens go from 0 to 2, so it is 20 more.",
+  "more": "Which is more? Tap one. Then tap the check mark.",
+  "more.n01": "The first is 600. The second is 600.",
+  "more.n02": "The first is 770. The second is 800.",
+  "more.n03": "The first is 644. The second is 634.",
+  "more.n04": "The first is 592. The second is 582.",
+  "more.n05": "The first is 790. The second is 790.",
+  "more.n06": "The first is 900. The second is 970.",
+  "more.n07": "The first is 350. The second is 300.",
+  "more.n08": "The first is 310. The second is 320.",
+  "more.n09": "The first is 550. The second is 500.",
+  "more.n10": "The first is 900. The second is 890.",
+  "more.n11": "The first is 849. The second is 849.",
+  "more.n12": "The first is 430. The second is 430.",
+  "more.n13": "The first is 584. The second is 594.",
+  "more.n14": "The first is 580. The second is 590.",
+  "more.n15": "The first is 847. The second is 847.",
+  "more.n16": "The first is 230. The second is 250.",
+  "more.n17": "The first is 780. The second is 770.",
+  "more.n18": "The first is 500. The second is 500.",
+  "more.n19": "The first is 790. The second is 800.",
+  "more.n20": "The first is 700. The second is 700.",
+  "more.n21": "The first is 143. The second is 153.",
+  "more.n22": "The first is 630. The second is 610.",
+  "more.n23": "The first is 370. The second is 370.",
+  "more.n24": "The first is 774. The second is 774.",
+  "more.n25": "The first is 300. The second is 300.",
+  "more.n26": "The first is 680. The second is 600.",
+  "more.n27": "The first is 450. The second is 440.",
+  "more.n28": "The first is 300. The second is 300.",
+  "more.n29": "The first is 700. The second is 730.",
+  "more.n30": "The first is 853. The second is 843.",
+  "more.n31": "The first is 270. The second is 240.",
+  "more.n32": "The first is 260. The second is 300.",
+  "more.n33": "The first is 621. The second is 631.",
+  "more.n34": "The first is 188. The second is 198.",
+  "more.n35": "The first is 700. The second is 740.",
+  "more.n36": "The first is 360. The second is 360.",
+  "more.n37": "The first is 696. The second is 696.",
+  "more.n38": "The first is 700. The second is 690.",
+  "more.n39": "The first is 499. The second is 489.",
+  "more.n40": "The first is 530. The second is 530.",
+  "more.n41": "The first is 252. The second is 242.",
+  "more.n42": "The first is 400. The second is 330.",
+  "more.n43": "The first is 277. The second is 277.",
+  "more.n44": "The first is 994. The second is 984.",
+  "more.n45": "The first is 560. The second is 540."
+ }
+}

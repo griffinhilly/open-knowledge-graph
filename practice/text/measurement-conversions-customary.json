@@ -1,0 +1,112 @@
+{
+ "title": "Inches, pounds, cups and gallons",
+ "intro": "Your child is learning to change between units. To a smaller unit you multiply, and to a larger unit you divide.",
+ "errors": {
+  "keeps-the-number": {
+   "means": "Your child may think that only the word changes.",
+   "next": "Draw one large unit filled with small ones."
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may not picture which unit is larger.",
+   "next": "Ask, \"Which unit is smaller?\" Of the smaller one it takes more."
+  },
+  "adds-or-takes-instead": {
+   "means": "Your child may know the number, but not what to do with it.",
+   "next": "Draw one large unit, then a second one."
+  },
+  "one-place-off": {
+   "means": "Your child may know the way but lose a place.",
+   "next": "Say the link first, then count up in that step."
+  },
+  "misses-the-slip": {
+   "means": "Your child may be checking only one of two things, the way or the number.",
+   "next": "Ask, \"More or fewer?\" Then ask, \"How many go into one?\""
+  },
+  "doubts-a-right-change": {
+   "means": "Your child may not be sure of the number that links the units.",
+   "next": "Look it up in your own table."
+  },
+  "finds-another-slip": {
+   "means": "Your child may be looking at one thing only.",
+   "next": "Ask first, \"Did the number go the right way, up or down?\""
+  }
+ },
+ "tasks": {
+  "inches-pounds-and-tons": {
+   "title": "Lengths and weights",
+   "about": "This checks whether your child can change lengths and weights both ways."
+  },
+  "cups-to-gallons": {
+   "title": "Cups to gallons",
+   "about": "This checks whether your child can change cups, pints, quarts and gallons both ways."
+  },
+  "what-did-kim-do": {
+   "title": "What did Kim do?",
+   "about": "This checks whether your child can find out what went wrong in a change of units."
+  },
+  "draw-a-gallon": {
+   "title": "Draw a gallon",
+   "materials": "A large sheet of paper and a pencil.",
+   "setup": "Your child draws one large box for a gallon, 4 quart boxes in it, 2 pint boxes in each quart and 2 cup boxes in each pint.",
+   "say": "Ask, \"How many cups are in the whole gallon?\" Then say, \"Show me {t} on your drawing. How many cups is that?\" Cover the drawing and ask, \"Can you still find it? How?\" There are 16 cups in a gallon, and the drawing shows {a} for {t}.",
+   "watch": [
+    {
+     "see": "Reads it from the boxes and says how it goes on.",
+     "means": "Your child sees how the units lie in each other.",
+     "next": "Ask, \"How many cups are in 3 gallons?\""
+    },
+    {
+     "see": "Counts all cups one by one.",
+     "means": "That is right, but slow.",
+     "next": "Ask, \"How many cups are in one quart? Use that.\""
+    },
+    {
+     "see": "Draws 4 pints in a quart.",
+     "means": "Your child may be mixing up 2 and 4.",
+     "next": "Say it aloud: 2 cups a pint, 2 pints a quart, 4 quarts a gallon."
+    },
+    {
+     "see": "Asks about ounces.",
+     "means": "Fluid ounces measure liquid, 8 to a cup. The ounces of a pound measure weight.",
+     "next": "Write them in two separate lists."
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  },
+  "more-less-or-the-same": {
+   "title": "More, less or the same?",
+   "materials": "Paper and a pencil.",
+   "setup": "Write what Kim says: {c}",
+   "say": "Ask, \"Is that so? Bring both to the same unit.\" Then your child writes one for you, true or false. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Changes one of them, then compares.",
+     "means": "Your child knows what has to come first.",
+     "next": "Ask, \"Does it matter which one you change?\""
+    },
+    {
+     "see": "Compares the bare numbers.",
+     "means": "Your child may not be looking at the units.",
+     "next": "Ask, \"Which is larger, one of the first unit or one of the second?\""
+    },
+    {
+     "see": "Chooses the larger unit each time.",
+     "means": "Your child may think that the unit decides alone.",
+     "next": "Write both in the smaller unit."
+    },
+    {
+     "see": "Mixes up the links.",
+     "means": "They have to be learned.",
+     "next": "Keep your own table beside you."
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  }
+ },
+ "lines": {
+  "did": "Kim changed the unit. What did Kim do? Tap one. Then tap the check mark.",
+  "did.right": "The number goes the right way, and the link between the units is right.",
+  "did.way": "The number goes the wrong way. A smaller unit needs a larger number, and a larger unit a smaller one.",
+  "did.num": "The number goes the right way, but the two units are linked by another number."
+ }
+}

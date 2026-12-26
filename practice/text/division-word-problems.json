@@ -1,0 +1,92 @@
+{
+ "title": "Division stories",
+ "intro": "Your child is learning that a story about equal groups has three numbers: the total, how many groups and how many in each. Finding which one is missing shows whether to multiply or divide.",
+ "errors": {
+  "repeats-a-number": {
+   "means": "It may be a guess.",
+   "next": "Ask, \"What do we want to find out?\""
+  },
+  "one-off": {
+   "means": "It may be a slip in the fact.",
+   "next": "Put the answer in and work the line out together."
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may not see that the total is already known.",
+   "next": "Ask, \"Is that for all the hours, or for one?\""
+  },
+  "adds-or-takes-instead": {
+   "means": "Your child may read a splitting story as taking away.",
+   "next": "Draw one box for each hour and share the miles out."
+  },
+  "mixes-up-groups-and-size": {
+   "means": "Your child may see the total and stop reading.",
+   "next": "Ask, \"Do we know how many are in one group?\""
+  },
+  "looks-for-what-is-told": {
+   "means": "Your child may be taking a number for something else.",
+   "next": "Ask, \"Is there a number that counts all of them?\""
+  }
+ },
+ "tasks": {
+  "how-far-in-one-hour": {
+   "title": "How far in one hour?",
+   "about": "This checks whether your child can find how much belongs to one."
+  },
+  "what-is-missing": {
+   "title": "What is missing?",
+   "about": "This checks whether your child can say which of the three numbers is missing."
+  },
+  "hide-one-of-the-three": {
+   "title": "Hide one of three",
+   "materials": "You need three slips of paper and a pencil.",
+   "setup": "Write one fact on each slip: {g} {w}, then {s} {x}, then {n} altogether.",
+   "say": "Your child hides one slip and tells a story with the other two, so that it asks for the hidden one. You say which sum finds it. Then turn the slip over. Do it for all three slips. Ask, \"When did we multiply? When did we divide? Which number stands first when we divide?\" Answer: with the total hidden it is {g} × {s} = {n}. The others are {n} ÷ {s} = {g} and {n} ÷ {g} = {s}.",
+   "watch": [
+    {
+     "see": "Gives the hidden number away in the story.",
+     "means": "Your child may be forgetting what the listener knows.",
+     "next": "Say, \"Tell it to somebody who has not seen the slips.\""
+    },
+    {
+     "see": "Asks for all together each time.",
+     "means": "Your child may know times stories best.",
+     "next": "Hide one of the small numbers yourself and tell the story."
+    },
+    {
+     "see": "Says how the three stories differ.",
+     "means": "Your child may see one picture behind all three.",
+     "next": "Let your child make up three new slips."
+    }
+   ]
+  },
+  "mend-the-sum": {
+   "title": "Mend the sum",
+   "materials": "You need paper and a pencil.",
+   "setup": "Read it out: {q} Then show what somebody wrote: {w}.",
+   "say": "Ask, \"Does that answer the question? What did this person think?\" Your child writes it as it should be and says what the answer counts. Then ask, \"What question would fit the wrong line?\" Answer: {a}. Why: {h}.",
+   "watch": [
+    {
+     "see": "Sees at once that it is wrong, but not why.",
+     "means": "Your child may be trusting the feel of it.",
+     "next": "Ask, \"Can you draw the story? Where is each number?\""
+    },
+    {
+     "see": "Says it is right because the numbers fit.",
+     "means": "Your child may be looking at the numbers and not at the question.",
+     "next": "Read the last sentence of the story again."
+    },
+    {
+     "see": "Mends it and tells what went wrong.",
+     "means": "Your child may understand the story and the sign.",
+     "next": "Let your child write a wrong one for you."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "missing": "What does the story not tell yet? Tap one. Then tap the check mark.",
+  "missing.total": "You know the groups and how many are in each, so all together is missing: multiply.",
+  "missing.groups": "You know all of them and how many are in one group, so the number of groups is missing: divide.",
+  "missing.size": "You know all of them and how many groups there are, so the number in each is missing: divide."
+ }
+}

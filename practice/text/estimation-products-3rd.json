@@ -1,0 +1,206 @@
+{
+ "title": "Using an estimate to check",
+ "intro": "Your child is learning to use an estimate to catch answers of the wrong size, and to mend an easy product into the exact one. An estimate does not catch small slips.",
+ "errors": {
+  "does-not-trust-it": {
+   "means": "Your child may not have made an estimate.",
+   "next": "Round, multiply and compare together."
+  },
+  "does-not-compare": {
+   "means": "Your child may be looking at the digits only.",
+   "next": "Ask, \"About how much is it?\" Then look again."
+  },
+  "mixes-too-small-and-too-large": {
+   "means": "It may be a slip in reading the size.",
+   "next": "Write the estimate beside it and ask, \"Which one is larger?\""
+  },
+  "takes-it-off-once": {
+   "means": "Your child may be forgetting that every group was changed.",
+   "next": "Ask, \"How many groups were too long? Each by how much?\""
+  },
+  "mends-the-wrong-way": {
+   "means": "Your child may be forgetting which way the number was rounded.",
+   "next": "Ask, \"Was the easy one too much or too little?\""
+  },
+  "counts-the-gap-wrongly": {
+   "means": "It may be a slip in the gap.",
+   "next": "Ask, \"How far is it from the full ten?\""
+  }
+ },
+ "tasks": {
+  "can-the-size-be-right": {
+   "title": "Is the size right?",
+   "about": "This checks whether your child can see that an answer has the wrong size."
+  },
+  "mend-the-estimate": {
+   "title": "Mend the estimate",
+   "about": "This checks whether your child can get from the easy product to the exact one."
+  },
+  "which-one-cannot-be": {
+   "title": "Which cannot be right?",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write three answers: {l}.",
+   "say": "Say, \"One of these cannot be right. Find it without working them out.\" Ask, \"How did you see it?\" Then write {s} and ask, \"Is this one right? Does the estimate tell you?\" Answer: {w}. Exactly it is {r}. The one you wrote last is wrong too. It is {x}, but its size is right, so an estimate does not catch it.",
+   "watch": [
+    {
+     "see": "Works out all three.",
+     "means": "That is sure, but slow.",
+     "next": "Say, \"You have ten seconds for each. What can you do in that time?\""
+    },
+    {
+     "see": "Finds it by the number of digits.",
+     "means": "That is a good first look.",
+     "next": "Ask, \"How many digits must it have? How do you know?\""
+    },
+    {
+     "see": "Trusts the last one because it is near.",
+     "means": "Your child may think that near means right.",
+     "next": "Ask, \"What does an estimate tell you, and what not?\""
+    }
+   ]
+  },
+  "ten-seconds-and-a-minute": {
+   "title": "Ten seconds, one minute",
+   "materials": "You need a clock or watch that shows seconds, paper and a pencil.",
+   "setup": "Your child will {d}. You watch the clock.",
+   "say": "Stop after 10 seconds and count the {n}. Ask, \"How many would it be in a whole minute? Round first, then multiply.\" Ask, \"Will the real number be more or less? Why?\" Then try a whole minute, counting, and compare. A minute has six times ten seconds.",
+   "watch": [
+    {
+     "see": "Multiplies by 10.",
+     "means": "Your child may be taking the 10 seconds for the times number.",
+     "next": "Count tens together: 10, 20, 30, 40, 50, 60 seconds. Ask how many tens that is."
+    },
+    {
+     "see": "Is surprised that they do not match.",
+     "means": "Your child may expect the estimate to be exact.",
+     "next": "Ask, \"What changed? Did you get tired or faster?\""
+    },
+    {
+     "see": "Says beforehand why it will be more or less.",
+     "means": "Your child may see what an estimate leaves out.",
+     "next": "Ask, \"How could you make a better estimate?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "size": "Do not work it out. Is the size right? Tap one. Then tap the check mark.",
+  "size.ok": "It is close to the estimate.",
+  "size.lo": "It is far below the estimate.",
+  "size.hi": "It is far above the estimate.",
+  "size.33x3": "The estimate is 30 × 3 = 90. 99 is close to that.",
+  "size.18x9": "The estimate is 20 × 9 = 180. 972 is far too large. The right answer is 162.",
+  "size.77x7": "The estimate is 80 × 7 = 560. 84 is far too small. The right answer is 539.",
+  "size.48x5": "The estimate is 50 × 5 = 250. 240 is close to that.",
+  "size.18x8": "The estimate is 20 × 8 = 160. 864 is far too large. The right answer is 144.",
+  "size.94x8": "The estimate is 90 × 8 = 720. 104 is far too small. The right answer is 752.",
+  "size.44x5": "The estimate is 40 × 5 = 200. 220 is close to that.",
+  "size.12x9": "The estimate is 10 × 9 = 90. 1,080 is far too large. The right answer is 108.",
+  "size.89x7": "The estimate is 90 × 7 = 630. 119 is far too small. The right answer is 623.",
+  "size.19x3": "The estimate is 20 × 3 = 60. 57 is close to that.",
+  "size.26x4": "The estimate is 30 × 4 = 120. 824 is far too large. The right answer is 104.",
+  "size.21x7": "The estimate is 20 × 7 = 140. 28 is far too small. The right answer is 147.",
+  "size.77x3": "The estimate is 80 × 3 = 240. 231 is close to that.",
+  "size.26x3": "The estimate is 30 × 3 = 90. 618 is far too large. The right answer is 78.",
+  "size.76x9": "The estimate is 80 × 9 = 720. 117 is far too small. The right answer is 684.",
+  "size.58x7": "The estimate is 60 × 7 = 420. 406 is close to that.",
+  "size.27x4": "The estimate is 30 × 4 = 120. 1,080 is far too large. The right answer is 108.",
+  "size.59x8": "The estimate is 60 × 8 = 480. 112 is far too small. The right answer is 472.",
+  "size.28x3": "The estimate is 30 × 3 = 90. 84 is close to that.",
+  "size.17x4": "The estimate is 20 × 4 = 80. 428 is far too large. The right answer is 68.",
+  "size.37x7": "The estimate is 40 × 7 = 280. 44 is far too small. The right answer is 259.",
+  "size.42x5": "The estimate is 40 × 5 = 200. 210 is close to that.",
+  "size.17x6": "The estimate is 20 × 6 = 120. 642 is far too large. The right answer is 102.",
+  "size.76x8": "The estimate is 80 × 8 = 640. 104 is far too small. The right answer is 608.",
+  "size.69x7": "The estimate is 70 × 7 = 490. 483 is close to that.",
+  "size.94x4": "The estimate is 90 × 4 = 360. 3,760 is far too large. The right answer is 376.",
+  "size.49x9": "The estimate is 50 × 9 = 450. 117 is far too small. The right answer is 441.",
+  "size.18x4": "The estimate is 20 × 4 = 80. 72 is close to that.",
+  "size.16x8": "The estimate is 20 × 8 = 160. 848 is far too large. The right answer is 128.",
+  "size.87x4": "The estimate is 90 × 4 = 360. 91 is far too small. The right answer is 348.",
+  "size.52x9": "The estimate is 50 × 9 = 450. 468 is close to that.",
+  "size.14x8": "The estimate is 10 × 8 = 80. 832 is far too large. The right answer is 112.",
+  "size.69x8": "The estimate is 70 × 8 = 560. 120 is far too small. The right answer is 552.",
+  "size.93x8": "The estimate is 90 × 8 = 720. 744 is close to that.",
+  "size.63x8": "The estimate is 60 × 8 = 480. 5,040 is far too large. The right answer is 504.",
+  "size.68x8": "The estimate is 70 × 8 = 560. 112 is far too small. The right answer is 544.",
+  "size.19x4": "The estimate is 20 × 4 = 80. 76 is close to that.",
+  "size.28x4": "The estimate is 30 × 4 = 120. 832 is far too large. The right answer is 112.",
+  "size.43x7": "The estimate is 40 × 7 = 280. 50 is far too small. The right answer is 301.",
+  "size.89x4": "The estimate is 90 × 4 = 360. 356 is close to that.",
+  "size.17x7": "The estimate is 20 × 7 = 140. 749 is far too large. The right answer is 119.",
+  "size.84x9": "The estimate is 80 × 9 = 720. 108 is far too small. The right answer is 756.",
+  "mend.m7x87": "The easy one is done. What is 7 × 87 exactly? Tap one. Then tap the check mark.",
+  "mend.m7x87.why": "87 is 3 less than 90. That happens 7 times: 7 × 3 = 21. 630 − 21 = 609.",
+  "mend.m7x42": "The easy one is done. What is 7 × 42 exactly? Tap one. Then tap the check mark.",
+  "mend.m7x42.why": "42 is 2 more than 40. That happens 7 times: 7 × 2 = 14. 280 + 14 = 294.",
+  "mend.m4x78": "The easy one is done. What is 4 × 78 exactly? Tap one. Then tap the check mark.",
+  "mend.m4x78.why": "78 is 2 less than 80. That happens 4 times: 4 × 2 = 8. 320 − 8 = 312.",
+  "mend.m9x53": "The easy one is done. What is 9 × 53 exactly? Tap one. Then tap the check mark.",
+  "mend.m9x53.why": "53 is 3 more than 50. That happens 9 times: 9 × 3 = 27. 450 + 27 = 477.",
+  "mend.m6x48": "The easy one is done. What is 6 × 48 exactly? Tap one. Then tap the check mark.",
+  "mend.m6x48.why": "48 is 2 less than 50. That happens 6 times: 6 × 2 = 12. 300 − 12 = 288.",
+  "mend.m4x63": "The easy one is done. What is 4 × 63 exactly? Tap one. Then tap the check mark.",
+  "mend.m4x63.why": "63 is 3 more than 60. That happens 4 times: 4 × 3 = 12. 240 + 12 = 252.",
+  "mend.m7x37": "The easy one is done. What is 7 × 37 exactly? Tap one. Then tap the check mark.",
+  "mend.m7x37.why": "37 is 3 less than 40. That happens 7 times: 7 × 3 = 21. 280 − 21 = 259.",
+  "mend.m5x43": "The easy one is done. What is 5 × 43 exactly? Tap one. Then tap the check mark.",
+  "mend.m5x43.why": "43 is 3 more than 40. That happens 5 times: 5 × 3 = 15. 200 + 15 = 215.",
+  "mend.m6x38": "The easy one is done. What is 6 × 38 exactly? Tap one. Then tap the check mark.",
+  "mend.m6x38.why": "38 is 2 less than 40. That happens 6 times: 6 × 2 = 12. 240 − 12 = 228.",
+  "mend.m7x82": "The easy one is done. What is 7 × 82 exactly? Tap one. Then tap the check mark.",
+  "mend.m7x82.why": "82 is 2 more than 80. That happens 7 times: 7 × 2 = 14. 560 + 14 = 574.",
+  "mend.m8x37": "The easy one is done. What is 8 × 37 exactly? Tap one. Then tap the check mark.",
+  "mend.m8x37.why": "37 is 3 less than 40. That happens 8 times: 8 × 3 = 24. 320 − 24 = 296.",
+  "mend.m9x63": "The easy one is done. What is 9 × 63 exactly? Tap one. Then tap the check mark.",
+  "mend.m9x63.why": "63 is 3 more than 60. That happens 9 times: 9 × 3 = 27. 540 + 27 = 567.",
+  "mend.m9x38": "The easy one is done. What is 9 × 38 exactly? Tap one. Then tap the check mark.",
+  "mend.m9x38.why": "38 is 2 less than 40. That happens 9 times: 9 × 2 = 18. 360 − 18 = 342.",
+  "mend.m8x53": "The easy one is done. What is 8 × 53 exactly? Tap one. Then tap the check mark.",
+  "mend.m8x53.why": "53 is 3 more than 50. That happens 8 times: 8 × 3 = 24. 400 + 24 = 424.",
+  "mend.m5x77": "The easy one is done. What is 5 × 77 exactly? Tap one. Then tap the check mark.",
+  "mend.m5x77.why": "77 is 3 less than 80. That happens 5 times: 5 × 3 = 15. 400 − 15 = 385.",
+  "mend.m5x63": "The easy one is done. What is 5 × 63 exactly? Tap one. Then tap the check mark.",
+  "mend.m5x63.why": "63 is 3 more than 60. That happens 5 times: 5 × 3 = 15. 300 + 15 = 315.",
+  "mend.m6x78": "The easy one is done. What is 6 × 78 exactly? Tap one. Then tap the check mark.",
+  "mend.m6x78.why": "78 is 2 less than 80. That happens 6 times: 6 × 2 = 12. 480 − 12 = 468.",
+  "mend.m6x63": "The easy one is done. What is 6 × 63 exactly? Tap one. Then tap the check mark.",
+  "mend.m6x63.why": "63 is 3 more than 60. That happens 6 times: 6 × 3 = 18. 360 + 18 = 378.",
+  "mend.m9x27": "The easy one is done. What is 9 × 27 exactly? Tap one. Then tap the check mark.",
+  "mend.m9x27.why": "27 is 3 less than 30. That happens 9 times: 9 × 3 = 27. 270 − 27 = 243.",
+  "mend.m5x23": "The easy one is done. What is 5 × 23 exactly? Tap one. Then tap the check mark.",
+  "mend.m5x23.why": "23 is 3 more than 20. That happens 5 times: 5 × 3 = 15. 100 + 15 = 115.",
+  "mend.m4x57": "The easy one is done. What is 4 × 57 exactly? Tap one. Then tap the check mark.",
+  "mend.m4x57.why": "57 is 3 less than 60. That happens 4 times: 4 × 3 = 12. 240 − 12 = 228.",
+  "mend.m4x62": "The easy one is done. What is 4 × 62 exactly? Tap one. Then tap the check mark.",
+  "mend.m4x62.why": "62 is 2 more than 60. That happens 4 times: 4 × 2 = 8. 240 + 8 = 248.",
+  "mend.m6x17": "The easy one is done. What is 6 × 17 exactly? Tap one. Then tap the check mark.",
+  "mend.m6x17.why": "17 is 3 less than 20. That happens 6 times: 6 × 3 = 18. 120 − 18 = 102.",
+  "mend.m4x83": "The easy one is done. What is 4 × 83 exactly? Tap one. Then tap the check mark.",
+  "mend.m4x83.why": "83 is 3 more than 80. That happens 4 times: 4 × 3 = 12. 320 + 12 = 332.",
+  "mend.m9x68": "The easy one is done. What is 9 × 68 exactly? Tap one. Then tap the check mark.",
+  "mend.m9x68.why": "68 is 2 less than 70. That happens 9 times: 9 × 2 = 18. 630 − 18 = 612.",
+  "mend.m6x82": "The easy one is done. What is 6 × 82 exactly? Tap one. Then tap the check mark.",
+  "mend.m6x82.why": "82 is 2 more than 80. That happens 6 times: 6 × 2 = 12. 480 + 12 = 492.",
+  "mend.m9x58": "The easy one is done. What is 9 × 58 exactly? Tap one. Then tap the check mark.",
+  "mend.m9x58.why": "58 is 2 less than 60. That happens 9 times: 9 × 2 = 18. 540 − 18 = 522.",
+  "mend.m5x83": "The easy one is done. What is 5 × 83 exactly? Tap one. Then tap the check mark.",
+  "mend.m5x83.why": "83 is 3 more than 80. That happens 5 times: 5 × 3 = 15. 400 + 15 = 415.",
+  "mend.m9x77": "The easy one is done. What is 9 × 77 exactly? Tap one. Then tap the check mark.",
+  "mend.m9x77.why": "77 is 3 less than 80. That happens 9 times: 9 × 3 = 27. 720 − 27 = 693.",
+  "mend.m7x73": "The easy one is done. What is 7 × 73 exactly? Tap one. Then tap the check mark.",
+  "mend.m7x73.why": "73 is 3 more than 70. That happens 7 times: 7 × 3 = 21. 490 + 21 = 511.",
+  "mend.m7x27": "The easy one is done. What is 7 × 27 exactly? Tap one. Then tap the check mark.",
+  "mend.m7x27.why": "27 is 3 less than 30. That happens 7 times: 7 × 3 = 21. 210 − 21 = 189.",
+  "mend.m6x83": "The easy one is done. What is 6 × 83 exactly? Tap one. Then tap the check mark.",
+  "mend.m6x83.why": "83 is 3 more than 80. That happens 6 times: 6 × 3 = 18. 480 + 18 = 498.",
+  "mend.m9x78": "The easy one is done. What is 9 × 78 exactly? Tap one. Then tap the check mark.",
+  "mend.m9x78.why": "78 is 2 less than 80. That happens 9 times: 9 × 2 = 18. 720 − 18 = 702.",
+  "mend.m5x62": "The easy one is done. What is 5 × 62 exactly? Tap one. Then tap the check mark.",
+  "mend.m5x62.why": "62 is 2 more than 60. That happens 5 times: 5 × 2 = 10. 300 + 10 = 310.",
+  "mend.m7x58": "The easy one is done. What is 7 × 58 exactly? Tap one. Then tap the check mark.",
+  "mend.m7x58.why": "58 is 2 less than 60. That happens 7 times: 7 × 2 = 14. 420 − 14 = 406.",
+  "mend.m6x22": "The easy one is done. What is 6 × 22 exactly? Tap one. Then tap the check mark.",
+  "mend.m6x22.why": "22 is 2 more than 20. That happens 6 times: 6 × 2 = 12. 120 + 12 = 132."
+ }
+}

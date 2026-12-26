@@ -25,45 +25,56 @@ status: validated
 # Sensors Basics
 
 ## Core Idea
-A sensor is a device that detects something in the environment — light, temperature, sound, motion, pressure, or proximity — and converts it into an electrical signal that a circuit can use. Sensors are like a circuit's eyes, ears, and fingertips: they let electronic devices respond to the world around them. A night light uses a light sensor to detect darkness. A thermostat uses a temperature sensor to detect cold. A motion-sensor light uses a motion detector to detect movement. Engineers use sensors to make devices "smart" — able to react automatically to changing conditions instead of requiring a human to flip a switch.
+A **sensor** notices one thing, such as light, warmth, sound, a push or movement, and turns it into an electrical signal. The sensor does not decide: a circuit or a computer compares the signal with a rule. Then something acts: a lamp comes on, a motor turns or a beeper beeps. Sense, decide, act: so a night lamp comes on in the dark without anybody touching it.
 
 ## How It's Best Learned
-Build circuits that respond to the environment. Start with a light-dependent resistor (LDR): wire it into a circuit with an LED, and the LED brightness changes when you cover the LDR with your hand (blocking light). Then try a tilt switch — a small tube with a metal ball that completes a circuit when tilted one way and breaks it when tilted the other. Have students brainstorm everyday devices that use sensors (automatic doors, phone screens that dim, car backup sensors) and identify what each sensor detects and how the device responds.
+You need no wires for this.
+
+1. Write a rule: if the voice is louder than a whisper, a flag goes up.
+2. Share three jobs. The sensor listens and shows 1 to 5 fingers. The decider has the rule and compares. The doer lifts the flag.
+3. Play it with whispering, talking and singing.
+4. Try to fool the sensor. Then change the rule, not the sensor.
+5. Practice with numbers. A heater is on below 65. It reads 64? On. It reads 65? Not yet.
+6. Look for sensors at home. What does each notice, and what acts?
+
+Stuck? Ask: what is different just before it acts?
+
+Smoke and carbon monoxide alarms are not for play: never cover or test them yourself. If one sounds, everybody goes outside at once and calls 911 (or the local number) from there. Nobody goes back in until the responders say so.
 
 ## Common Misconceptions
-- Sensors are complicated computer parts. (Many sensors are simple components — a light sensor is just a resistor that changes with light. A tilt switch is a ball in a tube. Sensors can be very simple and still very useful.)
+- The wrong idea: a sensor is a complicated computer part. Right: some are very simple, such as a float that rises with the water, or a small piece that lets current through more easily in the light.
 - Sensors make decisions. (Sensors only detect and report. The circuit or computer connected to the sensor makes the decision about what to do with the information.)
-- Every sensor needs a computer to work. (Simple sensor circuits work without computers. A night light with a light sensor and a relay can turn on automatically with no computer involved.)
+- The wrong idea: nothing works without a computer. Right: the lamp in a refrigerator needs only a small switch at the door. Many simple devices have no computer.
 
 ## Questions
 
 ```yaml
-- question: "What does a sensor do in a circuit?"
+- question: "What is the job of a sensor?"
   type: multiple-choice
-  options: ["It stores energy like a battery", "It detects something in the environment and converts it into an electrical signal", "It makes the circuit faster", "It controls the voltage of the battery"]
+  options: ["To store energy as a battery does", "To notice one thing and pass it on", "To decide what the machine should do next", "To do the work, such as opening a door"]
   answer: 1
-  explanation: "A sensor is an input device. It detects a physical quantity — light, heat, motion, sound, pressure — and converts that detection into an electrical change (more or less current, higher or lower voltage) that the rest of the circuit can respond to."
+  explanation: "Deciding is done by a circuit or a computer, and the work by a motor, lamp or beeper."
 
 - question: "A sensor detects something in the environment AND decides what to do about it."
   type: true-false
   answer: false
   explanation: "A sensor only detects — it is an input device. It reports what it senses as an electrical signal. The decision about what to do with that information is made by the rest of the circuit (or a computer). A temperature sensor reports that it is cold; the thermostat circuit decides to turn on the heater."
 
-- question: "Name an everyday device that uses a sensor, and explain what the sensor detects."
+- question: "Name something in daily life with a sensor. What does the sensor notice, and what acts?"
   type: short-answer
-  answer: "An automatic door at a store uses a motion sensor that detects when a person approaches. When it senses motion, the circuit activates the motor that opens the door."
-  explanation: "Other examples: a phone screen that dims in bright light (light sensor), a thermostat that turns on heat when it is cold (temperature sensor), a car backup alarm that beeps when close to an object (distance sensor), a smoke detector (particle sensor). In each case, the sensor detects a change, and the circuit responds."
+  answer: "A store door: the sensor notices that somebody comes near, and a motor opens the door (also right: a heater that starts when it is cold; a street lamp that comes on at dusk; a phone screen that gets brighter in the sun)."
+  explanation: "Look for three parts: one notices, one decides, one acts."
 ```
 
 ## Explainer
-You have built circuits with switches — devices that let **you** control whether current flows. But what if the circuit could control itself? What if it could detect light, or temperature, or motion, and respond automatically? That is what **sensors** do.
+With a switch, you decide. But a street lamp comes on at dusk with nobody there. How? It has a **sensor**.
 
-A sensor is a component that detects something in the physical world and converts it into an **electrical signal**. Think of it as a translator: the sensor experiences light, heat, sound, or pressure and translates that experience into a change in current or voltage that the circuit can understand and act on.
+A sensor notices one thing and turns it into an electrical signal: light, warmth, sound, a push, a tilt, movement or distance. One simple kind is a small piece that lets more current through in the light and less in the dark.
 
-One of the simplest sensors is a **light-dependent resistor (LDR)**. In the dark, the LDR has high resistance and barely lets current through. In bright light, its resistance drops and current flows freely. Wire an LDR into a circuit with an LED, and you have a device that automatically adjusts brightness based on ambient light — dim in daylight, bright in darkness. This is the same principle behind the night lights that turn on automatically when a room gets dark.
+The sensor does not decide. A circuit compares the signal with a rule: darker than the limit? Then lamp on. Then something acts: a lamp, a motor, a beeper. So there are always three jobs: **sense, decide, act**. It is like you: your eyes see a ball, your brain decides and your hands catch it.
 
-A **tilt switch** is even simpler — a small tube with a metal ball inside. When the tube is upright, the ball rests on two contacts at the bottom, completing the circuit. When the tube is tilted, the ball rolls away from the contacts, breaking the circuit. This simple sensor can detect orientation and is used in devices like game controllers and construction levels.
+A sensor can be fooled. Cover the light sensor at noon, and the lamp comes on. It does not know that it is day. It feels only one thing: dark.
 
-Here is the important distinction: **sensors do not make decisions**. A temperature sensor reports "it is 60 degrees" as an electrical signal, but it does not decide to turn on the heater — the thermostat circuit makes that decision. A motion sensor reports "something moved," but the automatic door circuit decides to open the motor. The sensor is the **input** (what does the world look like?), and the circuit is the **processor** (what should we do about it?). This separation of detection and decision is a fundamental engineering concept that scales all the way up to complex systems like self-driving cars, which have dozens of sensors all feeding information to a central computer that makes driving decisions.
+A phone has many sensors. One notices light, so that in the sun the screen gets brighter. One notices tilt, so that the picture turns. It also has a microphone and a camera. A self-driving car has dozens, and a computer that puts all the signals together.
 
-Once you understand sensors, you start seeing them everywhere. Your phone has a light sensor (auto-brightness), an accelerometer (detects tilting for screen rotation), a proximity sensor (turns off the screen when you hold the phone to your ear), a microphone (sound sensor), and a camera (light sensor array). Each sensor gives the phone's computer information about the world, and the computer decides what to do with it. Every "smart" device is really just a combination of sensors, circuits, and decision logic — and understanding that combination starts right here.
+Good builders ask: what should it notice, where must it sit, and what could fool it?

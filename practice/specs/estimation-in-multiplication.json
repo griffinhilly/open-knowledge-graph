@@ -1,0 +1,899 @@
+{
+ "topic": "estimation-in-multiplication",
+ "understand": {
+  "make": "round the two-digit number to the nearest ten, then multiply: 6 × 48 is about 6 × 50 = 300",
+  "way": "rounded up: the real answer is less than the estimate; rounded down: it is more",
+  "enough": "to be sure that something is enough, round down what you have; to be sure that it fits, round up what goes in; sometimes the estimate cannot settle it"
+ },
+ "can": {
+  "tens": {
+   "claim": "produce",
+   "does": "multiplies full tens"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "finds the estimate"
+  },
+  "way": {
+   "claim": "explain",
+   "does": "tells whether the real answer is more or less"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses an estimate to decide"
+  },
+  "real": {
+   "claim": "transfer",
+   "does": "estimates a large number of real things"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "adds the two numbers",
+   "suggests": "may be a quick slip, or may read × as +",
+   "next": "ask: how many groups, and how many in each one?"
+  },
+  "one-group-off": {
+   "looks": "is one group too many or too few",
+   "suggests": "may have lost count of the groups",
+   "next": "ask: which fact next to it do you know for sure? go one group on or back"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes one that is close to the right one",
+   "suggests": "may be a slip in one step",
+   "next": "work out both and compare"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes one that is far off",
+   "suggests": "may be guessing",
+   "next": "do one together, step by step"
+  },
+  "forgets-which-way-it-rounded": {
+   "looks": "says more where it is less, or the other way",
+   "suggests": "may not compare the two numbers that were multiplied",
+   "next": "ask: did the number get bigger or smaller when you rounded it?"
+  }
+ },
+ "lines": {
+  "make": "round the two-digit number to the nearest ten, then multiply; which estimate do you get?",
+  "make.why": "find the nearest full ten, then multiply that",
+  "way": "without working it out: is the real answer more or less than the estimate?",
+  "way.less": "the number was rounded up, so the estimate is too large",
+  "way.more": "the number was rounded down, so the estimate is too small"
+ },
+ "tasks": [
+  {
+   "id": "full-tens",
+   "can": "tens",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     2,
+     9
+    ],
+    "b": [
+     3,
+     9
+    ],
+    "of10": 10
+   },
+   "items": 8
+  },
+  {
+   "id": "which-estimate",
+   "can": "make",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "make",
+    "pairs": [
+     {
+      "q": "7 × 61",
+      "a": "about 420",
+      "near": [
+       "about 350",
+       "about 280"
+      ]
+     },
+     {
+      "q": "5 × 71",
+      "a": "about 350",
+      "near": [
+       "about 420",
+       "about 360"
+      ]
+     },
+     {
+      "q": "3 × 63",
+      "a": "about 180",
+      "near": [
+       "about 120",
+       "about 200"
+      ]
+     },
+     {
+      "q": "3 × 88",
+      "a": "about 270",
+      "near": [
+       "about 210",
+       "about 250"
+      ]
+     },
+     {
+      "q": "5 × 27",
+      "a": "about 150",
+      "near": [
+       "about 210",
+       "about 250"
+      ]
+     },
+     {
+      "q": "8 × 62",
+      "a": "about 480",
+      "near": [
+       "about 420",
+       "about 640"
+      ]
+     },
+     {
+      "q": "3 × 44",
+      "a": "about 120",
+      "near": [
+       "about 60",
+       "about 90"
+      ]
+     },
+     {
+      "q": "5 × 49",
+      "a": "about 250",
+      "near": [
+       "about 280",
+       "about 350"
+      ]
+     },
+     {
+      "q": "3 × 51",
+      "a": "about 150",
+      "near": [
+       "about 120",
+       "about 180"
+      ]
+     },
+     {
+      "q": "8 × 78",
+      "a": "about 640",
+      "near": [
+       "about 480",
+       "about 490"
+      ]
+     },
+     {
+      "q": "9 × 33",
+      "a": "about 270",
+      "near": [
+       "about 400",
+       "about 360"
+      ]
+     },
+     {
+      "q": "9 × 89",
+      "a": "about 810",
+      "near": [
+       "about 640",
+       "about 720"
+      ]
+     },
+     {
+      "q": "6 × 78",
+      "a": "about 480",
+      "near": [
+       "about 360",
+       "about 450"
+      ]
+     },
+     {
+      "q": "6 × 37",
+      "a": "about 240",
+      "near": [
+       "about 250",
+       "about 360"
+      ]
+     },
+     {
+      "q": "8 × 84",
+      "a": "about 640",
+      "near": [
+       "about 490",
+       "about 720"
+      ]
+     },
+     {
+      "q": "9 × 58",
+      "a": "about 540",
+      "near": [
+       "about 480",
+       "about 490"
+      ]
+     },
+     {
+      "q": "3 × 81",
+      "a": "about 240",
+      "near": [
+       "about 280",
+       "about 250"
+      ]
+     },
+     {
+      "q": "3 × 48",
+      "a": "about 150",
+      "near": [
+       "about 90",
+       "about 180"
+      ]
+     },
+     {
+      "q": "7 × 51",
+      "a": "about 350",
+      "near": [
+       "about 270",
+       "about 280"
+      ]
+     },
+     {
+      "q": "8 × 48",
+      "a": "about 400",
+      "near": [
+       "about 540",
+       "about 420"
+      ]
+     },
+     {
+      "q": "3 × 26",
+      "a": "about 90",
+      "near": [
+       "about 60",
+       "about 120"
+      ]
+     },
+     {
+      "q": "4 × 53",
+      "a": "about 200",
+      "near": [
+       "about 150",
+       "about 180"
+      ]
+     },
+     {
+      "q": "4 × 78",
+      "a": "about 320",
+      "near": [
+       "about 360",
+       "about 350"
+      ]
+     },
+     {
+      "q": "3 × 77",
+      "a": "about 240",
+      "near": [
+       "about 200",
+       "about 270"
+      ]
+     },
+     {
+      "q": "9 × 78",
+      "a": "about 720",
+      "near": [
+       "about 540",
+       "about 560"
+      ]
+     },
+     {
+      "q": "7 × 84",
+      "a": "about 560",
+      "near": [
+       "about 640",
+       "about 490"
+      ]
+     },
+     {
+      "q": "4 × 73",
+      "a": "about 280",
+      "near": [
+       "about 240",
+       "about 360"
+      ]
+     },
+     {
+      "q": "7 × 43",
+      "a": "about 280",
+      "near": [
+       "about 200",
+       "about 210"
+      ]
+     },
+     {
+      "q": "3 × 71",
+      "a": "about 210",
+      "near": [
+       "about 250",
+       "about 270"
+      ]
+     },
+     {
+      "q": "3 × 36",
+      "a": "about 120",
+      "near": [
+       "about 90",
+       "about 180"
+      ]
+     },
+     {
+      "q": "5 × 34",
+      "a": "about 150",
+      "near": [
+       "about 120",
+       "about 90"
+      ]
+     },
+     {
+      "q": "9 × 36",
+      "a": "about 360",
+      "near": [
+       "about 420",
+       "about 400"
+      ]
+     },
+     {
+      "q": "8 × 74",
+      "a": "about 560",
+      "near": [
+       "about 540",
+       "about 720"
+      ]
+     },
+     {
+      "q": "6 × 28",
+      "a": "about 180",
+      "near": [
+       "about 120",
+       "about 150"
+      ]
+     },
+     {
+      "q": "9 × 26",
+      "a": "about 270",
+      "near": [
+       "about 450",
+       "about 400"
+      ]
+     },
+     {
+      "q": "5 × 62",
+      "a": "about 300",
+      "near": [
+       "about 270",
+       "about 320"
+      ]
+     },
+     {
+      "q": "5 × 37",
+      "a": "about 200",
+      "near": [
+       "about 180",
+       "about 150"
+      ]
+     },
+     {
+      "q": "9 × 23",
+      "a": "about 180",
+      "near": [
+       "about 250",
+       "about 280"
+      ]
+     },
+     {
+      "q": "9 × 48",
+      "a": "about 450",
+      "near": [
+       "about 360",
+       "about 490"
+      ]
+     },
+     {
+      "q": "3 × 23",
+      "a": "about 60",
+      "near": [
+       "about 90",
+       "about 120"
+      ]
+     },
+     {
+      "q": "6 × 89",
+      "a": "about 540",
+      "near": [
+       "about 640",
+       "about 560"
+      ]
+     },
+     {
+      "q": "9 × 82",
+      "a": "about 720",
+      "near": [
+       "about 540",
+       "about 810"
+      ]
+     },
+     {
+      "q": "6 × 56",
+      "a": "about 360",
+      "near": [
+       "about 250",
+       "about 280"
+      ]
+     },
+     {
+      "q": "7 × 68",
+      "a": "about 490",
+      "near": [
+       "about 540",
+       "about 560"
+      ]
+     },
+     {
+      "q": "5 × 83",
+      "a": "about 400",
+      "near": [
+       "about 350",
+       "about 480"
+      ]
+     },
+     {
+      "q": "5 × 42",
+      "a": "about 200",
+      "near": [
+       "about 150",
+       "about 120"
+      ]
+     },
+     {
+      "q": "6 × 44",
+      "a": "about 240",
+      "near": [
+       "about 300",
+       "about 250"
+      ]
+     },
+     {
+      "q": "8 × 29",
+      "a": "about 240",
+      "near": [
+       "about 210",
+       "about 360"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "more-or-less",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "way",
+    "groups": {
+     "more": "the real answer is more",
+     "less": "the real answer is less"
+    },
+    "items": [
+     {
+      "t": "3 × 82, estimate 3 × 80",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "4 × 28, estimate 4 × 30",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "7 × 91, estimate 7 × 90",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "3 × 88, estimate 3 × 90",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "5 × 83, estimate 5 × 80",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "4 × 67, estimate 4 × 70",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "5 × 44, estimate 5 × 40",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "7 × 68, estimate 7 × 70",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "9 × 43, estimate 9 × 40",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "6 × 59, estimate 6 × 60",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "6 × 42, estimate 6 × 40",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "5 × 88, estimate 5 × 90",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "6 × 32, estimate 6 × 30",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "9 × 58, estimate 9 × 60",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "8 × 34, estimate 8 × 30",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "8 × 37, estimate 8 × 40",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "8 × 81, estimate 8 × 80",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "8 × 27, estimate 8 × 30",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "6 × 64, estimate 6 × 60",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "4 × 59, estimate 4 × 60",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "4 × 73, estimate 4 × 70",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "6 × 68, estimate 6 × 70",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "3 × 32, estimate 3 × 30",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "5 × 26, estimate 5 × 30",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "5 × 81, estimate 5 × 80",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "8 × 28, estimate 8 × 30",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "6 × 71, estimate 6 × 70",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "7 × 88, estimate 7 × 90",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "9 × 82, estimate 9 × 80",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "3 × 47, estimate 3 × 50",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "6 × 52, estimate 6 × 50",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "3 × 66, estimate 3 × 70",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "7 × 71, estimate 7 × 70",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "7 × 57, estimate 7 × 60",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "9 × 53, estimate 9 × 50",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "3 × 68, estimate 3 × 70",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "7 × 84, estimate 7 × 80",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "6 × 79, estimate 6 × 80",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "9 × 34, estimate 9 × 30",
+      "g": "more",
+      "e": {
+       "less": "forgets-which-way-it-rounded"
+      }
+     },
+     {
+      "t": "9 × 88, estimate 9 × 90",
+      "g": "less",
+      "e": {
+       "more": "forgets-which-way-it-rounded"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "is-it-surely-enough",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "7 boxes hold 43 pencils each. Is that enough for 270 children, one for each?",
+      "a": "yes, surely: 7 × 40 = 280 already, and the boxes hold more than that; exactly 301"
+     },
+     {
+      "q": "A box has room for 200 cards. Do 5 stacks of 37 cards fit in?",
+      "a": "yes, surely: 5 × 40 = 200, and the stacks are smaller than that; exactly 185"
+     },
+     {
+      "q": "You need 200 inches of string. There are 3 rolls with 68 inches each. Is that enough?",
+      "a": "the estimate cannot settle it: 3 × 70 = 210, but the rolls are shorter than that; you must work it out: 204, just enough"
+     },
+     {
+      "q": "150 people come. There are 8 rows with 24 chairs each. Has everybody a seat?",
+      "a": "yes, surely: 8 × 20 = 160 already, and there are more chairs than that; exactly 192"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it out: {q}",
+   "ask": "ask: can you tell without the exact answer? did you round up or down? is it still sure when you think of that? | then your child works it out exactly and compares | answer: {a}",
+   "watch": [
+    {
+     "see": "estimates and compares, but does not say which way it was rounded",
+     "means": "may trust any estimate",
+     "next": "ask: is the real number above or below your estimate?"
+    },
+    {
+     "see": "begins with the exact work",
+     "means": "may think an estimate does not count",
+     "next": "cover the pencil: what can you say in five seconds?"
+    },
+    {
+     "see": "picks the way of rounding that keeps it safe",
+     "means": "may use an estimate as people do in daily life",
+     "next": "ask: which way would you round if you had to be sure that something fits?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "guess-estimate-count",
+   "can": "real",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "the words on one page of a book",
+      "o": "count the words in three lines and take a number in the middle",
+      "m": "the lines"
+     },
+     {
+      "w": "the books on a full bookshelf, or in a library case",
+      "o": "count one board",
+      "m": "the boards"
+     },
+     {
+      "w": "the small squares on a sheet of squared paper, or the tiles on a wall",
+      "o": "count one row",
+      "m": "the rows"
+     }
+    ]
+   },
+   "materials": "what is to be counted: {w} | paper and pencil",
+   "setup": "look at {w} together, for three seconds only",
+   "ask": "both write down a quick guess | then say: now make an estimate, with a rule: {o}, round it, multiply by {m} | ask: which number do you trust more? why? | then check a part of it by counting exactly",
+   "watch": [
+    {
+     "see": "wants to change the guess afterward",
+     "means": "may think that a far guess is bad",
+     "next": "say: keep it; we want to see what the rule adds"
+    },
+    {
+     "see": "says that the parts are not all alike",
+     "means": "a sharp look",
+     "next": "ask: does that make the estimate useless, or only a bit off?"
+    },
+    {
+     "see": "counts everything",
+     "means": "may not trust the estimate",
+     "next": "ask: how long would that take? what is good enough here?"
+    },
+    {
+     "see": "explains what makes it an estimate",
+     "means": "may see that a rule stands behind it",
+     "next": "let your child choose the next thing"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "catching wrong answers": "estimation-products-3rd"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-3/lesson-20/lesson.html",
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-3/lesson-19/lesson.html"
+ ]
+}

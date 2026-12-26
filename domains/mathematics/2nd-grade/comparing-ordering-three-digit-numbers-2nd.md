@@ -24,10 +24,18 @@ status: validated
 # Comparing and Ordering Three-Digit Numbers
 
 ## Core Idea
-Ordering three-digit numbers follows a hierarchy: compare hundreds first, then tens, then ones. Numbers can be arranged from least to greatest or greatest to least using place-value understanding.
+To put numbers in order, look at the hundreds first. If the hundreds are the same, look at the tens. If the tens are the same too, look at the ones. The numbers 128, 734 and 743 go from least to greatest. In such a row every new number has one place where it fits: 740 goes between 734 and 743.
 
 ## How It's Best Learned
-Build both numbers with base-ten blocks, or draw them as hundreds squares, tens sticks and ones dots, and compare the hundreds pieces first. Writing the numbers one above the other in a place-value chart makes the left-to-right check visible. For ordering, have learners mark numbers such as 128, 734 and 743 on an open number line from 0 to 1,000.
+1. Write five numbers on pieces of paper, such as 137, 173, 199, 218 and 245. Your child lays them from least to greatest.
+2. Your child looks away while you move one piece. Ask, "Which one moved? Can you mend the row with one move?"
+3. Write a new number, such as 180. Ask, "Where does it go? Why there?"
+4. Draw a hotel sign: rooms 201 to 239 to the left, and 240 to 279 to the right. Ask, "Where is room 243?"
+5. Lay a row from greatest to least as well.
+
+If your child is stuck, compare the new number with each one in the row, from left to right. Ask each time, "Is it more or less?"
+
+Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in.
 
 ## Common Misconceptions
 - The number with bigger digits is larger, so 299 is greater than 301. (301 has 3 hundreds and 299 has 2, so 301 is greater even though 299 has larger tens and ones digits.)
@@ -37,15 +45,15 @@ Build both numbers with base-ten blocks, or draw them as hundreds squares, tens 
 ## Questions
 
 ```yaml
-- question: "A student compares 356 and 419. She says 356 is greater because it has a 5 in the tens place and 419 only has a 1. What is wrong with this reasoning?"
+- question: "Where does 372 go in this row: 298, 356, 419?"
   type: multiple-choice
   options:
-    - "She is correct — the tens digit is the most important digit"
-    - "She forgot to also check the ones place"
-    - "She compared tens first, but hundreds must be checked first — 419 has 4 hundreds and 356 has 3 hundreds, so 419 is greater"
-    - "She should add all the digits together to compare"
-  answer: 2
-  explanation: "The hundreds place is always checked first when comparing three-digit numbers. 419 has 4 hundreds (400) and 356 has 3 hundreds (300). Since 4 > 3, 419 is greater — the tens and ones digits are irrelevant. The hundreds place contributes up to 900 to a number's value, while tens and ones together contribute at most 99. A single hundreds difference always overrules any combination of lower digits."
+    - "before 298"
+    - "after 419"
+    - "between 298 and 356"
+    - "between 356 and 419"
+  answer: 3
+  explanation: "298 has only 2 hundreds. 356 and 372 have 3 hundreds, but 372 has more tens. 419 has 4 hundreds. So the row is 298, 356, 372, 419."
 
 - question: "Put these numbers in order from least to greatest: 743, 128, 734"
   type: multiple-choice
@@ -55,30 +63,38 @@ Build both numbers with base-ten blocks, or draw them as hundreds squares, tens 
     - "734, 128, 743"
     - "734, 743, 128"
   answer: 1
-  explanation: "First, 128 has 1 hundred — clearly smallest. Then compare 743 and 734: both have 7 hundreds (tied), so move to tens. 743 has 4 tens; 734 has 3 tens. Since 4 > 3, 743 > 734. Correct order: 128, 734, 743. The three-step process — compare hundreds, then tens, then ones — is applied one place at a time, stopping as soon as a difference is found."
+  explanation: "128 has only 1 hundred, so it comes first. 734 and 743 both have 7 hundreds, so look at the tens. 3 tens are less than 4 tens, so 734 comes before 743."
 
-- question: "When comparing 503 and 498, the hundreds digit alone tells you which number is greater without needing to look at the tens or ones."
+- question: "To see which is greater, 503 or 498, you need to look only at the hundreds."
   type: true-false
   answer: true
-  explanation: "503 has 5 hundreds; 498 has 4 hundreds. Since 5 > 4, 503 > 498, regardless of what the tens and ones say. You never need to examine lower place values when a higher place value has already decided the comparison. The ones digit 3 vs. 8 is irrelevant here."
+  explanation: "503 has 5 hundreds and 498 has only 4, so 503 is greater. The 9 tens and 8 ones of 498 are 98, and that is not yet a hundred."
 
-- question: "A number with a 9 in the ones place is always greater than a number with a 1 in the ones place."
+- question: "A number that ends in 9 is always greater than a number that ends in 1."
   type: true-false
   answer: false
-  explanation: "The ones place is the least important position. For example, 201 > 199, even though 199 has a 9 in the ones place and 201 has only a 1. The hundreds digit (2 vs. 1) determines the comparison before the ones digit is ever considered. Higher place values always override lower ones."
+  explanation: "The hundreds count first. 199 ends in 9 and 201 ends in 1. But 201 has 2 hundreds and 199 has only 1, so 201 is greater."
 
-- question: "If two three-digit numbers have different hundreds digits, do you need to look at the tens or ones digits to determine which is greater? Explain why."
+- question: "Two numbers have different hundreds. Do you still have to look at the tens and ones? Why?"
   type: short-answer
-  answer: "No. If the hundreds digits differ, the number with the larger hundreds digit is greater — period. The hundreds place contributes up to 900 to a number's value, while tens and ones together contribute at most 99. A difference of just 1 hundred (100) is always more than the maximum possible contribution from tens and ones combined."
-  explanation: "Place value is a strict hierarchy. Each place is worth ten times the place to its right, so a larger digit in a higher position always wins. The ones and tens digits only matter as tiebreakers when the higher digits are equal."
+  answer: "No. The number with more hundreds is greater. All the tens and ones together are never more than 99, and that is less than one hundred."
+  explanation: "Look at 299 and 301. 299 has as many tens and ones as there can be, and still it is less than 300. So the tens and ones count only when the hundreds are the same."
 ```
 
 ## Explainer
 
-When you learned to compare two-digit numbers, you discovered a key rule: look at the tens place first. If the tens digits differ, the number with the bigger tens digit is larger — no matter what the ones digit says. You can extend exactly the same logic to three-digit numbers, adding one step at the front: start with the hundreds place.
+You know how to compare two-digit numbers. You look at the tens first. With three digits, there is one more step at the front: the hundreds.
 
-Think of a three-digit number as having three slots, each with a different level of importance. The **hundreds place** is the most important — it tells you roughly how big the number is. The **tens place** is the middle slot, used only when the hundreds digits are equal. The **ones place** is the tiebreaker, used only when both hundreds and tens match. This three-step process is called **comparing by place value**, and it is the same strategy you used with two-digit numbers, just with one extra layer added at the front.
+Look at the hundreds first. They tell you the most about how big the number is. If the hundreds are the same, look at the tens. If the tens are the same too, look at the ones.
 
-Here is a concrete example: compare 453 and 481. Both have a 4 in the hundreds place, so hundreds are tied — move to tens. 453 has 5 tens and 481 has 8 tens. Since 5 < 8, we conclude 453 < 481. We never needed to look at the ones place. Now try 327 vs. 319. Hundreds are tied (both 3). Tens: 327 has 2 tens, 319 has 1 ten. Since 2 > 1, we conclude 327 > 319 — the ones digits are irrelevant.
+Try 453 and 481.
 
-**Ordering** a list of numbers from least to greatest (or greatest to least) is just comparing done repeatedly. A helpful strategy is to sort by hundreds first — group all the 100s together, all the 200s together, and so on. Within each hundreds group, sort by tens, then by ones. This is like sorting a stack of envelopes: rough groupings first, then fine-tuning within each group. With practice, this left-to-right place-value scan becomes automatic and fast.
+Both have 4 hundreds. So look at the tens. 453 has 5 tens and 481 has 8 tens. 5 is less than 8, so 453 < 481. You do not need the ones.
+
+Now try 327 and 319. Both have 3 hundreds. 327 has 2 tens and 319 has 1 ten. So 327 > 319.
+
+Sometimes you put many numbers in order. You can go from least to greatest, or from greatest to least. That is comparing again and again.
+
+First sort by the hundreds. Put all the numbers with 1 hundred together, then all with 2 hundreds, and so on. Inside each group, sort by the tens. Then sort by the ones.
+
+It is like sorting a pile of letters. First you make big groups. Then you put each group in order. With practice, you will do it fast.

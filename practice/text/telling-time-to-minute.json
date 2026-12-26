@@ -1,0 +1,111 @@
+{
+ "title": "Telling time to the minute",
+ "intro": "Your child is learning to read a clock to the exact minute. The short hand tells the hour it has passed, and the long hand tells the minutes.",
+ "errors": {
+  "takes-the-next-hour": {
+   "means": "Your child may be going to the nearest number.",
+   "next": "Ask, \"Which hour has begun? Has the next one?\""
+  },
+  "drops-the-small-marks": {
+   "means": "Your child may be leaving out the small marks.",
+   "next": "Ask, \"Is the long hand right on a number?\""
+  },
+  "mixes-full-and-half": {
+   "means": "Your child may not be looking at the long hand.",
+   "next": "Ask, \"Is the long hand at the top or at the bottom?\""
+  },
+  "reads-the-number-as-minutes": {
+   "means": "Your child may not be counting by fives.",
+   "next": "Count by fives around the dial."
+  },
+  "swaps-the-hands": {
+   "means": "Your child may not know yet which hand is which.",
+   "next": "Cover the long hand and ask, \"Which hour are we in?\""
+  },
+  "keeps-the-label": {
+   "means": "Your child may think that a.m. or p.m. belongs to the thing and not to the time.",
+   "next": "Ask, \"Did we go past 12 on the way?\""
+  },
+  "changes-the-label-for-nothing": {
+   "means": "Your child may be changing the letters with each new hour.",
+   "next": "Say the hours on the way. Ask, \"Is 12 among them?\""
+  },
+  "mixes-the-two-halves": {
+   "means": "Your child may not know the two halves of the day yet.",
+   "next": "Draw a line for a day: midnight, noon, midnight."
+  }
+ },
+ "tasks": {
+  "read-any-minute": {
+   "title": "Read the clock",
+   "about": "This checks whether your child can read a clock face to the minute."
+  },
+  "morning-half-or-second-half": {
+   "title": "a.m. or p.m.?",
+   "about": "This checks whether your child can tell a.m. from p.m., also after some time has gone by."
+  },
+  "a-clock-in-the-mirror": {
+   "title": "A clock in the mirror",
+   "materials": "Paper, a dark pencil or pen, and a mirror on a wall that your child can see into from the floor.",
+   "setup": "Draw a round dial with a mark for each hour, a longer mark at the top, and no numbers. Draw a short and a long hand for {t}.",
+   "say": "Ask, \"What time is it on the paper?\" Hold the paper up to the mirror. Ask, \"What time does the clock in the mirror show? Why?\" Then turn the paper around and ask, \"Which one is real?\" In the mirror it is {m}. Left and right change places, and top and bottom stay.",
+   "watch": [
+    {
+     "see": "Reads both and says that left and right are swapped.",
+     "means": "Your child reads by the place of the hands.",
+     "next": "Ask, \"At what time do both look alike?\""
+    },
+    {
+     "see": "Reads {t} in the mirror too.",
+     "means": "Your child may be reading from memory.",
+     "next": "Cover the paper and look only at the mirror."
+    },
+    {
+     "see": "Finds that the short hand does not seem to fit in the drawing.",
+     "means": "The hour hand was drawn right on a mark.",
+     "next": "Ask, \"How far should it have crept by now?\""
+    },
+    {
+     "see": "Notices that the two times together make 12 hours.",
+     "means": "That is a fine find.",
+     "next": "Ask, \"Does it work for another time?\""
+    }
+   ],
+   "safety": "Use only a mirror that hangs firmly on the wall. Keep both feet on the floor."
+  },
+  "the-wrong-letters": {
+   "title": "The wrong letters",
+   "materials": "Paper and a pencil.",
+   "setup": "Read this aloud and write it down: {s}",
+   "say": "Ask, \"What could go wrong? How would you write it?\" Then your child writes three things from a made-up day, each to the minute, with a.m. or p.m. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Says what would happen and puts it right.",
+     "means": "Your child uses the letters to tell something.",
+     "next": "Ask, \"How could one write it without letters at all?\""
+    },
+    {
+     "see": "Puts a.m. after noon because it is still early.",
+     "means": "Your child may link a.m. with the feeling of morning.",
+     "next": "Ask, \"Has noon been passed?\""
+    },
+    {
+     "see": "Says that 12:20 p.m. is at night.",
+     "means": "The 12 is the hard one.",
+     "next": "Draw a line: noon, then 12:20, then 1:00."
+    },
+    {
+     "see": "Writes a time such as 18:45.",
+     "means": "That is right in many countries and on trains.",
+     "next": "Ask, \"What is that with letters?\""
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  }
+ },
+ "lines": {
+  "half": "Is that a.m. or p.m.? Tap one. Then tap the check mark.",
+  "half.am": "That time lies after midnight and before noon.",
+  "half.pm": "That time lies after noon and before midnight."
+ }
+}

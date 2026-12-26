@@ -1,0 +1,188 @@
+{
+ "title": "Time over several hours",
+ "intro": "Your child is learning to find hours and minutes between two times, also over noon. The way is to go to the full hour, then hour by hour, then the last minutes.",
+ "errors": {
+  "counts-the-started-hour-as-full": {
+   "means": "Your child may be counting the hour in which it starts as a full one.",
+   "next": "Write the minutes to the first full hour. Then count the hours after it."
+  },
+  "one-hour-too-few": {
+   "means": "Your child may be losing one hour while counting.",
+   "next": "Start at the first full hour. Put a finger down for each hour that goes by after it."
+  },
+  "stops-at-the-last-full-hour": {
+   "means": "Your child may be stopping too early.",
+   "next": "Ask, \"Is the hand at the end already?\""
+  },
+  "counts-an-hour-as-100": {
+   "means": "Your child may be taking times away like plain numbers.",
+   "next": "Ask, \"How many minutes make one hour?\""
+  },
+  "takes-the-smaller-from-the-larger": {
+   "means": "Your child may be working on hours and minutes one by one.",
+   "next": "Go to the full hour first."
+  },
+  "takes-the-hours-away-over-noon": {
+   "means": "Your child may not see that the clock begins again after 12.",
+   "next": "Say the hours aloud: 11, 12, 1, 2."
+  },
+  "keeps-the-number": {
+   "means": "Your child may think that only the word changes.",
+   "next": "Ask, \"How often does the long hand go around in one hour, minute by minute?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may not picture which unit is larger.",
+   "next": "Ask, \"Is an hour more or less than a minute?\""
+  },
+  "one-place-off": {
+   "means": "Your child may know the way but lose a place.",
+   "next": "Count up by sixties: 60, 120, 180."
+  },
+  "adds-or-takes-instead": {
+   "means": "Your child may know the number, but not what to do with it.",
+   "next": "Draw one full turn of the long hand for each hour."
+  }
+ },
+ "tasks": {
+  "hours-into-minutes": {
+   "title": "Hours and minutes",
+   "about": "This checks whether your child can change hours into minutes and back."
+  },
+  "hours-and-minutes": {
+   "title": "How long is it?",
+   "about": "This checks whether your child can find hours and minutes between two times, also over noon."
+  },
+  "back-from-the-start-of-the-show": {
+   "title": "Plan backward",
+   "materials": "Paper and a pencil.",
+   "setup": "This is a story, on paper only. Tell your child that {w}. Before that come, one after the other: {p}.",
+   "say": "Ask, \"When must it all begin at the latest?\" Your child writes a plan with a time for each step. Then ask, \"Go forward from your start. Do you arrive just in time?\" Together it takes {n}. Begin at {a}.",
+   "watch": [
+    {
+     "see": "Goes back step by step, or adds first and goes back once.",
+     "means": "Both ways are right.",
+     "next": "Ask, \"What if everything takes ten minutes longer?\""
+    },
+    {
+     "see": "Writes PM for a time before noon.",
+     "means": "Your child may be keeping the letters while going back over noon.",
+     "next": "Ask, \"Is that before or after noon?\""
+    },
+    {
+     "see": "Leaves more than 59 minutes standing when adding.",
+     "means": "Your child may be forgetting that 60 make an hour.",
+     "next": "Ask, \"How many full hours are in those minutes?\""
+    },
+    {
+     "see": "Goes on from the given time.",
+     "means": "Your child may be adding because there are numbers.",
+     "next": "Ask, \"Would that be before or after it begins?\""
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  },
+  "two-ways-one-answer": {
+   "title": "Two ways, one answer",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a line with {s} at one end and {e} at the other, the same afternoon or evening.",
+   "say": "Say, \"Find how long that is.\" Then say, \"Find it in another way.\" Ask, \"Do both give the same? Which one do you like better, and why?\" Answer: {a}. One way: {j}. That is {u}, and {c}. Another way: {w}.",
+   "watch": [
+    {
+     "see": "Finds two ways and sees that they agree.",
+     "means": "Your child has a check of their own.",
+     "next": "Ask, \"When is the second way much quicker?\""
+    },
+    {
+     "see": "Stops at more than 59 minutes.",
+     "means": "Your child may not see the hour inside.",
+     "next": "Ask, \"Is there a full hour hiding in it?\""
+    },
+    {
+     "see": "Gets two answers that differ.",
+     "means": "One has a slip.",
+     "next": "Draw both sets of jumps on the same line."
+    },
+    {
+     "see": "Cannot think of another way.",
+     "means": "One good way is enough for now.",
+     "next": "Say, \"Try full hours first, starting right at the start.\""
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  }
+ },
+ "lines": {
+  "span.s10h20e3h10": "How long is it? Tap one. Then tap the check mark.",
+  "span.s10h20e3h10.why": "40 minutes to 11:00, 4 hours to 3:00 and 10 minutes to 3:10. Together that is 4 hours 50 minutes.",
+  "span.s9h35e1h50": "How long is it? Tap one. Then tap the check mark.",
+  "span.s9h35e1h50.why": "25 minutes to 10:00, 3 hours to 1:00 and 50 minutes to 1:50. Together that is 4 hours 15 minutes.",
+  "span.s2h35e6h20": "How long is it? Tap one. Then tap the check mark.",
+  "span.s2h35e6h20.why": "25 minutes to 3:00, 3 hours to 6:00 and 20 minutes to 6:20. Together that is 3 hours 45 minutes.",
+  "span.s11h45e1h30": "How long is it? Tap one. Then tap the check mark.",
+  "span.s11h45e1h30.why": "15 minutes to 12:00, 1 hour to 1:00 and 30 minutes to 1:30. Together that is 1 hour 45 minutes.",
+  "span.s10h35e12h10": "How long is it? Tap one. Then tap the check mark.",
+  "span.s10h35e12h10.why": "25 minutes to 11:00, 1 hour to 12:00 and 10 minutes to 12:10. Together that is 1 hour 35 minutes.",
+  "span.s11h15e4h05": "How long is it? Tap one. Then tap the check mark.",
+  "span.s11h15e4h05.why": "45 minutes to 12:00, 4 hours to 4:00 and 5 minutes to 4:05. Together that is 4 hours 50 minutes.",
+  "span.s2h40e5h25": "How long is it? Tap one. Then tap the check mark.",
+  "span.s2h40e5h25.why": "20 minutes to 3:00, 2 hours to 5:00 and 25 minutes to 5:25. Together that is 2 hours 45 minutes.",
+  "span.s12h30e3h55": "How long is it? Tap one. Then tap the check mark.",
+  "span.s12h30e3h55.why": "30 minutes to 1:00, 2 hours to 3:00 and 55 minutes to 3:55. Together that is 3 hours 25 minutes.",
+  "span.s12h30e3h50": "How long is it? Tap one. Then tap the check mark.",
+  "span.s12h30e3h50.why": "30 minutes to 1:00, 2 hours to 3:00 and 50 minutes to 3:50. Together that is 3 hours 20 minutes.",
+  "span.s11h45e3h55": "How long is it? Tap one. Then tap the check mark.",
+  "span.s11h45e3h55.why": "15 minutes to 12:00, 3 hours to 3:00 and 55 minutes to 3:55. Together that is 4 hours 10 minutes.",
+  "span.s8h30e9h45": "How long is it? Tap one. Then tap the check mark.",
+  "span.s8h30e9h45.why": "30 minutes to 9:00 and 45 minutes to 9:45. Together that is 1 hour 15 minutes.",
+  "span.s8h20e12h35": "How long is it? Tap one. Then tap the check mark.",
+  "span.s8h20e12h35.why": "40 minutes to 9:00, 3 hours to 12:00 and 35 minutes to 12:35. Together that is 4 hours 15 minutes.",
+  "span.s11h30e3h40": "How long is it? Tap one. Then tap the check mark.",
+  "span.s11h30e3h40.why": "30 minutes to 12:00, 3 hours to 3:00 and 40 minutes to 3:40. Together that is 4 hours 10 minutes.",
+  "span.s12h35e4h15": "How long is it? Tap one. Then tap the check mark.",
+  "span.s12h35e4h15.why": "25 minutes to 1:00, 3 hours to 4:00 and 15 minutes to 4:15. Together that is 3 hours 40 minutes.",
+  "span.s9h10e1h20": "How long is it? Tap one. Then tap the check mark.",
+  "span.s9h10e1h20.why": "50 minutes to 10:00, 3 hours to 1:00 and 20 minutes to 1:20. Together that is 4 hours 10 minutes.",
+  "span.s9h40e1h05": "How long is it? Tap one. Then tap the check mark.",
+  "span.s9h40e1h05.why": "20 minutes to 10:00, 3 hours to 1:00 and 5 minutes to 1:05. Together that is 3 hours 25 minutes.",
+  "span.s1h35e5h45": "How long is it? Tap one. Then tap the check mark.",
+  "span.s1h35e5h45.why": "25 minutes to 2:00, 3 hours to 5:00 and 45 minutes to 5:45. Together that is 4 hours 10 minutes.",
+  "span.s9h15e12h05": "How long is it? Tap one. Then tap the check mark.",
+  "span.s9h15e12h05.why": "45 minutes to 10:00, 2 hours to 12:00 and 5 minutes to 12:05. Together that is 2 hours 50 minutes.",
+  "span.s12h30e2h05": "How long is it? Tap one. Then tap the check mark.",
+  "span.s12h30e2h05.why": "30 minutes to 1:00, 1 hour to 2:00 and 5 minutes to 2:05. Together that is 1 hour 35 minutes.",
+  "span.s12h20e2h05": "How long is it? Tap one. Then tap the check mark.",
+  "span.s12h20e2h05.why": "40 minutes to 1:00, 1 hour to 2:00 and 5 minutes to 2:05. Together that is 1 hour 45 minutes.",
+  "span.s2h15e4h45": "How long is it? Tap one. Then tap the check mark.",
+  "span.s2h15e4h45.why": "45 minutes to 3:00, 1 hour to 4:00 and 45 minutes to 4:45. Together that is 2 hours 30 minutes.",
+  "span.s10h40e3h30": "How long is it? Tap one. Then tap the check mark.",
+  "span.s10h40e3h30.why": "20 minutes to 11:00, 4 hours to 3:00 and 30 minutes to 3:30. Together that is 4 hours 50 minutes.",
+  "span.s1h50e5h30": "How long is it? Tap one. Then tap the check mark.",
+  "span.s1h50e5h30.why": "10 minutes to 2:00, 3 hours to 5:00 and 30 minutes to 5:30. Together that is 3 hours 40 minutes.",
+  "span.s9h25e11h35": "How long is it? Tap one. Then tap the check mark.",
+  "span.s9h25e11h35.why": "35 minutes to 10:00, 1 hour to 11:00 and 35 minutes to 11:35. Together that is 2 hours 10 minutes.",
+  "span.s2h50e6h15": "How long is it? Tap one. Then tap the check mark.",
+  "span.s2h50e6h15.why": "10 minutes to 3:00, 3 hours to 6:00 and 15 minutes to 6:15. Together that is 3 hours 25 minutes.",
+  "span.s1h10e5h25": "How long is it? Tap one. Then tap the check mark.",
+  "span.s1h10e5h25.why": "50 minutes to 2:00, 3 hours to 5:00 and 25 minutes to 5:25. Together that is 4 hours 15 minutes.",
+  "span.s2h30e4h55": "How long is it? Tap one. Then tap the check mark.",
+  "span.s2h30e4h55.why": "30 minutes to 3:00, 1 hour to 4:00 and 55 minutes to 4:55. Together that is 2 hours 25 minutes.",
+  "span.s12h30e5h15": "How long is it? Tap one. Then tap the check mark.",
+  "span.s12h30e5h15.why": "30 minutes to 1:00, 4 hours to 5:00 and 15 minutes to 5:15. Together that is 4 hours 45 minutes.",
+  "span.s12h20e1h55": "How long is it? Tap one. Then tap the check mark.",
+  "span.s12h20e1h55.why": "40 minutes to 1:00 and 55 minutes to 1:55. Together that is 1 hour 35 minutes.",
+  "span.s10h15e12h30": "How long is it? Tap one. Then tap the check mark.",
+  "span.s10h15e12h30.why": "45 minutes to 11:00, 1 hour to 12:00 and 30 minutes to 12:30. Together that is 2 hours 15 minutes.",
+  "span.s8h50e10h35": "How long is it? Tap one. Then tap the check mark.",
+  "span.s8h50e10h35.why": "10 minutes to 9:00, 1 hour to 10:00 and 35 minutes to 10:35. Together that is 1 hour 45 minutes.",
+  "span.s11h50e1h35": "How long is it? Tap one. Then tap the check mark.",
+  "span.s11h50e1h35.why": "10 minutes to 12:00, 1 hour to 1:00 and 35 minutes to 1:35. Together that is 1 hour 45 minutes.",
+  "span.s7h55e12h05": "How long is it? Tap one. Then tap the check mark.",
+  "span.s7h55e12h05.why": "5 minutes to 8:00, 4 hours to 12:00 and 5 minutes to 12:05. Together that is 4 hours 10 minutes.",
+  "span.s8h45e12h30": "How long is it? Tap one. Then tap the check mark.",
+  "span.s8h45e12h30.why": "15 minutes to 9:00, 3 hours to 12:00 and 30 minutes to 12:30. Together that is 3 hours 45 minutes.",
+  "span.s10h40e1h25": "How long is it? Tap one. Then tap the check mark.",
+  "span.s10h40e1h25.why": "20 minutes to 11:00, 2 hours to 1:00 and 25 minutes to 1:25. Together that is 2 hours 45 minutes.",
+  "span.s2h55e6h35": "How long is it? Tap one. Then tap the check mark.",
+  "span.s2h55e6h35.why": "5 minutes to 3:00, 3 hours to 6:00 and 35 minutes to 6:35. Together that is 3 hours 40 minutes."
+ }
+}

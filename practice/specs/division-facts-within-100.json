@@ -1,0 +1,621 @@
+{
+ "topic": "division-facts-within-100",
+ "understand": {
+  "turn": "54 ÷ 6 asks: 6 times what is 54?",
+  "near": "a fact you know leads to one you do not: 60 ÷ 6 is 10, 54 is one 6 less, so 9",
+  "size": "the same amount and a divider twice as big: half the answer",
+  "odd": "a number divided by itself is 1; by 1 it stays as it is; 0 divided by any other number is 0; nothing can be divided by 0"
+ },
+ "can": {
+  "facts": {
+   "claim": "produce",
+   "does": "divides by 6, 7, 8 and 9"
+  },
+  "odd": {
+   "claim": "recognize",
+   "does": "knows what 0 and 1 do in a division"
+  },
+  "near": {
+   "claim": "explain",
+   "does": "gets a fact from one that is known"
+  },
+  "size": {
+   "claim": "explain",
+   "does": "says why a divider twice as big halves the answer"
+  }
+ },
+ "errors": {
+  "repeats-a-number": {
+   "looks": "gives a number that stands in the question",
+   "suggests": "may be a guess",
+   "next": "ask: what do we want to find out?"
+  },
+  "takes-away-instead": {
+   "looks": "takes the second number away once",
+   "suggests": "may read ÷ as −",
+   "next": "ask: how many groups of that size fit in?"
+  },
+  "one-group-off": {
+   "looks": "is one group too many or too few",
+   "suggests": "may have lost count of the groups",
+   "next": "ask: which fact next to it do you know for sure? go one group on or back"
+  },
+  "gives-zero-for-itself": {
+   "looks": "says 9 ÷ 9 is 0",
+   "suggests": "may think of 9 − 9",
+   "next": "ask: how many nines are in 9?"
+  },
+  "gives-one-for-by-one": {
+   "looks": "says 9 ÷ 1 is 1",
+   "suggests": "may mix up ÷ 1 with a number divided by itself",
+   "next": "share 9 with one person: how many does that person get?"
+  },
+  "mixes-the-odd-cases": {
+   "looks": "takes another of the special answers",
+   "suggests": "may remember a rule without its reason",
+   "next": "turn it round: what times the second number gives the first?"
+  },
+  "gives-a-number-for-by-zero": {
+   "looks": "gives an answer for 9 ÷ 0",
+   "suggests": "may treat 0 like any number",
+   "next": "ask: 0 times what is 9?"
+  },
+  "thinks-zero-cannot-be-shared": {
+   "looks": "says 0 ÷ 9 has no answer",
+   "suggests": "may mix it up with 9 ÷ 0",
+   "next": "ask: nothing is on the table and 9 people share it; how much does each get?"
+  }
+ },
+ "lines": {
+  "odd": "how large is the answer?",
+  "odd.one": "the number fits into itself exactly once",
+  "odd.more": "dividing by 1 is one group that holds everything, so the number stays as it is",
+  "odd.zero": "there is nothing to share, so each share is 0",
+  "odd.none": "no number times 0 gives the first number, so there is no answer"
+ },
+ "tasks": [
+  {
+   "id": "answers-up-to-twelve",
+   "can": "facts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "÷",
+    "a": [
+     6,
+     12
+    ],
+    "b": [
+     6,
+     9
+    ],
+    "max": 100
+   },
+   "items": 8
+  },
+  {
+   "id": "zero-one-or-none",
+   "can": "odd",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "odd",
+    "groups": {
+     "zero": "0",
+     "one": "1",
+     "more": "more than 1",
+     "none": "there is no answer"
+    },
+    "items": [
+     {
+      "t": "3 ÷ 3",
+      "g": "one",
+      "e": {
+       "zero": "gives-zero-for-itself",
+       "more": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "3 ÷ 1",
+      "g": "more",
+      "e": {
+       "one": "gives-one-for-by-one",
+       "zero": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "0 ÷ 3",
+      "g": "zero",
+      "e": {
+       "none": "thinks-zero-cannot-be-shared",
+       "one": "mixes-the-odd-cases",
+       "more": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "3 ÷ 0",
+      "g": "none",
+      "e": {
+       "zero": "gives-a-number-for-by-zero",
+       "one": "gives-a-number-for-by-zero",
+       "more": "gives-a-number-for-by-zero"
+      }
+     },
+     {
+      "t": "4 ÷ 4",
+      "g": "one",
+      "e": {
+       "zero": "gives-zero-for-itself",
+       "more": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "4 ÷ 1",
+      "g": "more",
+      "e": {
+       "one": "gives-one-for-by-one",
+       "zero": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "0 ÷ 4",
+      "g": "zero",
+      "e": {
+       "none": "thinks-zero-cannot-be-shared",
+       "one": "mixes-the-odd-cases",
+       "more": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "4 ÷ 0",
+      "g": "none",
+      "e": {
+       "zero": "gives-a-number-for-by-zero",
+       "one": "gives-a-number-for-by-zero",
+       "more": "gives-a-number-for-by-zero"
+      }
+     },
+     {
+      "t": "14 ÷ 14",
+      "g": "one",
+      "e": {
+       "zero": "gives-zero-for-itself",
+       "more": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "14 ÷ 1",
+      "g": "more",
+      "e": {
+       "one": "gives-one-for-by-one",
+       "zero": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "0 ÷ 14",
+      "g": "zero",
+      "e": {
+       "none": "thinks-zero-cannot-be-shared",
+       "one": "mixes-the-odd-cases",
+       "more": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "14 ÷ 0",
+      "g": "none",
+      "e": {
+       "zero": "gives-a-number-for-by-zero",
+       "one": "gives-a-number-for-by-zero",
+       "more": "gives-a-number-for-by-zero"
+      }
+     },
+     {
+      "t": "18 ÷ 18",
+      "g": "one",
+      "e": {
+       "zero": "gives-zero-for-itself",
+       "more": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "18 ÷ 1",
+      "g": "more",
+      "e": {
+       "one": "gives-one-for-by-one",
+       "zero": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "0 ÷ 18",
+      "g": "zero",
+      "e": {
+       "none": "thinks-zero-cannot-be-shared",
+       "one": "mixes-the-odd-cases",
+       "more": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "18 ÷ 0",
+      "g": "none",
+      "e": {
+       "zero": "gives-a-number-for-by-zero",
+       "one": "gives-a-number-for-by-zero",
+       "more": "gives-a-number-for-by-zero"
+      }
+     },
+     {
+      "t": "32 ÷ 32",
+      "g": "one",
+      "e": {
+       "zero": "gives-zero-for-itself",
+       "more": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "32 ÷ 1",
+      "g": "more",
+      "e": {
+       "one": "gives-one-for-by-one",
+       "zero": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "0 ÷ 32",
+      "g": "zero",
+      "e": {
+       "none": "thinks-zero-cannot-be-shared",
+       "one": "mixes-the-odd-cases",
+       "more": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "32 ÷ 0",
+      "g": "none",
+      "e": {
+       "zero": "gives-a-number-for-by-zero",
+       "one": "gives-a-number-for-by-zero",
+       "more": "gives-a-number-for-by-zero"
+      }
+     },
+     {
+      "t": "45 ÷ 45",
+      "g": "one",
+      "e": {
+       "zero": "gives-zero-for-itself",
+       "more": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "45 ÷ 1",
+      "g": "more",
+      "e": {
+       "one": "gives-one-for-by-one",
+       "zero": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "0 ÷ 45",
+      "g": "zero",
+      "e": {
+       "none": "thinks-zero-cannot-be-shared",
+       "one": "mixes-the-odd-cases",
+       "more": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "45 ÷ 0",
+      "g": "none",
+      "e": {
+       "zero": "gives-a-number-for-by-zero",
+       "one": "gives-a-number-for-by-zero",
+       "more": "gives-a-number-for-by-zero"
+      }
+     },
+     {
+      "t": "9 ÷ 9",
+      "g": "one",
+      "e": {
+       "zero": "gives-zero-for-itself",
+       "more": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "9 ÷ 1",
+      "g": "more",
+      "e": {
+       "one": "gives-one-for-by-one",
+       "zero": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "0 ÷ 9",
+      "g": "zero",
+      "e": {
+       "none": "thinks-zero-cannot-be-shared",
+       "one": "mixes-the-odd-cases",
+       "more": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "9 ÷ 0",
+      "g": "none",
+      "e": {
+       "zero": "gives-a-number-for-by-zero",
+       "one": "gives-a-number-for-by-zero",
+       "more": "gives-a-number-for-by-zero"
+      }
+     },
+     {
+      "t": "72 ÷ 72",
+      "g": "one",
+      "e": {
+       "zero": "gives-zero-for-itself",
+       "more": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "72 ÷ 1",
+      "g": "more",
+      "e": {
+       "one": "gives-one-for-by-one",
+       "zero": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "0 ÷ 72",
+      "g": "zero",
+      "e": {
+       "none": "thinks-zero-cannot-be-shared",
+       "one": "mixes-the-odd-cases",
+       "more": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "72 ÷ 0",
+      "g": "none",
+      "e": {
+       "zero": "gives-a-number-for-by-zero",
+       "one": "gives-a-number-for-by-zero",
+       "more": "gives-a-number-for-by-zero"
+      }
+     },
+     {
+      "t": "25 ÷ 25",
+      "g": "one",
+      "e": {
+       "zero": "gives-zero-for-itself",
+       "more": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "25 ÷ 1",
+      "g": "more",
+      "e": {
+       "one": "gives-one-for-by-one",
+       "zero": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "0 ÷ 25",
+      "g": "zero",
+      "e": {
+       "none": "thinks-zero-cannot-be-shared",
+       "one": "mixes-the-odd-cases",
+       "more": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "25 ÷ 0",
+      "g": "none",
+      "e": {
+       "zero": "gives-a-number-for-by-zero",
+       "one": "gives-a-number-for-by-zero",
+       "more": "gives-a-number-for-by-zero"
+      }
+     },
+     {
+      "t": "60 ÷ 60",
+      "g": "one",
+      "e": {
+       "zero": "gives-zero-for-itself",
+       "more": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "60 ÷ 1",
+      "g": "more",
+      "e": {
+       "one": "gives-one-for-by-one",
+       "zero": "mixes-the-odd-cases",
+       "none": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "0 ÷ 60",
+      "g": "zero",
+      "e": {
+       "none": "thinks-zero-cannot-be-shared",
+       "one": "mixes-the-odd-cases",
+       "more": "mixes-the-odd-cases"
+      }
+     },
+     {
+      "t": "60 ÷ 0",
+      "g": "none",
+      "e": {
+       "zero": "gives-a-number-for-by-zero",
+       "one": "gives-a-number-for-by-zero",
+       "more": "gives-a-number-for-by-zero"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "from-one-you-know",
+   "can": "near",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "63 ÷ 7",
+      "k": "70 ÷ 7 = 10",
+      "a": 9,
+      "h": "63 is one 7 less than 70, so one group less: 10 − 1"
+     },
+     {
+      "q": "54 ÷ 6",
+      "k": "30 ÷ 6 = 5",
+      "a": 9,
+      "h": "from 30 to 54 is 24, four more sixes: 5 + 4"
+     },
+     {
+      "q": "56 ÷ 8",
+      "k": "40 ÷ 8 = 5",
+      "a": 7,
+      "h": "from 40 to 56 is 16, two more eights: 5 + 2"
+     },
+     {
+      "q": "48 ÷ 8",
+      "k": "24 ÷ 8 = 3",
+      "a": 6,
+      "h": "48 is two times 24, so twice as many eights: 2 × 3"
+     },
+     {
+      "q": "72 ÷ 9",
+      "k": "90 ÷ 9 = 10",
+      "a": 8,
+      "h": "72 is two nines less than 90, so two groups less: 10 − 2"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {k} and under it {q} = ?",
+   "ask": "say: you know the first line; let it lead you to the second | ask: how far is it from one number to the other? how many groups is that? | then: which other fact could you have started from? | answer: {a}, for example {h}",
+   "watch": [
+    {
+     "see": "knows {q} at once",
+     "means": "fine; the fact is there",
+     "next": "ask: how would you help somebody who forgot it?"
+    },
+    {
+     "see": "takes one away or adds one, though it is more groups",
+     "means": "may count the step, not the groups in it",
+     "next": "ask: how many groups fit into that step?"
+    },
+    {
+     "see": "adds or takes away the whole step from the answer",
+     "means": "may mix up things and groups",
+     "next": "say: the answer counts groups; how many groups went away or came?"
+    },
+    {
+     "see": "begins with another fact that works",
+     "means": "just as good",
+     "next": "let your child explain it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "twice-the-divider",
+   "can": "size",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 48,
+      "a": 4,
+      "b": 8,
+      "x": 12,
+      "y": 6
+     },
+     {
+      "n": 36,
+      "a": 3,
+      "b": 6,
+      "x": 12,
+      "y": 6
+     },
+     {
+      "n": 40,
+      "a": 4,
+      "b": 8,
+      "x": 10,
+      "y": 5
+     },
+     {
+      "n": 60,
+      "a": 5,
+      "b": 10,
+      "x": 12,
+      "y": 6
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {n} ÷ {a} and {n} ÷ {b}",
+   "ask": "ask before any work: which answer is bigger? how many times as big? why? | then your child works out both | then draws it: {n} dots in {a} rows; now cut every row into two | answer: {n} ÷ {a} = {x} and {n} ÷ {b} = {y} | twice as many groups for the same {n}, so each has half as much",
+   "watch": [
+    {
+     "see": "says that dividing by the bigger number gives more",
+     "means": "may go by the size of the number",
+     "next": "tell a story: {n} grapes for {a} people, or for {b}; where do you want to sit?"
+    },
+    {
+     "see": "says less, but not how much less",
+     "means": "half the way there",
+     "next": "ask: how many groups are there now for each group before?"
+    },
+    {
+     "see": "says half, and why",
+     "means": "may see how the two hang together",
+     "next": "ask: and if the {n} were twice as big, and you divide by {b} again?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "names of the three numbers, gaps": "division-facts-within-100-3rd",
+  "which times fact helps": "division-facts-as-inverse-multiplication"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/lesson-8/lesson.html"
+ ]
+}

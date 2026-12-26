@@ -1,0 +1,252 @@
+{
+ "topic": "division-as-inverse-multiplication-3rd",
+ "understand": {
+  "undo": "÷ undoes × by the same number",
+  "gap": "56 ÷ 7 asks: 7 times what is 56?",
+  "four": "two different numbers and their product give four facts; two equal numbers give only two",
+  "zero": "dividing by 0 cannot be done, because 0 times any number is 0"
+ },
+ "can": {
+  "divide": {
+   "claim": "produce",
+   "does": "types answers to divisions with 6 to 9"
+  },
+  "back": {
+   "claim": "produce",
+   "does": "finds the number that went into a × machine"
+  },
+  "trick": {
+   "claim": "explain",
+   "does": "guesses a hidden number by undoing, and says why it works"
+  },
+  "zero": {
+   "claim": "explain",
+   "does": "uses × to find out what happens with 0 and 1"
+  }
+ },
+ "errors": {
+  "repeats-a-number": {
+   "looks": "writes the number that it is divided by",
+   "suggests": "may repeat a number that stands there",
+   "next": "ask: 6 times what is 42?"
+  },
+  "takes-away-instead": {
+   "looks": "takes the second number away, so 42 ÷ 6 is 36",
+   "suggests": "may see a take-away, not a division",
+   "next": "ask: 6 times what is 42?"
+  },
+  "one-group-off": {
+   "looks": "one too many or too few",
+   "suggests": "may take a neighbor in the times table",
+   "next": "multiply back: does it fit?"
+  },
+  "uses-one-row-only": {
+   "looks": "takes the jump from one row of the table and adds or takes it",
+   "suggests": "may see a plus where there is a times",
+   "next": "try your rule on all the rows"
+  },
+  "runs-it-the-wrong-way": {
+   "looks": "multiplies again to find the number that went in",
+   "suggests": "may not turn the machine round",
+   "next": "ask: which number, times the same amount, gives this?"
+  },
+  "looks-down-the-column": {
+   "looks": "goes by the numbers above, not across the row",
+   "suggests": "may look for a pattern down the side",
+   "next": "put a finger on one row and read across"
+  },
+  "one-off": {
+   "looks": "one too many or too few",
+   "suggests": "may be a slip in the count",
+   "next": "put the number in and work it out again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "think-of-times",
+   "can": "divide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "÷",
+    "a": [
+     3,
+     10
+    ],
+    "b": [
+     6,
+     9
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-went-in",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "machine",
+   "params": {
+    "rules": [
+     "×"
+    ],
+    "by": [
+     3,
+     9
+    ],
+    "max": 90,
+    "ask": "in"
+   },
+   "items": 8
+  },
+  {
+   "id": "i-can-find-your-number",
+   "can": "trick",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": 4,
+      "ans": "divide what you hear by 4: if your child says 28, the number was 7",
+      "l": "7 × 4 = 28, 28 ÷ 4 = 7",
+      "b": "for example 28 + 7 = 35: that is 5 times 7, so divide by 5"
+     },
+     {
+      "k": 6,
+      "ans": "divide what you hear by 6: if your child says 48, the number was 8",
+      "l": "8 × 6 = 48, 48 ÷ 6 = 8",
+      "b": "for example 48 + 8 = 56: that is 7 times 8, so divide by 7"
+     },
+     {
+      "k": 5,
+      "ans": "divide what you hear by 5: if your child says 45, the number was 9",
+      "l": "9 × 5 = 45, 45 ÷ 5 = 9",
+      "b": "for example 45 + 9 = 54: that is 6 times 9, so divide by 6"
+     },
+     {
+      "k": 3,
+      "ans": "divide what you hear by 3: if your child says 36, the number was 12",
+      "l": "12 × 3 = 36, 36 ÷ 3 = 12",
+      "b": "for example 36 + 12 = 48: that is 4 times 12, so divide by 4"
+     },
+     {
+      "k": 8,
+      "ans": "divide what you hear by 8: if your child says 48, the number was 6",
+      "l": "6 × 8 = 48, 48 ÷ 8 = 6",
+      "b": "for example 48 + 6 = 54: that is 9 times 6, so divide by 9"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "your child thinks of a number from 1 to 12 and keeps it secret",
+   "ask": "say: multiply it by {k} and tell me only what comes out | you find the secret number | ask: how did I do that? now you find mine | then: a harder one: multiply by {k}, then add your number once more. How do you get back? | answer: {ans} | {l} | the harder one: {b}",
+   "watch": [
+    {
+     "see": "says that ÷ undoes ×, or asks: {k} times what?",
+     "means": "may see how the two belong together",
+     "next": "ask: what undoes plus 7?"
+    },
+    {
+     "see": "goes through the count by {k}s until it fits",
+     "means": "right | the same question in small steps",
+     "next": "ask: which times fact did you land on?"
+    },
+    {
+     "see": "gets a number that does not divide without a rest",
+     "means": "a slip in the ×",
+     "next": "do the × again together"
+    },
+    {
+     "see": "takes {k} away from what they hear",
+     "means": "may undo × with −",
+     "next": "try it with the secret number 2: do 2 × {k}, then take {k} away; is that 2 again?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "can-that-be-done",
+   "can": "zero",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "0 ÷ 6",
+      "a": "0: 6 times 0 is 0; nothing shared among 6 is nothing for each",
+      "m": "6 × ? = 0"
+     },
+     {
+      "q": "6 ÷ 0",
+      "a": "it cannot be done: 0 times any number is 0, never 6",
+      "m": "0 × ? = 6"
+     },
+     {
+      "q": "9 ÷ 1",
+      "a": "9: 1 times 9 is 9; one person gets all",
+      "m": "1 × ? = 9"
+     },
+     {
+      "q": "9 ÷ 9",
+      "a": "1: 9 times 1 is 9",
+      "m": "9 × ? = 9"
+     },
+     {
+      "q": "5 ÷ 0",
+      "a": "it cannot be done: 0 times any number is 0, never 5",
+      "m": "0 × ? = 5"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a calculator, if you have one",
+   "setup": "write {q}",
+   "ask": "say: write it as × with a gap | ask: is there a number that fits into the gap? which one? are there others? | then: tell a sharing story for it, if there is one | answer: {m} | {a} | you can also try it on a calculator",
+   "watch": [
+    {
+     "see": "uses the gap to decide",
+     "means": "may use × to find out something new",
+     "next": "ask: what about 0 ÷ 0? every number fits, so there is no one answer"
+    },
+    {
+     "see": "says 0 for a division by 0",
+     "means": "may think that 0 always gives 0",
+     "next": "put the 0 into the gap; does it make the number?"
+    },
+    {
+     "see": "says that a number divided by 1 is 1",
+     "means": "may think of the 1 that is there",
+     "next": "one person, 9 plums: how many for that person?"
+    },
+    {
+     "see": "says at once that it cannot be done, for 0 ÷ 6 as well",
+     "means": "may treat every 0 alike",
+     "next": "share 0 plums among 6 people; is that possible?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "smaller divisions and families": "division-facts-2nd-grade",
+  "sharing or packing": "division-as-grouping",
+  "checking someone's division": "division-introduction-sharing"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/media/gplnzed3/pska-mult-q6.pdf",
+  "https://im.kendallhunt.com/K5/teachers/grade-3/unit-4/lesson-9/lesson.html"
+ ]
+}

@@ -19,59 +19,71 @@ status: validated
 # Distributive Property of Multiplication
 
 ## Core Idea
-Multiply a sum by breaking it apart: 3 × (4 + 2) = (3 × 4) + (3 × 2) = 12 + 6 = 18. Arrays split into sections show this clearly.
+5 sevens and 3 sevens are 8 sevens: 5 × 7 + 3 × 7 = 8 × 7 = 56. You can join two facts when they share a number. It works the other way too: 3 × 6 = 3 × 4 + 3 × 2 = 12 + 6 = 18.
 
 ## How It's Best Learned
-Draw arrays split into two parts. Compute each part separately, then add.
+1. Draw 5 rows of 7 dots, and under them 3 more rows of 7. How many rows are there now? There are 8, so 5 × 7 + 3 × 7 = 8 × 7.
+2. Say it in words: 5 sevens and 3 sevens are 8 sevens.
+3. Take away: 9 sevens less 2 sevens are 7 sevens, so 63 − 14 = 49.
+4. A number alone is one group: 5 × 7 + 7 = 6 × 7 = 42.
+5. See when it does not work. 5 sevens and 3 sixes have no number in common. Work out both and add: 35 + 18 = 53.
+6. Write the 2s and the 5s of the times table under each other and add place by place. The 7s come out.
+
+If you are stuck, ring the number that stands in both parts.
 
 ## Common Misconceptions
-Not recognizing when to use the property; forgetting to add the products.
+- You join the wrong numbers. 5 × 7 + 3 × 7 is not 8 × 14. The size of the groups stays 7. Draw the rows and count them.
+- You join what does not fit. 5 × 7 + 3 × 6 has no number in common. Work out each part, then add.
+- You forget that a 7 alone is one seven. 5 × 7 + 7 is 6 × 7. Draw the one extra row.
+- You multiply the two parts. 3 × 4 = 12 and 3 × 2 = 6 are put together: that makes 18, not 72.
 
 ## Questions
 
 ```yaml
-- question: "A student uses the distributive property to solve 6 × 7 by writing: 6 × (3 + 4) = (6 × 3) + (6 × 4) = 18 + 24 = 42. Why does splitting 7 into 3 + 4 not change the answer?"
+- question: "Which one says the same as 5 × 7 + 3 × 7?"
   type: multiple-choice
   options:
-    - "It works only because 3 and 4 happen to be easy numbers to multiply by 6"
-    - "The 6 rows apply to every column in both parts — splitting the columns doesn't change the total number of dots in the array"
-    - "Multiplication distributes only when the two parts add up to an even number"
-    - "It works as a coincidence for small numbers but would fail for larger ones"
-  answer: 1
-  explanation: "The distributive property works because of what multiplication means in an array: 6 × 7 is 6 rows of 7 columns. Drawing a line after column 3 gives two rectangles — a 6×3 and a 6×4 — but all 6 rows still span both sections. The total dots don't change when you draw the dividing line, so (6×3) + (6×4) = 6×7 exactly. This works for any numbers and any split."
+    - "8 sevens"
+    - "8 fourteens"
+    - "15 sevens"
+    - "5 tens"
+  answer: 0
+  explanation: "5 sevens and 3 sevens are 8 sevens: 35 + 21 = 56, and 8 × 7 = 56. 8 fourteens doubles the size of the groups, 15 sevens multiplies the 5 and the 3, and 5 tens is only 50."
 
-- question: "A student is unsure of 8 × 9 but knows 8 × 5 = 40 and 8 × 4 = 32. Which expression correctly applies the distributive property?"
+- question: "You know 8 × 5 = 40 and 8 × 4 = 32. How do you get 8 × 9?"
   type: multiple-choice
   options:
-    - "8 × 9 = (8 + 5) × (8 + 4)"
-    - "8 × 9 = 8 × (5 + 4) = (8 × 5) + (8 × 4) = 40 + 32 = 72"
-    - "8 × 9 = (8 × 5) × (8 × 4)"
-    - "8 × 9 = 8 + (5 × 4)"
+    - "40 × 32"
+    - "40 + 32"
+    - "40 + 4"
+    - "8 + 40 + 32"
   answer: 1
-  explanation: "The distributive property splits one factor into a sum: 9 = 5 + 4, so 8 × 9 = 8 × (5 + 4). Then 8 multiplies each part separately: (8 × 5) + (8 × 4) = 40 + 32 = 72. Option A incorrectly adds to both factors. Option C incorrectly multiplies the partial products together. Option D has no valid structure. The key move is always: outer factor × (part₁ + part₂) = (outer × part₁) + (outer × part₂)."
+  explanation: "9 is 5 and 4, so 8 × 9 is 8 fives and 8 fours: 40 + 32 = 72. If you add only 4, the 4 is left without its 8."
 
-- question: "You can split a factor any way you like when using the distributive property, and you will always get the same final answer."
+- question: "5 × 7 + 3 × 6 can be joined into one × fact, just as it stands."
   type: true-false
-  answer: true
-  explanation: "This is one of the most powerful features of the property. To find 7 × 8, you can split 8 as (5+3), (4+4), (2+6), or (7+1) — all give 56. The choice of split affects which partial facts you use, but the answer is always the same. A flexible student chooses the split that uses facts they know best."
+  answer: false
+  explanation: "The two parts have no number in common: one counts sevens and the other counts sixes. Work out each part and add: 35 + 18 = 53."
 
 - question: "The distributive property is a special trick that only applies to multiplication in 3rd grade and doesn't connect to anything in later math."
   type: true-false
   answer: false
-  explanation: "The distributive property is one of the most foundational ideas in all of mathematics. It reappears when multiplying two-digit numbers (24 × 3 = (20+4) × 3 = 60+12 = 72), in algebra when expanding expressions like (x+5)(x+2), and throughout higher mathematics. The rectangle-splitting model learned in 3rd grade is exactly the same geometric intuition that underlies multiplication at every level."
+  explanation: "You will use it again with larger numbers. 24 × 3 is 20 threes and 4 threes: 60 + 12 = 72. It comes back in much later math too."
 
-- question: "Describe a 4 × 7 array split into two rectangles to show why 4 × 7 = (4 × 3) + (4 × 4). What does the split make visible about why the property works?"
+- question: "Draw 4 rows of 7 dots and a line after the third column. How does the drawing show that 4 × 7 = 4 × 3 + 4 × 4?"
   type: short-answer
-  answer: "Imagine a rectangle with 4 rows and 7 columns (28 dots). Draw a vertical line after the 3rd column, creating a 4×3 rectangle (12 dots) and a 4×4 rectangle (16 dots). Together: 12 + 16 = 28 = 4 × 7. The split makes visible that all 4 rows still span both sections — the '4' is not split, only the '7' is. The multiplier applies equally to every part."
-  explanation: "The array model shows why the property is not a trick: the number of rows (the outer factor) remains constant across both halves. Splitting the columns never changes how many rows there are, so the total count stays the same. This is the geometric proof of the distributive property, and it works for any rectangular array."
+  answer: "On one side there are 4 rows of 3, which is 12 dots. On the other side there are 4 rows of 4, which is 16 dots. Together they are 28, and that is 4 × 7. Both parts still have all 4 rows. Only the 7 was split."
+  explanation: "The line takes no dot away and adds none. So the two parts always make the whole, wherever you draw it."
 ```
 
 ## Explainer
 
-You know from multiplication arrays that a product like 3 × 6 can be visualized as a rectangular arrangement — 3 rows and 6 columns, with 18 total dots. The **distributive property** is what happens when you split that rectangle into two smaller rectangles that together cover the same area. It gives you a way to break harder multiplications into easier ones by using facts you already know.
+Draw 5 rows of 7 dots. Under them draw 3 more rows of 7. How many rows of 7 are there now? There are 8. So 5 × 7 + 3 × 7 = 8 × 7, and both sides make 56. You have joined two facts into one. You may do this because both facts count sevens. This is the **distributive property**.
 
-Here's the core idea: 3 × 6 = 3 × (4 + 2) = (3 × 4) + (3 × 2) = 12 + 6 = 18. Why does this work? Draw a 3-by-6 array, then draw a vertical line separating the first 4 columns from the last 2. You now have two separate rectangles: a 3×4 (which is 12) and a 3×2 (which is 6). Together they still cover 3×6 = 18 total dots. The "distribution" means that the 3 rows apply equally to both parts — each column in both sections still has 3 dots.
+The 7 does not change. You add only how many sevens there are. If the two facts have no number in common, as in 5 × 7 + 3 × 6, you cannot join them like this. Then work out each part and add: 35 + 18 = 53.
 
-This strategy becomes most useful for products you don't yet have memorized. Suppose you're unsure of 7 × 8. Split 8 into 5 + 3: (7 × 5) + (7 × 3) = 35 + 21 = 56. Or split it as 4 + 4: (7 × 4) + (7 × 4) = 28 + 28 = 56. You choose the split that uses facts you know best. The property works no matter how you split the number, which is what makes it flexible.
+It works with − as well. 9 sevens less 2 sevens are 7 sevens: 63 − 14 = 49.
 
-The distributive property may look like a trick at this stage, but it is one of the most important ideas in all of mathematics. When you later multiply two-digit numbers (24 × 3 = (20 + 4) × 3 = 60 + 12 = 72), you'll use this exact idea. When you study algebra and expand expressions like (x + 5)(x + 2), that's the distributive property again. The rectangle model you learn now — splitting an array into two parts — is the same geometric intuition that underlies multiplication at every level.
+You can also go the other way and split one fact into two. Draw 3 rows of 6 dots and a line after the fourth column. On one side there are 3 × 4 = 12 dots, and on the other side 3 × 2 = 6. Together they make 18, so 3 × 6 = 18. Both parts still have all 3 rows.
+
+Splitting helps when you are not sure of a fact. For 7 × 8, split the 8 into 5 and 3: 35 + 21 = 56. Later you will use the same idea for larger numbers. 24 × 3 is 20 threes and 4 threes: 60 + 12 = 72.

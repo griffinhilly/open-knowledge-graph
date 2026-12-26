@@ -1,0 +1,96 @@
+{
+ "title": "Guessing lengths",
+ "intro": "Your child is learning to guess a length with a reason, by comparing with something whose length is known. Then they measure and see how near they were.",
+ "errors": {
+  "counts-the-marks": {
+   "means": "Your child may be counting the marks, not the steps between them.",
+   "next": "Start at 0 and count the steps with a finger."
+  },
+  "one-off": {
+   "means": "Your child may be looking at the ruler from the side.",
+   "next": "Look straight down at the end of the bar."
+  },
+  "takes-the-larger-guess": {
+   "means": "Your child may think that more is better.",
+   "next": "Ask, \"How far is each guess from the ruler?\""
+  },
+  "does-not-compare-both": {
+   "means": "Your child may be looking at one guess only.",
+   "next": "Write beside each guess how far off it is."
+  }
+ },
+ "tasks": {
+  "read-the-ruler": {
+   "title": "Read the ruler",
+   "about": "This checks whether your child can read a length when the thing starts at 0."
+  },
+  "whose-guess-is-closer": {
+   "title": "Whose guess is closer?",
+   "about": "This checks whether your child can tell which of two guesses is closer."
+  },
+  "draw-me-a-line": {
+   "title": "Draw me a line",
+   "materials": "Paper, a pencil and a ruler.",
+   "setup": "Keep the ruler out of sight. Something to compare with: {h}.",
+   "say": "Say, \"Draw a line that is {n} long, with no ruler.\" Ask, \"What did you think of?\" Then measure it and write the number at the line. Turn the paper over and draw it again, three times in all. Ask, \"What did you change?\"",
+   "watch": [
+    {
+     "see": "Uses something known to compare with.",
+     "means": "Your child has a reason for the guess.",
+     "next": "Ask for a length you did not name before."
+    },
+    {
+     "see": "Changes the next line after measuring.",
+     "means": "Your child is learning from the ruler.",
+     "next": "Ask, \"How will you remember how long it is?\""
+    },
+    {
+     "see": "Measures the line and rubs it out to make it right.",
+     "means": "Your child may think that a guess has to be right.",
+     "next": "Say, \"Keep it. It shows how you get closer.\""
+    },
+    {
+     "see": "Draws three lines that are all off in the same way.",
+     "means": "The picture in the head is too long or too short.",
+     "next": "Look at the real length for a moment, then hide it and draw."
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  },
+  "something-does-not-fit": {
+   "title": "Something does not fit",
+   "materials": "A ruler with inches and centimeters.",
+   "setup": "Say, \"Kim made a good guess: {g}.\" Then say, \"Kim looks at the ruler and says {m}.\"",
+   "say": "Ask, \"Do the two fit together?\" If not, ask, \"What may have happened? Try it with the ruler.\" Ask, \"What is the guess good for here?\" Most likely {a}.",
+   "watch": [
+    {
+     "see": "Finds a way that gives this number.",
+     "means": "Your child uses the guess to check the ruler.",
+     "next": "Ask, \"What other slips could happen with a ruler?\""
+    },
+    {
+     "see": "Trusts the ruler, whatever it says.",
+     "means": "Your child may think that a tool is always right.",
+     "next": "Show the length with your hands and ask, \"Can that be?\""
+    },
+    {
+     "see": "Thinks that the guess was silly.",
+     "means": "Your child may think that a guess is worth less.",
+     "next": "Ask, \"Could it really be that long?\""
+    },
+    {
+     "see": "Finds another reason that fits.",
+     "means": "Your child may be right too.",
+     "next": "Try it out together."
+    }
+   ],
+   "safety": "This needs only a ruler."
+  }
+ },
+ "lines": {
+  "near": "All numbers are inches. Whose guess is closer? Tap one. Then tap the check mark.",
+  "near.a": "Find how far each guess is from the ruler. Ana is less far off.",
+  "near.b": "Find how far each guess is from the ruler. Ben is less far off.",
+  "near.s": "Find how far each guess is from the ruler. Both are off by the same number."
+ }
+}

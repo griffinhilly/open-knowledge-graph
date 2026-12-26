@@ -1,0 +1,995 @@
+{
+ "topic": "physical-vs-chemical-change-summary",
+ "understand": {
+  "test": "one question decides: is the same stuff still there, or is there a new one?",
+  "p": "physical change: shape, size, place or state is different; the stuff is the same: cutting, breaking, melting, freezing, boiling, mixing, dissolving sugar or salt",
+  "c": "chemical change: at least one new stuff: burning, rusting, rotting, growing",
+  "clue": "clues to a new substance: a gas nobody put in, warmth or light nobody put in, a new smell, a color nobody added, a solid out of clear liquids",
+  "proof": "a clue is not a proof: boiling bubbles, a bulb glows, paint colors",
+  "back": "no way back is not the test: broken glass is glass",
+  "both": "often both happen in one place, as on a candle"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells a physical from a chemical change, also when the look deceives"
+  },
+  "clue": {
+   "claim": "explain",
+   "does": "judges what a clue shows and what it does not"
+  },
+  "court": {
+   "claim": "explain",
+   "does": "argues for one side of a hard case, then for the other"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "finds both kinds in one ordinary day"
+  }
+ },
+ "errors": {
+  "looks-new-so-is-new": {
+   "looks": "takes a new look for a new substance",
+   "suggests": "the eye sees shape and size first",
+   "next": "ask: what is each bit made of?"
+  },
+  "misses-the-new-stuff": {
+   "looks": "does not notice that a new substance is there",
+   "suggests": "slow or quiet changes hide it",
+   "next": "ask: does it look, smell, bend and weigh like the old one?"
+  },
+  "one-clue-is-proof": {
+   "looks": "takes one clue as a proof",
+   "suggests": "has learned a list of signs",
+   "next": "ask: could the bubbles, the light or the color come from something else?"
+  },
+  "no-way-back-is-proof": {
+   "looks": "sorts by whether it can be undone",
+   "suggests": "works for many examples",
+   "next": "think of broken glass"
+  },
+  "heat-means-chemical": {
+   "looks": "calls each change with heat chemical",
+   "suggests": "burning and baking need heat",
+   "next": "think of ice in the sun"
+  },
+  "mixing-is-chemical": {
+   "looks": "calls mixing or dissolving chemical",
+   "suggests": "the salt cannot be seen any more; many teenagers say this too",
+   "next": "ask: could you get both back?"
+  },
+  "looks-the-same-kind": {
+   "looks": "takes a chemical change for melting",
+   "suggests": "both can end in something soft or runny",
+   "next": "ask: would it set again as the old stuff?"
+  },
+  "thinks-it-is-gone": {
+   "looks": "says that the stuff is gone",
+   "suggests": "it cannot be seen",
+   "next": "ask: where is it now?"
+  },
+  "tastes-to-find-out": {
+   "looks": "would taste or mix to find out",
+   "suggests": "food is tasted all the time",
+   "next": "say: in science nobody tastes, and nobody mixes cleaners"
+  },
+  "does-not-use-the-text": {
+   "looks": "picks a reason that has nothing to do with the stuff",
+   "suggests": "may be guessing",
+   "next": "ask the one question: is it still the same stuff?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "same-stuff-or-new",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "p": "physical: the same stuff",
+     "c": "chemical: a new substance"
+    },
+    "items": [
+     {
+      "t": "A cracker is crushed into crumbs.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A wet street dries in the sun.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Fog forms over a cold lake.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Iron melts in a furnace and sets in a mold.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A saw cuts a log into boards and sawdust.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Salt dissolves in a bucket of water.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A potter presses a lump of clay into a bowl.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A white wall is painted blue.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A rubber band stretches around a box.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Frost grows on a window at night.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A smith hammers gold into a thin leaf.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A light bulb's wire glows while the power is on.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Sand and gravel are mixed for a path.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Dry ice shrinks and turns to gas.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A plastic bottle is shredded into flakes.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A nail sticks to a magnet and becomes a magnet itself.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Wax is melted and poured into a mold.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A drop of ink spreads through a glass of water.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A balloon full of air swells in the warm sun.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A soda bottle is opened, and bubbles rise.",
+      "g": "p",
+      "e": {
+       "c": "looks-new-so-is-new"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A paper letter burns to ash.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "An old iron gate gets a crust of rust.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Fireworks burst in green and red.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Fallen leaves are eaten up by tiny living things and rot.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A green plant makes sugar from water and air.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A battery runs down inside a flashlight.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A photo fades to pale blue in a sunny window.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Your stomach breaks bread down into sugars.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A firefly lights up in the dark.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Shredded cabbage is kept in a crock until it is sour.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Baking soda foams when vinegar is poured on it.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A tree turns water and air into wood.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Bread dough is left in a warm place, and yeast fills it with gas.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "Coal is burned in a power plant.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "Grape juice is turned into vinegar.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "A newspaper turns yellow over many years.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r36"
+     },
+     {
+      "t": "A worker mixes two liquid glues, and they set hard.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r37"
+     },
+     {
+      "t": "A marble statue is slowly eaten by acid rain.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r38"
+     },
+     {
+      "t": "An old rubber band gets hard and cracks by itself.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r39"
+     },
+     {
+      "t": "Baby teeth get holes from acid in the mouth.",
+      "g": "c",
+      "e": {
+       "p": "misses-the-new-stuff"
+      },
+      "w": "r40"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-clue-show",
+   "can": "clue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "case",
+    "items": [
+     {
+      "id": "q1",
+      "show": "Snow fell on the car. Later the car is wet.",
+      "a": "Physical: it is water all the time.",
+      "no": {
+       "Chemical: something white became clear.": "one-clue-is-proof",
+       "Chemical: warmth was needed.": "heat-means-chemical"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "A stick of chalk broke into crumbs. Nobody can mend it.",
+      "a": "The crumbs are still chalk.",
+      "no": {
+       "The crumbs can be glued as new.": "no-way-back-is-proof",
+       "Chalk is not a real thing.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "Two clear liquids are poured together in a lab. A yellow solid drops to the bottom.",
+      "a": "A solid that was in neither",
+      "no": {
+       "The liquids are in one glass.": "mixing-is-chemical",
+       "The glass is fuller now.": "mixing-is-chemical"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "A pot of water boils. Big bubbles rise.",
+      "a": "Water, as a gas",
+      "no": {
+       "Air that was made new": "one-clue-is-proof",
+       "Hydrogen and oxygen": "one-clue-is-proof"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "A tablet is dropped in cold water. It foams, and nothing was heated.",
+      "a": "A gas was made.",
+      "no": {
+       "The water is boiling.": "heat-means-chemical",
+       "The tablet is melting.": "looks-the-same-kind"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "Sugar is stirred into water until it is clear. Later the water dries up, and sugar is on the plate.",
+      "a": "The sugar was there all along.",
+      "no": {
+       "New sugar was made.": "mixing-is-chemical",
+       "Water turned to sugar.": "mixing-is-chemical"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "Sugar is stirred into water. The water weighed 200 grams, the sugar 20 grams.",
+      "a": "220 grams",
+      "no": {
+       "200 grams": "thinks-it-is-gone",
+       "180 grams": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "A green shirt gets wet and looks much darker.",
+      "a": "Physical: it dries to the old green.",
+      "no": {
+       "Chemical: the color changed.": "one-clue-is-proof",
+       "Chemical: water always reacts with cloth.": "mixing-is-chemical"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "A film shows wood in a closed glass tube. It is heated with no air. It turns to black charcoal, and gas comes off.",
+      "a": "Chemical: charcoal is not wood.",
+      "no": {
+       "Physical: there was no flame.": "does-not-use-the-text",
+       "Physical: it is still solid.": "looks-the-same-kind"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "A candle burns. Some wax runs down and sets on the plate.",
+      "a": "Both kinds happen here.",
+      "no": {
+       "Only physical changes happen.": "looks-the-same-kind",
+       "Only chemical changes happen.": "heat-means-chemical"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "Paper is cut into snow stars. The scraps go into the compost and rot.",
+      "a": "The rotting",
+      "no": {
+       "The cutting": "looks-new-so-is-new",
+       "Both of the steps": "looks-new-so-is-new"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "Ore is dug up, crushed, and heated with coal until iron runs out.",
+      "a": "The heating with coal",
+      "no": {
+       "The digging": "looks-new-so-is-new",
+       "The crushing": "looks-new-so-is-new"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "A statue of ice melts. Zoe says: \"The statue is gone, so the stuff is gone.\"",
+      "a": "The shape is gone; the water is not.",
+      "no": {
+       "Right, nothing is left.": "thinks-it-is-gone",
+       "Right, it became a new substance.": "looks-new-so-is-new"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "Lars says: \"Chemical changes are the dangerous ones.\"",
+      "a": "A leaf grows.",
+      "no": {
+       "A cup falls down.": "does-not-use-the-text",
+       "Some snow melts.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "Kim says: \"Big, loud changes are chemical, quiet ones physical.\"",
+      "a": "A nail rusts.",
+      "no": {
+       "A firework bursts.": "does-not-use-the-text",
+       "A stone lies still.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "A rock cracks when water freezes in its gap.",
+      "a": "Physical: rock and water stay.",
+      "no": {
+       "Chemical: the ice eats the rock.": "looks-new-so-is-new",
+       "Chemical: it took a whole long winter.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "Rain, a little sour, runs through limestone for ages. A cave forms, and the water carries off a new salt.",
+      "a": "Chemical: the stone was changed.",
+      "no": {
+       "Physical: caves are only holes in stone.": "misses-the-new-stuff",
+       "Physical: rain is only water.": "misses-the-new-stuff"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "A steel spring is pressed and let go a hundred times.",
+      "a": "Physical: it is steel all the time.",
+      "no": {
+       "Chemical: it was done so often.": "does-not-use-the-text",
+       "Chemical: much work was put into it.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "A pan of salt water dried up. White crystals lie there. Are they salt or a new substance?",
+      "a": "Compare them under a lens.",
+      "no": {
+       "Lick one of them.": "tastes-to-find-out",
+       "Let a friend taste them.": "tastes-to-find-out"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "A puddle smells of nothing. A rotten egg smells strongly.",
+      "a": "A new gas was made.",
+      "no": {
+       "The egg has got colder.": "does-not-use-the-text",
+       "The shell has melted.": "looks-the-same-kind"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "A perfume bottle is open. Soon the whole room smells.",
+      "a": "No, the perfume spread out.",
+      "no": {
+       "Yes, each smell is a proof.": "one-clue-is-proof",
+       "Yes, air became perfume.": "looks-new-so-is-new"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "A phone screen shines when it is turned on.",
+      "a": "No, light can come from power.",
+      "no": {
+       "Yes, light always proves a new substance.": "one-clue-is-proof",
+       "Yes, the glass is burning.": "heat-means-chemical"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "Hand warmers hold iron powder. In the open air they get warm by themselves.",
+      "a": "Iron joins with oxygen.",
+      "no": {
+       "The bag rubs your hand.": "does-not-use-the-text",
+       "The iron is melting.": "looks-the-same-kind"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "A cook melts chocolate, pours it into a mold and lets it set.",
+      "a": "It can be melted again.",
+      "no": {
+       "It is a new substance now.": "heat-means-chemical",
+       "It has lost all of its sugar.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q25",
+      "show": "Chocolate was left on the heat. It is black, hard and bitter.",
+      "a": "It is not chocolate any more.",
+      "no": {
+       "It melts back to a bar when warmed.": "misses-the-new-stuff",
+       "It only dried a little in the pan.": "misses-the-new-stuff"
+      }
+     },
+     {
+      "id": "q26",
+      "show": "A doctor wraps a broken arm in wet plaster cloth. It gets hard, and it warms up by itself.",
+      "a": "It got hard and warm.",
+      "no": {
+       "It is white and wet.": "does-not-use-the-text",
+       "A doctor put it on.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q27",
+      "show": "You stir oil and water. They part again.",
+      "a": "They were only mixed for a while.",
+      "no": {
+       "They made a new substance that fell apart.": "mixing-is-chemical",
+       "The oil became water.": "mixing-is-chemical"
+      }
+     },
+     {
+      "id": "q28",
+      "show": "A metal spoon gets hot in the soup and cools down later.",
+      "a": "Physical: only its warmth changed.",
+      "no": {
+       "Chemical: it was heated.": "heat-means-chemical",
+       "Chemical: the soup got into it.": "mixing-is-chemical"
+      }
+     },
+     {
+      "id": "q29",
+      "show": "Sam sorts by one question: \"Can I undo it?\" He puts sawed wood under chemical.",
+      "a": "Is it still the same stuff?",
+      "no": {
+       "Does it look different?": "looks-new-so-is-new",
+       "Did it need much work?": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q30",
+      "show": "A sheet of paper is dipped in water and dried. It is wavy now.",
+      "a": "Physical: it is wavy paper.",
+      "no": {
+       "Chemical: it looks new.": "looks-new-so-is-new",
+       "Chemical: water was used.": "mixing-is-chemical"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-change-court",
+   "can": "court",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "salt that dissolves in water",
+      "p": "physical: dry it up and the salt is back; nothing new is there",
+      "x": "chemical: you cannot see it any more, and the water behaves otherwise, for example it freezes later",
+      "v": "at school it counts as physical; chemists look closer, since the salt does come apart in the water"
+     },
+     {
+      "c": "an egg white that turns firm in the pan",
+      "p": "physical: the proteins are still there and only unfolded",
+      "x": "chemical: they joined up in a new way, and it never gets runny again",
+      "v": "at school it counts as chemical; both sides have a point"
+     },
+     {
+      "c": "wet cement that gets hard",
+      "p": "physical: it only dries, as mud does",
+      "x": "chemical: it hardens under water too and gets warm by itself",
+      "v": "chemical; hardening under water settles it"
+     },
+     {
+      "c": "a white shirt that is dyed red",
+      "p": "physical: red stuff was put on, as with paint",
+      "x": "chemical: it does not wash out, so the dye holds on to the cloth",
+      "v": "it depends on the dye: some only stick, some join with the cloth"
+     }
+    ]
+   },
+   "materials": "two chairs, a coin to throw",
+   "setup": "the case: {c} | throw the coin: it says who speaks for physical and who for chemical",
+   "ask": "each speaks for one minute and gives a reason that one could see or test | for physical: {p} | for chemical: {x} | then change chairs and argue the other side | last, your child is the judge: which reason was the strongest? | what is usually said: {v}",
+   "watch": [
+    {
+     "see": "asks whether a new substance is there",
+     "means": "uses the one good test",
+     "next": "ask: what could we look for to find out?"
+    },
+    {
+     "see": "argues with how big, hot or loud it was",
+     "means": "may go by the show",
+     "next": "ask: does that tell us what it is made of?"
+    },
+    {
+     "see": "says that some cases sit between",
+     "means": "true; the two boxes are made by people",
+     "next": "ask: which case would you put right in the middle?"
+    },
+    {
+     "see": "only wants to win",
+     "means": "fun is fine",
+     "next": "ask for one thing the other side got right"
+    }
+   ],
+   "safety": "words only: nothing is mixed, heated or tasted"
+  },
+  {
+   "id": "one-sheet-two-fates",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a sheet of paper",
+      "phys": "tear it, fold it, wet it, draw on it",
+      "chem": "it burns, it rots in the compost, it turns yellow over many years"
+     },
+     {
+      "thing": "an iron nail",
+      "phys": "it is bent, it is melted in a factory, it becomes a magnet",
+      "chem": "it rusts, or an acid eats it"
+     },
+     {
+      "thing": "a log",
+      "phys": "it is sawed, split, carved, soaked by rain",
+      "chem": "it burns, it rots, termites digest it"
+     },
+     {
+      "thing": "an apple",
+      "phys": "it is sliced, grated, frozen, dried",
+      "chem": "it browns, it rots, somebody digests it"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw {thing} in the middle, with a line down the page: same stuff on the left, new stuff on the right",
+   "ask": "your child draws or writes three things that could happen to it on each side | some for the left: {phys} | some for the right: {chem} | ask at each one: what is it made of afterward? | ask: which side was harder to fill? | then: which of these happen without any person?",
+   "watch": [
+    {
+     "see": "asks what it is made of afterward",
+     "means": "has the test",
+     "next": "ask for a case that is hard to place"
+    },
+    {
+     "see": "puts tearing or breaking on the right",
+     "means": "goes by no way back",
+     "next": "ask: is a scrap of it still the same stuff?"
+    },
+    {
+     "see": "puts drying or freezing on the right",
+     "means": "the feel has changed much",
+     "next": "ask: what left it, or what turned to ice?"
+    },
+    {
+     "see": "writes only fire on the right",
+     "means": "fire is the best-known one",
+     "next": "ask: what happens to it in a year outdoors?"
+    }
+   ],
+   "safety": "on paper only: nobody handles a nail, a saw or a stove | nobody lights anything for this: no flame, candle, match, lighter or stove | a child who finds matches or a lighter does not touch them and tells a grown-up"
+  },
+  {
+   "id": "a-day-of-changes",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "place": [
+      "breakfast",
+      "a rainy walk",
+      "the bathroom",
+      "a garden or a park"
+     ]
+    }
+   },
+   "materials": "paper and pencil",
+   "setup": "think of {place} | nobody makes the changes: you only notice them",
+   "ask": "your child writes down five changes seen there today or remembered | marks each one P or C, with one reason that begins: it is still ..., or: there is new ... | circle the one you are least sure of | talk it over: what would settle it? | ask: which one happened inside a living thing?",
+   "watch": [
+    {
+     "see": "gives the reason with the stuff in it",
+     "means": "judges by the stuff",
+     "next": "ask for one that is both at once"
+    },
+    {
+     "see": "finds only physical ones",
+     "means": "they are easier to see",
+     "next": "ask: what about breath, growing, rust, food that goes brown?"
+    },
+    {
+     "see": "writes a reason such as it looks different",
+     "means": "has a clue and no stuff yet",
+     "next": "ask: what is it made of?"
+    },
+    {
+     "see": "names something that only moved",
+     "means": "a move is a change of place, not of stuff",
+     "next": "ask: did the thing itself change?"
+    }
+   ],
+   "safety": "look and write; nothing is touched, tasted, mixed or lit | outdoors a grown-up is with your child"
+  }
+ ],
+ "left_out": {
+  "signs of a chemical change one by one": "signs-of-chemical-change",
+  "what can be undone": "reversible-and-irreversible-changes",
+  "food": "cooking-as-chemical-change has the kitchen cases",
+  "mixing things to see what happens": "nothing is mixed here; words and pictures do it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Physical_change",
+  "https://www.curriculumtopicstudy2.org/152-153",
+  "https://en.wikipedia.org/wiki/Denaturation_(biochemistry)",
+  "https://en.wikipedia.org/wiki/Firefly_luciferin",
+  "https://en.wikipedia.org/wiki/Plaster"
+ ],
+ "lines": {
+  "kind": "physical change or chemical change?",
+  "kind.p": "the stuff is what it was; only its shape, its size, its place or its state is different",
+  "kind.c": "something is there now that was not there before",
+  "kind.r1": "each crumb is still cracker, though nobody can put it back together",
+  "kind.r2": "the water went into the air as a gas, and it is still water",
+  "kind.r3": "water from the air became tiny drops",
+  "kind.r4": "hot, liquid iron is iron; it sets again",
+  "kind.r5": "sawdust is wood in tiny bits",
+  "kind.r6": "the salt is there still; it stays behind when the water dries up",
+  "kind.r7": "a new shape, and the same clay",
+  "kind.r8": "the blue paint lies on top; the wall under it did not change",
+  "kind.r9": "let go, and it is as it was",
+  "kind.r10": "water from the air turned to ice",
+  "kind.r11": "thin gold is gold",
+  "kind.r12": "it gives light, but the wire is the same metal when it is off",
+  "kind.r13": "you could pick them apart",
+  "kind.r14": "it is carbon dioxide, first solid and then gas",
+  "kind.r15": "the flakes are the same plastic",
+  "kind.r16": "the iron is still iron",
+  "kind.r17": "it sets again and is still wax",
+  "kind.r18": "the ink is only thinned out",
+  "kind.r19": "the same air takes up more room",
+  "kind.r20": "the gas was pressed into the drink before; it only gets out",
+  "kind.r21": "ash and gases are not paper",
+  "kind.r22": "iron joined with oxygen and water: rust is not iron",
+  "kind.r23": "burning makes new substances, heat and light",
+  "kind.r24": "tiny living things turn the leaves into other substances",
+  "kind.r25": "sugar was in neither of them",
+  "kind.r26": "its substances react and make others; that drives the current",
+  "kind.r27": "sunlight breaks up some of the dyes into substances with no color",
+  "kind.r28": "sugars are other substances than starch",
+  "kind.r29": "a substance in its body reacts with oxygen; the light comes from that",
+  "kind.r30": "tiny living things turned its sugar into an acid",
+  "kind.r31": "the gas was in neither cup before",
+  "kind.r32": "wood was in neither of them",
+  "kind.r33": "the yeast made the gas out of sugar; it was not in the dough before",
+  "kind.r34": "carbon dioxide and ash are left, and heat was given off",
+  "kind.r35": "tiny living things make first alcohol and then an acid",
+  "kind.r36": "a substance in the paper reacts with oxygen and light",
+  "kind.r37": "the two react and make a new, solid stuff",
+  "kind.r38": "the acid turns the stone into a gas and a salt",
+  "kind.r39": "the rubber reacted with oxygen over the years",
+  "kind.r40": "acid from the sugar that germs eat takes the hard stuff apart",
+  "case.q1": "which kind, and why?",
+  "case.q1.why": "snow is water, and the drops are water",
+  "case.q2": "Tim says: \"No way back, so it is chemical.\" what is wrong with that?",
+  "case.q2.why": "a way back is a clue, not the test; the test is whether the stuff is new",
+  "case.q3": "what is the best clue to a chemical change?",
+  "case.q3.why": "a solid that comes out of two clear liquids is a strong clue to new stuff",
+  "case.q4": "what is in the big bubbles?",
+  "case.q4.why": "bubbles from heating are water vapor; bubbles are a clue only when nothing is boiling and no gas was pressed in",
+  "case.q5": "what do the bubbles hint at?",
+  "case.q5.why": "cold water does not boil; the tablet reacted and made carbon dioxide",
+  "case.q6": "what does the plate show?",
+  "case.q6.why": "getting the same stuff back shows that it was only mixed in",
+  "case.q7": "what does the sweet water weigh?",
+  "case.q7.why": "nothing left the glass",
+  "case.q8": "chemical or physical?",
+  "case.q8.why": "the water changes how the cloth looks, not what the dye is",
+  "case.q9": "which kind?",
+  "case.q9.why": "a new black stuff and gases are there; a flame is not needed for that",
+  "case.q10": "what is true?",
+  "case.q10.why": "the wax that sets was only melted; the wax in the flame became gases",
+  "case.q11": "which step is chemical?",
+  "case.q11.why": "cut paper is paper; rotted paper has become other substances",
+  "case.q12": "which step makes a new substance?",
+  "case.q12.why": "ore is mostly iron joined with oxygen; the coal takes the oxygen away",
+  "case.q13": "what is the best reply?",
+  "case.q13.why": "shape and stuff are two things",
+  "case.q14": "which example shows that he is wrong?",
+  "case.q14.why": "growing is chemical and gentle; the word does not mean dangerous",
+  "case.q15": "which example shows that she is wrong?",
+  "case.q15.why": "rusting is slow and silent, and yet it makes a new substance",
+  "case.q16": "what kind is it?",
+  "case.q16.why": "ice needs more room than water and pushes the rock apart",
+  "case.q17": "what kind is it?",
+  "case.q17.why": "a weak acid in the rain reacts with the stone",
+  "case.q18": "what kind is it?",
+  "case.q18.why": "how often or how hard does not matter; the stuff is the same",
+  "case.q19": "how can one find out safely?",
+  "case.q19.why": "salt crystals look like little boxes; in science nobody tastes",
+  "case.q20": "what does the bad smell hint at?",
+  "case.q20.why": "germs changed the egg and made a gas that was not there before",
+  "case.q21": "is the smell a sign of new stuff here?",
+  "case.q21.why": "the perfume was there before; it turned to gas and spread",
+  "case.q22": "does the light prove a chemical change in the screen?",
+  "case.q22.why": "the screen is the same stuff when it is dark again",
+  "case.q23": "where does the warmth come from?",
+  "case.q23.why": "it is fast rusting; warmth that nobody put in is a good clue",
+  "case.q24": "what can be said of the bar?",
+  "case.q24.why": "melting and setting go both ways here",
+  "case.q25": "what can be said of it?",
+  "case.q25.why": "its sugar broke up into carbon and gases",
+  "case.q26": "what are the two clues?",
+  "case.q26.why": "the powder takes the water into its crystals: it does not only dry",
+  "case.q27": "what happened?",
+  "case.q27.why": "both came back as they were",
+  "case.q28": "what kind of change was it?",
+  "case.q28.why": "warm steel is steel",
+  "case.q29": "which question works better?",
+  "case.q29.why": "sawdust cannot be undone, and yet it is wood",
+  "case.q30": "which kind?",
+  "case.q30.why": "the fibers moved; they are still paper"
+ }
+}

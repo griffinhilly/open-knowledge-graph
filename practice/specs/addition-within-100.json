@@ -1,0 +1,744 @@
+{
+ "topic": "addition-within-100",
+ "understand": {
+  "hundred": "two numbers make 100 when the ones make ten and the tens make nine more",
+  "choose": "there are many good ways; look at the numbers, then choose",
+  "check": "a second way is a good check"
+ },
+ "can": {
+  "hundred": {
+   "claim": "recognize",
+   "does": "sees whether a sum is under, just or over 100"
+  },
+  "partner": {
+   "claim": "produce",
+   "does": "finds the partner that makes 100"
+  },
+  "gap": {
+   "claim": "produce",
+   "does": "adds within 100 and finds a missing part"
+  },
+  "near": {
+   "claim": "explain",
+   "does": "puts digits where they bring the sum near 100"
+  },
+  "fit": {
+   "claim": "transfer",
+   "does": "fills 100 places as well as possible"
+  }
+ },
+ "errors": {
+  "forgets-the-new-ten": {
+   "looks": "ten too few: 47 + 35 is 72",
+   "suggests": "may write the ones and leave the new ten out",
+   "next": "add only the ones: is there a full ten in them? where did it go?"
+  },
+  "writes-both-digits": {
+   "looks": "writes both digits of the ones: 47 + 35 is 712",
+   "suggests": "may put all 12 ones in the ones place",
+   "next": "ask: how many tens are in those 12 ones?"
+  },
+  "other-sum": {
+   "looks": "adds where the sign says minus, or takes away where it says plus",
+   "suggests": "may have read past the sign",
+   "next": "point to the sign and say aloud what it asks"
+  },
+  "uses-the-sign-it-sees": {
+   "looks": "does the sign with the two numbers in sight",
+   "suggests": "may not look at which number is missing",
+   "next": "say it as a story: which part do we not know yet?"
+  },
+  "one-off": {
+   "looks": "one too many or one too few",
+   "suggests": "may have a slip in counting",
+   "next": "put your answer into the empty place and work it out"
+  },
+  "makes-ten-tens-and-ten-ones": {
+   "looks": "says that 37 + 73 is just 100",
+   "suggests": "may make ten with the tens and ten with the ones as well",
+   "next": "ask: the ones make a ten; how many tens are there with it?"
+  },
+  "forgets-the-ten-in-the-ones": {
+   "looks": "says that 37 + 63 is less than 100",
+   "suggests": "may count nine tens and overlook the tenth in the ones",
+   "next": "add the ones: what do they make?"
+  },
+  "stops-at-ten-ones": {
+   "looks": "says that 37 + 53 is just 100",
+   "suggests": "may see ten ones and think that it is done",
+   "next": "ask: how many tens are there with that new one?"
+  },
+  "stops-near-a-hundred": {
+   "looks": "takes a sum near 100 for 100",
+   "suggests": "may have guessed by the size",
+   "next": "add the ones exactly: do they make just ten?"
+  },
+  "adds-wrong": {
+   "looks": "puts the total on the wrong side of 100: more for less, or less for more",
+   "suggests": "may have a slip in the tens",
+   "next": "add the tens, then the ones, and write both down"
+  }
+ },
+ "lines": {
+  "hundred": "Is it less than 100, just 100, or more?",
+  "hundred.n01": "10 tens and 4 ones: 104",
+  "hundred.n02": "10 tens and 10 ones: 110",
+  "hundred.n03": "9 tens and 9 ones: 99",
+  "hundred.n04": "9 tens and 9 ones: 99",
+  "hundred.n05": "9 tens and 6 ones: 96",
+  "hundred.n06": "9 tens and 10 ones: 100",
+  "hundred.n07": "10 tens and 10 ones: 110",
+  "hundred.n08": "10 tens and 10 ones: 110",
+  "hundred.n09": "10 tens and 4 ones: 104",
+  "hundred.n10": "10 tens and 5 ones: 105",
+  "hundred.n11": "9 tens and 10 ones: 100",
+  "hundred.n12": "9 tens and 10 ones: 100",
+  "hundred.n13": "9 tens and 9 ones: 99",
+  "hundred.n14": "8 tens and 10 ones: 90",
+  "hundred.n15": "9 tens and 10 ones: 100",
+  "hundred.n16": "9 tens and 13 ones: 103",
+  "hundred.n17": "10 tens and 8 ones: 108",
+  "hundred.n18": "9 tens and 10 ones: 100",
+  "hundred.n19": "8 tens and 10 ones: 90",
+  "hundred.n20": "10 tens and 10 ones: 110",
+  "hundred.n21": "8 tens and 12 ones: 92",
+  "hundred.n22": "10 tens and 10 ones: 110",
+  "hundred.n23": "9 tens and 10 ones: 100",
+  "hundred.n24": "9 tens and 10 ones: 100",
+  "hundred.n25": "10 tens and 10 ones: 110",
+  "hundred.n26": "8 tens and 10 ones: 90",
+  "hundred.n27": "9 tens and 10 ones: 100",
+  "hundred.n28": "8 tens and 10 ones: 90",
+  "hundred.n29": "8 tens and 10 ones: 90",
+  "hundred.n30": "8 tens and 10 ones: 90",
+  "hundred.n31": "10 tens and 10 ones: 110",
+  "hundred.n32": "8 tens and 13 ones: 93",
+  "hundred.n33": "9 tens and 16 ones: 106",
+  "hundred.n34": "8 tens and 16 ones: 96",
+  "hundred.n35": "9 tens and 10 ones: 100",
+  "hundred.n36": "9 tens and 8 ones: 98",
+  "hundred.n37": "9 tens and 12 ones: 102",
+  "hundred.n38": "9 tens and 10 ones: 100",
+  "hundred.n39": "9 tens and 10 ones: 100",
+  "hundred.n40": "9 tens and 10 ones: 100",
+  "hundred.n41": "9 tens and 10 ones: 100",
+  "hundred.n42": "10 tens and 10 ones: 110",
+  "hundred.n43": "8 tens and 12 ones: 92",
+  "hundred.n44": "9 tens and 10 ones: 100",
+  "hundred.n45": "9 tens and 10 ones: 100"
+ },
+ "tasks": [
+  {
+   "id": "under-just-or-over",
+   "can": "hundred",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "hundred",
+    "groups": {
+     "under": "less than 100",
+     "one": "just 100",
+     "over": "more than 100"
+    },
+    "items": [
+     {
+      "t": "53 + 51",
+      "g": "over",
+      "e": {
+       "one": "stops-near-a-hundred",
+       "under": "adds-wrong"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "24 + 86",
+      "g": "over",
+      "e": {
+       "one": "makes-ten-tens-and-ten-ones",
+       "under": "adds-wrong"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "76 + 23",
+      "g": "under",
+      "e": {
+       "one": "stops-near-a-hundred",
+       "over": "adds-wrong"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "22 + 77",
+      "g": "under",
+      "e": {
+       "one": "stops-near-a-hundred",
+       "over": "adds-wrong"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "42 + 54",
+      "g": "under",
+      "e": {
+       "one": "stops-near-a-hundred",
+       "over": "adds-wrong"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "75 + 25",
+      "g": "one",
+      "e": {
+       "under": "forgets-the-ten-in-the-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "83 + 27",
+      "g": "over",
+      "e": {
+       "one": "makes-ten-tens-and-ten-ones",
+       "under": "adds-wrong"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "37 + 73",
+      "g": "over",
+      "e": {
+       "one": "makes-ten-tens-and-ten-ones",
+       "under": "adds-wrong"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "33 + 71",
+      "g": "over",
+      "e": {
+       "one": "stops-near-a-hundred",
+       "under": "adds-wrong"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "74 + 31",
+      "g": "over",
+      "e": {
+       "one": "stops-near-a-hundred",
+       "under": "adds-wrong"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "31 + 69",
+      "g": "one",
+      "e": {
+       "under": "forgets-the-ten-in-the-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "38 + 62",
+      "g": "one",
+      "e": {
+       "under": "forgets-the-ten-in-the-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "35 + 64",
+      "g": "under",
+      "e": {
+       "one": "stops-near-a-hundred",
+       "over": "adds-wrong"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "79 + 11",
+      "g": "under",
+      "e": {
+       "one": "stops-at-ten-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "32 + 68",
+      "g": "one",
+      "e": {
+       "under": "forgets-the-ten-in-the-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "39 + 64",
+      "g": "over",
+      "e": {
+       "one": "stops-near-a-hundred",
+       "under": "forgets-the-ten-in-the-ones"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "31 + 77",
+      "g": "over",
+      "e": {
+       "one": "stops-near-a-hundred",
+       "under": "adds-wrong"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "65 + 35",
+      "g": "one",
+      "e": {
+       "under": "forgets-the-ten-in-the-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "72 + 18",
+      "g": "under",
+      "e": {
+       "one": "stops-at-ten-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "73 + 37",
+      "g": "over",
+      "e": {
+       "one": "makes-ten-tens-and-ten-ones",
+       "under": "adds-wrong"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "35 + 57",
+      "g": "under",
+      "e": {
+       "one": "stops-near-a-hundred",
+       "over": "adds-wrong"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "33 + 77",
+      "g": "over",
+      "e": {
+       "one": "makes-ten-tens-and-ten-ones",
+       "under": "adds-wrong"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "26 + 74",
+      "g": "one",
+      "e": {
+       "under": "forgets-the-ten-in-the-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "11 + 89",
+      "g": "one",
+      "e": {
+       "under": "forgets-the-ten-in-the-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "71 + 39",
+      "g": "over",
+      "e": {
+       "one": "makes-ten-tens-and-ten-ones",
+       "under": "adds-wrong"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "22 + 68",
+      "g": "under",
+      "e": {
+       "one": "stops-at-ten-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "45 + 55",
+      "g": "one",
+      "e": {
+       "under": "forgets-the-ten-in-the-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "77 + 13",
+      "g": "under",
+      "e": {
+       "one": "stops-at-ten-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "13 + 77",
+      "g": "under",
+      "e": {
+       "one": "stops-at-ten-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "51 + 39",
+      "g": "under",
+      "e": {
+       "one": "stops-at-ten-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "52 + 58",
+      "g": "over",
+      "e": {
+       "one": "makes-ten-tens-and-ten-ones",
+       "under": "adds-wrong"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "57 + 36",
+      "g": "under",
+      "e": {
+       "one": "stops-near-a-hundred",
+       "over": "adds-wrong"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "87 + 19",
+      "g": "over",
+      "e": {
+       "one": "stops-near-a-hundred",
+       "under": "forgets-the-ten-in-the-ones"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "47 + 49",
+      "g": "under",
+      "e": {
+       "one": "stops-near-a-hundred",
+       "over": "adds-wrong"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "37 + 63",
+      "g": "one",
+      "e": {
+       "under": "forgets-the-ten-in-the-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "81 + 17",
+      "g": "under",
+      "e": {
+       "one": "stops-near-a-hundred",
+       "over": "adds-wrong"
+      },
+      "w": "n36"
+     },
+     {
+      "t": "54 + 48",
+      "g": "over",
+      "e": {
+       "one": "stops-near-a-hundred",
+       "under": "forgets-the-ten-in-the-ones"
+      },
+      "w": "n37"
+     },
+     {
+      "t": "43 + 57",
+      "g": "one",
+      "e": {
+       "under": "forgets-the-ten-in-the-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n38"
+     },
+     {
+      "t": "47 + 53",
+      "g": "one",
+      "e": {
+       "under": "forgets-the-ten-in-the-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n39"
+     },
+     {
+      "t": "51 + 49",
+      "g": "one",
+      "e": {
+       "under": "forgets-the-ten-in-the-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n40"
+     },
+     {
+      "t": "14 + 86",
+      "g": "one",
+      "e": {
+       "under": "forgets-the-ten-in-the-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n41"
+     },
+     {
+      "t": "42 + 68",
+      "g": "over",
+      "e": {
+       "one": "makes-ten-tens-and-ten-ones",
+       "under": "adds-wrong"
+      },
+      "w": "n42"
+     },
+     {
+      "t": "73 + 19",
+      "g": "under",
+      "e": {
+       "one": "stops-near-a-hundred",
+       "over": "adds-wrong"
+      },
+      "w": "n43"
+     },
+     {
+      "t": "56 + 44",
+      "g": "one",
+      "e": {
+       "under": "forgets-the-ten-in-the-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n44"
+     },
+     {
+      "t": "27 + 73",
+      "g": "one",
+      "e": {
+       "under": "forgets-the-ten-in-the-ones",
+       "over": "adds-wrong"
+      },
+      "w": "n45"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-partner-of-a-hundred",
+   "can": "partner",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     1,
+     99
+    ],
+    "b": [
+     1,
+     99
+    ],
+    "trades": [
+     2,
+     2
+    ],
+    "max": 100,
+    "empty": "second"
+   },
+   "items": 8
+  },
+  {
+   "id": "any-gap",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     12,
+     79
+    ],
+    "b": [
+     12,
+     79
+    ],
+    "trades": [
+     0,
+     1
+    ],
+    "max": 99,
+    "empty": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "as-near-to-100-as-you-can",
+   "can": "near",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "2, 4, 5 and 7",
+      "x": "24 + 75 = 99 or 25 + 74 = 99 or 42 + 57 = 99 or 47 + 52 = 99",
+      "m": "1 away"
+     },
+     {
+      "d": "1, 3, 6 and 8",
+      "x": "13 + 86 = 99 or 16 + 83 = 99 or 31 + 68 = 99 or 38 + 61 = 99",
+      "m": "1 away"
+     },
+     {
+      "d": "2, 3, 6 and 9",
+      "x": "32 + 69 = 101 or 39 + 62 = 101",
+      "m": "1 away"
+     },
+     {
+      "d": "3, 4, 5 and 8",
+      "x": "43 + 58 = 101 or 48 + 53 = 101",
+      "m": "1 away"
+     }
+    ]
+   },
+   "materials": "four small paper cards with the digits {d}, one on each, a line under each to show which way up | paper and pencil",
+   "setup": "cards face up",
+   "ask": "say: make two numbers of two digits with all four cards; add them; how near to 100 can you get? over or under, both count | write each try | ask: which digits do you put in the tens places? why? | then: change only the ones digits round; what happens to the total? | answer: nearest is {m}: {x} | the two ones digits, or the two tens digits, may change places: same total",
+   "watch": [
+    {
+     "see": "chooses the tens digits first",
+     "means": "may see that they count most",
+     "next": "ask: how many tens should the two tens digits make together? (9: the ones give the rest)"
+    },
+    {
+     "see": "sees that changing the two ones digits round keeps the total",
+     "means": "knows that only the places count",
+     "next": "ask: so how many different totals are there to try?"
+    },
+    {
+     "see": "tries without a plan",
+     "means": "fine for a start",
+     "next": "ask: was the last try too large or too small? what will you change?"
+    },
+    {
+     "see": "takes the largest numbers first",
+     "means": "may think that more is nearer",
+     "next": "write 100 in the middle and the tries left and right of it"
+    }
+   ],
+   "safety": "paper cards: small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  },
+  {
+   "id": "who-fits-on-the-boat",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "38, 27, 45 and 34",
+      "x": "38 + 27 + 34 = 99",
+      "e": 1,
+      "l": 144
+     },
+     {
+      "g": "52, 29, 36 and 47",
+      "x": "52 + 47 = 99",
+      "e": 1,
+      "l": 164
+     },
+     {
+      "g": "41, 25, 33 and 58",
+      "x": "41 + 58 or 41 + 25 + 33 = 99",
+      "e": 1,
+      "l": 157
+     },
+     {
+      "g": "39, 24, 46 and 63",
+      "x": "24 + 63 = 87",
+      "e": 13,
+      "l": 172
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "tell: a boat has 100 seats | four groups are waiting: {g} people | a group comes along whole or waits for the next boat",
+   "ask": "ask: which groups fill the boat best? how many seats stay empty? | ask: how do you know that no other groups fill it better? | ask: could all four go at once? | answer: {x}; {e} empty | all four: {l}, too many",
+   "watch": [
+    {
+     "see": "estimates first and works out only the near ones",
+     "means": "saves work",
+     "next": "ask: which pairs could you leave out at once?"
+    },
+    {
+     "see": "takes the first two that fit",
+     "means": "may stop at a way that works",
+     "next": "ask: is there a fuller boat?"
+    },
+    {
+     "see": "works out every pair",
+     "means": "sure and orderly",
+     "next": "ask: how do you know that you have them all?"
+    },
+    {
+     "see": "puts more than 100 on the boat",
+     "means": "may not have checked the total",
+     "next": "ask: would somebody have to stand?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "written steps": "addition-two-digit-regrouping-2nd",
+  "adding in the head": "mental-math-two-digit-addition-2nd",
+  "word problems": "addition-word-problems-2nd"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/number-and-quantity/add-and-subtract-within-100",
+  "https://iris.peabody.vanderbilt.edu/module/dbi2/cresource/q2/p07/"
+ ]
+}

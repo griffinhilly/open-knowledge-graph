@@ -22,61 +22,76 @@ status: validated
 # Mental Math Strategies for Two-Digit Addition
 
 ## Core Idea
-For mental math with two-digit numbers, use strategies like counting on by tens and ones, making tens, or decomposing numbers. For example, 34+28 can be solved as 34+30-2 or 30+20 + 4+8.
+You can add in your head when you change a sum into an easier one. For 34 + 28, add 30, and that is 64. That was 2 too many, so go back 2 to 62. Or add the tens and the ones: 30 + 20 = 50 and 4 + 8 = 12, together 62. If you added too much, take the rest away, and if you added too little, add the rest.
 
 ## How It's Best Learned
-Teach one strategy at a time (make a ten, count on, decompose). Let students choose which strategy works best for each problem. Use number lines and drawings to show thinking.
+1. With no paper, ask 46 + 20, then 46 + 19, then 46 + 21. Ask, "What did you do with the one?"
+2. Do the same with 18 and 22.
+3. Say only the stops: 36, 66, 70, 74. Your child finds out what you added, which is 38. Then change roles.
+4. Ask for a rule: "Is it always so that you may add 20 and take 1 away to add 19?" Try three numbers.
+5. A few sums a day, in the car or on the stairs, are enough.
+
+If your child is stuck, draw the jumps on an empty line. Then try the next sum without it.
 
 ## Common Misconceptions
-- Applying only one strategy rigidly instead of choosing the best one
-- Losing track of numbers when counting on
-- Decomposing incorrectly
+- For 19 your child adds 20 and then 1 more, so 46 + 19 becomes 67. Ask, "Did you add too much or too little? Then which way must you go?"
+- Your child loses the number in the middle. Say the stops aloud: 46, 66, 65.
+- Your child splits both numbers and leaves out the ones of one, so 34 + 28 becomes 58. Ask, "Which parts have you used?"
+- Your child uses one way for every sum. Put 50 + 37 and 48 + 25 side by side and ask, "Which of them needs no change?"
 
 ## Questions
 
 ```yaml
-- question: "Which mental math strategy makes 48 + 25 easiest to solve in your head?"
+- question: "You work out 46 + 19 in your head. You start with 46 + 20 = 66. What comes next?"
   type: multiple-choice
   options:
-    - "Decompose both numbers: 40+20=60, 8+5=13, 60+13=73 (three separate steps)"
-    - "Make a ten: give 2 from 25 to 48 to get 50+23=73 (one clean step once 50 is reached)"
-    - "Count on from 48 one at a time, 25 times"
-    - "Write it down — two-digit addition is too hard to do mentally"
-  answer: 1
-  explanation: "48 is only 2 away from 50, a round ten. By borrowing 2 from 25 to reach 50, the problem becomes 50+23=73, which requires almost no mental effort. Decomposing into tens and ones also gives the right answer but requires three steps (add tens, add ones, combine), which is more to hold in memory. The make-a-ten strategy exploits the proximity of 48 to a round number — recognizing that opportunity is the key skill."
+    - "66 − 1 = 65"
+    - "66 + 1 = 67"
+    - "66 − 19 = 47"
+    - "66 + 19 = 85"
+  answer: 0
+  explanation: "20 is 1 more than 19, so 1 too many was added. Go back 1 to 65."
 
-- question: "A teacher instructs a student to always use the 'decompose into tens and ones' strategy for every two-digit addition problem. The student applies it to 50 + 37: (50+30=80, 7+0=7, 80+7=87). What is wrong with this approach?"
+- question: "Which sum needs no change, because you can see the answer at once?"
   type: multiple-choice
   options:
-    - "The student got the wrong answer — 50+37 is not 87"
-    - "The strategy gives the right answer, but it unnecessarily breaks down a problem that can be seen directly — 50+37 doesn't need decomposing"
-    - "The strategy can only be used when both numbers have nonzero tens digits"
-    - "Nothing is wrong — the decompose strategy should always be used for consistency"
-  answer: 1
-  explanation: "50+37 is mentally immediate: 50 plus 37 more is 87. Decomposing it (50+30=80, then 80+7=87) gives the right answer but adds two unnecessary steps. The insight is that mental math is about choosing the path of least mental effort for each specific problem. Rigidly applying one strategy regardless of the numbers treats mental math like a written algorithm — which defeats the purpose. A student who always decomposes knows a procedure; a student who picks the right tool for each problem has genuine mental math flexibility."
+    - "48 + 25"
+    - "29 + 34"
+    - "50 + 37"
+    - "36 + 48"
+  answer: 2
+  explanation: "50 is a full ten: 5 tens and 3 tens and 7 ones are 87. For 48 + 25 it helps to go to 50 first."
 
-- question: "The goal of mental math is to find the one correct strategy and always use it, regardless of the specific numbers in the problem."
+- question: "There is one best way to add in your head, and you should use it for every sum."
   type: true-false
   answer: false
-  explanation: "Mental math is fundamentally about flexibility — choosing the strategy that makes a particular problem easiest given its specific numbers. Different strategies suit different problems: 'make a ten' is best when a number is close to a round ten (like 48); 'decompose' is best when both numbers need to be split (like 34+28); direct addition is best when one number is already a round ten (like 50+37). Applying one strategy rigidly misses the point."
+  explanation: "Look at the numbers first. For 48 + 25, make a ten: 50 + 23. For 34 + 28, you can split both numbers into tens and ones. For 50 + 37, you can add at once. The best way depends on the numbers."
 
-- question: "The 'make a ten' strategy works by adjusting one number to the nearest round ten, then compensating with the remaining amount from the other number."
+- question: "For 34 + 28, you can take 2 from the 34, give them to the 28 and add 32 + 30."
   type: true-false
   answer: true
-  explanation: "For example, with 34+28: 28 needs 2 more to reach 30. Take 2 from 34, giving 32+30=62. The total stays the same because you moved 2 from one addend to the other without changing the sum. This works because addition is flexible in how you partition numbers. The strategy is especially effective when one number is close to a round ten (like 28 being close to 30, or 48 close to 50)."
+  explanation: "28 needs 2 more to make 30. The 2 comes out of the 34, so 32 is left. 32 + 30 = 62. The 2 only moves, so the total stays the same."
 
-- question: "A student knows the 'decompose into tens and ones' strategy but uses it for every problem, even when other strategies would be faster. What is this student missing about mental math?"
+- question: "Somebody splits both numbers into tens and ones for every sum, even for 50 + 37. What could this person do better?"
   type: short-answer
-  answer: "Mental math is not just about computing correctly — it's about choosing the most efficient path for each problem. A student who rigidly applies one strategy is treating mental math like a written algorithm, where you follow the same steps every time regardless of the numbers. The real skill is noticing which features of a problem suggest a shortcut: Is one number near a round ten? (make a ten). Are both numbers easy to split? (decompose). Is one number already a round ten? (direct addition). Flexibility — recognizing which tool fits which problem — is what separates a student who knows procedures from one who has genuine number sense."
-  explanation: "The deeper lesson is that strategies are tools, not rules. A hammer is great for nails but not for screws. Similarly, 'make a ten' is great when a number is close to 10 but wasteful when it isn't. Developing the judgment to match strategy to problem is what makes mental math genuinely fast and fluid."
+  answer: "Look at the numbers first, then choose a way. 50 is a full ten already, so there is nothing to split: 50 + 37 = 87. If a number is near a ten, such as 48, make a ten first."
+  explanation: "Splitting is not wrong, and it gives the right answer. But another way can have fewer steps. That is why it helps to know more than one."
 ```
 
 ## Explainer
 
-You've already practiced adding and subtracting tens in your head — jumping from 30 to 50, or from 70 down to 40. Mental math strategies for two-digit addition take that skill and stretch it to handle the ones digits too. The big idea is this: you don't have to add both digits at once. You can break the problem into steps that are each easy enough to hold in your head.
+You can add tens in your head already, and that is most of the work. When there are ones too, you do not have to add everything at once. Make small, easy steps.
 
-The **decompose into tens and ones** strategy is the most direct. To add 34 + 28, split both numbers: 30 + 4 and 20 + 8. Add the tens first (30 + 20 = 50), then the ones (4 + 8 = 12), then combine (50 + 12 = 62). Each step involves only a small calculation. The **add tens, then ones** strategy keeps the first number whole and adds in parts: 34 + 20 = 54, then 54 + 8 = 62. You're taking one mental step at a time, which keeps you from losing track.
+Way 1 is to split both numbers. For 34 + 28, split them into 30 + 4 and 20 + 8. Add the tens: 30 + 20 = 50. Add the ones: 4 + 8 = 12. Now put them together: 50 + 12 = 62.
 
-A third strategy is **make a ten**: look for a way to rewrite the problem so that one number becomes a round ten. For 34 + 28, you could borrow 2 from 34 to give to 28, turning it into 32 + 30 = 62. This works because you know that 28 needs 2 more to reach 30, and round tens are easy to add. The prerequisite skill — adding tens in your head — is doing most of the work here.
+Way 2 is to keep the first number whole. Add the tens, then the ones. 34 + 20 = 54, and then 54 + 8 = 62.
 
-No single strategy is best for every problem. Choosing well is part of the skill. For 50 + 37, just add directly — decomposing wastes time. For 48 + 25, making a ten (50 + 23) is cleaner. The goal is to look at a problem, notice which numbers are near a ten or easy to split, and select the path that requires the fewest mental steps. Flexibility — not just accuracy — is what mental math is really about.
+Way 3 is to make a ten. 28 needs 2 more to reach 30. Take the 2 from 34. Now you have 32 + 30 = 62. A round ten is easy to add.
+
+All three ways give 62.
+
+No way is the best for every sum. Look at the numbers first, then choose.
+
+For 50 + 37, just add. There is no need to split anything. For 48 + 25, make a ten: 50 + 23.
+
+Look for numbers that are near a ten or easy to split. Pick the way with the fewest steps. Being able to choose matters, as well as getting it right.

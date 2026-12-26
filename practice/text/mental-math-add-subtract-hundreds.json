@@ -1,0 +1,231 @@
+{
+ "title": "Adding and taking away hundreds in your head",
+ "intro": "Your child is learning that with full hundreds only the hundreds are counted on or back, and the tens and ones stay. When the hundreds make ten or more, a thousand comes in front.",
+ "errors": {
+  "other-sum": {
+   "means": "Your child adds where the sign says minus, or takes away where it says plus. Your child may have read past the sign.",
+   "next": "Point to the sign and say aloud what it asks."
+  },
+  "uses-the-sign-it-sees": {
+   "means": "Your child does the sign with the two numbers in sight. Your child may not be looking at which number is missing.",
+   "next": "Say it as a story and ask, \"Which part do we not know yet?\""
+  },
+  "one-off": {
+   "means": "Your child's answer is one too many or one too few. Your child may have a slip in counting.",
+   "next": "Put the answer into the empty place and work it out together."
+  },
+  "looks-at-another-place": {
+   "means": "Your child names a digit that stays the same. Your child may not see what the added or taken number is made of.",
+   "next": "Say it in words and ask, \"How many hundreds, tens or ones is it?\""
+  },
+  "changes-the-hundreds-digit": {
+   "means": "Your child changes the hundreds where tens or ones were meant. Your child may read past the zeros.",
+   "next": "Count the zeros and ask, \"Is it 30 or 300?\""
+  },
+  "changes-the-tens-digit": {
+   "means": "Your child changes the tens where another digit should change, such as 480 for 450 + 300. Your child may put the 3 in the tens place.",
+   "next": "Say, \"4 hundreds and 3 hundreds.\""
+  },
+  "changes-the-ones-digit": {
+   "means": "Your child changes the ones where another digit should change, such as 453 for 450 + 300. Your child may add the first digit only.",
+   "next": "Say the whole number aloud and ask, \"Three what?\""
+  }
+ },
+ "tasks": {
+  "full-hundreds": {
+   "title": "Full hundreds",
+   "about": "This checks whether your child can add and take away full hundreds."
+  },
+  "which-digit-moves": {
+   "title": "Which digit moves?",
+   "about": "This checks whether your child can say which digit will change."
+  },
+  "hundreds-tens-or-ones": {
+   "title": "Hundreds, tens or ones",
+   "about": "This checks whether your child can keep hundreds, tens and ones apart."
+  },
+  "where-does-the-rule-stop": {
+   "title": "Where does it stop?",
+   "materials": "Paper and pencil.",
+   "setup": "Read this out: \"{r}\"",
+   "say": "Ask, \"Is that always so, or only sometimes?\" Your child looks for a number where it goes wrong. If none turns up, ask, \"{h}\" Answer: {a}. It works here: {y}. Where it does not work: {n}.",
+   "watch": [
+    {
+     "see": "Tries very large and very small numbers.",
+     "means": "Your child looks where a rule may break.",
+     "next": "Ask, \"How would you change the rule so that it is always true?\""
+    },
+    {
+     "see": "Tries numbers from the middle only.",
+     "means": "Your child may find no case that breaks it.",
+     "next": "Ask, \"{h}\""
+    },
+    {
+     "see": "Gives the reason with hundreds and tens.",
+     "means": "Your child may see why, not only that.",
+     "next": "Ask, \"Does the same go for tens, one place further right?\""
+    },
+    {
+     "see": "Is unsure about numbers past 1,000.",
+     "means": "That is new ground.",
+     "next": "Say, \"Ten hundreds are one thousand.\" Write 1000 and add the rest."
+    }
+   ],
+   "values": {
+    "what if there are 8 or 9 hundreds already?": "What if there are 8 or 9 hundreds already?",
+    "what do the last two digits count?": "What do the last two digits count?",
+    "what if there are only 2 hundreds?": "What if there are only 2 hundreds?",
+    "what if you take away first?": "What if you take away first?"
+   }
+  },
+  "three-boxes-in-the-head": {
+   "title": "Three boxes in the head",
+   "materials": "Three boxes, baskets or pots, marked 100, 10 and 1. One sheet of paper, crumpled into a ball as large as a fist.",
+   "setup": "Put the three boxes a few steps away, with 100 farthest. Say, \"You already have {s} points.\"",
+   "say": "Your child throws three times. A hit adds what is on the box, and a miss adds nothing. Nothing is written. Your child says the new score after every throw. Then you throw and your child checks your score. Example: with hits on {th} the scores are {p}.",
+   "watch": [
+    {
+     "see": "Changes the right digit at once.",
+     "means": "Your child may see the places.",
+     "next": "Ask, \"What must you hit to get past the next hundred?\""
+    },
+    {
+     "see": "Counts the hundred in tens.",
+     "means": "Your child gets there, but slowly.",
+     "next": "Say, \"One more hundred.\" Ask, \"Which digit moves?\""
+    },
+    {
+     "see": "Forgets the score.",
+     "means": "Throwing and counting at once is much.",
+     "next": "Say the last score together before each throw."
+    },
+    {
+     "see": "Hits nothing.",
+     "means": "The throwing is not the point.",
+     "next": "Move the boxes nearer."
+    }
+   ],
+   "safety": "Clear the floor first. Stand still to throw. Throw only the paper ball, never at a person."
+  }
+ },
+ "lines": {
+  "which": "Which digit will change? Tap one. Then tap the check mark.",
+  "which.n01": "3 is 3 ones. So 352 + 3 = 355.",
+  "which.n02": "30 is 3 tens. So 758 + 30 = 788.",
+  "which.n03": "400 is 4 hundreds. So 234 + 400 = 634.",
+  "which.n04": "2 is 2 ones. So 612 + 2 = 614.",
+  "which.n05": "6 is 6 ones. So 318 − 6 = 312.",
+  "which.n06": "30 is 3 tens. So 439 + 30 = 469.",
+  "which.n07": "50 is 5 tens. So 857 − 50 = 807.",
+  "which.n08": "500 is 5 hundreds. So 462 + 500 = 962.",
+  "which.n09": "30 is 3 tens. So 296 − 30 = 266.",
+  "which.n10": "40 is 4 tens. So 869 − 40 = 829.",
+  "which.n11": "200 is 2 hundreds. So 639 − 200 = 439.",
+  "which.n12": "30 is 3 tens. So 618 + 30 = 648.",
+  "which.n13": "4 is 4 ones. So 267 − 4 = 263.",
+  "which.n14": "2 is 2 ones. So 546 + 2 = 548.",
+  "which.n15": "40 is 4 tens. So 521 + 40 = 561.",
+  "which.n16": "500 is 5 hundreds. So 914 − 500 = 414.",
+  "which.n17": "400 is 4 hundreds. So 589 − 400 = 189.",
+  "which.n18": "2 is 2 ones. So 874 + 2 = 876.",
+  "which.n19": "3 is 3 ones. So 624 + 3 = 627.",
+  "which.n20": "50 is 5 tens. So 376 − 50 = 326.",
+  "which.n21": "20 is 2 tens. So 837 − 20 = 817.",
+  "which.n22": "500 is 5 hundreds. So 142 + 500 = 642.",
+  "which.n23": "500 is 5 hundreds. So 625 − 500 = 125.",
+  "which.n24": "5 is 5 ones. So 815 − 5 = 810.",
+  "which.n25": "3 is 3 ones. So 946 + 3 = 949.",
+  "which.n26": "40 is 4 tens. So 649 + 40 = 689.",
+  "which.n27": "60 is 6 tens. So 827 + 60 = 887.",
+  "which.n28": "4 is 4 ones. So 835 + 4 = 839.",
+  "which.n29": "5 is 5 ones. So 148 − 5 = 143.",
+  "which.n30": "500 is 5 hundreds. So 156 + 500 = 656.",
+  "which.n31": "600 is 6 hundreds. So 983 − 600 = 383.",
+  "which.n32": "5 is 5 ones. So 246 − 5 = 241.",
+  "which.n33": "5 is 5 ones. So 326 − 5 = 321.",
+  "which.n34": "60 is 6 tens. So 192 − 60 = 132.",
+  "which.n35": "400 is 4 hundreds. So 631 − 400 = 231.",
+  "which.n36": "500 is 5 hundreds. So 398 + 500 = 898.",
+  "which.n37": "50 is 5 tens. So 423 + 50 = 473.",
+  "which.n38": "2 is 2 ones. So 594 − 2 = 592.",
+  "which.n39": "400 is 4 hundreds. So 278 + 400 = 678.",
+  "which.n40": "20 is 2 tens. So 351 + 20 = 371.",
+  "which.n41": "300 is 3 hundreds. So 567 + 300 = 867.",
+  "which.n42": "200 is 2 hundreds. So 863 − 200 = 663.",
+  "which.n43": "300 is 3 hundreds. So 196 + 300 = 496.",
+  "which.n44": "30 is 3 tens. So 295 − 30 = 265.",
+  "which.n45": "3 is 3 ones. So 543 + 3 = 546.",
+  "mix.n01": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n01.why": "2 is 2 ones, so only the ones digit changes. You get 469.",
+  "mix.n02": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n02.why": "4 is 4 ones, so only the ones digit changes. You get 527.",
+  "mix.n03": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n03.why": "20 is 2 tens, so only the tens digit changes. You get 758.",
+  "mix.n04": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n04.why": "40 is 4 tens, so only the tens digit changes. You get 509.",
+  "mix.n05": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n05.why": "4 is 4 ones, so only the ones digit changes. You get 147.",
+  "mix.n06": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n06.why": "20 is 2 tens, so only the tens digit changes. You get 577.",
+  "mix.n07": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n07.why": "4 is 4 ones, so only the ones digit changes. You get 563.",
+  "mix.n08": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n08.why": "300 is 3 hundreds, so only the hundreds digit changes. You get 458.",
+  "mix.n09": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n09.why": "20 is 2 tens, so only the tens digit changes. You get 433.",
+  "mix.n10": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n10.why": "5 is 5 ones, so only the ones digit changes. You get 774.",
+  "mix.n11": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n11.why": "200 is 2 hundreds, so only the hundreds digit changes. You get 741.",
+  "mix.n12": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n12.why": "300 is 3 hundreds, so only the hundreds digit changes. You get 645.",
+  "mix.n13": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n13.why": "30 is 3 tens, so only the tens digit changes. You get 763.",
+  "mix.n14": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n14.why": "30 is 3 tens, so only the tens digit changes. You get 342.",
+  "mix.n15": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n15.why": "20 is 2 tens, so only the tens digit changes. You get 456.",
+  "mix.n16": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n16.why": "2 is 2 ones, so only the ones digit changes. You get 360.",
+  "mix.n17": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n17.why": "20 is 2 tens, so only the tens digit changes. You get 685.",
+  "mix.n18": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n18.why": "2 is 2 ones, so only the ones digit changes. You get 524.",
+  "mix.n19": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n19.why": "300 is 3 hundreds, so only the hundreds digit changes. You get 923.",
+  "mix.n20": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n20.why": "4 is 4 ones, so only the ones digit changes. You get 753.",
+  "mix.n21": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n21.why": "400 is 4 hundreds, so only the hundreds digit changes. You get 842.",
+  "mix.n22": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n22.why": "20 is 2 tens, so only the tens digit changes. You get 867.",
+  "mix.n23": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n23.why": "2 is 2 ones, so only the ones digit changes. You get 652.",
+  "mix.n24": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n24.why": "3 is 3 ones, so only the ones digit changes. You get 415.",
+  "mix.n25": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n25.why": "40 is 4 tens, so only the tens digit changes. You get 494.",
+  "mix.n26": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n26.why": "2 is 2 ones, so only the ones digit changes. You get 483.",
+  "mix.n27": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n27.why": "400 is 4 hundreds, so only the hundreds digit changes. You get 166.",
+  "mix.n28": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n28.why": "30 is 3 tens, so only the tens digit changes. You get 485.",
+  "mix.n29": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n29.why": "20 is 2 tens, so only the tens digit changes. You get 359.",
+  "mix.n30": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n30.why": "3 is 3 ones, so only the ones digit changes. You get 353.",
+  "mix.n31": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n31.why": "300 is 3 hundreds, so only the hundreds digit changes. You get 274.",
+  "mix.n32": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n32.why": "200 is 2 hundreds, so only the hundreds digit changes. You get 353.",
+  "mix.n33": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n33.why": "200 is 2 hundreds, so only the hundreds digit changes. You get 369.",
+  "mix.n34": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n34.why": "300 is 3 hundreds, so only the hundreds digit changes. You get 740.",
+  "mix.n35": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n35.why": "300 is 3 hundreds, so only the hundreds digit changes. You get 583.",
+  "mix.n36": "What do you get? Tap one. Then tap the check mark.",
+  "mix.n36.why": "200 is 2 hundreds, so only the hundreds digit changes. You get 463."
+ }
+}

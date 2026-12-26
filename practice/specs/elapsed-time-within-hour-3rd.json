@@ -1,0 +1,525 @@
+{
+ "topic": "elapsed-time-within-hour-3rd",
+ "understand": {
+  "line": "on a number line from 0 to 60 the time that goes by is the stretch from start to end",
+  "chunks": "hop to the next five, then by fives or tens, then the last ones; add the hops",
+  "short": "when both times lie in the same hour you may take the start minutes from the end minutes"
+ },
+ "can": {
+  "exact": {
+   "claim": "produce",
+   "does": "finds the minutes between two times in one hour, to the minute"
+  },
+  "hops": {
+   "claim": "explain",
+   "does": "checks whether hops go from the start right to the end"
+  },
+  "both": {
+   "claim": "produce",
+   "does": "finds the time by hops and checks it by taking away"
+  },
+  "limit": {
+   "claim": "explain",
+   "does": "tells when taking away the minutes works"
+  }
+ },
+ "errors": {
+  "reads-the-end-time": {
+   "looks": "gives the minutes of the end time",
+   "suggests": "may take when it ends for how long it takes",
+   "next": "ask: how much of that had gone by before the start?"
+  },
+  "one-step-off": {
+   "looks": "one step too many or too few",
+   "suggests": "may count the starting mark, or lose one",
+   "next": "stand on the start and say nothing; count only when you hop"
+  },
+  "trusts-the-hops": {
+   "looks": "says the hops fit when they do not",
+   "suggests": "may not add them up",
+   "next": "add the hops to the start: where do you land?"
+  },
+  "mixes-short-and-far": {
+   "looks": "sees that it does not fit, but not on which side",
+   "suggests": "may compare the wrong way round",
+   "next": "write where you land beside the end: which comes first?"
+  },
+  "doubts-hops-that-fit": {
+   "looks": "doubts hops that do fit",
+   "suggests": "may slip while adding",
+   "next": "draw the hops on a line, one after another"
+  }
+ },
+ "lines": {
+  "land": "where do these hops land?",
+  "land.lands": "add the hops to the start: they come out at the end time",
+  "land.short": "add the hops to the start: they stop before the end time",
+  "land.far": "add the hops to the start: they run past the end time"
+ },
+ "tasks": [
+  {
+   "id": "to-the-minute",
+   "can": "exact",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "timeBetween",
+   "params": {
+    "step": 1,
+    "long": [
+     12,
+     48
+    ],
+    "over": 0
+   },
+   "items": 8
+  },
+  {
+   "id": "where-do-the-hops-land",
+   "can": "hops",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "land",
+    "groups": {
+     "lands": "right at the end",
+     "short": "too early",
+     "far": "too late"
+    },
+    "items": [
+     {
+      "t": "From 6:03 to 6:32. Hops: 2, 25, 2.",
+      "g": "lands",
+      "e": {
+       "short": "doubts-hops-that-fit",
+       "far": "doubts-hops-that-fit"
+      }
+     },
+     {
+      "t": "From 12:12 to 12:34. Hops: 3, 15, 4.",
+      "g": "lands",
+      "e": {
+       "short": "doubts-hops-that-fit",
+       "far": "doubts-hops-that-fit"
+      }
+     },
+     {
+      "t": "From 11:16 to 11:39. Hops: 4, 15, 4.",
+      "g": "lands",
+      "e": {
+       "short": "doubts-hops-that-fit",
+       "far": "doubts-hops-that-fit"
+      }
+     },
+     {
+      "t": "From 6:31 to 6:48. Hops: 4, 10, 3.",
+      "g": "lands",
+      "e": {
+       "short": "doubts-hops-that-fit",
+       "far": "doubts-hops-that-fit"
+      }
+     },
+     {
+      "t": "From 4:26 to 4:58. Hops: 4, 25, 3.",
+      "g": "lands",
+      "e": {
+       "short": "doubts-hops-that-fit",
+       "far": "doubts-hops-that-fit"
+      }
+     },
+     {
+      "t": "From 12:26 to 12:48. Hops: 4, 15, 3.",
+      "g": "lands",
+      "e": {
+       "short": "doubts-hops-that-fit",
+       "far": "doubts-hops-that-fit"
+      }
+     },
+     {
+      "t": "From 4:17 to 4:33. Hops: 3, 10, 3.",
+      "g": "lands",
+      "e": {
+       "short": "doubts-hops-that-fit",
+       "far": "doubts-hops-that-fit"
+      }
+     },
+     {
+      "t": "From 7:21 to 7:51. Hops: 4, 25, 1.",
+      "g": "lands",
+      "e": {
+       "short": "doubts-hops-that-fit",
+       "far": "doubts-hops-that-fit"
+      }
+     },
+     {
+      "t": "From 8:13 to 8:33. Hops: 2, 15, 3.",
+      "g": "lands",
+      "e": {
+       "short": "doubts-hops-that-fit",
+       "far": "doubts-hops-that-fit"
+      }
+     },
+     {
+      "t": "From 9:01 to 9:28. Hops: 4, 20, 3.",
+      "g": "lands",
+      "e": {
+       "short": "doubts-hops-that-fit",
+       "far": "doubts-hops-that-fit"
+      }
+     },
+     {
+      "t": "From 12:16 to 12:47. Hops: 4, 25, 2.",
+      "g": "lands",
+      "e": {
+       "short": "doubts-hops-that-fit",
+       "far": "doubts-hops-that-fit"
+      }
+     },
+     {
+      "t": "From 9:08 to 9:37. Hops: 2, 25, 2.",
+      "g": "lands",
+      "e": {
+       "short": "doubts-hops-that-fit",
+       "far": "doubts-hops-that-fit"
+      }
+     },
+     {
+      "t": "From 5:01 to 5:43. Hops: 3, 35, 3.",
+      "g": "short",
+      "e": {
+       "lands": "trusts-the-hops",
+       "far": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 3:13 to 3:32. Hops: 2, 15, 1.",
+      "g": "short",
+      "e": {
+       "lands": "trusts-the-hops",
+       "far": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 9:04 to 9:53. Hops: 1, 40, 3.",
+      "g": "short",
+      "e": {
+       "lands": "trusts-the-hops",
+       "far": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 12:22 to 12:53. Hops: 3, 15, 3.",
+      "g": "short",
+      "e": {
+       "lands": "trusts-the-hops",
+       "far": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 9:27 to 9:54. Hops: 3, 10, 4.",
+      "g": "short",
+      "e": {
+       "lands": "trusts-the-hops",
+       "far": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 4:01 to 4:54. Hops: 4, 35, 4.",
+      "g": "short",
+      "e": {
+       "lands": "trusts-the-hops",
+       "far": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 2:11 to 2:46. Hops: 4, 20, 1.",
+      "g": "short",
+      "e": {
+       "lands": "trusts-the-hops",
+       "far": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 5:08 to 5:27. Hops: 2, 10, 2.",
+      "g": "short",
+      "e": {
+       "lands": "trusts-the-hops",
+       "far": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 9:34 to 9:57. Hops: 1, 20, 1.",
+      "g": "short",
+      "e": {
+       "lands": "trusts-the-hops",
+       "far": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 6:26 to 6:46. Hops: 3, 15, 1.",
+      "g": "short",
+      "e": {
+       "lands": "trusts-the-hops",
+       "far": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 6:18 to 6:44. Hops: 2, 10, 4.",
+      "g": "short",
+      "e": {
+       "lands": "trusts-the-hops",
+       "far": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 1:16 to 1:53. Hops: 3, 30, 3.",
+      "g": "short",
+      "e": {
+       "lands": "trusts-the-hops",
+       "far": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 12:11 to 12:42. Hops: 4, 30, 2.",
+      "g": "far",
+      "e": {
+       "lands": "trusts-the-hops",
+       "short": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 5:03 to 5:49. Hops: 2, 50, 4.",
+      "g": "far",
+      "e": {
+       "lands": "trusts-the-hops",
+       "short": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 11:22 to 11:54. Hops: 3, 30, 4.",
+      "g": "far",
+      "e": {
+       "lands": "trusts-the-hops",
+       "short": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 10:02 to 10:42. Hops: 3, 45, 2.",
+      "g": "far",
+      "e": {
+       "lands": "trusts-the-hops",
+       "short": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 8:06 to 8:23. Hops: 4, 10, 4.",
+      "g": "far",
+      "e": {
+       "lands": "trusts-the-hops",
+       "short": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 11:29 to 11:46. Hops: 1, 15, 3.",
+      "g": "far",
+      "e": {
+       "lands": "trusts-the-hops",
+       "short": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 9:01 to 9:42. Hops: 4, 40, 2.",
+      "g": "far",
+      "e": {
+       "lands": "trusts-the-hops",
+       "short": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 12:07 to 12:39. Hops: 5, 25, 4.",
+      "g": "far",
+      "e": {
+       "lands": "trusts-the-hops",
+       "short": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 8:03 to 8:47. Hops: 2, 40, 3.",
+      "g": "far",
+      "e": {
+       "lands": "trusts-the-hops",
+       "short": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 1:04 to 1:38. Hops: 1, 40, 3.",
+      "g": "far",
+      "e": {
+       "lands": "trusts-the-hops",
+       "short": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 8:22 to 8:47. Hops: 3, 30, 2.",
+      "g": "far",
+      "e": {
+       "lands": "trusts-the-hops",
+       "short": "mixes-short-and-far"
+      }
+     },
+     {
+      "t": "From 2:33 to 2:49. Hops: 2, 20, 4.",
+      "g": "far",
+      "e": {
+       "lands": "trusts-the-hops",
+       "short": "mixes-short-and-far"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "a-line-and-then-a-check",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "2:08",
+      "e": "2:44",
+      "h": "2, 30, 4",
+      "n": "36 minutes",
+      "d": "44 − 8 = 36"
+     },
+     {
+      "s": "5:17",
+      "e": "5:52",
+      "h": "3, 30, 2",
+      "n": "35 minutes",
+      "d": "52 − 17 = 35"
+     },
+     {
+      "s": "7:06",
+      "e": "7:33",
+      "h": "4, 20, 3",
+      "n": "27 minutes",
+      "d": "33 − 6 = 27"
+     },
+     {
+      "s": "10:23",
+      "e": "10:59",
+      "h": "2, 30, 4",
+      "n": "36 minutes",
+      "d": "59 − 23 = 36"
+     }
+    ]
+   },
+   "materials": "paper | pencil | ruler",
+   "setup": "draw a line with marks at 0, 5, 10 and so on up to 60 | say: this is one hour",
+   "ask": "say: it starts at {s} and ends at {e} | your child marks both on the line and hops from one to the other in as few hops as seem easy | ask: how many minutes? how can you check it without the line? | answer: {n}; one way is {h}; the check is {d}",
+   "watch": [
+    {
+     "see": "stops at the next five or ten on the way",
+     "means": "uses the easy places",
+     "next": "ask: can you do it in fewer hops?"
+    },
+    {
+     "see": "hops one by one",
+     "means": "right, but slow and easy to lose",
+     "next": "ask: which mark is easy to reach first?"
+    },
+    {
+     "see": "puts the start on the nearest mark",
+     "means": "may think that only the marks count",
+     "next": "ask: does it lie on a mark or between two?"
+    },
+    {
+     "see": "line and check do not agree",
+     "means": "one of the two has a slip",
+     "next": "do both again; do not guess which one is right"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  },
+  {
+   "id": "same-numbers-other-way-round",
+   "can": "limit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "from 3:12 to 3:47",
+      "b": "from 3:47 to 4:12",
+      "x": "35 minutes",
+      "y": "25 minutes",
+      "w": "47 − 12 = 35"
+     },
+     {
+      "a": "from 1:15 to 1:48",
+      "b": "from 1:48 to 2:15",
+      "x": "33 minutes",
+      "y": "27 minutes",
+      "w": "48 − 15 = 33"
+     },
+     {
+      "a": "from 6:20 to 6:55",
+      "b": "from 6:55 to 7:20",
+      "x": "35 minutes",
+      "y": "25 minutes",
+      "w": "55 − 20 = 35"
+     },
+     {
+      "a": "from 9:08 to 9:41",
+      "b": "from 9:41 to 10:08",
+      "x": "33 minutes",
+      "y": "27 minutes",
+      "w": "41 − 8 = 33"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write the two times one under the other: {a} | {b}",
+   "ask": "ask: do both take the same time? guess, then find out with a line | then: for which one can you take the smaller minutes from the larger? why not for the other? | answer: {x} and {y}; the first stays in one hour, so taking away works; for the second, {w} tells nothing about it: the start comes before the full hour and the end after it",
+   "watch": [
+    {
+     "see": "sees that the second one passes the full hour",
+     "means": "knows where the short way ends",
+     "next": "ask for two more times where it works"
+    },
+    {
+     "see": "says {x} for both",
+     "means": "may take the smaller number from the larger each time",
+     "next": "ask: where does the long hand go after the start? show it"
+    },
+    {
+     "see": "notices that both together make an hour",
+     "means": "a fine find: together they go once around",
+     "next": "ask: is that always so when the numbers change places?"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  }
+ ],
+ "left_out": {
+  "hops of five on a clock face": "elapsed-time-simple-2nd",
+  "finding the start or the end": "elapsed-time-within-hour"
+ },
+ "sources": [
+  "https://www.cambridgemaths.org/Images/espresso_32_developing_concepts_of_time.pdf"
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "title": "Splitting a times fact",
+ "intro": "Your child is learning to split one number in a times fact into two parts, such as 6 × 8 into 6 fives and 6 threes. Both parts are multiplied.",
+ "errors": {
+  "uses-the-whole-number": {
+   "means": "Your child wrote the number that was split, such as 8 in 6 × 8 = 6 × 5 + 6 × ?. They may not see that 5 of the 8 are done already.",
+   "next": "Draw 6 rows of 8 and cut after 5. Ask, \"How wide is the rest?\""
+  },
+  "gives-the-product": {
+   "means": "Your child wrote what the second piece holds, such as 18 in 6 × 8 = 6 × 5 + 6 × ?. They may read past the 6 × in front of the gap.",
+   "next": "Read it aloud together: \"6 times what?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child wrote a number that stands there already. They may guess from the numbers in sight.",
+   "next": "Ask, \"What is still missing?\""
+  },
+  "skips-the-parentheses": {
+   "means": "Your child worked as if the parentheses were not there, such as 22 for 4 × (5 + 2). They may multiply the first part only.",
+   "next": "Draw 4 bags with 5 nuts and 2 figs in each."
+  }
+ },
+ "tasks": {
+  "the-other-part": {
+   "title": "The other part",
+   "about": "This checks whether your child can find the missing part of a split fact."
+  },
+  "times-a-sum": {
+   "title": "Times a sum",
+   "about": "This checks whether your child can work out a number times a sum in parentheses."
+  },
+  "split-it-your-way": {
+   "title": "Split it your way",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {f}.",
+   "say": "\"Pretend that you do not know it.\" Ask, \"How could you split the {b} so both parts are easy?\" Write the two small facts, then add. \"Split it another way. Is the total the same? Could you split the {a} instead?\" Answer: {t}. For example: {ans}",
+   "watch": [
+    {
+     "see": "Chooses parts whose facts they know.",
+     "means": "Your child may split on purpose.",
+     "next": "Ask, \"Which split would you give a friend who only knows 2s and 5s?\""
+    },
+    {
+     "see": "Splits, but multiplies one part only.",
+     "means": "This is the most common slip.",
+     "next": "Say it with bags: {a} bags, each with {b} nuts of two colors."
+    },
+    {
+     "see": "Splits both numbers.",
+     "means": "Then there are four small facts.",
+     "next": "Say, \"Split one, and keep the other whole.\""
+    },
+    {
+     "see": "Takes ten times and gives some back.",
+     "means": "That is a good way of its own.",
+     "next": "Ask, \"How many did you take too many?\""
+    }
+   ],
+   "values": {
+    "7 = 5 + 2: 30 + 12 = 42 | 7 = 6 + 1: 36 + 6 = 42 | 7 = 4 + 3: 24 + 18 = 42": "7 = 5 + 2: 30 + 12 = 42. 7 = 6 + 1: 36 + 6 = 42. 7 = 4 + 3: 24 + 18 = 42.",
+    "8 = 5 + 3: 35 + 21 = 56 | 8 = 4 + 4: 28 + 28 = 56 | 8 = 2 + 6: 14 + 42 = 56": "8 = 5 + 3: 35 + 21 = 56. 8 = 4 + 4: 28 + 28 = 56. 8 = 2 + 6: 14 + 42 = 56.",
+    "9 = 5 + 4: 40 + 32 = 72 | 9 = 8 + 1: 64 + 8 = 72": "9 = 5 + 4: 40 + 32 = 72. 9 = 8 + 1: 64 + 8 = 72.",
+    "7 = 5 + 2: 20 + 8 = 28 | 7 = 4 + 3: 16 + 12 = 28": "7 = 5 + 2: 20 + 8 = 28. 7 = 4 + 3: 16 + 12 = 28.",
+    "6 = 5 + 1: 45 + 9 = 54 | 6 = 3 + 3: 27 + 27 = 54": "6 = 5 + 1: 45 + 9 = 54. 6 = 3 + 3: 27 + 27 = 54."
+   }
+  },
+  "what-got-lost": {
+   "title": "What got lost",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {w}",
+   "say": "\"Someone split a number to make it easier.\" Ask, \"Is it right?\" Then, \"If not, what got lost, or what was too much? Show it with a drawing or with bags.\" Answer: {ans}",
+   "watch": [
+    {
+     "see": "Says what is missing or too much, not only that it is wrong.",
+     "means": "Your child may see what each part stands for.",
+     "next": "Ask your child to write one for you."
+    },
+    {
+     "see": "Knows the fact and only compares the end.",
+     "means": "This is a sure check.",
+     "next": "Ask, \"What would you change in the middle?\""
+    },
+    {
+     "see": "Thinks that splitting the first number is wrong.",
+     "means": "Your child may have met only one kind.",
+     "next": "Draw 9 rows of 7 and cut below the fifth row."
+    }
+   ],
+   "values": {
+    "not right: the 3 was not multiplied by 6; 30 + 18 = 48": "Not right: the 3 was not multiplied by 6; 30 + 18 = 48.",
+    "right: 35 + 7; both parts were multiplied": "Right: 35 + 7; both parts were multiplied.",
+    "not right: 5 + 5 is 10, not 9; 20 + 16 = 36": "Not right: 5 + 5 is 10, not 9; 20 + 16 = 36.",
+    "not right: the parts were multiplied, not added; 40 + 16 = 56": "Not right: the parts were multiplied, not added; 40 + 16 = 56.",
+    "right: here the 9 was split into 5 and 4; 35 + 28": "Right: here the 9 was split into 5 and 4; 35 + 28."
+   }
+  }
+ }
+}

@@ -28,61 +28,76 @@ status: validated
 # Two-Digit by One-Digit Multiplication
 
 ## Core Idea
-To multiply 24 × 3, use the distributive property: break 24 into 20 + 4, then (20 × 3) + (4 × 3) = 60 + 12 = 72. Area models (rectangles divided into tens and ones) support this strategy before introducing the standard vertical algorithm.
+The written way does in short what the rectangle shows. For 24 × 3, first 4 × 3 = 12, so you write 2 and keep 1 ten. Then 2 tens × 3 = 6 tens, and the 1 ten makes 7, so the answer is 72. The small 1 is a real ten, and both parts, tens and ones, are multiplied.
 
 ## How It's Best Learned
-Draw an area model for 24 × 3: a rectangle 3 tall and 24 wide, split into a 20-wide part and a 4-wide part, labeled 60 and 12. Next to it, record the partial products in a column (60 + 12 = 72) and then the vertical algorithm, matching the carried 1 to the ten inside 12. Then try 47 × 3 and 73 × 6 the same way.
+1. Draw a rectangle 3 high and 24 long. Cut it at 20, and write 60 and 12 inside.
+2. Beside it, write 60 + 12 = 72.
+3. Write 24 × 3 in a column and work it out.
+4. Point to each number of the column. Where is it in the rectangle?
+5. Do 47 × 3 and 73 × 6 the same way.
+6. Look at wrong answers for 24 × 3: 612, 64 and 92. What happened in each one?
+7. Put the digits 3, 4 and 6 so that the product is as large as possible.
+
+If you are stuck, leave the column and add the two parts.
 
 ## Common Misconceptions
-- 25 × 4 is 2 × 4 and 5 × 4 written side by side, which gives 820. (The 2 means 20, so the partial products are 80 and 20, and 80 + 20 = 100.)
-- I multiply the tens and then just add the ones: 24 × 3 = 60 + 4 = 64. (Both parts are multiplied by 3: 60 + 12 = 72.)
-- In the vertical method, I add the carried digit before multiplying the tens: 3 × (2 + 1) = 9, so 24 × 3 = 92. (Multiply the tens first, then add the carried 1: 3 × 2 = 6, plus 1 is 7, giving 72.)
+- You may think that 25 × 4 is 8 and 20 side by side, or 820. The 2 means 20, so work out 80 + 20 = 100.
+- You may think that the ones are only added: 60 + 4 = 64. They come 3 times, too: 60 + 12 = 72.
+- You may think that the small 1 is added before you multiply the tens, which gives 92. Multiply first, then add it.
+- You may think that the largest digit belongs in front. 43 × 6 = 258, but 63 × 4 = 252.
 
 ## Questions
 
 ```yaml
-- question: "A student computes 47 × 3 by thinking: '40 × 3 = 120, and 7 × 3 = 21, so 120 + 21 = 141.' Which property makes this approach valid?"
+- question: "24 × 3 in a column: you keep a small 1. What is it?"
   type: multiple-choice
   options:
-    - "Commutative property — swapping the order of 47 and 3"
-    - "Distributive property — splitting 47 into (40 + 7) and multiplying each part by 3"
-    - "Associative property — regrouping the factors in a different order"
-    - "No property — this only works by coincidence for this particular problem"
+    - "1 one"
+    - "1 ten"
+    - "1 group more of 24"
   answer: 1
-  explanation: "The distributive property states that a × (b + c) = (a × b) + (a × c). Here, 3 × 47 = 3 × (40 + 7) = (3 × 40) + (3 × 7) = 120 + 21 = 141. This property is what makes the decomposition-by-place-value strategy reliable — it guarantees that splitting the two-digit number and multiplying each part gives the same result as multiplying the whole number."
+  explanation: "4 × 3 = 12. The 12 is 1 ten and 2 ones. The ten is added to the 6 tens: 7 tens."
 
-- question: "A student computes 25 × 4 as follows: '2 × 4 = 8, then 5 × 4 = 20, so the answer is 820.' What mistake did the student make?"
+- question: "Ben works out 25 × 4 and gets 820. What happened?"
   type: multiple-choice
   options:
-    - "They should have multiplied the ones digit before the tens digit"
-    - "They treated the digit 2 as just 2, but it is in the tens place and represents 20 — so 20 × 4 = 80, not 8, giving (80 + 20) = 100"
-    - "They cannot use this strategy unless they first draw an area model"
-    - "The answer 820 is actually correct"
-  answer: 1
-  explanation: "This is the most common mistake when applying the distributive strategy: forgetting place value. In 25, the digit 2 is in the tens place, representing 20 — not 2. So 25 × 4 = (20 + 5) × 4 = (20 × 4) + (5 × 4) = 80 + 20 = 100. The area model makes this concrete: the left rectangle is 20 units wide, not 2 units wide."
+    - "8 and 20 were written side by side"
+    - "The ones were not multiplied at all, only added on"
+    - "The small ten was added too early"
+  answer: 0
+  explanation: "The 2 means 20, so the parts are 80 and 20. Together that is 100."
 
-- question: "To multiply 63 × 4, you can break it apart as (60 × 4) + (3 × 4) and then add the results."
+- question: "63 × 4 is the same as 60 × 4 and 3 × 4 added together."
   type: true-false
   answer: true
-  explanation: "Yes — this is a direct application of the distributive property with place-value decomposition. 63 = 60 + 3, so 63 × 4 = (60 × 4) + (3 × 4) = 240 + 12 = 252. Breaking into tens and ones always works for any two-digit number because every two-digit number equals (tens value) + (ones value)."
+  explanation: "63 is 60 and 3, and both parts come 4 times: 240 + 12 = 252."
 
-- question: "In the area model for 34 × 5, the total area equals 34 + 5 = 39."
+- question: "In a column you add the small ten before you multiply the tens."
   type: true-false
   answer: false
-  explanation: "Adding the two dimensions gives the sum, not the product. The area of a rectangle = length × width. The area model for 34 × 5 shows a rectangle divided into a 30 × 5 section (area = 150) and a 4 × 5 section (area = 20). Total area = 150 + 20 = 170. Area represents multiplication, not addition."
+  explanation: "The small ten is already part of the answer. For 24 × 3: 2 × 3 = 6 tens, then 1 more: 7 tens. Added too early it gives 92."
 
-- question: "Explain in your own words why you split a two-digit number into tens and ones before multiplying, and what mathematical property makes this valid."
+- question: "Why can you cut a two-digit number into tens and ones before you multiply?"
   type: short-answer
-  answer: "You split a two-digit number into tens and ones because every two-digit number is a sum of its tens value and ones value (e.g., 37 = 30 + 7). The distributive property guarantees that you can multiply each part separately and add the results: 37 × 6 = (30 × 6) + (7 × 6) = 180 + 42 = 222. Each individual multiplication then involves a fact you already know (like 7 × 6) or a simple tens calculation (like 30 × 6 = 180)."
-  explanation: "The distributive property is what makes all multi-digit multiplication possible — it is also the foundation of the standard algorithm. When you 'carry' in vertical multiplication, you are performing the same decomposition in a compressed form. Understanding the area-model method first makes the algorithm understandable rather than a memorized procedure."
+  answer: "The tens and the ones together are the whole number: 37 is 30 and 7. So 6 times 30 and 6 times 7 together are 6 times 37."
+  explanation: "For 37 × 6, work out 30 × 6 = 180 and 7 × 6 = 42. Then 180 + 42 = 222. The written way does the same in short."
 ```
 
 ## Explainer
 
-You know your multiplication facts up through the nines table, and you've learned the **distributive property** — that a × (b + c) = (a × b) + (a × c). Two-digit by one-digit multiplication is what happens when you apply that property using place value. Since every two-digit number is built from tens and ones, you can always split it apart in a way that reduces the problem to single-digit facts you already know.
+Draw 24 × 3 as a rectangle, 3 high and 24 long. Cut it into two parts. They are 20 × 3 = 60 and 4 × 3 = 12. Together they make 72.
 
-Take 24 × 3. The number 24 is 20 + 4 (two tens and four ones). Applying the distributive property: (20 + 4) × 3 = (20 × 3) + (4 × 3) = 60 + 12 = 72. Each multiplication in the second step is manageable: 4 × 3 = 12 is a basic fact, and 20 × 3 = 60 because 2 tens × 3 = 6 tens = 60. The **area model** makes this visual: draw a rectangle 24 units wide and 3 units tall, then draw a vertical line separating the 20-unit section from the 4-unit section. The total area equals the sum of the two smaller rectangles' areas.
+The column writes the same thing in one line. Do the ones first: 4 × 3 = 12. Write the 2, and keep the 10 as a small 1 above the tens.
 
-Once the area model is solid, the standard vertical algorithm you'll use in higher grades is just a compact way to record the same process. When you write 24 × 3 vertically and compute 3 × 4 = 12 (write 2, carry 1), then 3 × 2 = 6 plus 1 carried = 7, you are doing exactly the same steps — just in a streamlined written form. The area model is the picture that makes the algorithm trustworthy; the algorithm is the area model compressed into notation.
+Then do the tens: 2 tens × 3 = 6 tens. Add the ten you kept, and you have 7 tens.
 
-The key habit to build is decomposing by place value before multiplying. Any two-digit number splits into tens and ones: 73 × 6 = (70 + 3) × 6 = 420 + 18 = 438. The tens digit always gets multiplied and scaled up by 10. This becomes automatic with practice, and it's exactly the mental process behind multi-digit multiplication of any size.
+Why does the small 1 wait? It is already part of the answer, so it must not be multiplied again.
+
+Try a larger one, 73 × 6. First 3 × 6 = 18: write 8 and keep 1. Then 7 tens × 6 = 42 tens, and 1 more makes 43 tens. The answer is 438.
+
+Three slips can happen with 24 × 3. If you get 612, the parts were put side by side. If you get 64, the ones were not multiplied. If you get 92, the small ten was added too early.
+
+An estimate finds the big slips. 20 × 3 = 60, so 612 cannot be right.
+
+Here is a riddle. Put the digits 3, 4 and 6 so that the answer is as large as possible. The one-digit number multiplies both the tens and the ones. So let it be the 6: 43 × 6 = 258. With 63 × 4 you get only 252.

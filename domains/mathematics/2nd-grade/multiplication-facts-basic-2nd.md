@@ -22,10 +22,19 @@ status: validated
 # Basic Multiplication Facts (0s, 1s, 2s, 5s, 10s)
 
 ## Core Idea
-Basic multiplication facts for 0s, 1s, 2s, 5s, and 10s build automaticity. 0 × n = 0; 1 × n = n. Facts for 2s, 5s, and 10s follow skip-counting patterns, enabling quick recall and confidence.
+0 groups of 7 are nothing, so 0 × 7 = 0. 1 group of 7 is 7, so 1 × 7 = 7. 2 × 7 is double 7, which is 14. For 5 and 10 you can count in jumps: 5, 10, 15 or 10, 20, 30. These facts help you with all the others.
 
 ## How It's Best Learned
-Act out the 0s and 1s with plates and counters: 0 plates of 5 holds nothing, and 1 plate of 5 holds 5. Build the 2s from known doubles, such as 2 × 6 = 6 + 6. For the 5s and 10s, color the multiples on a hundreds chart and notice that they fall in the columns ending in 5 and 0. Short daily recall rounds can move to mixed facts once each family is secure.
+1. Set out 5 empty plates. Ask, "How many things?" Write 5 × 0 = 0. Take the plates away and write 0 × 5 = 0.
+2. Set out one plate with 5 things: 1 × 5 = 5.
+3. Say the pairs that get mixed up. 7 + 0 = 7, but 7 × 0 = 0. 7 + 1 = 8, but 7 × 1 = 7. Tell a tiny story for each.
+4. Practice doubles: 2 × 6 is 6 + 6 = 12.
+5. Count by 5s and by 10s. At each jump say the fact, such as 3 × 5 = 15.
+6. Ask a few in mixed order, with no hurry. Come back tomorrow.
+
+If your child is stuck, say it with bags: no bags of 7, one bag of 7, two bags of 7.
+
+Small things are a choking risk for a child under 3 or one who mouths things. Count them out and back in.
 
 ## Common Misconceptions
 - 0 × 7 = 7, just as 7 + 0 = 7. (Adding 0 leaves a number unchanged, but 0 groups of 7 contain nothing, so 0 × 7 = 0.)
@@ -35,25 +44,25 @@ Act out the 0s and 1s with plates and counters: 0 plates of 5 holds nothing, and
 ## Questions
 
 ```yaml
-- question: "A student believes they must memorize '0 × 9 = 0,' '0 × 5 = 0,' '0 × 3 = 0,' and every other zero fact separately. What is wrong with this approach?"
+- question: "Which one makes 0?"
   type: multiple-choice
   options:
-    - "Nothing — all multiplication facts must be memorized individually."
-    - "It works, but understanding is faster than memorizing."
-    - "Zero times any number is zero because zero groups of anything contains nothing — this is one insight that replaces all the individual zero facts."
-    - "Only some zero facts equal zero; others give different results."
+    - "0 + 90"
+    - "1 × 9"
+    - "0 × 9"
+    - "9 − 0"
   answer: 2
-  explanation: "0 × n = 0 for every value of n, because 'zero groups of n items' means no items exist at all. This is a single conceptual truth, not dozens of separate facts. Understanding the reasoning means you can answer any zero fact instantly without memorizing each one."
+  explanation: "No groups of 9 are nothing: 0 × 9 = 0. 0 + 90 is 90, 1 × 9 is 9 and 9 − 0 is 9. With + 0 and − 0 nothing changes."
 
-- question: "Which correctly explains why 5 × 6 = 30?"
+- question: "Which jumps show 6 × 5?"
   type: multiple-choice
   options:
-    - "Because 5 and 6 are factors of 30, and factors are always multiplied."
-    - "Because skip-counting by 5s six times (5, 10, 15, 20, 25, 30) arrives at 30."
-    - "Because 5 + 6 = 11, and 11 multiplied by something near 3 gives around 30."
-    - "Because 30 ÷ 5 happens to equal 6."
+    - "5, 10, 15, 20, 25"
+    - "5, 10, 15, 20, 25, 30"
+    - "6, 7, 8, 9, 10, 11"
+    - "10, 20, 30, 40, 50, 60"
   answer: 1
-  explanation: "The 5s multiplication facts directly match the skip-counting-by-5 sequence. '5 × 6' asks: what do you reach after 6 jumps of 5? Counting those jumps gives 5, 10, 15, 20, 25, 30. This connection between multiplication and skip-counting is what makes the 2s, 5s, and 10s families approachable — they extend patterns students already know."
+  explanation: "Six jumps of 5 end at 30: 6 × 5 = 30. The row that stops at 25 has only five jumps. 6, 7, 8 counts by ones, and 10, 20, 30 has jumps of 10."
 
 - question: "1 × 8 = 8 because one group of 8 is simply 8 — multiplying by 1 never changes the quantity."
   type: true-false
@@ -67,13 +76,13 @@ Act out the 0s and 1s with plates and counters: 0 plates of 5 holds nothing, and
 
 - question: "Why does knowing the skip-counting-by-10 pattern help you solve any fact in the 10s multiplication family?"
   type: short-answer
-  answer: "Skip-counting by 10s (10, 20, 30, 40…) produces exactly the same sequence as the 10 times table (10×1=10, 10×2=20, 10×3=30…). Each jump in skip-counting is one more group of ten. So 10 × 7 means 'seven jumps of 10,' which lands on 70 — the 7th number in the skip-counting sequence. You already know this pattern from place value, so the entire 10s family is available to you without separate memorization."
-  explanation: "This connection between multiplication and skip-counting is the key insight for early fluency. For students who can already skip-count by 2s, 5s, and 10s, these three fact families are essentially extensions of knowledge they already have — not new material to memorize from scratch."
+  answer: "Counting by 10s (10, 20, 30, 40 and so on) gives 1 × 10, 2 × 10, 3 × 10 and so on. Each jump is one more group of ten. So 7 × 10 is seven jumps of 10, which lands on 70, the 7th number you say. You already know this count, so you do not need to learn each tens fact by itself."
+  explanation: "It is the same with 2s and 5s. If you can count by them, you can find those facts too."
 ```
 
 ## Explainer
 
-You know what multiplication means: equal groups added together. Now you're learning to recall these facts instantly, without having to rebuild the groups each time. These five fact families — 0s, 1s, 2s, 5s, and 10s — are the easiest starting point because each one has a simple pattern you can reason from.
+You know what multiplication means: equal groups added together. Now you are learning to know these facts by heart in time, and working one out is always fine. These five fact families — 0s, 1s, 2s, 5s, and 10s — are the easiest starting point because each one has a simple pattern you can reason from.
 
 The **0s and 1s** are the most important to understand deeply. Zero groups of anything is nothing: 0 × 7 = 0 because if you have zero bags, there's nothing in them, no matter how many items each bag would hold. One group of something is just that thing: 1 × 7 = 7 because one bag of 7 is simply 7. These aren't facts to memorize — they're truths to understand once and apply forever. The **2s** connect to doubling and to your even-number skip-counting (2, 4, 6, 8, 10…). Saying "2 times 6" is the same as "double 6" which is 12.
 

@@ -1,0 +1,212 @@
+{
+ "title": "Adding two-digit numbers over a ten",
+ "intro": "Your child is learning that 12 ones and 1 ten 2 ones are the same amount. A sum can be checked by looking at the ones first, then at the tens.",
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "means": "Your child does the sign with the two numbers in sight. Your child may not be looking at which number is missing.",
+   "next": "Say it as a story and ask, \"Which part do we not know yet?\""
+  },
+  "one-off": {
+   "means": "Your child's answer is one too many or one too few. Your child may have a slip in counting.",
+   "next": "Put the answer into the empty place and work it out together."
+  },
+  "thinks-trading-changes-the-amount": {
+   "means": "Your child says that two amounts differ once ten ones are one ten. Your child may count pieces, not what they are worth.",
+   "next": "Lay ten single squares along a strip of ten."
+  },
+  "mixes-up-the-parts": {
+   "means": "Your child does not see that the tens and ones belong to the sum. Your child may have added a digit wrong.",
+   "next": "Add only the tens, then only the ones."
+  },
+  "loses-the-new-ten": {
+   "means": "Your child calls 47 + 35 and 7 tens 2 ones the same. Your child may keep only the last digit of 12 ones.",
+   "next": "Count the ones of both numbers and ask, \"How many are missing?\""
+  },
+  "counts-the-new-ten-twice": {
+   "means": "Your child calls 47 + 35 and 8 tens 12 ones the same. Your child may trade ten ones and leave them lying there too.",
+   "next": "Ask, \"When you took a ten, what did you give for it?\""
+  },
+  "looks-the-wrong-way": {
+   "means": "Your child sees that the two differ, but takes the smaller for the larger. Your child may have mixed up the two.",
+   "next": "Write both as plain numbers, one under the other."
+  },
+  "misses-the-slip": {
+   "means": "Your child says that a wrong answer is right. Your child may look at the last digit only.",
+   "next": "Add the ones first and ask, \"Is there a new ten or not?\""
+  },
+  "sees-a-slip-that-is-not-there": {
+   "means": "Your child finds a slip in a right answer. Your child may expect one every time.",
+   "next": "Work it out yourself first, then compare."
+  }
+ },
+ "tasks": {
+  "sum-and-heap": {
+   "title": "Sum or tens and ones",
+   "about": "This checks whether your child can compare a sum with tens and ones."
+  },
+  "right-or-ten-off": {
+   "title": "Right or ten off?",
+   "about": "This checks whether your child can say whether an answer is right, ten too few or ten too many."
+  },
+  "how-many-came-along": {
+   "title": "How many came along?",
+   "about": "This checks whether your child can find the number that was added."
+  },
+  "columns-against-jumps": {
+   "title": "Columns against jumps",
+   "materials": "Paper and pencil.",
+   "setup": "Write {a} + {b}. One of you works in columns and the other draws jumps on an empty line. Change places with the next sum.",
+   "say": "Compare the two answers. Ask, \"In the columns a little 1 goes over to the tens. Where do the jumps go over that ten? Show me.\" Answer: {s} both ways. One way to jump is {j}. The ten is passed at {z}.",
+   "watch": [
+    {
+     "see": "Points to the place where the jumps pass {z}.",
+     "means": "Your child may see the same new ten in both.",
+     "next": "Ask, \"How many ones came before {z}, and how many after it?\""
+    },
+    {
+     "see": "Jumps in another way, such as ones first.",
+     "means": "That is fine. Any jumps that add up to {b} will do.",
+     "next": "Ask, \"Do your jumps make {b} altogether?\""
+    },
+    {
+     "see": "Gets two different answers.",
+     "means": "One of them has a slip.",
+     "next": "Do not say which. Ask, \"How can we find out?\""
+    },
+    {
+     "see": "Jumps by ones all the way.",
+     "means": "Your child gets there, but slowly and with slips.",
+     "next": "Ask, \"Which big jump could come first?\""
+    }
+   ]
+  },
+  "mend-the-sheet": {
+   "title": "Mend the sheet",
+   "materials": "Paper and pencil.",
+   "setup": "Write these as if somebody had done them: {p}, {q} and {r}.",
+   "say": "Say, \"One of these is right, two are not.\" Ask, \"Which ones? Can you tell without working out every sum? What did this person do? What would you show them?\" Answer: {x}.",
+   "watch": [
+    {
+     "see": "Says what the person did, not only that it is wrong.",
+     "means": "Your child may see how the slip comes about.",
+     "next": "Ask, \"Can you write another sum with the same slip?\""
+    },
+    {
+     "see": "Looks at the size first.",
+     "means": "That is a good first check.",
+     "next": "Ask, \"Which slip can you see that way, and which one not?\""
+    },
+    {
+     "see": "Works out all three.",
+     "means": "That is sure, but slower.",
+     "next": "Ask, \"Which one could you have thrown out at once?\""
+    },
+    {
+     "see": "Says, \"That was silly.\"",
+     "means": "The slip has a reason.",
+     "next": "Ask, \"What was right in what they did?\""
+    }
+   ],
+   "values": {
+    "24 + 53 = 77: right; 38 + 27 is 65: the new ten was left out; 46 + 35 is 81: all the ones stand in one place": "24 + 53 = 77 is right. 38 + 27 is 65, and the new ten was left out. 46 + 35 is 81, and all the ones stand in one place",
+    "29 + 48 is 77: all the ones stand in one place; 57 + 24 is 81: the new ten was left out; 36 + 36 = 72: right": "29 + 48 is 77, and all the ones stand in one place. 57 + 24 is 81, and the new ten was left out. 36 + 36 = 72 is right",
+    "43 + 28 is 71: all the ones stand in one place; 19 + 65 is 84: the new ten was left out; 52 + 17 = 69: right": "43 + 28 is 71, and all the ones stand in one place. 19 + 65 is 84, and the new ten was left out. 52 + 17 = 69 is right",
+    "48 + 45 = 93: right; 62 + 34 is 96: a new ten where there is none; 26 + 37 is 63: the new ten was left out": "48 + 45 = 93 is right. 62 + 34 is 96, and a new ten was added where there is none. 26 + 37 is 63, and the new ten was left out"
+   }
+  }
+ },
+ "lines": {
+  "heap": "Which is more? Tap one. Then tap the check mark.",
+  "heap.n01": "28 + 55 is 7 tens and 13 ones, and that is 83. The second is 83.",
+  "heap.n02": "58 + 39 is 8 tens and 17 ones, and that is 97. The second is 87.",
+  "heap.n03": "39 + 36 is 6 tens and 15 ones, and that is 75. The second is 85.",
+  "heap.n04": "46 + 38 is 7 tens and 14 ones, and that is 84. The second is 84.",
+  "heap.n05": "23 + 49 is 6 tens and 12 ones, and that is 72. The second is 62.",
+  "heap.n06": "55 + 19 is 6 tens and 14 ones, and that is 74. The second is 84.",
+  "heap.n07": "56 + 27 is 7 tens and 13 ones, and that is 83. The second is 83.",
+  "heap.n08": "19 + 43 is 5 tens and 12 ones, and that is 62. The second is 52.",
+  "heap.n09": "14 + 49 is 5 tens and 13 ones, and that is 63. The second is 73.",
+  "heap.n10": "59 + 33 is 8 tens and 12 ones, and that is 92. The second is 92.",
+  "heap.n11": "17 + 67 is 7 tens and 14 ones, and that is 84. The second is 74.",
+  "heap.n12": "16 + 25 is 3 tens and 11 ones, and that is 41. The second is 51.",
+  "heap.n13": "27 + 58 is 7 tens and 15 ones, and that is 85. The second is 85.",
+  "heap.n14": "37 + 34 is 6 tens and 11 ones, and that is 71. The second is 61.",
+  "heap.n15": "59 + 34 is 8 tens and 13 ones, and that is 93. The second is 103.",
+  "heap.n16": "67 + 15 is 7 tens and 12 ones, and that is 82. The second is 82.",
+  "heap.n17": "24 + 19 is 3 tens and 13 ones, and that is 43. The second is 33.",
+  "heap.n18": "15 + 19 is 2 tens and 14 ones, and that is 34. The second is 44.",
+  "heap.n19": "57 + 35 is 8 tens and 12 ones, and that is 92. The second is 92.",
+  "heap.n20": "28 + 18 is 3 tens and 16 ones, and that is 46. The second is 36.",
+  "heap.n21": "29 + 57 is 7 tens and 16 ones, and that is 86. The second is 96.",
+  "heap.n22": "35 + 57 is 8 tens and 12 ones, and that is 92. The second is 92.",
+  "heap.n23": "35 + 58 is 8 tens and 13 ones, and that is 93. The second is 83.",
+  "heap.n24": "57 + 36 is 8 tens and 13 ones, and that is 93. The second is 103.",
+  "heap.n25": "55 + 39 is 8 tens and 14 ones, and that is 94. The second is 94.",
+  "heap.n26": "38 + 47 is 7 tens and 15 ones, and that is 85. The second is 75.",
+  "heap.n27": "52 + 39 is 8 tens and 11 ones, and that is 91. The second is 101.",
+  "heap.n28": "25 + 26 is 4 tens and 11 ones, and that is 51. The second is 51.",
+  "heap.n29": "49 + 33 is 7 tens and 12 ones, and that is 82. The second is 72.",
+  "heap.n30": "39 + 43 is 7 tens and 12 ones, and that is 82. The second is 92.",
+  "heap.n31": "16 + 49 is 5 tens and 15 ones, and that is 65. The second is 65.",
+  "heap.n32": "19 + 27 is 3 tens and 16 ones, and that is 46. The second is 36.",
+  "heap.n33": "16 + 18 is 2 tens and 14 ones, and that is 34. The second is 44.",
+  "heap.n34": "63 + 28 is 8 tens and 11 ones, and that is 91. The second is 91.",
+  "heap.n35": "14 + 29 is 3 tens and 13 ones, and that is 43. The second is 33.",
+  "heap.n36": "48 + 38 is 7 tens and 16 ones, and that is 86. The second is 96.",
+  "heap.n37": "48 + 47 is 8 tens and 15 ones, and that is 95. The second is 95.",
+  "heap.n38": "29 + 37 is 5 tens and 16 ones, and that is 66. The second is 56.",
+  "heap.n39": "63 + 29 is 8 tens and 12 ones, and that is 92. The second is 102.",
+  "heap.n40": "25 + 46 is 6 tens and 11 ones, and that is 71. The second is 71.",
+  "heap.n41": "43 + 29 is 6 tens and 12 ones, and that is 72. The second is 62.",
+  "heap.n42": "48 + 14 is 5 tens and 12 ones, and that is 62. The second is 72.",
+  "heap.n43": "66 + 27 is 8 tens and 13 ones, and that is 93. The second is 93.",
+  "heap.n44": "19 + 57 is 6 tens and 16 ones, and that is 76. The second is 66.",
+  "heap.n45": "26 + 38 is 5 tens and 14 ones, and that is 64. The second is 74.",
+  "judge": "Somebody worked this out. Is it right? Tap one. Then tap the check mark.",
+  "judge.n01": "3 + 1 = 4, so there is no new ten. 33 + 21 = 54.",
+  "judge.n02": "4 + 6 = 10, so there is one new ten. 24 + 46 = 70.",
+  "judge.n03": "6 + 9 = 15, so there is one new ten. 26 + 39 = 65.",
+  "judge.n04": "5 + 3 = 8, so there is no new ten. 35 + 13 = 48.",
+  "judge.n05": "6 + 5 = 11, so there is one new ten. 36 + 15 = 51.",
+  "judge.n06": "5 + 1 = 6, so there is no new ten. 45 + 41 = 86.",
+  "judge.n07": "8 + 6 = 14, so there is one new ten. 48 + 26 = 74.",
+  "judge.n08": "4 + 5 = 9, so there is no new ten. 54 + 25 = 79.",
+  "judge.n09": "5 + 4 = 9, so there is no new ten. 15 + 24 = 39.",
+  "judge.n10": "3 + 6 = 9, so there is no new ten. 23 + 56 = 79.",
+  "judge.n11": "3 + 8 = 11, so there is one new ten. 23 + 48 = 71.",
+  "judge.n12": "5 + 7 = 12, so there is one new ten. 35 + 37 = 72.",
+  "judge.n13": "6 + 1 = 7, so there is no new ten. 46 + 41 = 87.",
+  "judge.n14": "7 + 2 = 9, so there is no new ten. 27 + 42 = 69.",
+  "judge.n15": "2 + 8 = 10, so there is one new ten. 42 + 28 = 70.",
+  "judge.n16": "8 + 3 = 11, so there is one new ten. 18 + 53 = 71.",
+  "judge.n17": "4 + 9 = 13, so there is one new ten. 44 + 29 = 73.",
+  "judge.n18": "1 + 5 = 6, so there is no new ten. 51 + 25 = 76.",
+  "judge.n19": "3 + 9 = 12, so there is one new ten. 33 + 39 = 72.",
+  "judge.n20": "8 + 7 = 15, so there is one new ten. 18 + 47 = 65.",
+  "judge.n21": "3 + 3 = 6, so there is no new ten. 43 + 13 = 56.",
+  "judge.n22": "1 + 8 = 9, so there is no new ten. 31 + 48 = 79.",
+  "judge.n23": "5 + 6 = 11, so there is one new ten. 15 + 26 = 41.",
+  "judge.n24": "3 + 5 = 8, so there is no new ten. 23 + 35 = 58.",
+  "judge.n25": "9 + 8 = 17, so there is one new ten. 29 + 58 = 87.",
+  "judge.n26": "8 + 7 = 15, so there is one new ten. 28 + 17 = 45.",
+  "judge.n27": "3 + 7 = 10, so there is one new ten. 33 + 27 = 60.",
+  "judge.n28": "2 + 8 = 10, so there is one new ten. 22 + 48 = 70.",
+  "judge.n29": "1 + 2 = 3, so there is no new ten. 41 + 42 = 83.",
+  "judge.n30": "1 + 7 = 8, so there is no new ten. 41 + 47 = 88.",
+  "judge.n31": "1 + 4 = 5, so there is no new ten. 51 + 34 = 85.",
+  "judge.n32": "2 + 2 = 4, so there is no new ten. 42 + 22 = 64.",
+  "judge.n33": "4 + 1 = 5, so there is no new ten. 14 + 51 = 65.",
+  "judge.n34": "5 + 6 = 11, so there is one new ten. 45 + 36 = 81.",
+  "judge.n35": "5 + 9 = 14, so there is one new ten. 55 + 29 = 84.",
+  "judge.n36": "3 + 1 = 4, so there is no new ten. 43 + 21 = 64.",
+  "judge.n37": "4 + 7 = 11, so there is one new ten. 34 + 37 = 71.",
+  "judge.n38": "2 + 4 = 6, so there is no new ten. 42 + 24 = 66.",
+  "judge.n39": "4 + 5 = 9, so there is no new ten. 44 + 35 = 79.",
+  "judge.n40": "8 + 3 = 11, so there is one new ten. 18 + 33 = 51.",
+  "judge.n41": "4 + 6 = 10, so there is one new ten. 54 + 16 = 70.",
+  "judge.n42": "3 + 2 = 5, so there is no new ten. 13 + 52 = 65.",
+  "judge.n43": "3 + 8 = 11, so there is one new ten. 53 + 28 = 81.",
+  "judge.n44": "4 + 2 = 6, so there is no new ten. 14 + 32 = 46.",
+  "judge.n45": "7 + 6 = 13, so there is one new ten. 57 + 26 = 83."
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "title": "Responsibility and blame",
+ "intro": "Your child is learning to ask what made something happen, and whether it was on purpose, careless or nothing anybody could know. A child is never to blame for what a grown-up does to them, for parents who part, for an illness or a death.",
+ "errors": {
+  "before-means-because": {
+   "means": "The two came close together, so your child may take the first for the cause.",
+   "next": "Ask, \"How could the first thing reach the second? Say the steps between.\""
+  },
+  "misses-the-cause": {
+   "means": "Your child may think that only things done on purpose count.",
+   "next": "Ask, \"Would it have happened without that?\""
+  },
+  "harm-means-purpose": {
+   "means": "The damage is what one sees.",
+   "next": "Ask, \"Did they want it to happen? Which words show that?\""
+  },
+  "purpose-seen-as-slip": {
+   "means": "Your child may want to think well of the person.",
+   "next": "Ask, \"What did they want to happen?\""
+  },
+  "could-have-known": {
+   "means": "It was not meant, so it may seem to be nobody’s doing.",
+   "next": "Ask, \"What could they have seen, asked or done beforehand?\""
+  },
+  "blames-the-unlucky": {
+   "means": "After the event it looks easy to foresee.",
+   "next": "Ask, \"What did they know at that moment?\""
+  }
+ },
+ "lines": {
+  "cause": "Did the first thing make the second one happen? Tap one. Then tap the check mark.",
+  "cause.m": "One can say how the first thing led to the second, step by step.",
+  "cause.b": "No path leads from the first to the second. Wishes, thoughts and habits do not reach outside.",
+  "cause.r6": "Not doing something can make a thing happen, too.",
+  "cause.r25": "A thought cannot make anybody stumble. Everybody has mean thoughts now and then.",
+  "cause.r28": "The peas on the plate did nothing to the fish. It is not Eva’s fault.",
+  "meant": "How did this come about? Tap one. Then tap the check mark.",
+  "meant.o": "The person wanted this to happen.",
+  "meant.c": "It was not wanted, but with a little care it would not have happened.",
+  "meant.x": "Nobody wanted it or could see it coming. One can still help put it right."
+ },
+ "tasks": {
+  "made-it-or-came-before": {
+   "title": "Cause or just before?",
+   "about": "This checks whether your child can tell a cause from what only came before."
+  },
+  "meant-careless-or-could-not-know": {
+   "title": "Purpose or not?",
+   "about": "This checks whether your child can tell purpose, carelessness and bad luck apart."
+  },
+  "ten-beans-of-blame": {
+   "title": "Ten beans of blame",
+   "materials": "Ten dry beans or paper dots, and a slip of paper for each one in the story.",
+   "setup": "Read this: {story} Write on the slips: {who}.",
+   "say": "Each of you lays out ten beans: the more blame, the more beans. A slip may get none. Then say why. Things to think about: {think}. Ask of each, \"Did they want it? Could they have known? Did they have a choice?\" Ask, \"Who can help to put it right?\" That need not be the one with the most beans. Change one thing in the story and lay the beans again. Ask, \"What if it had been on purpose?\"",
+   "watch": [
+    {
+     "see": "Moves beans because of a reason.",
+     "means": "Your child can weigh several things.",
+     "next": "Ask, \"Which question moved them: want, know or choice?\""
+    },
+    {
+     "see": "Gives all to the one who did it last.",
+     "means": "The last step is easiest to see.",
+     "next": "Ask, \"What had to happen before that?\""
+    },
+    {
+     "see": "Wants to give everybody the same.",
+     "means": "Your child may want peace.",
+     "next": "Ask, \"Did each of them know the same?\""
+    },
+    {
+     "see": "The two of you differ.",
+     "means": "That is normal.",
+     "next": "Find the slip on which you differ most, and give reasons."
+    }
+   ],
+   "safety": "Dry beans are not for eating. Keep them away from a child under 3 or one who mouths things. Paper dots do as well. Use no real quarrel at home, and give nobody in the family any beans. If your child speaks of keeping quiet when somebody was hurt, say, \"That is never a child’s fault.\""
+  },
+  "that-was-never-your-fault": {
+   "title": "Never your fault",
+   "materials": "Nothing needed.",
+   "setup": "You talk together. This is no quiz. Tell the story: {story}",
+   "say": "Say at once, \"That is not {who}’s fault.\" Say why: {truth}. Say, \"Many children think such a thing in secret. It helps to say it aloud.\" Ask, \"What would you say to {who}?\" Say, \"You are never to blame for what a grown-up does to you, for parents who part, for an illness or for a death. If you ever wonder whether something was your fault, you can ask me or another grown-up you trust.\"",
+   "watch": [
+    {
+     "see": "Tells {who} that it is not their fault.",
+     "means": "Your child has taken it in.",
+     "next": "Say, \"And it would hold for you, too.\""
+    },
+    {
+     "see": "Says, \"But perhaps a little.\"",
+     "means": "The thought is hard to get rid of.",
+     "next": "Say calmly, \"No, not a little either.\" Then say why once more."
+    },
+    {
+     "see": "Asks about something in your own family.",
+     "means": "Your child has been waiting for a chance.",
+     "next": "Answer truly and simply. Say, \"It was not your fault.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Choose the story with care. If one is close to what your child is living through, talk about that yourself, without a made-up child. Never ask, \"Has that happened to you?\""
+  },
+  "who-had-a-part-in-it": {
+   "title": "Who had a part?",
+   "materials": "A sheet of paper and a pencil.",
+   "setup": "Draw this in the middle: {good}.",
+   "say": "Ask, \"Who had a part in this going well?\" Draw a line for each, those one sees and those one does not see. Go back as far as you like. Ask, \"Who made it, brought it or had the idea? Who left something out so that it worked? Who did it on purpose for us? Who did not know us at all? Did you have a part, too?\" Choose one and find a small way to say thank you. It may be a sentence.",
+   "watch": [
+    {
+     "see": "Finds people whom one does not see.",
+     "means": "Your child follows a cause back step by step.",
+     "next": "Ask, \"And who made that possible?\""
+    },
+    {
+     "see": "Finds only one.",
+     "means": "One is often enough.",
+     "next": "Ask, \"What did that person need for it?\""
+    },
+    {
+     "see": "Leaves out their own part.",
+     "means": "Your child may be modest, or may not have noticed.",
+     "next": "Say what you saw them do."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,842 @@
+{
+ "topic": "big-questions-in-philosophy",
+ "understand": {
+  "how": "some questions one settles by looking, some by working them out, and some by weighing reasons; philosophy is at home with the third kind",
+  "four": "four big questions: what is real? what can we know? what should we do? what is a good life?",
+  "small": "big questions hide in small everyday ones",
+  "open": "many of them are still open; that does not make all answers equally good: some have better reasons, some fall over at the first doubt",
+  "doubt": "one gets on by a doubt: find a case that does not fit, and make the answer better",
+  "who": "anybody may ask them, at any age"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "tells how one gets on with a question"
+  },
+  "four": {
+   "claim": "recognize",
+   "does": "finds the big question behind a small one"
+  },
+  "ladder": {
+   "claim": "transfer",
+   "does": "climbs from a small event to a big question"
+  },
+  "doubt": {
+   "claim": "explain",
+   "does": "makes an answer better after a doubt"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "makes a map of questions of their own"
+  }
+ },
+ "errors": {
+  "looks-for-a-fact": {
+   "looks": "takes a question of reasons for one that can be looked up",
+   "suggests": "most school questions can be",
+   "next": "ask: where would the answer stand? would everybody have to accept it?"
+  },
+  "opens-a-closed-one": {
+   "looks": "takes a question with a settled answer for an open one",
+   "suggests": "not knowing it feels the same",
+   "next": "ask: could one count, measure or work it out?"
+  },
+  "looks-or-works-out": {
+   "looks": "mixes looking with working it out",
+   "suggests": "both end with one answer",
+   "next": "ask: do you need your eyes for it, or could you do it with them shut?"
+  },
+  "real-or-known": {
+   "looks": "mixes what there is with how we know it",
+   "suggests": "the two are close",
+   "next": "ask: is it about the thing, or about being sure?"
+  },
+  "should-or-good-life": {
+   "looks": "mixes what one ought to do with what makes life good",
+   "suggests": "the two are close",
+   "next": "ask: is it about what I owe to others, or about how I would like to live?"
+  },
+  "another-field": {
+   "looks": "picks another of the four",
+   "suggests": "may not yet know what each one asks",
+   "next": "say the four questions aloud once more and try each one on it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-does-one-get-on-with-it",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "way",
+    "groups": {
+     "l": "look, count or measure",
+     "c": "work it out by rules",
+     "w": "weigh reasons"
+    },
+    "items": [
+     {
+      "t": "How many legs does this beetle have?",
+      "g": "l",
+      "e": {
+       "c": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "Which of these two stones is heavier?",
+      "g": "l",
+      "e": {
+       "c": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "Is the soup still hot?",
+      "g": "l",
+      "e": {
+       "c": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "Do bees fly when it rains?",
+      "g": "l",
+      "e": {
+       "c": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "How long is this rope?",
+      "g": "l",
+      "e": {
+       "c": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "Does a cork float?",
+      "g": "l",
+      "e": {
+       "c": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "Which bus comes first in the morning?",
+      "g": "l",
+      "e": {
+       "c": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "How many people live on our street?",
+      "g": "l",
+      "e": {
+       "c": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "Does our cat sleep more than our dog?",
+      "g": "l",
+      "e": {
+       "c": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "Is there a light on in the hall?",
+      "g": "l",
+      "e": {
+       "c": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "What color are the seeds in this apple?",
+      "g": "l",
+      "e": {
+       "c": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "What is 17 times 6?",
+      "g": "c",
+      "e": {
+       "l": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "All cats purr, and Mo is a cat. What follows?",
+      "g": "c",
+      "e": {
+       "l": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "May a knight jump over a pawn in chess?",
+      "g": "c",
+      "e": {
+       "l": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Is 91 an even number?",
+      "g": "c",
+      "e": {
+       "l": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "How many days are there in three weeks?",
+      "g": "c",
+      "e": {
+       "l": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "Ana is older than Ben, and Ben is older than Kim. Who is oldest?",
+      "g": "c",
+      "e": {
+       "l": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "Can a square have five sides?",
+      "g": "c",
+      "e": {
+       "l": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "In how many ways can three books stand in a row?",
+      "g": "c",
+      "e": {
+       "l": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "How much is half of a half?",
+      "g": "c",
+      "e": {
+       "l": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "Is 40 more than 6 times 6?",
+      "g": "c",
+      "e": {
+       "l": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "If today is Friday, what day was it two days ago?",
+      "g": "c",
+      "e": {
+       "l": "looks-or-works-out",
+       "w": "opens-a-closed-one"
+      }
+     },
+     {
+      "t": "Should one keep a promise that has become silly?",
+      "g": "w",
+      "e": {
+       "l": "looks-for-a-fact",
+       "c": "looks-for-a-fact"
+      }
+     },
+     {
+      "t": "Is it worse to break a thing or to break one’s word?",
+      "g": "w",
+      "e": {
+       "l": "looks-for-a-fact",
+       "c": "looks-for-a-fact"
+      }
+     },
+     {
+      "t": "When is a rule fair?",
+      "g": "w",
+      "e": {
+       "l": "looks-for-a-fact",
+       "c": "looks-for-a-fact"
+      }
+     },
+     {
+      "t": "Do animals have rights?",
+      "g": "w",
+      "e": {
+       "l": "looks-for-a-fact",
+       "c": "looks-for-a-fact"
+      }
+     },
+     {
+      "t": "Can a thing be beautiful if nobody likes it?",
+      "g": "w",
+      "e": {
+       "l": "looks-for-a-fact",
+       "c": "looks-for-a-fact"
+      }
+     },
+     {
+      "t": "May one ever tell a lie?",
+      "g": "w",
+      "e": {
+       "l": "looks-for-a-fact",
+       "c": "looks-for-a-fact"
+      }
+     },
+     {
+      "t": "Is a copy worth as much as the first one?",
+      "g": "w",
+      "e": {
+       "l": "looks-for-a-fact",
+       "c": "looks-for-a-fact"
+      }
+     },
+     {
+      "t": "How much do we owe to people far away?",
+      "g": "w",
+      "e": {
+       "l": "looks-for-a-fact",
+       "c": "looks-for-a-fact"
+      }
+     },
+     {
+      "t": "Would it be good to know everything?",
+      "g": "w",
+      "e": {
+       "l": "looks-for-a-fact",
+       "c": "looks-for-a-fact"
+      }
+     },
+     {
+      "t": "What makes somebody a friend?",
+      "g": "w",
+      "e": {
+       "l": "looks-for-a-fact",
+       "c": "looks-for-a-fact"
+      }
+     },
+     {
+      "t": "Is it better to be kind or to be right?",
+      "g": "w",
+      "e": {
+       "l": "looks-for-a-fact",
+       "c": "looks-for-a-fact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-big-one-hides-here",
+   "can": "four",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "big",
+    "groups": {
+     "r": "What is real?",
+     "k": "What can we know?",
+     "d": "What should we do?",
+     "g": "What is a good life?"
+    },
+    "items": [
+     {
+      "t": "Is the dragon in my dream anywhere at all?",
+      "g": "r",
+      "e": {
+       "k": "real-or-known",
+       "d": "another-field",
+       "g": "another-field"
+      }
+     },
+     {
+      "t": "Is a shadow a thing?",
+      "g": "r",
+      "e": {
+       "k": "real-or-known",
+       "d": "another-field",
+       "g": "another-field"
+      }
+     },
+     {
+      "t": "Is there a number seven, or only seven apples and seven hats?",
+      "g": "r",
+      "e": {
+       "k": "real-or-known",
+       "d": "another-field",
+       "g": "another-field"
+      }
+     },
+     {
+      "t": "Where is a song when nobody sings it?",
+      "g": "r",
+      "e": {
+       "k": "real-or-known",
+       "d": "another-field",
+       "g": "another-field"
+      }
+     },
+     {
+      "t": "Is a hole something, or nothing with an edge?",
+      "g": "r",
+      "e": {
+       "k": "real-or-known",
+       "d": "another-field",
+       "g": "another-field"
+      }
+     },
+     {
+      "t": "Is last Tuesday still somewhere?",
+      "g": "r",
+      "e": {
+       "k": "real-or-known",
+       "d": "another-field",
+       "g": "another-field"
+      }
+     },
+     {
+      "t": "Is a wish there in the way a chair is there?",
+      "g": "r",
+      "e": {
+       "k": "real-or-known",
+       "d": "another-field",
+       "g": "another-field"
+      }
+     },
+     {
+      "t": "A hero in a book never lived. Is he nothing, then?",
+      "g": "r",
+      "e": {
+       "k": "real-or-known",
+       "d": "another-field",
+       "g": "another-field"
+      }
+     },
+     {
+      "t": "How can I be sure that I am not dreaming now?",
+      "g": "k",
+      "e": {
+       "r": "real-or-known",
+       "d": "another-field",
+       "g": "another-field"
+      }
+     },
+     {
+      "t": "Does your red look like my red? How could I tell?",
+      "g": "k",
+      "e": {
+       "r": "real-or-known",
+       "d": "another-field",
+       "g": "another-field"
+      }
+     },
+     {
+      "t": "The map says so. Is that enough?",
+      "g": "k",
+      "e": {
+       "r": "real-or-known",
+       "d": "another-field",
+       "g": "another-field"
+      }
+     },
+     {
+      "t": "How sure must I be before I may say: I know?",
+      "g": "k",
+      "e": {
+       "r": "real-or-known",
+       "d": "another-field",
+       "g": "another-field"
+      }
+     },
+     {
+      "t": "Can I ever find out what the cat thinks?",
+      "g": "k",
+      "e": {
+       "r": "real-or-known",
+       "d": "another-field",
+       "g": "another-field"
+      }
+     },
+     {
+      "t": "My eyes fooled me once. When may I trust them?",
+      "g": "k",
+      "e": {
+       "r": "real-or-known",
+       "d": "another-field",
+       "g": "another-field"
+      }
+     },
+     {
+      "t": "Everybody says it. Is that a proof?",
+      "g": "k",
+      "e": {
+       "r": "real-or-known",
+       "d": "another-field",
+       "g": "another-field"
+      }
+     },
+     {
+      "t": "Could all of us be wrong about something?",
+      "g": "k",
+      "e": {
+       "r": "real-or-known",
+       "d": "another-field",
+       "g": "another-field"
+      }
+     },
+     {
+      "t": "Must I share with somebody who never shares?",
+      "g": "d",
+      "e": {
+       "g": "should-or-good-life",
+       "r": "another-field",
+       "k": "another-field"
+      }
+     },
+     {
+      "t": "May I keep what I have found?",
+      "g": "d",
+      "e": {
+       "g": "should-or-good-life",
+       "r": "another-field",
+       "k": "another-field"
+      }
+     },
+     {
+      "t": "Is it all right to take the last one without asking?",
+      "g": "d",
+      "e": {
+       "g": "should-or-good-life",
+       "r": "another-field",
+       "k": "another-field"
+      }
+     },
+     {
+      "t": "Does a promise count if nobody remembers it?",
+      "g": "d",
+      "e": {
+       "g": "should-or-good-life",
+       "r": "another-field",
+       "k": "another-field"
+      }
+     },
+     {
+      "t": "Should the strongest carry the most?",
+      "g": "d",
+      "e": {
+       "g": "should-or-good-life",
+       "r": "another-field",
+       "k": "another-field"
+      }
+     },
+     {
+      "t": "Is it fair to help only my friends?",
+      "g": "d",
+      "e": {
+       "g": "should-or-good-life",
+       "r": "another-field",
+       "k": "another-field"
+      }
+     },
+     {
+      "t": "Do we owe anything to the trees?",
+      "g": "d",
+      "e": {
+       "g": "should-or-good-life",
+       "r": "another-field",
+       "k": "another-field"
+      }
+     },
+     {
+      "t": "Ought I to say so when my own team cheats?",
+      "g": "d",
+      "e": {
+       "g": "should-or-good-life",
+       "r": "another-field",
+       "k": "another-field"
+      }
+     },
+     {
+      "t": "Would I be glad for long if I got everything?",
+      "g": "g",
+      "e": {
+       "d": "should-or-good-life",
+       "r": "another-field",
+       "k": "another-field"
+      }
+     },
+     {
+      "t": "Is a quiet life worse than an exciting one?",
+      "g": "g",
+      "e": {
+       "d": "should-or-good-life",
+       "r": "another-field",
+       "k": "another-field"
+      }
+     },
+     {
+      "t": "What would I miss most without friends?",
+      "g": "g",
+      "e": {
+       "d": "should-or-good-life",
+       "r": "another-field",
+       "k": "another-field"
+      }
+     },
+     {
+      "t": "Can a sad day belong to a good year?",
+      "g": "g",
+      "e": {
+       "d": "should-or-good-life",
+       "r": "another-field",
+       "k": "another-field"
+      }
+     },
+     {
+      "t": "Is it better to be great at one thing or to try many?",
+      "g": "g",
+      "e": {
+       "d": "should-or-good-life",
+       "r": "another-field",
+       "k": "another-field"
+      }
+     },
+     {
+      "t": "What would I still enjoy if nobody clapped?",
+      "g": "g",
+      "e": {
+       "d": "should-or-good-life",
+       "r": "another-field",
+       "k": "another-field"
+      }
+     },
+     {
+      "t": "How much is enough for me?",
+      "g": "g",
+      "e": {
+       "d": "should-or-good-life",
+       "r": "another-field",
+       "k": "another-field"
+      }
+     },
+     {
+      "t": "Does one need a big plan to be content?",
+      "g": "g",
+      "e": {
+       "d": "should-or-good-life",
+       "r": "another-field",
+       "k": "another-field"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-ladder-of-questions",
+   "can": "ladder",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "event": "the last cookie is gone, and nobody says who ate it",
+      "rungs": "who was it? how could we find out? should the one who did it say so? why is honesty good at all?"
+     },
+     {
+      "event": "a sand castle is washed away by the sea",
+      "rungs": "why is it gone? is it still anywhere? was it worth building? does something have to last to be worth it?"
+     },
+     {
+      "event": "two people taste the same soup; one finds it salty, one does not",
+      "rungs": "who is right? does it taste the same to both? can I know how something is for you?"
+     },
+     {
+      "event": "an old photo shows a street that looks quite different now",
+      "rungs": "what has changed? is it still the same street? is the past still there in some way?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a ladder with four rungs | on the ground: {event}",
+   "ask": "your child writes a small question on the lowest rung | then a bigger one on each rung: each comes out of the one below | if stuck, ask: why does that matter? is it always so? how do we know? | some rungs: {rungs} | at the top ask: could one look it up? if not, how could one get on with it? | your child circles the rung that is most fun to think about, and you talk about that one",
+   "watch": [
+    {
+     "see": "gets from the event to a question about everything of that kind",
+     "means": "may see how big questions grow",
+     "next": "ask: which of the four is it: real, know, should, good life?"
+    },
+    {
+     "see": "stays with facts",
+     "means": "facts are a good beginning",
+     "next": "ask: and what if we knew all that? what would still be open?"
+    },
+    {
+     "see": "jumps to the top at once",
+     "means": "has a question ready",
+     "next": "fine; fill in the rungs between, from the top down"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "an-answer-a-doubt-a-better-answer",
+   "can": "doubt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "What is a friend?",
+      "a": "somebody who is always nice to me",
+      "doubt": "somebody who tells me that I was unfair is not nice just then; a seller may be nice all day",
+      "better": "somebody who wishes me well, also when they say a hard thing"
+     },
+     {
+      "q": "When do I know something?",
+      "a": "when I am quite sure",
+      "doubt": "I was quite sure that it was Friday, and it was Thursday",
+      "better": "when I have a good reason for it, and it is so"
+     },
+     {
+      "q": "What is real?",
+      "a": "what one can touch",
+      "doubt": "nobody can touch a Tuesday, a tune or a pain in the knee",
+      "better": "there may be several ways of being real; a stone is there in one way, a tune in another"
+     },
+     {
+      "q": "What is a good life?",
+      "a": "getting everything one wants",
+      "doubt": "somebody may want what soon bores them, or what hurts others",
+      "better": "having what matters, doing something well, and being good to somebody"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the question: {q} | somebody answers: {a}",
+   "ask": "ask: what is good about this answer? | your child looks for a case that does not fit | one doubt: {doubt} | then your child makes the answer better, only as much as needed | one try: {better} | now you doubt the new answer | after two rounds stop and ask: is the last answer better than the first? what made it better? | say: nobody has the last word here",
+   "watch": [
+    {
+     "see": "finds a case that does not fit",
+     "means": "can test an answer",
+     "next": "ask: does it sink the answer, or does it need only one more word?"
+    },
+    {
+     "see": "says: everybody has their own opinion",
+     "means": "has seen that people differ",
+     "next": "ask: was the first answer as good as the last one?"
+    },
+    {
+     "see": "minds the doubt",
+     "means": "it can feel like being wrong",
+     "next": "say: the doubt hits the answer, not you; now doubt mine"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-map-of-my-questions",
+   "can": "map",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "start": [
+      "a question that you have had for a long time",
+      "a question that nobody could answer for you",
+      "the oddest question you can think of"
+     ]
+    }
+   },
+   "materials": "a large sheet of paper, pencils",
+   "setup": "write in the four corners: what is real? what can we know? what should we do? what is a good life?",
+   "ask": "your child begins with {start} and puts it where it belongs, or between two corners | both of you add questions for a few days | draw a line where one question leads to another | now and then choose one and talk about it on a walk | nobody has to show a question that is private, and no question is silly",
+   "watch": [
+    {
+     "see": "puts a question between two corners",
+     "means": "many belong to two",
+     "next": "ask: what does it have from each side?"
+    },
+    {
+     "see": "asks about dying, or about something that frightens them",
+     "means": "big questions touch such things",
+     "next": "say what your family believes, and that people see it differently; stay close; it need not be answered today"
+    },
+    {
+     "see": "has no question",
+     "means": "on demand it is hard",
+     "next": "leave the sheet on the wall; questions come at odd times"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    },
+    {
+     "see": "says they want to die, or want to hurt themselves",
+     "means": "some young children do say this; it does not always mean what an adult would mean | always taken seriously, also when it seems a joke",
+     "next": "911 or the emergency room now if child has hurt themselves or is in danger now | swallowed medicine or a cleaning product: Poison Help 1-800-222-1222 now; 911 if child is hard to wake, has a seizure or struggles to breathe | then: stay calm and keep child with you; do not leave child alone | say: I am glad you told me; I will help you | ask once, calmly, in plain words: what do you mean? what made you feel like that? | do not say: you do not mean that | call or text 988 in the US, day or night, for advice as a parent or carer, and call child's doctor today | with child beside you, or with another grown-up's help, put out of reach: all medicines, cleaning products, sharp things, cords, ropes and belts | guns: out of the home if possible; if not, unloaded, locked, bullets locked apart"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which answer is the true one": "open",
+  "faith": "families have their own answers",
+  "kinds of why": "exploring-why-questions",
+  "making a made-up case": "thought-experiments-for-kids"
+ },
+ "sources": [
+  "plain reasoning; the four questions are those of the page",
+  "https://plato.stanford.edu/entries/aristotle-ethics/ (opened in part)"
+ ],
+ "lines": {
+  "way": "how does one get on with this question?",
+  "way.l": "it is about how something is in the world, so one goes and looks, or asks somebody who has looked",
+  "way.c": "one can work it out in one’s head; the rules settle it",
+  "way.w": "no ruler and no sum settles it; one looks for the better reasons",
+  "way.r14": "people agreed on the rules of chess, and the rules say yes",
+  "big": "which big question hides in this small one?",
+  "big.r": "it asks what there is, and in what way it is there",
+  "big.k": "it asks how sure we can be, and how we find out",
+  "big.d": "it asks what is right, or what we owe to somebody",
+  "big.g": "it asks what makes living good"
+ }
+}

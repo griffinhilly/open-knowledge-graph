@@ -1,0 +1,109 @@
+{
+ "title": "Times facts with 3 and 4",
+ "intro": "Your child is learning that 3 times a number is double and one more, and 4 times is double, then double again.",
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "means": "Your child multiplied the two numbers in sight, such as 144 for ? × 6 = 24. They may do the sign without asking what is missing.",
+   "next": "Read it aloud: \"How many sixes make 24?\""
+  },
+  "one-off": {
+   "means": "Your child was one too many or too few. It may be a slip in the count.",
+   "next": "Put the number in and work it out again."
+  },
+  "adds-instead": {
+   "means": "Your child gave the sum of the two numbers, such as 9 for 3 × 6. They may add the numbers in sight.",
+   "next": "Draw 3 rows with 6 dots in each. Ask, \"Is that 9 dots?\""
+  },
+  "one-group-off": {
+   "means": "Your child had one group too many or too few, such as 32 or 16 for 3 × 8. They may lose track of the groups while counting on.",
+   "next": "Write the total so far after each group. Then count the groups."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child picked one that has little to do with the question. It may be a guess.",
+   "next": "Draw it with dots, then look again."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child took one group too many or too few, or changed the size of the group. They may mix up double again and one more.",
+   "next": "Draw the rows that you have, then the ones that come."
+  }
+ },
+ "tasks": {
+  "three-times-or-four-times": {
+   "title": "Three or four times",
+   "about": "This checks whether your child can tell if a way leads to 3 times or 4 times."
+  },
+  "threes-and-fours-with-a-gap": {
+   "title": "Fill the gap",
+   "about": "This checks whether your child can find the missing number in facts with 3 and 4."
+  },
+  "fold-it-twice": {
+   "title": "Fold it twice",
+   "materials": "A sheet of paper and a pencil.",
+   "setup": "Your child folds the sheet in half and in half again, then opens it into 4 parts. They draw {n} dots in one part.",
+   "say": "Ask, \"Put the same dots in the next part. How many are in those 2 parts?\" Before the rest, \"How many in all 4 parts? How do you know without counting?\" Write it with ×. \"Fold once more. How many parts, how many dots?\" Answer: {ans} {x}. One more fold: 8 parts, {e}.",
+   "watch": [
+    {
+     "see": "Doubles the double and says why.",
+     "means": "Your child may see 4 as two twos.",
+     "next": "Ask, \"How do you find 4 × 25 in this way?\""
+    },
+    {
+     "see": "Adds 2 or one more {n} instead of doubling.",
+     "means": "Your child may mix up two more and twice as many.",
+     "next": "Look at the fold. Ask, \"How many parts lie on the other side?\""
+    },
+    {
+     "see": "Counts all the dots.",
+     "means": "It is right.",
+     "next": "Ask, \"How many are in the top half? And the bottom half?\""
+    },
+    {
+     "see": "Gets 6 parts or uneven parts when folding.",
+     "means": "This is a matter of folding, not of ×.",
+     "next": "Fold it together, edge on edge."
+    }
+   ],
+   "values": {
+    "2 parts: 12 | 4 parts: 24": "2 parts: 12. 4 parts: 24.",
+    "2 parts: 14 | 4 parts: 28": "2 parts: 14. 4 parts: 28.",
+    "2 parts: 16 | 4 parts: 32": "2 parts: 16. 4 parts: 32.",
+    "2 parts: 18 | 4 parts: 36": "2 parts: 18. 4 parts: 36."
+   }
+  },
+  "was-it-doubled-right": {
+   "title": "Was it doubled right",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {w}",
+   "say": "\"Someone worked it out like this.\" Ask, \"Is it right? How can you check?\" Then, \"If not, at which step did it go wrong? What would you write there?\" Answer: {ans}",
+   "watch": [
+    {
+     "see": "Points to the step and mends it.",
+     "means": "Your child may see what each step adds.",
+     "next": "Ask your child to write one for you, right or wrong."
+    },
+    {
+     "see": "Works out the fact and compares only the answer.",
+     "means": "It is a sure check, and finding the step comes next.",
+     "next": "Draw the rows for each step."
+    },
+    {
+     "see": "Says wrong each time.",
+     "means": "Your child may expect a trick.",
+     "next": "Say, \"Some are right.\""
+    }
+   ],
+   "values": {
+    "not right: 14 has to be doubled, not made 2 larger; 14 + 14 = 28": "Not right: 14 has to be doubled, not made 2 larger; 14 + 14 = 28.",
+    "right: double 6 is 12, double 12 is 24": "Right: double 6 is 12, double 12 is 24.",
+    "right: two 8s are 16, one more 8 is 24": "Right: two 8s are 16, one more 8 is 24.",
+    "not right for 3 × 9: that is 4 × 9; one more 9 makes 27": "Not right for 3 × 9: that is 4 × 9; one more 9 makes 27.",
+    "not right: doubled once too often; 32 is 4 × 8, and 64 is 8 × 8": "Not right: doubled once too often; 32 is 4 × 8, and 64 is 8 × 8.",
+    "not right: one more 7 is needed, not 3; 14 + 7 = 21": "Not right: one more 7 is needed, not 3; 14 + 7 = 21."
+   }
+  }
+ },
+ "lines": {
+  "path": "Where does this way lead? Tap one. Then tap the check mark.",
+  "path.why": "Think of rows. Doubling gives as many rows again, and one more gives one row. Count the rows that you have at the end."
+ }
+}

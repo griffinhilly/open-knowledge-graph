@@ -1,0 +1,95 @@
+{
+ "title": "How long did it take?",
+ "intro": "Your child is learning to tell when something happens apart from how long it takes. Both times here lie in the same hour, so the hour stays the same.",
+ "errors": {
+  "reads-the-end-time": {
+   "means": "Your child may be taking when it ends for how long it takes.",
+   "next": "Ask, \"How much of that had gone by before the start?\""
+  },
+  "one-step-off": {
+   "means": "Your child may be counting the starting mark, or losing a step.",
+   "next": "Stand on the start and say nothing. Count only when you hop."
+  },
+  "takes-when-for-how-long": {
+   "means": "Your child may be taking a moment for a length of time.",
+   "next": "Ask, \"Could you point to it on a clock?\""
+  },
+  "takes-how-long-for-when": {
+   "means": "Your child may be going by the numbers.",
+   "next": "Ask, \"Does this tell you the moment, or how much time goes by?\""
+  }
+ },
+ "tasks": {
+  "hops-in-one-hour": {
+   "title": "Hops in one hour",
+   "about": "This checks whether your child can find the minutes between two times in the same hour."
+  },
+  "when-or-how-long": {
+   "title": "When, or how long?",
+   "about": "This checks whether your child can tell a time on the clock from a length of time."
+  },
+  "hop-the-long-hand": {
+   "title": "Hop the long hand",
+   "materials": "A paper clock with all twelve numbers, and one long and one short paper hand, both loose.",
+   "setup": "Lay the hands to show {s}. The short hand may stay a little off; look at the long one.",
+   "say": "Say, \"It starts at {s} and ends at {e}.\" Ask, \"How many minutes is that?\" Your child moves the long hand from the {l} to the {k}, one number at a time, and counts 5, 10, 15 with each hop. Answer: {h}, {n}.",
+   "watch": [
+    {
+     "see": "Moves first and says 5 when the hand lands on the next number.",
+     "means": "Your child is counting the time that went by.",
+     "next": "Ask, \"What if it had ended 5 minutes later?\""
+    },
+    {
+     "see": "Says 5 while the hand still stands on the start, and gets {m}.",
+     "means": "Your child may be counting the numbers touched, not the hops.",
+     "next": "Say, \"No time has gone by yet. Hop, then count.\""
+    },
+    {
+     "see": "Gives the end time, or its minutes.",
+     "means": "Your child may be answering when it ended.",
+     "next": "Say, \"That is when.\" Ask, \"How much time went by?\""
+    },
+    {
+     "see": "Loses count.",
+     "means": "Moving and counting at once is a lot.",
+     "next": "You move the hand and your child counts. Then change places."
+    }
+   ],
+   "safety": "The paper hands lie loose, with no pin and no paper fastener. Paper hands are not for a child who mouths things."
+  },
+  "set-two-clocks-for-me": {
+   "title": "Set two clocks",
+   "materials": "Paper with two clock faces on it, and a pencil.",
+   "setup": "Draw two circles with the numbers 1 to 12.",
+   "say": "Say, \"Something took {n}. Show me when it began and when it ended.\" Your child draws or tells both times. Ask, \"Can you find another start? How many could there be?\" Many answers are right, such as {x}. Check by hopping: {h}.",
+   "watch": [
+    {
+     "see": "Chooses a start and hops on.",
+     "means": "Your child uses how long to find the end.",
+     "next": "Ask, \"Now can you choose the end first?\""
+    },
+    {
+     "see": "Draws only one clock.",
+     "means": "Your child may be taking how long for a time on the clock.",
+     "next": "Ask, \"Did it begin or end there? Where was the hand at the other moment?\""
+    },
+    {
+     "see": "Puts the end in the next hour, and it fits.",
+     "means": "That is right too, and harder.",
+     "next": "Ask, \"How did you count past the 12?\""
+    },
+    {
+     "see": "Makes one hop too many or too few.",
+     "means": "Your child may be counting the start as a hop.",
+     "next": "Hop with a finger from the start and count again."
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  }
+ },
+ "lines": {
+  "kind": "What does this tell you? Tap one. Then tap the check mark.",
+  "kind.when": "It names one moment. You can point to it on a clock.",
+  "kind.long": "It tells how much time goes by. You cannot point to one place on a clock."
+ }
+}

@@ -1,0 +1,522 @@
+{
+ "topic": "area-by-counting-unit-squares",
+ "understand": {
+  "cover": "the area is how many equal squares cover a shape, with no hole, none on top of another and none sticking out",
+  "unit": "a larger square gives a smaller number, so say which square you used",
+  "shape": "shapes that look very different can cover the same number of squares"
+ },
+ "can": {
+  "count": {
+   "claim": "produce",
+   "does": "counts the squares inside a rectangle"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "tells from the number whether tiles can cover a rectangle just right"
+  },
+  "size": {
+   "claim": "explain",
+   "does": "sees what a larger square does to the number"
+  },
+  "many": {
+   "claim": "transfer",
+   "does": "makes different shapes with the same area"
+  }
+ },
+ "errors": {
+  "goes-around-instead": {
+   "looks": "gives the way around",
+   "suggests": "may count the edge and not the inside",
+   "next": "color the inside with a finger, then follow the edge: which one was asked?"
+  },
+  "adds-two-sides": {
+   "looks": "adds the two sides",
+   "suggests": "may put the numbers together without a picture",
+   "next": "draw the first row: how many rows like this?"
+  },
+  "one-row-off": {
+   "looks": "one row or column too many or too few",
+   "suggests": "may lose a row while counting",
+   "next": "touch each row and say how many so far"
+  },
+  "misses-the-misfit": {
+   "looks": "does not see that the number of tiles cannot fit",
+   "suggests": "may not count all the rows",
+   "next": "draw the rows, then count"
+  },
+  "mixes-hole-and-overlap": {
+   "looks": "sees that it does not fit, but not on which side",
+   "suggests": "may not think about what too many tiles would do",
+   "next": "ask: with a tile too few, what do you see on the table?"
+  },
+  "miscounts-the-rows": {
+   "looks": "finds a misfit where there is none",
+   "suggests": "may slip in the count",
+   "next": "count row by row and write how many so far"
+  }
+ },
+ "lines": {
+  "tiles": "every tile is as large as one square, and none sticks out over the edge: what can you tell?",
+  "tiles.fits": "as many tiles as squares: it can come out just right",
+  "tiles.hole": "fewer tiles than squares: some square stays empty",
+  "tiles.over": "more tiles than squares: some tiles must lie on top of others"
+ },
+ "tasks": [
+  {
+   "id": "count-what-is-inside",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "rect",
+   "params": {
+    "asks": [
+     "area"
+    ],
+    "as": [
+     "grid"
+    ],
+    "side": [
+     2,
+     5
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "hole-or-overlap",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "tiles",
+    "groups": {
+     "fits": "it can fit just right",
+     "hole": "there must be a hole",
+     "over": "some lie on top of others"
+    },
+    "items": [
+     {
+      "t": "4 rows of 3. Kim lays 12 tiles.",
+      "g": "fits",
+      "e": {
+       "hole": "miscounts-the-rows",
+       "over": "miscounts-the-rows"
+      }
+     },
+     {
+      "t": "2 rows of 4. Kim lays 8 tiles.",
+      "g": "fits",
+      "e": {
+       "hole": "miscounts-the-rows",
+       "over": "miscounts-the-rows"
+      }
+     },
+     {
+      "t": "3 rows of 3. Kim lays 9 tiles.",
+      "g": "fits",
+      "e": {
+       "hole": "miscounts-the-rows",
+       "over": "miscounts-the-rows"
+      }
+     },
+     {
+      "t": "4 rows of 6. Kim lays 24 tiles.",
+      "g": "fits",
+      "e": {
+       "hole": "miscounts-the-rows",
+       "over": "miscounts-the-rows"
+      }
+     },
+     {
+      "t": "4 rows of 5. Kim lays 20 tiles.",
+      "g": "fits",
+      "e": {
+       "hole": "miscounts-the-rows",
+       "over": "miscounts-the-rows"
+      }
+     },
+     {
+      "t": "5 rows of 3. Kim lays 15 tiles.",
+      "g": "fits",
+      "e": {
+       "hole": "miscounts-the-rows",
+       "over": "miscounts-the-rows"
+      }
+     },
+     {
+      "t": "5 rows of 6. Kim lays 30 tiles.",
+      "g": "fits",
+      "e": {
+       "hole": "miscounts-the-rows",
+       "over": "miscounts-the-rows"
+      }
+     },
+     {
+      "t": "2 rows of 3. Kim lays 6 tiles.",
+      "g": "fits",
+      "e": {
+       "hole": "miscounts-the-rows",
+       "over": "miscounts-the-rows"
+      }
+     },
+     {
+      "t": "4 rows of 4. Kim lays 16 tiles.",
+      "g": "fits",
+      "e": {
+       "hole": "miscounts-the-rows",
+       "over": "miscounts-the-rows"
+      }
+     },
+     {
+      "t": "3 rows of 4. Kim lays 12 tiles.",
+      "g": "fits",
+      "e": {
+       "hole": "miscounts-the-rows",
+       "over": "miscounts-the-rows"
+      }
+     },
+     {
+      "t": "5 rows of 4. Kim lays 20 tiles.",
+      "g": "fits",
+      "e": {
+       "hole": "miscounts-the-rows",
+       "over": "miscounts-the-rows"
+      }
+     },
+     {
+      "t": "5 rows of 2. Kim lays 10 tiles.",
+      "g": "fits",
+      "e": {
+       "hole": "miscounts-the-rows",
+       "over": "miscounts-the-rows"
+      }
+     },
+     {
+      "t": "5 rows of 3. Kim lays 12 tiles.",
+      "g": "hole",
+      "e": {
+       "fits": "misses-the-misfit",
+       "over": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "5 rows of 6. Kim lays 27 tiles.",
+      "g": "hole",
+      "e": {
+       "fits": "misses-the-misfit",
+       "over": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "5 rows of 5. Kim lays 24 tiles.",
+      "g": "hole",
+      "e": {
+       "fits": "misses-the-misfit",
+       "over": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "4 rows of 6. Kim lays 21 tiles.",
+      "g": "hole",
+      "e": {
+       "fits": "misses-the-misfit",
+       "over": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "2 rows of 6. Kim lays 9 tiles.",
+      "g": "hole",
+      "e": {
+       "fits": "misses-the-misfit",
+       "over": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "4 rows of 2. Kim lays 7 tiles.",
+      "g": "hole",
+      "e": {
+       "fits": "misses-the-misfit",
+       "over": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "5 rows of 4. Kim lays 19 tiles.",
+      "g": "hole",
+      "e": {
+       "fits": "misses-the-misfit",
+       "over": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "3 rows of 6. Kim lays 17 tiles.",
+      "g": "hole",
+      "e": {
+       "fits": "misses-the-misfit",
+       "over": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "5 rows of 6. Kim lays 28 tiles.",
+      "g": "hole",
+      "e": {
+       "fits": "misses-the-misfit",
+       "over": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "2 rows of 5. Kim lays 9 tiles.",
+      "g": "hole",
+      "e": {
+       "fits": "misses-the-misfit",
+       "over": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "3 rows of 5. Kim lays 14 tiles.",
+      "g": "hole",
+      "e": {
+       "fits": "misses-the-misfit",
+       "over": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "2 rows of 4. Kim lays 7 tiles.",
+      "g": "hole",
+      "e": {
+       "fits": "misses-the-misfit",
+       "over": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "5 rows of 6. Kim lays 32 tiles.",
+      "g": "over",
+      "e": {
+       "fits": "misses-the-misfit",
+       "hole": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "3 rows of 3. Kim lays 10 tiles.",
+      "g": "over",
+      "e": {
+       "fits": "misses-the-misfit",
+       "hole": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "4 rows of 5. Kim lays 21 tiles.",
+      "g": "over",
+      "e": {
+       "fits": "misses-the-misfit",
+       "hole": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "5 rows of 4. Kim lays 22 tiles.",
+      "g": "over",
+      "e": {
+       "fits": "misses-the-misfit",
+       "hole": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "2 rows of 3. Kim lays 9 tiles.",
+      "g": "over",
+      "e": {
+       "fits": "misses-the-misfit",
+       "hole": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "5 rows of 3. Kim lays 18 tiles.",
+      "g": "over",
+      "e": {
+       "fits": "misses-the-misfit",
+       "hole": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "2 rows of 6. Kim lays 14 tiles.",
+      "g": "over",
+      "e": {
+       "fits": "misses-the-misfit",
+       "hole": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "2 rows of 4. Kim lays 10 tiles.",
+      "g": "over",
+      "e": {
+       "fits": "misses-the-misfit",
+       "hole": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "4 rows of 6. Kim lays 27 tiles.",
+      "g": "over",
+      "e": {
+       "fits": "misses-the-misfit",
+       "hole": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "3 rows of 3. Kim lays 11 tiles.",
+      "g": "over",
+      "e": {
+       "fits": "misses-the-misfit",
+       "hole": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "4 rows of 6. Kim lays 26 tiles.",
+      "g": "over",
+      "e": {
+       "fits": "misses-the-misfit",
+       "hole": "mixes-hole-and-overlap"
+      }
+     },
+     {
+      "t": "3 rows of 5. Kim lays 18 tiles.",
+      "g": "over",
+      "e": {
+       "fits": "misses-the-misfit",
+       "hole": "mixes-hole-and-overlap"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "big-squares-small-squares",
+   "can": "size",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "4 squares high and 6 squares wide",
+      "s": "24 small ones",
+      "b": "6 big ones",
+      "h": "12"
+     },
+     {
+      "r": "4 squares high and 8 squares wide",
+      "s": "32 small ones",
+      "b": "8 big ones",
+      "h": "16"
+     },
+     {
+      "r": "6 squares high and 6 squares wide",
+      "s": "36 small ones",
+      "b": "9 big ones",
+      "h": "18"
+     },
+     {
+      "r": "2 squares high and 8 squares wide",
+      "s": "16 small ones",
+      "b": "4 big ones",
+      "h": "8"
+     }
+    ]
+   },
+   "materials": "squared paper | plain paper | pencil | blunt scissors",
+   "setup": "draw a rectangle on squared paper: {r} | your child cuts a few big squares out of plain paper, each as large as 2 by 2 small ones",
+   "ask": "say: count the small squares first | ask: how many big ones would cover it? more, or fewer? guess | then your child lays or draws the big ones | ask: why is it not half as many? | answer: {s}, {b}; one big square covers 4 small ones",
+   "watch": [
+    {
+     "see": "says fewer, and finds the 4",
+     "means": "may see that the size of the square matters",
+     "next": "ask: if 10 big ones cover a shape, how many small ones? (40)"
+    },
+    {
+     "see": "says half as many: {h}",
+     "means": "looks at one side only; the big one is twice as wide and twice as high",
+     "next": "lay one big square down and count what is under it"
+    },
+    {
+     "see": "says more, because it is bigger",
+     "means": "may link bigger with more",
+     "next": "ask: does it take more big steps or more small steps to cross the room?"
+    },
+    {
+     "see": "tells the number but not which square",
+     "means": "the number alone does not tell enough",
+     "next": "ask: 8 of what?"
+    }
+   ],
+   "safety": "your child cuts sitting down, with blunt scissors; scissors go away after"
+  },
+  {
+   "id": "how-many-shapes-can-you-find",
+   "can": "many",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "3 squares",
+      "k": "2 shapes",
+      "p": "2 with 8 steps around"
+     },
+     {
+      "n": "4 squares",
+      "k": "5 shapes",
+      "p": "1 with 8 steps around, 4 with 10 steps around"
+     },
+     {
+      "n": "5 squares",
+      "k": "12 shapes",
+      "p": "1 with 10 steps around, 11 with 12 steps around"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "say: we make shapes out of {n}; each square must share a whole side with another one",
+   "ask": "say: draw as many different shapes as you can | a shape that is only turned or flipped over is still the same one | ask: which one covers the most paper? which one has the longest way around? | answer: {k}; all cover the same; {p}",
+   "watch": [
+    {
+     "see": "finds many and looks for a plan",
+     "means": "works in an orderly way",
+     "next": "ask: how do you know that you have them all?"
+    },
+    {
+     "see": "counts a turned one as new",
+     "means": "may go by the look",
+     "next": "turn the paper and look again"
+    },
+    {
+     "see": "says that the long one is the largest",
+     "means": "may take long for large",
+     "next": "count the squares in both"
+    },
+    {
+     "see": "squares touch only at a corner",
+     "means": "has not used the rule yet",
+     "next": "say: a whole side has to touch"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  }
+ ],
+ "left_out": {
+  "rows of different length, squares that are covered": "area-by-counting-squares",
+  "comparing two rectangles": "area-rectangles-counting-squares-2nd"
+ },
+ "sources": [
+  "https://teachers.yale.edu/curriculum/units/2019/5/7/2"
+ ]
+}

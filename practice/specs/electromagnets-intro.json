@@ -1,0 +1,647 @@
+{
+ "topic": "electromagnets-intro",
+ "understand": {
+  "coil": "a coil of coated wire with current in it acts like a magnet",
+  "iron": "iron in the middle of the coil makes the pull much stronger; the iron is a magnet only while the current flows, apart from a weak rest that may stay",
+  "off": "no current, no pull: that is why it can let go",
+  "more": "more turns or more current: a stronger pull; more current also makes the wire hotter",
+  "poles": "current the other way round: north and south swap ends; plain iron is pulled just the same",
+  "job": "an electromagnet suits a job that needs holding and letting go; a permanent magnet suits holding for years with no power"
+ },
+ "can": {
+  "change": {
+   "claim": "explain",
+   "does": "says what a change does to the pull"
+  },
+  "why": {
+   "claim": "transfer",
+   "does": "explains how electromagnets are used"
+  },
+  "orders": {
+   "claim": "produce",
+   "does": "gives the orders that make an electromagnet hold and let go"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "chooses between two kinds of magnet and gives a reason"
+  }
+ },
+ "errors": {
+  "thinks-it-gets-weaker": {
+   "looks": "calls a change for the better a loss",
+   "suggests": "may not see what turns, current and iron do",
+   "next": "ask: more loops, more current, or iron in the middle: which of the three is it?"
+  },
+  "misses-a-change": {
+   "looks": "says that nothing changes",
+   "suggests": "the change may look small",
+   "next": "ask: do turns, current or the iron core change?"
+  },
+  "thinks-it-gets-stronger": {
+   "looks": "calls a change for the worse a gain",
+   "suggests": "may read only that something was changed",
+   "next": "ask: what does the magnet have less of now?"
+  },
+  "outside-things-count": {
+   "looks": "thinks color, place or side matters",
+   "suggests": "outside things catch the eye",
+   "next": "ask: does that change the turns, the current or the iron?"
+  },
+  "always-on": {
+   "looks": "thinks an electromagnet stays magnetic",
+   "suggests": "magnets on the fridge never stop",
+   "next": "ask: what makes the pull here, and what happens when that stops?"
+  },
+  "stuff-in-the-wire": {
+   "looks": "thinks of the pull as a stuff that is stored or stuck",
+   "suggests": "it helps to picture something",
+   "next": "ask: what flows, and what happens when it stops?"
+  },
+  "all-metals": {
+   "looks": "thinks a magnet pulls every metal",
+   "suggests": "most metal things at home are steel",
+   "next": "ask: what is a drink can made of?"
+  },
+  "electro-is-best": {
+   "looks": "picks the electromagnet for every job",
+   "suggests": "it sounds modern and strong",
+   "next": "ask: what happens in a power cut?"
+  },
+  "two-changes": {
+   "looks": "does not mind two changes at once",
+   "suggests": "the result looks good",
+   "next": "ask: which change helped? how do you know?"
+  }
+ },
+ "lines": {
+  "pul": "a coil round an iron nail carries current and pulls paper clips. only this one thing changes. what happens to the pull?",
+  "pul.s": "more turns, more current, or iron in the middle: each makes the pull stronger",
+  "pul.w": "fewer turns, less current, or no iron in the middle: each takes pull away",
+  "pul.e": "turns, current and iron core are just as before",
+  "pul.gap": "without a flowing current the pull is gone, or nearly gone",
+  "pul.swap": "north and south swap ends, but plain iron is pulled by both ends",
+  "emg.crane": "how does the car come off again?",
+  "emg.crane.why": "no current, no pull; other side pulls iron too",
+  "emg.rest": "why may that happen?",
+  "emg.rest.why": "iron can keep a small rest of magnetism after the current stops",
+  "emg.hot": "what must the engineer watch?",
+  "emg.hot.why": "more current: more pull, but also more heat in the wire",
+  "emg.coat": "what is the coat good for?",
+  "emg.coat.why": "bare turns that touch would let the current take a short cut across the coil",
+  "emg.line": "why does the coil pull more?",
+  "emg.line.why": "each turn has a weak field; many turns close together make a strong one",
+  "emg.note": "which magnet fits?",
+  "emg.note.why": "an electromagnet needs current all the time",
+  "emg.cans": "what stays on the belt?",
+  "emg.cans.why": "a magnet pulls steel, which is mostly iron, but not aluminum",
+  "emg.two": "what does the team know now?",
+  "emg.two.why": "two things changed at once",
+  "emg.door": "what does the door do?",
+  "emg.door.why": "no current, no pull; so the door shuts by itself and keeps smoke back",
+  "emg.pole": "what changes at the coil?",
+  "emg.pole.why": "the poles swap; plain iron is pulled by either pole",
+  "emg.half": "how many would you expect from 30 turns?",
+  "emg.half.why": "30 lies halfway between 20 and 40, and 6 halfway between 4 and 8"
+ },
+ "tasks": [
+  {
+   "id": "stronger-or-weaker",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "groups": {
+     "s": "it gets stronger",
+     "w": "it gets weaker or stops",
+     "e": "it stays the same"
+    },
+    "items": [
+     {
+      "t": "20 turns become 40, with the same current",
+      "g": "s",
+      "e": {
+       "w": "thinks-it-gets-weaker",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "30 turns become 60, with the same current",
+      "g": "s",
+      "e": {
+       "w": "thinks-it-gets-weaker",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "Ten more turns are wound on, same current",
+      "g": "s",
+      "e": {
+       "w": "thinks-it-gets-weaker",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "The current is doubled",
+      "g": "s",
+      "e": {
+       "w": "thinks-it-gets-weaker",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "The current is turned up a little",
+      "g": "s",
+      "e": {
+       "w": "thinks-it-gets-weaker",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "The iron core was missing and is put in",
+      "g": "s",
+      "e": {
+       "w": "thinks-it-gets-weaker",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "A wooden core is swapped for an iron one",
+      "g": "s",
+      "e": {
+       "w": "thinks-it-gets-weaker",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "A plastic core is swapped for an iron one",
+      "g": "s",
+      "e": {
+       "w": "thinks-it-gets-weaker",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "50 turns become 80, with the same current",
+      "g": "s",
+      "e": {
+       "w": "thinks-it-gets-weaker",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "A second layer of turns is added, same current",
+      "g": "s",
+      "e": {
+       "w": "thinks-it-gets-weaker",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "An aluminum core is swapped for an iron one",
+      "g": "s",
+      "e": {
+       "w": "thinks-it-gets-weaker",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "The current goes from weak to strong",
+      "g": "s",
+      "e": {
+       "w": "thinks-it-gets-weaker",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "60 turns become 30, with the same current",
+      "g": "w",
+      "e": {
+       "s": "thinks-it-gets-stronger",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "Twenty turns are taken off, same current",
+      "g": "w",
+      "e": {
+       "s": "thinks-it-gets-stronger",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "The current is halved",
+      "g": "w",
+      "e": {
+       "s": "thinks-it-gets-stronger",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "The current is turned down a little",
+      "g": "w",
+      "e": {
+       "s": "thinks-it-gets-stronger",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "The iron nail is pulled out of the coil",
+      "g": "w",
+      "e": {
+       "s": "thinks-it-gets-stronger",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "An iron core is swapped for a wooden one",
+      "g": "w",
+      "e": {
+       "s": "thinks-it-gets-stronger",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "An iron core is swapped for a copper one",
+      "g": "w",
+      "e": {
+       "s": "thinks-it-gets-stronger",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "90 turns become 40, with the same current",
+      "g": "w",
+      "e": {
+       "s": "thinks-it-gets-stronger",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "The switch is opened",
+      "g": "w",
+      "e": {
+       "s": "thinks-it-gets-stronger",
+       "e": "misses-a-change"
+      },
+      "w": "gap"
+     },
+     {
+      "t": "The wire breaks at one spot",
+      "g": "w",
+      "e": {
+       "s": "thinks-it-gets-stronger",
+       "e": "misses-a-change"
+      },
+      "w": "gap"
+     },
+     {
+      "t": "The battery runs empty",
+      "g": "w",
+      "e": {
+       "s": "thinks-it-gets-stronger",
+       "e": "misses-a-change"
+      },
+      "w": "gap"
+     },
+     {
+      "t": "An iron core is swapped for a glass rod",
+      "g": "w",
+      "e": {
+       "s": "thinks-it-gets-stronger",
+       "e": "misses-a-change"
+      }
+     },
+     {
+      "t": "The current goes round the other way",
+      "g": "e",
+      "e": {
+       "s": "outside-things-count",
+       "w": "thinks-it-gets-weaker"
+      },
+      "w": "swap"
+     },
+     {
+      "t": "The wire gets a red coat in place of a green one",
+      "g": "e",
+      "e": {
+       "s": "outside-things-count",
+       "w": "outside-things-count"
+      }
+     },
+     {
+      "t": "The switch sits on the other side of the battery",
+      "g": "e",
+      "e": {
+       "s": "outside-things-count",
+       "w": "outside-things-count"
+      }
+     },
+     {
+      "t": "The magnet is carried to another room",
+      "g": "e",
+      "e": {
+       "s": "outside-things-count",
+       "w": "outside-things-count"
+      }
+     },
+     {
+      "t": "The coil is wound the other way round",
+      "g": "e",
+      "e": {
+       "s": "outside-things-count",
+       "w": "outside-things-count"
+      }
+     },
+     {
+      "t": "Somebody else closes the switch",
+      "g": "e",
+      "e": {
+       "s": "outside-things-count",
+       "w": "outside-things-count"
+      }
+     },
+     {
+      "t": "The table is made of wood, not plastic",
+      "g": "e",
+      "e": {
+       "s": "outside-things-count",
+       "w": "outside-things-count"
+      }
+     },
+     {
+      "t": "Morning turns into evening",
+      "g": "e",
+      "e": {
+       "s": "outside-things-count",
+       "w": "outside-things-count"
+      }
+     },
+     {
+      "t": "The lamp on the ceiling is switched off",
+      "g": "e",
+      "e": {
+       "s": "outside-things-count",
+       "w": "outside-things-count"
+      }
+     },
+     {
+      "t": "The nail points left, not right",
+      "g": "e",
+      "e": {
+       "s": "outside-things-count",
+       "w": "outside-things-count"
+      }
+     },
+     {
+      "t": "A longer table is used",
+      "g": "e",
+      "e": {
+       "s": "outside-things-count",
+       "w": "outside-things-count"
+      }
+     },
+     {
+      "t": "The paper clips lie in a blue bowl first",
+      "g": "e",
+      "e": {
+       "s": "outside-things-count",
+       "w": "outside-things-count"
+      }
+     }
+    ],
+    "ask": "pul"
+   },
+   "items": 10
+  },
+  {
+   "id": "why-does-it-let-go",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "emg",
+    "items": [
+     {
+      "id": "crane",
+      "show": "A crane holds a scrap car with an electromagnet.",
+      "a": "Somebody switches the current of the coil off",
+      "no": {
+       "Strong workers pull the car off the magnet": "always-on",
+       "The magnet is turned round to show its other side": "always-on"
+      }
+     },
+     {
+      "id": "rest",
+      "show": "The current is off. One tiny pin still hangs on the nail.",
+      "a": "The iron stays a weak magnet",
+      "no": {
+       "The wire saves up the current for later": "stuff-in-the-wire",
+       "The pin is glued on by the heat": "stuff-in-the-wire"
+      }
+     },
+     {
+      "id": "hot",
+      "show": "An engineer sends much more current through the same thin wire.",
+      "a": "How hot the thin wire gets",
+      "no": {
+       "How long the wire gets": "stuff-in-the-wire",
+       "Whether the pull gets too weak": "thinks-it-gets-weaker"
+      }
+     },
+     {
+      "id": "coat",
+      "show": "The wire of the coil has a thin coat of plastic or lacquer.",
+      "a": "The current must go round every turn",
+      "no": {
+       "It keeps the magnetism inside the wire": "stuff-in-the-wire",
+       "It makes the magnet pull aluminum too": "all-metals"
+      }
+     },
+     {
+      "id": "line",
+      "show": "The same wire carries the same current, once straight and once wound into a coil.",
+      "a": "The pulls of all its turns add up",
+      "no": {
+       "A coil has more current in it": "stuff-in-the-wire",
+       "The coil makes the wire longer than it was": "stuff-in-the-wire"
+      }
+     },
+     {
+      "id": "note",
+      "show": "A picture must hang on a steel board for years, with no wires near it.",
+      "a": "A permanent magnet, it needs no power",
+      "no": {
+       "An electromagnet, since it is always the stronger one": "electro-is-best",
+       "Either one, they are the same": "always-on"
+      }
+     },
+     {
+      "id": "cans",
+      "show": "An electromagnet hangs over a belt with steel cans and aluminum cans.",
+      "a": "The aluminum cans",
+      "no": {
+       "The steel cans": "all-metals",
+       "Nothing, both are metal": "all-metals"
+      }
+     },
+     {
+      "id": "two",
+      "show": "A team adds turns and also takes a thicker nail. More clips hang on.",
+      "a": "That it helped, but not what did it",
+      "no": {
+       "That extra turns were the reason": "two-changes",
+       "That thick nails are the reason, not the turns": "two-changes"
+      }
+     },
+     {
+      "id": "door",
+      "show": "An electromagnet holds a fire door open. The power fails.",
+      "a": "It is let go and swings shut",
+      "no": {
+       "It stays held for good": "always-on",
+       "It is held even harder than before": "thinks-it-gets-stronger"
+      }
+     },
+     {
+      "id": "pole",
+      "show": "The ends of the battery are swapped, so the current runs the other way.",
+      "a": "North and south swap ends",
+      "no": {
+       "The pull on iron stops": "thinks-it-gets-weaker",
+       "It now pushes iron clips away": "all-metals"
+      }
+     },
+     {
+      "id": "half",
+      "show": "Made-up test notes: 20 turns held 4 clips and 40 turns held 8. The current was the same.",
+      "a": "About 6",
+      "no": {
+       "About 8": "misses-a-change",
+       "About 12": "thinks-it-gets-stronger"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-crane-game",
+   "can": "orders",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "load": "steel car door, aluminum can, steel nail, wooden board",
+      "ans": "door and nail come up; can and board stay down"
+     },
+     {
+      "load": "iron pipe, copper pipe, steel spring, plastic bucket",
+      "ans": "iron pipe and steel spring come up; copper pipe and bucket stay down"
+     },
+     {
+      "load": "steel food can, glass bottle, brass key, iron pan",
+      "ans": "food can and iron pan come up; bottle and brass key stay down"
+     }
+    ]
+   },
+   "materials": "a paper disc as the crane magnet | small paper slips | pencil | two sheets of paper: scrap yard and truck | no battery, no wire, no magnet",
+   "setup": "write one word on each slip: {load} | slips lie on the sheet that is the yard | you are the crane and do only what you are told",
+   "ask": "your child gives orders: go left, go down, current on, up, stop, current off | you do just that: with the current on, only iron and steel come up; with the current off, everything drops | no order for current: nothing sticks | answer: {ans} | then swap: your child is the crane | ask: how would you make this crane stronger, two ways? more turns, more current; what is the price of more current? heat",
+   "watch": [
+    {
+     "see": "says: current off, when the load is over the truck",
+     "means": "has the point of an electromagnet",
+     "next": "ask: what would happen with a permanent magnet here?"
+    },
+    {
+     "see": "forgets to switch on",
+     "means": "magnets at home need no switch",
+     "next": "do just as told: go down, come up empty; wait"
+    },
+    {
+     "see": "wants the can to come up as well",
+     "means": "many people think all metal is pulled",
+     "next": "ask: does a drink can stick to a fridge magnet? most do not: they are aluminum"
+    },
+    {
+     "see": "switches off on the way",
+     "means": "good chance to talk about safety",
+     "next": "ask: who may stand under a load? nobody, ever"
+    }
+   ],
+   "safety": "paper only: no battery and no wire on the table; a bare coil straight across a battery is a short circuit, gets hot fast and can burn | small slips: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "which-magnet-for-it",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a catch that keeps a cupboard door shut",
+      "ans": "permanent: it holds day and night with no power"
+     },
+     {
+      "job": "a bell at the door that must hit again and again",
+      "ans": "electromagnet: on and off, many times a second"
+     },
+     {
+      "job": "a machine that lifts steel plates and lays them down",
+      "ans": "electromagnet: it must let go"
+     },
+     {
+      "job": "the needle of a compass for a hike",
+      "ans": "permanent: no battery to run empty"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the job: {job}",
+   "ask": "your child picks: permanent magnet or electromagnet, and gives a reason | you say the opposite and give a reason too, as well as you can | your child answers you | for you: {ans} | ask: what happens to it in a power cut? | then your child invents a job for the other kind",
+   "watch": [
+    {
+     "see": "asks whether it must let go",
+     "means": "asks the right question first",
+     "next": "ask: and what if it must be stronger only now and then?"
+    },
+    {
+     "see": "says: electromagnets are always stronger",
+     "means": "some are very strong, small ones are weak",
+     "next": "ask: what does the pull depend on?"
+    },
+    {
+     "see": "changes sides because of your reason",
+     "means": "listening is fine; the reason counts",
+     "next": "ask: what convinced you?"
+    }
+   ],
+   "safety": "talking and drawing only"
+  }
+ ],
+ "left_out": {
+  "building one with a battery": "a coil across a battery gets hot; with a lamp in the loop, as safety asks, the current is so small that it may lift no clip at all, so the page now uses drawings, a role play and test notes",
+  "poles, which metals are pulled": "in magnets-and-magnetic-poles"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Electromagnet",
+  "https://en.wikipedia.org/wiki/Electromagnetic_door_holder",
+  "https://www.sciencebuddies.org/teacher-resources/lesson-plans/strength-of-electromagnet (summary only)",
+  "https://www.thenational.academy/teachers/lessons/an-electromagnet (summary only)"
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "title": "Taking away within 100",
+ "intro": "Your child is learning that a minus tells how far two numbers are apart. It fits when something goes away, when two amounts are compared, and when something is still missing.",
+ "errors": {
+  "smaller-from-larger": {
+   "means": "Your child takes the smaller digit from the larger, so 53 − 27 comes out as 34. Your child may be turning the ones round.",
+   "next": "Add the answer to the number taken away and ask, \"Do you get the first number back?\""
+  },
+  "forgets-the-broken-ten": {
+   "means": "Your child's answer is ten too large, such as 36 for 53 − 27. Your child may open a ten and still count it.",
+   "next": "Ask, \"How many tens are left after one was opened?\""
+  },
+  "other-sum": {
+   "means": "Your child adds where the sign says minus, or takes away where it says plus. Your child may have read past the sign.",
+   "next": "Point to the sign and say aloud what it asks."
+  },
+  "uses-the-sign-it-sees": {
+   "means": "Your child does the sign with the two numbers in sight. Your child may not be looking at which number is missing.",
+   "next": "Say it as a story and ask, \"Which part do we not know yet?\""
+  },
+  "one-off": {
+   "means": "Your child's answer is one too many or one too few. Your child may have a slip in counting.",
+   "next": "Put the answer into the empty place and work it out together."
+  },
+  "moves-the-two-apart-or-together": {
+   "means": "Your child makes one number larger and the other smaller by the same amount. Your child may be using the trick for plus, where the total stays.",
+   "next": "Mark both numbers on a line and ask, \"Did the gap stay?\""
+  },
+  "moves-only-one": {
+   "means": "Your child changes one number and leaves the other. Your child may think that only one has to be made easy.",
+   "next": "Ask, \"What happened to the gap when one end moved?\""
+  },
+  "follows-the-word": {
+   "means": "Your child goes by a word such as \"more\". Your child may not follow what happens in the story.",
+   "next": "Draw two bars or act it out, and ask, \"Which part is not known?\""
+  },
+  "other-way-round": {
+   "means": "Your child does the other sum. Your child may not have followed the story.",
+   "next": "Tell it in your own words and ask, \"Are we looking for all, for a part, or for a gap?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child gives a number from the story. Your child may not have caught the question.",
+   "next": "Read only the question again."
+  }
+ },
+ "tasks": {
+  "any-minus-within-100": {
+   "title": "Any minus to 100",
+   "about": "This checks whether your child can take away within 100 and find a missing number."
+  },
+  "slide-to-an-easier-one": {
+   "title": "Slide to an easier one",
+   "about": "This checks whether your child can find an easier minus with the same answer."
+  },
+  "stories-with-a-gap": {
+   "title": "Stories with a gap",
+   "about": "This checks whether your child can work out stories about what is left, more or missing."
+  },
+  "a-strip-that-slides": {
+   "title": "A strip that slides",
+   "materials": "A tape measure with centimeters, at least 100 long, lying flat on the table. A strip of paper {l} centimeters long.",
+   "setup": "Lay the strip beside the tape so that it goes from {s} to {e}.",
+   "say": "Ask, \"Which minus tells how long the strip is?\" Say, \"Slide it up by {d}.\" Ask, \"Which minus is it now? Did the strip get longer? Which of the two is easier to work out? Why?\" Then your child slides it to another easy place. Answer: {e} − {s}, then {e2} − {s2}. Both are {l}.",
+   "watch": [
+    {
+     "see": "Says that the strip is still the same length, so the answer must be too.",
+     "means": "Your child may see why the trick works.",
+     "next": "Ask, \"Would it work if only one end moved?\""
+    },
+    {
+     "see": "Works both out to be sure.",
+     "means": "That is a fair check.",
+     "next": "Ask, \"Could you have known it before?\""
+    },
+    {
+     "see": "Reads only the upper end.",
+     "means": "Your child may take the place for the length.",
+     "next": "Ask, \"Where does the strip begin?\""
+    },
+    {
+     "see": "Is off by one.",
+     "means": "The strip or the tape may have slipped.",
+     "next": "Line up the lower end once more."
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. A metal tape can snap back and has sharp edges: a grown-up pulls it out and in, or use a soft one."
+  },
+  "three-questions-for-one-minus": {
+   "title": "Three stories, one minus",
+   "materials": "Paper and pencil.",
+   "setup": "Write {a} − {b}.",
+   "say": "Say, \"Make a story with a question for this minus, where something goes away. Then one where two things are compared. Then one where something is still missing.\" Ask, \"What is the answer to each? Why does one minus fit three stories?\" Answer: {n} each time. Examples: {x} {y} {z}",
+   "watch": [
+    {
+     "see": "Makes three that truly differ.",
+     "means": "Your child may see that minus is more than taking away.",
+     "next": "Ask, \"Can you draw each one with bars or on a line?\""
+    },
+    {
+     "see": "Makes three stories where something goes away.",
+     "means": "Your child may know only that kind.",
+     "next": "Say, \"This time nothing goes away. There are two ropes.\""
+    },
+    {
+     "see": "Turns the numbers round.",
+     "means": "The order counts in a minus.",
+     "next": "Ask, \"How many do we have at the start? Can we take that many away?\""
+    },
+    {
+     "see": "Ends without a question.",
+     "means": "Your child may tell only what happens.",
+     "next": "Ask, \"What does somebody want to know?\""
+    }
+   ],
+   "values": {
+    "62 birds, 38 fly off: how many are left?": "There are 62 birds and 38 fly off. How many are left?",
+    "a rope of 62 feet and one of 38 feet: how much longer is the first?": "One rope is 62 feet and one is 38 feet. How much longer is the first?",
+    "you want 62 stickers and have 38: how many more do you need?": "You want 62 stickers and have 38. How many more do you need?",
+    "81 rolls, 45 are sold: how many are left?": "There are 81 rolls and 45 are sold. How many are left?",
+    "one tower has 81 blocks, one has 45: how many more has the first?": "One tower has 81 blocks and one has 45. How many more has the first?",
+    "81 seats, 45 people sit: how many seats are still free?": "There are 81 seats and 45 people sit. How many seats are still free?",
+    "74 leaves on a branch, 29 fall: how many are left?": "There are 74 leaves on a branch and 29 fall. How many are left?",
+    "one path has 74 steps, one has 29: how many steps more has the first?": "One path has 74 steps and one has 29. How many steps more has the first?",
+    "a book has 74 pages, you have read 29: how many are still to read?": "A book has 74 pages and you have read 29. How many are still to read?"
+   }
+  }
+ },
+ "lines": {
+  "same.n01": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n01.why": "Both numbers go up by 1, so the gap stays the same. You get 15.",
+  "same.n02": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n02.why": "Both numbers go down by 2, so the gap stays the same. You get 36.",
+  "same.n03": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n03.why": "Both numbers go up by 2, so the gap stays the same. You get 57.",
+  "same.n04": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n04.why": "Both numbers go down by 2, so the gap stays the same. You get 43.",
+  "same.n05": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n05.why": "Both numbers go up by 2, so the gap stays the same. You get 33.",
+  "same.n06": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n06.why": "Both numbers go down by 3, so the gap stays the same. You get 12.",
+  "same.n07": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n07.why": "Both numbers go up by 2, so the gap stays the same. You get 26.",
+  "same.n08": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n08.why": "Both numbers go down by 1, so the gap stays the same. You get 42.",
+  "same.n09": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n09.why": "Both numbers go up by 3, so the gap stays the same. You get 19.",
+  "same.n10": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n10.why": "Both numbers go down by 2, so the gap stays the same. You get 14.",
+  "same.n11": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n11.why": "Both numbers go up by 2, so the gap stays the same. You get 15.",
+  "same.n12": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n12.why": "Both numbers go down by 2, so the gap stays the same. You get 35.",
+  "same.n13": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n13.why": "Both numbers go up by 1, so the gap stays the same. You get 23.",
+  "same.n14": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n14.why": "Both numbers go down by 3, so the gap stays the same. You get 26.",
+  "same.n15": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n15.why": "Both numbers go up by 2, so the gap stays the same. You get 58.",
+  "same.n16": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n16.why": "Both numbers go down by 3, so the gap stays the same. You get 44.",
+  "same.n17": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n17.why": "Both numbers go up by 2, so the gap stays the same. You get 20.",
+  "same.n18": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n18.why": "Both numbers go down by 1, so the gap stays the same. You get 27.",
+  "same.n19": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n19.why": "Both numbers go up by 2, so the gap stays the same. You get 53.",
+  "same.n20": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n20.why": "Both numbers go down by 2, so the gap stays the same. You get 25.",
+  "same.n21": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n21.why": "Both numbers go up by 1, so the gap stays the same. You get 25.",
+  "same.n22": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n22.why": "Both numbers go down by 3, so the gap stays the same. You get 38.",
+  "same.n23": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n23.why": "Both numbers go up by 3, so the gap stays the same. You get 39.",
+  "same.n24": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n24.why": "Both numbers go down by 3, so the gap stays the same. You get 32.",
+  "same.n25": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n25.why": "Both numbers go up by 3, so the gap stays the same. You get 36.",
+  "same.n26": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n26.why": "Both numbers go down by 1, so the gap stays the same. You get 20.",
+  "same.n27": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n27.why": "Both numbers go up by 1, so the gap stays the same. You get 50.",
+  "same.n28": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n28.why": "Both numbers go down by 1, so the gap stays the same. You get 37.",
+  "same.n29": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n29.why": "Both numbers go up by 2, so the gap stays the same. You get 13.",
+  "same.n30": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n30.why": "Both numbers go down by 3, so the gap stays the same. You get 14.",
+  "same.n31": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n31.why": "Both numbers go up by 3, so the gap stays the same. You get 64.",
+  "same.n32": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n32.why": "Both numbers go down by 2, so the gap stays the same. You get 41.",
+  "same.n33": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n33.why": "Both numbers go up by 1, so the gap stays the same. You get 13.",
+  "same.n34": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n34.why": "Both numbers go down by 3, so the gap stays the same. You get 45.",
+  "same.n35": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n35.why": "Both numbers go up by 1, so the gap stays the same. You get 44.",
+  "same.n36": "Which one has the same answer? Tap one. Then tap the check mark.",
+  "same.n36.why": "Both numbers go down by 2, so the gap stays the same. You get 13."
+ }
+}

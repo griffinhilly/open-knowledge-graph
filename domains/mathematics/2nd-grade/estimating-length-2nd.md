@@ -20,61 +20,79 @@ status: validated
 # Estimating Length Before Measuring
 
 ## Core Idea
-Before measuring, making a prediction (estimate) about an object's length builds number sense. Estimates don't need to be exact, but comparing estimates to actual measurements reveals patterns and improves future estimates.
+An estimate is a guess with a reason. You compare the thing with something whose length you know. Then you measure and see how far off you were, and that makes your next guess better. Too long by 2 is just as close as too short by 2.
 
 ## How It's Best Learned
-Have students estimate the length of familiar objects (pencils, desks, doors) before measuring. Discuss their reasoning. Measure and compare to the estimate, discussing why estimates were close or far off.
+1. Choose a thing, a spoon or a book, and leave the ruler in the drawer.
+2. Ask: how long do you think it is? What did you think of?
+3. Write the guess down, then measure and write that beside it.
+4. Ask: how far off? Too long or too short?
+5. Take the next thing, a little longer or shorter.
+
+Let your child find things to compare with. A quarter is almost 1 inch across, a dollar bill is about 6 inches long, and a sheet of letter paper is 11 inches.
+
+Draw a line of 3 inches with no ruler, measure it and draw it again.
+
+Do not call a guess right or wrong. Say how near it was.
+
+If your child is stuck, hold something you know beside the thing and ask: longer or shorter than this?
 
 ## Common Misconceptions
-- Thinking estimates should always be exactly right.
-- Not using reference objects (like 'about the length of my hand') to guide estimates.
-- Refusing to estimate because of uncertainty.
+- Your child wants each guess to be exact. Say that it need not be; that is what the ruler is for.
+- Your child says a number out of the air. Ask for a reason: this is two dollar bills long, so about 12 inches.
+- Your child thinks the larger guess is the better one. Look together at how far each one is from the ruler.
+- Your child believes the ruler when the two are far apart. Check for the centimeter side, or a start at the wrong end.
+- Your child will not name one number. About, or between 5 and 7, is a good answer too.
 
 ## Questions
 
 ```yaml
-- question: "A student wants to estimate the length of a pencil before measuring. Which strategy shows the strongest estimation thinking?"
+- question: "You want to guess how long a pencil is, before you measure it. What helps most?"
   type: multiple-choice
   options:
-    - "Guess a number and then check with a ruler to see if it was right"
-    - "Count how many paperclips long it looks, since a paperclip is about 1 inch"
-    - "Refuse to guess until after measuring something nearby first"
-    - "Estimate it is about 20 inches because most school objects are large"
+    - "Say the first number that comes into your head"
+    - "Think how often your thumb would fit along it"
+    - "Wait until somebody tells you the length of the pencil"
+    - "Say a large number, because most things are long"
   answer: 1
-  explanation: "Using a benchmark — 'a paperclip is about 1 inch, this pencil looks like about 6 paperclips, so maybe 6 inches' — is the key estimation skill. This is mathematical reasoning: using a known quantity to measure an unknown one mentally. A random guess (option A) has no basis in measurement and won't improve with practice. Benchmarks anchor estimates in real numerical relationships and make them improvable through the estimate-measure-compare loop."
+  explanation: "If you know about how wide your thumb is, you have something to compare with. That is a guess with a reason."
 
-- question: "After estimating a desk is 'about 3 feet wide' and measuring it at 2.5 feet, a student says, 'My estimate was wrong, so estimating doesn't help.' What is this student missing?"
+- question: "Ana guesses that a desk is 3 feet wide. It is 2 and a half feet. What can she do with that?"
   type: multiple-choice
   options:
-    - "Estimates must always match measurements exactly to count as valid"
-    - "The gap between estimate and measurement is feedback that calibrates future estimates — that's the point"
-    - "An estimate of 3 feet was too far off from 2.5 feet to count as a reasonable estimate"
-    - "You should only estimate objects you have already measured before"
-  answer: 1
-  explanation: "Estimates don't need to be exact — that's what measurement is for. The value of the estimate-measure-compare loop is the feedback: 'My estimate was half a foot high — desks are wider than I thought. I'll adjust my mental benchmark.' This calibration, repeated many times, gradually makes estimates more accurate. The student's conclusion inverts the purpose: a gap from the measurement is information, not failure. Without this loop, estimation never improves."
+    - "Next time think: a bit less than I thought"
+    - "Rub out the guess and write down the right number"
+    - "Stop guessing, because the guess was wrong"
+    - "Measure again until the ruler says 3 feet"
+  answer: 0
+  explanation: "The half foot between them tells Ana how to guess the next time. A guess need not be exact."
 
 - question: "Estimation is only useful when you don't have a ruler or measuring tool available."
   type: true-false
   answer: false
   explanation: "Estimation matters even when tools are available because it builds number sense and provides a check on measurement errors. If you estimate a pencil is about 7 inches and then measure it as 24 inches, you know something went wrong — the estimate caught the error. Students who always measure without first estimating never develop calibrated benchmarks or intuition for what quantities mean in the real world. Estimation and measurement work together as a habit, not as alternatives."
 
-- question: "A good estimate is one that is as close to the actual measurement as possible."
+- question: "Ana guessed 10 inches and Ben 14 inches. The ruler says 12. Ben was closer, because his number is larger."
   type: true-false
   answer: false
-  explanation: "A good estimate is a reasoned prediction based on available information — benchmarks, visual comparison, reference objects. What makes it good is the quality of reasoning behind it, not whether it happens to match the measurement closely. Estimates are almost never exactly right, and they don't need to be. The target is a sensible approximation, not precision. Precision is what measuring tools are for. Judging estimates by accuracy alone misunderstands what estimation is practicing."
+  explanation: "Both are off by 2 inches. One is too short and the other too long, and they are equally close."
 
-- question: "How does using a benchmark object (like a paperclip) make an estimate better than just guessing, and what does this have to do with mathematical reasoning?"
+- question: "How can you guess the length of a pencil without a ruler? Tell what you compare it with."
   type: short-answer
-  answer: "A benchmark object is a known length that you use as a unit of comparison. When you think 'this pencil looks like about 6 paperclips long, and each paperclip is 1 inch, so about 6 inches,' you are doing proportional reasoning — using a known quantity to estimate an unknown one. This is mathematical thinking because it applies numerical relationships (how many times does the benchmark fit?) rather than random guessing. The estimate is anchored to a real measurement fact and is therefore both more accurate and improvable through practice."
-  explanation: "This is the foundation of measurement intuition. Students who develop strong benchmark references — thumb width, hand span, pencil length, floor tile — can estimate reliably without tools. Those who never use benchmarks develop no mental scale for length and cannot check whether measurements are plausible. The benchmark bridges the gap between abstract units (inches, centimeters) and physical reality, making measurement concepts meaningful rather than arbitrary."
+  answer: "For example: a quarter is almost 1 inch across. I think about 7 of them would fit along the pencil, so about 7 inches."
+  explanation: "Something you know turns a wild guess into a guess with a reason. Other things to compare with are just as good."
 ```
 
 ## Explainer
 
-You already know how to measure lengths in inches and centimeters using a ruler. Estimating flips that process: instead of measuring and reporting, you look at an object and make a thoughtful prediction about its length *before* the ruler comes out. The goal is not to be exactly right — the goal is to reason from what you know to a sensible guess.
+You can measure with a ruler. Now try it without one, at first. An estimate is a guess with a reason, and the reason comes from something you know.
 
-The most powerful technique for estimation is using **benchmark lengths** you already have memorized. A standard paperclip is about 1 inch long. Your pinky finger from knuckle to tip is about 1 inch. A meter stick or yardstick sitting nearby gives you a reference for longer objects. When you look at a pencil and think "that's about as long as 6 paperclips, so maybe 6 inches," you are doing real mathematical reasoning — comparing an unknown length to a known one.
+A quarter is almost 1 inch across. A dollar bill is about 6 inches long. A sheet of letter paper is 11 inches long. Look at a book. Is it longer than a dollar bill? About two of them? Then say about 12 inches.
 
-The learning loop that makes estimation a skill is **estimate → measure → compare**. After you measure, ask: Was my estimate close? If not, what threw me off? Over time, you will build calibrated benchmarks — mental references that are reliably accurate. Students who skip estimating and go straight to measuring never develop this calibration. They also miss the feedback that tells them when something is surprisingly large or small.
+Now measure. The ruler says 10, so you were off by 2. If your friend said 8, they were off by 2 as well. Both guesses are equally close, one too long and one too short.
 
-Estimation matters beyond the classroom whenever you need a "good enough" answer quickly. Deciding whether a piece of furniture will fit in a room, estimating how much fabric to buy, or judging whether a child is about the right height for a ride — none of these require a ruler first. Estimation is the first tool, and measurement is the verification. Practicing estimation now trains the habit of using both tools in the right order.
+Remember what happened: it was a bit shorter than I thought. The next guess will be better. Keep your first guess on the paper, since it shows how you get closer.
+
+A guess also watches over the ruler. You guess 7 inches for a pencil, and the ruler seems to say 18. Something does not fit. Perhaps you read the centimeter side.
+
+So guess first, then measure, then compare.

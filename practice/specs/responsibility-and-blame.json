@@ -1,0 +1,773 @@
+{
+ "topic": "responsibility-and-blame",
+ "understand": {
+  "cause": "first question: did it make this happen, or did it only come before? wishes, thoughts and words in the head make nothing happen out in the world",
+  "three": "then: on purpose, careless, or could nobody know? the harm may be the same, the blame is not",
+  "share": "often several people have a part; one share does not take away the other",
+  "told": "a friend’s bad idea leaves you a share of your own; but where somebody bigger scares, forces or hurts a child, the blame is theirs",
+  "mend": "also after an accident one can help to put things right; that is not the same as being to blame",
+  "good": "one can have a part in good things, too",
+  "never": "a child is never to blame for what a grown-up does to them, for parents who part, for an illness or a death"
+ },
+ "can": {
+  "cause": {
+   "claim": "recognize",
+   "does": "tells made it happen from only came before"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells on purpose, careless and could not know apart"
+  },
+  "share": {
+   "claim": "explain",
+   "does": "shares out blame and gives reasons"
+  },
+  "never": {
+   "claim": "explain",
+   "does": "knows what a child is never to blame for"
+  },
+  "thanks": {
+   "claim": "transfer",
+   "does": "finds who had a part in something good"
+  }
+ },
+ "errors": {
+  "before-means-because": {
+   "looks": "takes what came first for the cause",
+   "suggests": "the two came close together",
+   "next": "ask: how could the first thing reach the second? say the steps between"
+  },
+  "misses-the-cause": {
+   "looks": "overlooks what made it happen",
+   "suggests": "may think that only things done on purpose count",
+   "next": "ask: would it have happened without that?"
+  },
+  "harm-means-purpose": {
+   "looks": "thinks that it was done on purpose because the harm is there",
+   "suggests": "the damage is what one sees",
+   "next": "ask: did they want it to happen? which words show that?"
+  },
+  "purpose-seen-as-slip": {
+   "looks": "overlooks that it was wanted",
+   "suggests": "may want to think well of the person",
+   "next": "ask: what did they want to happen?"
+  },
+  "could-have-known": {
+   "looks": "overlooks that it could have been foreseen",
+   "suggests": "it was not meant, so it seems nobody’s doing",
+   "next": "ask: what could they have seen, asked or done beforehand?"
+  },
+  "blames-the-unlucky": {
+   "looks": "calls somebody careless who could not know",
+   "suggests": "after the event it looks easy to foresee",
+   "next": "ask: what did they know at that moment?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "made-it-or-came-before",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "cause",
+    "groups": {
+     "m": "yes, it made it happen",
+     "b": "no, it only came before"
+    },
+    "items": [
+     {
+      "t": "Ana lets go of the string. The balloon floats off.",
+      "g": "m",
+      "e": {
+       "b": "misses-the-cause"
+      }
+     },
+     {
+      "t": "Ben tips the cup. The milk runs out.",
+      "g": "m",
+      "e": {
+       "b": "misses-the-cause"
+      }
+     },
+     {
+      "t": "Kim opens the window. The wind blows her papers off the desk.",
+      "g": "m",
+      "e": {
+       "b": "misses-the-cause"
+      }
+     },
+     {
+      "t": "Leo turns the key. The box opens.",
+      "g": "m",
+      "e": {
+       "b": "misses-the-cause"
+      }
+     },
+     {
+      "t": "Ida turns the switch. The lamp goes dark.",
+      "g": "m",
+      "e": {
+       "b": "misses-the-cause"
+      }
+     },
+     {
+      "t": "Tom does not water the beans for a month. They dry up.",
+      "g": "m",
+      "e": {
+       "b": "misses-the-cause"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Omar steps on a twig. It snaps.",
+      "g": "m",
+      "e": {
+       "b": "misses-the-cause"
+      }
+     },
+     {
+      "t": "Zoe leaves the ice cream in the sun. It melts.",
+      "g": "m",
+      "e": {
+       "b": "misses-the-cause"
+      }
+     },
+     {
+      "t": "Raj pushes the first domino. The whole row falls.",
+      "g": "m",
+      "e": {
+       "b": "misses-the-cause"
+      }
+     },
+     {
+      "t": "Mia stirs blue into yellow paint. It turns green.",
+      "g": "m",
+      "e": {
+       "b": "misses-the-cause"
+      }
+     },
+     {
+      "t": "Sam sits down on his hat. Now it is flat.",
+      "g": "m",
+      "e": {
+       "b": "misses-the-cause"
+      }
+     },
+     {
+      "t": "Nora bumps the table. The card house falls down.",
+      "g": "m",
+      "e": {
+       "b": "misses-the-cause"
+      }
+     },
+     {
+      "t": "Eva calls her dog. It comes running.",
+      "g": "m",
+      "e": {
+       "b": "misses-the-cause"
+      }
+     },
+     {
+      "t": "Finn blows on a dandelion. The seeds fly off.",
+      "g": "m",
+      "e": {
+       "b": "misses-the-cause"
+      }
+     },
+     {
+      "t": "Jo rings the bell. The sleeping cat jumps up.",
+      "g": "m",
+      "e": {
+       "b": "misses-the-cause"
+      }
+     },
+     {
+      "t": "Ana wishes for rain. The next day it rains.",
+      "g": "b",
+      "e": {
+       "m": "before-means-because"
+      }
+     },
+     {
+      "t": "Ben thinks: I hope there is no practice. The coach catches a cold.",
+      "g": "b",
+      "e": {
+       "m": "before-means-because"
+      }
+     },
+     {
+      "t": "Kim wears her green socks. Her team wins.",
+      "g": "b",
+      "e": {
+       "m": "before-means-because"
+      }
+     },
+     {
+      "t": "Leo is cross with the moon. A cloud hides it.",
+      "g": "b",
+      "e": {
+       "m": "before-means-because"
+      }
+     },
+     {
+      "t": "Ida says: “The bus will be late.” It is late.",
+      "g": "b",
+      "e": {
+       "m": "before-means-because"
+      }
+     },
+     {
+      "t": "Tom sneezes. Far away a door slams.",
+      "g": "b",
+      "e": {
+       "m": "before-means-because"
+      }
+     },
+     {
+      "t": "Omar forgets to say good night. Later the power goes out.",
+      "g": "b",
+      "e": {
+       "m": "before-means-because"
+      }
+     },
+     {
+      "t": "Zoe dreams of snow. In the morning it snows.",
+      "g": "b",
+      "e": {
+       "m": "before-means-because"
+      }
+     },
+     {
+      "t": "Raj steps on a crack in the path. His uncle’s car will not start.",
+      "g": "b",
+      "e": {
+       "m": "before-means-because"
+      }
+     },
+     {
+      "t": "Mia thinks a mean word about Eva. An hour later Eva stubs her toe.",
+      "g": "b",
+      "e": {
+       "m": "before-means-because"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Sam crosses his fingers. The coin falls on heads.",
+      "g": "b",
+      "e": {
+       "m": "before-means-because"
+      }
+     },
+     {
+      "t": "Nora hums a song. The sun comes out.",
+      "g": "b",
+      "e": {
+       "m": "before-means-because"
+      }
+     },
+     {
+      "t": "Eva leaves her peas on the plate. The next day her goldfish is ill.",
+      "g": "b",
+      "e": {
+       "m": "before-means-because"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Finn is angry with his bike. That night it is stolen.",
+      "g": "b",
+      "e": {
+       "m": "before-means-because"
+      }
+     },
+     {
+      "t": "Jo counts to ten. The traffic light turns green.",
+      "g": "b",
+      "e": {
+       "m": "before-means-because"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "meant-careless-or-could-not-know",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "meant",
+    "groups": {
+     "o": "on purpose",
+     "c": "careless",
+     "x": "could not have known"
+    },
+    "items": [
+     {
+      "t": "Ben wants Kim to lose, so he hides her shoe.",
+      "g": "o",
+      "e": {
+       "c": "purpose-seen-as-slip",
+       "x": "purpose-seen-as-slip"
+      }
+     },
+     {
+      "t": "Ana is angry with Leo and tears up his picture.",
+      "g": "o",
+      "e": {
+       "c": "purpose-seen-as-slip",
+       "x": "purpose-seen-as-slip"
+      }
+     },
+     {
+      "t": "Tom puts out his foot to see Raj fall.",
+      "g": "o",
+      "e": {
+       "c": "purpose-seen-as-slip",
+       "x": "purpose-seen-as-slip"
+      }
+     },
+     {
+      "t": "Ida tells a lie, so that Eva gets into trouble.",
+      "g": "o",
+      "e": {
+       "c": "purpose-seen-as-slip",
+       "x": "purpose-seen-as-slip"
+      }
+     },
+     {
+      "t": "Omar pours water on the sand castle, for he wants it gone.",
+      "g": "o",
+      "e": {
+       "c": "purpose-seen-as-slip",
+       "x": "purpose-seen-as-slip"
+      }
+     },
+     {
+      "t": "Zoe sees the long line and pushes in at the front.",
+      "g": "o",
+      "e": {
+       "c": "purpose-seen-as-slip",
+       "x": "purpose-seen-as-slip"
+      }
+     },
+     {
+      "t": "Sam should hand in the money. He buys gum with it.",
+      "g": "o",
+      "e": {
+       "c": "purpose-seen-as-slip",
+       "x": "purpose-seen-as-slip"
+      }
+     },
+     {
+      "t": "Mia hides the last puzzle piece, so that Finn cannot finish.",
+      "g": "o",
+      "e": {
+       "c": "purpose-seen-as-slip",
+       "x": "purpose-seen-as-slip"
+      }
+     },
+     {
+      "t": "“Ha!” says Raj, and scribbles on Nora’s page.",
+      "g": "o",
+      "e": {
+       "c": "purpose-seen-as-slip",
+       "x": "purpose-seen-as-slip"
+      }
+     },
+     {
+      "t": "Leo tells them the wrong time, so that they miss the start.",
+      "g": "o",
+      "e": {
+       "c": "purpose-seen-as-slip",
+       "x": "purpose-seen-as-slip"
+      }
+     },
+     {
+      "t": "Eva laughs and throws Tom’s cap over the fence.",
+      "g": "o",
+      "e": {
+       "c": "purpose-seen-as-slip",
+       "x": "purpose-seen-as-slip"
+      }
+     },
+     {
+      "t": "Ben runs with a full cup of paint, though he was told to walk. It spills.",
+      "g": "c",
+      "e": {
+       "o": "harm-means-purpose",
+       "x": "could-have-known"
+      }
+     },
+     {
+      "t": "Ana forgets to close the rabbit’s door. The rabbit is gone.",
+      "g": "c",
+      "e": {
+       "o": "harm-means-purpose",
+       "x": "could-have-known"
+      }
+     },
+     {
+      "t": "Tom throws his ball right beside a window. He misses, and it breaks.",
+      "g": "c",
+      "e": {
+       "o": "harm-means-purpose",
+       "x": "could-have-known"
+      }
+     },
+     {
+      "t": "Ida sees the black clouds and leaves her book on the lawn. The rain soaks it.",
+      "g": "c",
+      "e": {
+       "o": "harm-means-purpose",
+       "x": "could-have-known"
+      }
+     },
+     {
+      "t": "Omar was to water the plants. He does not think of it for weeks. They dry up.",
+      "g": "c",
+      "e": {
+       "o": "harm-means-purpose",
+       "x": "could-have-known"
+      }
+     },
+     {
+      "t": "Zoe puts the glass at the very edge. It falls.",
+      "g": "c",
+      "e": {
+       "o": "harm-means-purpose",
+       "x": "could-have-known"
+      }
+     },
+     {
+      "t": "Sam swings his bag about in the crowd. It hits Kim.",
+      "g": "c",
+      "e": {
+       "o": "harm-means-purpose",
+       "x": "could-have-known"
+      }
+     },
+     {
+      "t": "Mia does not look at the big sign “Wet paint”. She leaves a hand print.",
+      "g": "c",
+      "e": {
+       "o": "harm-means-purpose",
+       "x": "could-have-known"
+      }
+     },
+     {
+      "t": "Raj lends Nora’s book to somebody he hardly knows. It is gone.",
+      "g": "c",
+      "e": {
+       "o": "harm-means-purpose",
+       "x": "could-have-known"
+      }
+     },
+     {
+      "t": "Leo leaves his bike lying on the dark path. Somebody trips over it.",
+      "g": "c",
+      "e": {
+       "o": "harm-means-purpose",
+       "x": "could-have-known"
+      }
+     },
+     {
+      "t": "Eva packs the eggs under the heavy books. They break.",
+      "g": "c",
+      "e": {
+       "o": "harm-means-purpose",
+       "x": "could-have-known"
+      }
+     },
+     {
+      "t": "Ben opens the door as always. Behind it somebody has just put down a vase.",
+      "g": "x",
+      "e": {
+       "o": "harm-means-purpose",
+       "c": "blames-the-unlucky"
+      }
+     },
+     {
+      "t": "Ana gives Leo a flower. Nobody knew that it makes him sneeze.",
+      "g": "x",
+      "e": {
+       "o": "harm-means-purpose",
+       "c": "blames-the-unlucky"
+      }
+     },
+     {
+      "t": "Tom sits down on a chair. A screw inside it breaks.",
+      "g": "x",
+      "e": {
+       "o": "harm-means-purpose",
+       "c": "blames-the-unlucky"
+      }
+     },
+     {
+      "t": "Ida turns on the tap as usual. An old pipe bursts.",
+      "g": "x",
+      "e": {
+       "o": "harm-means-purpose",
+       "c": "blames-the-unlucky"
+      }
+     },
+     {
+      "t": "Omar waters the plant just as the label says. It was the wrong label. The plant dies.",
+      "g": "x",
+      "e": {
+       "o": "harm-means-purpose",
+       "c": "blames-the-unlucky"
+      }
+     },
+     {
+      "t": "Zoe carries the tray slowly and looks ahead. A cat shoots out between her feet.",
+      "g": "x",
+      "e": {
+       "o": "harm-means-purpose",
+       "c": "blames-the-unlucky"
+      }
+     },
+     {
+      "t": "Sam mails the card in good time. The mail truck breaks down.",
+      "g": "x",
+      "e": {
+       "o": "harm-means-purpose",
+       "c": "blames-the-unlucky"
+      }
+     },
+     {
+      "t": "Mia leans on a wall. The paint is wet, and there is no sign.",
+      "g": "x",
+      "e": {
+       "o": "harm-means-purpose",
+       "c": "blames-the-unlucky"
+      }
+     },
+     {
+      "t": "Raj reads the time from the station clock and tells Nora. The clock is wrong.",
+      "g": "x",
+      "e": {
+       "o": "harm-means-purpose",
+       "c": "blames-the-unlucky"
+      }
+     },
+     {
+      "t": "Leo locks his bike to the rack. At night a storm throws it onto another one.",
+      "g": "x",
+      "e": {
+       "o": "harm-means-purpose",
+       "c": "blames-the-unlucky"
+      }
+     },
+     {
+      "t": "Eva asks how Kim’s cat is. Nobody has told her that it ran away.",
+      "g": "x",
+      "e": {
+       "o": "harm-means-purpose",
+       "c": "blames-the-unlucky"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ten-beans-of-blame",
+   "can": "share",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Max says: let us play ball in the living room. Kim throws. Leo sees the lamp wobble and says nothing. The lamp breaks.",
+      "who": "Max, Kim, Leo",
+      "think": "Kim threw; Max had the idea; Leo saw it and kept quiet; nobody wanted it"
+     },
+     {
+      "story": "Ana lends Ben her umbrella and does not say that it is torn. Ben leaves it open in the storm. It is ruined.",
+      "who": "Ana, Ben, the storm",
+      "think": "Ben could have closed it; Ana could have told him; a storm does things, but it cannot be to blame"
+     },
+     {
+      "story": "The coach writes the wrong day on the note. Two parents wonder about it and do not ask. The team stands there alone.",
+      "who": "the coach, the parents, the children",
+      "think": "the coach made the slip; the parents could have asked; the children went by the note and could not know"
+     },
+     {
+      "story": "Two big boys say to small Sam: take the cookies, or we will hit you. Sam takes them.",
+      "who": "the big boys, Sam",
+      "think": "all ten to the big boys: they scared him into it; Sam had no real choice, and he should get help"
+     }
+    ]
+   },
+   "materials": "ten dry beans or paper dots | a slip of paper for each one in the story",
+   "setup": "read: {story} | write on the slips: {who}",
+   "ask": "each of you lays out ten beans: the more blame, the more beans; a slip may get none | then say why | things to think about: {think} | ask of each: did they want it? could they have known? did they have a choice? | ask: who can help to put it right? that need not be the one with the most beans | change one thing in the story and lay the beans again: what if it had been on purpose?",
+   "watch": [
+    {
+     "see": "moves beans because of a reason",
+     "means": "can weigh several things",
+     "next": "ask: which question moved them: want, know or choice?"
+    },
+    {
+     "see": "gives all to the one who did it last",
+     "means": "the last step is easiest to see",
+     "next": "ask: what had to happen before that?"
+    },
+    {
+     "see": "wants to give everybody the same",
+     "means": "may want peace",
+     "next": "ask: did each of them know the same?"
+    },
+    {
+     "see": "the two of you differ",
+     "means": "that is normal",
+     "next": "find the slip on which you differ most, and give reasons"
+    }
+   ],
+   "safety": "dry beans: not for eating, away from a child under 3 or one who mouths things; paper dots do as well | no real quarrel at home, and nobody in the family gets beans | if your child speaks of keeping quiet when somebody was hurt: say: that is never a child’s fault"
+  },
+  {
+   "id": "that-was-never-your-fault",
+   "can": "never",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Nia",
+      "story": "Nia’s parents live apart now. Nia thinks: it is because I was so loud.",
+      "truth": "it was a decision between grown-ups; nothing that Nia did or thought made it happen, and it is not hers to mend"
+     },
+     {
+      "who": "Ben",
+      "story": "Ben was cross with Grandma. The week after, she fell ill.",
+      "truth": "being cross makes nobody ill; Grandma’s illness has other causes, and Ben may still visit her or draw her something"
+     },
+     {
+      "who": "Ida",
+      "story": "Ida’s grandfather has died. Ida had forgotten to call him.",
+      "truth": "a call that one forgets does not make anybody die; Ida may be sad about it, and it is not her fault"
+     },
+     {
+      "who": "Leo",
+      "story": "A grown-up hits Leo and says: You made me do that.",
+      "truth": "nobody can make a grown-up hit; the grown-up did it, and it is wrong; Leo tells a grown-up he trusts, and the next one if the first does not help"
+     },
+     {
+      "who": "Ana",
+      "story": "Somebody touched Ana in a way she did not want. She thinks: I did not say no.",
+      "truth": "it is the fault of the one who did it, always, also when a child says nothing; Ana may tell a grown-up she trusts, today or much later, and the next one if the first does not help"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you talk; this is no quiz | tell the story: {story}",
+   "ask": "say at once: that is not {who}’s fault | say why: {truth} | say: many children think such a thing in secret; it helps to say it aloud | ask: what would you say to {who}? | say: you are never to blame for what a grown-up does to you, for parents who part, for an illness or for a death | say: if you ever wonder whether something was your fault, you can ask me or another grown-up you trust",
+   "watch": [
+    {
+     "see": "tells {who} that it is not their fault",
+     "means": "has taken it in",
+     "next": "say: and it would hold for you, too"
+    },
+    {
+     "see": "says: but perhaps a little",
+     "means": "the thought is hard to get rid of",
+     "next": "say calmly: no, not a little either; then say why once more"
+    },
+    {
+     "see": "asks about something in your own family",
+     "means": "has been waiting for a chance",
+     "next": "answer truly and simply; say: it was not your fault"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "choose the story with care: if one is close to what your child is living through, talk about it yourself, without a made-up child | never ask: has that happened to you?"
+  },
+  {
+   "id": "who-had-a-part-in-it",
+   "can": "thanks",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "good": [
+      "a meal that tasted good",
+      "a book that you both like",
+      "a clean bus that came on time",
+      "a game that everybody enjoyed",
+      "a warm sweater"
+     ]
+    }
+   },
+   "materials": "a sheet of paper, pencil",
+   "setup": "draw in the middle: {good}",
+   "ask": "ask: who had a part in this going well? | draw a line for each: those one sees, and those one does not see | go back as far as you like: who made it, who brought it, who had the idea, who left something out so that it worked? | ask: who did it on purpose for us? who did not know us at all? | ask: did you have a part, too? | choose one and find a small way to say thank you; it may be a sentence",
+   "watch": [
+    {
+     "see": "finds people whom one does not see",
+     "means": "follows a cause back step by step",
+     "next": "ask: and who made that possible?"
+    },
+    {
+     "see": "finds only one",
+     "means": "one is often enough",
+     "next": "ask: what did that person need for it?"
+    },
+    {
+     "see": "leaves out their own part",
+     "means": "may be modest, or may not have noticed",
+     "next": "say what you saw them do"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "three steps for putting something right": "right-and-wrong",
+  "saying sorry": "apologizing-and-forgiveness",
+  "something the child did": "never used for practice",
+  "how much blame is right": "open where people differ; the card gives reasons, not a key"
+ },
+ "sources": [
+  "https://ueaeprints.uea.ac.uk/id/eprint/48376/ (summary only: children of 3 to 8 look at intention, and often read carelessness into a bad result)",
+  "https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/How-to-Talk-to-Your-Children-about-Divorce.aspx (opened: the child did nothing to cause it, and it is not theirs to fix)",
+  "practice/SAFETY-FACTS.md"
+ ],
+ "lines": {
+  "cause": "did the first thing make the second one happen?",
+  "cause.m": "one can say how the first thing led to the second, step by step",
+  "cause.b": "no path leads from the first thing to the second; wishes, thoughts and habits do not reach out into the world",
+  "cause.r6": "not doing something can make a thing happen, too",
+  "cause.r25": "a thought cannot make anybody stumble; everybody has mean thoughts now and then",
+  "cause.r28": "the peas on the plate did nothing to the fish; it is not Eva’s fault",
+  "meant": "how did this come about?",
+  "meant.o": "the person wanted this to happen",
+  "meant.c": "it was not wanted, but with a little care it would not have happened",
+  "meant.x": "nobody wanted it, and nobody could see it coming; one can still help to put it right"
+ }
+}

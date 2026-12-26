@@ -1,0 +1,667 @@
+{
+ "topic": "multiplication-division-relationship",
+ "understand": {
+  "check": "a division is checked by multiplying: 84 ÷ 6 = 14 is right, since 6 × 14 = 84",
+  "why": "doing the same sum again can repeat the same slip; the opposite sum goes another way",
+  "choose": "weeks into days: multiply by 7; days into weeks: divide by 7; the same 7 both ways",
+  "join": "dealing out into piles is ÷, putting the piles together again is ×"
+ },
+ "can": {
+  "unit": {
+   "claim": "transfer",
+   "does": "chooses × or ÷ and works it out"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "checks a division by multiplying"
+  },
+  "join": {
+   "claim": "explain",
+   "does": "shows with things how one undoes the other"
+  },
+  "better": {
+   "claim": "explain",
+   "does": "says why the opposite sum is the better check"
+  }
+ },
+ "errors": {
+  "keeps-the-number": {
+   "looks": "leaves the number as it is",
+   "suggests": "may not see that the unit changes",
+   "next": "ask: is a week as long as a day?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "multiplies where it should divide, or the other way",
+   "suggests": "may not ask which unit is larger",
+   "next": "ask: will there be more of them or fewer?"
+  },
+  "adds-or-takes-instead": {
+   "looks": "adds or takes away the number",
+   "suggests": "may think in steps of adding",
+   "next": "draw two weeks and count the days"
+  },
+  "does-not-check": {
+   "looks": "takes a wrong answer for right",
+   "suggests": "may trust an answer that looks tidy",
+   "next": "multiply it back: do you get the first number?"
+  },
+  "does-not-trust-it": {
+   "looks": "doubts a right answer",
+   "suggests": "may not have multiplied back",
+   "next": "multiply it back: do you get the first number?"
+  },
+  "mixes-too-small-and-too-large": {
+   "looks": "sees that it is wrong, but not which way",
+   "suggests": "may compare the wrong two numbers",
+   "next": "multiply back: is that more or less than the first number?"
+  }
+ },
+ "lines": {
+  "check": "multiply back; is the answer right?",
+  "check.ok": "the answer times the divisor gives the first number",
+  "check.lo": "multiplied back it gives less than the first number",
+  "check.hi": "multiplied back it gives more than the first number",
+  "check.80d4": "4 × 20 = 80, the first number",
+  "check.95d5": "5 × 17 = 85, not 95; 5 × 19 = 95",
+  "check.60d4": "4 × 17 = 68, not 60; 4 × 15 = 60",
+  "check.60d5": "5 × 12 = 60, the first number",
+  "check.70d5": "5 × 13 = 65, not 70; 5 × 14 = 70",
+  "check.51d3": "3 × 20 = 60, not 51; 3 × 17 = 51",
+  "check.64d4": "4 × 16 = 64, the first number",
+  "check.91d7": "7 × 10 = 70, not 91; 7 × 13 = 91",
+  "check.78d6": "6 × 16 = 96, not 78; 6 × 13 = 78",
+  "check.72d4": "4 × 18 = 72, the first number",
+  "check.66d3": "3 × 19 = 57, not 66; 3 × 22 = 66",
+  "check.33d3": "3 × 13 = 39, not 33; 3 × 11 = 33",
+  "check.69d3": "3 × 23 = 69, the first number",
+  "check.84d6": "6 × 11 = 66, not 84; 6 × 14 = 84",
+  "check.39d3": "3 × 14 = 42, not 39; 3 × 13 = 39",
+  "check.88d8": "8 × 11 = 88, the first number",
+  "check.68d4": "4 × 14 = 56, not 68; 4 × 17 = 68",
+  "check.72d6": "6 × 15 = 90, not 72; 6 × 12 = 72",
+  "check.98d7": "7 × 14 = 98, the first number",
+  "check.90d6": "6 × 12 = 72, not 90; 6 × 15 = 90",
+  "check.75d5": "5 × 18 = 90, not 75; 5 × 15 = 75",
+  "check.54d3": "3 × 18 = 54, the first number",
+  "check.55d5": "5 × 8 = 40, not 55; 5 × 11 = 55",
+  "check.63d3": "3 × 22 = 66, not 63; 3 × 21 = 63",
+  "check.84d7": "7 × 12 = 84, the first number",
+  "check.60d3": "3 × 19 = 57, not 60; 3 × 20 = 60",
+  "check.52d4": "4 × 16 = 64, not 52; 4 × 13 = 52",
+  "check.96d8": "8 × 12 = 96, the first number",
+  "check.90d5": "5 × 16 = 80, not 90; 5 × 18 = 90",
+  "check.65d5": "5 × 14 = 70, not 65; 5 × 13 = 65",
+  "check.85d5": "5 × 17 = 85, the first number",
+  "check.76d4": "4 × 18 = 72, not 76; 4 × 19 = 76",
+  "check.45d3": "3 × 16 = 48, not 45; 3 × 15 = 45",
+  "check.96d6": "6 × 16 = 96, the first number",
+  "check.88d4": "4 × 19 = 76, not 88; 4 × 22 = 88",
+  "check.36d3": "3 × 13 = 39, not 36; 3 × 12 = 36",
+  "check.80d5": "5 × 16 = 80, the first number",
+  "check.42d3": "3 × 11 = 33, not 42; 3 × 14 = 42",
+  "check.48d4": "4 × 13 = 52, not 48; 4 × 12 = 48",
+  "check.84d4": "4 × 21 = 84, the first number",
+  "check.66d6": "6 × 9 = 54, not 66; 6 × 11 = 66",
+  "check.92d4": "4 × 25 = 100, not 92; 4 × 23 = 92"
+ },
+ "tasks": [
+  {
+   "id": "weeks-and-days",
+   "can": "unit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "changeUnits",
+   "params": {
+    "pairs": [
+     {
+      "big": "weeks",
+      "small": "days",
+      "k": 7
+     },
+     {
+      "big": "gallons",
+      "small": "quarts",
+      "k": 4
+     },
+     {
+      "big": "yards",
+      "small": "feet",
+      "k": 3
+     }
+    ],
+    "max": 12
+   },
+   "items": 8
+  },
+  {
+   "id": "check-by-multiplying",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "check",
+    "groups": {
+     "lo": "too small",
+     "ok": "right",
+     "hi": "too large"
+    },
+    "items": [
+     {
+      "t": "80 ÷ 4 = 20",
+      "g": "ok",
+      "w": "80d4",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "95 ÷ 5 = 17",
+      "g": "lo",
+      "w": "95d5",
+      "e": {
+       "ok": "does-not-check",
+       "hi": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "60 ÷ 4 = 17",
+      "g": "hi",
+      "w": "60d4",
+      "e": {
+       "ok": "does-not-check",
+       "lo": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "60 ÷ 5 = 12",
+      "g": "ok",
+      "w": "60d5",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "70 ÷ 5 = 13",
+      "g": "lo",
+      "w": "70d5",
+      "e": {
+       "ok": "does-not-check",
+       "hi": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "51 ÷ 3 = 20",
+      "g": "hi",
+      "w": "51d3",
+      "e": {
+       "ok": "does-not-check",
+       "lo": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "64 ÷ 4 = 16",
+      "g": "ok",
+      "w": "64d4",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "91 ÷ 7 = 10",
+      "g": "lo",
+      "w": "91d7",
+      "e": {
+       "ok": "does-not-check",
+       "hi": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "78 ÷ 6 = 16",
+      "g": "hi",
+      "w": "78d6",
+      "e": {
+       "ok": "does-not-check",
+       "lo": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "72 ÷ 4 = 18",
+      "g": "ok",
+      "w": "72d4",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "66 ÷ 3 = 19",
+      "g": "lo",
+      "w": "66d3",
+      "e": {
+       "ok": "does-not-check",
+       "hi": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "33 ÷ 3 = 13",
+      "g": "hi",
+      "w": "33d3",
+      "e": {
+       "ok": "does-not-check",
+       "lo": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "69 ÷ 3 = 23",
+      "g": "ok",
+      "w": "69d3",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "84 ÷ 6 = 11",
+      "g": "lo",
+      "w": "84d6",
+      "e": {
+       "ok": "does-not-check",
+       "hi": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "39 ÷ 3 = 14",
+      "g": "hi",
+      "w": "39d3",
+      "e": {
+       "ok": "does-not-check",
+       "lo": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "88 ÷ 8 = 11",
+      "g": "ok",
+      "w": "88d8",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "68 ÷ 4 = 14",
+      "g": "lo",
+      "w": "68d4",
+      "e": {
+       "ok": "does-not-check",
+       "hi": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "72 ÷ 6 = 15",
+      "g": "hi",
+      "w": "72d6",
+      "e": {
+       "ok": "does-not-check",
+       "lo": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "98 ÷ 7 = 14",
+      "g": "ok",
+      "w": "98d7",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "90 ÷ 6 = 12",
+      "g": "lo",
+      "w": "90d6",
+      "e": {
+       "ok": "does-not-check",
+       "hi": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "75 ÷ 5 = 18",
+      "g": "hi",
+      "w": "75d5",
+      "e": {
+       "ok": "does-not-check",
+       "lo": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "54 ÷ 3 = 18",
+      "g": "ok",
+      "w": "54d3",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "55 ÷ 5 = 8",
+      "g": "lo",
+      "w": "55d5",
+      "e": {
+       "ok": "does-not-check",
+       "hi": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "63 ÷ 3 = 22",
+      "g": "hi",
+      "w": "63d3",
+      "e": {
+       "ok": "does-not-check",
+       "lo": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "84 ÷ 7 = 12",
+      "g": "ok",
+      "w": "84d7",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "60 ÷ 3 = 19",
+      "g": "lo",
+      "w": "60d3",
+      "e": {
+       "ok": "does-not-check",
+       "hi": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "52 ÷ 4 = 16",
+      "g": "hi",
+      "w": "52d4",
+      "e": {
+       "ok": "does-not-check",
+       "lo": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "96 ÷ 8 = 12",
+      "g": "ok",
+      "w": "96d8",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "90 ÷ 5 = 16",
+      "g": "lo",
+      "w": "90d5",
+      "e": {
+       "ok": "does-not-check",
+       "hi": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "65 ÷ 5 = 14",
+      "g": "hi",
+      "w": "65d5",
+      "e": {
+       "ok": "does-not-check",
+       "lo": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "85 ÷ 5 = 17",
+      "g": "ok",
+      "w": "85d5",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "76 ÷ 4 = 18",
+      "g": "lo",
+      "w": "76d4",
+      "e": {
+       "ok": "does-not-check",
+       "hi": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "45 ÷ 3 = 16",
+      "g": "hi",
+      "w": "45d3",
+      "e": {
+       "ok": "does-not-check",
+       "lo": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "96 ÷ 6 = 16",
+      "g": "ok",
+      "w": "96d6",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "88 ÷ 4 = 19",
+      "g": "lo",
+      "w": "88d4",
+      "e": {
+       "ok": "does-not-check",
+       "hi": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "36 ÷ 3 = 13",
+      "g": "hi",
+      "w": "36d3",
+      "e": {
+       "ok": "does-not-check",
+       "lo": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "80 ÷ 5 = 16",
+      "g": "ok",
+      "w": "80d5",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "42 ÷ 3 = 11",
+      "g": "lo",
+      "w": "42d3",
+      "e": {
+       "ok": "does-not-check",
+       "hi": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "48 ÷ 4 = 13",
+      "g": "hi",
+      "w": "48d4",
+      "e": {
+       "ok": "does-not-check",
+       "lo": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "84 ÷ 4 = 21",
+      "g": "ok",
+      "w": "84d4",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "66 ÷ 6 = 9",
+      "g": "lo",
+      "w": "66d6",
+      "e": {
+       "ok": "does-not-check",
+       "hi": "mixes-too-small-and-too-large"
+      }
+     },
+     {
+      "t": "92 ÷ 4 = 25",
+      "g": "hi",
+      "w": "92d4",
+      "e": {
+       "ok": "does-not-check",
+       "lo": "mixes-too-small-and-too-large"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "apart-and-together",
+   "can": "join",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 24,
+      "p": 4,
+      "s": 6,
+      "m": 28
+     },
+     {
+      "n": 30,
+      "p": 5,
+      "s": 6,
+      "m": 35
+     },
+     {
+      "n": 24,
+      "p": 3,
+      "s": 8,
+      "m": 27
+     },
+     {
+      "n": 24,
+      "p": 6,
+      "s": 4,
+      "m": 30
+     }
+    ]
+   },
+   "materials": "{m} playing cards or paper slips | paper and pencil",
+   "setup": "count out {n} and lay the rest aside",
+   "ask": "say: deal them into {p} equal piles and write down what you did | then: put the piles together again and write that down | ask: what do you see in the two lines? | then lay out {p} piles as before and ask: I will put one more on each pile; how many are there altogether now? which division takes that apart? | answer: {n} ÷ {p} = {s}, then {p} × {s} = {n} | with one more on each: {p} more, {m}; {m} ÷ {p} is one more than {s}",
+   "watch": [
+    {
+     "see": "writes two lines with ÷",
+     "means": "may describe only the piles",
+     "next": "ask: which sign tells that the piles come together?"
+    },
+    {
+     "see": "says one more in all, not one more for each pile",
+     "means": "may think of one pile",
+     "next": "put them on and ask: how many did I use?"
+    },
+    {
+     "see": "says that the second line takes back the first",
+     "means": "may see how the two hang together",
+     "next": "ask: does that work the other way round too, first ×, then ÷?"
+    }
+   ],
+   "safety": "small things: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  },
+  {
+   "id": "which-check-is-better",
+   "can": "better",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 91,
+      "d": 7,
+      "w": 12,
+      "q": 13,
+      "b": 84
+     },
+     {
+      "n": 96,
+      "d": 6,
+      "w": 15,
+      "q": 16,
+      "b": 90
+     },
+     {
+      "n": 84,
+      "d": 3,
+      "w": 27,
+      "q": 28,
+      "b": 81
+     },
+     {
+      "n": 92,
+      "d": 4,
+      "w": 22,
+      "q": 23,
+      "b": 88
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {n} ÷ {d} = {w}",
+   "ask": "say: Ana worked this out and wants to be sure. She does the same division again and gets {w} again. Leo works out {d} × {w} | ask: what does Leo find? whose check is better? why? | then: how can you get the right answer from what Leo found? | answer: {d} × {w} = {b}, not {n} | one more {d} is needed, so {q} | the same slip can happen twice on the same way; another way shows it",
+   "watch": [
+    {
+     "see": "says Ana is sure, since it came out the same twice",
+     "means": "may take the same result for a proof",
+     "next": "ask: could the same slip happen twice?"
+    },
+    {
+     "see": "divides anew to find the right answer",
+     "means": "right, but there is a shorter way",
+     "next": "ask: how far is {b} from {n}? how many {d}s is that?"
+    },
+    {
+     "see": "uses the gap to mend the answer",
+     "means": "may use × and ÷ together",
+     "next": "let your child write a wrong one for you to check"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "families": "multiplication-division-fact-families",
+  "undoing two steps": "division-facts-as-inverse-multiplication"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/lesson-8/lesson.html",
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/lesson-20/lesson.html"
+ ]
+}

@@ -1,0 +1,888 @@
+{
+ "topic": "switches-and-control",
+ "understand": {
+  "gap": "a switch is a gap that can be shut and opened again; closed: current flows; open: it stops",
+  "word": "closed means on, open means off; like a drawbridge, not like a door for people",
+  "row": "two switches in a row: both must be closed; side by side, each with its own way: one is enough",
+  "kind": "some stay as you leave them, some spring back, some are worked by a door, a float or a clock",
+  "make": "a switch makes no current and stores none",
+  "choice": "which kind fits depends on who uses it and what must never happen by mistake",
+  "touch": "most touch screens feel the finger without any gap that shuts; chips then do the switching"
+ },
+ "can": {
+  "logic": {
+   "claim": "produce",
+   "does": "works out what several switches do together"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells three ways a switch is worked"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "chooses and explains switches"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "builds a switch and tests it with no battery"
+  },
+  "design": {
+   "claim": "explain",
+   "does": "chooses switches for a user and tests the choice"
+  }
+ },
+ "errors": {
+  "open-means-on": {
+   "looks": "takes open for on",
+   "suggests": "an open door lets people through",
+   "next": "say: an open drawbridge stops the cars"
+  },
+  "needs-all": {
+   "looks": "thinks all switches must be closed, also side by side",
+   "suggests": "that is true in a row",
+   "next": "ask: is there any whole way round?"
+  },
+  "one-is-enough": {
+   "looks": "thinks one closed switch in a row is enough",
+   "suggests": "at home one switch does it",
+   "next": "walk the loop with a finger: is there still a gap?"
+  },
+  "mixes-the-kinds": {
+   "looks": "mixes up a button that springs back and a switch that stays",
+   "suggests": "both are pressed with a finger",
+   "next": "ask: what happens when you take the finger away?"
+  },
+  "a-hand-is-always-there": {
+   "looks": "overlooks that a door, a clock or a float works the switch",
+   "suggests": "one thinks of fingers",
+   "next": "ask: who or what moves it?"
+  },
+  "switch-makes-power": {
+   "looks": "thinks the switch makes or stores current",
+   "suggests": "the light comes when one presses",
+   "next": "ask: what is between the two ends of the gap: a battery, or metal?"
+  },
+  "any-switch-will-do": {
+   "looks": "does not think of the user",
+   "suggests": "it works, so it seems fine",
+   "next": "ask: what if a hand slips, or a small brother comes by?"
+  },
+  "across-the-battery": {
+   "looks": "would join the two ends of the battery with the switch",
+   "suggests": "it also closes something",
+   "next": "say: never; no lamp in the way: it gets hot and can burn"
+  }
+ },
+ "lines": {
+  "lmp": "a drawing: battery, lamp and switches. is the lamp lit?",
+  "lmp.l": "there is one whole way round",
+  "lmp.d": "every way round has a gap",
+  "lmp.row": "in a row there is one way only: a single open switch stops it",
+  "lmp.side": "side by side each switch has its own way: one closed switch is enough",
+  "lmp.mix": "A must be closed, and B or C as well",
+  "knd": "how is this switch worked?",
+  "knd.p": "a spring opens or lets go as soon as the finger is gone",
+  "knd.s": "it clicks into place and waits until somebody changes it",
+  "knd.n": "a door, water, a lid, warmth or a clock moves it",
+  "swf.word": "what about the lamp?",
+  "swf.word.why": "open means a gap, like an open drawbridge",
+  "swf.where": "does it still work?",
+  "swf.where.why": "the whole loop runs or the whole loop stops",
+  "swf.make": "what does it really do?",
+  "swf.make.why": "battery or outlet drive the current, the switch lets it pass",
+  "swf.saw": "which switch fits?",
+  "swf.saw.why": "the spring opens it as soon as the hand is gone",
+  "swf.read": "which switch is a nuisance?",
+  "swf.read.why": "your finger would have to stay there the whole hour",
+  "swf.press": "why two?",
+  "swf.press.why": "two in a row, and each needs a hand",
+  "swf.bus": "how are they joined?",
+  "swf.bus.why": "one closed switch is enough, so each has its own way",
+  "swf.plan": "what do you say?",
+  "swf.plan.why": "closed, it is a short circuit: wire and battery get hot and can burn",
+  "swf.screen": "what notices your finger?",
+  "swf.screen.why": "a finger changes the electrical field at the glass; a chip does the switching",
+  "swf.crumb": "why?",
+  "swf.crumb.why": "metal must touch metal"
+ },
+ "tasks": [
+  {
+   "id": "lamp-on-or-off",
+   "can": "logic",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "groups": {
+     "l": "the lamp is lit",
+     "d": "the lamp is dark"
+    },
+    "items": [
+     {
+      "t": "In a row: A closed, B closed",
+      "g": "l",
+      "e": {
+       "d": "open-means-on"
+      },
+      "w": "row"
+     },
+     {
+      "t": "Side by side: A closed, B closed",
+      "g": "l",
+      "e": {
+       "d": "open-means-on"
+      },
+      "w": "side"
+     },
+     {
+      "t": "In a row: A closed, B closed, C closed",
+      "g": "l",
+      "e": {
+       "d": "open-means-on"
+      },
+      "w": "row"
+     },
+     {
+      "t": "Side by side: A closed, B closed, C closed",
+      "g": "l",
+      "e": {
+       "d": "open-means-on"
+      },
+      "w": "side"
+     },
+     {
+      "t": "A, then B and C side by side: A closed, B closed, C closed",
+      "g": "l",
+      "e": {
+       "d": "open-means-on"
+      },
+      "w": "mix"
+     },
+     {
+      "t": "Side by side: A closed, B closed, C open",
+      "g": "l",
+      "e": {
+       "d": "needs-all"
+      },
+      "w": "side"
+     },
+     {
+      "t": "A, then B and C side by side: A closed, B closed, C open",
+      "g": "l",
+      "e": {
+       "d": "needs-all"
+      },
+      "w": "mix"
+     },
+     {
+      "t": "Side by side: A closed, B open",
+      "g": "l",
+      "e": {
+       "d": "needs-all"
+      },
+      "w": "side"
+     },
+     {
+      "t": "Side by side: A closed, B open, C closed",
+      "g": "l",
+      "e": {
+       "d": "needs-all"
+      },
+      "w": "side"
+     },
+     {
+      "t": "A, then B and C side by side: A closed, B open, C closed",
+      "g": "l",
+      "e": {
+       "d": "needs-all"
+      },
+      "w": "mix"
+     },
+     {
+      "t": "Side by side: A closed, B open, C open",
+      "g": "l",
+      "e": {
+       "d": "needs-all"
+      },
+      "w": "side"
+     },
+     {
+      "t": "Side by side: A open, B closed",
+      "g": "l",
+      "e": {
+       "d": "needs-all"
+      },
+      "w": "side"
+     },
+     {
+      "t": "Side by side: A open, B closed, C closed",
+      "g": "l",
+      "e": {
+       "d": "needs-all"
+      },
+      "w": "side"
+     },
+     {
+      "t": "Side by side: A open, B closed, C open",
+      "g": "l",
+      "e": {
+       "d": "needs-all"
+      },
+      "w": "side"
+     },
+     {
+      "t": "Side by side: A open, B open, C closed",
+      "g": "l",
+      "e": {
+       "d": "needs-all"
+      },
+      "w": "side"
+     },
+     {
+      "t": "In a row: A closed, B closed, C open",
+      "g": "d",
+      "e": {
+       "l": "one-is-enough"
+      },
+      "w": "row"
+     },
+     {
+      "t": "In a row: A closed, B open",
+      "g": "d",
+      "e": {
+       "l": "one-is-enough"
+      },
+      "w": "row"
+     },
+     {
+      "t": "In a row: A closed, B open, C closed",
+      "g": "d",
+      "e": {
+       "l": "one-is-enough"
+      },
+      "w": "row"
+     },
+     {
+      "t": "In a row: A closed, B open, C open",
+      "g": "d",
+      "e": {
+       "l": "one-is-enough"
+      },
+      "w": "row"
+     },
+     {
+      "t": "A, then B and C side by side: A closed, B open, C open",
+      "g": "d",
+      "e": {
+       "l": "one-is-enough"
+      },
+      "w": "mix"
+     },
+     {
+      "t": "In a row: A open, B closed",
+      "g": "d",
+      "e": {
+       "l": "one-is-enough"
+      },
+      "w": "row"
+     },
+     {
+      "t": "In a row: A open, B closed, C closed",
+      "g": "d",
+      "e": {
+       "l": "one-is-enough"
+      },
+      "w": "row"
+     },
+     {
+      "t": "A, then B and C side by side: A open, B closed, C closed",
+      "g": "d",
+      "e": {
+       "l": "one-is-enough"
+      },
+      "w": "mix"
+     },
+     {
+      "t": "In a row: A open, B closed, C open",
+      "g": "d",
+      "e": {
+       "l": "one-is-enough"
+      },
+      "w": "row"
+     },
+     {
+      "t": "A, then B and C side by side: A open, B closed, C open",
+      "g": "d",
+      "e": {
+       "l": "one-is-enough"
+      },
+      "w": "mix"
+     },
+     {
+      "t": "In a row: A open, B open",
+      "g": "d",
+      "e": {
+       "l": "open-means-on"
+      },
+      "w": "row"
+     },
+     {
+      "t": "Side by side: A open, B open",
+      "g": "d",
+      "e": {
+       "l": "open-means-on"
+      },
+      "w": "side"
+     },
+     {
+      "t": "In a row: A open, B open, C closed",
+      "g": "d",
+      "e": {
+       "l": "one-is-enough"
+      },
+      "w": "row"
+     },
+     {
+      "t": "A, then B and C side by side: A open, B open, C closed",
+      "g": "d",
+      "e": {
+       "l": "one-is-enough"
+      },
+      "w": "mix"
+     },
+     {
+      "t": "In a row: A open, B open, C open",
+      "g": "d",
+      "e": {
+       "l": "open-means-on"
+      },
+      "w": "row"
+     },
+     {
+      "t": "Side by side: A open, B open, C open",
+      "g": "d",
+      "e": {
+       "l": "open-means-on"
+      },
+      "w": "side"
+     },
+     {
+      "t": "A, then B and C side by side: A open, B open, C open",
+      "g": "d",
+      "e": {
+       "l": "open-means-on"
+      },
+      "w": "mix"
+     }
+    ],
+    "ask": "lmp"
+   },
+   "items": 10
+  },
+  {
+   "id": "stay-spring-or-by-itself",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "groups": {
+     "p": "it works only while you press",
+     "s": "it stays as you set it",
+     "n": "no finger is needed"
+    },
+    "items": [
+     {
+      "t": "The push button of a doorbell",
+      "g": "p",
+      "e": {
+       "s": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The horn of a car",
+      "g": "p",
+      "e": {
+       "s": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "A letter on a computer keyboard",
+      "g": "p",
+      "e": {
+       "s": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The talk button of a walkie-talkie",
+      "g": "p",
+      "e": {
+       "s": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The jump button of a game controller",
+      "g": "p",
+      "e": {
+       "s": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The trigger of an electric drill",
+      "g": "p",
+      "e": {
+       "s": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The rocker that moves a car window bit by bit",
+      "g": "p",
+      "e": {
+       "s": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The number buttons of a calculator",
+      "g": "p",
+      "e": {
+       "s": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The volume button of a TV remote",
+      "g": "p",
+      "e": {
+       "s": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The buzzer button in a quiz game",
+      "g": "p",
+      "e": {
+       "s": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The lever that squirts water on a car window",
+      "g": "p",
+      "e": {
+       "s": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The usual light switch on a wall",
+      "g": "s",
+      "e": {
+       "p": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The slide on the side of a flashlight",
+      "g": "s",
+      "e": {
+       "p": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The button on a desk fan that clicks in and stays",
+      "g": "s",
+      "e": {
+       "p": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The knob that sets a fan to 1, 2 or 3",
+      "g": "s",
+      "e": {
+       "p": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The on-off slide under a toy robot",
+      "g": "s",
+      "e": {
+       "p": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The big lever that turns on a stage light",
+      "g": "s",
+      "e": {
+       "p": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The pull cord of a ceiling lamp",
+      "g": "s",
+      "e": {
+       "p": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The little slide that mutes a phone",
+      "g": "s",
+      "e": {
+       "p": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The button on a stereo that stays pressed in",
+      "g": "s",
+      "e": {
+       "p": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The turning knob of a bedside lamp",
+      "g": "s",
+      "e": {
+       "p": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The slide that turns a bike lamp on",
+      "g": "s",
+      "e": {
+       "p": "mixes-the-kinds",
+       "n": "mixes-the-kinds"
+      }
+     },
+     {
+      "t": "The light in a refrigerator",
+      "g": "n",
+      "e": {
+       "p": "a-hand-is-always-there",
+       "s": "a-hand-is-always-there"
+      }
+     },
+     {
+      "t": "The lamp in a closet, as its door slides open",
+      "g": "n",
+      "e": {
+       "p": "a-hand-is-always-there",
+       "s": "a-hand-is-always-there"
+      }
+     },
+     {
+      "t": "A pump that starts when the water rises",
+      "g": "n",
+      "e": {
+       "p": "a-hand-is-always-there",
+       "s": "a-hand-is-always-there"
+      }
+     },
+     {
+      "t": "A laptop that goes dark as its lid shuts",
+      "g": "n",
+      "e": {
+       "p": "a-hand-is-always-there",
+       "s": "a-hand-is-always-there"
+      }
+     },
+     {
+      "t": "A toaster that ends when the bread is done",
+      "g": "n",
+      "e": {
+       "p": "a-hand-is-always-there",
+       "s": "a-hand-is-always-there"
+      }
+     },
+     {
+      "t": "A timer that starts the coffee at six",
+      "g": "n",
+      "e": {
+       "p": "a-hand-is-always-there",
+       "s": "a-hand-is-always-there"
+      }
+     },
+     {
+      "t": "A dryer that stops once someone opens it",
+      "g": "n",
+      "e": {
+       "p": "a-hand-is-always-there",
+       "s": "a-hand-is-always-there"
+      }
+     },
+     {
+      "t": "The lamp inside a car while somebody gets in",
+      "g": "n",
+      "e": {
+       "p": "a-hand-is-always-there",
+       "s": "a-hand-is-always-there"
+      }
+     },
+     {
+      "t": "A kettle that shuts off when the water boils",
+      "g": "n",
+      "e": {
+       "p": "a-hand-is-always-there",
+       "s": "a-hand-is-always-there"
+      }
+     },
+     {
+      "t": "A music box lid that starts the tune as it lifts",
+      "g": "n",
+      "e": {
+       "p": "a-hand-is-always-there",
+       "s": "a-hand-is-always-there"
+      }
+     },
+     {
+      "t": "A microwave that stops as its door opens",
+      "g": "n",
+      "e": {
+       "p": "a-hand-is-always-there",
+       "s": "a-hand-is-always-there"
+      }
+     }
+    ],
+    "ask": "knd"
+   },
+   "items": 10
+  },
+  {
+   "id": "which-switch-fits",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "swf",
+    "items": [
+     {
+      "id": "word",
+      "show": "The drawing says: the switch is open.",
+      "a": "It is dark, with a gap",
+      "no": {
+       "It is lit, since the way is open": "open-means-on",
+       "It is half bright": "switch-makes-power"
+      }
+     },
+     {
+      "id": "where",
+      "show": "One loop: battery, switch, lamp. The switch moves to the other side of the lamp.",
+      "a": "Yes, a gap anywhere stops the loop",
+      "no": {
+       "No, the lamp gets the current first": "switch-makes-power",
+       "Only half, the lamp keeps glowing a bit": "switch-makes-power"
+      }
+     },
+     {
+      "id": "make",
+      "show": "Nina says: the switch makes the current, for the light comes when I press.",
+      "a": "It shuts a gap and lets current by",
+      "no": {
+       "It makes a little current each time": "switch-makes-power",
+       "It stores current till she presses": "switch-makes-power"
+      }
+     },
+     {
+      "id": "saw",
+      "show": "A saw must stop the moment a worker lets go or falls.",
+      "a": "One that works only while pressed",
+      "no": {
+       "One that stays on by itself": "any-switch-will-do",
+       "One high on the wall, out of reach": "any-switch-will-do"
+      }
+     },
+     {
+      "id": "read",
+      "show": "You want to read for an hour by a lamp.",
+      "a": "One you must keep pressed",
+      "no": {
+       "One that clicks and stays": "mixes-the-kinds",
+       "One you turn to on": "mixes-the-kinds"
+      }
+     },
+     {
+      "id": "press",
+      "show": "A big press in a factory starts only if two far apart buttons are pressed at once.",
+      "a": "Both hands are then out of the way",
+      "no": {
+       "One would not give enough current": "switch-makes-power",
+       "So that two people get work": "any-switch-will-do"
+      }
+     },
+     {
+      "id": "bus",
+      "show": "On a bus there are many stop buttons. Any of them lights the sign.",
+      "a": "Side by side",
+      "no": {
+       "In a row": "one-is-enough",
+       "Not at all, each has its own sign": "needs-all"
+      }
+     },
+     {
+      "id": "plan",
+      "show": "A plan shows a switch that joins plus and minus of the battery, with no lamp between.",
+      "a": "Never build that",
+      "no": {
+       "Fine, a switch may sit anywhere": "across-the-battery",
+       "Fine, if it is pressed only quickly": "across-the-battery"
+      }
+     },
+     {
+      "id": "screen",
+      "show": "A phone has a smooth sheet of glass and no moving button there.",
+      "a": "The glass and its fine lines feel it",
+      "no": {
+       "Under each letter a tiny gap is pressed shut": "mixes-the-kinds",
+       "The warmth of your voice": "a-hand-is-always-there"
+      }
+     },
+     {
+      "id": "crumb",
+      "show": "A crumb sits between the two metal strips of a switch. You press, and nothing happens.",
+      "a": "The gap is not shut",
+      "no": {
+       "The crumb used up the current": "switch-makes-power",
+       "The lamp has become too heavy": "switch-makes-power"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-switch-you-can-test-with-paper",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "kind": "a push button that opens again by itself",
+      "how": "fold a strip of card like a tent that is nearly flat; one foil strip under its roof, one on the base below",
+      "r": "pressed: the paper is held; let go: it slides out"
+     },
+     {
+      "kind": "a slide that stays where you leave it",
+      "how": "two foil strips on the base with a finger-wide gap; a card slider with foil under it that can bridge both",
+      "r": "slider over the gap and pressed down lightly: held at both strips; slider away: free"
+     },
+     {
+      "kind": "a switch that a door works",
+      "how": "one foil strip on the inside of a box lid, one on the rim where the lid comes down",
+      "r": "lid shut: the paper is held; lid open: it slides out"
+     }
+    ]
+   },
+   "materials": "stiff card, a small box with a lid | two or three strips of kitchen foil as wide as a finger | tape | a strip of thin paper | no battery, no lamp",
+   "setup": "the job: {kind}",
+   "ask": "your child builds; if stuck: {how} | the test: lay the thin paper strip between the two foils and pull it gently; held means the foils are pressed together: without the paper the gap would be shut; it slides means the gap is open | usual result: {r} | your child says each time: closed or open? lamp on or off? | five tries: does it work each time? change one thing | ask: who would use such a switch, and for what?",
+   "watch": [
+    {
+     "see": "says closed for on without help",
+     "means": "has the two words right",
+     "next": "ask: and what does an open drawbridge do to the cars?"
+    },
+    {
+     "see": "the button stays down",
+     "means": "the card is folded too sharply",
+     "next": "ask: what could push it up again? a second fold, a bit of sponge"
+    },
+    {
+     "see": "tape lies over the foil",
+     "means": "tape stops current",
+     "next": "ask: does metal touch metal there?"
+    },
+    {
+     "see": "wants to try it with a battery",
+     "means": "natural",
+     "next": "say: this one is tested with paper; a foil strip across a battery gets hot"
+    }
+   ],
+   "safety": "no battery near the foil: foil from one end of a battery to the other gets hot fast and can burn | blunt scissors, sitting down; foil edges can scratch | small bits: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "the-human-control-panel",
+   "can": "design",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a night lamp for somebody who wakes up in the dark",
+      "ans": "easy to find by touch, large, stays on; perhaps it glows a little"
+     },
+     {
+      "thing": "a toy digger that must stop when nobody watches",
+      "ans": "works only while pressed"
+     },
+     {
+      "thing": "a radio for a grandmother with stiff fingers",
+      "ans": "one big rocker or knob that stays, no tiny buttons"
+     },
+     {
+      "thing": "a machine that must never start by mistake",
+      "ans": "two in a row, or a cover over the button"
+     }
+    ]
+   },
+   "materials": "paper, pencil, plastic lids or folded paper as knobs",
+   "setup": "the thing to control: {thing}",
+   "ask": "your child lays and draws a control panel and writes on or off beside each part | you are the user: close your eyes or wear thick gloves, and work it by touch; your child plays the machine and does just what the switch says | ask: did it do what I wanted? what could go wrong by mistake? | for you: {ans} | your child changes one thing, and you try again",
+   "watch": [
+    {
+     "see": "asks who will use it",
+     "means": "thinks of people first",
+     "next": "ask: and what if the user cannot see?"
+    },
+    {
+     "see": "makes many buttons",
+     "means": "more looks better",
+     "next": "as the user, press the wrong one and wait"
+    },
+    {
+     "see": "forgets how to switch off",
+     "means": "starting is more fun",
+     "next": "ask: and now I want to sleep?"
+    }
+   ],
+   "safety": "paper and lids only, nothing is plugged in | small lids: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "a switch in a real loop": "the gap test in simple-circuits shows it; here foil never meets a battery",
+  "dimmers": "one line in the lesson"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Switch",
+  "https://en.wikipedia.org/wiki/Touchscreen"
+ ]
+}

@@ -22,61 +22,81 @@ status: draft
 # The Trolley Problem for Kids
 
 ## Core Idea
-The Trolley Problem is one of the most famous thought experiments in philosophy. Imagine a runaway trolley is heading toward five people on the track. You can pull a lever to switch the trolley to a different track, but there is one person on that track. Do you pull the lever? This scenario helps us explore a deep question: is it okay to cause harm to one person to save more people? There is no easy answer, and that is exactly the point.
+Blue paint runs toward five pictures. With a board you could turn it, but then it runs over one other picture: do you do it? Some say yes, because fewer are lost, and some say no, because then I do it to the one. This puzzle is famous as the **trolley problem**, and careful people still differ. It is a thought; in real danger you get away and fetch a grown-up.
 
 ## How It's Best Learned
-Present the basic scenario and have students discuss in small groups what they would do and why. Then introduce variations: What if the one person was your best friend? What if you had to push someone instead of pulling a lever? These variations help students see that their moral intuitions are more complex than they first thought. Emphasize that the goal is thinking, not finding "the" answer.
+1. Lay out six slips of paper as pictures: five here and one there.
+2. A blue strip is the paint. It comes toward the five. A ruler is the board.
+3. The rule of the thought: there is no time for anything else.
+4. Choose: ruler or no ruler? Say your strongest reason.
+5. Now give the best reason for the other way.
+6. Change just one thing. The one is your own, or there are three on each side, or you would have to throw the one into the paint as a dam.
+7. Does your answer change? Then what was it about?
+
+Stuck? Imagine that you painted the one picture.
+
+These are pictures only, and nobody gets hurt in this puzzle. In real life look for a third way, and in danger get away and fetch a grown-up.
 
 ## Common Misconceptions
-- That there is one obviously correct answer -- the Trolley Problem is famous precisely because thoughtful people disagree about it.
-- That the point is to find out what you would "really" do -- the point is to explore what makes an action right or wrong.
-- That this scenario is too dark for kids -- when presented age-appropriately, it sparks genuinely deep moral thinking.
+- You may think: five is more than one, so it is settled. What if you had to throw the one picture into the paint yourself? Many people stop there.
+- You may think: if I do nothing, I have no part in it. Others say that somebody who could help and stands by has a part too. That is about the pictures. A child who sees somebody get hurt, or keeps quiet about it, is never to blame. Tell a grown-up you trust, also much later, and the next one if the first does not help.
+- You may think: I just pick them all up. In life that is the best idea. In the thought there is no time, so that you see what matters to you.
+- You may think: people differ, so any answer will do. “I do not like blue” is a weak reason. “It is Kim’s picture” is a better one.
+- You may think: it is a test of what I would really do. It is not. In real danger you never have to choose. Get away, shout and fetch a grown-up.
 
 ## Questions
 
 ```yaml
-- question: "What is the Trolley Problem trying to help us think about?"
+- question: "Paint runs toward five pictures. A board could turn it onto one. “One spoiled picture is less than five.” What does this reason look at?"
   type: multiple-choice
   options:
-    - "How trains work"
-    - "Whether it is okay to cause harm to one person in order to save more people"
-    - "Why trolleys are dangerous"
-    - "Which person is more valuable"
+    - "whose picture it is"
+    - "how much is lost in all"
+    - "what I do and what I only let happen"
   answer: 1
-  explanation: "The Trolley Problem is designed to explore a deep moral question: is it ever right to cause harm to someone in order to prevent greater harm to others? It tests our ideas about right and wrong."
+  explanation: "It compares numbers. Another reason could be: the board would be my doing."
 
-- question: "The Trolley Problem has one correct answer that all philosophers agree on."
+- question: "Careful thinkers all agree on what one should do in this puzzle."
   type: true-false
   answer: false
-  explanation: "The Trolley Problem is famous precisely because thoughtful, reasonable people disagree about the right answer. Some say pull the lever (save more people), others say do not (causing someone's harm is always wrong). Both positions have strong reasoning behind them."
+  explanation: "Some say: turn the paint, for then fewer pictures are lost. Some say: do not, for then I do it to the one. Both sides have good reasons."
 
-- question: "In one version of the problem, pulling a lever diverts the trolley. In another version, you must physically push someone onto the track to stop it. Most people feel differently about these two versions. Why?"
+- question: "First you could turn the paint with a board, onto Kim’s picture. In the second story you would have to throw Kim’s picture into the paint as a dam. What is different?"
   type: multiple-choice
   options:
-    - "Because levers are more fun than pushing"
-    - "Because directly causing harm to someone with your hands feels morally different from redirecting a trolley, even if the outcome is the same"
-    - "Because the lever version is easier to understand"
-    - "Because the pushing version involves more people"
-  answer: 1
-  explanation: "This is one of the most important insights from the Trolley Problem: the same outcome (one person harmed to save five) feels very different depending on how directly involved you are. This reveals something interesting about how our moral intuitions work."
+    - "how many pictures are lost in the end"
+    - "whose picture it is"
+    - "what you have to do"
+  answer: 2
+  explanation: "One picture is lost both times, and it is Kim’s both times. But now you would use it as a tool. Many people feel that this is not the same."
 
-- question: "The point of the Trolley Problem is to find out what you would actually do in real life."
+- question: "In a real emergency a child has to choose who gets hurt."
   type: true-false
   answer: false
-  explanation: "The Trolley Problem is not about predicting real behavior. It is a tool for exploring moral principles: What makes an action right or wrong? Do outcomes matter most, or do the means matter too? It helps us understand our own moral thinking."
+  explanation: "Never. A child gets away, shouts, calls 911 and fetches a grown-up. The puzzle is only a thought."
 
-- question: "What would you do in the Trolley Problem and why? Is there any variation that would change your answer?"
+- question: "Would you turn the paint? Give your reason, and the best reason for the other side."
   type: short-answer
-  answer: "A good answer states a choice with reasoning. For example: 'I would pull the lever because saving five people is better than saving one, even though it is sad that one person is harmed. But if I had to physically push someone, I am not sure I could do it, even though the math is the same. That makes me wonder whether the rightness of an action depends on more than just the outcome.'"
-  explanation: "A strong answer takes a position with reasons and shows awareness that the problem is genuinely difficult. Bonus points for noticing how variations change their intuition, which demonstrates philosophical depth."
+  answer: "I would turn it, for then four more pictures are saved. Somebody else could say: Kim’s picture was safe, and nobody asked Kim."
+  explanation: "Both reasons are real ones. Which one you find stronger is up to you."
 ```
 
 ## Explainer
 
-Here is one of the most famous thought experiments ever created. Picture this: a runaway trolley is speeding down a track toward **five people** who are stuck and cannot move. You are standing next to a lever. If you pull the lever, the trolley will switch to a different track -- but there is **one person** on that track. If you do nothing, five people are harmed. If you pull the lever, one person is harmed. **What do you do?**
+Five pictures lie in the yard to dry. A bucket tips over, and blue paint runs toward them. Beside you lies a board. If you put it down, the paint runs to the other side. There lies one picture, Kim’s. There is no time for anything else.
 
-Many people say they would pull the lever. Their reasoning is: one person being harmed is terrible, but five people being harmed is worse. The numbers matter. Philosophers call this **consequentialism** -- judging actions by their outcomes. Under this thinking, pulling the lever is the right thing to do because it leads to the least total harm.
+Ben says, “Turn it. One is less than five.”
 
-But now consider a different version. Instead of a lever, the only way to stop the trolley is to push a large person off a bridge and onto the track. The outcome is exactly the same: one person is harmed to save five. But most people feel very differently about this version. **Pushing someone feels wrong** in a way that pulling a lever does not, even though the math is identical. Why is that? Some philosophers say it is because there is a moral difference between **redirecting a threat** and **directly using a person as a tool**. They say that some actions are wrong regardless of the outcome.
+Ana says, “No. The paint is nobody’s doing, but the board would be mine. And nobody has asked Kim.”
 
-This is what makes the Trolley Problem so powerful: it reveals a **tension inside our own moral thinking**. We care about outcomes (saving more people is better), but we also care about how those outcomes are achieved (directly harming someone feels different from redirecting harm). Both of these moral instincts seem right, and yet they conflict. **The Trolley Problem does not have a final answer -- it has a permanently interesting question.** And every time you wrestle with it, you get better at understanding what you really believe about right and wrong.
+Both have a good reason. That is what makes it hard.
+
+Now change one thing. The numbers stay the same, but you would have to throw Kim’s picture into the paint as a dam. Many who said yes before now say no. So it is not only about the count.
+
+You can change other things too: how many pictures there are, whose they are, or how sure it is.
+
+Puzzles of this shape were made famous by the thinker Philippa Foot in 1967. She told of a runaway tram, which Americans call a trolley. Judith Jarvis Thomson later gave the puzzle its name, the **trolley problem**. People still differ about it.
+
+What is it good for? You find out what matters to you, in peace, with nobody in trouble.
+
+In real life there is mostly a third way: pick up the pictures or call somebody. And in real danger you never have to choose who gets hurt. Get away, shout, call 911 and fetch a grown-up.

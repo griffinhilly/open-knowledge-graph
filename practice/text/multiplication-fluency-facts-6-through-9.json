@@ -1,0 +1,96 @@
+{
+ "title": "Facts from 6 to 9",
+ "intro": "Your child is learning the ten facts with both numbers from 6 to 9. Sure comes first, and quick comes with coming back to them.",
+ "errors": {
+  "adds-instead": {
+   "means": "Your child gave the sum of the two numbers, such as 9 for 3 × 6. They may add the numbers in sight.",
+   "next": "Draw 3 rows with 6 dots in each. Ask, \"Is that 9 dots?\""
+  },
+  "one-group-off": {
+   "means": "Your child had one group too many or too few, such as 32 or 16 for 3 × 8. They may lose track of the groups while counting on.",
+   "next": "Write the total so far after each group. Then count the groups."
+  },
+  "takes-a-neighbor": {
+   "means": "Your child said \"right\" to a product that belongs to another fact, such as 54 for 7 × 8. They may know the number from the table, but not whose it is.",
+   "next": "Start from a fact your child is sure of and go one step."
+  },
+  "doubts-a-right-one": {
+   "means": "Your child said \"not right\" to a right product. It may be a guess, or they may remember a neighbor.",
+   "next": "Work it out from a near fact."
+  }
+ },
+ "tasks": {
+  "ten-hard-facts": {
+   "title": "Ten hard facts",
+   "about": "This checks whether your child can work out products of 6 to 9."
+  },
+  "right-or-a-neighbor": {
+   "title": "Right or a neighbor",
+   "about": "This checks whether your child can tell a right product from that of a neighbor."
+  },
+  "two-roads-to-one-fact": {
+   "title": "Two roads, one fact",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Write {f} = ?",
+   "say": "\"Pretend that you do not know it.\" \"Find it from a smaller fact with two equal numbers.\" \"Then find it from a larger one.\" \"Draw both. What do you add? What do you cut off?\" Ask, \"Do both end at the same number?\" Answer: {t}. From below: {lo}. From above: {hi}. {n} is the same fact.",
+   "watch": [
+    {
+     "see": "Adds or cuts off whole rows of the right size.",
+     "means": "Your child may see how neighbors hang together.",
+     "next": "Ask, \"Which road is easier for you? Why?\""
+    },
+    {
+     "see": "Adds the other number on the way up, or takes away the other one on the way down.",
+     "means": "This is the usual slip on this road.",
+     "next": "Draw the square and add one row. Ask, \"How long is that row?\""
+    },
+    {
+     "see": "Does not know the equal-number facts yet.",
+     "means": "Then start there.",
+     "next": "Work out 6 × 6 from 5 × 6, then go on."
+    }
+   ]
+  },
+  "whose-number-is-it": {
+   "title": "Whose number is it",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {a} and {b} side by side, large.",
+   "say": "\"People often mix up these two.\" Ask, \"Which fact with 6, 7, 8 or 9 makes {a}? Which makes {b}? How can you be sure?\" \"Find something to keep them apart: a way there, a drawing, a line you make up.\" Answer: {x}, {y}. Try it again tomorrow.",
+   "watch": [
+    {
+     "see": "Proves each one from a near fact.",
+     "means": "Your child may not have to rely on memory alone.",
+     "next": "Ask, \"Can you turn the fact round? Is there another fact with the same product?\""
+    },
+    {
+     "see": "Swaps the two.",
+     "means": "This is very common, since they stand close together.",
+     "next": "Work out one from a sure fact, and the other follows."
+    },
+    {
+     "see": "Makes up a rhyme or a story.",
+     "means": "That is fine if it leads to the right one.",
+     "next": "Ask your child to tell it to you again tomorrow."
+    },
+    {
+     "see": "Names another true fact, such as 3 × 21 for 63.",
+     "means": "It is right, though not asked for.",
+     "next": "Say, \"True. Now with numbers from 6 to 9.\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "right": "Is this right? Find a way to be sure. Tap one. Then tap the check mark.",
+  "right.f66": "6 × 6 is 36: 5 × 6 = 30, and one more 6.",
+  "right.f67": "6 × 7 is 42, and so is 7 × 6: 6 × 6 = 36, and one more 6.",
+  "right.f68": "6 × 8 is 48, and so is 8 × 6: 3 × 8 = 24, and double that.",
+  "right.f69": "6 × 9 is 54, and so is 9 × 6: 6 × 10 = 60, take away one 6.",
+  "right.f77": "7 × 7 is 49: 5 × 7 = 35, and 2 × 7 = 14 more.",
+  "right.f78": "7 × 8 is 56, and so is 8 × 7: 7 × 7 = 49, and one more 7.",
+  "right.f79": "7 × 9 is 63, and so is 9 × 7: 7 × 10 = 70, take away one 7.",
+  "right.f88": "8 × 8 is 64: 4 × 8 = 32, and double that.",
+  "right.f89": "8 × 9 is 72, and so is 9 × 8: 8 × 10 = 80, take away one 8.",
+  "right.f99": "9 × 9 is 81: 9 × 10 = 90, take away one 9."
+ }
+}

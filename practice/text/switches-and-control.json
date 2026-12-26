@@ -1,0 +1,137 @@
+{
+ "title": "Switches and control",
+ "intro": "Your child is learning that a switch is a gap that can be shut and opened again. Closed, current flows, and open, it stops.",
+ "errors": {
+  "open-means-on": {
+   "means": "An open door lets people through, so your child may take open for on.",
+   "next": "Say, \"An open drawbridge stops the cars.\""
+  },
+  "needs-all": {
+   "means": "That is true in a row, so your child may think all switches must be closed, also side by side.",
+   "next": "Ask, \"Is there any whole way round?\""
+  },
+  "one-is-enough": {
+   "means": "At home one switch does it, so your child may think one closed switch in a row is enough.",
+   "next": "Walk the loop with a finger and ask, \"Is there still a gap?\""
+  },
+  "mixes-the-kinds": {
+   "means": "Both are pressed with a finger, so your child may mix up a button that springs back and a switch that stays.",
+   "next": "Ask, \"What happens when you take the finger away?\""
+  },
+  "a-hand-is-always-there": {
+   "means": "One thinks of fingers, so your child may overlook that a door, a clock or a float works the switch.",
+   "next": "Ask, \"Who or what moves it?\""
+  },
+  "switch-makes-power": {
+   "means": "The light comes when one presses, so your child may think the switch makes or stores current.",
+   "next": "Ask, \"What is between the two ends of the gap: a battery, or metal?\""
+  },
+  "any-switch-will-do": {
+   "means": "It works, so it seems fine, and your child may not think of the user.",
+   "next": "Ask, \"What if a hand slips, or a small brother comes by?\""
+  },
+  "across-the-battery": {
+   "means": "It also closes something, so your child may want to join the two ends of the battery with the switch.",
+   "next": "Say, \"Never. With no lamp in the way it gets hot and can burn.\""
+  }
+ },
+ "tasks": {
+  "lamp-on-or-off": {
+   "title": "Lamp on or off?",
+   "about": "This checks, on described drawings, whether your child can tell when a lamp with two or three switches is lit."
+  },
+  "stay-spring-or-by-itself": {
+   "title": "Stay, spring or by itself?",
+   "about": "This checks whether your child can tell how a switch is worked."
+  },
+  "which-switch-fits": {
+   "title": "Which switch fits?",
+   "about": "This checks whether your child can say what a switch does and which kind suits a job."
+  },
+  "a-switch-you-can-test-with-paper": {
+   "title": "Test a switch with paper",
+   "materials": "Stiff card, a small box with a lid, two or three strips of kitchen foil as wide as a finger, tape and a strip of thin paper. Use no battery and no lamp.",
+   "setup": "The job: {kind}.",
+   "say": "Your child builds. If stuck, say, \"Try this: {how}.\" Test it: lay the thin paper strip between the two foils and pull gently. Held means the foils are pressed together: without the paper, the gap would be shut. Sliding means it is open. Usual result: {r}. Ask each time, \"Closed or open? Lamp on or off?\" Try five times, change one thing, and ask, \"Who would use such a switch, and for what?\"",
+   "watch": [
+    {
+     "see": "Says closed for on without help.",
+     "means": "Your child has the two words right.",
+     "next": "Ask, \"And what does an open drawbridge do to the cars?\""
+    },
+    {
+     "see": "The button stays down.",
+     "means": "The card is folded too sharply.",
+     "next": "Ask, \"What could push it up again?\" A second fold or a bit of sponge can."
+    },
+    {
+     "see": "Tape lies over the foil.",
+     "means": "Tape stops current.",
+     "next": "Ask, \"Does metal touch metal there?\""
+    },
+    {
+     "see": "Wants to try it with a battery.",
+     "means": "That is natural.",
+     "next": "Say, \"This one is tested with paper. A foil strip across a battery gets hot.\""
+    }
+   ],
+   "safety": "Keep every battery away from the foil: foil from one end of a battery to the other gets hot fast and can burn. Use blunt scissors, sitting down. Foil edges can scratch. Small bits are a choking risk for a child under 3 or one who mouths things."
+  },
+  "the-human-control-panel": {
+   "title": "The human control panel",
+   "materials": "Paper, a pencil, and plastic lids or folded paper as knobs.",
+   "setup": "The thing to control: {thing}.",
+   "say": "Your child lays and draws a control panel and writes on or off beside each part. You are the user: close your eyes or wear thick gloves and work it by touch. Your child plays the machine and does just what the switch says. Ask, \"Did it do what I wanted? What could go wrong by mistake?\" For you: {ans}. Your child changes one thing, and you try again.",
+   "watch": [
+    {
+     "see": "Asks who will use it.",
+     "means": "Your child thinks of people first.",
+     "next": "Ask, \"And what if the user cannot see?\""
+    },
+    {
+     "see": "Makes many buttons.",
+     "means": "More looks better.",
+     "next": "As the user, press the wrong one and wait."
+    },
+    {
+     "see": "Forgets how to switch off.",
+     "means": "Starting is more fun.",
+     "next": "Ask, \"And now I want to sleep?\""
+    }
+   ],
+   "safety": "Use paper and lids only: nothing is plugged in. Small lids are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "lmp": "In this drawing there is a battery, a lamp and switches. Is the lamp lit? Tap one. Then tap the check mark.",
+  "lmp.l": "There is one whole way round.",
+  "lmp.d": "Every way round has a gap.",
+  "lmp.row": "In a row there is one way only, so a single open switch stops it.",
+  "lmp.side": "Side by side each switch has its own way, so one closed switch is enough.",
+  "lmp.mix": "A must be closed, and B or C as well.",
+  "knd": "How is this switch worked? Tap one. Then tap the check mark.",
+  "knd.p": "A spring opens it or lets go as soon as the finger is gone.",
+  "knd.s": "It clicks into place and waits until somebody changes it.",
+  "knd.n": "A door, water, a lid, warmth or a clock moves it.",
+  "swf.word": "What about the lamp? Tap one. Then tap the check mark.",
+  "swf.word.why": "Open means a gap, like an open drawbridge.",
+  "swf.where": "Does it still work? Tap one. Then tap the check mark.",
+  "swf.where.why": "The whole loop runs or the whole loop stops.",
+  "swf.make": "What does it really do? Tap one. Then tap the check mark.",
+  "swf.make.why": "The battery or outlet drives the current, and the switch lets it pass.",
+  "swf.saw": "Which switch fits? Tap one. Then tap the check mark.",
+  "swf.saw.why": "The spring opens it as soon as the hand is gone.",
+  "swf.read": "Which switch is a nuisance? Tap one. Then tap the check mark.",
+  "swf.read.why": "Your finger would have to stay there the whole hour.",
+  "swf.press": "Why two buttons? Tap one. Then tap the check mark.",
+  "swf.press.why": "They are two in a row, and each needs a hand.",
+  "swf.bus": "How are they joined? Tap one. Then tap the check mark.",
+  "swf.bus.why": "One closed switch is enough, so each has its own way.",
+  "swf.plan": "What do you say? Tap one. Then tap the check mark.",
+  "swf.plan.why": "Closed, it is a short circuit. Wire and battery get hot and can burn.",
+  "swf.screen": "What notices your finger? Tap one. Then tap the check mark.",
+  "swf.screen.why": "A finger changes the electrical field at the glass, and a chip does the switching.",
+  "swf.crumb": "Why does nothing happen? Tap one. Then tap the check mark.",
+  "swf.crumb.why": "Metal must touch metal."
+ }
+}

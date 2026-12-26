@@ -1,0 +1,196 @@
+{
+ "title": "Feet and meters",
+ "intro": "Your child is learning to measure long things in feet and meters. A meter is a bit more than 3 feet.",
+ "errors": {
+  "takes-ten-for-a-foot": {
+   "means": "Your child may think that units always change at ten.",
+   "next": "Count the inches on a ruler of one foot."
+  },
+  "takes-a-hundred-for-a-foot": {
+   "means": "Your child may be thinking of a meter with its 100 centimeters.",
+   "next": "Ask, \"How many inches are on the ruler?\""
+  },
+  "adds-the-two-numbers": {
+   "means": "Your child may not be looking at the units.",
+   "next": "Lay one ruler for each foot, then the inches."
+  },
+  "leaves-the-inches-out": {
+   "means": "Your child may be forgetting the rest.",
+   "next": "Ask, \"What comes after the last full foot?\""
+  },
+  "one-foot-off": {
+   "means": "Your child may be losing one while counting by twelves.",
+   "next": "Count aloud: 12, 24, 36."
+  },
+  "goes-by-the-larger-number": {
+   "means": "Your child may not be looking at the units.",
+   "next": "Ask, \"Which steps are longer?\""
+  },
+  "thinks-a-meter-always-wins": {
+   "means": "Your child may only know that a meter is longer than a foot.",
+   "next": "Count 3 feet for each meter. Ask, \"Which way is longer?\""
+  },
+  "takes-the-foot-for-longer": {
+   "means": "Your child may be mixing up which unit is larger.",
+   "next": "Lay a ruler of one foot along a meter."
+  },
+  "takes-them-for-the-same": {
+   "means": "Your child may be seeing only the equal numbers.",
+   "next": "Show one of each on the floor."
+  },
+  "does-not-compare": {
+   "means": "Your child may not be working out either of them.",
+   "next": "Count 3 feet for each meter."
+  },
+  "does-not-know-the-link": {
+   "means": "Your child may not know yet how many go into one.",
+   "next": "Say the link first: how many of the small ones make one large one?"
+  }
+ },
+ "tasks": {
+  "feet-and-a-few-inches": {
+   "title": "Feet and a few inches",
+   "about": "This checks whether your child can change feet and inches into inches."
+  },
+  "feet-or-meters": {
+   "title": "Which is longer?",
+   "about": "This checks whether your child can tell which of two lengths is longer when the units differ."
+  },
+  "one-way-two-numbers": {
+   "title": "One way, two numbers",
+   "materials": "A tape measure or yardstick with feet, one with meters, and paper.",
+   "setup": "Choose {x}. To get ready, {h}.",
+   "say": "Ask first, \"How many feet will it be?\" Write it down. Your child measures in whole feet and the inches left over. Ask, \"Will the number of meters be larger or smaller? About how large?\" Then measure in meters and the centimeters left over. The numbers are your own. The feet are a little more than 3 times the meters.",
+   "watch": [
+    {
+     "see": "Says fewer meters, because each is longer.",
+     "means": "Your child sees how unit and number go together.",
+     "next": "Ask, \"And in inches?\""
+    },
+    {
+     "see": "Expects more meters.",
+     "means": "Your child may link the larger unit with the larger number.",
+     "next": "Lay 3 one-foot rulers along the meter."
+    },
+    {
+     "see": "Moves the ruler and leaves a gap.",
+     "means": "The length comes out too small.",
+     "next": "Mark the end with a finger or a pencil before you move it."
+    },
+    {
+     "see": "Gets two numbers that do not fit together.",
+     "means": "One of the two has a slip.",
+     "next": "Measure again and ask, \"Did it start at 0 both times?\""
+    }
+   ],
+   "safety": "A metal tape can snap back, so a grown-up lets it in slowly. Measure on a clear floor, not on stairs."
+  },
+  "say-it-so-that-i-can-see-it": {
+   "title": "Say it so I can see it",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {w}",
+   "say": "Say, \"That is true, but hard to picture.\" Ask, \"How could you say it better? How do you find the number?\" Then your child writes one like it for you. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Takes a longer unit and shares into groups.",
+     "means": "Your child knows the link and what it is good for.",
+     "next": "Ask, \"When would the small unit be better?\""
+    },
+    {
+     "see": "Takes a longer unit and keeps the number.",
+     "means": "Your child may think that only the word changes.",
+     "next": "Ask, \"How long would that be? Show it.\""
+    },
+    {
+     "see": "Adds groups until it fits.",
+     "means": "That is a good way too.",
+     "next": "Write how many groups so far, {k} each time."
+    },
+    {
+     "see": "Says that nothing is wrong.",
+     "means": "That is true: it is right, only hard to picture.",
+     "next": "Ask, \"Could you show me how long that is?\""
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  }
+ },
+ "lines": {
+  "mix.f7i11": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f7i11.why": "7 × 12 = 84, and 11 more is 95.",
+  "mix.f7i5": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f7i5.why": "7 × 12 = 84, and 5 more is 89.",
+  "mix.f7i1": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f7i1.why": "7 × 12 = 84, and 1 more is 85.",
+  "mix.f6i3": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f6i3.why": "6 × 12 = 72, and 3 more is 75.",
+  "mix.f5i1": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f5i1.why": "5 × 12 = 60, and 1 more is 61.",
+  "mix.f3i4": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f3i4.why": "3 × 12 = 36, and 4 more is 40.",
+  "mix.f2i3": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f2i3.why": "2 × 12 = 24, and 3 more is 27.",
+  "mix.f6i6": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f6i6.why": "6 × 12 = 72, and 6 more is 78.",
+  "mix.f6i2": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f6i2.why": "6 × 12 = 72, and 2 more is 74.",
+  "mix.f1i5": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f1i5.why": "1 × 12 = 12, and 5 more is 17.",
+  "mix.f5i9": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f5i9.why": "5 × 12 = 60, and 9 more is 69.",
+  "mix.f4i5": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f4i5.why": "4 × 12 = 48, and 5 more is 53.",
+  "mix.f7i9": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f7i9.why": "7 × 12 = 84, and 9 more is 93.",
+  "mix.f7i3": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f7i3.why": "7 × 12 = 84, and 3 more is 87.",
+  "mix.f6i10": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f6i10.why": "6 × 12 = 72, and 10 more is 82.",
+  "mix.f1i8": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f1i8.why": "1 × 12 = 12, and 8 more is 20.",
+  "mix.f4i7": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f4i7.why": "4 × 12 = 48, and 7 more is 55.",
+  "mix.f2i9": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f2i9.why": "2 × 12 = 24, and 9 more is 33.",
+  "mix.f5i7": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f5i7.why": "5 × 12 = 60, and 7 more is 67.",
+  "mix.f5i11": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f5i11.why": "5 × 12 = 60, and 11 more is 71.",
+  "mix.f3i8": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f3i8.why": "3 × 12 = 36, and 8 more is 44.",
+  "mix.f6i1": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f6i1.why": "6 × 12 = 72, and 1 more is 73.",
+  "mix.f7i4": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f7i4.why": "7 × 12 = 84, and 4 more is 88.",
+  "mix.f1i2": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f1i2.why": "1 × 12 = 12, and 2 more is 14.",
+  "mix.f3i3": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f3i3.why": "3 × 12 = 36, and 3 more is 39.",
+  "mix.f4i4": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f4i4.why": "4 × 12 = 48, and 4 more is 52.",
+  "mix.f6i8": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f6i8.why": "6 × 12 = 72, and 8 more is 80.",
+  "mix.f1i1": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f1i1.why": "1 × 12 = 12, and 1 more is 13.",
+  "mix.f5i10": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f5i10.why": "5 × 12 = 60, and 10 more is 70.",
+  "mix.f7i6": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f7i6.why": "7 × 12 = 84, and 6 more is 90.",
+  "mix.f4i10": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f4i10.why": "4 × 12 = 48, and 10 more is 58.",
+  "mix.f2i11": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f2i11.why": "2 × 12 = 24, and 11 more is 35.",
+  "mix.f4i3": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f4i3.why": "4 × 12 = 48, and 3 more is 51.",
+  "mix.f3i2": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f3i2.why": "3 × 12 = 36, and 2 more is 38.",
+  "mix.f6i7": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f6i7.why": "6 × 12 = 72, and 7 more is 79.",
+  "mix.f2i2": "How many inches is that? Tap one. Then tap the check mark.",
+  "mix.f2i2.why": "2 × 12 = 24, and 2 more is 26.",
+  "far": "Which one is longer? Tap one. Then tap the check mark.",
+  "far.first": "A meter is a little more than 3 feet. With that, the first one is longer.",
+  "far.second": "A meter is a little more than 3 feet. With that, the second one is longer.",
+  "far.same": "These are two names for one length: 12 inches make a foot, 3 feet a yard, 100 centimeters a meter."
+ }
+}

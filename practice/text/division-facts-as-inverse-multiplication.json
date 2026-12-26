@@ -1,0 +1,161 @@
+{
+ "title": "Dividing undoes multiplying",
+ "intro": "Your child is learning that multiplying and dividing by the same number undo each other, so a times fact can answer a division. Nothing is divided by 0.",
+ "errors": {
+  "one-off": {
+   "means": "It may be a slip in the fact.",
+   "next": "Put the answer in and work the line out together."
+  },
+  "uses-the-sign-it-sees": {
+   "means": "Your child may not be looking at which number is missing.",
+   "next": "Put the answer in the gap and read the line aloud. Ask, \"Is it true?\""
+  },
+  "does-the-step-again": {
+   "means": "Your child may be looking for a match and not for the way back.",
+   "next": "Try it with the number 6. For a divide step, use 6 times that number, such as 18 for divide by 3. Ask, \"Are you back?\""
+  },
+  "mixes-the-two-pairs": {
+   "means": "Your child may know that the number gets smaller, but not which step does it.",
+   "next": "Try it with the number 6. For a divide step, use 6 times that number, such as 18 for divide by 3. Ask, \"Are you back?\""
+  },
+  "puts-two-steps-together-wrongly": {
+   "means": "Your child may be putting two steps together by the wrong rule.",
+   "next": "Do both steps with the number 1 and ask, \"Where do you land?\""
+  },
+  "undoes-one-step-only": {
+   "means": "Your child may be forgetting the other step.",
+   "next": "Walk back step by step and ask, \"Are you home?\""
+  }
+ },
+ "tasks": {
+  "what-was-divided": {
+   "title": "What was divided?",
+   "about": "This checks whether your child can find the number that was divided."
+  },
+  "one-step-back": {
+   "title": "One step back",
+   "about": "This checks whether your child can name the one step that undoes one step or two."
+  },
+  "mind-reader": {
+   "title": "Mind reader",
+   "materials": "You need nothing but your heads.",
+   "setup": "You think of a number from 2 to 10 and keep it to yourself.",
+   "say": "Multiply your number by {a} in your head, then the result by {b}. Tell your child only the last number. Say, \"Tell me the number I thought of.\" After three rounds ask, \"What is your trick? Is there a way in one step?\" Then change places. Example: you think of 7, then {x}, then {y}. Back: {y} ÷ {p} = 7.",
+   "watch": [
+    {
+     "see": "Divides by {b} and then by {a}.",
+     "means": "That is a right way back, last step first.",
+     "next": "Ask, \"Can one division do both?\""
+    },
+    {
+     "see": "Divides by {p} at once.",
+     "means": "Your child may see that the two steps together are times {p}.",
+     "next": "Ask, \"What if I also added 1 at the end?\""
+    },
+    {
+     "see": "Adds {a} and {b} and divides by that.",
+     "means": "Your child may think that two steps add up.",
+     "next": "Try it on a small number together, such as 2."
+    },
+    {
+     "see": "Tries numbers until one fits.",
+     "means": "That works, but it is slow.",
+     "next": "Write the steps with arrows and draw the arrows back."
+    }
+   ]
+  },
+  "can-you-undo-it": {
+   "title": "Can you undo it?",
+   "materials": "You need paper and a pencil.",
+   "setup": "Draw an arrow from left to right and write this step over it: {x}.",
+   "say": "Say, \"Think of a number from 4 to 10 and do this step.\" Ask, \"Which step brings you back?\" Then do the same with this: {z}. Try it with two different numbers. Answer: {x} is undone by this: {y}. For {z}: {a}.",
+   "watch": [
+    {
+     "see": "Undoes times by taking away.",
+     "means": "Your child may think that taking away undoes everything.",
+     "next": "Try it with a number and ask, \"Do you land where you began?\""
+    },
+    {
+     "see": "Tests it with one number only.",
+     "means": "One number may fit by chance.",
+     "next": "Ask for a second one."
+    },
+    {
+     "see": "Puts it in words of their own, such as go back the same way.",
+     "means": "Your child may have the idea.",
+     "next": "Ask, \"What is the way back from putting on socks, then shoes?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "undo.x3": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.x3.why": "6 × 3 = 18, and 18 ÷ 3 = 6.",
+  "undo.d3": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.d3.why": "18 ÷ 3 = 6, and 6 × 3 = 18.",
+  "undo.p3": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.p3.why": "6 + 3 = 9, and 9 − 3 = 6.",
+  "undo.x4": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.x4.why": "6 × 4 = 24, and 24 ÷ 4 = 6.",
+  "undo.d4": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.d4.why": "24 ÷ 4 = 6, and 6 × 4 = 24.",
+  "undo.p4": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.p4.why": "6 + 4 = 10, and 10 − 4 = 6.",
+  "undo.x5": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.x5.why": "6 × 5 = 30, and 30 ÷ 5 = 6.",
+  "undo.d5": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.d5.why": "30 ÷ 5 = 6, and 6 × 5 = 30.",
+  "undo.p5": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.p5.why": "6 + 5 = 11, and 11 − 5 = 6.",
+  "undo.x6": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.x6.why": "6 × 6 = 36, and 36 ÷ 6 = 6.",
+  "undo.d6": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.d6.why": "36 ÷ 6 = 6, and 6 × 6 = 36.",
+  "undo.p6": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.p6.why": "6 + 6 = 12, and 12 − 6 = 6.",
+  "undo.x7": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.x7.why": "6 × 7 = 42, and 42 ÷ 7 = 6.",
+  "undo.d7": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.d7.why": "42 ÷ 7 = 6, and 6 × 7 = 42.",
+  "undo.p7": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.p7.why": "6 + 7 = 13, and 13 − 7 = 6.",
+  "undo.x8": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.x8.why": "6 × 8 = 48, and 48 ÷ 8 = 6.",
+  "undo.d8": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.d8.why": "48 ÷ 8 = 6, and 6 × 8 = 48.",
+  "undo.p8": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.p8.why": "6 + 8 = 14, and 14 − 8 = 6.",
+  "undo.xx23": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.xx23.why": "Times 2 and times 3 make times 6: 7 × 2 = 14, 14 × 3 = 42, 42 ÷ 6 = 7.",
+  "undo.pp23": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.pp23.why": "Adding 2 and 3 adds 5 in all.",
+  "undo.xx24": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.xx24.why": "Times 2 and times 4 make times 8: 7 × 2 = 14, 14 × 4 = 56, 56 ÷ 8 = 7.",
+  "undo.pp24": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.pp24.why": "Adding 2 and 4 adds 6 in all.",
+  "undo.xx25": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.xx25.why": "Times 2 and times 5 make times 10: 7 × 2 = 14, 14 × 5 = 70, 70 ÷ 10 = 7.",
+  "undo.pp25": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.pp25.why": "Adding 2 and 5 adds 7 in all.",
+  "undo.xx33": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.xx33.why": "Times 3 and times 3 make times 9: 7 × 3 = 21, 21 × 3 = 63, 63 ÷ 9 = 7.",
+  "undo.pp33": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.pp33.why": "Adding 3 and 3 adds 6 in all.",
+  "undo.xx34": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.xx34.why": "Times 3 and times 4 make times 12: 7 × 3 = 21, 21 × 4 = 84, 84 ÷ 12 = 7.",
+  "undo.pp34": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.pp34.why": "Adding 3 and 4 adds 7 in all.",
+  "undo.xx35": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.xx35.why": "Times 3 and times 5 make times 15: 7 × 3 = 21, 21 × 5 = 105, 105 ÷ 15 = 7.",
+  "undo.pp35": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.pp35.why": "Adding 3 and 5 adds 8 in all.",
+  "undo.xx45": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.xx45.why": "Times 4 and times 5 make times 20: 7 × 4 = 28, 28 × 5 = 140, 140 ÷ 20 = 7.",
+  "undo.pp45": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.pp45.why": "Adding 4 and 5 adds 9 in all.",
+  "undo.xx26": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.xx26.why": "Times 2 and times 6 make times 12: 7 × 2 = 14, 14 × 6 = 84, 84 ÷ 12 = 7.",
+  "undo.pp26": "Which one step brings you back to your number? Tap one. Then tap the check mark.",
+  "undo.pp26.why": "Adding 2 and 6 adds 8 in all."
+ }
+}

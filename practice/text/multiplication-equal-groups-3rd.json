@@ -1,0 +1,120 @@
+{
+ "title": "When times fits a story",
+ "intro": "Your child is learning that one × gives the total only when all groups have the same number. So they ask first: is it really the same number each time?",
+ "errors": {
+  "follows-the-word": {
+   "means": "Your child took the sign that one word seems to call for. They may go by a word and not by what happens.",
+   "next": "Draw the story, then choose."
+  },
+  "chooses-another-way": {
+   "means": "Your child took a sign that does not fit the story. They may choose before picturing the story.",
+   "next": "Ask, \"Will the answer be larger or smaller than the numbers? Why?\""
+  },
+  "overlooks-a-different-group": {
+   "means": "Your child said yes, though the groups are not the same size. They may multiply whenever there are groups.",
+   "next": "Draw each group. Ask, \"Are they all the same?\""
+  },
+  "overlooks-the-loose-ones": {
+   "means": "Your child said yes, though some stand outside the groups. They may stop reading after the groups.",
+   "next": "Ask, \"Does your × count everything in the story?\""
+  },
+  "does-not-miss-a-number": {
+   "means": "Your child said yes, though a number is not told. They may take \"each\" for the same number.",
+   "next": "Ask, \"Which two numbers would you multiply?\""
+  },
+  "does-not-see-the-groups": {
+   "means": "Your child said no, though every group has the same number. They may look for the word \"each\", or for one short way of saying it.",
+   "next": "Draw it. Ask, \"How many groups, and how many in each?\""
+  }
+ },
+ "tasks": {
+  "may-i-use-times": {
+   "title": "May I use times",
+   "about": "This checks whether your child can tell if one × gives the total of a story."
+  },
+  "which-sign-fits": {
+   "title": "Which sign fits",
+   "about": "This checks whether your child can choose the sign for a story."
+  },
+  "is-it-the-same-each-time": {
+   "title": "Same each time",
+   "materials": "Nothing is needed.",
+   "setup": "There is nothing to set up.",
+   "say": "Ask, \"{q} Can you find it with one ×?\" Then, \"What would have to be the same each time? How sure are you that it is?\" Answer: {a} Good to know: {c}",
+   "watch": [
+    {
+     "see": "Says what must be the same, and whether it is.",
+     "means": "Your child may ask the question that × needs.",
+     "next": "Ask your child to find one thing where × works and one where it does not."
+    },
+    {
+     "see": "Multiplies without asking.",
+     "means": "Your child may use × whenever there are several of something.",
+     "next": "Ask, \"And if one of them were different?\""
+    },
+    {
+     "see": "Finds a case that you did not think of.",
+     "means": "That is good thinking.",
+     "next": "Ask, \"Does that change the answer, or only this one case?\""
+    }
+   ],
+   "values": {
+    "how many wheels are on 6 cars?": "How many wheels are on 6 cars?",
+    "yes: a car has 4 wheels on the road, so 6 × 4 = 24": "Yes: a car has 4 wheels on the road, so 6 × 4 = 24.",
+    "a spare wheel in the trunk: say whether you count it": "A spare wheel in the trunk: say whether you count it.",
+    "how many people live in 6 apartments?": "How many people live in 6 apartments?",
+    "no: homes have different numbers of people; you would have to ask at each one and add": "No: homes have different numbers of people; you would have to ask at each one and add.",
+    "if you were told that 3 live in each: 6 × 3 = 18": "If you were told that 3 live in each: 6 × 3 = 18.",
+    "how many days are in 5 weeks?": "How many days are in 5 weeks?",
+    "yes: every week has 7 days, so 5 × 7 = 35": "Yes: every week has 7 days, so 5 × 7 = 35.",
+    "a week begun in the middle is still 7 days long": "A week begun in the middle is still 7 days long.",
+    "how many days are in 3 months?": "How many days are in 3 months?",
+    "no: months have 28, 29, 30 or 31 days; you add, for example 31 + 30 + 31 = 92": "No: months have 28, 29, 30 or 31 days; you add, for example 31 + 30 + 31 = 92.",
+    "3 × 30 = 90 is only about right": "3 × 30 = 90 is only about right.",
+    "how many words are on 4 pages of a book?": "How many words are on 4 pages of a book?",
+    "no: pages hold different numbers of words": "No: pages hold different numbers of words.",
+    "for about how many, count one page and multiply by 4": "For about how many, count one page and multiply by 4.",
+    "how many eggs are in 4 full cartons of a dozen?": "How many eggs are in 4 full cartons of a dozen?",
+    "yes: a dozen is always 12, so 4 × 12 = 48": "Yes: a dozen is always 12, so 4 × 12 = 48.",
+    "an opened carton would spoil it": "An opened carton would spoil it."
+   }
+  },
+  "one-picture-three-questions": {
+   "title": "One picture, three questions",
+   "materials": "Paper, a pencil and your hand to cover a number.",
+   "setup": "Your child draws {g} {c} with {n} {x} in each. Under it write three numbers: how many {c}, how many in each, how many altogether.",
+   "say": "\"I will cover one number. Tell me the story and the question that finds it again.\" Do it for all three numbers. Ask, \"Which of them did you multiply for?\" Answer: {ans}",
+   "watch": [
+    {
+     "see": "Tells three questions that fit the same picture.",
+     "means": "Your child may see how × and ÷ belong together.",
+     "next": "Ask, \"Which two numbers must you always know?\""
+    },
+    {
+     "see": "Tells the same question each time.",
+     "means": "Your child may think of the total only.",
+     "next": "Cover another number. Ask, \"What would someone have to find out now?\""
+    },
+    {
+     "see": "Says ? × {n} for a hidden number.",
+     "means": "It is right. A times with a gap says the same as ÷.",
+     "next": "Show how it is written with ÷."
+    }
+   ],
+   "values": {
+    "cover the total: 4 bags, 6 apples in each, how many apples? 4 × 6 = 24 | cover the 4: 24 apples, 6 in each bag, how many bags? 24 ÷ 6 = 4 | cover the 6: 24 apples in 4 bags, how many in each? 24 ÷ 4 = 6": "Cover the total: 4 bags, 6 apples in each, how many apples? 4 × 6 = 24. Cover the 4: 24 apples, 6 in each bag, how many bags? 24 ÷ 6 = 4. Cover the 6: 24 apples in 4 bags, how many in each? 24 ÷ 4 = 6.",
+    "cover the total: 3 vans, 8 people in each, how many people? 3 × 8 = 24 | cover the 3: 24 people, 8 in each van, how many vans? 24 ÷ 8 = 3 | cover the 8: 24 people in 3 vans, how many in each? 24 ÷ 3 = 8": "Cover the total: 3 vans, 8 people in each, how many people? 3 × 8 = 24. Cover the 3: 24 people, 8 in each van, how many vans? 24 ÷ 8 = 3. Cover the 8: 24 people in 3 vans, how many in each? 24 ÷ 3 = 8.",
+    "cover the total: 5 vases, 7 flowers in each, how many flowers? 5 × 7 = 35 | cover the 5: 35 flowers, 7 in each vase, how many vases? 35 ÷ 7 = 5 | cover the 7: 35 flowers in 5 vases, how many in each? 35 ÷ 5 = 7": "Cover the total: 5 vases, 7 flowers in each, how many flowers? 5 × 7 = 35. Cover the 5: 35 flowers, 7 in each vase, how many vases? 35 ÷ 7 = 5. Cover the 7: 35 flowers in 5 vases, how many in each? 35 ÷ 5 = 7.",
+    "cover the total: 6 crates, 5 melons in each, how many melons? 6 × 5 = 30 | cover the 6: 30 melons, 5 in each crate, how many crates? 30 ÷ 5 = 6 | cover the 5: 30 melons in 6 crates, how many in each? 30 ÷ 6 = 5": "Cover the total: 6 crates, 5 melons in each, how many melons? 6 × 5 = 30. Cover the 6: 30 melons, 5 in each crate, how many crates? 30 ÷ 5 = 6. Cover the 5: 30 melons in 6 crates, how many in each? 30 ÷ 6 = 5."
+   }
+  }
+ },
+ "lines": {
+  "may": "You want the total. Can one × give it? You may count the groups yourself. Tap one. Then tap the check mark.",
+  "may.yes": "Every group has the same number and nothing stands outside. It is number of groups × number in each.",
+  "may.no": "One × does not count everything here.",
+  "may.uneven": "The groups are not the same size, so you have to add them.",
+  "may.loose": "× counts the full groups only. Some must still be added or taken away.",
+  "may.told": "You need how many groups and how many in each. One of the two is not told."
+ }
+}

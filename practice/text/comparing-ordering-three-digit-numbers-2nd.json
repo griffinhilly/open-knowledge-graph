@@ -1,0 +1,204 @@
+{
+ "title": "Putting three-digit numbers in order",
+ "intro": "Your child is learning to put three-digit numbers in order. The hundreds decide first; the tens count only when the hundreds are the same, then the ones.",
+ "errors": {
+  "starts-at-the-end": {
+   "means": "Your child puts the numbers in order the other way round. Your child may have missed which end comes first.",
+   "next": "Read the question again together: least first, or greatest first?"
+  },
+  "swaps-two-steps": {
+   "means": "Your child has at least one of the numbers in the wrong place. Your child may have compared the last digits, or not every pair.",
+   "next": "Write the numbers one under the other and look at the hundreds first."
+  },
+  "too-far-to-the-left": {
+   "means": "Your child puts the new number too far to the left. Your child may be looking at a small last digit.",
+   "next": "Compare it with each number of the row, one after the other."
+  },
+  "too-far-to-the-right": {
+   "means": "Your child puts the new number too far to the right. Your child may be looking at a large last digit.",
+   "next": "Compare it with each number of the row, one after the other."
+  }
+ },
+ "tasks": {
+  "three-in-order": {
+   "title": "Numbers in order",
+   "about": "This checks whether your child can put three-digit numbers in order."
+  },
+  "where-does-the-new-one-go": {
+   "title": "Where does it go?",
+   "about": "This checks whether your child can find where a new number belongs."
+  },
+  "which-way-to-the-room": {
+   "title": "Which way to the room?",
+   "materials": "Paper and pencil.",
+   "setup": "Draw a sign: an arrow to the left with \"{l}\" and an arrow to the right with \"{r}\".",
+   "say": "Say, \"You look for room {n}.\" Ask, \"Which way do you go? How do you know?\" Then your child says a room number and you find the way. Make one slip. Ask, \"Which rooms are the first and the last on each side?\" Answer: go {a}, because {w}.",
+   "watch": [
+    {
+     "see": "Looks at both ends of a side.",
+     "means": "Your child may see that the number must lie between them.",
+     "next": "Ask, \"Which room number is on neither side?\""
+    },
+    {
+     "see": "Goes by the hundreds only.",
+     "means": "Here both sides have the same hundreds.",
+     "next": "Ask, \"Which digit decides here?\""
+    },
+    {
+     "see": "Goes to the side with the nearest number on the sign.",
+     "means": "This may work by luck.",
+     "next": "Ask, \"Is {x} on the same side? Would {n} come before or after it?\""
+    },
+    {
+     "see": "Asks whether all numbers are on the sign.",
+     "means": "That is a good question.",
+     "next": "Say, \"The sign gives only the first and the last.\""
+    }
+   ]
+  },
+  "one-is-out-of-place": {
+   "title": "One is out of place",
+   "materials": "Five small pieces of paper and a pencil.",
+   "setup": "Write one number on each piece and lay them in this row, seen from your child's side: {s}.",
+   "say": "Say, \"Somebody wanted them from least to greatest. One is out of place.\" Ask, \"Which one? Move only that one.\" Then ask, \"How did you find it? How can you check the whole row?\" Answer: {x} moves, and then the row is {v}.",
+   "watch": [
+    {
+     "see": "Compares neighbors from left to right.",
+     "means": "That is a sure way to check.",
+     "next": "Ask, \"Where did it stop growing?\""
+    },
+    {
+     "see": "Moves two or more.",
+     "means": "The row ends right too, with more work.",
+     "next": "Ask, \"Can it be done with one move?\""
+    },
+    {
+     "see": "Lays the row from greatest to least.",
+     "means": "The numbers are in order, but the other way.",
+     "next": "Ask, \"Which end should be the least?\""
+    },
+    {
+     "see": "Looks at the ones digits.",
+     "means": "Your child may be reading from the right.",
+     "next": "Ask, \"How many hundreds has each? Where they are the same, how many tens?\""
+    }
+   ],
+   "safety": "Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  }
+ },
+ "lines": {
+  "n01": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n01.why": "All have the digits 3, 4 and 7. The hundreds decide first, then the tens. In order: 347, 374, 437, 473, 734, 743.",
+  "n02": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n02.why": "All have the digits 2, 5 and 8. The hundreds decide first, then the tens. In order: 258, 285, 528, 582, 825, 852.",
+  "n03": "Put them in order, greatest first. Tap them in order. Then tap the check mark.",
+  "n03.why": "All have the digits 1, 6 and 9. The hundreds decide first, then the tens. In order: 961, 916, 691, 619, 196, 169.",
+  "n04": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n04.why": "All have the digits 4, 5 and 6. The hundreds decide first, then the tens. In order: 456, 465, 546, 564, 645, 654.",
+  "n05": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n05.why": "All have the digits 2, 3 and 9. The hundreds decide first, then the tens. In order: 239, 293, 329, 392, 923, 932.",
+  "n06": "Put them in order, greatest first. Tap them in order. Then tap the check mark.",
+  "n06.why": "All have the digits 1, 7 and 8. The hundreds decide first, then the tens. In order: 871, 817, 781, 718, 187, 178.",
+  "n07": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n07.why": "All have the digits 3, 5 and 9. The hundreds decide first, then the tens. In order: 359, 395, 539, 593, 935, 953.",
+  "n08": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n08.why": "All have the digits 2, 4 and 6. The hundreds decide first, then the tens. In order: 246, 264, 426, 462, 624, 642.",
+  "n09": "Put them in order, greatest first. Tap them in order. Then tap the check mark.",
+  "n09.why": "All have the digits 1, 3 and 8. The hundreds decide first, then the tens. In order: 831, 813, 381, 318, 183, 138.",
+  "n10": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n10.why": "All have the digits 5, 7 and 9. The hundreds decide first, then the tens. In order: 579, 597, 759, 795, 957, 975.",
+  "n11": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n11.why": "191 still has 1 hundred, 208 has 2. In order: 102, 162, 191, 208, 212, 254.",
+  "n12": "Put them in order, greatest first. Tap them in order. Then tap the check mark.",
+  "n12.why": "298 still has 2 hundreds, 308 has 3. In order: 362, 323, 308, 298, 283, 217.",
+  "n13": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n13.why": "391 still has 3 hundreds, 401 has 4. In order: 307, 344, 391, 401, 440, 485.",
+  "n14": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n14.why": "494 still has 4 hundreds, 503 has 5. In order: 419, 443, 494, 503, 515, 594.",
+  "n15": "Put them in order, greatest first. Tap them in order. Then tap the check mark.",
+  "n15.why": "597 still has 5 hundreds, 605 has 6. In order: 666, 638, 605, 597, 550, 503.",
+  "n16": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n16.why": "692 still has 6 hundreds, 702 has 7. In order: 603, 688, 692, 702, 719, 782.",
+  "n17": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n17.why": "795 still has 7 hundreds, 808 has 8. In order: 705, 763, 795, 808, 821, 857.",
+  "n18": "Put them in order, greatest first. Tap them in order. Then tap the check mark.",
+  "n18.why": "892 still has 8 hundreds, 903 has 9. In order: 989, 936, 903, 892, 847, 818.",
+  "n19": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n19.why": "All have 1 hundred, so the tens decide, and where they are the same too, the ones. 107 has no tens, 170 has 7. In order: 107, 117, 169, 170, 177, 178.",
+  "n20": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n20.why": "All have 3 hundreds, so the tens decide, and where they are the same too, the ones. 307 has no tens, 370 has 7. In order: 307, 317, 369, 370, 377, 378.",
+  "n21": "Put them in order, greatest first. Tap them in order. Then tap the check mark.",
+  "n21.why": "All have 4 hundreds, so the tens decide, and where they are the same too, the ones. 405 has no tens, 450 has 5. In order: 456, 455, 450, 449, 415, 405.",
+  "n22": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n22.why": "All have 6 hundreds, so the tens decide, and where they are the same too, the ones. 607 has no tens, 670 has 7. In order: 607, 617, 669, 670, 677, 678.",
+  "n23": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n23.why": "All have 7 hundreds, so the tens decide, and where they are the same too, the ones. 708 has no tens, 780 has 8. In order: 708, 718, 779, 780, 788, 789.",
+  "n24": "Put them in order, greatest first. Tap them in order. Then tap the check mark.",
+  "n24.why": "All have 8 hundreds, so the tens decide, and where they are the same too, the ones. 807 has no tens, 870 has 7. In order: 878, 877, 870, 869, 817, 807.",
+  "n25": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n25.why": "All have 9 hundreds, so the tens decide, and where they are the same too, the ones. 905 has no tens, 950 has 5. In order: 905, 915, 949, 950, 955, 956.",
+  "n26": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n26.why": "Look at the hundreds first. Where they are the same, look at the tens, then at the ones. In order: 400, 614, 694, 752, 763, 995.",
+  "n27": "Put them in order, greatest first. Tap them in order. Then tap the check mark.",
+  "n27.why": "Look at the hundreds first. Where they are the same, look at the tens, then at the ones. In order: 907, 901, 768, 334, 308, 278.",
+  "n28": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n28.why": "Look at the hundreds first. Where they are the same, look at the tens, then at the ones. In order: 178, 200, 427, 570, 587, 991.",
+  "n29": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n29.why": "Look at the hundreds first. Where they are the same, look at the tens, then at the ones. In order: 124, 215, 554, 645, 804, 847.",
+  "n30": "Put them in order, greatest first. Tap them in order. Then tap the check mark.",
+  "n30.why": "Look at the hundreds first. Where they are the same, look at the tens, then at the ones. In order: 986, 926, 845, 385, 248, 229.",
+  "n31": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n31.why": "Look at the hundreds first. Where they are the same, look at the tens, then at the ones. In order: 192, 206, 358, 703, 731, 963.",
+  "n32": "Put them in order, least first. Tap them in order. Then tap the check mark.",
+  "n32.why": "Look at the hundreds first. Where they are the same, look at the tens, then at the ones. In order: 245, 393, 428, 450, 552, 808.",
+  "row": "Where does the new number go in this row? Tap one. Then tap the check mark.",
+  "row.n01": "353 is less than 360.",
+  "row.n02": "437 is less than 476.",
+  "row.n03": "250 is more than 240 and less than 315.",
+  "row.n04": "759 is less than 823.",
+  "row.n05": "711 is more than 589.",
+  "row.n06": "368 is more than 212 and less than 596.",
+  "row.n07": "287 is more than 244.",
+  "row.n08": "202 is less than 308.",
+  "row.n09": "853 is more than 752.",
+  "row.n10": "608 is more than 581 and less than 618.",
+  "row.n11": "667 is more than 650 and less than 681.",
+  "row.n12": "474 is less than 505.",
+  "row.n13": "292 is more than 245 and less than 316.",
+  "row.n14": "778 is more than 706.",
+  "row.n15": "586 is less than 631.",
+  "row.n16": "579 is more than 282 and less than 890.",
+  "row.n17": "517 is more than 276 and less than 626.",
+  "row.n18": "314 is more than 165 and less than 322.",
+  "row.n19": "548 is more than 361 and less than 867.",
+  "row.n20": "491 is more than 331 and less than 871.",
+  "row.n21": "673 is more than 662 and less than 680.",
+  "row.n22": "297 is less than 324.",
+  "row.n23": "565 is less than 596.",
+  "row.n24": "691 is more than 314 and less than 759.",
+  "row.n25": "284 is less than 306.",
+  "row.n26": "787 is more than 777.",
+  "row.n27": "451 is more than 406 and less than 483.",
+  "row.n28": "164 is less than 640.",
+  "row.n29": "537 is more than 496.",
+  "row.n30": "463 is more than 391 and less than 545.",
+  "row.n31": "381 is more than 357.",
+  "row.n32": "744 is more than 628 and less than 923.",
+  "row.n33": "941 is more than 907.",
+  "row.n34": "354 is less than 400.",
+  "row.n35": "917 is more than 776 and less than 969.",
+  "row.n36": "245 is less than 268.",
+  "row.n37": "458 is more than 415 and less than 478.",
+  "row.n38": "766 is more than 741 and less than 787.",
+  "row.n39": "438 is more than 427 and less than 493.",
+  "row.n40": "532 is more than 139 and less than 631.",
+  "row.n41": "871 is more than 816.",
+  "row.n42": "948 is more than 914.",
+  "row.n43": "974 is more than 536.",
+  "row.n44": "562 is more than 544 and less than 592.",
+  "row.n45": "764 is more than 746 and less than 864.",
+  "row.n46": "848 is more than 776 and less than 887.",
+  "row.n47": "634 is more than 548 and less than 640.",
+  "row.n48": "977 is more than 960."
+ }
+}

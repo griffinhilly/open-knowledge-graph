@@ -20,7 +20,16 @@ status: validated
 Area is the space inside a shape. Count the number of unit squares (like tiles) that cover a rectangle to find its area. A rectangle that is 3 units long and 2 units wide covers 6 unit squares, so its area is 6 square units.
 
 ## How It's Best Learned
-Have learners cover paper rectangles with color tiles or square sticky notes, leaving no gaps or overlaps, and count them. Then draw the same rectangle on grid paper and count row by row (4, 8, 12) to link tiling with repeated addition. Comparing a 2-by-6 and a 3-by-4 rectangle, which both cover 12 squares, shows that different shapes can have the same area.
+1. Your child draws a rectangle on squared paper, for example 3 rows of 4.
+2. Shade row after row with the pencil and count on: 4, 8, 12.
+3. Draw another one, 2 rows of 6. Ask before counting: which covers more?
+4. Cut one of them apart and lay the pieces on the other. It fits, and both cover 12.
+5. Now try a long thin one, 1 by 10, and a square, 4 by 4. Which looks larger? Which covers more?
+6. Show only the top row and the left column. Ask how many squares there will be when all are filled in.
+
+Your child cuts sitting down, with blunt scissors. Put them away after.
+
+If your child is stuck, write at the end of each row how many squares there are so far.
 
 ## Common Misconceptions
 - You find area by adding the length and the width. (A 3-by-4 rectangle covers 12 unit squares, not 7, because area counts every square inside.)
@@ -31,13 +40,13 @@ Have learners cover paper rectangles with color tiles or square sticky notes, le
 ## Questions
 
 ```yaml
-- question: "A student tiles a rectangle 5 units wide and 4 units tall and carefully counts 20 unit squares. Their classmate says: 'The area is 20 units.' Who is correct, and why?"
+- question: "A student tiles a rectangle 5 units wide and 4 units tall and carefully counts 20 unit squares. Their classmate says: 'The area is 20 units.' What is true?"
   type: multiple-choice
   options:
-    - "Both are correct — 'units' and 'square units' mean the same thing when measuring area"
-    - "The count of 20 is correct, but area must be expressed as 'square units,' not just 'units'"
-    - "The classmate is correct — area is always expressed in regular units, not square units"
-    - "The student made an error — the area should be 9 units because 5 + 4 = 9"
+    - "Both are right; units and square units are one thing"
+    - "20 is right, but it must be 20 square units"
+    - "The classmate is right; area is given in plain units"
+    - "Neither is right; the area is 9 units, since 5 + 4 is 9"
   answer: 1
   explanation: "The count of 20 is right, but the unit is wrong. Area is two-dimensional — it measures flat space in two directions at once — so it is always expressed in square units (square inches, square centimeters, etc.). Saying '20 units' confuses area with a one-dimensional length measurement. Option D exposes the common misconception of adding length and width instead of thinking about covering the space."
 
@@ -45,7 +54,7 @@ Have learners cover paper rectangles with color tiles or square sticky notes, le
   type: multiple-choice
   options:
     - "7 square units (3 + 4)"
-    - "12 square units (3 rows × 4 tiles per row)"
+    - "12 square units (3 × 4)"
     - "12 units (3 × 4, without the 'square')"
     - "3 square units (just the number of rows)"
   answer: 1
@@ -69,10 +78,10 @@ Have learners cover paper rectangles with color tiles or square sticky notes, le
 
 ## Explainer
 
-You already know how to find area by counting unit squares — those little tiles that fit inside a shape. Now we're going to look closely at rectangles and notice something that makes counting much easier. A **unit square** is a square that is exactly 1 unit wide and 1 unit tall. When you tile a rectangle with unit squares and count them all, that total is the **area** of the rectangle.
+A rectangle is easy to count, because every row has the same number of squares. Think of tiles on a floor: 3 rows, with 4 tiles in each. Count by rows: 4, 8, 12. The area is 12 squares. If each tile is 1 inch on every side, that is 12 square inches.
 
-Think of a rectangle as rows of tiles on a floor. Imagine you are laying tiles in a bathroom. If the bathroom is 4 tiles wide and 3 tiles tall, you put down a first row of 4 tiles, then a second row of 4, then a third row of 4. How many tiles total? You can count every single one: 1, 2, 3... all the way to 12. That count is the area: 12 square units.
+You do not need to see all the tiles. If you know one row and how many rows there are, you know enough. But do not just add the two. 3 and 4 are 7, and that would leave out the tiles in the middle.
 
-Here is the pattern to notice: each row has the same number of tiles, and the rows stack up. A rectangle 4 units wide and 3 units tall always has 4 tiles in each row and exactly 3 rows. You don't need to count every tile — you can count one row (4) and then count how many rows there are (3). But for now, counting every square carefully is exactly the right approach. It keeps you connected to what area actually means: the amount of flat space inside a shape.
+Which rectangle covers more? Do not trust your eyes. One is 1 by 10, long and thin. The other is 4 by 4. The long one has 10 squares, the other 16.
 
-One important thing to remember: area is measured in **square units**, not just units. If your tiles are 1 inch on each side, the area is in square inches. If they are 1 centimeter on each side, it is in square centimeters. The word "square" in the unit name tells you that you are counting two-dimensional space — length in one direction and width in another direction at the same time.
+Sometimes two that look different are the same: 2 rows of 6 are 12, and 3 rows of 4 are 12. You can check with scissors. Cut one apart and lay the pieces on the other. Write a number for each one, then compare the numbers.

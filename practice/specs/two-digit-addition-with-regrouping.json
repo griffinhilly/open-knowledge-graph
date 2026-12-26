@@ -1,0 +1,1191 @@
+{
+ "topic": "two-digit-addition-with-regrouping",
+ "understand": {
+  "pack": "12 ones and 1 ten 2 ones are the same amount",
+  "judge": "you can check a sum by looking at the ones first, then at the tens",
+  "ways": "columns and jumps on a line go over the same ten",
+  "gap": "a missing part can be found by going up from the part you know"
+ },
+ "can": {
+  "heap": {
+   "claim": "recognize",
+   "does": "compares a sum with tens and ones on the table"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "says whether an answer is right, ten too few or ten too many"
+  },
+  "gap": {
+   "claim": "produce",
+   "does": "finds the number that was added"
+  },
+  "line": {
+   "claim": "transfer",
+   "does": "shows the new ten on a number line"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds out what somebody did wrong"
+  }
+ },
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "looks": "does the sign with the two numbers in sight",
+   "suggests": "may not look at which number is missing",
+   "next": "say it as a story: which part do we not know yet?"
+  },
+  "one-off": {
+   "looks": "one too many or one too few",
+   "suggests": "may have a slip in counting",
+   "next": "put your answer into the empty place and work it out"
+  },
+  "thinks-trading-changes-the-amount": {
+   "looks": "says that the heaps differ once ten ones are one ten",
+   "suggests": "may count pieces, not what they are worth",
+   "next": "lay ten single squares along a strip of ten"
+  },
+  "mixes-up-the-parts": {
+   "looks": "does not see that the tens and ones belong to the sum",
+   "suggests": "may have added a digit wrong",
+   "next": "add only the tens, then only the ones"
+  },
+  "loses-the-new-ten": {
+   "looks": "calls 47 + 35 and 7 tens 2 ones the same",
+   "suggests": "may keep only the last digit of 12 ones",
+   "next": "count the ones of both numbers: how many are missing?"
+  },
+  "counts-the-new-ten-twice": {
+   "looks": "calls 47 + 35 and 8 tens 12 ones the same",
+   "suggests": "may trade ten ones and leave them lying there too",
+   "next": "ask: when you took a ten, what did you give for it?"
+  },
+  "looks-the-wrong-way": {
+   "looks": "sees that they differ, but takes the smaller for the larger",
+   "suggests": "may have mixed up the two",
+   "next": "write both as plain numbers, one under the other"
+  },
+  "misses-the-slip": {
+   "looks": "says that a wrong answer is right",
+   "suggests": "may look at the last digit only",
+   "next": "add the ones first: is there a new ten or not?"
+  },
+  "sees-a-slip-that-is-not-there": {
+   "looks": "finds a slip in a right answer",
+   "suggests": "may expect one every time",
+   "next": "work it out yourself first, then compare"
+  }
+ },
+ "lines": {
+  "heap": "Which is more?",
+  "heap.n01": "28 + 55 is 7 tens and 13 ones, and that is 83; the second is 83",
+  "heap.n02": "58 + 39 is 8 tens and 17 ones, and that is 97; the second is 87",
+  "heap.n03": "39 + 36 is 6 tens and 15 ones, and that is 75; the second is 85",
+  "heap.n04": "46 + 38 is 7 tens and 14 ones, and that is 84; the second is 84",
+  "heap.n05": "23 + 49 is 6 tens and 12 ones, and that is 72; the second is 62",
+  "heap.n06": "55 + 19 is 6 tens and 14 ones, and that is 74; the second is 84",
+  "heap.n07": "56 + 27 is 7 tens and 13 ones, and that is 83; the second is 83",
+  "heap.n08": "19 + 43 is 5 tens and 12 ones, and that is 62; the second is 52",
+  "heap.n09": "14 + 49 is 5 tens and 13 ones, and that is 63; the second is 73",
+  "heap.n10": "59 + 33 is 8 tens and 12 ones, and that is 92; the second is 92",
+  "heap.n11": "17 + 67 is 7 tens and 14 ones, and that is 84; the second is 74",
+  "heap.n12": "16 + 25 is 3 tens and 11 ones, and that is 41; the second is 51",
+  "heap.n13": "27 + 58 is 7 tens and 15 ones, and that is 85; the second is 85",
+  "heap.n14": "37 + 34 is 6 tens and 11 ones, and that is 71; the second is 61",
+  "heap.n15": "59 + 34 is 8 tens and 13 ones, and that is 93; the second is 103",
+  "heap.n16": "67 + 15 is 7 tens and 12 ones, and that is 82; the second is 82",
+  "heap.n17": "24 + 19 is 3 tens and 13 ones, and that is 43; the second is 33",
+  "heap.n18": "15 + 19 is 2 tens and 14 ones, and that is 34; the second is 44",
+  "heap.n19": "57 + 35 is 8 tens and 12 ones, and that is 92; the second is 92",
+  "heap.n20": "28 + 18 is 3 tens and 16 ones, and that is 46; the second is 36",
+  "heap.n21": "29 + 57 is 7 tens and 16 ones, and that is 86; the second is 96",
+  "heap.n22": "35 + 57 is 8 tens and 12 ones, and that is 92; the second is 92",
+  "heap.n23": "35 + 58 is 8 tens and 13 ones, and that is 93; the second is 83",
+  "heap.n24": "57 + 36 is 8 tens and 13 ones, and that is 93; the second is 103",
+  "heap.n25": "55 + 39 is 8 tens and 14 ones, and that is 94; the second is 94",
+  "heap.n26": "38 + 47 is 7 tens and 15 ones, and that is 85; the second is 75",
+  "heap.n27": "52 + 39 is 8 tens and 11 ones, and that is 91; the second is 101",
+  "heap.n28": "25 + 26 is 4 tens and 11 ones, and that is 51; the second is 51",
+  "heap.n29": "49 + 33 is 7 tens and 12 ones, and that is 82; the second is 72",
+  "heap.n30": "39 + 43 is 7 tens and 12 ones, and that is 82; the second is 92",
+  "heap.n31": "16 + 49 is 5 tens and 15 ones, and that is 65; the second is 65",
+  "heap.n32": "19 + 27 is 3 tens and 16 ones, and that is 46; the second is 36",
+  "heap.n33": "16 + 18 is 2 tens and 14 ones, and that is 34; the second is 44",
+  "heap.n34": "63 + 28 is 8 tens and 11 ones, and that is 91; the second is 91",
+  "heap.n35": "14 + 29 is 3 tens and 13 ones, and that is 43; the second is 33",
+  "heap.n36": "48 + 38 is 7 tens and 16 ones, and that is 86; the second is 96",
+  "heap.n37": "48 + 47 is 8 tens and 15 ones, and that is 95; the second is 95",
+  "heap.n38": "29 + 37 is 5 tens and 16 ones, and that is 66; the second is 56",
+  "heap.n39": "63 + 29 is 8 tens and 12 ones, and that is 92; the second is 102",
+  "heap.n40": "25 + 46 is 6 tens and 11 ones, and that is 71; the second is 71",
+  "heap.n41": "43 + 29 is 6 tens and 12 ones, and that is 72; the second is 62",
+  "heap.n42": "48 + 14 is 5 tens and 12 ones, and that is 62; the second is 72",
+  "heap.n43": "66 + 27 is 8 tens and 13 ones, and that is 93; the second is 93",
+  "heap.n44": "19 + 57 is 6 tens and 16 ones, and that is 76; the second is 66",
+  "heap.n45": "26 + 38 is 5 tens and 14 ones, and that is 64; the second is 74",
+  "judge": "Somebody worked this out. Is it right?",
+  "judge.n01": "3 + 1 = 4: no new ten; 33 + 21 = 54",
+  "judge.n02": "4 + 6 = 10: one new ten; 24 + 46 = 70",
+  "judge.n03": "6 + 9 = 15: one new ten; 26 + 39 = 65",
+  "judge.n04": "5 + 3 = 8: no new ten; 35 + 13 = 48",
+  "judge.n05": "6 + 5 = 11: one new ten; 36 + 15 = 51",
+  "judge.n06": "5 + 1 = 6: no new ten; 45 + 41 = 86",
+  "judge.n07": "8 + 6 = 14: one new ten; 48 + 26 = 74",
+  "judge.n08": "4 + 5 = 9: no new ten; 54 + 25 = 79",
+  "judge.n09": "5 + 4 = 9: no new ten; 15 + 24 = 39",
+  "judge.n10": "3 + 6 = 9: no new ten; 23 + 56 = 79",
+  "judge.n11": "3 + 8 = 11: one new ten; 23 + 48 = 71",
+  "judge.n12": "5 + 7 = 12: one new ten; 35 + 37 = 72",
+  "judge.n13": "6 + 1 = 7: no new ten; 46 + 41 = 87",
+  "judge.n14": "7 + 2 = 9: no new ten; 27 + 42 = 69",
+  "judge.n15": "2 + 8 = 10: one new ten; 42 + 28 = 70",
+  "judge.n16": "8 + 3 = 11: one new ten; 18 + 53 = 71",
+  "judge.n17": "4 + 9 = 13: one new ten; 44 + 29 = 73",
+  "judge.n18": "1 + 5 = 6: no new ten; 51 + 25 = 76",
+  "judge.n19": "3 + 9 = 12: one new ten; 33 + 39 = 72",
+  "judge.n20": "8 + 7 = 15: one new ten; 18 + 47 = 65",
+  "judge.n21": "3 + 3 = 6: no new ten; 43 + 13 = 56",
+  "judge.n22": "1 + 8 = 9: no new ten; 31 + 48 = 79",
+  "judge.n23": "5 + 6 = 11: one new ten; 15 + 26 = 41",
+  "judge.n24": "3 + 5 = 8: no new ten; 23 + 35 = 58",
+  "judge.n25": "9 + 8 = 17: one new ten; 29 + 58 = 87",
+  "judge.n26": "8 + 7 = 15: one new ten; 28 + 17 = 45",
+  "judge.n27": "3 + 7 = 10: one new ten; 33 + 27 = 60",
+  "judge.n28": "2 + 8 = 10: one new ten; 22 + 48 = 70",
+  "judge.n29": "1 + 2 = 3: no new ten; 41 + 42 = 83",
+  "judge.n30": "1 + 7 = 8: no new ten; 41 + 47 = 88",
+  "judge.n31": "1 + 4 = 5: no new ten; 51 + 34 = 85",
+  "judge.n32": "2 + 2 = 4: no new ten; 42 + 22 = 64",
+  "judge.n33": "4 + 1 = 5: no new ten; 14 + 51 = 65",
+  "judge.n34": "5 + 6 = 11: one new ten; 45 + 36 = 81",
+  "judge.n35": "5 + 9 = 14: one new ten; 55 + 29 = 84",
+  "judge.n36": "3 + 1 = 4: no new ten; 43 + 21 = 64",
+  "judge.n37": "4 + 7 = 11: one new ten; 34 + 37 = 71",
+  "judge.n38": "2 + 4 = 6: no new ten; 42 + 24 = 66",
+  "judge.n39": "4 + 5 = 9: no new ten; 44 + 35 = 79",
+  "judge.n40": "8 + 3 = 11: one new ten; 18 + 33 = 51",
+  "judge.n41": "4 + 6 = 10: one new ten; 54 + 16 = 70",
+  "judge.n42": "3 + 2 = 5: no new ten; 13 + 52 = 65",
+  "judge.n43": "3 + 8 = 11: one new ten; 53 + 28 = 81",
+  "judge.n44": "4 + 2 = 6: no new ten; 14 + 32 = 46",
+  "judge.n45": "7 + 6 = 13: one new ten; 57 + 26 = 83"
+ },
+ "tasks": [
+  {
+   "id": "sum-and-heap",
+   "can": "heap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "heap",
+    "groups": {
+     "first": "the first",
+     "second": "the second",
+     "same": "both are the same"
+    },
+    "items": [
+     {
+      "t": "First: 28 + 55. Second: 8 tens and 3 ones.",
+      "g": "same",
+      "e": {
+       "first": "thinks-trading-changes-the-amount",
+       "second": "thinks-trading-changes-the-amount"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "First: 58 + 39. Second: 8 tens and 7 ones.",
+      "g": "first",
+      "e": {
+       "same": "loses-the-new-ten",
+       "second": "looks-the-wrong-way"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "First: 39 + 36. Second: 7 tens and 15 ones.",
+      "g": "second",
+      "e": {
+       "same": "counts-the-new-ten-twice",
+       "first": "looks-the-wrong-way"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "First: 46 + 38. Second: 7 tens and 14 ones.",
+      "g": "same",
+      "e": {
+       "first": "mixes-up-the-parts",
+       "second": "mixes-up-the-parts"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "First: 23 + 49. Second: 6 tens and 2 ones.",
+      "g": "first",
+      "e": {
+       "same": "loses-the-new-ten",
+       "second": "looks-the-wrong-way"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "First: 55 + 19. Second: 7 tens and 14 ones.",
+      "g": "second",
+      "e": {
+       "same": "counts-the-new-ten-twice",
+       "first": "looks-the-wrong-way"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "First: 56 + 27. Second: 8 tens and 3 ones.",
+      "g": "same",
+      "e": {
+       "first": "thinks-trading-changes-the-amount",
+       "second": "thinks-trading-changes-the-amount"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "First: 19 + 43. Second: 5 tens and 2 ones.",
+      "g": "first",
+      "e": {
+       "same": "loses-the-new-ten",
+       "second": "looks-the-wrong-way"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "First: 14 + 49. Second: 6 tens and 13 ones.",
+      "g": "second",
+      "e": {
+       "same": "counts-the-new-ten-twice",
+       "first": "looks-the-wrong-way"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "First: 59 + 33. Second: 8 tens and 12 ones.",
+      "g": "same",
+      "e": {
+       "first": "mixes-up-the-parts",
+       "second": "mixes-up-the-parts"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "First: 17 + 67. Second: 7 tens and 4 ones.",
+      "g": "first",
+      "e": {
+       "same": "loses-the-new-ten",
+       "second": "looks-the-wrong-way"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "First: 16 + 25. Second: 4 tens and 11 ones.",
+      "g": "second",
+      "e": {
+       "same": "counts-the-new-ten-twice",
+       "first": "looks-the-wrong-way"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "First: 27 + 58. Second: 8 tens and 5 ones.",
+      "g": "same",
+      "e": {
+       "first": "thinks-trading-changes-the-amount",
+       "second": "thinks-trading-changes-the-amount"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "First: 37 + 34. Second: 6 tens and 1 one.",
+      "g": "first",
+      "e": {
+       "same": "loses-the-new-ten",
+       "second": "looks-the-wrong-way"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "First: 59 + 34. Second: 9 tens and 13 ones.",
+      "g": "second",
+      "e": {
+       "same": "counts-the-new-ten-twice",
+       "first": "looks-the-wrong-way"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "First: 67 + 15. Second: 7 tens and 12 ones.",
+      "g": "same",
+      "e": {
+       "first": "mixes-up-the-parts",
+       "second": "mixes-up-the-parts"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "First: 24 + 19. Second: 3 tens and 3 ones.",
+      "g": "first",
+      "e": {
+       "same": "loses-the-new-ten",
+       "second": "looks-the-wrong-way"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "First: 15 + 19. Second: 3 tens and 14 ones.",
+      "g": "second",
+      "e": {
+       "same": "counts-the-new-ten-twice",
+       "first": "looks-the-wrong-way"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "First: 57 + 35. Second: 9 tens and 2 ones.",
+      "g": "same",
+      "e": {
+       "first": "thinks-trading-changes-the-amount",
+       "second": "thinks-trading-changes-the-amount"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "First: 28 + 18. Second: 3 tens and 6 ones.",
+      "g": "first",
+      "e": {
+       "same": "loses-the-new-ten",
+       "second": "looks-the-wrong-way"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "First: 29 + 57. Second: 8 tens and 16 ones.",
+      "g": "second",
+      "e": {
+       "same": "counts-the-new-ten-twice",
+       "first": "looks-the-wrong-way"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "First: 35 + 57. Second: 8 tens and 12 ones.",
+      "g": "same",
+      "e": {
+       "first": "mixes-up-the-parts",
+       "second": "mixes-up-the-parts"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "First: 35 + 58. Second: 8 tens and 3 ones.",
+      "g": "first",
+      "e": {
+       "same": "loses-the-new-ten",
+       "second": "looks-the-wrong-way"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "First: 57 + 36. Second: 9 tens and 13 ones.",
+      "g": "second",
+      "e": {
+       "same": "counts-the-new-ten-twice",
+       "first": "looks-the-wrong-way"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "First: 55 + 39. Second: 9 tens and 4 ones.",
+      "g": "same",
+      "e": {
+       "first": "thinks-trading-changes-the-amount",
+       "second": "thinks-trading-changes-the-amount"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "First: 38 + 47. Second: 7 tens and 5 ones.",
+      "g": "first",
+      "e": {
+       "same": "loses-the-new-ten",
+       "second": "looks-the-wrong-way"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "First: 52 + 39. Second: 9 tens and 11 ones.",
+      "g": "second",
+      "e": {
+       "same": "counts-the-new-ten-twice",
+       "first": "looks-the-wrong-way"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "First: 25 + 26. Second: 4 tens and 11 ones.",
+      "g": "same",
+      "e": {
+       "first": "mixes-up-the-parts",
+       "second": "mixes-up-the-parts"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "First: 49 + 33. Second: 7 tens and 2 ones.",
+      "g": "first",
+      "e": {
+       "same": "loses-the-new-ten",
+       "second": "looks-the-wrong-way"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "First: 39 + 43. Second: 8 tens and 12 ones.",
+      "g": "second",
+      "e": {
+       "same": "counts-the-new-ten-twice",
+       "first": "looks-the-wrong-way"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "First: 16 + 49. Second: 6 tens and 5 ones.",
+      "g": "same",
+      "e": {
+       "first": "thinks-trading-changes-the-amount",
+       "second": "thinks-trading-changes-the-amount"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "First: 19 + 27. Second: 3 tens and 6 ones.",
+      "g": "first",
+      "e": {
+       "same": "loses-the-new-ten",
+       "second": "looks-the-wrong-way"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "First: 16 + 18. Second: 3 tens and 14 ones.",
+      "g": "second",
+      "e": {
+       "same": "counts-the-new-ten-twice",
+       "first": "looks-the-wrong-way"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "First: 63 + 28. Second: 8 tens and 11 ones.",
+      "g": "same",
+      "e": {
+       "first": "mixes-up-the-parts",
+       "second": "mixes-up-the-parts"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "First: 14 + 29. Second: 3 tens and 3 ones.",
+      "g": "first",
+      "e": {
+       "same": "loses-the-new-ten",
+       "second": "looks-the-wrong-way"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "First: 48 + 38. Second: 8 tens and 16 ones.",
+      "g": "second",
+      "e": {
+       "same": "counts-the-new-ten-twice",
+       "first": "looks-the-wrong-way"
+      },
+      "w": "n36"
+     },
+     {
+      "t": "First: 48 + 47. Second: 9 tens and 5 ones.",
+      "g": "same",
+      "e": {
+       "first": "thinks-trading-changes-the-amount",
+       "second": "thinks-trading-changes-the-amount"
+      },
+      "w": "n37"
+     },
+     {
+      "t": "First: 29 + 37. Second: 5 tens and 6 ones.",
+      "g": "first",
+      "e": {
+       "same": "loses-the-new-ten",
+       "second": "looks-the-wrong-way"
+      },
+      "w": "n38"
+     },
+     {
+      "t": "First: 63 + 29. Second: 9 tens and 12 ones.",
+      "g": "second",
+      "e": {
+       "same": "counts-the-new-ten-twice",
+       "first": "looks-the-wrong-way"
+      },
+      "w": "n39"
+     },
+     {
+      "t": "First: 25 + 46. Second: 6 tens and 11 ones.",
+      "g": "same",
+      "e": {
+       "first": "mixes-up-the-parts",
+       "second": "mixes-up-the-parts"
+      },
+      "w": "n40"
+     },
+     {
+      "t": "First: 43 + 29. Second: 6 tens and 2 ones.",
+      "g": "first",
+      "e": {
+       "same": "loses-the-new-ten",
+       "second": "looks-the-wrong-way"
+      },
+      "w": "n41"
+     },
+     {
+      "t": "First: 48 + 14. Second: 6 tens and 12 ones.",
+      "g": "second",
+      "e": {
+       "same": "counts-the-new-ten-twice",
+       "first": "looks-the-wrong-way"
+      },
+      "w": "n42"
+     },
+     {
+      "t": "First: 66 + 27. Second: 9 tens and 3 ones.",
+      "g": "same",
+      "e": {
+       "first": "thinks-trading-changes-the-amount",
+       "second": "thinks-trading-changes-the-amount"
+      },
+      "w": "n43"
+     },
+     {
+      "t": "First: 19 + 57. Second: 6 tens and 6 ones.",
+      "g": "first",
+      "e": {
+       "same": "loses-the-new-ten",
+       "second": "looks-the-wrong-way"
+      },
+      "w": "n44"
+     },
+     {
+      "t": "First: 26 + 38. Second: 6 tens and 14 ones.",
+      "g": "second",
+      "e": {
+       "same": "counts-the-new-ten-twice",
+       "first": "looks-the-wrong-way"
+      },
+      "w": "n45"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "right-or-ten-off",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "judge",
+    "groups": {
+     "right": "it is right",
+     "few": "ten too few",
+     "many": "ten too many"
+    },
+    "items": [
+     {
+      "t": "33 + 21 = 54",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "24 + 46 = 70",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "26 + 39 = 65",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "35 + 13 = 38",
+      "g": "few",
+      "e": {
+       "right": "misses-the-slip",
+       "many": "looks-the-wrong-way"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "36 + 15 = 41",
+      "g": "few",
+      "e": {
+       "right": "misses-the-slip",
+       "many": "looks-the-wrong-way"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "45 + 41 = 76",
+      "g": "few",
+      "e": {
+       "right": "misses-the-slip",
+       "many": "looks-the-wrong-way"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "48 + 26 = 84",
+      "g": "many",
+      "e": {
+       "right": "misses-the-slip",
+       "few": "looks-the-wrong-way"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "54 + 25 = 79",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "15 + 24 = 49",
+      "g": "many",
+      "e": {
+       "right": "misses-the-slip",
+       "few": "looks-the-wrong-way"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "23 + 56 = 89",
+      "g": "many",
+      "e": {
+       "right": "misses-the-slip",
+       "few": "looks-the-wrong-way"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "23 + 48 = 71",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "35 + 37 = 82",
+      "g": "many",
+      "e": {
+       "right": "misses-the-slip",
+       "few": "looks-the-wrong-way"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "46 + 41 = 77",
+      "g": "few",
+      "e": {
+       "right": "misses-the-slip",
+       "many": "looks-the-wrong-way"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "27 + 42 = 69",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "42 + 28 = 70",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "18 + 53 = 71",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "44 + 29 = 63",
+      "g": "few",
+      "e": {
+       "right": "misses-the-slip",
+       "many": "looks-the-wrong-way"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "51 + 25 = 86",
+      "g": "many",
+      "e": {
+       "right": "misses-the-slip",
+       "few": "looks-the-wrong-way"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "33 + 39 = 62",
+      "g": "few",
+      "e": {
+       "right": "misses-the-slip",
+       "many": "looks-the-wrong-way"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "18 + 47 = 55",
+      "g": "few",
+      "e": {
+       "right": "misses-the-slip",
+       "many": "looks-the-wrong-way"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "43 + 13 = 46",
+      "g": "few",
+      "e": {
+       "right": "misses-the-slip",
+       "many": "looks-the-wrong-way"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "31 + 48 = 79",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "15 + 26 = 51",
+      "g": "many",
+      "e": {
+       "right": "misses-the-slip",
+       "few": "looks-the-wrong-way"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "23 + 35 = 58",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "29 + 58 = 77",
+      "g": "few",
+      "e": {
+       "right": "misses-the-slip",
+       "many": "looks-the-wrong-way"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "28 + 17 = 55",
+      "g": "many",
+      "e": {
+       "right": "misses-the-slip",
+       "few": "looks-the-wrong-way"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "33 + 27 = 70",
+      "g": "many",
+      "e": {
+       "right": "misses-the-slip",
+       "few": "looks-the-wrong-way"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "22 + 48 = 60",
+      "g": "few",
+      "e": {
+       "right": "misses-the-slip",
+       "many": "looks-the-wrong-way"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "41 + 42 = 83",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "41 + 47 = 98",
+      "g": "many",
+      "e": {
+       "right": "misses-the-slip",
+       "few": "looks-the-wrong-way"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "51 + 34 = 75",
+      "g": "few",
+      "e": {
+       "right": "misses-the-slip",
+       "many": "looks-the-wrong-way"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "42 + 22 = 74",
+      "g": "many",
+      "e": {
+       "right": "misses-the-slip",
+       "few": "looks-the-wrong-way"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "14 + 51 = 75",
+      "g": "many",
+      "e": {
+       "right": "misses-the-slip",
+       "few": "looks-the-wrong-way"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "45 + 36 = 81",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "55 + 29 = 74",
+      "g": "few",
+      "e": {
+       "right": "misses-the-slip",
+       "many": "looks-the-wrong-way"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "43 + 21 = 74",
+      "g": "many",
+      "e": {
+       "right": "misses-the-slip",
+       "few": "looks-the-wrong-way"
+      },
+      "w": "n36"
+     },
+     {
+      "t": "34 + 37 = 61",
+      "g": "few",
+      "e": {
+       "right": "misses-the-slip",
+       "many": "looks-the-wrong-way"
+      },
+      "w": "n37"
+     },
+     {
+      "t": "42 + 24 = 56",
+      "g": "few",
+      "e": {
+       "right": "misses-the-slip",
+       "many": "looks-the-wrong-way"
+      },
+      "w": "n38"
+     },
+     {
+      "t": "44 + 35 = 89",
+      "g": "many",
+      "e": {
+       "right": "misses-the-slip",
+       "few": "looks-the-wrong-way"
+      },
+      "w": "n39"
+     },
+     {
+      "t": "18 + 33 = 51",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n40"
+     },
+     {
+      "t": "54 + 16 = 80",
+      "g": "many",
+      "e": {
+       "right": "misses-the-slip",
+       "few": "looks-the-wrong-way"
+      },
+      "w": "n41"
+     },
+     {
+      "t": "13 + 52 = 65",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n42"
+     },
+     {
+      "t": "53 + 28 = 81",
+      "g": "right",
+      "e": {
+       "few": "sees-a-slip-that-is-not-there",
+       "many": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n43"
+     },
+     {
+      "t": "14 + 32 = 36",
+      "g": "few",
+      "e": {
+       "right": "misses-the-slip",
+       "many": "looks-the-wrong-way"
+      },
+      "w": "n44"
+     },
+     {
+      "t": "57 + 26 = 93",
+      "g": "many",
+      "e": {
+       "right": "misses-the-slip",
+       "few": "looks-the-wrong-way"
+      },
+      "w": "n45"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-came-along",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     15,
+     69
+    ],
+    "b": [
+     13,
+     69
+    ],
+    "trades": [
+     1,
+     1
+    ],
+    "max": 99,
+    "empty": "second"
+   },
+   "items": 8
+  },
+  {
+   "id": "columns-against-jumps",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 47,
+      "b": 35,
+      "s": 82,
+      "j": "47 → 77 → 80 → 82",
+      "z": 80
+     },
+     {
+      "a": 58,
+      "b": 26,
+      "s": 84,
+      "j": "58 → 78 → 80 → 84",
+      "z": 80
+     },
+     {
+      "a": 36,
+      "b": 49,
+      "s": 85,
+      "j": "36 → 76 → 80 → 85",
+      "z": 80
+     },
+     {
+      "a": 29,
+      "b": 54,
+      "s": 83,
+      "j": "29 → 79 → 80 → 83",
+      "z": 80
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {a} + {b} | one of you works in columns, the other draws jumps on an empty line; then change places with the next sum",
+   "ask": "compare the two answers | ask: in the columns a little 1 goes over to the tens; where do the jumps go over that ten? show me | answer: {s} both ways | one way to jump: {j}; the ten is passed at {z}",
+   "watch": [
+    {
+     "see": "points to the place where the jumps pass {z}",
+     "means": "may see the same new ten in both",
+     "next": "ask: how many ones came before {z}, how many after it?"
+    },
+    {
+     "see": "jumps in another way, such as ones first",
+     "means": "fine; any jumps that add up to {b} will do",
+     "next": "ask: do your jumps make {b} altogether?"
+    },
+    {
+     "see": "gets two different answers",
+     "means": "one of them has a slip",
+     "next": "do not say which; ask: how can we find out?"
+    },
+    {
+     "see": "jumps by ones all the way",
+     "means": "gets there, but slowly and with slips",
+     "next": "ask: which big jump could come first?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-sheet",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "24 + 53 = 77",
+      "q": "38 + 27 = 55",
+      "r": "46 + 35 = 711",
+      "x": "24 + 53 = 77: right; 38 + 27 is 65: the new ten was left out; 46 + 35 is 81: all the ones stand in one place"
+     },
+     {
+      "p": "29 + 48 = 617",
+      "q": "57 + 24 = 71",
+      "r": "36 + 36 = 72",
+      "x": "29 + 48 is 77: all the ones stand in one place; 57 + 24 is 81: the new ten was left out; 36 + 36 = 72: right"
+     },
+     {
+      "p": "43 + 28 = 611",
+      "q": "19 + 65 = 74",
+      "r": "52 + 17 = 69",
+      "x": "43 + 28 is 71: all the ones stand in one place; 19 + 65 is 84: the new ten was left out; 52 + 17 = 69: right"
+     },
+     {
+      "p": "48 + 45 = 93",
+      "q": "62 + 34 = 106",
+      "r": "26 + 37 = 53",
+      "x": "48 + 45 = 93: right; 62 + 34 is 96: a new ten where there is none; 26 + 37 is 63: the new ten was left out"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write as if somebody had done it: {p} | {q} | {r}",
+   "ask": "say: one of these is right, two are not | ask: which ones? can you tell without working out every sum? | ask: what did this person do? what would you show them? | answer: {x}",
+   "watch": [
+    {
+     "see": "says what the person did, not only that it is wrong",
+     "means": "may see how the slip comes about",
+     "next": "ask: write another sum with the same slip"
+    },
+    {
+     "see": "looks at the size first",
+     "means": "a good first check",
+     "next": "ask: which slip can you see that way, and which one not?"
+    },
+    {
+     "see": "works out all three",
+     "means": "sure, but slower",
+     "next": "ask: which one could you have thrown out at once?"
+    },
+    {
+     "see": "says: that was silly",
+     "means": "the slip has a reason",
+     "next": "ask: what was right in what they did?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the written steps": "addition-two-digit-regrouping-2nd",
+  "the first trade of ten ones": "regrouping-addition-trading-ones-for-tens"
+ },
+ "sources": [
+  "https://iris.peabody.vanderbilt.edu/module/dbi2/cresource/q2/p07/",
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/number-and-quantity/add-and-subtract-within-100"
+ ]
+}

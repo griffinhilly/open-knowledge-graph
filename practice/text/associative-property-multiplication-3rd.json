@@ -1,0 +1,100 @@
+{
+ "title": "Multiplying three numbers the easy way",
+ "intro": "Your child is learning to look at all three numbers first and pick a pair that makes full tens. Parentheses may move when there is only × or only +, and each number is still used once.",
+ "errors": {
+  "goes-from-left-to-right": {
+   "means": "Your child took the first two numbers, though another pair makes full tens. They may always begin at the left.",
+   "next": "Ask your child to say all three pairs before choosing."
+  },
+  "misses-the-easy-pair": {
+   "means": "Your child took a pair that makes no full tens. They may not have tried all the pairs.",
+   "next": "Ask your child to look for the 5 and an even number."
+  },
+  "always-moves-them": {
+   "means": "Your child said both are worth the same, though the signs do not allow it. They may carry the rule for × over to every sign.",
+   "next": "Work out both sides together, parentheses first."
+  },
+  "never-moves-them": {
+   "means": "Your child said they differ, though there is only × or only +. They may think that parentheses always matter.",
+   "next": "Work out both sides together, parentheses first."
+  }
+ },
+ "tasks": {
+  "which-pair-makes-tens": {
+   "title": "Which pair makes tens",
+   "about": "This checks whether your child can find the two numbers that make full tens."
+  },
+  "may-the-parentheses-move": {
+   "title": "May the parentheses move",
+   "about": "This checks whether your child can tell when moving parentheses keeps the result."
+  },
+  "look-before-you-start": {
+   "title": "Look before you start",
+   "materials": "Paper and a pencil.",
+   "setup": "Say: {q}. Then write: {s}",
+   "say": "\"Do not work it out yet.\" Ask, \"Which two numbers would you like to multiply first? Why?\" Then, \"Do it in your head. Would another start give another answer?\" The answer is {t}. An easy way: {r}.",
+   "watch": [
+    {
+     "see": "Looks at all three numbers and chooses a pair.",
+     "means": "Your child may use the freedom that × gives.",
+     "next": "Ask your child to make up one with a hidden easy pair for you."
+    },
+    {
+     "see": "Begins at the left every time.",
+     "means": "It is right, and often harder.",
+     "next": "Ask, \"Is there a 5 and an even number?\""
+    },
+    {
+     "see": "Chooses another pair and gets it right.",
+     "means": "That is fine, if it was easy for your child.",
+     "next": "Compare the two ways."
+    }
+   ],
+   "values": {
+    "4 boxes, 9 bags in each, 5 nuts in each bag": "4 boxes, 9 bags in each, 5 nuts in each bag"
+   }
+  },
+  "was-every-number-used-once": {
+   "title": "Was each number used",
+   "materials": "Paper and a pencil.",
+   "setup": "Write: {w}",
+   "say": "\"Someone worked out the first part like this.\" Ask, \"Is it right? Follow each number with a finger. Where does it go?\" Then, \"If not, what would you write?\" Answer: {ans}",
+   "watch": [
+    {
+     "see": "Follows each number and finds the one used twice or changed.",
+     "means": "Your child may see what regrouping leaves alone.",
+     "next": "Ask your child to write one with a slip for you."
+    },
+    {
+     "see": "Works out the first part and compares.",
+     "means": "This is a sure check.",
+     "next": "Ask, \"And where exactly did it go wrong?\""
+    },
+    {
+     "see": "Says it is wrong because the numbers changed places.",
+     "means": "It is a fair doubt. With only × it is allowed.",
+     "next": "Work it out in both orders."
+    }
+   ],
+   "values": {
+    "not right: the 2 was used twice; 6 × 4 = 24": "Not right: the 2 was used twice; 6 × 4 = 24.",
+    "right: each number is used once; the 2 was moved next to the 5": "Right: each number is used once; the 2 was moved next to the 5.",
+    "right: 3 × 5 = 15 was done first": "Right: 3 × 5 = 15 was done first.",
+    "not right: the last × became a +; 12 × 5 = 60": "Not right: the last × became a +; 12 × 5 = 60.",
+    "not right: the 2 was used up already in 6; 6 × 9 = 54": "Not right: the 2 was used up already in 6; 6 × 9 = 54."
+   }
+  }
+ },
+ "lines": {
+  "pair": "Which two numbers make full tens, so that the rest is easy? Tap one. Then tap the check mark.",
+  "pair.first": "The first two make full tens. Begin there.",
+  "pair.last": "The last two make full tens. Begin there. That is only a new grouping.",
+  "pair.apart": "The first and the last make full tens. Swap to bring them together, then begin there.",
+  "move": "Are these two worth the same? Tap one. Then tap the check mark.",
+  "move.same": "There is only × or only +, so you may work out either pair first.",
+  "move.other": "Work out the parentheses first on both sides. The two are not equal.",
+  "move.minus": "With − it matters. In the second one less is taken away, so more is left.",
+  "move.share": "With ÷ it matters. In the second one you divide by a smaller number, so more comes out.",
+  "move.mixed": "There are two different signs. What stands in the parentheses decides what is multiplied."
+ }
+}

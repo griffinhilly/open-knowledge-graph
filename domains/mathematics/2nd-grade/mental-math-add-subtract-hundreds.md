@@ -26,61 +26,75 @@ status: validated
 # Mental Math: Adding and Subtracting Hundreds
 
 ## Core Idea
-Adding or subtracting a multiple of 100 changes only the hundreds digit. To compute 400 + 300, think: 4 hundreds + 3 hundreds = 7 hundreds = 700. To compute 850 − 200, think: 8 hundreds − 2 hundreds = 6 hundreds, result is 650. This strategy extends the tens mental-math pattern to the hundreds place, reinforcing the structure of the base-ten system.
+300 is 3 hundreds, so when you add 300 you count on 3 hundreds. The tens and ones stay as they are. In 450 + 300, 4 hundreds and 3 hundreds are 7 hundreds, so you get 750. In 850 − 200, 8 hundreds less 2 hundreds are 6 hundreds, so you get 650. When the hundreds make ten or more, a thousand comes in front: 850 + 200 = 1,050.
 
 ## How It's Best Learned
-Build on the mental-math-tens skill explicitly. Show the parallel: just as 47 + 30 only changes the tens digit, 470 + 300 only changes the hundreds digit. Practice with a mix of tens and hundreds problems so students choose the right strategy.
+1. Say "4 hundreds and 3 hundreds." Then write 400 + 300 and ask, "What is the same as in 4 + 3?"
+2. Mix them: 452 + 300, 452 + 30 and 452 + 3. Before each one ask, "Which digit will change?"
+3. Put three boxes, baskets or pots a few steps away, worth 100, 10 and 1. Crumple one sheet of paper into a ball as large as a fist. Your child stands still, throws it three times and keeps the score in the head, beginning at 236.
+4. Look for a number where the rule stops. Ask, "Does adding 200 always change just one digit?" It does not at 850.
+
+If your child is stuck, write the number in three boxes for hundreds, tens and ones. Point to the box that the new number belongs to.
+
+Clear the floor first. Stand still to throw. Throw only the paper ball, never at a person.
 
 ## Common Misconceptions
-- Adding hundreds to the wrong place (e.g., 450 + 300 = 480).
-- Not recognizing when this fast strategy applies vs. when full regrouping is needed.
-- Confusing hundreds addition with tens addition when numbers are similar.
+- Your child adds the 3 of 300 to the tens, so 450 + 300 becomes 480. Ask, "3 what? Hundreds, tens or ones?"
+- Your child mixes up 30 and 300. Read both numbers aloud before you start.
+- Your child begins to write columns for 452 + 300. That is right, only long. Ask, "Which digits stay?"
+- Past 900 your child loses the thousand, and 850 + 200 becomes 50 or 150. Count aloud together: 850, 950, 1,050.
 
 ## Questions
 
 ```yaml
-- question: "What is 650 + 300?"
+- question: "What is 652 + 300?"
   type: multiple-choice
   options:
-    - "680 — add 3 to the tens digit"
-    - "950 — add 3 to the hundreds digit, tens and ones unchanged"
-    - "9500 — multiply by 3"
-    - "653 — add 3 to the ones digit"
+    - "682"
+    - "952"
+    - "655"
+    - "3652"
   answer: 1
-  explanation: "300 is 3 hundreds. You already have 6 hundreds in 650. 6 hundreds + 3 hundreds = 9 hundreds. The tens (5) and ones (0) are untouched. Result: 950. Only the hundreds digit changes — this is the whole point of the mental math strategy for hundreds. Option A is a common error: adding to the wrong column."
+  explanation: "300 is 3 hundreds. 6 hundreds and 3 hundreds are 9 hundreds, and 52 stays: 952. 682 would be 30 more, and 655 would be 3 more."
 
-- question: "A student computes 450 + 300 = 480. What mistake did the student make?"
+- question: "Somebody works out 450 + 300 and writes 480. What went wrong?"
   type: multiple-choice
   options:
-    - "They forgot to carry the 1"
-    - "They added 300 to the tens place instead of the hundreds place"
-    - "They should have added 300 to each digit separately"
-    - "They made an arithmetic error: 4 + 3 = 8 is wrong, it should be 7"
+    - "A new ten was left out"
+    - "The 3 was added to the tens, not to the hundreds"
+    - "The 300 should have been added to every one of the digits"
+    - "4 and 3 were added wrong"
   answer: 1
-  explanation: "300 affects only the hundreds column. The student added 3 to the tens digit (5 + 3 = 8) instead of the hundreds digit (4 + 3 = 7). The correct answer is 750: 4 hundreds + 3 hundreds = 7 hundreds, and the '50' rides along unchanged. This error reveals a place-value confusion — not knowing which column a multiple of 100 belongs to."
+  explanation: "300 is 3 hundreds. 4 hundreds and 3 hundreds are 7 hundreds, and the 50 stays: 750. Here the 3 was added to the 5 tens, and that gives 480."
 
-- question: "To solve 740 − 200 mentally, you only need to change the hundreds digit."
+- question: "In 740 − 200, only the hundreds digit changes."
   type: true-false
   answer: true
-  explanation: "200 is 2 hundreds. Subtract 2 hundreds from the 7 hundreds in 740: 7 − 2 = 5 hundreds. The tens digit (4) and ones digit (0) are untouched. Result: 540. The strategy works because subtracting a multiple of 100 affects only the hundreds column — the tens and ones are irrelevant."
+  explanation: "200 is 2 hundreds. 7 hundreds less 2 hundreds are 5 hundreds. The 4 tens and 0 ones stay, so you get 540."
 
-- question: "Adding 300 to any number typically changes three digits in the result."
+- question: "If you add 300 to 450, three digits change, because 300 has three digits."
   type: true-false
   answer: false
-  explanation: "Adding 300 changes only the hundreds digit (unless that causes regrouping into the thousands, which won't happen within the range of these problems). The tens and ones digits stay completely the same. For example, 450 + 300 = 750: only the hundreds digit changed from 4 to 7. The idea that '300 is a three-digit number so it changes three digits' is an intuitive but false conclusion."
+  explanation: "300 is 3 hundreds, 0 tens and 0 ones. Only the hundreds change, and you get 750. The 5 and the 0 stay."
 
-- question: "Why can you add or subtract hundreds without ever touching the tens and ones digits?"
+- question: "Why do the tens and ones stay the same when you add or take away full hundreds?"
   type: short-answer
-  answer: "Because multiples of 100 add to the hundreds column only. In our base-ten system, 100 is exactly one unit in the hundreds place and zero units in every other place. So adding 300 means adding 3 to the hundreds digit. The tens and ones digits represent a completely separate part of the number — they are not involved in hundreds arithmetic at all."
-  explanation: "This is the column-independence principle of place value: each column operates independently when you're adding a number that belongs entirely to one column. The same logic explains why adding 30 changes only the tens digit (not the ones), and adding 3 changes only the ones. Understanding this unlocks mental math across all place values."
+  answer: "300 is just 3 hundreds, with no other tens and ones. So only the hundreds change. If they make ten or more, a thousand comes in front, but the tens and ones still stay."
+  explanation: "It is much the same with tens. 30 is 3 tens, so in 452 + 30 the hundreds and the ones stay, and you get 482."
 ```
 
 ## Explainer
 
-You already know how to add and subtract tens in your head — for example, 47 + 30 = 77 because 4 tens + 3 tens = 7 tens, and only the tens digit changes. Adding and subtracting hundreds works in exactly the same way, just one place-value column to the left.
+You can add tens in your head. In 47 + 30, 4 tens and 3 tens are 7 tens, so you get 77. Only the tens digit changes. Hundreds work the same way, one place to the left.
 
-When you see 400 + 300, don't think of it as four hundred plus three hundred. Think of it as **4 hundreds + 3 hundreds = 7 hundreds = 700**. The ones and tens digits stay at zero; only the hundreds digit changes. The same idea works with non-round numbers: in 450 + 300, the 50 is untouched — you're only adding hundreds, so 4 hundreds + 3 hundreds = 7 hundreds, giving 750.
+Say 400 + 300 as **4 hundreds + 3 hundreds**. That is 7 hundreds, or 700. It is as easy as 4 + 3.
 
-Subtraction works the same way in reverse. For 850 − 200, ask: "how many hundreds do I have, and how many am I taking away?" You have 8 hundreds; take away 2 hundreds; left with 6 hundreds. The tens and ones (50) ride along unchanged: 650. This is the same move you made when subtracting tens, just one column over.
+Now try 450 + 300. The 50 stays. 4 hundreds and 3 hundreds are 7 hundreds. So you get 750.
 
-The pattern here is bigger than this one skill — it's a window into how the **base-ten system** works. Every place value behaves by the same rules; only the column name changes. Once you can add and subtract ones, tens, and hundreds mentally, you're building the number sense that makes bigger arithmetic feel manageable. When you encounter a problem like 570 + 400, you can immediately see it as a hundreds problem, answer 970 in seconds, and move on — no paper, no counting. That speed and confidence is the payoff of understanding place value deeply.
+Taking away works too. Try 850 − 200. You have 8 hundreds and you take away 2 hundreds. 6 hundreds are left. The 50 stays, so you get 650.
+
+Every place follows the same rules. Only the name changes: ones, tens or hundreds.
+
+When you see 570 + 400, think of the hundreds. 5 hundreds and 4 hundreds are 9 hundreds, and the 70 stays. You get 970, with no paper and no counting.
+
+Look out for one thing. What if the hundreds make ten or more? 850 + 200 makes 10 hundreds and 50. Ten hundreds are a thousand. So the answer is 1,050.

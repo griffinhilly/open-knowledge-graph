@@ -1,0 +1,779 @@
+{
+ "topic": "apologizing-and-forgiveness",
+ "understand": {
+  "parts": "a sorry that mends says what I did, sees what it did to the other one, and puts something right or changes something",
+  "push": "but, if, only a joke, you started it: such words take the sorry back",
+  "deed": "a deed often helps more than the word; in one study, children of 6 and 7 whose tower was knocked over felt better when the person helped to build it up again; the word sorry alone did not take the hurt away, though they were kinder to the person later",
+  "free": "nobody can ask for forgiveness as if it were owed; the one who was hurt decides: yes, later, partly or no",
+  "not": "forgiving = letting the anger go; it does not mean that it was all right, that all is forgotten, or that one is friends or trusts again",
+  "never": "no child has to forgive, hug or comfort somebody who hurts them, and never has to say that it is all right; a sorry or a present changes nothing about telling a grown-up"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "tells what a sentence in a sorry does"
+  },
+  "room": {
+   "claim": "recognize",
+   "does": "hears whether a sorry leaves the other one free"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "repairs a sorry that does not work"
+  },
+  "wait": {
+   "claim": "transfer",
+   "does": "takes not yet for an answer"
+  },
+  "never": {
+   "claim": "explain",
+   "does": "knows that somebody who is being hurt owes no forgiveness"
+  }
+ },
+ "errors": {
+  "sorry-with-a-way-out": {
+   "looks": "takes a sentence that pushes the thing away for a part of a sorry",
+   "suggests": "it often comes with the word sorry",
+   "next": "ask: who is it about now: me, or the one who was hurt?"
+  },
+  "hears-pushing-everywhere": {
+   "looks": "takes an honest part for an excuse",
+   "suggests": "may expect excuses",
+   "next": "ask: does it blame anybody else, or make it small?"
+  },
+  "telling-is-not-mending": {
+   "looks": "mixes saying what happened with putting it right",
+   "suggests": "both belong to a sorry",
+   "next": "ask: is anything better after this sentence, or do we only know what happened?"
+  },
+  "misses-the-push": {
+   "looks": "does not hear that the other one is being pressed",
+   "suggests": "it sounds friendly, or usual",
+   "next": "ask: what happens if the other one says no?"
+  },
+  "hears-a-push-in-an-offer": {
+   "looks": "takes a free offer for pressing",
+   "suggests": "any wish can sound like a push",
+   "next": "ask: may the other one say no to this?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-this-part-do",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "part",
+    "groups": {
+     "s": "says what I did",
+     "m": "puts something right",
+     "p": "pushes it away"
+    },
+    "items": [
+     {
+      "t": "I told Ben your secret.",
+      "g": "s",
+      "e": {
+       "m": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "It was me who left the gate open.",
+      "g": "s",
+      "e": {
+       "m": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "You waited in the rain because I forgot.",
+      "g": "s",
+      "e": {
+       "m": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "I laughed when you fell.",
+      "g": "s",
+      "e": {
+       "m": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "That was my elbow, and your tower came down.",
+      "g": "s",
+      "e": {
+       "m": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "Yesterday I called you a mean name.",
+      "g": "s",
+      "e": {
+       "m": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "I read your notebook without asking.",
+      "g": "s",
+      "e": {
+       "m": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "Your turn came, and I jumped in.",
+      "g": "s",
+      "e": {
+       "m": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "I said that you had cheated. You had not.",
+      "g": "s",
+      "e": {
+       "m": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The last page is torn. I tore it.",
+      "g": "s",
+      "e": {
+       "m": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "All day I acted as if you were not there.",
+      "g": "s",
+      "e": {
+       "m": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "This new pencil is for you.",
+      "g": "m",
+      "e": {
+       "s": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "I will tell Ben that it was not true.",
+      "g": "m",
+      "e": {
+       "s": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "Let me help you build it up again.",
+      "g": "m",
+      "e": {
+       "s": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "From now on I knock first.",
+      "g": "m",
+      "e": {
+       "s": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "I have washed your shirt. The spot is gone.",
+      "g": "m",
+      "e": {
+       "s": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "You get my next two turns.",
+      "g": "m",
+      "e": {
+       "s": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "Tonight I will glue the page back in.",
+      "g": "m",
+      "e": {
+       "s": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "I asked them all to delete the photo.",
+      "g": "m",
+      "e": {
+       "s": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "Next time I will call when I am late.",
+      "g": "m",
+      "e": {
+       "s": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "What would help you now?",
+      "g": "m",
+      "e": {
+       "s": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "I hung a note by the gate, so that I remember.",
+      "g": "m",
+      "e": {
+       "s": "telling-is-not-mending",
+       "p": "hears-pushing-everywhere"
+      }
+     },
+     {
+      "t": "You should not have stood there.",
+      "g": "p",
+      "e": {
+       "s": "sorry-with-a-way-out",
+       "m": "sorry-with-a-way-out"
+      }
+     },
+     {
+      "t": "It was only a joke.",
+      "g": "p",
+      "e": {
+       "s": "sorry-with-a-way-out",
+       "m": "sorry-with-a-way-out"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Others do much worse things.",
+      "g": "p",
+      "e": {
+       "s": "sorry-with-a-way-out",
+       "m": "sorry-with-a-way-out"
+      }
+     },
+     {
+      "t": "If you were not so touchy, all would be fine.",
+      "g": "p",
+      "e": {
+       "s": "sorry-with-a-way-out",
+       "m": "sorry-with-a-way-out"
+      }
+     },
+     {
+      "t": "Tom began it.",
+      "g": "p",
+      "e": {
+       "s": "sorry-with-a-way-out",
+       "m": "sorry-with-a-way-out"
+      }
+     },
+     {
+      "t": "Well, you forgot my birthday last year.",
+      "g": "p",
+      "e": {
+       "s": "sorry-with-a-way-out",
+       "m": "sorry-with-a-way-out"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "It is not a big deal.",
+      "g": "p",
+      "e": {
+       "s": "sorry-with-a-way-out",
+       "m": "sorry-with-a-way-out"
+      }
+     },
+     {
+      "t": "Somebody had to say it.",
+      "g": "p",
+      "e": {
+       "s": "sorry-with-a-way-out",
+       "m": "sorry-with-a-way-out"
+      }
+     },
+     {
+      "t": "I was tired, so it does not count.",
+      "g": "p",
+      "e": {
+       "s": "sorry-with-a-way-out",
+       "m": "sorry-with-a-way-out"
+      }
+     },
+     {
+      "t": "Sorry that you got upset about it.",
+      "g": "p",
+      "e": {
+       "s": "sorry-with-a-way-out",
+       "m": "sorry-with-a-way-out"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Why do you always make such a fuss?",
+      "g": "p",
+      "e": {
+       "s": "sorry-with-a-way-out",
+       "m": "sorry-with-a-way-out"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-it-leave-room",
+   "can": "room",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "room",
+    "groups": {
+     "r": "leaves the other one free",
+     "p": "presses the other one"
+    },
+    "items": [
+     {
+      "t": "Take all the time you need.",
+      "g": "r",
+      "e": {
+       "p": "hears-a-push-in-an-offer"
+      }
+     },
+     {
+      "t": "You do not have to say anything now.",
+      "g": "r",
+      "e": {
+       "p": "hears-a-push-in-an-offer"
+      }
+     },
+     {
+      "t": "I understand if you are still angry.",
+      "g": "r",
+      "e": {
+       "p": "hears-a-push-in-an-offer"
+      }
+     },
+     {
+      "t": "Would you like me to go or to stay?",
+      "g": "r",
+      "e": {
+       "p": "hears-a-push-in-an-offer"
+      }
+     },
+     {
+      "t": "You may say no to that.",
+      "g": "r",
+      "e": {
+       "p": "hears-a-push-in-an-offer"
+      }
+     },
+     {
+      "t": "I will fix the wheel, whether you talk to me or not.",
+      "g": "r",
+      "e": {
+       "p": "hears-a-push-in-an-offer"
+      }
+     },
+     {
+      "t": "If you want to talk later, I am at home.",
+      "g": "r",
+      "e": {
+       "p": "hears-a-push-in-an-offer"
+      }
+     },
+     {
+      "t": "You need not hug me.",
+      "g": "r",
+      "e": {
+       "p": "hears-a-push-in-an-offer"
+      }
+     },
+     {
+      "t": "I would like to play again, when you want to.",
+      "g": "r",
+      "e": {
+       "p": "hears-a-push-in-an-offer"
+      }
+     },
+     {
+      "t": "It is fine if you sit with Kim today.",
+      "g": "r",
+      "e": {
+       "p": "hears-a-push-in-an-offer"
+      }
+     },
+     {
+      "t": "I am sorry. That is all I came to say.",
+      "g": "r",
+      "e": {
+       "p": "hears-a-push-in-an-offer"
+      }
+     },
+     {
+      "t": "May I ask you again next week? No is fine, too.",
+      "g": "r",
+      "e": {
+       "p": "hears-a-push-in-an-offer"
+      }
+     },
+     {
+      "t": "You can keep the card or throw it away.",
+      "g": "r",
+      "e": {
+       "p": "hears-a-push-in-an-offer"
+      }
+     },
+     {
+      "t": "Be as angry as you are. I will wait.",
+      "g": "r",
+      "e": {
+       "p": "hears-a-push-in-an-offer"
+      }
+     },
+     {
+      "t": "I wrote it down. Read it when you like, or not at all.",
+      "g": "r",
+      "e": {
+       "p": "hears-a-push-in-an-offer"
+      }
+     },
+     {
+      "t": "I said sorry, so now you must be nice.",
+      "g": "p",
+      "e": {
+       "r": "misses-the-push"
+      }
+     },
+     {
+      "t": "Come on, one hug, and it is over.",
+      "g": "p",
+      "e": {
+       "r": "misses-the-push"
+      }
+     },
+     {
+      "t": "Are you still angry? It was two days ago!",
+      "g": "p",
+      "e": {
+       "r": "misses-the-push"
+      }
+     },
+     {
+      "t": "Say that it is all right!",
+      "g": "p",
+      "e": {
+       "r": "misses-the-push"
+      }
+     },
+     {
+      "t": "After such a nice card you have to forgive me.",
+      "g": "p",
+      "e": {
+       "r": "misses-the-push"
+      }
+     },
+     {
+      "t": "A real friend would have forgotten it by now.",
+      "g": "p",
+      "e": {
+       "r": "misses-the-push"
+      }
+     },
+     {
+      "t": "I will stand here until you smile.",
+      "g": "p",
+      "e": {
+       "r": "misses-the-push"
+      }
+     },
+     {
+      "t": "If you do not forgive me, you are the mean one.",
+      "g": "p",
+      "e": {
+       "r": "misses-the-push"
+      }
+     },
+     {
+      "t": "Fine, then I will never talk to you again.",
+      "g": "p",
+      "e": {
+       "r": "misses-the-push"
+      }
+     },
+     {
+      "t": "I gave you my best sticker, so we are even.",
+      "g": "p",
+      "e": {
+       "r": "misses-the-push"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Everybody says that you should get over it.",
+      "g": "p",
+      "e": {
+       "r": "misses-the-push"
+      }
+     },
+     {
+      "t": "Shake hands now, the others are watching.",
+      "g": "p",
+      "e": {
+       "r": "misses-the-push"
+      }
+     },
+     {
+      "t": "I cried all night because you will not talk to me.",
+      "g": "p",
+      "e": {
+       "r": "misses-the-push"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "You have one minute to make up with me.",
+      "g": "p",
+      "e": {
+       "r": "misses-the-push"
+      }
+     },
+     {
+      "t": "Not yet? Then I take back my sorry.",
+      "g": "p",
+      "e": {
+       "r": "misses-the-push"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-sorry-in-the-repair-shop",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "Leo made a joke about Kim’s coat in front of all",
+      "said": "Sorry if you felt bad.",
+      "fault": "it does not say what he did, and the word if leaves it open",
+      "way": "I made a joke about your coat in front of all. That hurt you. I will stop that"
+     },
+     {
+      "what": "Ana took Ben’s markers again without asking, for the third time",
+      "said": "Sorry, sorry, sorry!",
+      "fault": "nothing will be different the next time",
+      "way": "I took your markers again and did not ask. Here they are. From now on I ask first, or I use my own"
+     },
+     {
+      "what": "Omar lost Mia’s ball",
+      "said": "I am sorry, but you left it lying around.",
+      "fault": "the word but takes the sorry back",
+      "way": "I lost your ball. I will look for it after school. If it is gone, you can have mine"
+     },
+     {
+      "what": "Eva forgot to come to Sam’s show",
+      "said": "I am the worst friend in the whole world!",
+      "fault": "now Sam has to comfort Eva",
+      "way": "I forgot your show. You looked for me, and I was not there. Would you play me the song?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "this happened: {what} | the sorry was: {said}",
+   "ask": "you say the sorry aloud; your child is the mechanic | ask: how does it sound to the one who was hurt? what is broken? | our view: {fault} | your child builds a new one out of three parts: what I did; how it was for you; what I do now | one way: {way} | say the new one aloud; your child listens as the one who was hurt | ask: which part helped most?",
+   "watch": [
+    {
+     "see": "finds a deed that fits",
+     "means": "may see that mending is more than a word",
+     "next": "ask: what if the thing cannot be replaced? some answers: ask what would help; do it differently from now on"
+    },
+    {
+     "see": "stops at: say sorry nicely",
+     "means": "the word is what one hears most",
+     "next": "ask: is the ball back now?"
+    },
+    {
+     "see": "makes a long speech about how bad one feels",
+     "means": "wants to show that it is meant",
+     "next": "ask: who is it about now?"
+    },
+    {
+     "see": "tells of a sorry of their own",
+     "means": "needs a calm ear",
+     "next": "listen; help to mend it only if your child would like that"
+    }
+   ],
+   "safety": "made-up children; not a quarrel that is still sore"
+  },
+  {
+   "id": "not-yet-is-an-answer",
+   "can": "wait",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "what": "you spilled juice on my drawing",
+      "later": "draw something new together one day, or not"
+     },
+     {
+      "what": "you told the others what I was afraid of",
+      "later": "tell me small things first, and see whether I keep them"
+     },
+     {
+      "what": "you went to the pool without telling me",
+      "later": "come along the next time, if I still want to"
+     }
+    ]
+   },
+   "materials": "three slips of paper: thank you, it is over for me | not yet | I heard you, and I do not want to play with you now",
+   "setup": "you play the one who did it; your child plays the one who was hurt | what happened: {what}",
+   "ask": "you say a sorry with all its parts | your child draws or chooses a slip and answers in that way | you take the answer well: thank you for telling me; then you leave your child in peace | do it with all three slips | ask: which answer was hardest to say? | say: all three are all right; nobody has to forgive because somebody said sorry | ask: anger gone, trust back, friends again: is that the same? | trust may come back in small steps: {later} | then swap: your child says the sorry and hears: not yet",
+   "watch": [
+    {
+     "see": "takes: not yet, without begging",
+     "means": "can leave the other one free",
+     "next": "ask: what could one do in the meantime?"
+    },
+    {
+     "see": "says each time: it is all right",
+     "means": "may think that one has to",
+     "next": "say: you may also be angry; try the second slip"
+    },
+    {
+     "see": "asks again and again: and now?",
+     "means": "waiting is hard",
+     "next": "say: asking once is fine; then the other one comes when ready"
+    },
+    {
+     "see": "does not want to play it",
+     "means": "it may be too close",
+     "next": "leave it; use two toys, or stop"
+    }
+   ],
+   "safety": "no hug and no handshake in this game"
+  },
+  {
+   "id": "nobody-has-to-say-it-is-all-right",
+   "can": "never",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Leo",
+      "story": "An uncle hit Leo. The next day he brings a toy and says: Now we are friends again. Tell nobody.",
+      "way": "the toy changes nothing, whether Leo keeps it or not; Leo tells a grown-up he trusts what happened, and about the words: tell nobody"
+     },
+     {
+      "who": "Ana",
+      "story": "A big girl pushes Ana every week and says sorry each time. Somebody says: Hug each other and make up.",
+      "way": "I do not want to hug; I want it to stop; please help me"
+     },
+     {
+      "who": "Omar",
+      "story": "A grown-up at home screams ugly words at Omar, cries afterward and says: Please say that it is all right.",
+      "way": "it is not Omar’s job to comfort a grown-up; he need not say that it is all right; he tells another grown-up he trusts"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you talk; this is no quiz | tell the story: {story}",
+   "ask": "say: that was wrong, and it is not {who}’s fault | say: {who} does not have to forgive, hug, shake hands or say that it is all right; not today and not later | ask: what could {who} do or say? | one way: {way} | say: if the first grown-up does not help, tell the next one, until somebody does | say: you can always tell me, about anybody, also about somebody who said sorry",
+   "watch": [
+    {
+     "see": "says that {who} need not forgive",
+     "means": "has understood that nobody owes it",
+     "next": "ask: whom could {who} tell? name two, in two different places"
+    },
+    {
+     "see": "says: but he said sorry",
+     "means": "sorry often ends a story",
+     "next": "say: a sorry does not make it safe; a grown-up has to see to it that it stops"
+    },
+    {
+     "see": "asks: and if they really are sorry?",
+     "means": "a real question",
+     "next": "say: then they can change what they do; {who} still owes them nothing, and a grown-up still has to know"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "made-up children; never ask: has that happened to you? | no child is ever made to meet or hug somebody who hurt them"
+  }
+ ],
+ "left_out": {
+  "choosing the best sorry for a story": "healthy-friendships has the game",
+  "the first words after a quarrel": "keeping-friends",
+  "three steps after a mistake": "right-and-wrong",
+  "whether this child forgives": "never asked, never scored"
+ },
+ "sources": [
+  "https://sciencedaily.com/releases/2015/11/151111165436.htm (opened by the first checker: tower study, ages 6 and 7: felt just as bad after the word sorry, shared more with that person; helped to rebuild: felt better and shared more)",
+  "https://ggia.berkeley.edu/practice/making_amends_for_kids (opened by the first checker: see how the other one feels, ask what would help, join the sorry with a deed)"
+ ],
+ "lines": {
+  "part": "somebody did something wrong and talks about it. what does this sentence do?",
+  "part.s": "it says plainly what the speaker did, with no way out",
+  "part.m": "it makes something better now, or changes what happens the next time",
+  "part.p": "it makes the thing small, or hands it to somebody else",
+  "part.r9": "it names the wrong thing that was said; the next step would be to tell the others",
+  "part.r21": "asking is a first step to putting it right; the other one knows best what helps",
+  "part.r24": "it makes the thing small; the other one did not laugh",
+  "part.r28": "that is another matter; here it only turns the talk away",
+  "part.r32": "the word sorry is there, but it speaks of the other one’s feelings, not of what the speaker did",
+  "room": "the sorry has been said. what does this sentence do with the other one?",
+  "room.r": "the other one may say yes, no or later",
+  "room.p": "it makes it hard to say no or later; nobody owes forgiveness",
+  "room.r25": "a present does not buy forgiveness; the other one decides",
+  "room.r28": "now the one who was hurt has to do the comforting"
+ }
+}

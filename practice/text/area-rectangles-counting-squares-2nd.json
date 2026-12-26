@@ -1,0 +1,164 @@
+{
+ "title": "Area of rectangles by counting",
+ "intro": "Your child is learning that every row of a rectangle has the same number of squares, so the squares can be counted row by row.",
+ "errors": {
+  "adds-instead": {
+   "means": "Your child may be putting the two numbers together.",
+   "next": "Draw it. Ask, \"Is the middle counted too?\""
+  },
+  "one-group-off": {
+   "means": "Your child may be losing a row.",
+   "next": "Touch each row while counting on."
+  },
+  "goes-by-the-longest-side": {
+   "means": "Your child may be going by the look.",
+   "next": "Draw both on squared paper and count."
+  },
+  "adds-the-sides": {
+   "means": "Your child may not see the squares in the middle.",
+   "next": "Draw all squares of the first one."
+  },
+  "does-not-count-both": {
+   "means": "Your child may have counted only one of them.",
+   "next": "Write both numbers down, then compare."
+  },
+  "counts-what-shows": {
+   "means": "Your child may be counting only what can be seen.",
+   "next": "Point to the word rug. Ask, \"Are there tiles under it?\""
+  }
+ },
+ "tasks": {
+  "row-after-row": {
+   "title": "Under the rug",
+   "about": "This checks whether your child can find all the squares when only one row and one column can be seen."
+  },
+  "which-one-covers-more": {
+   "title": "Which one covers more?",
+   "about": "This checks whether your child can compare two rectangles by what they cover."
+  },
+  "one-row-and-one-column": {
+   "title": "One row and one column",
+   "materials": "Plain paper and a pencil.",
+   "setup": "Draw a rectangle on plain paper, {r}, each square about as wide as your thumb. Inside, draw only the squares of the top row and of the left column.",
+   "say": "Say, \"This floor gets tiles. Only one row and one column are done: {l}.\" Ask, \"How many squares will there be when all is full? Tell me before you draw.\" Then your child draws the rest and counts. Answer: {a}. Row by row: {s}.",
+   "watch": [
+    {
+     "see": "Counts on by the row.",
+     "means": "Your child sees that all rows are alike.",
+     "next": "Ask, \"What if there were one more row?\""
+    },
+    {
+     "see": "Says {l}, or {w} squares.",
+     "means": "Your child may be counting only what can be seen, with the corner once or twice.",
+     "next": "Point to the empty part and ask, \"Does it get tiles too?\""
+    },
+    {
+     "see": "Draws squares of different size.",
+     "means": "Drawing even rows is hard.",
+     "next": "Start each new square right under one that is there."
+    },
+    {
+     "see": "Counts one by one.",
+     "means": "That is right too.",
+     "next": "Ask, \"Is there a quicker way with the rows?\""
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  },
+  "long-and-thin": {
+   "title": "Long and thin",
+   "materials": "Squared paper, a pencil and blunt scissors.",
+   "setup": "Your child draws and cuts out two rectangles, {a} squares and {b} squares.",
+   "say": "Ask before anybody counts, \"Which one covers more, or is it the same?\" Then ask, \"How could we find out without counting? Try it with the scissors.\" Then count both. There are {x}. To compare, {h}.",
+   "watch": [
+    {
+     "see": "Cuts the long one and lays it on the other.",
+     "means": "Your child knows that cutting and moving changes nothing about how much it covers.",
+     "next": "Ask, \"And is the way around still the same?\""
+    },
+    {
+     "see": "Chooses the long one.",
+     "means": "Your child may be going by the longest side.",
+     "next": "Lay the pieces on top and look for free squares."
+    },
+    {
+     "see": "Counts first.",
+     "means": "That is a good way too.",
+     "next": "Ask, \"Can the scissors show the same?\""
+    },
+    {
+     "see": "Lays pieces on top of each other.",
+     "means": "Then something is covered twice.",
+     "next": "Say, \"Each square has to lie on its own square.\""
+    }
+   ],
+   "safety": "Your child cuts sitting down, with blunt scissors. Scissors go away after."
+  }
+ },
+ "lines": {
+  "more": "Both are made of the same small squares. Which rectangle covers more? Tap one. Then tap the check mark.",
+  "more.a": "Count both row by row. The first one has more squares.",
+  "more.b": "Count both row by row. The second one has more squares.",
+  "more.s": "Count both row by row. They have the same number of squares, in another shape.",
+  "rug.r3c3": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r3c3.why": "Every row has 3 tiles, also under the rug. 3 rows of 3 are 9.",
+  "rug.r3c4": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r3c4.why": "Every row has 4 tiles, also under the rug. 3 rows of 4 are 12.",
+  "rug.r3c5": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r3c5.why": "Every row has 5 tiles, also under the rug. 3 rows of 5 are 15.",
+  "rug.r3c6": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r3c6.why": "Every row has 6 tiles, also under the rug. 3 rows of 6 are 18.",
+  "rug.r3c7": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r3c7.why": "Every row has 7 tiles, also under the rug. 3 rows of 7 are 21.",
+  "rug.r3c8": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r3c8.why": "Every row has 8 tiles, also under the rug. 3 rows of 8 are 24.",
+  "rug.r3c10": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r3c10.why": "Every row has 10 tiles, also under the rug. 3 rows of 10 are 30.",
+  "rug.r4c3": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r4c3.why": "Every row has 3 tiles, also under the rug. 4 rows of 3 are 12.",
+  "rug.r4c4": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r4c4.why": "Every row has 4 tiles, also under the rug. 4 rows of 4 are 16.",
+  "rug.r4c5": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r4c5.why": "Every row has 5 tiles, also under the rug. 4 rows of 5 are 20.",
+  "rug.r4c6": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r4c6.why": "Every row has 6 tiles, also under the rug. 4 rows of 6 are 24.",
+  "rug.r4c7": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r4c7.why": "Every row has 7 tiles, also under the rug. 4 rows of 7 are 28.",
+  "rug.r4c8": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r4c8.why": "Every row has 8 tiles, also under the rug. 4 rows of 8 are 32.",
+  "rug.r4c10": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r4c10.why": "Every row has 10 tiles, also under the rug. 4 rows of 10 are 40.",
+  "rug.r5c3": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r5c3.why": "Every row has 3 tiles, also under the rug. 5 rows of 3 are 15.",
+  "rug.r5c4": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r5c4.why": "Every row has 4 tiles, also under the rug. 5 rows of 4 are 20.",
+  "rug.r5c5": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r5c5.why": "Every row has 5 tiles, also under the rug. 5 rows of 5 are 25.",
+  "rug.r5c6": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r5c6.why": "Every row has 6 tiles, also under the rug. 5 rows of 6 are 30.",
+  "rug.r5c7": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r5c7.why": "Every row has 7 tiles, also under the rug. 5 rows of 7 are 35.",
+  "rug.r5c8": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r5c8.why": "Every row has 8 tiles, also under the rug. 5 rows of 8 are 40.",
+  "rug.r5c10": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r5c10.why": "Every row has 10 tiles, also under the rug. 5 rows of 10 are 50.",
+  "rug.r6c3": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r6c3.why": "Every row has 3 tiles, also under the rug. 6 rows of 3 are 18.",
+  "rug.r6c4": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r6c4.why": "Every row has 4 tiles, also under the rug. 6 rows of 4 are 24.",
+  "rug.r6c5": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r6c5.why": "Every row has 5 tiles, also under the rug. 6 rows of 5 are 30.",
+  "rug.r6c10": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r6c10.why": "Every row has 10 tiles, also under the rug. 6 rows of 10 are 60.",
+  "rug.r8c3": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r8c3.why": "Every row has 3 tiles, also under the rug. 8 rows of 3 are 24.",
+  "rug.r8c5": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r8c5.why": "Every row has 5 tiles, also under the rug. 8 rows of 5 are 40.",
+  "rug.r10c3": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r10c3.why": "Every row has 3 tiles, also under the rug. 10 rows of 3 are 30.",
+  "rug.r10c4": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r10c4.why": "Every row has 4 tiles, also under the rug. 10 rows of 4 are 40.",
+  "rug.r10c5": "This floor is a rectangle of square tiles. How many tiles does it have in all? Tap one. Then tap the check mark.",
+  "rug.r10c5.why": "Every row has 5 tiles, also under the rug. 10 rows of 5 are 50."
+ }
+}

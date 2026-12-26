@@ -1,0 +1,1108 @@
+{
+ "topic": "three-digit-number-decomposition",
+ "understand": {
+  "parts": "247 is 200 and 40 and 7",
+  "other": "it is also 100 and 140 and 7: the parts can be chosen in other ways",
+  "zero": "an empty place gives no part, but the 0 keeps the place",
+  "same": "taking a number apart does not change it"
+ },
+ "can": {
+  "missing": {
+   "claim": "produce",
+   "does": "finds the missing part"
+  },
+  "same": {
+   "claim": "recognize",
+   "does": "sees whether parts make the number"
+  },
+  "cards": {
+   "claim": "produce",
+   "does": "builds a number from parts and takes it apart"
+  },
+  "pay": {
+   "claim": "transfer",
+   "does": "makes an amount when one kind runs out"
+  }
+ },
+ "errors": {
+  "gives-the-digit": {
+   "looks": "gives 5 where 50 is missing",
+   "suggests": "may read the digit, not its worth",
+   "next": "ask: five what? ones, tens or hundreds?"
+  },
+  "one-place-off": {
+   "looks": "gives ten times too much or too little",
+   "suggests": "may put the part in the wrong place",
+   "next": "add all the parts: do you get the number?"
+  },
+  "counts-a-part-twice": {
+   "looks": "gives a part that is there already, together with the missing one",
+   "suggests": "may not have crossed off the parts in sight",
+   "next": "cross off each part you see: what is left?"
+  },
+  "looks-at-the-digit-only": {
+   "looks": "gives the usual part, though a hundred or a ten is still missing",
+   "suggests": "may expect the usual parts only",
+   "next": "add the parts you see: how far is it to the number?"
+  },
+  "adds-the-digits": {
+   "looks": "adds the last two digits",
+   "suggests": "may treat digits as ones",
+   "next": "say the number aloud: which part comes after the hundreds?"
+  },
+  "trusts-only-the-usual-parts": {
+   "looks": "says that 200 + 140 + 7 is not 347",
+   "suggests": "may think that only 300 + 40 + 7 is allowed",
+   "next": "add the parts from left to right"
+  },
+  "matches-the-digits-only": {
+   "looks": "sees the right digits and says yes",
+   "suggests": "may not look at what each part is worth",
+   "next": "add the parts and compare"
+  },
+  "looks-the-wrong-way": {
+   "looks": "sees that they differ, but not which is more",
+   "suggests": "may mix up the two",
+   "next": "write both numbers one under the other"
+  },
+  "adds-the-parts-wrong": {
+   "looks": "says that hundreds, tens and ones do not make the number, though they do, such as 1 + 700 + 40 for 741",
+   "suggests": "may have a slip in adding, or expect the hundreds first",
+   "next": "say each part aloud, the largest first, then the whole number"
+  }
+ },
+ "lines": {
+  "part.n01": "Which part is missing?",
+  "part.n01.why": "the parts you see make 903; from 903 to 943 it is 40",
+  "part.n02": "Which part is missing?",
+  "part.n02.why": "the parts you see make 830; from 830 to 839 it is 9",
+  "part.n03": "Which part is missing?",
+  "part.n03.why": "the parts you see make 41; from 41 to 541 it is 500",
+  "part.n04": "Which part is missing?",
+  "part.n04.why": "the parts you see make 801; from 801 to 941 it is 140",
+  "part.n05": "Which part is missing?",
+  "part.n05.why": "the parts you see make 660; from 660 to 678 it is 18",
+  "part.n06": "Which part is missing?",
+  "part.n06.why": "the parts you see make 800; from 800 to 897 it is 97",
+  "part.n07": "Which part is missing?",
+  "part.n07.why": "the parts you see make 208; from 208 to 268 it is 60",
+  "part.n08": "Which part is missing?",
+  "part.n08.why": "the parts you see make 450; from 450 to 456 it is 6",
+  "part.n09": "Which part is missing?",
+  "part.n09.why": "the parts you see make 36; from 36 to 236 it is 200",
+  "part.n10": "Which part is missing?",
+  "part.n10.why": "the parts you see make 308; from 308 to 478 it is 170",
+  "part.n11": "Which part is missing?",
+  "part.n11.why": "the parts you see make 330; from 330 to 349 it is 19",
+  "part.n12": "Which part is missing?",
+  "part.n12.why": "the parts you see make 300; from 300 to 376 it is 76",
+  "part.n13": "Which part is missing?",
+  "part.n13.why": "the parts you see make 706; from 706 to 756 it is 50",
+  "part.n14": "Which part is missing?",
+  "part.n14.why": "the parts you see make 340; from 340 to 341 it is 1",
+  "part.n15": "Which part is missing?",
+  "part.n15.why": "the parts you see make 72; from 72 to 872 it is 800",
+  "part.n16": "Which part is missing?",
+  "part.n16.why": "the parts you see make 306; from 306 to 496 it is 190",
+  "part.n17": "Which part is missing?",
+  "part.n17.why": "the parts you see make 610; from 610 to 623 it is 13",
+  "part.n18": "Which part is missing?",
+  "part.n18.why": "the parts you see make 600; from 600 to 698 it is 98",
+  "part.n19": "Which part is missing?",
+  "part.n19.why": "the parts you see make 709; from 709 to 789 it is 80",
+  "part.n20": "Which part is missing?",
+  "part.n20.why": "the parts you see make 640; from 640 to 642 it is 2",
+  "part.n21": "Which part is missing?",
+  "part.n21.why": "the parts you see make 23; from 23 to 923 it is 900",
+  "part.n22": "Which part is missing?",
+  "part.n22.why": "the parts you see make 201; from 201 to 351 it is 150",
+  "part.n23": "Which part is missing?",
+  "part.n23.why": "the parts you see make 270; from 270 to 289 it is 19",
+  "part.n24": "Which part is missing?",
+  "part.n24.why": "the parts you see make 900; from 900 to 971 it is 71",
+  "part.n25": "Which part is missing?",
+  "part.n25.why": "the parts you see make 304; from 304 to 384 it is 80",
+  "part.n26": "Which part is missing?",
+  "part.n26.why": "the parts you see make 490; from 490 to 497 it is 7",
+  "part.n27": "Which part is missing?",
+  "part.n27.why": "the parts you see make 81; from 81 to 681 it is 600",
+  "part.n28": "Which part is missing?",
+  "part.n28.why": "the parts you see make 609; from 609 to 769 it is 160",
+  "part.n29": "Which part is missing?",
+  "part.n29.why": "the parts you see make 960; from 960 to 974 it is 14",
+  "part.n30": "Which part is missing?",
+  "part.n30.why": "the parts you see make 800; from 800 to 847 it is 47",
+  "part.n31": "Which part is missing?",
+  "part.n31.why": "the parts you see make 204; from 204 to 254 it is 50",
+  "part.n32": "Which part is missing?",
+  "part.n32.why": "the parts you see make 260; from 260 to 269 it is 9",
+  "part.n33": "Which part is missing?",
+  "part.n33.why": "the parts you see make 57; from 57 to 457 it is 400",
+  "part.n34": "Which part is missing?",
+  "part.n34.why": "the parts you see make 204; from 204 to 364 it is 160",
+  "part.n35": "Which part is missing?",
+  "part.n35.why": "the parts you see make 640; from 640 to 651 it is 11",
+  "part.n36": "Which part is missing?",
+  "part.n36.why": "the parts you see make 700; from 700 to 743 it is 43",
+  "same": "Do these parts make the number?",
+  "same.n01": "700 + 30 + 14 = 744",
+  "same.n02": "500 + 2 + 3 = 505",
+  "same.n03": "8 + 200 + 4 = 212",
+  "same.n04": "800 + 150 + 3 = 953",
+  "same.n05": "500 + 130 + 4 = 634",
+  "same.n06": "400 + 90 + 4 = 494",
+  "same.n07": "700 + 100 + 91 = 891",
+  "same.n08": "700 + 60 + 4 = 764",
+  "same.n09": "1 + 700 + 40 = 741",
+  "same.n10": "400 + 50 + 11 = 461",
+  "same.n11": "500 + 10 + 58 = 568",
+  "same.n12": "1 + 300 + 20 = 321",
+  "same.n13": "300 + 4 + 2 = 306",
+  "same.n14": "1 + 500 + 9 = 510",
+  "same.n15": "700 + 10 + 76 = 786",
+  "same.n16": "400 + 60 + 13 = 473",
+  "same.n17": "200 + 190 + 1 = 391",
+  "same.n18": "600 + 60 + 3 = 663",
+  "same.n19": "800 + 50 + 1 = 851",
+  "same.n20": "700 + 100 + 41 = 841",
+  "same.n21": "300 + 4 + 7 = 311",
+  "same.n22": "200 + 50 + 4 = 254",
+  "same.n23": "700 + 10 + 19 = 729",
+  "same.n24": "300 + 100 + 49 = 449",
+  "same.n25": "9 + 200 + 7 = 216",
+  "same.n26": "700 + 100 + 92 = 892",
+  "same.n27": "9 + 800 + 40 = 849",
+  "same.n28": "200 + 160 + 9 = 369",
+  "same.n29": "700 + 130 + 5 = 835",
+  "same.n30": "800 + 30 + 1 = 831",
+  "same.n31": "800 + 50 + 14 = 864",
+  "same.n32": "600 + 40 + 1 = 641",
+  "same.n33": "700 + 10 + 1 = 711",
+  "same.n34": "1 + 500 + 30 = 531",
+  "same.n35": "500 + 10 + 94 = 604",
+  "same.n36": "300 + 60 + 5 = 365",
+  "same.n37": "900 + 40 + 9 = 949",
+  "same.n38": "800 + 50 + 12 = 862",
+  "same.n39": "1 + 600 + 80 = 681",
+  "same.n40": "700 + 100 + 42 = 842",
+  "same.n41": "900 + 60 + 3 = 963",
+  "same.n42": "4 + 300 + 30 = 334",
+  "same.n43": "500 + 70 + 6 = 576",
+  "same.n44": "700 + 100 + 74 = 874",
+  "same.n45": "100 + 180 + 7 = 287"
+ },
+ "tasks": [
+  {
+   "id": "the-missing-part",
+   "can": "missing",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "part",
+    "items": [
+     {
+      "id": "n01",
+      "show": "943 = 900 + ▢ + 3",
+      "a": "40",
+      "no": {
+       "4": "gives-the-digit",
+       "400": "one-place-off"
+      }
+     },
+     {
+      "id": "n02",
+      "show": "839 = 800 + 30 + ▢",
+      "a": "9",
+      "no": {
+       "90": "one-place-off",
+       "39": "counts-a-part-twice"
+      }
+     },
+     {
+      "id": "n03",
+      "show": "541 = ▢ + 40 + 1",
+      "a": "500",
+      "no": {
+       "5": "gives-the-digit",
+       "50": "one-place-off"
+      }
+     },
+     {
+      "id": "n04",
+      "show": "941 = 800 + ▢ + 1",
+      "a": "140",
+      "no": {
+       "40": "looks-at-the-digit-only",
+       "14": "one-place-off"
+      }
+     },
+     {
+      "id": "n05",
+      "show": "678 = 600 + 60 + ▢",
+      "a": "18",
+      "no": {
+       "8": "looks-at-the-digit-only",
+       "180": "one-place-off"
+      }
+     },
+     {
+      "id": "n06",
+      "show": "897 = 800 + ▢",
+      "a": "97",
+      "no": {
+       "16": "adds-the-digits",
+       "970": "one-place-off"
+      }
+     },
+     {
+      "id": "n07",
+      "show": "268 = 200 + ▢ + 8",
+      "a": "60",
+      "no": {
+       "68": "counts-a-part-twice",
+       "600": "one-place-off"
+      }
+     },
+     {
+      "id": "n08",
+      "show": "456 = 400 + 50 + ▢",
+      "a": "6",
+      "no": {
+       "60": "one-place-off",
+       "56": "counts-a-part-twice"
+      }
+     },
+     {
+      "id": "n09",
+      "show": "236 = ▢ + 30 + 6",
+      "a": "200",
+      "no": {
+       "2": "gives-the-digit",
+       "20": "one-place-off"
+      }
+     },
+     {
+      "id": "n10",
+      "show": "478 = 300 + ▢ + 8",
+      "a": "170",
+      "no": {
+       "70": "looks-at-the-digit-only",
+       "17": "one-place-off"
+      }
+     },
+     {
+      "id": "n11",
+      "show": "349 = 300 + 30 + ▢",
+      "a": "19",
+      "no": {
+       "190": "one-place-off",
+       "9": "looks-at-the-digit-only"
+      }
+     },
+     {
+      "id": "n12",
+      "show": "376 = 300 + ▢",
+      "a": "76",
+      "no": {
+       "13": "adds-the-digits",
+       "760": "one-place-off"
+      }
+     },
+     {
+      "id": "n13",
+      "show": "756 = 700 + ▢ + 6",
+      "a": "50",
+      "no": {
+       "5": "gives-the-digit",
+       "500": "one-place-off"
+      }
+     },
+     {
+      "id": "n14",
+      "show": "341 = 300 + 40 + ▢",
+      "a": "1",
+      "no": {
+       "10": "one-place-off",
+       "41": "counts-a-part-twice"
+      }
+     },
+     {
+      "id": "n15",
+      "show": "872 = ▢ + 70 + 2",
+      "a": "800",
+      "no": {
+       "8": "gives-the-digit",
+       "80": "one-place-off"
+      }
+     },
+     {
+      "id": "n16",
+      "show": "496 = 300 + ▢ + 6",
+      "a": "190",
+      "no": {
+       "90": "looks-at-the-digit-only",
+       "19": "one-place-off"
+      }
+     },
+     {
+      "id": "n17",
+      "show": "623 = 600 + 10 + ▢",
+      "a": "13",
+      "no": {
+       "3": "looks-at-the-digit-only",
+       "130": "one-place-off"
+      }
+     },
+     {
+      "id": "n18",
+      "show": "698 = 600 + ▢",
+      "a": "98",
+      "no": {
+       "17": "adds-the-digits",
+       "980": "one-place-off"
+      }
+     },
+     {
+      "id": "n19",
+      "show": "789 = 700 + ▢ + 9",
+      "a": "80",
+      "no": {
+       "89": "counts-a-part-twice",
+       "800": "one-place-off"
+      }
+     },
+     {
+      "id": "n20",
+      "show": "642 = 600 + 40 + ▢",
+      "a": "2",
+      "no": {
+       "20": "one-place-off",
+       "42": "counts-a-part-twice"
+      }
+     },
+     {
+      "id": "n21",
+      "show": "923 = ▢ + 20 + 3",
+      "a": "900",
+      "no": {
+       "9": "gives-the-digit",
+       "90": "one-place-off"
+      }
+     },
+     {
+      "id": "n22",
+      "show": "351 = 200 + ▢ + 1",
+      "a": "150",
+      "no": {
+       "50": "looks-at-the-digit-only",
+       "15": "one-place-off"
+      }
+     },
+     {
+      "id": "n23",
+      "show": "289 = 200 + 70 + ▢",
+      "a": "19",
+      "no": {
+       "190": "one-place-off",
+       "9": "looks-at-the-digit-only"
+      }
+     },
+     {
+      "id": "n24",
+      "show": "971 = 900 + ▢",
+      "a": "71",
+      "no": {
+       "8": "adds-the-digits",
+       "710": "one-place-off"
+      }
+     },
+     {
+      "id": "n25",
+      "show": "384 = 300 + ▢ + 4",
+      "a": "80",
+      "no": {
+       "8": "gives-the-digit",
+       "800": "one-place-off"
+      }
+     },
+     {
+      "id": "n26",
+      "show": "497 = 400 + 90 + ▢",
+      "a": "7",
+      "no": {
+       "70": "one-place-off",
+       "97": "counts-a-part-twice"
+      }
+     },
+     {
+      "id": "n27",
+      "show": "681 = ▢ + 80 + 1",
+      "a": "600",
+      "no": {
+       "6": "gives-the-digit",
+       "60": "one-place-off"
+      }
+     },
+     {
+      "id": "n28",
+      "show": "769 = 600 + ▢ + 9",
+      "a": "160",
+      "no": {
+       "60": "looks-at-the-digit-only",
+       "16": "one-place-off"
+      }
+     },
+     {
+      "id": "n29",
+      "show": "974 = 900 + 60 + ▢",
+      "a": "14",
+      "no": {
+       "4": "looks-at-the-digit-only",
+       "140": "one-place-off"
+      }
+     },
+     {
+      "id": "n30",
+      "show": "847 = 800 + ▢",
+      "a": "47",
+      "no": {
+       "11": "adds-the-digits",
+       "470": "one-place-off"
+      }
+     },
+     {
+      "id": "n31",
+      "show": "254 = 200 + ▢ + 4",
+      "a": "50",
+      "no": {
+       "54": "counts-a-part-twice",
+       "500": "one-place-off"
+      }
+     },
+     {
+      "id": "n32",
+      "show": "269 = 200 + 60 + ▢",
+      "a": "9",
+      "no": {
+       "90": "one-place-off",
+       "69": "counts-a-part-twice"
+      }
+     },
+     {
+      "id": "n33",
+      "show": "457 = ▢ + 50 + 7",
+      "a": "400",
+      "no": {
+       "4": "gives-the-digit",
+       "40": "one-place-off"
+      }
+     },
+     {
+      "id": "n34",
+      "show": "364 = 200 + ▢ + 4",
+      "a": "160",
+      "no": {
+       "60": "looks-at-the-digit-only",
+       "16": "one-place-off"
+      }
+     },
+     {
+      "id": "n35",
+      "show": "651 = 600 + 40 + ▢",
+      "a": "11",
+      "no": {
+       "110": "one-place-off",
+       "1": "looks-at-the-digit-only"
+      }
+     },
+     {
+      "id": "n36",
+      "show": "743 = 700 + ▢",
+      "a": "43",
+      "no": {
+       "7": "adds-the-digits",
+       "430": "one-place-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "do-the-parts-make-it",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "same",
+    "groups": {
+     "yes": "just that number",
+     "more": "more than that",
+     "less": "less than that"
+    },
+    "items": [
+     {
+      "t": "734: is it 700 + 30 + 14?",
+      "g": "more",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "less": "looks-the-wrong-way"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "523: is it 500 + 2 + 3?",
+      "g": "less",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "more": "looks-the-wrong-way"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "248: is it 8 + 200 + 4?",
+      "g": "less",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "more": "looks-the-wrong-way"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "853: is it 800 + 150 + 3?",
+      "g": "more",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "less": "looks-the-wrong-way"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "634: is it 500 + 130 + 4?",
+      "g": "yes",
+      "e": {
+       "more": "trusts-only-the-usual-parts",
+       "less": "trusts-only-the-usual-parts"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "594: is it 400 + 90 + 4?",
+      "g": "less",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "more": "looks-the-wrong-way"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "791: is it 700 + 100 + 91?",
+      "g": "more",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "less": "looks-the-wrong-way"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "764: is it 700 + 60 + 4?",
+      "g": "yes",
+      "e": {
+       "more": "adds-the-parts-wrong",
+       "less": "adds-the-parts-wrong"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "741: is it 1 + 700 + 40?",
+      "g": "yes",
+      "e": {
+       "more": "adds-the-parts-wrong",
+       "less": "adds-the-parts-wrong"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "451: is it 400 + 50 + 11?",
+      "g": "more",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "less": "looks-the-wrong-way"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "658: is it 500 + 10 + 58?",
+      "g": "less",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "more": "looks-the-wrong-way"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "321: is it 1 + 300 + 20?",
+      "g": "yes",
+      "e": {
+       "more": "adds-the-parts-wrong",
+       "less": "adds-the-parts-wrong"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "342: is it 300 + 4 + 2?",
+      "g": "less",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "more": "looks-the-wrong-way"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "591: is it 1 + 500 + 9?",
+      "g": "less",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "more": "looks-the-wrong-way"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "876: is it 700 + 10 + 76?",
+      "g": "less",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "more": "looks-the-wrong-way"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "473: is it 400 + 60 + 13?",
+      "g": "yes",
+      "e": {
+       "more": "trusts-only-the-usual-parts",
+       "less": "trusts-only-the-usual-parts"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "291: is it 200 + 190 + 1?",
+      "g": "more",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "less": "looks-the-wrong-way"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "763: is it 600 + 60 + 3?",
+      "g": "less",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "more": "looks-the-wrong-way"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "851: is it 800 + 50 + 1?",
+      "g": "yes",
+      "e": {
+       "more": "adds-the-parts-wrong",
+       "less": "adds-the-parts-wrong"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "841: is it 700 + 100 + 41?",
+      "g": "yes",
+      "e": {
+       "more": "trusts-only-the-usual-parts",
+       "less": "trusts-only-the-usual-parts"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "347: is it 300 + 4 + 7?",
+      "g": "less",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "more": "looks-the-wrong-way"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "254: is it 200 + 50 + 4?",
+      "g": "yes",
+      "e": {
+       "more": "adds-the-parts-wrong",
+       "less": "adds-the-parts-wrong"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "729: is it 700 + 10 + 19?",
+      "g": "yes",
+      "e": {
+       "more": "trusts-only-the-usual-parts",
+       "less": "trusts-only-the-usual-parts"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "349: is it 300 + 100 + 49?",
+      "g": "more",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "less": "looks-the-wrong-way"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "279: is it 9 + 200 + 7?",
+      "g": "less",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "more": "looks-the-wrong-way"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "892: is it 700 + 100 + 92?",
+      "g": "yes",
+      "e": {
+       "more": "trusts-only-the-usual-parts",
+       "less": "trusts-only-the-usual-parts"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "749: is it 9 + 800 + 40?",
+      "g": "more",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "less": "looks-the-wrong-way"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "369: is it 200 + 160 + 9?",
+      "g": "yes",
+      "e": {
+       "more": "trusts-only-the-usual-parts",
+       "less": "trusts-only-the-usual-parts"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "735: is it 700 + 130 + 5?",
+      "g": "more",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "less": "looks-the-wrong-way"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "931: is it 800 + 30 + 1?",
+      "g": "less",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "more": "looks-the-wrong-way"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "854: is it 800 + 50 + 14?",
+      "g": "more",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "less": "looks-the-wrong-way"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "541: is it 600 + 40 + 1?",
+      "g": "more",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "less": "looks-the-wrong-way"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "721: is it 700 + 10 + 1?",
+      "g": "less",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "more": "looks-the-wrong-way"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "431: is it 1 + 500 + 30?",
+      "g": "more",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "less": "looks-the-wrong-way"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "694: is it 500 + 10 + 94?",
+      "g": "less",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "more": "looks-the-wrong-way"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "375: is it 300 + 60 + 5?",
+      "g": "less",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "more": "looks-the-wrong-way"
+      },
+      "w": "n36"
+     },
+     {
+      "t": "849: is it 900 + 40 + 9?",
+      "g": "more",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "less": "looks-the-wrong-way"
+      },
+      "w": "n37"
+     },
+     {
+      "t": "862: is it 800 + 50 + 12?",
+      "g": "yes",
+      "e": {
+       "more": "trusts-only-the-usual-parts",
+       "less": "trusts-only-the-usual-parts"
+      },
+      "w": "n38"
+     },
+     {
+      "t": "681: is it 1 + 600 + 80?",
+      "g": "yes",
+      "e": {
+       "more": "adds-the-parts-wrong",
+       "less": "adds-the-parts-wrong"
+      },
+      "w": "n39"
+     },
+     {
+      "t": "742: is it 700 + 100 + 42?",
+      "g": "more",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "less": "looks-the-wrong-way"
+      },
+      "w": "n40"
+     },
+     {
+      "t": "863: is it 900 + 60 + 3?",
+      "g": "more",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "less": "looks-the-wrong-way"
+      },
+      "w": "n41"
+     },
+     {
+      "t": "234: is it 4 + 300 + 30?",
+      "g": "more",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "less": "looks-the-wrong-way"
+      },
+      "w": "n42"
+     },
+     {
+      "t": "586: is it 500 + 70 + 6?",
+      "g": "less",
+      "e": {
+       "yes": "matches-the-digits-only",
+       "more": "looks-the-wrong-way"
+      },
+      "w": "n43"
+     },
+     {
+      "t": "874: is it 700 + 100 + 74?",
+      "g": "yes",
+      "e": {
+       "more": "trusts-only-the-usual-parts",
+       "less": "trusts-only-the-usual-parts"
+      },
+      "w": "n44"
+     },
+     {
+      "t": "287: is it 100 + 180 + 7?",
+      "g": "yes",
+      "e": {
+       "more": "trusts-only-the-usual-parts",
+       "less": "trusts-only-the-usual-parts"
+      },
+      "w": "n45"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "cards-that-cover-each-other",
+   "can": "cards",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 247,
+      "p": "200, 40 and 7",
+      "s": "200 + 40 + 7",
+      "b": "200407",
+      "k": 3,
+      "z": "no 0 in sight"
+     },
+     {
+      "n": 305,
+      "p": "300 and 5",
+      "s": "300 + 5",
+      "b": "3005",
+      "k": 2,
+      "z": "no card for the tens: the 0 of the 300 stays in sight"
+     },
+     {
+      "n": 680,
+      "p": "600 and 80",
+      "s": "600 + 80",
+      "b": "60080",
+      "k": 2,
+      "z": "no card for the ones: the 0 of the 80 stays in sight"
+     },
+     {
+      "n": 519,
+      "p": "500, 10 and 9",
+      "s": "500 + 10 + 9",
+      "b": "500109",
+      "k": 3,
+      "z": "no 0 in sight"
+     }
+    ]
+   },
+   "materials": "paper cards, all of the same height: 100 to 900 on long ones, 10 to 90 on middle ones, 1 to 9 on short ones | pencil",
+   "setup": "lay out: {p} | show how to lay the shorter cards on the longer ones, all level at the right end",
+   "ask": "ask: which number will it be? say it before you lay the cards together | then lay them together and read | ask: what is hidden under the cards? | then child pulls it apart and writes it with plus | answer: {n} = {s} | {k} cards; {z}",
+   "watch": [
+    {
+     "see": "says the number before laying the cards",
+     "means": "may join the parts in the head",
+     "next": "ask: which card must change to make it 10 more?"
+    },
+    {
+     "see": "writes the parts in a row: {b}",
+     "means": "may write what is heard",
+     "next": "lay the cards on top of each other: where did the zeros go?"
+    },
+    {
+     "see": "asks where the 0 comes from, or why there is none",
+     "means": "looks closely",
+     "next": "pull the short card away: what comes to light?"
+    },
+    {
+     "see": "lays the cards level at the left end",
+     "means": "the places no longer fit",
+     "next": "say: the ones stand under the ones, at the right"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down | small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  },
+  {
+   "id": "when-the-hundreds-run-out",
+   "can": "pay",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 325,
+      "H": 2,
+      "x": "3 slips of 100, 2 slips of 10, 5 slips of 1",
+      "y": "2 slips of 100, 12 slips of 10, 5 slips of 1",
+      "o": "32 tens and 5 ones"
+     },
+     {
+      "n": 417,
+      "H": 3,
+      "x": "4 slips of 100, 1 slip of 10, 7 slips of 1",
+      "y": "3 slips of 100, 11 slips of 10, 7 slips of 1",
+      "o": "41 tens and 7 ones"
+     },
+     {
+      "n": 240,
+      "H": 1,
+      "x": "2 slips of 100, 4 slips of 10",
+      "y": "1 slip of 100, 14 slips of 10",
+      "o": "24 tens"
+     },
+     {
+      "n": 503,
+      "H": 4,
+      "x": "5 slips of 100, 3 slips of 1",
+      "y": "4 slips of 100, 10 slips of 10, 3 slips of 1",
+      "o": "50 tens and 3 ones"
+     }
+    ]
+   },
+   "materials": "paper slips that you make together, marked 100, 10 and 1, 5 of the hundreds, at least 15 each of 10 and 1",
+   "setup": "say: these are points in a play game; pay {n} points",
+   "ask": "child lays out {n} with as few slips as possible | say: now the bank has only {H} of the hundreds; pay {n} again | ask: is it still the same amount? how can you be sure? | ask: could you pay with no hundreds at all? | answer: {x} | then {y} | with no hundreds, on paper only: {o}",
+   "watch": [
+    {
+     "see": "puts ten tens in place of one hundred",
+     "means": "may see that ten tens are a hundred",
+     "next": "ask: what if the tens run out too?"
+    },
+    {
+     "see": "begins again from nothing",
+     "means": "works too",
+     "next": "ask: what could you have left lying?"
+    },
+    {
+     "see": "puts one ten in place of one hundred",
+     "means": "may swap piece for piece",
+     "next": "count the points of both: are they the same?"
+    },
+    {
+     "see": "counts slips and says that it is more now",
+     "means": "may count pieces",
+     "next": "ask: more slips, or more points?"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down | small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  }
+ ],
+ "left_out": {
+  "what one digit is worth": "place-value-hundreds-2nd",
+  "words and digits": "three-digit-number-forms"
+ },
+ "sources": [
+  "https://www.oise.utoronto.ca/robertson/blog/using-clinical-interviews-uncover-students-place-value-misconceptions-2022-08-29",
+  "https://www.thecorestandards.org/Math/Content/2/NBT/ (opened 2026-12-25)"
+ ]
+}

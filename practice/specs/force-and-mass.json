@@ -1,0 +1,679 @@
+{
+ "topic": "force-and-mass",
+ "understand": {
+  "two": "how fast the motion changes depends on the force that is left over and on the mass",
+  "force": "twice the force on the same mass: the speed changes twice as fast",
+  "mass": "the same force on twice the mass: the speed changes half as fast",
+  "both": "twice the force on twice the mass: the same change; that is why the size of the force alone does not tell",
+  "stop": "mass also makes a thing harder to stop and harder to turn",
+  "keep": "without rubbing no push is needed to keep a thing moving, heavy or light",
+  "rub": "on the floor a small push may move nothing, since rubbing holds against it"
+ },
+ "can": {
+  "compare": {
+   "claim": "produce",
+   "does": "compares push and mass together"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "uses force and mass to explain what is seen"
+  },
+  "both": {
+   "claim": "explain",
+   "does": "sees that one push moves the lighter car more"
+  },
+  "feel": {
+   "claim": "transfer",
+   "does": "tells mass by how hard it is to start and stop"
+  }
+ },
+ "errors": {
+  "heavy-moves-more": {
+   "looks": "thinks the same push changes the heavy one more",
+   "suggests": "heavy things hit harder, and that is easily mixed in",
+   "next": "ask: which is easier to get going, an empty wagon or a full one?"
+  },
+  "mass-does-not-count": {
+   "looks": "leaves the mass out",
+   "suggests": "the push is what one feels",
+   "next": "ask: is the same push enough for a full wagon?"
+  },
+  "mixes-the-two-up": {
+   "looks": "takes the side with less push, or less push for its mass",
+   "suggests": "may have mixed up the two numbers",
+   "next": "say it aloud: this push, on this mass"
+  },
+  "force-does-not-count": {
+   "looks": "leaves the force out",
+   "suggests": "may look only at the thing",
+   "next": "ask: what if you push the same cart harder?"
+  },
+  "looks-at-force-only": {
+   "looks": "takes the larger push as the winner",
+   "suggests": "the larger number stands out",
+   "next": "ask: how much push is there for each bit of mass?"
+  },
+  "looks-at-mass-only": {
+   "looks": "takes the lighter one as the winner, whatever the push",
+   "suggests": "has half of the rule",
+   "next": "ask: and who gets the larger push?"
+  },
+  "push-keeps-it-going": {
+   "looks": "thinks a thing needs a push to keep moving",
+   "suggests": "on the floor everything stops",
+   "next": "ask: what stops it? and if that were gone?"
+  },
+  "forgets-rubbing": {
+   "looks": "thinks any push moves anything",
+   "suggests": "true only where nothing rubs or holds",
+   "next": "ask: does a heavy sofa move when you push it with one finger?"
+  },
+  "mass-is-weight": {
+   "looks": "thinks mass is gone where weight is gone",
+   "suggests": "both words are used for heavy in daily life",
+   "next": "ask: is there less stuff in it now?"
+  }
+ },
+ "lines": {
+  "spd": "two carts roll without rubbing. which one speeds up faster?",
+  "spd.f": "more push for each bit of mass wins",
+  "spd.s": "more push for each bit of mass wins",
+  "spd.q": "each bit of mass gets the same push in both carts",
+  "spd.mass": "the push is the same, so the cart with less mass speeds up faster",
+  "spd.force": "the mass is the same, so the harder push wins",
+  "spd.both": "divide the push by the mass on both sides; the larger result speeds up faster",
+  "spd.same": "push divided by mass gives the same number on both sides",
+  "fam.stop": "which one is harder to stop?",
+  "fam.stop.why": "more mass: harder to start, harder to stop",
+  "fam.dbl": "how does it speed up now?",
+  "fam.dbl.why": "the same push is shared by twice the mass",
+  "fam.two": "how does it speed up without rubbing?",
+  "fam.two.why": "twice the push on the same mass",
+  "fam.glide": "how much push keeps it moving?",
+  "fam.glide.why": "without a force the speed does not change",
+  "fam.cup": "why not?",
+  "fam.cup.why": "the push is balanced by the grip of the floor",
+  "fam.ice": "what happens over a long time?",
+  "fam.ice.why": "a small push on a huge mass gives a tiny change, yet not none",
+  "fam.moon": "what about its mass?",
+  "fam.moon.why": "mass is how much stuff there is; weight is the pull of gravity on it",
+  "fam.truck": "which one stops later?",
+  "fam.truck.why": "the same force slows the larger mass more slowly",
+  "fam.turn": "which one needs more force to turn?",
+  "fam.turn.why": "turning is a change of motion too",
+  "fam.fair": "what is wrong with her test?",
+  "fam.fair.why": "to see what mass does, the push must stay the same",
+  "fam.roll": "what does its speed do?",
+  "fam.roll.why": "after the hand lets go nothing pushes it on; a little rubbing slows it"
+ },
+ "tasks": [
+  {
+   "id": "which-one-speeds-up-faster",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "groups": {
+     "f": "the first cart",
+     "s": "the second cart",
+     "q": "both just as fast"
+    },
+    "items": [
+     {
+      "t": "First: push 12, mass 3. Second: push 12, mass 6.",
+      "g": "f",
+      "e": {
+       "s": "heavy-moves-more",
+       "q": "mass-does-not-count"
+      },
+      "w": "mass"
+     },
+     {
+      "t": "First: push 24, mass 2. Second: push 24, mass 8.",
+      "g": "f",
+      "e": {
+       "s": "heavy-moves-more",
+       "q": "mass-does-not-count"
+      },
+      "w": "mass"
+     },
+     {
+      "t": "First: push 40, mass 10. Second: push 40, mass 20.",
+      "g": "f",
+      "e": {
+       "s": "heavy-moves-more",
+       "q": "mass-does-not-count"
+      },
+      "w": "mass"
+     },
+     {
+      "t": "First: push 12, mass 3. Second: push 6, mass 3.",
+      "g": "f",
+      "e": {
+       "s": "mixes-the-two-up",
+       "q": "force-does-not-count"
+      },
+      "w": "force"
+     },
+     {
+      "t": "First: push 40, mass 10. Second: push 20, mass 10.",
+      "g": "f",
+      "e": {
+       "s": "mixes-the-two-up",
+       "q": "force-does-not-count"
+      },
+      "w": "force"
+     },
+     {
+      "t": "First: push 18, mass 2. Second: push 6, mass 2.",
+      "g": "f",
+      "e": {
+       "s": "mixes-the-two-up",
+       "q": "force-does-not-count"
+      },
+      "w": "force"
+     },
+     {
+      "t": "First: push 24, mass 3. Second: push 30, mass 10.",
+      "g": "f",
+      "e": {
+       "s": "looks-at-force-only",
+       "q": "mixes-the-two-up"
+      },
+      "w": "both"
+     },
+     {
+      "t": "First: push 18, mass 2. Second: push 20, mass 5.",
+      "g": "f",
+      "e": {
+       "s": "looks-at-force-only",
+       "q": "mixes-the-two-up"
+      },
+      "w": "both"
+     },
+     {
+      "t": "First: push 16, mass 2. Second: push 25, mass 5.",
+      "g": "f",
+      "e": {
+       "s": "looks-at-force-only",
+       "q": "mixes-the-two-up"
+      },
+      "w": "both"
+     },
+     {
+      "t": "First: push 10, mass 5. Second: push 10, mass 2.",
+      "g": "s",
+      "e": {
+       "f": "heavy-moves-more",
+       "q": "mass-does-not-count"
+      },
+      "w": "mass"
+     },
+     {
+      "t": "First: push 20, mass 10. Second: push 20, mass 4.",
+      "g": "s",
+      "e": {
+       "f": "heavy-moves-more",
+       "q": "mass-does-not-count"
+      },
+      "w": "mass"
+     },
+     {
+      "t": "First: push 30, mass 15. Second: push 30, mass 5.",
+      "g": "s",
+      "e": {
+       "f": "heavy-moves-more",
+       "q": "mass-does-not-count"
+      },
+      "w": "mass"
+     },
+     {
+      "t": "First: push 10, mass 5. Second: push 20, mass 5.",
+      "g": "s",
+      "e": {
+       "f": "mixes-the-two-up",
+       "q": "force-does-not-count"
+      },
+      "w": "force"
+     },
+     {
+      "t": "First: push 15, mass 5. Second: push 30, mass 5.",
+      "g": "s",
+      "e": {
+       "f": "mixes-the-two-up",
+       "q": "force-does-not-count"
+      },
+      "w": "force"
+     },
+     {
+      "t": "First: push 8, mass 4. Second: push 16, mass 4.",
+      "g": "s",
+      "e": {
+       "f": "mixes-the-two-up",
+       "q": "force-does-not-count"
+      },
+      "w": "force"
+     },
+     {
+      "t": "First: push 20, mass 10. Second: push 15, mass 3.",
+      "g": "s",
+      "e": {
+       "f": "looks-at-force-only",
+       "q": "mixes-the-two-up"
+      },
+      "w": "both"
+     },
+     {
+      "t": "First: push 30, mass 15. Second: push 12, mass 2.",
+      "g": "s",
+      "e": {
+       "f": "looks-at-force-only",
+       "q": "mixes-the-two-up"
+      },
+      "w": "both"
+     },
+     {
+      "t": "First: push 40, mass 20. Second: push 12, mass 4.",
+      "g": "s",
+      "e": {
+       "f": "looks-at-force-only",
+       "q": "mixes-the-two-up"
+      },
+      "w": "both"
+     },
+     {
+      "t": "First: push 10, mass 2. Second: push 20, mass 4.",
+      "g": "q",
+      "e": {
+       "f": "looks-at-mass-only",
+       "s": "looks-at-force-only"
+      },
+      "w": "same"
+     },
+     {
+      "t": "First: push 12, mass 3. Second: push 24, mass 6.",
+      "g": "q",
+      "e": {
+       "f": "looks-at-mass-only",
+       "s": "looks-at-force-only"
+      },
+      "w": "same"
+     },
+     {
+      "t": "First: push 30, mass 10. Second: push 15, mass 5.",
+      "g": "q",
+      "e": {
+       "f": "looks-at-force-only",
+       "s": "looks-at-mass-only"
+      },
+      "w": "same"
+     },
+     {
+      "t": "First: push 8, mass 2. Second: push 16, mass 4.",
+      "g": "q",
+      "e": {
+       "f": "looks-at-mass-only",
+       "s": "looks-at-force-only"
+      },
+      "w": "same"
+     },
+     {
+      "t": "First: push 9, mass 3. Second: push 18, mass 6.",
+      "g": "q",
+      "e": {
+       "f": "looks-at-mass-only",
+       "s": "looks-at-force-only"
+      },
+      "w": "same"
+     },
+     {
+      "t": "First: push 20, mass 10. Second: push 10, mass 5.",
+      "g": "q",
+      "e": {
+       "f": "looks-at-force-only",
+       "s": "looks-at-mass-only"
+      },
+      "w": "same"
+     },
+     {
+      "t": "First: push 40, mass 10. Second: push 20, mass 5.",
+      "g": "q",
+      "e": {
+       "f": "looks-at-force-only",
+       "s": "looks-at-mass-only"
+      },
+      "w": "same"
+     },
+     {
+      "t": "First: push 6, mass 2. Second: push 15, mass 5.",
+      "g": "q",
+      "e": {
+       "f": "looks-at-mass-only",
+       "s": "looks-at-force-only"
+      },
+      "w": "same"
+     },
+     {
+      "t": "First: push 24, mass 4. Second: push 12, mass 2.",
+      "g": "q",
+      "e": {
+       "f": "looks-at-force-only",
+       "s": "looks-at-mass-only"
+      },
+      "w": "same"
+     },
+     {
+      "t": "First: push 50, mass 10. Second: push 25, mass 5.",
+      "g": "q",
+      "e": {
+       "f": "looks-at-force-only",
+       "s": "looks-at-mass-only"
+      },
+      "w": "same"
+     },
+     {
+      "t": "First: push 14, mass 7. Second: push 6, mass 3.",
+      "g": "q",
+      "e": {
+       "f": "looks-at-force-only",
+       "s": "looks-at-mass-only"
+      },
+      "w": "same"
+     },
+     {
+      "t": "First: push 16, mass 4. Second: push 20, mass 5.",
+      "g": "q",
+      "e": {
+       "f": "looks-at-mass-only",
+       "s": "looks-at-force-only"
+      },
+      "w": "same"
+     },
+     {
+      "t": "First: push 40, mass 5. Second: push 6, mass 2.",
+      "g": "f",
+      "e": {
+       "s": "looks-at-mass-only",
+       "q": "mixes-the-two-up"
+      },
+      "w": "both"
+     },
+     {
+      "t": "First: push 60, mass 10. Second: push 8, mass 4.",
+      "g": "f",
+      "e": {
+       "s": "looks-at-mass-only",
+       "q": "mixes-the-two-up"
+      },
+      "w": "both"
+     },
+     {
+      "t": "First: push 36, mass 4. Second: push 10, mass 2.",
+      "g": "f",
+      "e": {
+       "s": "looks-at-mass-only",
+       "q": "mixes-the-two-up"
+      },
+      "w": "both"
+     },
+     {
+      "t": "First: push 6, mass 3. Second: push 50, mass 10.",
+      "g": "s",
+      "e": {
+       "f": "looks-at-mass-only",
+       "q": "mixes-the-two-up"
+      },
+      "w": "both"
+     },
+     {
+      "t": "First: push 8, mass 4. Second: push 30, mass 5.",
+      "g": "s",
+      "e": {
+       "f": "looks-at-mass-only",
+       "q": "mixes-the-two-up"
+      },
+      "w": "both"
+     },
+     {
+      "t": "First: push 9, mass 3. Second: push 32, mass 4.",
+      "g": "s",
+      "e": {
+       "f": "looks-at-mass-only",
+       "q": "mixes-the-two-up"
+      },
+      "w": "both"
+     }
+    ],
+    "ask": "spd"
+   },
+   "items": 10
+  },
+  {
+   "id": "push-stop-and-glide",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "fam",
+    "items": [
+     {
+      "id": "stop",
+      "show": "An empty cart and a full cart roll equally fast.",
+      "a": "The full one, it has more mass",
+      "no": {
+       "The empty one": "heavy-moves-more",
+       "Both the same, since the speed is the same": "mass-does-not-count"
+      }
+     },
+     {
+      "id": "dbl",
+      "show": "A cart speeds up. Then it is loaded to twice the mass and gets the same push.",
+      "a": "Only half as fast",
+      "no": {
+       "Twice as fast": "heavy-moves-more",
+       "Just as fast as it did before": "mass-does-not-count"
+      }
+     },
+     {
+      "id": "two",
+      "show": "One person pushes a cart. Then two push it, each just as hard as the first.",
+      "a": "Twice as fast",
+      "no": {
+       "Half as fast, since there are two": "mixes-the-two-up",
+       "Just as fast, since it is the same cart": "force-does-not-count"
+      }
+     },
+     {
+      "id": "glide",
+      "show": "Far out in space a heavy probe glides along. Nothing rubs and nothing pulls.",
+      "a": "None, it just keeps gliding on",
+      "no": {
+       "A large push, since it is heavy": "push-keeps-it-going",
+       "A small push now and then, or it slows and stops": "push-keeps-it-going"
+      }
+     },
+     {
+      "id": "cup",
+      "show": "Lou pushes a heavy sofa lightly with one finger. It does not move at all.",
+      "a": "The floor holds against the push",
+      "no": {
+       "A heavy thing cannot be moved by anybody": "forgets-rubbing",
+       "A light push is no force": "force-does-not-count"
+      }
+     },
+     {
+      "id": "ice",
+      "show": "A large ship floats still in calm water. Somebody pushes it steadily with one hand.",
+      "a": "It starts to move, very slowly",
+      "no": {
+       "Nothing, it is far too heavy": "forgets-rubbing",
+       "It soon goes as fast as a rowboat": "mass-does-not-count"
+      }
+     },
+     {
+      "id": "moon",
+      "show": "A hammer is taken to the Moon, where it weighs less.",
+      "a": "It stays as it was",
+      "no": {
+       "It gets less too": "mass-is-weight",
+       "It is gone until the hammer comes back": "mass-is-weight"
+      }
+     },
+     {
+      "id": "truck",
+      "show": "A truck and a car brake with the same force from the same speed.",
+      "a": "The truck, it has more mass",
+      "no": {
+       "The car, since it is light": "heavy-moves-more",
+       "Neither, equal force means equal stopping": "mass-does-not-count"
+      }
+     },
+     {
+      "id": "turn",
+      "show": "A loaded wagon and an empty one roll round a corner side by side.",
+      "a": "The loaded one",
+      "no": {
+       "The empty one, since it is lighter": "heavy-moves-more",
+       "Neither, turning takes no force at all": "force-does-not-count"
+      }
+     },
+     {
+      "id": "fair",
+      "show": "Eva pushes the empty cart gently and the full cart hard. Both speed up alike. She says: mass makes no difference.",
+      "a": "She changed the push as well",
+      "no": {
+       "Her carts were too small": "mass-does-not-count",
+       "Nothing, both carts sped up alike, so she is right": "looks-at-force-only"
+      }
+     },
+     {
+      "id": "roll",
+      "show": "A bowling ball has left the hand and rolls down a flat, smooth lane.",
+      "a": "It drops a little on the way",
+      "no": {
+       "It keeps growing until the ball hits the pins": "push-keeps-it-going",
+       "It stays up because of the ball's great force": "push-keeps-it-going"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-card-that-pushes-both",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "load": "nothing taped on: both cars empty",
+      "r": "both roll about equally far"
+     },
+     {
+      "load": "a lump of playdough, about as heavy as a car, pressed onto one roof",
+      "r": "the empty car rolls farther"
+     },
+     {
+      "load": "an equal lump of playdough pressed onto each roof",
+      "r": "both roll about equally far again, and less far than when empty"
+     }
+    ]
+   },
+   "materials": "two toy cars of the same kind that roll well | a strip of stiff card as long as a hand, folded once in the middle like a V | playdough from a shop | a ruler | a smooth floor",
+   "setup": "on the floor: the cars stand back to back with the folded card pressed flat between them; one hand holds each car | this time: {load}",
+   "ask": "your child bets first: which car goes farther, or both alike? | let go of both at the same moment | measure both ways; five goes, since single tries jump about | usual result: {r} | ask: which car did the card push harder? neither, it pushes both alike | ask: so why do they not go equally far?",
+   "watch": [
+    {
+     "see": "says: same push, but more stuff to move",
+     "means": "has the idea of mass",
+     "next": "ask: what would you load to make it a tie again?"
+    },
+    {
+     "see": "says: the card pushed the empty car harder",
+     "means": "the result looks like that",
+     "next": "turn the card round and swap the cars; ask: does the winner change?"
+    },
+    {
+     "see": "the cars hardly move",
+     "means": "a soft card or sticky wheels",
+     "next": "take a stiffer card or a cereal box piece; try the wheels first"
+    },
+    {
+     "see": "one try goes the other way",
+     "means": "letting go at different moments does that",
+     "next": "ask: how many tries until you trust it?"
+    }
+   ],
+   "safety": "on the floor, faces well away from the card and the cars | toy car wheels: choking risk for a child under 3 or one who mouths things | playdough: not for eating; many contain wheat: check for allergy; keep it from pets | cars off the floor afterwards, so that nobody slips"
+  },
+  {
+   "id": "feel-the-mass",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a rolled-up sock",
+      "b": "a bag of rice or beans, closed",
+      "c": "about half as much rice in the bag"
+     },
+     {
+      "a": "crumpled paper",
+      "b": "two paperback books",
+      "c": "one paperback book"
+     },
+     {
+      "a": "nothing",
+      "b": "a full plastic bottle, closed tight and lying down",
+      "c": "a small full plastic bottle, closed tight and lying down"
+     }
+    ]
+   },
+   "materials": "two boxes of the same size with lids, such as shoe boxes | six round pencils or markers | to put in: {a}; {b}; {c}",
+   "setup": "your child looks away | put {a} into one box and {b} into the other; stuff paper round it so that nothing slides | each box lies on three pencils on the table, in the middle | nobody lifts a box",
+   "ask": "your child pushes each box a hand’s width back and forth on the pencils with one finger, quickly | ask: which one has more in it? how can you tell without lifting? | answer: the one that is hard to start and hard to stop | open and look | then change the full box to {c}: can your child still tell?",
+   "watch": [
+    {
+     "see": "says: it does not want to start, and then it does not want to stop",
+     "means": "has felt mass, not only weight",
+     "next": "ask: would this work on a spaceship, where nothing weighs anything? yes"
+    },
+    {
+     "see": "wants to lift it",
+     "means": "weight is the usual way",
+     "next": "ask: what is the table doing for you now?"
+    },
+    {
+     "see": "cannot feel a difference",
+     "means": "the pencils may stick or lie crooked",
+     "next": "lay them side by side again; push faster"
+    }
+   ],
+   "safety": "boxes stay on the table, well away from the edge, so that nothing falls on feet | rice, beans: choking risk for a child under 3 or one who mouths things; keep the bag closed | put the pencils away after, they roll underfoot"
+  }
+ ],
+ "left_out": {
+  "balanced forces": "in balanced-and-unbalanced-forces",
+  "energy of a loaded car": "in kinetic-energy-intro",
+  "flicking coins": "left out: coins fly toward eyes"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion"
+ ]
+}

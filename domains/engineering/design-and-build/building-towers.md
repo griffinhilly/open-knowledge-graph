@@ -25,24 +25,34 @@ status: validated
 # Building Towers
 
 ## Core Idea
-A tower is a tall structure that must support its own weight and resist forces that try to push it over, especially wind. The taller a tower gets, the harder these challenges become: its own weight accumulates from the top down, and wind pushes harder at greater heights. Engineers use three key strategies for tall structures: a wide base (spreads the weight and resists tipping), tapering (getting narrower toward the top reduces weight where it matters most), and bracing (triangular supports prevent the frame from swaying). The tallest towers in the world — from the Eiffel Tower to modern skyscrapers — all use combinations of these strategies.
+Each part of a tower carries all that stands on it, so the lowest part carries most. Wind pushes from the side and tries to tip the tower. Three helpers keep it up: a **wide foot**, a **narrow, light top**, and **slanting bars** that make triangles. Tall towers use a mix of them.
 
 ## How It's Best Learned
-Challenge students to build the tallest free-standing tower from spaghetti and marshmallows (or straws and tape). After the first round, discuss which towers stood and why. Introduce the three strategies: wide base, tapering, and bracing. Have students rebuild with these principles in mind. Test towers with a fan (simulating wind) and weight on top. The Eiffel Tower is an excellent case study — its wide base, tapering profile, and triangulated iron lattice demonstrate all three strategies.
+1. Take six sheets of used paper and tape. Build on the floor, no higher than your knee.
+2. Roll or fold the paper into posts, because a flat sheet folds over.
+3. A partner makes wind with a piece of cardboard, from three big steps away, then two, then one. When does your tower fall?
+4. Look: did it tip, lean over or fold?
+5. Choose one helper. A wider foot works against tipping, a slanting strip against leaning, and a slimmer top against the wind.
+6. Use the same wind again. What changed?
+7. Look for the three helpers in a picture of the Eiffel Tower.
+
+Stuck? Ask yourself: which part gave way first?
+
+Use paper only, with nothing on top. Never climb on a chair to build higher. Use blunt scissors, sitting down.
 
 ## Common Misconceptions
 - The tallest tower is the best tower. (Height without stability is not good engineering. A tower that falls in a light breeze is worse than a shorter tower that stands firm in a storm.)
 - A tower just needs to be strong enough to support its own weight. (Wind is often the biggest challenge for tall structures. A tower might easily support its weight but topple when the wind pushes it.)
-- Making the base wider always weakens the tower because it uses material at the bottom instead of the top. (A wide base is critical for stability — without it, the tower topples. The material at the base is doing essential work holding everything up and preventing tipping.)
+- The wrong idea: more stuff at the top makes a tower stronger. Right: all below must carry it, and a heavy top tips more easily. Put the weight low.
 
 ## Questions
 
 ```yaml
-- question: "Why does the Eiffel Tower get narrower as it goes up?"
+- question: "The Eiffel Tower is wide at the ground and narrow at the top. How does the narrow top help?"
   type: multiple-choice
-  options: ["To look elegant", "Because they ran out of iron", "To reduce weight at the top, lower the center of gravity, and reduce wind force on the upper sections", "Because narrow structures are always stronger"]
-  answer: 2
-  explanation: "Tapering serves multiple engineering purposes: less material at the top means less weight the bottom must support, a lower center of gravity makes the structure harder to tip, and a narrower profile at the top catches less wind. The elegant look is a bonus — the tapering is driven by engineering necessity."
+  options: ["It makes the tower heavier up there", "It gives the wind less to push", "It leaves more room for people on top", "It keeps the rain off the legs of the tower"]
+  answer: 1
+  explanation: "A slim, light top is also less for the lower parts to carry."
 
 - question: "The biggest challenge for a very tall tower is supporting the weight on top of it."
   type: true-false
@@ -56,12 +66,18 @@ Challenge students to build the tallest free-standing tower from spaghetti and m
 ```
 
 ## Explainer
-Building tall is one of engineering's greatest challenges. Every added floor or section makes the structure heavier, and that weight presses down on everything below it. Meanwhile, wind pushes sideways, and the taller the structure, the harder the wind pushes — both because wind is generally stronger at greater heights and because a tall tower acts like a long lever arm that amplifies the tipping force at the base.
+Why is it hard to build high? There are two troubles: weight and wind.
 
-Engineers fight these challenges with three main strategies. The first is a **wide base**. Think about standing on one foot versus standing with your feet shoulder-width apart. The wider your stance, the harder it is to push you over. The same applies to towers. A tower with a wide base spreads its weight across a larger area of ground and is much harder to tip than a tower with a narrow base. The Eiffel Tower's four legs spread out dramatically at the bottom — the base is 410 feet wide, while the top is only about 16 feet across.
+**Weight:** each part carries all that is above it. In a stack of 10 blocks, the lowest carries 9. The fifth from the ground carries 5.
 
-The second strategy is **tapering** — making the structure narrower as it goes up. This serves multiple purposes at once. Less material at the top means less weight for the bottom to support. A narrower top profile catches less wind, reducing the sideways force on the upper sections. And the heavy bottom with a light top keeps the **center of gravity** low, which makes the tower harder to tip over. Think about a bowling pin versus a baseball bat standing on end. The bowling pin (heavy on top) tips easily. The bat (heavy on the handle end, at the bottom when standing) is more stable.
+**Wind:** it pushes from the side. The higher it pushes, the more easily the tower tips.
 
-The third strategy is **bracing** — adding diagonal supports that form triangles within the frame. You learned that triangles are rigid: they cannot deform without breaking. A tower frame made of only horizontal and vertical pieces can sway sideways like a wobbly bookshelf. Adding diagonal braces creates triangles that lock the frame in place. The Eiffel Tower is a masterpiece of triangulation — look closely at any section and you will see triangles everywhere, from the large ones formed by the legs to the tiny ones in the lattice ironwork.
+Helper 1 is a **wide foot**. Stand with your feet together, then apart. With your feet apart you are harder to push over.
 
-Real towers combine all three strategies in different proportions depending on the requirements. A cell phone tower needs height but not much floor space, so it uses a narrow triangulated lattice on a modest base. A skyscraper needs lots of interior space, so it uses a broader base, gradual tapering, and internal bracing hidden within the walls. A power line pylon needs to be cheap and quick to build, so it uses a wide steel lattice with heavy triangulation. In each case, the engineer chose the combination of base width, tapering, and bracing that best matched the tower's purpose, environment, and budget.
+Helper 2 is a **narrow, light top**. There is less to carry and less for the wind to push, and the weight sits low. A bowling pin stands well with its fat belly low, and badly upside down.
+
+Helper 3 is **slanting bars**. A frame of squares leans over. A bar from corner to corner makes triangles, and they hold.
+
+The Eiffel Tower uses all three. Its foot is about 410 feet wide on each side, the top is narrow and open, and there are triangles everywhere.
+
+Very tall buildings sway a little in a storm, and they are planned to. Real towers are also fixed deep in the ground. Which mix is best depends on the job: a mast needs no rooms, but a house does.

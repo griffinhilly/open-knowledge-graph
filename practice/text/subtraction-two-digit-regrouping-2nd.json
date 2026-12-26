@@ -1,0 +1,148 @@
+{
+ "title": "Taking away when a ten must be opened",
+ "intro": "Your child is learning that when there are too few ones, one ten is opened and gives ten ones. The opened ten is no longer among the tens.",
+ "errors": {
+  "smaller-from-larger": {
+   "means": "Your child takes the smaller digit from the larger, so 53 − 27 comes out as 34. Your child may be turning the ones round.",
+   "next": "Add the answer to the number taken away and ask, \"Do you get the first number back?\""
+  },
+  "forgets-the-broken-ten": {
+   "means": "Your child's answer is ten too large, such as 36 for 53 − 27. Your child may open a ten and still count it.",
+   "next": "Ask, \"How many tens are left after one was opened?\""
+  },
+  "other-sum": {
+   "means": "Your child adds where the sign says minus, or takes away where it says plus. Your child may have read past the sign.",
+   "next": "Point to the sign and say aloud what it asks."
+  },
+  "forgets-the-opened-ten": {
+   "means": "Your child says that a ten is left in 52 − 46. Your child may take 4 tens from 5 and forget that one was opened.",
+   "next": "Ask, \"How many tens are there after one is opened?\""
+  },
+  "keeps-a-ten-that-is-gone": {
+   "means": "Your child says that a ten is left in 58 − 53. Your child may read the tens digits and not take them away.",
+   "next": "Take the tens of the second number away and ask, \"What is left?\""
+  },
+  "takes-one-ten-too-many": {
+   "means": "Your child says that only ones are left in 52 − 36. Your child may take away the opened ten twice.",
+   "next": "Write it down: how many tens after opening, and how many go away?"
+  },
+  "opens-a-ten-for-nothing": {
+   "means": "Your child says that only ones are left in 57 − 43. Your child may open a ten though there are enough ones.",
+   "next": "Look at the ones first and ask, \"Are there enough?\""
+  }
+ },
+ "tasks": {
+  "open-a-ten-and-take-away": {
+   "title": "Open a ten",
+   "about": "This checks whether your child can take away when a ten must be opened."
+  },
+  "is-any-ten-left": {
+   "title": "Is any ten left?",
+   "about": "This checks whether your child can see whether any ten is left."
+  },
+  "digits-under-the-blots": {
+   "title": "Digits under the blots",
+   "materials": "Paper and pencil.",
+   "setup": "Write {p}, one number under the other. Say, \"Two digits have a blot on them.\"",
+   "say": "Ask, \"Which digit is under each blot? Where do you start? Why there?\" Your child checks by taking away once more. Answer: {a} − {b} = {c}. For the ones, {o}, so the hidden digit is {od}. A ten was opened, so the first tens digit is {t}.",
+   "watch": [
+    {
+     "see": "Starts with the ones.",
+     "means": "Your child may know that the ones decide whether a ten is opened.",
+     "next": "Ask, \"How can you see that a ten was opened?\""
+    },
+    {
+     "see": "Finds the ones, but a first digit that is one too small.",
+     "means": "Your child may forget the opened ten.",
+     "next": "Work it out with that digit and ask, \"What comes out?\""
+    },
+    {
+     "see": "Tries digits one after the other.",
+     "means": "Your child finds it too.",
+     "next": "Ask, \"Which digits could you leave out at once?\""
+    },
+    {
+     "see": "Adds {c} and the second number.",
+     "means": "That is clever, because plus undoes minus.",
+     "next": "Ask, \"Can you do that before you know all the digits?\""
+    }
+   ]
+  },
+  "one-number-many-ways": {
+   "title": "One number, many ways",
+   "materials": "Paper strips of ten squares and single squares, or paper and pencil to draw them.",
+   "setup": "Lay out or draw {n} with as many tens as you can.",
+   "say": "Say, \"Open one ten, then one more. Write each time how many tens and how many ones there are.\" Ask, \"Is it still {n}? How do you know? How many ways are there altogether? Which way is handy for taking {b} away? Why?\" Answer: {k} ways: {w}. The handy one is {h}, and {r} are left.",
+   "watch": [
+    {
+     "see": "Goes on in order until no ten is left.",
+     "means": "Your child may see the rule: one ten less, ten ones more.",
+     "next": "Ask, \"How many ways would there be for 75?\" There are 8."
+    },
+    {
+     "see": "Says that the number gets smaller.",
+     "means": "Your child may look at the tens only.",
+     "next": "Count the ones too, or lay the ten squares back together."
+    },
+    {
+     "see": "Says that it gets larger, since there are more pieces.",
+     "means": "Your child may be counting pieces.",
+     "next": "Ask, \"Did I put anything in?\""
+    },
+    {
+     "see": "Opens more tens than needed for the minus.",
+     "means": "That works as well.",
+     "next": "Ask, \"Which way has the fewest pieces to move?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down, if you cut the strips. Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  }
+ },
+ "lines": {
+  "left": "Is there a full ten in the answer? Tap one. Then tap the check mark.",
+  "left.n01": "40 is 3 tens and 10 ones. Take 36 away. You get 0 tens and 4 ones, that is 4.",
+  "left.n02": "There are enough ones. You get 1 ten and 3 ones, that is 13.",
+  "left.n03": "There are enough ones. You get 1 ten and 1 one, that is 11.",
+  "left.n04": "41 is 3 tens and 11 ones. Take 28 away. You get 1 ten and 3 ones, that is 13.",
+  "left.n05": "There are enough ones. You get 0 tens and 1 one, that is 1.",
+  "left.n06": "There are enough ones. You get 0 tens and 1 one, that is 1.",
+  "left.n07": "There are enough ones. You get 0 tens and 6 ones, that is 6.",
+  "left.n08": "There are enough ones. You get 0 tens and 1 one, that is 1.",
+  "left.n09": "There are enough ones. You get 1 ten and 1 one, that is 11.",
+  "left.n10": "43 is 3 tens and 13 ones. Take 39 away. You get 0 tens and 4 ones, that is 4.",
+  "left.n11": "42 is 3 tens and 12 ones. Take 38 away. You get 0 tens and 4 ones, that is 4.",
+  "left.n12": "74 is 6 tens and 14 ones. Take 55 away. You get 1 ten and 9 ones, that is 19.",
+  "left.n13": "There are enough ones. You get 1 ten and 5 ones, that is 15.",
+  "left.n14": "There are enough ones. You get 0 tens and 2 ones, that is 2.",
+  "left.n15": "There are enough ones. You get 1 ten and 3 ones, that is 13.",
+  "left.n16": "46 is 3 tens and 16 ones. Take 28 away. You get 1 ten and 8 ones, that is 18.",
+  "left.n17": "45 is 3 tens and 15 ones. Take 29 away. You get 1 ten and 6 ones, that is 16.",
+  "left.n18": "There are enough ones. You get 1 ten and 2 ones, that is 12.",
+  "left.n19": "66 is 5 tens and 16 ones. Take 49 away. You get 1 ten and 7 ones, that is 17.",
+  "left.n20": "82 is 7 tens and 12 ones. Take 73 away. You get 0 tens and 9 ones, that is 9.",
+  "left.n21": "80 is 7 tens and 10 ones. Take 77 away. You get 0 tens and 3 ones, that is 3.",
+  "left.n22": "65 is 5 tens and 15 ones. Take 48 away. You get 1 ten and 7 ones, that is 17.",
+  "left.n23": "There are enough ones. You get 1 ten and 1 one, that is 11.",
+  "left.n24": "66 is 5 tens and 16 ones. Take 59 away. You get 0 tens and 7 ones, that is 7.",
+  "left.n25": "70 is 6 tens and 10 ones. Take 57 away. You get 1 ten and 3 ones, that is 13.",
+  "left.n26": "34 is 2 tens and 14 ones. Take 29 away. You get 0 tens and 5 ones, that is 5.",
+  "left.n27": "74 is 6 tens and 14 ones. Take 66 away. You get 0 tens and 8 ones, that is 8.",
+  "left.n28": "There are enough ones. You get 0 tens and 3 ones, that is 3.",
+  "left.n29": "There are enough ones. You get 1 ten and 1 one, that is 11.",
+  "left.n30": "35 is 2 tens and 15 ones. Take 29 away. You get 0 tens and 6 ones, that is 6.",
+  "left.n31": "80 is 7 tens and 10 ones. Take 72 away. You get 0 tens and 8 ones, that is 8.",
+  "left.n32": "31 is 2 tens and 11 ones. Take 26 away. You get 0 tens and 5 ones, that is 5.",
+  "left.n33": "34 is 2 tens and 14 ones. Take 16 away. You get 1 ten and 8 ones, that is 18.",
+  "left.n34": "46 is 3 tens and 16 ones. Take 27 away. You get 1 ten and 9 ones, that is 19.",
+  "left.n35": "There are enough ones. You get 1 ten and 7 ones, that is 17.",
+  "left.n36": "There are enough ones. You get 0 tens and 1 one, that is 1.",
+  "left.n37": "91 is 8 tens and 11 ones. Take 87 away. You get 0 tens and 4 ones, that is 4.",
+  "left.n38": "40 is 3 tens and 10 ones. Take 34 away. You get 0 tens and 6 ones, that is 6.",
+  "left.n39": "34 is 2 tens and 14 ones. Take 26 away. You get 0 tens and 8 ones, that is 8.",
+  "left.n40": "81 is 7 tens and 11 ones. Take 76 away. You get 0 tens and 5 ones, that is 5.",
+  "left.n41": "91 is 8 tens and 11 ones. Take 78 away. You get 1 ten and 3 ones, that is 13.",
+  "left.n42": "There are enough ones. You get 1 ten and 2 ones, that is 12.",
+  "left.n43": "There are enough ones. You get 1 ten and 2 ones, that is 12.",
+  "left.n44": "40 is 3 tens and 10 ones. Take 24 away. You get 1 ten and 6 ones, that is 16."
+ }
+}

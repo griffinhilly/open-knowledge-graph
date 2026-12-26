@@ -1,0 +1,903 @@
+{
+ "topic": "repeated-addition-to-multiplication",
+ "understand": {
+  "short": "the same number added again and again can be written with ×",
+  "count": "count the numbers that are added, not the plus signs",
+  "rest": "a number that does not match stays outside the ×",
+  "order": "6 + 6 + 6 is written 3 × 6 here; some people write 6 × 3; the total is the same"
+ },
+ "can": {
+  "fits": {
+   "claim": "recognize",
+   "does": "tells a long sum that one × can say from one that it cannot"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "matches long sums and ×, both ways"
+  },
+  "mixed": {
+   "claim": "transfer",
+   "does": "writes a long sum with one odd number as × and +"
+  },
+  "shorten": {
+   "claim": "explain",
+   "does": "makes a long sum shorter by ringing pairs, and says why the total stays"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds what went wrong in a rewritten sum"
+  }
+ },
+ "errors": {
+  "does-not-know-it-yet": {
+   "looks": "chooses one that has little to do with the question",
+   "suggests": "may guess",
+   "next": "draw it with dots, then look again"
+  },
+  "mostly-equal": {
+   "looks": "says yes though one number is different",
+   "suggests": "may look at the first numbers only",
+   "next": "put a finger on each number; are they all the same?"
+  },
+  "goes-by-the-total": {
+   "looks": "says yes to a sum of different numbers",
+   "suggests": "may think that every sum can be written with ×",
+   "next": "ask: which number would come again and again?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "the count of the numbers is wrong, or the odd number has changed places with the one that repeats",
+   "suggests": "may count the plus signs, which are one fewer than the numbers",
+   "next": "touch each number and count them aloud"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may guess or tap in a hurry",
+   "next": "read it again and draw it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "can-times-say-it",
+   "can": "fits",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "fits",
+    "groups": {
+     "yes": "yes",
+     "no": "no"
+    },
+    "fresh": "equalSum"
+   },
+   "items": 10
+  },
+  {
+   "id": "long-and-short",
+   "can": "write",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "short",
+    "pairs": [
+     {
+      "q": "3 + 3",
+      "a": "2 × 3",
+      "near": [
+       "3 × 3",
+       "4 × 3"
+      ]
+     },
+     {
+      "q": "3 + 3 + 3",
+      "a": "3 × 3",
+      "near": [
+       "4 × 3",
+       "5 × 3"
+      ]
+     },
+     {
+      "q": "3 + 3 + 3 + 3",
+      "a": "4 × 3",
+      "near": [
+       "5 × 3",
+       "6 × 3"
+      ]
+     },
+     {
+      "q": "3 + 3 + 3 + 3 + 3",
+      "a": "5 × 3",
+      "near": [
+       "3 × 3",
+       "6 × 3"
+      ]
+     },
+     {
+      "q": "3 + 3 + 3 + 3 + 3 + 3",
+      "a": "6 × 3",
+      "near": [
+       "4 × 3",
+       "5 × 3"
+      ]
+     },
+     {
+      "q": "4 + 4",
+      "a": "2 × 4",
+      "near": [
+       "3 × 4",
+       "4 × 4"
+      ]
+     },
+     {
+      "q": "4 + 4 + 4",
+      "a": "3 × 4",
+      "near": [
+       "2 × 4",
+       "4 × 4"
+      ]
+     },
+     {
+      "q": "4 + 4 + 4 + 4",
+      "a": "4 × 4",
+      "near": [
+       "2 × 4",
+       "3 × 4"
+      ]
+     },
+     {
+      "q": "4 + 4 + 4 + 4 + 4",
+      "a": "5 × 4",
+      "near": [
+       "3 × 4",
+       "6 × 4"
+      ]
+     },
+     {
+      "q": "4 + 4 + 4 + 4 + 4 + 4",
+      "a": "6 × 4",
+      "near": [
+       "4 × 4",
+       "5 × 4"
+      ]
+     },
+     {
+      "q": "5 + 5",
+      "a": "2 × 5",
+      "near": [
+       "3 × 5",
+       "4 × 5"
+      ]
+     },
+     {
+      "q": "5 + 5 + 5",
+      "a": "3 × 5",
+      "near": [
+       "4 × 5",
+       "5 × 5"
+      ]
+     },
+     {
+      "q": "5 + 5 + 5 + 5",
+      "a": "4 × 5",
+      "near": [
+       "2 × 5",
+       "5 × 5"
+      ]
+     },
+     {
+      "q": "5 + 5 + 5 + 5 + 5",
+      "a": "5 × 5",
+      "near": [
+       "3 × 5",
+       "4 × 5"
+      ]
+     },
+     {
+      "q": "5 + 5 + 5 + 5 + 5 + 5",
+      "a": "6 × 5",
+      "near": [
+       "4 × 5",
+       "5 × 5"
+      ]
+     },
+     {
+      "q": "6 + 6",
+      "a": "2 × 6",
+      "near": [
+       "3 × 6",
+       "4 × 6"
+      ]
+     },
+     {
+      "q": "6 + 6 + 6",
+      "a": "3 × 6",
+      "near": [
+       "4 × 6",
+       "5 × 6"
+      ]
+     },
+     {
+      "q": "6 + 6 + 6 + 6",
+      "a": "4 × 6",
+      "near": [
+       "5 × 6",
+       "6 × 6"
+      ]
+     },
+     {
+      "q": "6 + 6 + 6 + 6 + 6",
+      "a": "5 × 6",
+      "near": [
+       "3 × 6",
+       "6 × 6"
+      ]
+     },
+     {
+      "q": "6 + 6 + 6 + 6 + 6 + 6",
+      "a": "6 × 6",
+      "near": [
+       "4 × 6",
+       "5 × 6"
+      ]
+     },
+     {
+      "q": "7 + 7",
+      "a": "2 × 7",
+      "near": [
+       "3 × 7",
+       "4 × 7"
+      ]
+     },
+     {
+      "q": "7 + 7 + 7",
+      "a": "3 × 7",
+      "near": [
+       "2 × 7",
+       "4 × 7"
+      ]
+     },
+     {
+      "q": "7 + 7 + 7 + 7",
+      "a": "4 × 7",
+      "near": [
+       "2 × 7",
+       "3 × 7"
+      ]
+     },
+     {
+      "q": "7 + 7 + 7 + 7 + 7",
+      "a": "5 × 7",
+      "near": [
+       "3 × 7",
+       "6 × 7"
+      ]
+     },
+     {
+      "q": "7 + 7 + 7 + 7 + 7 + 7",
+      "a": "6 × 7",
+      "near": [
+       "4 × 7",
+       "5 × 7"
+      ]
+     },
+     {
+      "q": "8 + 8",
+      "a": "2 × 8",
+      "near": [
+       "3 × 8",
+       "4 × 8"
+      ]
+     },
+     {
+      "q": "8 + 8 + 8",
+      "a": "3 × 8",
+      "near": [
+       "4 × 8",
+       "5 × 8"
+      ]
+     },
+     {
+      "q": "8 + 8 + 8 + 8",
+      "a": "4 × 8",
+      "near": [
+       "2 × 8",
+       "5 × 8"
+      ]
+     },
+     {
+      "q": "8 + 8 + 8 + 8 + 8",
+      "a": "5 × 8",
+      "near": [
+       "3 × 8",
+       "4 × 8"
+      ]
+     },
+     {
+      "q": "8 + 8 + 8 + 8 + 8 + 8",
+      "a": "6 × 8",
+      "near": [
+       "4 × 8",
+       "5 × 8"
+      ]
+     },
+     {
+      "q": "9 + 9",
+      "a": "2 × 9",
+      "near": [
+       "3 × 9",
+       "4 × 9"
+      ]
+     },
+     {
+      "q": "9 + 9 + 9",
+      "a": "3 × 9",
+      "near": [
+       "4 × 9",
+       "5 × 9"
+      ]
+     },
+     {
+      "q": "9 + 9 + 9 + 9",
+      "a": "4 × 9",
+      "near": [
+       "5 × 9",
+       "6 × 9"
+      ]
+     },
+     {
+      "q": "9 + 9 + 9 + 9 + 9",
+      "a": "5 × 9",
+      "near": [
+       "3 × 9",
+       "6 × 9"
+      ]
+     },
+     {
+      "q": "9 + 9 + 9 + 9 + 9 + 9",
+      "a": "6 × 9",
+      "near": [
+       "4 × 9",
+       "5 × 9"
+      ]
+     }
+    ],
+    "flip": true
+   },
+   "items": 8
+  },
+  {
+   "id": "one-odd-number",
+   "can": "mixed",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "matchUp",
+   "params": {
+    "ask": "odd",
+    "pairs": [
+     {
+      "q": "7 + 7 + 5",
+      "a": "2 × 7 + 5",
+      "near": [
+       "2 × 5 + 7",
+       "3 × 7 + 5"
+      ]
+     },
+     {
+      "q": "5 + 7 + 7 + 7",
+      "a": "3 × 7 + 5",
+      "near": [
+       "3 × 5 + 7",
+       "2 × 7 + 5"
+      ]
+     },
+     {
+      "q": "7 + 7 + 7 + 5 + 7",
+      "a": "4 × 7 + 5",
+      "near": [
+       "4 × 5 + 7",
+       "3 × 7 + 5"
+      ]
+     },
+     {
+      "q": "5 + 5 + 7",
+      "a": "2 × 5 + 7",
+      "near": [
+       "2 × 7 + 5",
+       "3 × 5 + 7"
+      ]
+     },
+     {
+      "q": "7 + 5 + 5 + 5",
+      "a": "3 × 5 + 7",
+      "near": [
+       "3 × 7 + 5",
+       "4 × 5 + 7"
+      ]
+     },
+     {
+      "q": "5 + 5 + 5 + 7 + 5",
+      "a": "4 × 5 + 7",
+      "near": [
+       "3 × 5 + 7",
+       "4 × 7 + 5"
+      ]
+     },
+     {
+      "q": "8 + 8 + 3",
+      "a": "2 × 8 + 3",
+      "near": [
+       "2 × 3 + 8",
+       "3 × 8 + 3"
+      ]
+     },
+     {
+      "q": "3 + 8 + 8 + 8",
+      "a": "3 × 8 + 3",
+      "near": [
+       "3 × 3 + 8",
+       "2 × 8 + 3"
+      ]
+     },
+     {
+      "q": "8 + 8 + 8 + 3 + 8",
+      "a": "4 × 8 + 3",
+      "near": [
+       "4 × 3 + 8",
+       "3 × 8 + 3"
+      ]
+     },
+     {
+      "q": "3 + 3 + 8",
+      "a": "2 × 3 + 8",
+      "near": [
+       "2 × 8 + 3",
+       "3 × 3 + 8"
+      ]
+     },
+     {
+      "q": "8 + 3 + 3 + 3",
+      "a": "3 × 3 + 8",
+      "near": [
+       "3 × 8 + 3",
+       "4 × 3 + 8"
+      ]
+     },
+     {
+      "q": "3 + 3 + 3 + 8 + 3",
+      "a": "4 × 3 + 8",
+      "near": [
+       "3 × 3 + 8",
+       "4 × 8 + 3"
+      ]
+     },
+     {
+      "q": "6 + 6 + 4",
+      "a": "2 × 6 + 4",
+      "near": [
+       "2 × 4 + 6",
+       "3 × 6 + 4"
+      ]
+     },
+     {
+      "q": "4 + 6 + 6 + 6",
+      "a": "3 × 6 + 4",
+      "near": [
+       "3 × 4 + 6",
+       "2 × 6 + 4"
+      ]
+     },
+     {
+      "q": "6 + 6 + 6 + 4 + 6",
+      "a": "4 × 6 + 4",
+      "near": [
+       "4 × 4 + 6",
+       "3 × 6 + 4"
+      ]
+     },
+     {
+      "q": "4 + 4 + 6",
+      "a": "2 × 4 + 6",
+      "near": [
+       "2 × 6 + 4",
+       "3 × 4 + 6"
+      ]
+     },
+     {
+      "q": "6 + 4 + 4 + 4",
+      "a": "3 × 4 + 6",
+      "near": [
+       "3 × 6 + 4",
+       "4 × 4 + 6"
+      ]
+     },
+     {
+      "q": "4 + 4 + 4 + 6 + 4",
+      "a": "4 × 4 + 6",
+      "near": [
+       "3 × 4 + 6",
+       "4 × 6 + 4"
+      ]
+     },
+     {
+      "q": "9 + 9 + 2",
+      "a": "2 × 9 + 2",
+      "near": [
+       "2 × 2 + 9",
+       "3 × 9 + 2"
+      ]
+     },
+     {
+      "q": "2 + 9 + 9 + 9",
+      "a": "3 × 9 + 2",
+      "near": [
+       "3 × 2 + 9",
+       "2 × 9 + 2"
+      ]
+     },
+     {
+      "q": "9 + 9 + 9 + 2 + 9",
+      "a": "4 × 9 + 2",
+      "near": [
+       "4 × 2 + 9",
+       "3 × 9 + 2"
+      ]
+     },
+     {
+      "q": "2 + 2 + 9",
+      "a": "2 × 2 + 9",
+      "near": [
+       "2 × 9 + 2",
+       "3 × 2 + 9"
+      ]
+     },
+     {
+      "q": "9 + 2 + 2 + 2",
+      "a": "3 × 2 + 9",
+      "near": [
+       "3 × 9 + 2",
+       "4 × 2 + 9"
+      ]
+     },
+     {
+      "q": "2 + 2 + 2 + 9 + 2",
+      "a": "4 × 2 + 9",
+      "near": [
+       "3 × 2 + 9",
+       "4 × 9 + 2"
+      ]
+     },
+     {
+      "q": "5 + 5 + 8",
+      "a": "2 × 5 + 8",
+      "near": [
+       "2 × 8 + 5",
+       "3 × 5 + 8"
+      ]
+     },
+     {
+      "q": "8 + 5 + 5 + 5",
+      "a": "3 × 5 + 8",
+      "near": [
+       "3 × 8 + 5",
+       "4 × 5 + 8"
+      ]
+     },
+     {
+      "q": "5 + 5 + 5 + 8 + 5",
+      "a": "4 × 5 + 8",
+      "near": [
+       "3 × 5 + 8",
+       "4 × 8 + 5"
+      ]
+     },
+     {
+      "q": "8 + 8 + 5",
+      "a": "2 × 8 + 5",
+      "near": [
+       "2 × 5 + 8",
+       "3 × 8 + 5"
+      ]
+     },
+     {
+      "q": "5 + 8 + 8 + 8",
+      "a": "3 × 8 + 5",
+      "near": [
+       "3 × 5 + 8",
+       "2 × 8 + 5"
+      ]
+     },
+     {
+      "q": "8 + 8 + 8 + 5 + 8",
+      "a": "4 × 8 + 5",
+      "near": [
+       "4 × 5 + 8",
+       "3 × 8 + 5"
+      ]
+     },
+     {
+      "q": "6 + 6 + 7",
+      "a": "2 × 6 + 7",
+      "near": [
+       "2 × 7 + 6",
+       "3 × 6 + 7"
+      ]
+     },
+     {
+      "q": "7 + 6 + 6 + 6",
+      "a": "3 × 6 + 7",
+      "near": [
+       "3 × 7 + 6",
+       "4 × 6 + 7"
+      ]
+     },
+     {
+      "q": "6 + 6 + 6 + 7 + 6",
+      "a": "4 × 6 + 7",
+      "near": [
+       "3 × 6 + 7",
+       "4 × 7 + 6"
+      ]
+     },
+     {
+      "q": "7 + 7 + 6",
+      "a": "2 × 7 + 6",
+      "near": [
+       "2 × 6 + 7",
+       "3 × 7 + 6"
+      ]
+     },
+     {
+      "q": "6 + 7 + 7 + 7",
+      "a": "3 × 7 + 6",
+      "near": [
+       "3 × 6 + 7",
+       "2 × 7 + 6"
+      ]
+     },
+     {
+      "q": "7 + 7 + 7 + 6 + 7",
+      "a": "4 × 7 + 6",
+      "near": [
+       "4 × 6 + 7",
+       "3 × 7 + 6"
+      ]
+     },
+     {
+      "q": "4 + 4 + 9",
+      "a": "2 × 4 + 9",
+      "near": [
+       "2 × 9 + 4",
+       "3 × 4 + 9"
+      ]
+     },
+     {
+      "q": "9 + 4 + 4 + 4",
+      "a": "3 × 4 + 9",
+      "near": [
+       "3 × 9 + 4",
+       "4 × 4 + 9"
+      ]
+     },
+     {
+      "q": "4 + 4 + 4 + 9 + 4",
+      "a": "4 × 4 + 9",
+      "near": [
+       "3 × 4 + 9",
+       "4 × 9 + 4"
+      ]
+     },
+     {
+      "q": "9 + 9 + 4",
+      "a": "2 × 9 + 4",
+      "near": [
+       "2 × 4 + 9",
+       "3 × 9 + 4"
+      ]
+     },
+     {
+      "q": "4 + 9 + 9 + 9",
+      "a": "3 × 9 + 4",
+      "near": [
+       "3 × 4 + 9",
+       "2 × 9 + 4"
+      ]
+     },
+     {
+      "q": "9 + 9 + 9 + 4 + 9",
+      "a": "4 × 9 + 4",
+      "near": [
+       "4 × 4 + 9",
+       "3 × 9 + 4"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "ring-them-in-pairs",
+   "can": "shorten",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": 4,
+      "s": 6,
+      "sum": "6 + 6 + 6 + 6",
+      "h": 2,
+      "d": 12,
+      "short": "12 + 12",
+      "t": 24
+     },
+     {
+      "k": 6,
+      "s": 4,
+      "sum": "4 + 4 + 4 + 4 + 4 + 4",
+      "h": 3,
+      "d": 8,
+      "short": "8 + 8 + 8",
+      "t": 24
+     },
+     {
+      "k": 8,
+      "s": 3,
+      "sum": "3 + 3 + 3 + 3 + 3 + 3 + 3 + 3",
+      "h": 4,
+      "d": 6,
+      "short": "6 + 6 + 6 + 6",
+      "t": 24
+     },
+     {
+      "k": 6,
+      "s": 7,
+      "sum": "7 + 7 + 7 + 7 + 7 + 7",
+      "h": 3,
+      "d": 14,
+      "short": "14 + 14 + 14",
+      "t": 42
+     },
+     {
+      "k": 4,
+      "s": 9,
+      "sum": "9 + 9 + 9 + 9",
+      "h": 2,
+      "d": 18,
+      "short": "18 + 18",
+      "t": 36
+     },
+     {
+      "k": 8,
+      "s": 5,
+      "sum": "5 + 5 + 5 + 5 + 5 + 5 + 5 + 5",
+      "h": 4,
+      "d": 10,
+      "short": "10 + 10 + 10 + 10",
+      "t": 40
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {sum}",
+   "ask": "ask: which × says this? | then: put a ring around every two numbers and write what each ring makes | ask: how does the sum look now? which × says that? why is the total still the same? | answer: {k} × {s}, then {short}, so {h} × {d} | both make {t}",
+   "watch": [
+    {
+     "see": "sees half as many numbers, each twice as large",
+     "means": "may see why the total stays",
+     "next": "ask: could you ring in pairs once more? what if one is left alone?"
+    },
+    {
+     "see": "writes {s} × {k} for the first one",
+     "means": "fine | people write the two numbers in either order",
+     "next": "ask: which number tells how often?"
+    },
+    {
+     "see": "rings pairs, then still writes {k} × {d}",
+     "means": "may change one number and forget the other",
+     "next": "count the rings aloud"
+    },
+    {
+     "see": "adds one number after another",
+     "means": "right and safe | slower",
+     "next": "ask: what do two of them make?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-it-the-same-amount",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sum": "4 + 4 + 4 + 4 + 4",
+      "w": "4 × 4",
+      "ans": "not right: the long sum makes 20, and 4 × 4 makes 16; plus signs were counted: 4 signs, but 5 numbers; 5 × 4 fits"
+     },
+     {
+      "sum": "7 + 7 + 7 + 7",
+      "w": "3 × 7",
+      "ans": "not right: the long sum makes 28, and 3 × 7 makes 21; plus signs were counted: 3 signs, but 4 numbers; 4 × 7 fits"
+     },
+     {
+      "sum": "3 + 3 + 3 + 3 + 3 + 3",
+      "w": "6 × 3",
+      "ans": "right: 6 times the 3, 18 both ways"
+     },
+     {
+      "sum": "8 + 8 + 8",
+      "w": "3 + 8",
+      "ans": "not right: the long sum makes 24, and 3 + 8 makes 11; a plus was written for a ×; 3 × 8 fits"
+     },
+     {
+      "sum": "5 + 5 + 5",
+      "w": "5 × 5 × 5",
+      "ans": "not right: the long sum makes 15, and 5 × 5 × 5 makes 125; the plus signs were only swapped for ×; 3 × 5 fits"
+     },
+     {
+      "sum": "2 + 2 + 2 + 2 + 2 + 2 + 2",
+      "w": "7 × 2",
+      "ans": "right: 7 times the 2, 14 both ways"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {sum} | under it: {w}",
+   "ask": "say: someone wanted to say the first line in a shorter way | ask: do both lines make the same amount? how can you find out? | then: if not, what may have happened? what would you write? | answer: {ans}",
+   "watch": [
+    {
+     "see": "works out or draws both lines, then says what happened",
+     "means": "may see what each number in × stands for",
+     "next": "your child writes a line like this for you, right or wrong"
+    },
+    {
+     "see": "counts the plus signs too",
+     "means": "common | one sign fewer than numbers",
+     "next": "ask: in 4 + 4, how many fours? how many plus signs?"
+    },
+    {
+     "see": "says at once right or wrong, no reason",
+     "means": "may guess: there are only two answers",
+     "next": "ask: how would you show it to me?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "stories for × and +": "multiplication-introduction-equal-groups",
+  "counting in skips": "skip-counting-as-multiplication",
+  "which number stands first": "a custom; no wrong choice on the screen is only the other way round"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/media/ibwedpdp/pska-mult-q4.pdf",
+  "https://acs.ist.psu.edu/iccm2016/proceedings/buwalda2016iccm.pdf"
+ ],
+ "lines": {
+  "fits": "Is the same number added every time, so that one × can say this sum just as it stands?",
+  "fits.yes": "every number is the same, so × can say how many times it comes",
+  "fits.no": "the numbers are not all the same, so one × cannot say it just as it stands",
+  "short": "Which one says the same, only shorter?",
+  "short.flip": "Which long sum says the same?",
+  "short.why": "count how many times the number is added; that count goes in front of ×, and the number itself behind it",
+  "odd": "One number is different. Which one says the same as this sum?",
+  "odd.why": "only the numbers that are the same go into the ×; the other one is added once; multiply first, then add"
+ }
+}

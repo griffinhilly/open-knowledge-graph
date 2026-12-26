@@ -22,61 +22,83 @@ status: draft
 # Making Good Decisions
 
 ## Core Idea
-Every day you make hundreds of decisions, from small ones (what to eat) to big ones (how to treat a friend). Good decisions come from thinking things through -- considering what might happen, what matters most to you, and how your choice will affect others. You will not always make the perfect choice, but learning to think before you act and reflect afterward makes you a better decision-maker over time.
+Before you choose, ask: What can I choose from? What matters to me here? What may come of it? A good decision can still end badly, because nobody can know everything. Small choices need little time, and big ones need time and other people. Keeping you safe is the job of grown-ups, and you may always say no, get away and tell another grown-up you trust.
 
 ## How It's Best Learned
-Practice with decision scenarios: "Your friend wants you to skip homework and play. What do you do?" Walk through a simple decision-making process: What are my options? What might happen with each one? What matters most here? After making a choice, reflect: "Would I choose the same thing again?" Use role-plays and group discussion.
+1. Take a small, real choice, such as what to do this afternoon.
+2. Write down what you can choose from.
+3. Write down three or four wishes: fun, being with somebody, being outside.
+4. Share ten beans or dots among the wishes. More dots means more weight.
+5. Which choice gets the most dots?
+6. Are you glad about it? If not, which dot is in the wrong place?
+7. Choose.
+8. Tomorrow, look back. Would you do it again? Could you have known what happened?
+
+Stuck? If both are fine, toss a coin and notice which side you hope for.
+
+If it is about danger or about somebody who is hurt, do not weigh it alone. Tell a grown-up you trust.
 
 ## Common Misconceptions
-- That good decisions always feel good in the moment -- sometimes the right choice is the hard one.
-- That smart people never make bad decisions -- everyone makes mistakes, and the key is learning from them.
-- That you should always decide quickly -- important decisions usually deserve some thinking time.
+- You may think: it went wrong, so it was a bad decision. Ana had read the forecast. The rain was bad luck.
+- You may think: it went well, so I decided well. Perhaps you were lucky.
+- You may think: I have done half of it, so I must go on. The first half is gone either way. Ask what comes next, and who counts on you.
+- You may think: thinking longer is always better. For the color of a pencil it is not.
+- You may think: I must not change my mind. If you learn something new, you may.
+- You may think: I must decide everything alone. Big things need other people, and safety is the job of grown-ups.
 
 ## Questions
 
 ```yaml
-- question: "What is the first step in making a good decision?"
+- question: "Kim wants a club that is on Tuesday and costs at most 5 dollars. Which one fits?"
   type: multiple-choice
   options:
-    - "Do whatever your friends tell you to do"
-    - "Think about your options and what might happen with each one"
-    - "Choose the option that is easiest"
-    - "Wait for someone else to decide for you"
+    - "Choir: Tuesday, 7 dollars"
+    - "Chess: Tuesday, 4 dollars"
+    - "Drums: Wednesday, 3 dollars"
   answer: 1
-  explanation: "Good decision-making starts with identifying your options and thinking through the possible consequences of each one. This helps you choose based on reasoning rather than impulse."
+  explanation: "Choir costs too much, and Drums is on another day. It helps to go through the wishes one by one."
 
 - question: "Good decisions always feel good in the moment."
   type: true-false
   answer: false
   explanation: "Sometimes the right decision is the hard one -- like studying instead of playing, or telling the truth when it is uncomfortable. A decision can be good even if it does not feel great right away."
 
-- question: "You promised to help a friend with a project, but another friend invites you to something fun at the same time. What is the best approach?"
+- question: "Ana read the forecast: no rain. She left her coat at home, and it rained. What is fair to say?"
   type: multiple-choice
   options:
-    - "Go to the fun thing -- you deserve to have fun"
-    - "Think about your commitment, how each friend would feel, and what keeping your promises means"
-    - "Avoid both friends so you do not have to decide"
-    - "Lie to the first friend about why you cannot come"
+    - "It rained, so she must have decided badly."
+    - "She decided well and had bad luck."
+    - "She did not think."
   answer: 1
-  explanation: "Good decision-making involves weighing your commitments, considering how your choice affects others, and thinking about what kind of person you want to be. Breaking a promise without thought or lying to avoid discomfort are not good decision strategies."
+  explanation: "Judge a decision by what one could know at that time. She had looked. More than that she could not know."
 
-- question: "Smart people never make bad decisions."
+- question: "Leo gets on some bus or other, and it stops right at the museum. So he decided well."
   type: true-false
   answer: false
-  explanation: "Everyone makes mistakes, including very smart people. What matters is whether you learn from those mistakes and make better choices next time. Good decision-making is a skill that improves with practice."
+  explanation: "He was lucky. The next time the bus may go somewhere else. A look at the map would have been the better way."
 
-- question: "Describe a decision you made that you would make differently if you could go back. What would you change and why?"
+- question: "Make up a decision that was well made and still ended badly. Why was it well made?"
   type: short-answer
-  answer: "A good answer describes a specific decision, explains what happened as a result, and identifies what the person would do differently. For example: 'I once chose to play instead of studying for a test. I did not do well on the test and felt bad about it. If I could go back, I would study first and play afterward, because knowing I did my best would feel better than a little extra play time.'"
-  explanation: "A strong answer demonstrates reflection -- the ability to look back on a decision, understand what went wrong, and articulate what a better choice would have been and why."
+  answer: "Zoe had the seller show her that the game worked. At home it broke. She had tested what she could."
+  explanation: "The answer keeps two things apart: how one decided, and how it ended."
 ```
 
 ## Explainer
 
-Think about a big decision you made recently. Maybe you had to choose between two activities, or you had to decide whether to tell someone something difficult. **How did you decide?** Did you think it through, or did you just go with whatever felt right in the moment? Both approaches happen, but one of them leads to better outcomes much more often.
+Kim has one free afternoon and three ideas. How can Kim choose?
 
-Good decision-making is like a skill -- it gets better with practice. Here is a simple process that helps: First, **identify your options**. What could you actually do? Second, **think about consequences**. What might happen with each option? How would it affect you and others? Third, **consider what matters most**. Is this a situation where keeping a promise matters? Where being kind matters? Where being honest matters? Finally, **make your choice and own it.** Even if it turns out not to be perfect, you made it thoughtfully.
+First: **what can I choose from?** Paint, visit Ben, or go to the pool with Mom.
 
-One of the trickiest things about decisions is that **the right choice is not always the easy choice**. Sometimes doing the right thing means giving up something you want, or doing something uncomfortable, or being patient when you would rather act now. That is normal. A decision is not bad just because it is hard, and a decision is not good just because it is easy.
+Second: **what matters to me today?** Being with somebody and being outside.
 
-Here is one more important thing: **everyone makes bad decisions sometimes**, and that is okay. The difference between a good decision-maker and a poor one is not that the good one never messes up. It is that the good one **reflects afterward**. They think, "What happened? What would I do differently? What did I learn?" Each time you do this, you are building your decision-making muscles. Over time, the process becomes more natural, and your choices get wiser -- not perfect, but wiser.
+Third: **what may come of each?** Ben may be out, so call first.
+
+Then choose. Often no choice meets all your wishes. Then ask which wish weighs most.
+
+Look back later, but be fair. Ana read the forecast, and it still rained. That was bad luck, not a bad decision. Leo got on any bus and landed at the museum. That was good luck. Judge a decision by what one could know before.
+
+**How long should you think?** A little is enough for small things that you can undo. For big things, sleep on it and ask somebody.
+
+You may change your mind when you learn something new.
+
+Not everything is yours to decide. Who lives where, what is safe, and what to do when somebody is hurt are the job of grown-ups. You may say how it is for you. You may always bring it to a grown-up you trust, and to the next one if the first does not help. In danger, get away and call 911.

@@ -1,0 +1,598 @@
+{
+ "topic": "division-word-problems-3rd",
+ "understand": {
+  "enough": "two of the three numbers must be known: the total, the groups, the size; with one alone nobody can tell",
+  "draw": "sharing: draw the groups first and deal out; packing: draw one full group after another",
+  "answer": "the answer is a sentence with a unit, and it must make sense in the story"
+ },
+ "can": {
+  "enough": {
+   "claim": "recognize",
+   "does": "sees whether enough is told, and which sign finds it"
+  },
+  "sign": {
+   "claim": "recognize",
+   "does": "chooses the sum for a story"
+  },
+  "draw": {
+   "claim": "explain",
+   "does": "draws two pictures for one sum"
+  },
+  "sense": {
+   "claim": "explain",
+   "does": "finds what is silly about an answer"
+  },
+  "own": {
+   "claim": "transfer",
+   "does": "asks both kinds of question about real things"
+  }
+ },
+ "errors": {
+  "follows-the-word": {
+   "looks": "goes by one word, such as more or gave away",
+   "suggests": "may not picture what happens",
+   "next": "tell the story with your own words, or draw it"
+  },
+  "chooses-another-way": {
+   "looks": "takes another sign than the story needs",
+   "suggests": "may go by the numbers only",
+   "next": "draw the story first, then choose"
+  },
+  "thinks-enough-is-told": {
+   "looks": "chooses a sign though a number is missing",
+   "suggests": "may do something with whatever is there",
+   "next": "ask: which two numbers would you use?"
+  },
+  "thinks-something-is-missing": {
+   "looks": "says not enough is told, though it is",
+   "suggests": "may not have found both numbers",
+   "next": "underline each number and say what it counts"
+  },
+  "mixes-up-times-and-divide": {
+   "looks": "multiplies where the total is known, or divides where it is asked",
+   "suggests": "may not look for the total",
+   "next": "ask: which number counts all of them?"
+  }
+ },
+ "lines": {
+  "enough": "what finds the answer?",
+  "enough.div": "the total is told, and also the groups or the size",
+  "enough.mul": "the groups and the size are told; the total is asked",
+  "enough.no": "only one number is told; two are needed",
+  "enough.extra": "at least one number here does not help; the groups, the size or the total is still missing"
+ },
+ "tasks": [
+  {
+   "id": "which-sum-fits",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "whichSum",
+   "params": {
+    "ops": [
+     "÷",
+     "×",
+     "−"
+    ],
+    "small": [
+     3,
+     9
+    ],
+    "max": 90,
+    "only": [
+     "cut-up",
+     "share",
+     "times-as-many",
+     "every-day",
+     "how-many-more"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "is-enough-told",
+   "can": "enough",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "enough",
+    "groups": {
+     "div": "÷ finds it",
+     "mul": "× finds it",
+     "no": "not enough is told"
+    },
+    "items": [
+     {
+      "t": "48 books, 8 of them old, on 6 equal shelves. How many on one?",
+      "g": "div",
+      "e": {
+       "mul": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "6 shelves with 8 books each. How many books?",
+      "g": "mul",
+      "e": {
+       "div": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "6 shelves, 2 of them new. How many books on one?",
+      "g": "no",
+      "e": {
+       "div": "thinks-enough-is-told",
+       "mul": "thinks-enough-is-told"
+      },
+      "w": "extra"
+     },
+     {
+      "t": "63 pens, 9 in a box. How many boxes?",
+      "g": "div",
+      "e": {
+       "mul": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "9 pens in a box, 7 boxes. How many pens?",
+      "g": "mul",
+      "e": {
+       "div": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "63 pens, 9 of them red, in equal boxes. How many boxes?",
+      "g": "no",
+      "e": {
+       "div": "thinks-enough-is-told",
+       "mul": "thinks-enough-is-told"
+      },
+      "w": "extra"
+     },
+     {
+      "t": "45 chairs, 9 of them red, in 5 equal rows. How many in one?",
+      "g": "div",
+      "e": {
+       "mul": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "5 rows with 9 chairs each, 3 of them blue. How many chairs?",
+      "g": "mul",
+      "e": {
+       "div": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "9 chairs in each row, 3 of them blue. How many chairs in all?",
+      "g": "no",
+      "e": {
+       "div": "thinks-enough-is-told",
+       "mul": "thinks-enough-is-told"
+      },
+      "w": "extra"
+     },
+     {
+      "t": "24 players, 6 in a team. How many teams?",
+      "g": "div",
+      "e": {
+       "mul": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "6 players in a team, 4 teams. How many players?",
+      "g": "mul",
+      "e": {
+       "div": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "4 teams play 2 games each. How many players in one team?",
+      "g": "no",
+      "e": {
+       "div": "thinks-enough-is-told",
+       "mul": "thinks-enough-is-told"
+      },
+      "w": "extra"
+     },
+     {
+      "t": "56 apples in 8 equal bags. How many in one?",
+      "g": "div",
+      "e": {
+       "mul": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "8 bags with 7 apples each, 2 of them green. How many apples?",
+      "g": "mul",
+      "e": {
+       "div": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "56 apples, 8 of them green, in equal bags. How many bags?",
+      "g": "no",
+      "e": {
+       "div": "thinks-enough-is-told",
+       "mul": "thinks-enough-is-told"
+      },
+      "w": "extra"
+     },
+     {
+      "t": "36 stamps, 4 on a page. How many pages?",
+      "g": "div",
+      "e": {
+       "mul": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "4 stamps on a page, 9 pages. How many stamps?",
+      "g": "mul",
+      "e": {
+       "div": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "4 stamps on each page, 3 blue and 1 red. How many in all?",
+      "g": "no",
+      "e": {
+       "div": "thinks-enough-is-told",
+       "mul": "thinks-enough-is-told"
+      },
+      "w": "extra"
+     },
+     {
+      "t": "36 buttons in 3 equal jars. How many in one?",
+      "g": "div",
+      "e": {
+       "mul": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "3 jars with 12 buttons each. How many buttons?",
+      "g": "mul",
+      "e": {
+       "div": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "3 jars, 2 of them blue and 1 green. How many buttons in one?",
+      "g": "no",
+      "e": {
+       "div": "thinks-enough-is-told",
+       "mul": "thinks-enough-is-told"
+      },
+      "w": "extra"
+     },
+     {
+      "t": "35 plates, 5 on a table. How many tables?",
+      "g": "div",
+      "e": {
+       "mul": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "5 plates on a table, 7 tables. How many plates?",
+      "g": "mul",
+      "e": {
+       "div": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "35 plates on equal tables. How many tables?",
+      "g": "no",
+      "e": {
+       "div": "thinks-enough-is-told",
+       "mul": "thinks-enough-is-told"
+      }
+     },
+     {
+      "t": "54 balls in 6 equal nets. How many in one?",
+      "g": "div",
+      "e": {
+       "mul": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "6 nets with 9 balls each. How many balls?",
+      "g": "mul",
+      "e": {
+       "div": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "9 balls in each net. How many balls in all?",
+      "g": "no",
+      "e": {
+       "div": "thinks-enough-is-told",
+       "mul": "thinks-enough-is-told"
+      }
+     },
+     {
+      "t": "32 roses, 8 in a vase. How many vases?",
+      "g": "div",
+      "e": {
+       "mul": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "8 roses in a vase, 4 vases. How many roses?",
+      "g": "mul",
+      "e": {
+       "div": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "4 vases, 2 of them tall. How many roses in one?",
+      "g": "no",
+      "e": {
+       "div": "thinks-enough-is-told",
+       "mul": "thinks-enough-is-told"
+      },
+      "w": "extra"
+     },
+     {
+      "t": "55 beads on 5 equal strings. How many on one?",
+      "g": "div",
+      "e": {
+       "mul": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "5 strings with 11 beads each. How many beads?",
+      "g": "mul",
+      "e": {
+       "div": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "55 beads, 5 of them gold, on equal strings. How many strings?",
+      "g": "no",
+      "e": {
+       "div": "thinks-enough-is-told",
+       "mul": "thinks-enough-is-told"
+      },
+      "w": "extra"
+     },
+     {
+      "t": "48 campers, 6 in a tent. How many tents?",
+      "g": "div",
+      "e": {
+       "mul": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "6 campers in a tent, 8 tents. How many campers?",
+      "g": "mul",
+      "e": {
+       "div": "mixes-up-times-and-divide",
+       "no": "thinks-something-is-missing"
+      }
+     },
+     {
+      "t": "6 campers in each tent, 2 of them asleep. How many campers in all?",
+      "g": "no",
+      "e": {
+       "div": "thinks-enough-is-told",
+       "mul": "thinks-enough-is-told"
+      },
+      "w": "extra"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-pictures-one-sum",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 24,
+      "d": 6,
+      "q": 4,
+      "x": "24 stamps for 6 friends",
+      "y": "24 stamps, 6 on a page"
+     },
+     {
+      "n": 30,
+      "d": 5,
+      "q": 6,
+      "x": "30 balls for 5 teams",
+      "y": "30 balls, 5 in a net"
+     },
+     {
+      "n": 28,
+      "d": 4,
+      "q": 7,
+      "x": "28 flowers for 4 vases",
+      "y": "28 flowers, 4 in a bunch"
+     },
+     {
+      "n": 27,
+      "d": 3,
+      "q": 9,
+      "x": "27 cards for 3 players",
+      "y": "27 cards, 3 in a set"
+     }
+    ]
+   },
+   "materials": "two sheets of paper and a pencil",
+   "setup": "write {n} ÷ {d} on top of both sheets; tell the first story: {x}; the second: {y}",
+   "ask": "say: draw the first story on one sheet, the second on the other; dots will do | ask: what did you draw first each time? where is the {d}? where is the {q}? | then a sentence under each: what does the {q} count? | answer: first story: {d} groups with {q} in each | second story: {q} groups with {d} in each",
+   "watch": [
+    {
+     "see": "draws the same picture twice",
+     "means": "may go by the numbers only",
+     "next": "ask: in the second story, how many are together in one group?"
+    },
+    {
+     "see": "draws {d} rings first and deals out dots",
+     "means": "a good way for the first story",
+     "next": "ask: can you begin like that in the second one too?"
+    },
+    {
+     "see": "writes a number and no unit",
+     "means": "may not think of what it counts",
+     "next": "ask: {q} what?"
+    },
+    {
+     "see": "says the two pictures turn into each other when you look along the other way",
+     "means": "a deep point, and right for dots in rows",
+     "next": "let your child show it with rows"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-silly-answer",
+   "can": "sense",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "35 campers sleep 5 to a tent. How many tents?",
+      "w": "7 campers",
+      "a": "7 tents",
+      "h": "the 7 counts tents; the campers are 35"
+     },
+     {
+      "q": "42 days: how many weeks is that?",
+      "w": "294 weeks",
+      "a": "42 ÷ 7 = 6 weeks",
+      "h": "a week is longer than a day, so there must be fewer weeks than days"
+     },
+     {
+      "q": "36 eggs lie on 4 plates, all alike. How many are on one plate?",
+      "w": "32 eggs",
+      "a": "36 ÷ 4 = 9 eggs",
+      "h": "then four plates would hold far more than 36"
+     },
+     {
+      "q": "A 40-foot rope is cut into pieces of 8 feet. How many pieces?",
+      "w": "5 feet",
+      "a": "5 pieces",
+      "h": "the 5 counts pieces; each one is 8 feet long"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it out: {q} | somebody answered: {w}",
+   "ask": "ask: what is odd about that answer? can it be? | your child mends it in a whole sentence | then: how could this person have noticed it? | answer: {a}; {h}",
+   "watch": [
+    {
+     "see": "says the number is right, so all is right",
+     "means": "may look at the number only",
+     "next": "ask: read the question and the answer as one sentence: does it fit?"
+    },
+    {
+     "see": "works it out new without looking at the wrong answer",
+     "means": "fine, but the question was how to notice it",
+     "next": "ask: how can you tell before you work it out?"
+    },
+    {
+     "see": "puts the answer back into the story to test it",
+     "means": "may check by sense",
+     "next": "let your child make up a silly answer for you"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "ask-about-real-things",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "playing cards or paper slips",
+      "n": 30,
+      "v": "2, 3, 5, 6, 10 or 15"
+     },
+     {
+      "w": "sheets of paper",
+      "n": 24,
+      "v": "2, 3, 4, 6, 8 or 12"
+     },
+     {
+      "w": "pencils, socks or other things of one kind",
+      "n": 20,
+      "v": "2, 4, 5 or 10"
+     }
+    ]
+   },
+   "materials": "{n} {w}, or as many as there are up to {n}",
+   "setup": "count the {w} together and write the number down",
+   "ask": "say: ask me one question about sharing these and one about putting them into groups; choose numbers that come out even | you work them out with the things, and are wrong once on purpose | ask: did I get both right? how do you know? | then write both as divisions | answer: {n} comes out even when divided by {v}",
+   "watch": [
+    {
+     "see": "asks two sharing questions",
+     "means": "may know that kind better",
+     "next": "say: now tell me how many are in one group and ask how many groups"
+    },
+    {
+     "see": "chooses a number that does not come out even",
+     "means": "happens easily",
+     "next": "ask: how could you have seen that beforehand?"
+    },
+    {
+     "see": "catches your mistake by multiplying back",
+     "means": "may use × as a check",
+     "next": "ask: does that work for both questions?"
+    }
+   ],
+   "safety": "small things: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  }
+ ],
+ "left_out": {
+  "which number is missing": "division-word-problems",
+  "first pictures of sharing and packing": "division-as-grouping"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/lesson-4/lesson.html",
+  "https://iris.peabody.vanderbilt.edu/?p=133751"
+ ]
+}

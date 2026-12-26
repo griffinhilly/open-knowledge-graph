@@ -1,0 +1,957 @@
+{
+ "topic": "step-by-step-instructions",
+ "understand": {
+  "what": "an algorithm is a list of clear steps that leads to a goal; people used them long before computers",
+  "exact": "each step must be so clear that nobody has to guess",
+  "order": "some steps need what another has done; others may trade places",
+  "if": "a step can ask: if this, do that; if not, go on",
+  "loop": "a step can send you back, until something is true",
+  "test": "test it: somebody does just what it says, then you mend the first place where it goes wrong",
+  "same": "the same start and the same steps give the same end"
+ },
+ "can": {
+  "run": {
+   "claim": "recognize",
+   "does": "runs steps with an if or a loop and says what comes out"
+  },
+  "swap": {
+   "claim": "recognize",
+   "does": "tells which steps may trade places"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "writes steps, tests them and mends them"
+  },
+  "bug": {
+   "claim": "explain",
+   "does": "finds the first step that goes wrong"
+  },
+  "any": {
+   "claim": "transfer",
+   "does": "writes steps that work for every start"
+  }
+ },
+ "errors": {
+  "skips-the-if": {
+   "looks": "leaves out the step with if",
+   "suggests": "may read only the plain steps",
+   "next": "put a finger on each step; ask yes or no at the if"
+  },
+  "does-the-if-anyway": {
+   "looks": "does the if step though it does not apply",
+   "suggests": "may read it as an order",
+   "next": "ask: is it true just now? no: go on"
+  },
+  "stops-too-soon": {
+   "looks": "stops one step or one round early",
+   "suggests": "a round is easy to lose",
+   "next": "write the number down after each step"
+  },
+  "goes-round-too-often": {
+   "looks": "goes round once too often",
+   "suggests": "may check after going on",
+   "next": "ask the question of the step before each new round"
+  },
+  "skips-the-loop": {
+   "looks": "does each step only once",
+   "suggests": "may read from top to bottom",
+   "next": "draw an arrow back to the step"
+  },
+  "mixes-up-the-steps": {
+   "looks": "does a step the other way round or for one part only",
+   "suggests": "may be in a hurry",
+   "next": "cover the steps that are not on yet"
+  },
+  "counts-wrong": {
+   "looks": "gets close",
+   "suggests": "most likely a slip in counting",
+   "next": "do it with beads or on paper"
+  },
+  "misses-what-is-needed": {
+   "looks": "would swap steps that need each other",
+   "suggests": "may not picture it",
+   "next": "act it out in the swapped order"
+  },
+  "keeps-the-usual-order": {
+   "looks": "says that the order must stay, because one always does it so",
+   "suggests": "habit feels like a rule",
+   "next": "ask: what would go wrong the other way round?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "run-the-steps",
+   "can": "run",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "run",
+    "items": [
+     {
+      "id": "q1",
+      "show": "1. Start with 6. 2. Add 5. 3. If you have more than 9, take away 3. 4. Say your number.",
+      "a": "8",
+      "no": {
+       "11": "skips-the-if",
+       "14": "mixes-up-the-steps"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "1. Start with 2. 2. Add 4. 3. If you have more than 9, take away 3. 4. Say your number.",
+      "a": "6",
+      "no": {
+       "2": "stops-too-soon",
+       "3": "does-the-if-anyway"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "1. Start with 8. 2. Add 7. 3. If you have more than 12, take away 5. 4. Say your number.",
+      "a": "10",
+      "no": {
+       "8": "stops-too-soon",
+       "15": "skips-the-if"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "1. Start with 3. 2. Add 6. 3. If you have more than 12, take away 5. 4. Say your number.",
+      "a": "9",
+      "no": {
+       "10": "counts-wrong",
+       "14": "mixes-up-the-steps"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "1. Start with 10. 2. Add 4. 3. If you have more than 13, take away 6. 4. Say your number.",
+      "a": "8",
+      "no": {
+       "7": "counts-wrong",
+       "14": "skips-the-if"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "1. Start with 5. 2. Add 5. 3. If you have more than 13, take away 6. 4. Say your number.",
+      "a": "10",
+      "no": {
+       "4": "does-the-if-anyway",
+       "16": "mixes-up-the-steps"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "1. Start with 12. 2. Add 9. 3. If you have more than 20, take away 4. 4. Say your number.",
+      "a": "17",
+      "no": {
+       "21": "skips-the-if",
+       "25": "mixes-up-the-steps"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "1. Start with 7. 2. Add 8. 3. If you have more than 20, take away 4. 4. Say your number.",
+      "a": "15",
+      "no": {
+       "7": "stops-too-soon",
+       "11": "does-the-if-anyway"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "1. Start with 15. 2. Add 6. 3. If you have more than 18, take away 10. 4. Say your number.",
+      "a": "11",
+      "no": {
+       "10": "counts-wrong",
+       "21": "skips-the-if"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "1. Start with 4. 2. Add 11. 3. If you have more than 18, take away 10. 4. Say your number.",
+      "a": "15",
+      "no": {
+       "16": "counts-wrong",
+       "25": "mixes-up-the-steps"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "1. Start with 2. 2. Add 3. 3. If you have 10 or less, go back to step 2. 4. Say your number.",
+      "a": "11",
+      "no": {
+       "5": "skips-the-loop",
+       "8": "stops-too-soon"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "1. Start with 1. 2. Add 4. 3. If you have 12 or less, go back to step 2. 4. Say your number.",
+      "a": "13",
+      "no": {
+       "9": "stops-too-soon",
+       "17": "goes-round-too-often"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "1. Start with 5. 2. Add 2. 3. If you have 10 or less, go back to step 2. 4. Say your number.",
+      "a": "11",
+      "no": {
+       "13": "goes-round-too-often",
+       "15": "goes-round-too-often"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "1. Start with 3. 2. Add 5. 3. If you have 20 or less, go back to step 2. 4. Say your number.",
+      "a": "23",
+      "no": {
+       "8": "skips-the-loop",
+       "18": "stops-too-soon"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "1. Start with 4. 2. Add 4. 3. If you have 15 or less, go back to step 2. 4. Say your number.",
+      "a": "16",
+      "no": {
+       "12": "stops-too-soon",
+       "20": "goes-round-too-often"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "1. Start with 10. 2. Add 6. 3. If you have 25 or less, go back to step 2. 4. Say your number.",
+      "a": "28",
+      "no": {
+       "34": "goes-round-too-often",
+       "40": "goes-round-too-often"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "1. Start with 6. 2. Add 7. 3. If you have 30 or less, go back to step 2. 4. Say your number.",
+      "a": "34",
+      "no": {
+       "13": "skips-the-loop",
+       "27": "stops-too-soon"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "1. Start with 0. 2. Add 8. 3. If you have 30 or less, go back to step 2. 4. Say your number.",
+      "a": "32",
+      "no": {
+       "24": "stops-too-soon",
+       "40": "goes-round-too-often"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "1. Start with 7. 2. Add 3. 3. If you have 14 or less, go back to step 2. 4. Say your number.",
+      "a": "16",
+      "no": {
+       "19": "goes-round-too-often",
+       "22": "goes-round-too-often"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "1. Start with 1. 2. Add 9. 3. If you have 40 or less, go back to step 2. 4. Say your number.",
+      "a": "46",
+      "no": {
+       "10": "skips-the-loop",
+       "37": "stops-too-soon"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "1. Thread 2 red beads. 2. Thread 1 blue bead. 3. Do steps 1 and 2 again, until you have done them 4 times in all.",
+      "a": "12",
+      "no": {
+       "3": "skips-the-loop",
+       "15": "goes-round-too-often"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "1. Thread 3 green beads. 2. Thread 2 white beads. 3. Do steps 1 and 2 again, until you have done them 3 times in all.",
+      "a": "15",
+      "no": {
+       "20": "goes-round-too-often",
+       "25": "goes-round-too-often"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "1. Thread 1 gold bead. 2. Thread 4 black beads. 3. Do steps 1 and 2 again, until you have done them 5 times in all.",
+      "a": "25",
+      "no": {
+       "5": "skips-the-loop",
+       "20": "stops-too-soon"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "1. Thread 2 red beads. 2. Thread 2 yellow beads. 3. Do steps 1 and 2 again, until you have done them 6 times in all.",
+      "a": "24",
+      "no": {
+       "4": "skips-the-loop",
+       "28": "goes-round-too-often"
+      }
+     },
+     {
+      "id": "q25",
+      "show": "1. Thread 5 blue beads. 2. Thread 1 white bead. 3. Do steps 1 and 2 again, until you have done them 2 times in all.",
+      "a": "12",
+      "no": {
+       "18": "goes-round-too-often",
+       "24": "goes-round-too-often"
+      }
+     },
+     {
+      "id": "q26",
+      "show": "1. Thread 3 pink beads. 2. Thread 3 gray beads. 3. Do steps 1 and 2 again, until you have done them 4 times in all.",
+      "a": "24",
+      "no": {
+       "6": "skips-the-loop",
+       "18": "stops-too-soon"
+      }
+     },
+     {
+      "id": "q27",
+      "show": "Cards: 4, 9, 2, 7. 1. Pick up the first card. 2. Look at the next card. If it is larger than yours, swap. 3. Do step 2 until no card is left. 4. Say your number.",
+      "a": "9",
+      "no": {
+       "4": "stops-too-soon",
+       "7": "does-the-if-anyway"
+      }
+     },
+     {
+      "id": "q28",
+      "show": "Cards: 6, 3, 8, 5. 1. Pick up the first card. 2. Look at the next card. If it is smaller than yours, swap. 3. Do step 2 until no card is left. 4. Say your number.",
+      "a": "3",
+      "no": {
+       "5": "does-the-if-anyway",
+       "6": "stops-too-soon"
+      }
+     },
+     {
+      "id": "q29",
+      "show": "Cards: 12, 5, 15, 9. 1. Pick up the first card. 2. Look at the next card. If it is larger than yours, swap. 3. Do step 2 until no card is left. 4. Say your number.",
+      "a": "15",
+      "no": {
+       "9": "does-the-if-anyway",
+       "12": "stops-too-soon"
+      }
+     },
+     {
+      "id": "q30",
+      "show": "Cards: 7, 11, 10, 3. 1. Pick up the first card. 2. Look at the next card. If it is smaller than yours, swap. 3. Do step 2 until no card is left. 4. Say your number.",
+      "a": "3",
+      "no": {
+       "7": "stops-too-soon",
+       "11": "mixes-up-the-steps"
+      }
+     },
+     {
+      "id": "q31",
+      "show": "Cards: 20, 14, 18, 16. 1. Pick up the first card. 2. Look at the next card. If it is larger than yours, swap. 3. Do step 2 until no card is left. 4. Say your number.",
+      "a": "20",
+      "no": {
+       "14": "mixes-up-the-steps",
+       "16": "does-the-if-anyway"
+      }
+     },
+     {
+      "id": "q32",
+      "show": "Cards: 1, 6, 4, 5. 1. Pick up the first card. 2. Look at the next card. If it is smaller than yours, swap. 3. Do step 2 until no card is left. 4. Say your number.",
+      "a": "1",
+      "no": {
+       "5": "does-the-if-anyway",
+       "6": "mixes-up-the-steps"
+      }
+     },
+     {
+      "id": "q33",
+      "show": "Knock. If nobody comes, knock once more. If still nobody comes, leave the box. Nobody comes at all.",
+      "a": "2",
+      "no": {
+       "1": "stops-too-soon",
+       "3": "goes-round-too-often"
+      }
+     },
+     {
+      "id": "q34",
+      "show": "Fold the sheet in half. Do that again. Do it once more. Then open it.",
+      "a": "8",
+      "no": {
+       "9": "counts-wrong",
+       "16": "goes-round-too-often"
+      }
+     },
+     {
+      "id": "q35",
+      "show": "1. Draw a line. 2. Turn the sheet a quarter turn. 3. Draw a line from the end of the last one. 4. Do steps 2 and 3 until you are back at the beginning. All lines are equally long.",
+      "a": "4",
+      "no": {
+       "2": "stops-too-soon",
+       "3": "stops-too-soon"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trade-places",
+   "can": "swap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "swap",
+    "groups": {
+     "n": "no, the order matters",
+     "y": "yes, it comes out the same"
+    },
+    "items": [
+     {
+      "t": "Put on a sock. Put on the shoe.",
+      "g": "n",
+      "e": {
+       "y": "misses-what-is-needed"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Open the jar. Spread the jam.",
+      "g": "n",
+      "e": {
+       "y": "misses-what-is-needed"
+      }
+     },
+     {
+      "t": "Write the letter. Seal the envelope.",
+      "g": "n",
+      "e": {
+       "y": "misses-what-is-needed"
+      }
+     },
+     {
+      "t": "Draw a big circle. Draw a smile inside the circle.",
+      "g": "n",
+      "e": {
+       "y": "misses-what-is-needed"
+      }
+     },
+     {
+      "t": "Peel the banana. Slice the peeled banana.",
+      "g": "n",
+      "e": {
+       "y": "misses-what-is-needed"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Take 3 off the number. Double it.",
+      "g": "n",
+      "e": {
+       "y": "misses-what-is-needed"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Add 5. Write down your number.",
+      "g": "n",
+      "e": {
+       "y": "misses-what-is-needed"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Turn right. Walk ten steps.",
+      "g": "n",
+      "e": {
+       "y": "misses-what-is-needed"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Open the box. Open the bag that lies in the box.",
+      "g": "n",
+      "e": {
+       "y": "misses-what-is-needed"
+      }
+     },
+     {
+      "t": "Mix blue and yellow paint. Paint the leaf with the mix.",
+      "g": "n",
+      "e": {
+       "y": "misses-what-is-needed"
+      }
+     },
+     {
+      "t": "Count the cards. Give out half of them.",
+      "g": "n",
+      "e": {
+       "y": "misses-what-is-needed"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Fold the paper. Cut out half a heart at the fold.",
+      "g": "n",
+      "e": {
+       "y": "misses-what-is-needed"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Pour water into the can. Pour it over the plants.",
+      "g": "n",
+      "e": {
+       "y": "misses-what-is-needed"
+      }
+     },
+     {
+      "t": "Put the book on the table. Put the cup on the book.",
+      "g": "n",
+      "e": {
+       "y": "misses-what-is-needed"
+      }
+     },
+     {
+      "t": "Take the lid off the box. Take out the ball.",
+      "g": "n",
+      "e": {
+       "y": "misses-what-is-needed"
+      }
+     },
+     {
+      "t": "Shuffle the cards. Deal the cards.",
+      "g": "n",
+      "e": {
+       "y": "misses-what-is-needed"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Brush your teeth. Go to sleep.",
+      "g": "n",
+      "e": {
+       "y": "misses-what-is-needed"
+      }
+     },
+     {
+      "t": "Save the text. Turn off the computer.",
+      "g": "n",
+      "e": {
+       "y": "misses-what-is-needed"
+      }
+     },
+     {
+      "t": "Set out the forks. Set out the cups.",
+      "g": "y",
+      "e": {
+       "n": "keeps-the-usual-order"
+      }
+     },
+     {
+      "t": "Add 5. Add 3.",
+      "g": "y",
+      "e": {
+       "n": "keeps-the-usual-order"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Put on the left glove. Put on the right glove.",
+      "g": "y",
+      "e": {
+       "n": "keeps-the-usual-order"
+      }
+     },
+     {
+      "t": "Wash the red plate. Wash the blue plate.",
+      "g": "y",
+      "e": {
+       "n": "keeps-the-usual-order"
+      }
+     },
+     {
+      "t": "Draw a sun on your sheet. Sing a song.",
+      "g": "y",
+      "e": {
+       "n": "keeps-the-usual-order"
+      }
+     },
+     {
+      "t": "Pack the ball. Fill the water bottle.",
+      "g": "y",
+      "e": {
+       "n": "keeps-the-usual-order"
+      }
+     },
+     {
+      "t": "Go 2 blocks north. Go 3 blocks east.",
+      "g": "y",
+      "e": {
+       "n": "keeps-the-usual-order"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Put salt into the dry flour. Put sugar into the dry flour.",
+      "g": "y",
+      "e": {
+       "n": "keeps-the-usual-order"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Feed the cat. Water the fern.",
+      "g": "y",
+      "e": {
+       "n": "keeps-the-usual-order"
+      }
+     },
+     {
+      "t": "Write the date. Write your name at the top.",
+      "g": "y",
+      "e": {
+       "n": "keeps-the-usual-order"
+      }
+     },
+     {
+      "t": "Close the window. Turn off the lamp.",
+      "g": "y",
+      "e": {
+       "n": "keeps-the-usual-order"
+      }
+     },
+     {
+      "t": "Double the number. Multiply it by 5.",
+      "g": "y",
+      "e": {
+       "n": "keeps-the-usual-order"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Pick up the pencils. Feed the fish.",
+      "g": "y",
+      "e": {
+       "n": "keeps-the-usual-order"
+      }
+     },
+     {
+      "t": "Button your coat. Whistle a tune.",
+      "g": "y",
+      "e": {
+       "n": "keeps-the-usual-order"
+      }
+     },
+     {
+      "t": "Read the poem. Comb your hair.",
+      "g": "y",
+      "e": {
+       "n": "keeps-the-usual-order"
+      }
+     },
+     {
+      "t": "Call Grandpa. Make the bed.",
+      "g": "y",
+      "e": {
+       "n": "keeps-the-usual-order"
+      }
+     },
+     {
+      "t": "Take 4 off the number. Take 2 off the number.",
+      "g": "y",
+      "e": {
+       "n": "keeps-the-usual-order"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "Put a stamp on the card. Write the address on the card.",
+      "g": "y",
+      "e": {
+       "n": "keeps-the-usual-order"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "test-run",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "draw a cat with a circle, triangles and lines",
+      "look": "how big? where do the ears sit? how many whiskers?"
+     },
+     {
+      "job": "build a tower of six books that looks just like mine",
+      "look": "which book lies at the bottom? which way does it lie?"
+     },
+     {
+      "job": "fold a sheet into a fan",
+      "look": "how wide is a fold? when do I turn the sheet over? when do I stop?"
+     },
+     {
+      "job": "make a paper sandwich out of colored slips",
+      "look": "which slip lies at the bottom? which side is up? what if a slip is missing?"
+     }
+    ]
+   },
+   "materials": "paper, pencils, and books or colored slips",
+   "setup": "the job: {job} | your child does it once and notices each move",
+   "ask": "your child writes numbered steps, one thing in each | you do exactly what is written; where you have to guess, you guess badly | your child does not talk, only makes a mark where it goes wrong | things to look at: {look} | then your child mends the first marked step, and you run it again | at least one step begins with if | ask: which step did you think nobody needed?",
+   "watch": [
+    {
+     "see": "mends one step and tests again",
+     "means": "works as programmers do",
+     "next": "ask: could a stranger do it now?"
+    },
+    {
+     "see": "shows it with the hands",
+     "means": "the words are missing",
+     "next": "put the hands under the table and say only words"
+    },
+    {
+     "see": "is annoyed that you act silly",
+     "means": "happens fast",
+     "next": "swap: your child is the robot and may be as silly"
+    },
+    {
+     "see": "writes ten tiny steps for one move",
+     "means": "very exact",
+     "next": "ask: which ones could be one step for somebody who knows how?"
+    }
+   ],
+   "safety": "paper and books only: no knife, no stove, no real food with nuts | blunt scissors, sitting down"
+  },
+  {
+   "id": "find-the-first-wrong-step",
+   "can": "bug",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "goal": "five stars in a row",
+      "st": "1 Draw a star. 2 Go one finger to the right. 3 If there are fewer than five stars, go to step 2. 4 Stop.",
+      "bug": "step 3 goes back to step 2, so no new star is drawn: it must go back to step 1"
+     },
+     {
+      "goal": "the plants get water only when they are dry",
+      "st": "1 Fill the can. 2 Water the plant. 3 Feel the soil: if it is dry, go on, if not, stop. 4 Put the can away.",
+      "bug": "the check comes after the watering: step 3 must come before step 2"
+     },
+     {
+      "goal": "the largest number on five cards",
+      "st": "1 Take the first card. 2 Look at the next one. 3 If it is smaller than yours, swap. 4 Go on until no card is left.",
+      "bug": "smaller gives the smallest: it must say larger"
+     },
+     {
+      "goal": "everybody at the table gets three grapes, cut lengthwise by a grown-up",
+      "st": "1 Take the bowl. 2 Give one grape to each. 3 Do step 2 again. 4 Stop.",
+      "bug": "that makes two grapes each: step 2 must be done three times"
+     }
+    ]
+   },
+   "materials": "paper and pencil; coins or slips to act it out if you like",
+   "setup": "the goal: {goal} | the steps: {st}",
+   "ask": "say: something is wrong here | your child runs the steps with a finger, and writes down what is there after each one | stop at the first step that goes wrong | answer: {bug} | your child mends it with as few changes as possible and runs it again | then your child hides one mistake in a list for you",
+   "watch": [
+    {
+     "see": "runs it step by step",
+     "means": "finds the place, not only the mistake",
+     "next": "ask: what would come out without the change?"
+    },
+    {
+     "see": "sees that it is wrong, and rewrites it all",
+     "means": "knows the goal well",
+     "next": "ask: which single word would do?"
+    },
+    {
+     "see": "says that it is right",
+     "means": "reads what was meant, not what is there",
+     "next": "be the robot and do it aloud"
+    },
+    {
+     "see": "finds another way to mend it",
+     "means": "there can be several",
+     "next": "run both: do both reach the goal?"
+    }
+   ],
+   "safety": "on paper | no coins or other small things if a child under 3 or one who mouths things is near"
+  },
+  {
+   "id": "for-every-start",
+   "can": "any",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "job": [
+      "find the smallest of some number cards",
+      "put a handful of books in order by height",
+      "share a pile of paper slips fairly among some people",
+      "find a word in a dictionary"
+     ]
+    }
+   },
+   "materials": "number cards, books or slips; paper",
+   "setup": "the job: {job} | but nobody tells how many there are",
+   "ask": "your child does the job once with four or five things and says aloud what they do | writes steps with if and with go back to | the steps must also work with three things and with ten | you try to break them: nothing there, only one, two alike | your child mends the steps | ask: how do the steps know when to stop?",
+   "watch": [
+    {
+     "see": "has a step that says when to stop",
+     "means": "thinks of each possible start",
+     "next": "ask: and if there is only one?"
+    },
+    {
+     "see": "writes take the red book, then the blue one",
+     "means": "fits this pile and no other",
+     "next": "mix in new books and run it again"
+    },
+    {
+     "see": "says just look which is smallest",
+     "means": "our eyes do it at once",
+     "next": "cover the cards so that only two are open at a time"
+    },
+    {
+     "see": "gets stuck at two alike",
+     "means": "a hard case",
+     "next": "ask: does it matter which of the two you take?"
+    }
+   ],
+   "safety": "light books from a low place | no small things if a child under 3 or one who mouths things is near"
+  }
+ ],
+ "left_out": {
+  "following and mending given directions": "following-multi-step-directions",
+  "ways through a town": "maps-and-directions",
+  "cooking for real, peanut butter": "heat, knives and nut allergy; paper does the same job"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Algorithm",
+  "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+ ],
+ "lines": {
+  "run.q1": "which number do you say?",
+  "run.q1.why": "6 + 5 = 11; that is more than 9, so take away 3: 8",
+  "run.q2": "which number do you say?",
+  "run.q2.why": "2 + 4 = 6; that is not more than 9, so step 3 does nothing",
+  "run.q3": "which number do you say?",
+  "run.q3.why": "8 + 7 = 15; that is more than 12, so take away 5: 10",
+  "run.q4": "which number do you say?",
+  "run.q4.why": "3 + 6 = 9; that is not more than 12, so step 3 does nothing",
+  "run.q5": "which number do you say?",
+  "run.q5.why": "10 + 4 = 14; that is more than 13, so take away 6: 8",
+  "run.q6": "which number do you say?",
+  "run.q6.why": "5 + 5 = 10; that is not more than 13, so step 3 does nothing",
+  "run.q7": "which number do you say?",
+  "run.q7.why": "12 + 9 = 21; that is more than 20, so take away 4: 17",
+  "run.q8": "which number do you say?",
+  "run.q8.why": "7 + 8 = 15; that is not more than 20, so step 3 does nothing",
+  "run.q9": "which number do you say?",
+  "run.q9.why": "15 + 6 = 21; that is more than 18, so take away 10: 11",
+  "run.q10": "which number do you say?",
+  "run.q10.why": "4 + 11 = 15; that is not more than 18, so step 3 does nothing",
+  "run.q11": "which number do you say?",
+  "run.q11.why": "2, 5, 8, 11: 11 is the first one above 10",
+  "run.q12": "which number do you say?",
+  "run.q12.why": "1, 5, 9, 13: 13 is the first one above 12",
+  "run.q13": "which number do you say?",
+  "run.q13.why": "5, 7, 9, 11: 11 is the first one above 10",
+  "run.q14": "which number do you say?",
+  "run.q14.why": "3, 8, 13, 18, 23: 23 is the first one above 20",
+  "run.q15": "which number do you say?",
+  "run.q15.why": "4, 8, 12, 16: 16 is the first one above 15",
+  "run.q16": "which number do you say?",
+  "run.q16.why": "10, 16, 22, 28: 28 is the first one above 25",
+  "run.q17": "which number do you say?",
+  "run.q17.why": "6, 13, 20, 27, 34: 34 is the first one above 30",
+  "run.q18": "which number do you say?",
+  "run.q18.why": "0, 8, 16, 24, 32: 32 is the first one above 30",
+  "run.q19": "which number do you say?",
+  "run.q19.why": "7, 10, 13, 16: 16 is the first one above 14",
+  "run.q20": "which number do you say?",
+  "run.q20.why": "1, 10, 19, 28, 37, 46: 46 is the first one above 40",
+  "run.q21": "how many beads are on the string?",
+  "run.q21.why": "one round has 3 beads; 4 rounds have 12",
+  "run.q22": "how many beads are on the string?",
+  "run.q22.why": "one round has 5 beads; 3 rounds have 15",
+  "run.q23": "how many beads are on the string?",
+  "run.q23.why": "one round has 5 beads; 5 rounds have 25",
+  "run.q24": "how many beads are on the string?",
+  "run.q24.why": "one round has 4 beads; 6 rounds have 24",
+  "run.q25": "how many beads are on the string?",
+  "run.q25.why": "one round has 6 beads; 2 rounds have 12",
+  "run.q26": "how many beads are on the string?",
+  "run.q26.why": "one round has 6 beads; 4 rounds have 24",
+  "run.q27": "which number do you say?",
+  "run.q27.why": "you keep the larger one each time, so at the end you hold the largest: 9",
+  "run.q28": "which number do you say?",
+  "run.q28.why": "you keep the smaller one each time, so at the end you hold the smallest: 3",
+  "run.q29": "which number do you say?",
+  "run.q29.why": "you keep the larger one each time, so at the end you hold the largest: 15",
+  "run.q30": "which number do you say?",
+  "run.q30.why": "you keep the smaller one each time, so at the end you hold the smallest: 3",
+  "run.q31": "which number do you say?",
+  "run.q31.why": "you keep the larger one each time, so at the end you hold the largest: 20",
+  "run.q32": "which number do you say?",
+  "run.q32.why": "you keep the smaller one each time, so at the end you hold the smallest: 1",
+  "run.q33": "how many times do you knock?",
+  "run.q33.why": "two knocks: the first, and once more",
+  "run.q34": "how many parts do the folds make?",
+  "run.q34.why": "each fold doubles the parts: 2, 4, 8",
+  "run.q35": "how many lines do you draw?",
+  "run.q35.why": "four equal lines with four quarter turns close up to a square",
+  "swap": "could these two steps trade places?",
+  "swap.n": "the second step needs what the first one has done, or it would undo it",
+  "swap.y": "neither of the two needs the other one",
+  "swap.r1": "a sock does not go on over a shoe the usual way",
+  "swap.r5": "without peeling there is no peeled banana",
+  "swap.r6": "10: take off 3, double: 14; double, take off 3: 17",
+  "swap.r7": "you would write the old number",
+  "swap.r8": "you would end somewhere else",
+  "swap.r11": "you need to know how many there are",
+  "swap.r12": "the heart would be only half",
+  "swap.r16": "the shuffling is for the deal",
+  "swap.r20": "8 more in either order",
+  "swap.r25": "on straight streets you end at the same corner",
+  "swap.r26": "both end up in the flour",
+  "swap.r30": "times 2 and times 5 is times 10 either way",
+  "swap.r35": "6 less in either order",
+  "swap.r36": "many people do it in one order, but either works"
+ }
+}

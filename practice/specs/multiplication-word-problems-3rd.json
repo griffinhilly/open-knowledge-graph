@@ -1,0 +1,712 @@
+{
+ "topic": "multiplication-word-problems-3rd",
+ "understand": {
+  "equal": "× fits only when all groups have the same size; other groups are added one by one",
+  "role": "the story, not the order of the numbers, tells how many groups there are and how many are in each",
+  "label": "the answer counts things: 5 boxes with 8 pens each make 40 pens, not 40 boxes",
+  "extra": "a story can hold a number that nobody needs"
+ },
+ "can": {
+  "sign": {
+   "claim": "recognize",
+   "does": "chooses the sum for a story"
+  },
+  "pick": {
+   "claim": "recognize",
+   "does": "picks the two numbers that matter out of three"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "makes up a times story under a rule"
+  },
+  "extra": {
+   "claim": "explain",
+   "does": "finds the number that is not needed and names the unit"
+  },
+  "home": {
+   "claim": "transfer",
+   "does": "finds equal groups in real things"
+  }
+ },
+ "errors": {
+  "follows-the-word": {
+   "looks": "goes by one word, such as more or gave away",
+   "suggests": "may not picture what happens",
+   "next": "tell the story with your own words, or draw it"
+  },
+  "chooses-another-way": {
+   "looks": "takes another sign than the story needs",
+   "suggests": "may go by the numbers only",
+   "next": "draw the story first, then choose"
+  },
+  "uses-the-extra-number": {
+   "looks": "multiplies by a number that does not matter",
+   "suggests": "may think that the numbers nearest to each other belong together",
+   "next": "ask: what does this number count? does it change how many there are?"
+  },
+  "adds-instead": {
+   "looks": "adds the two numbers",
+   "suggests": "may read a story with two numbers as putting together",
+   "next": "draw one group; how many like that are there?"
+  }
+ },
+ "lines": {
+  "pick.n1-1": "How many rolls does he pack?",
+  "pick.n1-1.why": "7 groups of 6: 7 × 6 = 42; the 5 does not matter",
+  "pick.n1-2": "How many rolls does he pack?",
+  "pick.n1-2.why": "7 groups of 4: 7 × 4 = 28; the 11 does not matter",
+  "pick.n1-3": "How many rolls does he pack?",
+  "pick.n1-3.why": "5 groups of 9: 5 × 9 = 45; the 8 does not matter",
+  "pick.n1-4": "How many rolls does he pack?",
+  "pick.n1-4.why": "8 groups of 6: 8 × 6 = 48; the 5 does not matter",
+  "pick.n1-5": "How many rolls does he pack?",
+  "pick.n1-5.why": "5 groups of 4: 5 × 4 = 20; the 11 does not matter",
+  "pick.n1-6": "How many rolls does he pack?",
+  "pick.n1-6.why": "3 groups of 6: 3 × 6 = 18; the 5 does not matter",
+  "pick.n2-1": "How many players come?",
+  "pick.n2-1.why": "5 groups of 6: 5 × 6 = 30; the 9 does not matter",
+  "pick.n2-2": "How many players come?",
+  "pick.n2-2.why": "6 groups of 8: 6 × 8 = 48; the 5 does not matter",
+  "pick.n2-3": "How many players come?",
+  "pick.n2-3.why": "3 groups of 8: 3 × 8 = 24; the 6 does not matter",
+  "pick.n2-4": "How many players come?",
+  "pick.n2-4.why": "7 groups of 6: 7 × 6 = 42; the 10 does not matter",
+  "pick.n2-5": "How many players come?",
+  "pick.n2-5.why": "7 groups of 4: 7 × 4 = 28; the 3 does not matter",
+  "pick.n2-6": "How many players come?",
+  "pick.n2-6.why": "4 groups of 8: 4 × 8 = 32; the 5 does not matter",
+  "pick.n3-1": "How many stamps are on that page?",
+  "pick.n3-1.why": "3 groups of 8: 3 × 8 = 24; the 10 does not matter",
+  "pick.n3-2": "How many stamps are on that page?",
+  "pick.n3-2.why": "7 groups of 9: 7 × 9 = 63; the 5 does not matter",
+  "pick.n3-3": "How many stamps are on that page?",
+  "pick.n3-3.why": "4 groups of 9: 4 × 9 = 36; the 7 does not matter",
+  "pick.n3-4": "How many stamps are on that page?",
+  "pick.n3-4.why": "3 groups of 6: 3 × 6 = 18; the 9 does not matter",
+  "pick.n3-5": "How many stamps are on that page?",
+  "pick.n3-5.why": "8 groups of 6: 8 × 6 = 48; the 4 does not matter",
+  "pick.n3-6": "How many stamps are on that page?",
+  "pick.n3-6.why": "5 groups of 8: 5 × 8 = 40; the 6 does not matter",
+  "pick.n4-1": "How many children play?",
+  "pick.n4-1.why": "5 groups of 9: 5 × 9 = 45; the 12 does not matter",
+  "pick.n4-2": "How many children play?",
+  "pick.n4-2.why": "6 groups of 7: 6 × 7 = 42; the 3 does not matter",
+  "pick.n4-3": "How many children play?",
+  "pick.n4-3.why": "3 groups of 6: 3 × 6 = 18; the 4 does not matter",
+  "pick.n4-4": "How many children play?",
+  "pick.n4-4.why": "7 groups of 9: 7 × 9 = 63; the 6 does not matter",
+  "pick.n4-5": "How many children play?",
+  "pick.n4-5.why": "5 groups of 4: 5 × 4 = 20; the 6 does not matter",
+  "pick.n4-6": "How many children play?",
+  "pick.n4-6.why": "7 groups of 4: 7 × 4 = 28; the 6 does not matter",
+  "pick.n5-1": "How many pages does she read?",
+  "pick.n5-1.why": "8 groups of 9: 8 × 9 = 72; the 5 does not matter",
+  "pick.n5-2": "How many pages does she read?",
+  "pick.n5-2.why": "3 groups of 7: 3 × 7 = 21; the 4 does not matter",
+  "pick.n5-3": "How many pages does she read?",
+  "pick.n5-3.why": "4 groups of 5: 4 × 5 = 20; the 7 does not matter",
+  "pick.n5-4": "How many pages does she read?",
+  "pick.n5-4.why": "3 groups of 8: 3 × 8 = 24; the 4 does not matter",
+  "pick.n5-5": "How many pages does she read?",
+  "pick.n5-5.why": "4 groups of 8: 4 × 8 = 32; the 12 does not matter",
+  "pick.n5-6": "How many pages does she read?",
+  "pick.n5-6.why": "6 groups of 7: 6 × 7 = 42; the 5 does not matter",
+  "pick.n6-1": "How many chairs are there?",
+  "pick.n6-1.why": "6 groups of 9: 6 × 9 = 54; the 4 does not matter",
+  "pick.n6-2": "How many chairs are there?",
+  "pick.n6-2.why": "5 groups of 6: 5 × 6 = 30; the 12 does not matter",
+  "pick.n6-3": "How many chairs are there?",
+  "pick.n6-3.why": "3 groups of 6: 3 × 6 = 18; the 4 does not matter",
+  "pick.n6-4": "How many chairs are there?",
+  "pick.n6-4.why": "6 groups of 8: 6 × 8 = 48; the 9 does not matter",
+  "pick.n6-5": "How many chairs are there?",
+  "pick.n6-5.why": "7 groups of 6: 7 × 6 = 42; the 4 does not matter",
+  "pick.n6-6": "How many chairs are there?",
+  "pick.n6-6.why": "4 groups of 9: 4 × 9 = 36; the 8 does not matter"
+ },
+ "tasks": [
+  {
+   "id": "which-sum-fits",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "whichSum",
+   "params": {
+    "ops": [
+     "×",
+     "+",
+     "÷"
+    ],
+    "small": [
+     6,
+     9
+    ],
+    "max": 90,
+    "only": [
+     "in-each",
+     "every-day",
+     "join",
+     "at-first",
+     "share",
+     "fill-boxes"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "three-numbers-two-matter",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "pick",
+    "items": [
+     {
+      "id": "n1-1",
+      "show": "Leo is 5 years old. He packs 7 bags with 6 rolls each.",
+      "a": "42",
+      "no": {
+       "35": "uses-the-extra-number",
+       "30": "uses-the-extra-number",
+       "13": "adds-instead"
+      }
+     },
+     {
+      "id": "n1-2",
+      "show": "Leo is 11 years old. He packs 7 bags with 4 rolls each.",
+      "a": "28",
+      "no": {
+       "77": "uses-the-extra-number",
+       "44": "uses-the-extra-number",
+       "11": "adds-instead"
+      }
+     },
+     {
+      "id": "n1-3",
+      "show": "Leo is 8 years old. He packs 5 bags with 9 rolls each.",
+      "a": "45",
+      "no": {
+       "40": "uses-the-extra-number",
+       "72": "uses-the-extra-number",
+       "14": "adds-instead"
+      }
+     },
+     {
+      "id": "n1-4",
+      "show": "Leo is 5 years old. He packs 8 bags with 6 rolls each.",
+      "a": "48",
+      "no": {
+       "40": "uses-the-extra-number",
+       "30": "uses-the-extra-number",
+       "14": "adds-instead"
+      }
+     },
+     {
+      "id": "n1-5",
+      "show": "Leo is 11 years old. He packs 5 bags with 4 rolls each.",
+      "a": "20",
+      "no": {
+       "55": "uses-the-extra-number",
+       "44": "uses-the-extra-number",
+       "9": "adds-instead"
+      }
+     },
+     {
+      "id": "n1-6",
+      "show": "Leo is 5 years old. He packs 3 bags with 6 rolls each.",
+      "a": "18",
+      "no": {
+       "15": "uses-the-extra-number",
+       "30": "uses-the-extra-number",
+       "9": "adds-instead"
+      }
+     },
+     {
+      "id": "n2-1",
+      "show": "5 vans bring 6 players each. The game begins at 9 o’clock.",
+      "a": "30",
+      "no": {
+       "45": "uses-the-extra-number",
+       "54": "uses-the-extra-number",
+       "11": "adds-instead"
+      }
+     },
+     {
+      "id": "n2-2",
+      "show": "6 vans bring 8 players each. The game begins at 5 o’clock.",
+      "a": "48",
+      "no": {
+       "30": "uses-the-extra-number",
+       "40": "uses-the-extra-number",
+       "14": "adds-instead"
+      }
+     },
+     {
+      "id": "n2-3",
+      "show": "3 vans bring 8 players each. The game begins at 6 o’clock.",
+      "a": "24",
+      "no": {
+       "18": "uses-the-extra-number",
+       "48": "uses-the-extra-number",
+       "11": "adds-instead"
+      }
+     },
+     {
+      "id": "n2-4",
+      "show": "7 vans bring 6 players each. The game begins at 10 o’clock.",
+      "a": "42",
+      "no": {
+       "70": "uses-the-extra-number",
+       "60": "uses-the-extra-number",
+       "13": "adds-instead"
+      }
+     },
+     {
+      "id": "n2-5",
+      "show": "7 vans bring 4 players each. The game begins at 3 o’clock.",
+      "a": "28",
+      "no": {
+       "21": "uses-the-extra-number",
+       "12": "uses-the-extra-number",
+       "11": "adds-instead"
+      }
+     },
+     {
+      "id": "n2-6",
+      "show": "4 vans bring 8 players each. The game begins at 5 o’clock.",
+      "a": "32",
+      "no": {
+       "20": "uses-the-extra-number",
+       "40": "uses-the-extra-number",
+       "12": "adds-instead"
+      }
+     },
+     {
+      "id": "n3-1",
+      "show": "On page 10 there are 3 rows with 8 stamps each.",
+      "a": "24",
+      "no": {
+       "30": "uses-the-extra-number",
+       "80": "uses-the-extra-number",
+       "11": "adds-instead"
+      }
+     },
+     {
+      "id": "n3-2",
+      "show": "On page 5 there are 7 rows with 9 stamps each.",
+      "a": "63",
+      "no": {
+       "35": "uses-the-extra-number",
+       "45": "uses-the-extra-number",
+       "16": "adds-instead"
+      }
+     },
+     {
+      "id": "n3-3",
+      "show": "On page 7 there are 4 rows with 9 stamps each.",
+      "a": "36",
+      "no": {
+       "28": "uses-the-extra-number",
+       "63": "uses-the-extra-number",
+       "13": "adds-instead"
+      }
+     },
+     {
+      "id": "n3-4",
+      "show": "On page 9 there are 3 rows with 6 stamps each.",
+      "a": "18",
+      "no": {
+       "27": "uses-the-extra-number",
+       "54": "uses-the-extra-number",
+       "9": "adds-instead"
+      }
+     },
+     {
+      "id": "n3-5",
+      "show": "On page 4 there are 8 rows with 6 stamps each.",
+      "a": "48",
+      "no": {
+       "32": "uses-the-extra-number",
+       "24": "uses-the-extra-number",
+       "14": "adds-instead"
+      }
+     },
+     {
+      "id": "n3-6",
+      "show": "On page 6 there are 5 rows with 8 stamps each.",
+      "a": "40",
+      "no": {
+       "30": "uses-the-extra-number",
+       "48": "uses-the-extra-number",
+       "13": "adds-instead"
+      }
+     },
+     {
+      "id": "n4-1",
+      "show": "5 teams with 9 children each play for 12 minutes.",
+      "a": "45",
+      "no": {
+       "60": "uses-the-extra-number",
+       "108": "uses-the-extra-number",
+       "14": "adds-instead"
+      }
+     },
+     {
+      "id": "n4-2",
+      "show": "6 teams with 7 children each play for 3 minutes.",
+      "a": "42",
+      "no": {
+       "18": "uses-the-extra-number",
+       "21": "uses-the-extra-number",
+       "13": "adds-instead"
+      }
+     },
+     {
+      "id": "n4-3",
+      "show": "3 teams with 6 children each play for 4 minutes.",
+      "a": "18",
+      "no": {
+       "12": "uses-the-extra-number",
+       "24": "uses-the-extra-number",
+       "9": "adds-instead"
+      }
+     },
+     {
+      "id": "n4-4",
+      "show": "7 teams with 9 children each play for 6 minutes.",
+      "a": "63",
+      "no": {
+       "42": "uses-the-extra-number",
+       "54": "uses-the-extra-number",
+       "16": "adds-instead"
+      }
+     },
+     {
+      "id": "n4-5",
+      "show": "5 teams with 4 children each play for 6 minutes.",
+      "a": "20",
+      "no": {
+       "30": "uses-the-extra-number",
+       "24": "uses-the-extra-number",
+       "9": "adds-instead"
+      }
+     },
+     {
+      "id": "n4-6",
+      "show": "7 teams with 4 children each play for 6 minutes.",
+      "a": "28",
+      "no": {
+       "42": "uses-the-extra-number",
+       "24": "uses-the-extra-number",
+       "11": "adds-instead"
+      }
+     },
+     {
+      "id": "n5-1",
+      "show": "Eva reads 9 pages a day for 8 days. Her book has 5 chapters.",
+      "a": "72",
+      "no": {
+       "40": "uses-the-extra-number",
+       "45": "uses-the-extra-number",
+       "17": "adds-instead"
+      }
+     },
+     {
+      "id": "n5-2",
+      "show": "Eva reads 7 pages a day for 3 days. Her book has 4 chapters.",
+      "a": "21",
+      "no": {
+       "12": "uses-the-extra-number",
+       "28": "uses-the-extra-number",
+       "10": "adds-instead"
+      }
+     },
+     {
+      "id": "n5-3",
+      "show": "Eva reads 5 pages a day for 4 days. Her book has 7 chapters.",
+      "a": "20",
+      "no": {
+       "28": "uses-the-extra-number",
+       "35": "uses-the-extra-number",
+       "9": "adds-instead"
+      }
+     },
+     {
+      "id": "n5-4",
+      "show": "Eva reads 8 pages a day for 3 days. Her book has 4 chapters.",
+      "a": "24",
+      "no": {
+       "12": "uses-the-extra-number",
+       "32": "uses-the-extra-number",
+       "11": "adds-instead"
+      }
+     },
+     {
+      "id": "n5-5",
+      "show": "Eva reads 8 pages a day for 4 days. Her book has 12 chapters.",
+      "a": "32",
+      "no": {
+       "48": "uses-the-extra-number",
+       "96": "uses-the-extra-number",
+       "12": "adds-instead"
+      }
+     },
+     {
+      "id": "n5-6",
+      "show": "Eva reads 7 pages a day for 6 days. Her book has 5 chapters.",
+      "a": "42",
+      "no": {
+       "30": "uses-the-extra-number",
+       "35": "uses-the-extra-number",
+       "13": "adds-instead"
+      }
+     },
+     {
+      "id": "n6-1",
+      "show": "A hall with 4 windows has 6 rows of 9 chairs.",
+      "a": "54",
+      "no": {
+       "24": "uses-the-extra-number",
+       "36": "uses-the-extra-number",
+       "15": "adds-instead"
+      }
+     },
+     {
+      "id": "n6-2",
+      "show": "A hall with 12 windows has 5 rows of 6 chairs.",
+      "a": "30",
+      "no": {
+       "60": "uses-the-extra-number",
+       "72": "uses-the-extra-number",
+       "11": "adds-instead"
+      }
+     },
+     {
+      "id": "n6-3",
+      "show": "A hall with 4 windows has 3 rows of 6 chairs.",
+      "a": "18",
+      "no": {
+       "12": "uses-the-extra-number",
+       "24": "uses-the-extra-number",
+       "9": "adds-instead"
+      }
+     },
+     {
+      "id": "n6-4",
+      "show": "A hall with 9 windows has 6 rows of 8 chairs.",
+      "a": "48",
+      "no": {
+       "54": "uses-the-extra-number",
+       "72": "uses-the-extra-number",
+       "14": "adds-instead"
+      }
+     },
+     {
+      "id": "n6-5",
+      "show": "A hall with 4 windows has 7 rows of 6 chairs.",
+      "a": "42",
+      "no": {
+       "28": "uses-the-extra-number",
+       "24": "uses-the-extra-number",
+       "13": "adds-instead"
+      }
+     },
+     {
+      "id": "n6-6",
+      "show": "A hall with 8 windows has 4 rows of 9 chairs.",
+      "a": "36",
+      "no": {
+       "32": "uses-the-extra-number",
+       "72": "uses-the-extra-number",
+       "13": "adds-instead"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-story-under-a-rule",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "6 × 7",
+      "a": 42,
+      "r": "the word each may not appear",
+      "e": "7 plums lie on a plate, and there are 6 plates like that; 42 plums"
+     },
+     {
+      "s": "4 × 9",
+      "a": 36,
+      "r": "the size of the groups must come before the number of groups",
+      "e": "9 chairs stand in a row; there are 4 such rows; 36 chairs"
+     },
+     {
+      "s": "7 × 8",
+      "a": 56,
+      "r": "it must be about days",
+      "e": "a dog walks 8 blocks every day for a week; 56 blocks"
+     },
+     {
+      "s": "5 × 12",
+      "a": 60,
+      "r": "nothing in it may be food",
+      "e": "5 cartons hold 12 pencils apiece; 60 pencils"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {s} on a sheet",
+   "ask": "say: make up a story that this finds; one rule: {r} | your child tells it and ends with a question | you answer it, with the unit | ask: which number tells how many groups there are? | answer: {a} | for example: {e}",
+   "watch": [
+    {
+     "see": "tells a plus story",
+     "means": "may put the two amounts together",
+     "next": "draw it as told: how many groups do you see?"
+    },
+    {
+     "see": "tells the groups and forgets the question",
+     "means": "may think of the sum only",
+     "next": "ask: what do you want me to find out?"
+    },
+    {
+     "see": "swaps the two numbers in the story",
+     "means": "fine; the total is the same, and people read × both ways",
+     "next": "ask: how would the picture change?"
+    },
+    {
+     "see": "gives a number with no unit",
+     "means": "may see the number only",
+     "next": "ask: {a} what?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-number-nobody-needs",
+   "can": "extra",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Leo is 8 years old. He packs 5 bags with 6 rolls in each. How many rolls is that?",
+      "x": "8",
+      "a": "5 × 6 = 30 rolls"
+     },
+     {
+      "q": "A hall has 12 windows. 7 rows of 9 chairs stand in it. How many chairs are there?",
+      "x": "12",
+      "a": "7 × 9 = 63 chairs"
+     },
+     {
+      "q": "Mia reads 9 pages every evening. The book has 200 pages. How many pages does she read in 6 evenings?",
+      "x": "200",
+      "a": "6 × 9 = 54 pages"
+     },
+     {
+      "q": "4 vans bring 7 players each. The game begins at 3 o’clock. How many players come?",
+      "x": "3",
+      "a": "4 × 7 = 28 players"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it out twice: {q}",
+   "ask": "ask: what do we want to know? which number do we not need? how do you know? | your child works it out and says the whole answer with its unit | then: change the question so that the extra number is needed | answer: {x} is not needed; {a} | many new questions are right",
+   "watch": [
+    {
+     "see": "uses all the numbers",
+     "means": "may think that every number must be used",
+     "next": "cover the extra number and read it again: is anything missing?"
+    },
+    {
+     "see": "leaves out the right one and cannot say why",
+     "means": "may go by the feel",
+     "next": "ask: what does that number tell us?"
+    },
+    {
+     "see": "names the answer with the unit",
+     "means": "may keep the story in mind while reckoning",
+     "next": "let your child hide a number in a story for you"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "equal-groups-at-home",
+   "can": "home",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "for things in the kitchen",
+      "e": "4 chairs with 4 legs each: 4 × 4 = 16 legs"
+     },
+     {
+      "p": "for groups among shoes and clothes",
+      "e": "6 pairs of socks: 6 × 2 = 12 socks"
+     },
+     {
+      "p": "for groups on a shelf or in a drawer",
+      "e": "3 packs of 12 pencils: 3 × 12 = 36 pencils"
+     },
+     {
+      "p": "for groups that you see from a window",
+      "e": "5 rows of 3 windows: 5 × 3 = 15 windows"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "look together {p}, without opening or lifting anything heavy",
+   "ask": "say: find something in equal groups; tell me how many groups there are and how many in each | write it with × and say what the answer counts | then: find something that comes in groups that are not equal; what can you do there? | for example: {e}",
+   "watch": [
+    {
+     "see": "finds a crowd of things without groups",
+     "means": "may look for many, not for groups",
+     "next": "ask: how many are in one group? are the others the same?"
+    },
+    {
+     "see": "makes the groups itself, for example by twos",
+     "means": "fine, that works too",
+     "next": "ask: is anything left over?"
+    },
+    {
+     "see": "uses × for the equal part and adds the rest",
+     "means": "may know when × fits and when not",
+     "next": "ask: can you write all of it in one line?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "times as many": "multiplication-word-problems",
+  "stories for division": "division-word-problems"
+ },
+ "sources": [
+  "https://www.doe.mass.edu/frameworks/math/2017-06qrg-common-mult-divide.pdf",
+  "https://iris.peabody.vanderbilt.edu/?p=133751"
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "title": "Rust and tarnish",
+ "intro": "Your child is learning that rust is a new substance made when iron joins with oxygen and water. Other metals can get a different coat, called tarnish. Rusty things are for looking, not touching. A substance is one kind of stuff.",
+ "errors": {
+  "all-metals-rust": {
+   "means": "Your child may use the word rust for each brown coat.",
+   "next": "Ask, \"Is there iron in it?\""
+  },
+  "all-coats-are-alike": {
+   "means": "Both coats dull a metal, so your child may mix them up.",
+   "next": "Compare the colors: iron goes brown and flaky, copper green, silver black."
+  },
+  "misses-the-iron": {
+   "means": "Steel has another name and often a coat, so your child may not see the iron.",
+   "next": "Say, \"Steel is iron with a little carbon.\""
+  },
+  "misses-the-coat": {
+   "means": "Your child may know such a metal only when it is polished.",
+   "next": "Look at pictures of an old copper roof."
+  },
+  "water-or-air-alone": {
+   "means": "Rust is seen after rain, so water may get all the blame.",
+   "next": "Count on three fingers: iron, oxygen, water."
+  },
+  "rust-eats-iron": {
+   "means": "A rusty thing looks eaten. A third of older students say it weighs less.",
+   "next": "Ask, \"What joined the iron?\""
+  },
+  "rust-was-there": {
+   "means": "Rust seems to come out of the metal.",
+   "next": "Ask, \"Where do air and water meet the iron?\""
+  },
+  "rust-is-dirt": {
+   "means": "Rust or tarnish rubs off a little, so your child may take it for dirt.",
+   "next": "Ask, \"What is it made of?\""
+  },
+  "unfair-test": {
+   "means": "Your child may see the result first.",
+   "next": "Ask, \"What else was different?\""
+  },
+  "touches-rusty-things": {
+   "means": "Rusty things may look harmless to your child.",
+   "next": "Say, \"Leave it and tell a grown-up. Any stab is shown at once.\""
+  },
+  "does-not-use-the-text": {
+   "means": "Your child may be guessing.",
+   "next": "Read again and ask, \"Where are iron, oxygen and water here?\""
+  }
+ },
+ "tasks": {
+  "rust-or-another-coat": {
+   "title": "Rust or another coat?",
+   "about": "This checks whether your child can tell what can rust, what tarnishes and what does neither."
+  },
+  "iron-oxygen-water": {
+   "title": "Iron, oxygen, water",
+   "about": "This checks whether your child can explain and predict rust."
+  },
+  "the-rust-notebook": {
+   "title": "The rust notebook",
+   "materials": "Paper and pencil.",
+   "setup": "Say, \"These are notes from a made-up lab. All nails are plain iron.\" Write them out as a table: {t}.",
+   "say": "Ask, \"Which two can you compare fairly, to learn one thing?\" Answer: {fair}. Ask, \"Which pair is not fair, and why?\" Answer: {bad}. Ask, \"What does the table show, and what does it not show?\" Your child plans one more test for the lab. One idea: {next}.",
+   "watch": [
+    {
+     "see": "Looks for pairs in which only one thing differs.",
+     "means": "Your child has the idea of a fair test.",
+     "next": "Ask, \"How many nails of each would you want?\""
+    },
+    {
+     "see": "Says that water makes rust.",
+     "means": "This is half of it: air was there too.",
+     "next": "Ask, \"How could the lab keep the air away?\""
+    },
+    {
+     "see": "Goes by the brownest one.",
+     "means": "Your child is reading the result, not the plan.",
+     "next": "Ask, \"What was different about it? Count the things.\""
+    },
+    {
+     "see": "Wants to try it at home.",
+     "means": "This is a good wish.",
+     "next": "Draw the plan now. Watch a real gate or chain outdoors over some weeks without touching it."
+    }
+   ],
+   "safety": "Table work with paper only: nobody tests real metal at home."
+  },
+  "rust-watch": {
+   "title": "Rust watch",
+   "materials": "Paper and pencil.",
+   "setup": "The place is {where}. Outdoors you go together and keep to the path.",
+   "say": "\"Find three metal things that have changed and draw them. Write the color of each coat.\" Ask, \"Is there iron in it? How can you tell?\" Brown and flaky means iron or steel. Green means copper or bronze. Ask, \"Where on the thing did it begin?\" Look at edges, screws, scratches and places where water stays. Last, ask, \"Can you find one metal thing with no rust? What protects it?\"",
+   "watch": [
+    {
+     "see": "Looks for places where water stays.",
+     "means": "Your child thinks of what rust needs.",
+     "next": "Ask, \"What would you change about the thing?\""
+    },
+    {
+     "see": "Calls a brown wall or brown paint rust.",
+     "means": "Your child is going by color.",
+     "next": "Ask, \"Is it metal? Is the brown stuff flaky?\""
+    },
+    {
+     "see": "Says that all metals rust.",
+     "means": "This is a common idea.",
+     "next": "Look for a gutter, a coin or a window frame that is not brown."
+    },
+    {
+     "see": "Wants to scratch or pick at it.",
+     "means": "Your child has curious hands.",
+     "next": "Say, \"We look. Flakes and edges can cut.\""
+    }
+   ],
+   "safety": "Look only: rusty things are not touched, climbed or picked up. They can be sharp. A nail or a can on the ground: leave it, a grown-up clears it away. A cut or a stab: tell a grown-up at once, who washes it and calls the doctor about tetanus shots. Keep away from the street."
+  },
+  "advice-for-the-owner": {
+   "title": "Advice for the owner",
+   "materials": "Paper and pencil.",
+   "setup": "You play the owner of {w}. You know nothing about rust.",
+   "say": "\"Ask me three questions about the thing, then give me advice. For each piece of advice, say what it keeps away: water, air or salt.\" Some good advice: {tip}. Then say yes to a bad idea and let your child object. The bad idea: {no}. Last, your child draws a small sign for the owner.",
+   "watch": [
+    {
+     "see": "Says what each step keeps away.",
+     "means": "Your child uses the three things rust needs.",
+     "next": "Ask, \"What if you could do only one of them?\""
+    },
+    {
+     "see": "Asks what it is made of.",
+     "means": "This is the best first question.",
+     "next": "Ask, \"And what if the owner does not know?\""
+    },
+    {
+     "see": "Says only to clean it.",
+     "means": "Your child may take rust for dirt.",
+     "next": "Ask, \"Will it be back next month? Why?\""
+    },
+    {
+     "see": "Gives the same advice for every metal.",
+     "means": "Your child mixes rust and tarnish.",
+     "next": "Ask, \"Can silver rust?\""
+    }
+   ],
+   "safety": "Talk and drawing only: a grown-up does any oiling, painting or work on tools.",
+   "values": {
+    "a tight plastic wrap with water inside keeps it wet": "wrap it tightly in plastic. It fails because water caught inside keeps it wet",
+    "once painted does not last forever": "paint it once and never look again. It fails because paint does not last forever",
+    "damp soil on the blade holds the water there": "leave the damp soil on the blade. It fails because the soil holds water there",
+    "paint would spoil them, and they cannot rust anyway": "paint them. It fails because paint would spoil them, and they cannot rust anyway"
+   }
+  }
+ },
+ "lines": {
+  "coat": "It is left in damp air for years. What happens to it? Tap one. Then tap the check mark.",
+  "coat.r": "There is iron in it, and rust is what iron becomes with oxygen and water.",
+  "coat.t": "It is a metal without iron. It can grow a dull or colored coat, but that is not rust.",
+  "coat.n": "It is no metal.",
+  "coat.r4": "Where the paint is gone, air and water reach the steel.",
+  "coat.r5": "A tin can is steel under a thin coat of tin.",
+  "coat.r6": "Steel is mostly iron.",
+  "coat.r7": "They are steel. Where no train runs, they turn brown.",
+  "coat.r9": "It is steel.",
+  "coat.r10": "It is steel or iron, and salt water speeds it up.",
+  "coat.r11": "The zinc protected the steel. Now it is bare.",
+  "coat.r12": "The hoops are bare steel, and rain sits on them.",
+  "coat.r13": "It turns brown and later green.",
+  "coat.r14": "It turns yellowish and then black, from sulfur in the air.",
+  "coat.r15": "Bronze is copper and tin.",
+  "coat.r16": "Brass is copper and zinc.",
+  "coat.r17": "It is copper, once brown and now green.",
+  "coat.r18": "Air gets into a drawer too.",
+  "coat.r20": "Bare brass goes dull.",
+  "coat.r21": "Its coat is brown or green.",
+  "coat.r23": "It goes brown, and in wet places green.",
+  "coat.r27": "Clay is no metal. Its red color does come from rust-like stuff in the clay.",
+  "coat.r31": "Its brown color has nothing to do with rust.",
+  "coat.r32": "Iron stuff in the clay made it red long ago. No iron metal is in it.",
+  "rust.q1": "Which one is brown? Tap one. Then tap the check mark.",
+  "rust.q1.why": "Rust needs iron, oxygen and water. Only the damp nail had all three.",
+  "rust.q2": "What does it look like after a week? Tap one. Then tap the check mark.",
+  "rust.q2.why": "There is water but hardly any oxygen.",
+  "rust.q3": "What was missing? Tap one. Then tap the check mark.",
+  "rust.q3.why": "Dry air has oxygen, but rust needs water as well.",
+  "rust.q4": "Why? Tap one. Then tap the check mark.",
+  "rust.q4.why": "Salt water and salty spray make iron rust faster.",
+  "rust.q5": "What does the scale show? Tap one. Then tap the check mark.",
+  "rust.q5.why": "Oxygen and water joined the iron, and their weight counts.",
+  "rust.q6": "What is right? Tap one. Then tap the check mark.",
+  "rust.q6.why": "Bare iron meets air and water there, and new stuff forms.",
+  "rust.q7": "What is right? Tap one. Then tap the check mark.",
+  "rust.q7.why": "Washing takes off loose bits. The iron in them is lost to the nail.",
+  "rust.q8": "Why there? Tap one. Then tap the check mark.",
+  "rust.q8.why": "Paint works as long as it has no gap. Rust lets water through and creeps on.",
+  "rust.q9": "What does the green coat do? Tap one. Then tap the check mark.",
+  "rust.q9.why": "The green coat is tight. Rust is loose and flaky and shields nothing.",
+  "rust.q10": "What is different about rust? Tap one. Then tap the check mark.",
+  "rust.q10.why": "A loose crust lets air and water through to the next layer.",
+  "rust.q11": "What in the air did it? Tap one. Then tap the check mark.",
+  "rust.q11.why": "A little sulfur gas in the air joins with silver. Eggs and rubber give off sulfur too.",
+  "rust.q12": "Why? Tap one. Then tap the check mark.",
+  "rust.q12.why": "Gold does not join with oxygen, water or salt.",
+  "rust.q13": "Why? Tap one. Then tap the check mark.",
+  "rust.q13.why": "Aluminum gets a thin, tight, clear coat at once, which shields it.",
+  "rust.q14": "How does the oil help? Tap one. Then tap the check mark.",
+  "rust.q14.why": "The same idea as paint: keep the three apart. It also helps the chain to run.",
+  "rust.q15": "What does the zinc do? Tap one. Then tap the check mark.",
+  "rust.q15.why": "It covers the steel, and even at a scratch the zinc reacts first.",
+  "rust.q16": "What protects them? Tap one. Then tap the check mark.",
+  "rust.q16.why": "The chromium in the steel joins with oxygen and makes a tight coat nobody can see.",
+  "rust.q17": "What does that tell about the rock? Tap one. Then tap the check mark.",
+  "rust.q17.why": "Rust-red substances are iron joined with oxygen.",
+  "rust.q18": "How fast does it rust there? Tap one. Then tap the check mark.",
+  "rust.q18.why": "Little oxygen means slow rust, though there is plenty of water.",
+  "rust.q19": "Why? Tap one. Then tap the check mark.",
+  "rust.q19.why": "Air and water can only reach the outside.",
+  "rust.q20": "What will the blades look like in spring? Tap one. Then tap the check mark.",
+  "rust.q20.why": "Water stayed on Ann's blades, and air was there too.",
+  "rust.q21": "What comes out? Tap one. Then tap the check mark.",
+  "rust.q21.why": "A chemical change can be turned back by another one. Washing cannot do that.",
+  "rust.q22": "Why? Tap one. Then tap the check mark.",
+  "rust.q22.why": "The black stuff is made of silver and sulfur. It is rubbed off.",
+  "rust.q23": "What is the green? Tap one. Then tap the check mark.",
+  "rust.q23.why": "Air, water and other substances in the air changed the outside of the copper.",
+  "rust.q24": "What does the test prove about water? Tap one. Then tap the check mark.",
+  "rust.q24.why": "In a fair test only one thing differs.",
+  "rust.q25": "What do you do? Tap one. Then tap the check mark.",
+  "rust.q25.why": "A sharp point can go through skin and shoe. A grown-up clears it away.",
+  "rust.q26": "What is right? Tap one. Then tap the check mark.",
+  "rust.q26.why": "A grown-up washes it and calls the doctor. Germs in dirt can cause tetanus, not the rust itself.",
+  "rust.q27": "What is on it in the morning? Tap one. Then tap the check mark.",
+  "rust.q27.why": "Iron, water and air were together all night.",
+  "rust.q28": "Why? Tap one. Then tap the check mark.",
+  "rust.q28.why": "The oil keeps water and air away from the iron.",
+  "rust.q29": "What would happen without the paint? Tap one. Then tap the check mark.",
+  "rust.q29.why": "Rust is weak and crumbly. It replaces strong steel.",
+  "rust.q30": "Which way? Tap one. Then tap the check mark.",
+  "rust.q30.why": "Rusting is slow and burning is fast. In both, oxygen joins in."
+ }
+}

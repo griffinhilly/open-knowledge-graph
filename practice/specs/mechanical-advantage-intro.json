@@ -1,0 +1,1007 @@
+{
+ "topic": "mechanical-advantage-intro",
+ "understand": {
+  "num": "mechanical advantage: how many times stronger the push gets; force that comes out ÷ force you put in",
+  "way": "the same number tells how many times farther your hand moves than the load",
+  "price": "force gained, way paid: work is not saved",
+  "rub": "real machines rub, so a little less comes out than the sum says",
+  "one": "1 means: no change in force, perhaps only in direction; less than 1 means: less force, more way",
+  "any": "every simple machine has such a number"
+ },
+ "can": {
+  "number": {
+   "claim": "produce",
+   "does": "works out the mechanical advantage"
+  },
+  "rule": {
+   "claim": "produce",
+   "does": "finds the rule of a force machine and uses it both ways"
+  },
+  "price": {
+   "claim": "produce",
+   "does": "works out the way that must be paid"
+  },
+  "catch": {
+   "claim": "explain",
+   "does": "sees what a machine cannot do"
+  },
+  "measure": {
+   "claim": "transfer",
+   "does": "finds a mechanical advantage by measuring two ways"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tests claims about machines with a sum"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and work it out again, slowly"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "uses-one-row-only": {
+   "looks": "finds a rule that fits one row only",
+   "suggests": "may add where the machine multiplies",
+   "next": "try the rule on a second row"
+  },
+  "one-off": {
+   "looks": "is one too many or too few",
+   "suggests": "a small slip in the sum",
+   "next": "check it with the rule once more"
+  },
+  "runs-it-the-wrong-way": {
+   "looks": "multiplies where dividing is needed",
+   "suggests": "may not see that the way back is asked",
+   "next": "ask: is the missing number the push or the lift?"
+  },
+  "looks-down-the-column": {
+   "looks": "goes on in the column and does not look across",
+   "suggests": "number rows are read that way",
+   "next": "cover all but one row with a hand"
+  },
+  "something-for-nothing": {
+   "looks": "wants less force and no longer way",
+   "suggests": "the easy push is felt, the longer way is not",
+   "next": "ask: how far did your hand go?"
+  },
+  "less-work": {
+   "looks": "thinks the work gets less",
+   "suggests": "easier feels like less",
+   "next": "ask: less force, but how much farther?"
+  },
+  "takes-away-instead": {
+   "looks": "subtracts the two forces",
+   "suggests": "more by how much and how many times are easily mixed",
+   "next": "ask: how many times does the small push fit into the big one?"
+  },
+  "turns-it-round": {
+   "looks": "divides or compares the wrong way round",
+   "suggests": "two numbers, two orders",
+   "next": "ask: which force is yours, and which one comes out?"
+  },
+  "forgets-rubbing": {
+   "looks": "expects exactly the number of the sum",
+   "suggests": "sums come out clean, machines do not",
+   "next": "ask: where does it rub?"
+  },
+  "bigger-is-better": {
+   "looks": "takes the largest number for every job",
+   "suggests": "larger sounds better",
+   "next": "ask: how far would you have to pull for it?"
+  }
+ },
+ "lines": {
+  "mad": "leave out rubbing. how many times does the machine multiply your push?",
+  "mad.why": "divide the force that comes out by the force you put in",
+  "mad.way": "divide the way of your hand by the way of the load: as many times farther, so many times stronger",
+  "mpr": "how far does your hand have to move?",
+  "mpr.why": "as many times stronger, so many times farther: multiply",
+  "mct.ad": "what do you say?",
+  "mct.ad.why": "ten times the force asks for ten times the way",
+  "mct.half": "what about the work he does?",
+  "mct.half.why": "half the force over twice the way; rubbing even adds a bit",
+  "mct.one": "what comes out, without rubbing?",
+  "mct.one.why": "times 1 changes nothing; it may still turn the push round",
+  "mct.rub": "what is the likeliest reason?",
+  "mct.rub.why": "rubbing eats part of the push, so real machines give less than the sum",
+  "mct.diff": "what is the mechanical advantage?",
+  "mct.diff.why": "how many times 5 fits into 20",
+  "mct.rev": "what is this tool good for?",
+  "mct.rev.why": "less force comes out, but the tip moves 3 times as far",
+  "mct.long": "which one has the greater mechanical advantage?",
+  "mct.long.why": "twice as long for the same height: about half the push",
+  "mct.big": "why may somebody take the first?",
+  "mct.big.why": "the second needs ten times as much way for the same lift",
+  "mct.knob": "is that a machine with a mechanical advantage?",
+  "mct.knob.why": "the hand goes a longer way round than the rod does",
+  "mct.same": "what comes out?",
+  "mct.same.why": "18 is 3 times 6, so 3 times 10"
+ },
+ "tasks": [
+  {
+   "id": "how-many-times",
+   "can": "number",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "mad",
+    "pairs": [
+     {
+      "q": "You push with 5 pounds. The machine lifts 10 pounds.",
+      "a": "2 times",
+      "near": [
+       "5 times",
+       "3 times"
+      ]
+     },
+     {
+      "q": "You push with 8 pounds. The machine lifts 16 pounds.",
+      "a": "2 times",
+      "near": [
+       "8 times",
+       "3 times"
+      ]
+     },
+     {
+      "q": "You push with 15 pounds. The machine lifts 30 pounds.",
+      "a": "2 times",
+      "near": [
+       "3 times",
+       "4 times"
+      ]
+     },
+     {
+      "q": "You push with 25 pounds. The machine lifts 50 pounds.",
+      "a": "2 times",
+      "near": [
+       "3 times",
+       "4 times"
+      ]
+     },
+     {
+      "q": "You push with 4 pounds. The machine lifts 12 pounds.",
+      "a": "3 times",
+      "near": [
+       "8 times",
+       "4 times"
+      ]
+     },
+     {
+      "q": "You push with 10 pounds. The machine lifts 30 pounds.",
+      "a": "3 times",
+      "near": [
+       "2 times",
+       "4 times"
+      ]
+     },
+     {
+      "q": "You push with 20 pounds. The machine lifts 60 pounds.",
+      "a": "3 times",
+      "near": [
+       "2 times",
+       "4 times"
+      ]
+     },
+     {
+      "q": "You push with 6 pounds. The machine lifts 18 pounds.",
+      "a": "3 times",
+      "near": [
+       "4 times",
+       "5 times"
+      ]
+     },
+     {
+      "q": "You push with 5 pounds. The machine lifts 20 pounds.",
+      "a": "4 times",
+      "near": [
+       "3 times",
+       "2 times"
+      ]
+     },
+     {
+      "q": "You push with 10 pounds. The machine lifts 40 pounds.",
+      "a": "4 times",
+      "near": [
+       "3 times",
+       "5 times"
+      ]
+     },
+     {
+      "q": "You push with 25 pounds. The machine lifts 100 pounds.",
+      "a": "4 times",
+      "near": [
+       "5 times",
+       "6 times"
+      ]
+     },
+     {
+      "q": "You push with 3 pounds. The machine lifts 12 pounds.",
+      "a": "4 times",
+      "near": [
+       "3 times",
+       "2 times"
+      ]
+     },
+     {
+      "q": "You push with 4 pounds. The machine lifts 20 pounds.",
+      "a": "5 times",
+      "near": [
+       "4 times",
+       "6 times"
+      ]
+     },
+     {
+      "q": "You push with 8 pounds. The machine lifts 40 pounds.",
+      "a": "5 times",
+      "near": [
+       "6 times",
+       "8 times"
+      ]
+     },
+     {
+      "q": "You push with 20 pounds. The machine lifts 100 pounds.",
+      "a": "5 times",
+      "near": [
+       "4 times",
+       "3 times"
+      ]
+     },
+     {
+      "q": "You push with 9 pounds. The machine lifts 45 pounds.",
+      "a": "5 times",
+      "near": [
+       "4 times",
+       "6 times"
+      ]
+     },
+     {
+      "q": "You push with 5 pounds. The machine lifts 30 pounds.",
+      "a": "6 times",
+      "near": [
+       "8 times",
+       "10 times"
+      ]
+     },
+     {
+      "q": "You push with 10 pounds. The machine lifts 60 pounds.",
+      "a": "6 times",
+      "near": [
+       "5 times",
+       "4 times"
+      ]
+     },
+     {
+      "q": "You push with 7 pounds. The machine lifts 42 pounds.",
+      "a": "6 times",
+      "near": [
+       "5 times",
+       "8 times"
+      ]
+     },
+     {
+      "q": "You push with 12 pounds. The machine lifts 72 pounds.",
+      "a": "6 times",
+      "near": [
+       "8 times",
+       "10 times"
+      ]
+     },
+     {
+      "q": "You push with 3 pounds. The machine lifts 24 pounds.",
+      "a": "8 times",
+      "near": [
+       "6 times",
+       "5 times"
+      ]
+     },
+     {
+      "q": "You push with 5 pounds. The machine lifts 40 pounds.",
+      "a": "8 times",
+      "near": [
+       "6 times",
+       "10 times"
+      ]
+     },
+     {
+      "q": "You push with 10 pounds. The machine lifts 80 pounds.",
+      "a": "8 times",
+      "near": [
+       "6 times",
+       "5 times"
+      ]
+     },
+     {
+      "q": "You push with 4 pounds. The machine lifts 32 pounds.",
+      "a": "8 times",
+      "near": [
+       "6 times",
+       "5 times"
+      ]
+     },
+     {
+      "q": "You push with 2 pounds. The machine lifts 20 pounds.",
+      "a": "10 times",
+      "near": [
+       "8 times",
+       "6 times"
+      ]
+     },
+     {
+      "q": "You push with 6 pounds. The machine lifts 60 pounds.",
+      "a": "10 times",
+      "near": [
+       "8 times",
+       "6 times"
+      ]
+     },
+     {
+      "q": "You push with 10 pounds. The machine lifts 100 pounds.",
+      "a": "10 times",
+      "near": [
+       "8 times",
+       "6 times"
+      ]
+     },
+     {
+      "q": "You push with 8 pounds. The machine lifts 80 pounds.",
+      "a": "10 times",
+      "near": [
+       "8 times",
+       "6 times"
+      ]
+     },
+     {
+      "q": "Your hand moves 2 feet. The load moves 1 foot.",
+      "a": "2 times",
+      "near": [
+       "3 times",
+       "4 times"
+      ],
+      "w": "way"
+     },
+     {
+      "q": "Your hand moves 6 feet. The load moves 3 feet.",
+      "a": "2 times",
+      "near": [
+       "3 times",
+       "4 times"
+      ],
+      "w": "way"
+     },
+     {
+      "q": "Your hand moves 6 feet. The load moves 2 feet.",
+      "a": "3 times",
+      "near": [
+       "4 times",
+       "2 times"
+      ],
+      "w": "way"
+     },
+     {
+      "q": "Your hand moves 9 feet. The load moves 3 feet.",
+      "a": "3 times",
+      "near": [
+       "6 times",
+       "4 times"
+      ],
+      "w": "way"
+     },
+     {
+      "q": "Your hand moves 12 feet. The load moves 3 feet.",
+      "a": "4 times",
+      "near": [
+       "3 times",
+       "2 times"
+      ],
+      "w": "way"
+     },
+     {
+      "q": "Your hand moves 8 feet. The load moves 2 feet.",
+      "a": "4 times",
+      "near": [
+       "6 times",
+       "3 times"
+      ],
+      "w": "way"
+     },
+     {
+      "q": "Your hand moves 10 feet. The load moves 2 feet.",
+      "a": "5 times",
+      "near": [
+       "8 times",
+       "6 times"
+      ],
+      "w": "way"
+     },
+     {
+      "q": "Your hand moves 15 feet. The load moves 3 feet.",
+      "a": "5 times",
+      "near": [
+       "4 times",
+       "3 times"
+      ],
+      "w": "way"
+     },
+     {
+      "q": "Your hand moves 12 feet. The load moves 2 feet.",
+      "a": "6 times",
+      "near": [
+       "10 times",
+       "5 times"
+      ],
+      "w": "way"
+     },
+     {
+      "q": "Your hand moves 16 feet. The load moves 2 feet.",
+      "a": "8 times",
+      "near": [
+       "6 times",
+       "5 times"
+      ],
+      "w": "way"
+     },
+     {
+      "q": "Your hand moves 20 feet. The load moves 2 feet.",
+      "a": "10 times",
+      "near": [
+       "8 times",
+       "6 times"
+      ],
+      "w": "way"
+     },
+     {
+      "q": "Your hand moves 18 feet. The load moves 3 feet.",
+      "a": "6 times",
+      "near": [
+       "5 times",
+       "8 times"
+      ],
+      "w": "way"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "push-in-lift-out",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "machine",
+   "params": {
+    "rules": [
+     "×"
+    ],
+    "by": [
+     2,
+     6
+    ],
+    "max": 60
+   },
+   "items": 8
+  },
+  {
+   "id": "how-far-must-the-hand-go",
+   "can": "price",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "mpr",
+    "pairs": [
+     {
+      "q": "The machine multiplies your push by 2. The load must rise 1 foot.",
+      "a": "2 feet",
+      "near": [
+       "3 feet",
+       "4 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 2. The load must rise 2 feet.",
+      "a": "4 feet",
+      "near": [
+       "6 feet",
+       "5 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 2. The load must rise 3 feet.",
+      "a": "6 feet",
+      "near": [
+       "5 feet",
+       "3 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 2. The load must rise 4 feet.",
+      "a": "8 feet",
+      "near": [
+       "6 feet",
+       "10 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 2. The load must rise 5 feet.",
+      "a": "10 feet",
+      "near": [
+       "12 feet",
+       "15 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 2. The load must rise 6 feet.",
+      "a": "12 feet",
+      "near": [
+       "8 feet",
+       "6 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 2. The load must rise 10 feet.",
+      "a": "20 feet",
+      "near": [
+       "12 feet",
+       "24 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 3. The load must rise 1 foot.",
+      "a": "3 feet",
+      "near": [
+       "4 feet",
+       "6 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 3. The load must rise 2 feet.",
+      "a": "6 feet",
+      "near": [
+       "5 feet",
+       "2 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 3. The load must rise 3 feet.",
+      "a": "9 feet",
+      "near": [
+       "6 feet",
+       "12 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 3. The load must rise 4 feet.",
+      "a": "12 feet",
+      "near": [
+       "15 feet",
+       "16 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 3. The load must rise 5 feet.",
+      "a": "15 feet",
+      "near": [
+       "8 feet",
+       "5 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 3. The load must rise 6 feet.",
+      "a": "18 feet",
+      "near": [
+       "9 feet",
+       "20 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 3. The load must rise 10 feet.",
+      "a": "30 feet",
+      "near": [
+       "36 feet",
+       "40 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 4. The load must rise 1 foot.",
+      "a": "4 feet",
+      "near": [
+       "5 feet",
+       "3 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 4. The load must rise 2 feet.",
+      "a": "8 feet",
+      "near": [
+       "6 feet",
+       "12 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 4. The load must rise 3 feet.",
+      "a": "12 feet",
+      "near": [
+       "16 feet",
+       "15 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 4. The load must rise 4 feet.",
+      "a": "16 feet",
+      "near": [
+       "8 feet",
+       "4 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 4. The load must rise 5 feet.",
+      "a": "20 feet",
+      "near": [
+       "9 feet",
+       "24 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 4. The load must rise 6 feet.",
+      "a": "24 feet",
+      "near": [
+       "10 feet",
+       "25 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 4. The load must rise 10 feet.",
+      "a": "40 feet",
+      "near": [
+       "10 feet",
+       "36 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 5. The load must rise 1 foot.",
+      "a": "5 feet",
+      "near": [
+       "6 feet",
+       "4 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 5. The load must rise 2 feet.",
+      "a": "10 feet",
+      "near": [
+       "15 feet",
+       "12 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 5. The load must rise 3 feet.",
+      "a": "15 feet",
+      "near": [
+       "8 feet",
+       "3 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 5. The load must rise 4 feet.",
+      "a": "20 feet",
+      "near": [
+       "9 feet",
+       "25 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 5. The load must rise 5 feet.",
+      "a": "25 feet",
+      "near": [
+       "10 feet",
+       "30 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 5. The load must rise 6 feet.",
+      "a": "30 feet",
+      "near": [
+       "6 feet",
+       "25 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 5. The load must rise 10 feet.",
+      "a": "50 feet",
+      "near": [
+       "15 feet",
+       "60 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 6. The load must rise 1 foot.",
+      "a": "6 feet",
+      "near": [
+       "12 feet",
+       "8 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 6. The load must rise 2 feet.",
+      "a": "12 feet",
+      "near": [
+       "8 feet",
+       "2 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 6. The load must rise 3 feet.",
+      "a": "18 feet",
+      "near": [
+       "9 feet",
+       "24 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 6. The load must rise 4 feet.",
+      "a": "24 feet",
+      "near": [
+       "10 feet",
+       "30 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 6. The load must rise 5 feet.",
+      "a": "30 feet",
+      "near": [
+       "5 feet",
+       "25 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 6. The load must rise 6 feet.",
+      "a": "36 feet",
+      "near": [
+       "12 feet",
+       "40 feet"
+      ]
+     },
+     {
+      "q": "The machine multiplies your push by 6. The load must rise 10 feet.",
+      "a": "60 feet",
+      "near": [
+       "16 feet",
+       "10 feet"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-is-the-catch",
+   "can": "catch",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mct",
+    "items": [
+     {
+      "id": "ad",
+      "show": "An advertisement: Lifts 100 pounds with 10, and your hand moves no farther than the load!",
+      "a": "No, the hand would have to go farther",
+      "no": {
+       "Fine, that is what machines are for": "something-for-nothing",
+       "It works, if you press quickly": "something-for-nothing"
+      }
+     },
+     {
+      "id": "half",
+      "show": "A ramp lets Omar push a crate with half the force.",
+      "a": "It is not less than before",
+      "no": {
+       "It is half as much": "less-work",
+       "It is gone, the ramp does it for him": "less-work"
+      }
+     },
+     {
+      "id": "one",
+      "show": "A machine has a mechanical advantage of 1. A push of 8 goes in.",
+      "a": "A push of 8",
+      "no": {
+       "A push of 9": "takes-away-instead",
+       "Nothing, since 1 is no help": "turns-it-round"
+      }
+     },
+     {
+      "id": "rub",
+      "show": "The sum says 5 times. Mia measures only a bit more than 4 times.",
+      "a": "The parts of the machine rub a bit",
+      "no": {
+       "Mia is too weak for this machine": "something-for-nothing",
+       "The load gained weight on the way up": "forgets-rubbing"
+      }
+     },
+     {
+      "id": "diff",
+      "show": "You push with 5 pounds and lift 20. Ben says: 20 minus 5, so it is 15.",
+      "a": "4",
+      "no": {
+       "15": "takes-away-instead",
+       "25": "takes-away-instead"
+      }
+     },
+     {
+      "id": "rev",
+      "show": "Lena puts in 30 pounds and 10 come out. Her end of the tool moves only a little.",
+      "a": "A long, quick move at the tip",
+      "no": {
+       "Lifting something very heavy": "turns-it-round",
+       "Nothing, it is broken": "bigger-is-better"
+      }
+     },
+     {
+      "id": "long",
+      "show": "Two ramps go up to the same door. One is 6 feet long, the other 12.",
+      "a": "The 12 foot ramp, it is gentler",
+      "no": {
+       "The 6 foot ramp, it is steeper": "turns-it-round",
+       "Neither, since the door is equally high": "something-for-nothing"
+      }
+     },
+     {
+      "id": "big",
+      "show": "One jack multiplies the push by 10, one by 100. The car is light enough for the first.",
+      "a": "It needs far less pumping",
+      "no": {
+       "It lifts more than the other one": "turns-it-round",
+       "It has no catch at all": "bigger-is-better"
+      }
+     },
+     {
+      "id": "knob",
+      "show": "A round doorknob turns a thin rod inside the door.",
+      "a": "Yes, the wide knob helps the hand",
+      "no": {
+       "No, it has no motor": "bigger-is-better",
+       "No, only levers and ramps have one": "bigger-is-better"
+      }
+     },
+     {
+      "id": "same",
+      "show": "A machine turns 6 into 18. Now 10 goes in.",
+      "a": "30",
+      "no": {
+       "22": "takes-away-instead",
+       "18, it always gives that": "turns-it-round"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-ends-of-a-ruler",
+   "can": "measure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "at": "3 inches from the load end",
+      "r": "the hand end moves about 3 times as far, so the push gets about 3 times stronger"
+     },
+     {
+      "at": "4 inches from the load end",
+      "r": "the hand end moves about twice as far, so the push gets about twice as strong"
+     },
+     {
+      "at": "6 inches from the load end, in the middle",
+      "r": "both ends move equally far: 1, no gain"
+     }
+    ]
+   },
+   "materials": "a stiff 12 inch ruler | a fat marker | tape | a second ruler to measure with | an eraser as the load, taped on",
+   "setup": "the marker is taped to the table; the ruler lies across it, the marker {at} | the eraser is taped to that end",
+   "ask": "first the load end rests on the table: measure how high the other end stands | now press that end slowly down to the table: measure how high the load end stands | divide the first number by the second | usual result: {r} | ask: which force did we measure? none; the two ways told us | ask: what would you do for 5 times?",
+   "watch": [
+    {
+     "see": "divides the two ways and says what it means for the push",
+     "means": "joins force and way",
+     "next": "ask: and if the marker stood near your hand?"
+    },
+    {
+     "see": "takes one number from the other",
+     "means": "the difference is easy to see",
+     "next": "ask: how often does the small way fit into the big one?"
+    },
+    {
+     "see": "gets 2 and a half in place of 3",
+     "means": "measuring is rough, and the thick marker shifts things",
+     "next": "good enough: about 3; measure twice"
+    },
+    {
+     "see": "bangs the ruler down",
+     "means": "it is fun, and it can fly up",
+     "next": "stop: slow press only"
+    }
+   ],
+   "safety": "press slowly, never hit the end: a ruler can fly up | the eraser is taped down | faces away from above it, fingers out from under it | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "too-good-to-be-true",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ad": "Pull with 10 pounds, lift 40! You pull only 4 feet of rope for each foot up!",
+      "ans": "can be true, a little more pull for rubbing: 4 times the force, 4 times the way"
+     },
+     {
+      "ad": "Pull with 10 pounds, lift 40! You pull only 1 foot of rope for each foot up!",
+      "ans": "cannot be: 4 times the force needs 4 times the way"
+     },
+     {
+      "ad": "With our ramp you do half the work!",
+      "ans": "cannot be: half the force, twice the way, the same work or a bit more"
+     },
+     {
+      "ad": "Our tool gives out less force than you put in, and that is why you will like it!",
+      "ans": "can be true: tongs and tweezers move farther and more quickly at the tip"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read the advertisement aloud with a salesman’s voice: {ad}",
+   "ask": "your child says: can that be? show me with numbers | do not help for a while | for you: {ans} | ask: what would you measure to find out? | then your child writes an advertisement, true or false, and you must find out which",
+   "watch": [
+    {
+     "see": "asks: how far must I pull?",
+     "means": "knows where the catch sits",
+     "next": "ask: and what about rubbing?"
+    },
+    {
+     "see": "trusts the big number",
+     "means": "that is what advertisements are made for",
+     "next": "ask: what does it not tell you?"
+    },
+    {
+     "see": "calls the tool with less force nonsense",
+     "means": "force is only half of the story",
+     "next": "ask: would you eat noodles with a nutcracker?"
+    }
+   ],
+   "safety": "talking and drawing only"
+  }
+ ],
+ "left_out": {
+  "which tool for which job, numbers from the shape of a tool": "in mechanical-advantage-in-real-life",
+  "moving the fulcrum for a job": "in levers-in-action",
+  "spring scale with weights": "left out: loads fall; measuring two ways gives the same number"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mechanical_advantage",
+  "https://en.wikipedia.org/wiki/Simple_machine"
+ ]
+}

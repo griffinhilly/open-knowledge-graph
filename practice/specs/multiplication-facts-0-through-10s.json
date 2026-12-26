@@ -1,0 +1,640 @@
+{
+ "topic": "multiplication-facts-0-through-10s",
+ "understand": {
+  "step": "one group more or one group less leads from a fact you know to the next",
+  "size": "one more 6 is 6 more, not 1 more",
+  "sure": "an answer is sure when two different ways give it",
+  "left": "with 1, 2, 5, 10 and the swap, few facts are left to learn"
+ },
+ "can": {
+  "step": {
+   "claim": "recognize",
+   "does": "says which fact one more or one less group makes"
+  },
+  "facts": {
+   "claim": "produce",
+   "does": "types products up to 10 × 6"
+  },
+  "two-ways": {
+   "claim": "explain",
+   "does": "shows one fact in two ways"
+  },
+  "left": {
+   "claim": "explain",
+   "does": "finds how many facts are still to learn"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "gives the sum of the two numbers, so 3 × 6 is 9",
+   "suggests": "may add the numbers in sight",
+   "next": "draw 3 rows with 6 dots in each; is that 9 dots?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few, so 3 × 8 is 32 or 16",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the total so far after each group, then count the groups"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses one that has little to do with the question",
+   "suggests": "may guess",
+   "next": "draw it with dots, then look again"
+  },
+  "mixes-up-near-ones": {
+   "looks": "changes the other number, goes the wrong way, or ends with the wrong number of groups",
+   "suggests": "may lose what one group is",
+   "next": "draw the rows; add or cross out one whole row"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-group-more-or-less",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "step",
+    "pairs": [
+     {
+      "q": "2 × 3, and one more 3",
+      "a": "3 × 3",
+      "near": [
+       "4 × 3",
+       "5 × 3"
+      ]
+     },
+     {
+      "q": "5 × 3, take away one 3",
+      "a": "4 × 3",
+      "near": [
+       "6 × 3",
+       "5 × 3"
+      ]
+     },
+     {
+      "q": "4 × 3, and one more 3",
+      "a": "5 × 3",
+      "near": [
+       "4 × 4",
+       "3 × 3",
+       "4 × 3"
+      ]
+     },
+     {
+      "q": "7 × 3, take away one 3",
+      "a": "6 × 3",
+      "near": [
+       "8 × 3",
+       "7 × 3"
+      ]
+     },
+     {
+      "q": "6 × 3, and one more 3",
+      "a": "7 × 3",
+      "near": [
+       "6 × 4",
+       "5 × 3",
+       "6 × 3"
+      ]
+     },
+     {
+      "q": "9 × 3, take away one 3",
+      "a": "8 × 3",
+      "near": [
+       "9 × 3",
+       "7 × 3"
+      ]
+     },
+     {
+      "q": "8 × 3, and one more 3",
+      "a": "9 × 3",
+      "near": [
+       "8 × 4",
+       "7 × 3",
+       "8 × 3"
+      ]
+     },
+     {
+      "q": "4 × 4, take away one 4",
+      "a": "3 × 4",
+      "near": [
+       "5 × 4",
+       "4 × 4"
+      ]
+     },
+     {
+      "q": "3 × 4, and one more 4",
+      "a": "4 × 4",
+      "near": [
+       "3 × 5",
+       "3 × 4"
+      ]
+     },
+     {
+      "q": "6 × 4, take away one 4",
+      "a": "5 × 4",
+      "near": [
+       "6 × 3",
+       "7 × 4",
+       "6 × 4"
+      ]
+     },
+     {
+      "q": "5 × 4, and one more 4",
+      "a": "6 × 4",
+      "near": [
+       "5 × 5",
+       "4 × 4",
+       "5 × 4"
+      ]
+     },
+     {
+      "q": "8 × 4, take away one 4",
+      "a": "7 × 4",
+      "near": [
+       "8 × 3",
+       "9 × 4",
+       "8 × 4"
+      ]
+     },
+     {
+      "q": "7 × 4, and one more 4",
+      "a": "8 × 4",
+      "near": [
+       "7 × 5",
+       "6 × 4",
+       "7 × 4"
+      ]
+     },
+     {
+      "q": "10 × 4, take away one 4",
+      "a": "9 × 4",
+      "near": [
+       "8 × 4",
+       "7 × 4"
+      ]
+     },
+     {
+      "q": "2 × 5, and one more 5",
+      "a": "3 × 5",
+      "near": [
+       "4 × 5",
+       "5 × 5"
+      ]
+     },
+     {
+      "q": "5 × 5, take away one 5",
+      "a": "4 × 5",
+      "near": [
+       "6 × 5",
+       "5 × 5"
+      ]
+     },
+     {
+      "q": "4 × 5, and one more 5",
+      "a": "5 × 5",
+      "near": [
+       "4 × 6",
+       "3 × 5",
+       "4 × 5"
+      ]
+     },
+     {
+      "q": "7 × 5, take away one 5",
+      "a": "6 × 5",
+      "near": [
+       "7 × 4",
+       "8 × 5",
+       "7 × 5"
+      ]
+     },
+     {
+      "q": "6 × 5, and one more 5",
+      "a": "7 × 5",
+      "near": [
+       "6 × 6",
+       "5 × 5",
+       "6 × 5"
+      ]
+     },
+     {
+      "q": "9 × 5, take away one 5",
+      "a": "8 × 5",
+      "near": [
+       "9 × 4",
+       "9 × 5"
+      ]
+     },
+     {
+      "q": "8 × 5, and one more 5",
+      "a": "9 × 5",
+      "near": [
+       "8 × 6",
+       "7 × 5",
+       "8 × 5"
+      ]
+     },
+     {
+      "q": "4 × 6, take away one 6",
+      "a": "3 × 6",
+      "near": [
+       "4 × 5",
+       "5 × 6",
+       "4 × 6"
+      ]
+     },
+     {
+      "q": "3 × 6, and one more 6",
+      "a": "4 × 6",
+      "near": [
+       "3 × 7",
+       "3 × 6"
+      ]
+     },
+     {
+      "q": "6 × 6, take away one 6",
+      "a": "5 × 6",
+      "near": [
+       "7 × 6",
+       "6 × 6"
+      ]
+     },
+     {
+      "q": "5 × 6, and one more 6",
+      "a": "6 × 6",
+      "near": [
+       "5 × 7",
+       "4 × 6",
+       "5 × 6"
+      ]
+     },
+     {
+      "q": "8 × 6, take away one 6",
+      "a": "7 × 6",
+      "near": [
+       "8 × 5",
+       "9 × 6",
+       "8 × 6"
+      ]
+     },
+     {
+      "q": "7 × 6, and one more 6",
+      "a": "8 × 6",
+      "near": [
+       "7 × 7",
+       "6 × 6",
+       "7 × 6"
+      ]
+     },
+     {
+      "q": "10 × 6, take away one 6",
+      "a": "9 × 6",
+      "near": [
+       "8 × 6",
+       "7 × 6"
+      ]
+     },
+     {
+      "q": "2 × 7, and one more 7",
+      "a": "3 × 7",
+      "near": [
+       "4 × 7",
+       "5 × 7"
+      ]
+     },
+     {
+      "q": "5 × 7, take away one 7",
+      "a": "4 × 7",
+      "near": [
+       "5 × 6",
+       "6 × 7",
+       "5 × 7"
+      ]
+     },
+     {
+      "q": "4 × 7, and one more 7",
+      "a": "5 × 7",
+      "near": [
+       "4 × 8",
+       "3 × 7",
+       "4 × 7"
+      ]
+     },
+     {
+      "q": "7 × 7, take away one 7",
+      "a": "6 × 7",
+      "near": [
+       "8 × 7",
+       "7 × 7"
+      ]
+     },
+     {
+      "q": "6 × 7, and one more 7",
+      "a": "7 × 7",
+      "near": [
+       "6 × 8",
+       "5 × 7",
+       "6 × 7"
+      ]
+     },
+     {
+      "q": "9 × 7, take away one 7",
+      "a": "8 × 7",
+      "near": [
+       "9 × 6",
+       "9 × 7"
+      ]
+     },
+     {
+      "q": "8 × 7, and one more 7",
+      "a": "9 × 7",
+      "near": [
+       "8 × 8",
+       "7 × 7",
+       "8 × 7"
+      ]
+     },
+     {
+      "q": "4 × 8, take away one 8",
+      "a": "3 × 8",
+      "near": [
+       "4 × 7",
+       "5 × 8",
+       "4 × 8"
+      ]
+     },
+     {
+      "q": "3 × 8, and one more 8",
+      "a": "4 × 8",
+      "near": [
+       "3 × 9",
+       "3 × 8"
+      ]
+     },
+     {
+      "q": "6 × 8, take away one 8",
+      "a": "5 × 8",
+      "near": [
+       "6 × 7",
+       "7 × 8",
+       "6 × 8"
+      ]
+     },
+     {
+      "q": "5 × 8, and one more 8",
+      "a": "6 × 8",
+      "near": [
+       "5 × 9",
+       "4 × 8",
+       "5 × 8"
+      ]
+     },
+     {
+      "q": "8 × 8, take away one 8",
+      "a": "7 × 8",
+      "near": [
+       "9 × 8",
+       "8 × 8"
+      ]
+     },
+     {
+      "q": "7 × 8, and one more 8",
+      "a": "8 × 8",
+      "near": [
+       "7 × 9",
+       "6 × 8",
+       "7 × 8"
+      ]
+     },
+     {
+      "q": "10 × 8, take away one 8",
+      "a": "9 × 8",
+      "near": [
+       "8 × 8",
+       "7 × 8"
+      ]
+     },
+     {
+      "q": "2 × 9, and one more 9",
+      "a": "3 × 9",
+      "near": [
+       "4 × 9",
+       "5 × 9"
+      ]
+     },
+     {
+      "q": "5 × 9, take away one 9",
+      "a": "4 × 9",
+      "near": [
+       "5 × 8",
+       "6 × 9",
+       "5 × 9"
+      ]
+     },
+     {
+      "q": "4 × 9, and one more 9",
+      "a": "5 × 9",
+      "near": [
+       "3 × 9",
+       "4 × 9"
+      ]
+     },
+     {
+      "q": "7 × 9, take away one 9",
+      "a": "6 × 9",
+      "near": [
+       "7 × 8",
+       "8 × 9",
+       "7 × 9"
+      ]
+     },
+     {
+      "q": "6 × 9, and one more 9",
+      "a": "7 × 9",
+      "near": [
+       "5 × 9",
+       "6 × 9"
+      ]
+     },
+     {
+      "q": "9 × 9, take away one 9",
+      "a": "8 × 9",
+      "near": [
+       "9 × 9",
+       "7 × 9"
+      ]
+     },
+     {
+      "q": "8 × 9, and one more 9",
+      "a": "9 × 9",
+      "near": [
+       "7 × 9",
+       "8 × 9"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "facts-you-can-reach",
+   "can": "facts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     3,
+     10
+    ],
+    "b": [
+     2,
+     6
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "show-it-two-ways",
+   "can": "two-ways",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "4 × 6",
+      "t": 24,
+      "w": "4 rows of 6 dots; the jumps 6, 12, 18, 24; 2 × 6 = 12, and double is 24"
+     },
+     {
+      "f": "3 × 7",
+      "t": 21,
+      "w": "3 rows of 7 dots; the jumps 7, 14, 21; 2 × 7 = 14, and one more 7 is 21"
+     },
+     {
+      "f": "6 × 5",
+      "t": 30,
+      "w": "6 rows of 5 dots; the jumps 5, 10, 15, 20, 25, 30; 5 × 5 = 25, and one more 5 is 30"
+     },
+     {
+      "f": "9 × 4",
+      "t": 36,
+      "w": "9 rows of 4 dots; the jumps 4, 8, 12, 16, 20, 24, 28, 32, 36; 10 × 4 = 40, less one 4 is 36"
+     },
+     {
+      "f": "4 × 8",
+      "t": 32,
+      "w": "4 rows of 8 dots; the jumps 8, 16, 24, 32; 4 × 4 = 16, and double is 32"
+     },
+     {
+      "f": "7 × 3",
+      "t": 21,
+      "w": "7 rows of 3 dots; the jumps 3, 6, 9, 12, 15, 18, 21; 5 × 3 = 15, and two more 3s are 21"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {f} = ? on the paper",
+   "ask": "say: find the answer and show me in one way that it is right: a drawing, jumps, a fact you know, or another way | then: now show it in a quite different way | ask: did both give the same? which one is quicker for you? | answer: {t} | ways: {w}",
+   "watch": [
+    {
+     "see": "shows two ways that are really different",
+     "means": "may have a way back to the fact when it slips the mind",
+     "next": "ask: which way would you use for 6 × 7?"
+    },
+    {
+     "see": "shows the same way twice, such as dots and then sticks",
+     "means": "may count both times",
+     "next": "ask: could you start from a fact you know?"
+    },
+    {
+     "see": "the two ways give different answers",
+     "means": "useful: now there is something to find out",
+     "next": "go through the slower way together"
+    },
+    {
+     "see": "knows it by heart and sees no need to show it",
+     "means": "fine",
+     "next": "say: show it to someone who does not believe you"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "what-is-left-to-learn",
+   "can": "left",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "name": "1 and 10",
+      "left": 64,
+      "tw": 36,
+      "sq": 8
+     },
+     {
+      "name": "1, 2 and 10",
+      "left": 49,
+      "tw": 28,
+      "sq": 7
+     },
+     {
+      "name": "1, 2, 5 and 10",
+      "left": 36,
+      "tw": 21,
+      "sq": 6
+     }
+    ]
+   },
+   "materials": "squared paper | pencil | crayon",
+   "setup": "your child draws a square of 10 by 10 boxes and writes 1 to 10 along the top and down the side | the boxes stay empty",
+   "ask": "say: say the facts with {name} are easy for you. Color their rows and their columns | ask: how many of the 100 boxes are still white? | then: 3 × 4 and 4 × 3 are twins; when you know one, you have the other. How many white facts are really left? | answer: {left} white boxes | {sq} of them have no twin, such as 3 × 3 | {tw} facts to learn",
+   "watch": [
+    {
+     "see": "multiplies the white rows and columns",
+     "means": "may use × to count the white boxes, too",
+     "next": "ask: which white facts do you know already?"
+    },
+    {
+     "see": "forgets to color the columns",
+     "means": "may see 4 × 10 as new though 10 × 4 is colored",
+     "next": "ask: is 4 × 10 hard?"
+    },
+    {
+     "see": "halves the white boxes",
+     "means": "close | the facts with two equal numbers have no twin",
+     "next": "look for 3 × 3; where is its twin?"
+    }
+   ],
+   "safety": "crayon bits: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "doubling": "multiplication-facts-3s-4s, multiplication-facts-threes-through-nines",
+  "6 to 9 on both sides": "multiplication-fluency-facts-6-through-9",
+  "0 and 1": "multiplication-facts-basic-2nd"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/K5/teachers/grade-3/unit-4/lesson-9/lesson.html",
+  "https://acs.ist.psu.edu/iccm2016/proceedings/buwalda2016iccm.pdf"
+ ],
+ "lines": {
+  "step": "Which fact does this make?",
+  "step.why": "the number behind × is the size of a group; it stays; one group more or less changes only the number in front"
+ }
+}

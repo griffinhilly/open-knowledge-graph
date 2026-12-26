@@ -1,0 +1,538 @@
+{
+ "topic": "fact-families-multiplication-and-division-3rd",
+ "understand": {
+  "test": "three numbers are a times family if two of them multiplied give the third",
+  "four": "two different factors: four facts; the same factor twice, as in 7, 7, 49: two facts",
+  "many": "one number can stand at the top of several families: 24 has 3 and 8, 4 and 6, 2 and 12, 1 and 24"
+ },
+ "can": {
+  "test": {
+   "claim": "recognize",
+   "does": "tells whether three numbers are a family and how many facts it has"
+  },
+  "gap": {
+   "claim": "produce",
+   "does": "fills any gap in a × or ÷ line"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "finds all families in a set of numbers"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds and mends the wrong line"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "adds the two numbers",
+   "suggests": "may be a quick slip, or may read × as +",
+   "next": "ask: how many groups, and how many in each one?"
+  },
+  "one-group-off": {
+   "looks": "is one group too many or too few",
+   "suggests": "may have lost count of the groups",
+   "next": "ask: which fact next to it do you know for sure? go one group on or back"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number that stands in the question",
+   "suggests": "may be a guess",
+   "next": "ask: what do we want to find out?"
+  },
+  "takes-away-instead": {
+   "looks": "takes the second number away once",
+   "suggests": "may read ÷ as −",
+   "next": "ask: how many groups of that size fit in?"
+  },
+  "uses-the-sign-it-sees": {
+   "looks": "does the sign it sees with the two numbers it sees",
+   "suggests": "may not look at which number is missing",
+   "next": "put the answer in the gap and read the line aloud: is it true?"
+  },
+  "one-off": {
+   "looks": "is one too many or too few",
+   "suggests": "may be a slip in the fact",
+   "next": "put the answer in and work the line out"
+  },
+  "takes-adding-for-times": {
+   "looks": "says yes to three numbers that belong together by adding",
+   "suggests": "may test with + instead of ×",
+   "next": "multiply the two smaller numbers: do you get the largest?"
+  },
+  "is-near-but-not-exact": {
+   "looks": "says yes, though the product is a little off",
+   "suggests": "may trust a number that looks right",
+   "next": "work the product out"
+  },
+  "counts-a-double-twice": {
+   "looks": "says four facts for a family with the same number twice",
+   "suggests": "may write the same line twice",
+   "next": "write them all down and cross out twins"
+  },
+  "miscounts-the-facts": {
+   "looks": "says two facts, though the two numbers differ",
+   "suggests": "may forget the swapped lines",
+   "next": "write all the lines with × and all with ÷"
+  },
+  "misses-the-product": {
+   "looks": "says it is no family, though it is one",
+   "suggests": "may look at the first two numbers only",
+   "next": "put the largest number last, then multiply the others"
+  }
+ },
+ "lines": {
+  "test": "do the three numbers make a × and ÷ family?",
+  "test.four": "two different numbers multiplied give the third, so there are four facts",
+  "test.two": "the same number twice: one fact with × and one with ÷",
+  "test.no": "no two of them multiplied give the third"
+ },
+ "tasks": [
+  {
+   "id": "is-it-a-family",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "test",
+    "groups": {
+     "four": "yes, with four facts",
+     "two": "yes, with two facts",
+     "no": "no"
+    },
+    "items": [
+     {
+      "t": "3, 24, 8",
+      "g": "four",
+      "e": {
+       "two": "miscounts-the-facts",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "6, 7, 42",
+      "g": "four",
+      "e": {
+       "two": "miscounts-the-facts",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "4, 9, 36",
+      "g": "four",
+      "e": {
+       "two": "miscounts-the-facts",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "7, 5, 35",
+      "g": "four",
+      "e": {
+       "two": "miscounts-the-facts",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "8, 6, 48",
+      "g": "four",
+      "e": {
+       "two": "miscounts-the-facts",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "9, 2, 18",
+      "g": "four",
+      "e": {
+       "two": "miscounts-the-facts",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "21, 7, 3",
+      "g": "four",
+      "e": {
+       "two": "miscounts-the-facts",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "4, 8, 32",
+      "g": "four",
+      "e": {
+       "two": "miscounts-the-facts",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "9, 54, 6",
+      "g": "four",
+      "e": {
+       "two": "miscounts-the-facts",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "6, 30, 5",
+      "g": "four",
+      "e": {
+       "two": "miscounts-the-facts",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "7, 8, 56",
+      "g": "four",
+      "e": {
+       "two": "miscounts-the-facts",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "7, 14, 2",
+      "g": "four",
+      "e": {
+       "two": "miscounts-the-facts",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "3, 9, 3",
+      "g": "two",
+      "e": {
+       "four": "counts-a-double-twice",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "16, 4, 4",
+      "g": "two",
+      "e": {
+       "four": "counts-a-double-twice",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "5, 25, 5",
+      "g": "two",
+      "e": {
+       "four": "counts-a-double-twice",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "36, 6, 6",
+      "g": "two",
+      "e": {
+       "four": "counts-a-double-twice",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "7, 7, 49",
+      "g": "two",
+      "e": {
+       "four": "counts-a-double-twice",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "64, 8, 8",
+      "g": "two",
+      "e": {
+       "four": "counts-a-double-twice",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "81, 9, 9",
+      "g": "two",
+      "e": {
+       "four": "counts-a-double-twice",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "10, 10, 100",
+      "g": "two",
+      "e": {
+       "four": "counts-a-double-twice",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "11, 121, 11",
+      "g": "two",
+      "e": {
+       "four": "counts-a-double-twice",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "12, 12, 144",
+      "g": "two",
+      "e": {
+       "four": "counts-a-double-twice",
+       "no": "misses-the-product"
+      }
+     },
+     {
+      "t": "3, 8, 11",
+      "g": "no",
+      "e": {
+       "four": "takes-adding-for-times",
+       "two": "takes-adding-for-times"
+      }
+     },
+     {
+      "t": "13, 6, 7",
+      "g": "no",
+      "e": {
+       "four": "takes-adding-for-times",
+       "two": "takes-adding-for-times"
+      }
+     },
+     {
+      "t": "5, 14, 9",
+      "g": "no",
+      "e": {
+       "four": "takes-adding-for-times",
+       "two": "takes-adding-for-times"
+      }
+     },
+     {
+      "t": "8, 4, 12",
+      "g": "no",
+      "e": {
+       "four": "takes-adding-for-times",
+       "two": "takes-adding-for-times"
+      }
+     },
+     {
+      "t": "7, 16, 9",
+      "g": "no",
+      "e": {
+       "four": "takes-adding-for-times",
+       "two": "takes-adding-for-times"
+      }
+     },
+     {
+      "t": "6, 6, 12",
+      "g": "no",
+      "e": {
+       "four": "takes-adding-for-times",
+       "two": "takes-adding-for-times"
+      }
+     },
+     {
+      "t": "16, 8, 8",
+      "g": "no",
+      "e": {
+       "four": "takes-adding-for-times",
+       "two": "takes-adding-for-times"
+      }
+     },
+     {
+      "t": "43, 6, 7",
+      "g": "no",
+      "e": {
+       "four": "is-near-but-not-exact",
+       "two": "is-near-but-not-exact"
+      }
+     },
+     {
+      "t": "28, 3, 9",
+      "g": "no",
+      "e": {
+       "four": "is-near-but-not-exact",
+       "two": "is-near-but-not-exact"
+      }
+     },
+     {
+      "t": "8, 46, 6",
+      "g": "no",
+      "e": {
+       "four": "is-near-but-not-exact",
+       "two": "is-near-but-not-exact"
+      }
+     },
+     {
+      "t": "7, 8, 54",
+      "g": "no",
+      "e": {
+       "four": "is-near-but-not-exact",
+       "two": "is-near-but-not-exact"
+      }
+     },
+     {
+      "t": "7, 27, 4",
+      "g": "no",
+      "e": {
+       "four": "is-near-but-not-exact",
+       "two": "is-near-but-not-exact"
+      }
+     },
+     {
+      "t": "6, 35, 6",
+      "g": "no",
+      "e": {
+       "four": "is-near-but-not-exact",
+       "two": "is-near-but-not-exact"
+      }
+     },
+     {
+      "t": "9, 82, 9",
+      "g": "no",
+      "e": {
+       "four": "is-near-but-not-exact",
+       "two": "is-near-but-not-exact"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "gap-in-any-line",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "calc",
+   "params": {
+    "op": [
+     "×",
+     "÷"
+    ],
+    "a": [
+     6,
+     9
+    ],
+    "b": [
+     4,
+     9
+    ],
+    "empty": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "hunt-for-families",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "2, 3, 4, 6, 8, 12, 24",
+      "k": 7,
+      "f": "2, 3, 6 | 2, 4, 8 | 2, 6, 12 | 2, 12, 24 | 3, 4, 12 | 3, 8, 24 | 4, 6, 24"
+     },
+     {
+      "s": "3, 4, 5, 6, 15, 20, 30",
+      "k": 3,
+      "f": "3, 5, 15 | 4, 5, 20 | 5, 6, 30"
+     },
+     {
+      "s": "2, 4, 5, 8, 10, 20, 40",
+      "k": 7,
+      "f": "2, 4, 8 | 2, 5, 10 | 2, 10, 20 | 2, 20, 40 | 4, 5, 20 | 4, 10, 40 | 5, 8, 40"
+     },
+     {
+      "s": "2, 3, 6, 7, 14, 21, 42",
+      "k": 6,
+      "f": "2, 3, 6 | 2, 7, 14 | 2, 21, 42 | 3, 7, 21 | 3, 14, 42 | 6, 7, 42"
+     }
+    ]
+   },
+   "materials": "7 paper slips and a pencil",
+   "setup": "write one number on each slip: {s}",
+   "ask": "say: lay three slips together that make a × and ÷ family; write it down; then put the slips back, they may be used again | go on until no new family can be found | ask: how do you know that you have them all? | say one fact with ÷ for each family | answer: {k} families: {f}",
+   "watch": [
+    {
+     "see": "tries slips at random and finds the same one again",
+     "means": "may search without an order",
+     "next": "say: take the smallest slip and try it with each of the others"
+    },
+    {
+     "see": "lays numbers that belong together by adding",
+     "means": "may test with +",
+     "next": "ask: what do you get if you multiply the two smaller ones?"
+    },
+    {
+     "see": "takes one large number and looks for its pairs",
+     "means": "a sure way",
+     "next": "ask: which large numbers are still to do?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-family",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "6 × 9 = 54, 9 × 6 = 54, 54 ÷ 6 = 9, 9 ÷ 54 = 6",
+      "a": "the last one; it must be 54 ÷ 9 = 6, because the 54 is split up"
+     },
+     {
+      "l": "7 × 7 = 49, 49 ÷ 7 = 7",
+      "a": "nothing is wrong or missing: with the same number twice there are only two"
+     },
+     {
+      "l": "4 × 8 = 32, 8 × 4 = 32, 32 ÷ 4 = 8, 32 ÷ 2 = 16",
+      "a": "the last one is true, but 2 and 16 are another family; it must be 32 ÷ 8 = 4"
+     },
+     {
+      "l": "3 × 9 = 27, 9 × 3 = 27, 27 ÷ 3 = 9, 27 − 3 = 24",
+      "a": "the last one is no × or ÷ fact; it must be 27 ÷ 9 = 3"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write the lines under each other: {l}",
+   "ask": "say: this should be one whole family | ask: is anything wrong? is anything missing? how do you know? | your child mends it | answer: {a}",
+   "watch": [
+    {
+     "see": "checks only whether each line is true",
+     "means": "may forget the three numbers",
+     "next": "write the three numbers above and look again"
+    },
+    {
+     "see": "adds two more lines to the short one",
+     "means": "may think that every family has four",
+     "next": "read the new lines aloud: are they new?"
+    },
+    {
+     "see": "finds the fault and tells why",
+     "means": "may know what makes a family",
+     "next": "let your child spoil a family for you"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "reading a picture": "multiplication-division-fact-families",
+  "plus families": "fact-families"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/lesson-8/lesson.html",
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/lesson-9/lesson.html"
+ ]
+}

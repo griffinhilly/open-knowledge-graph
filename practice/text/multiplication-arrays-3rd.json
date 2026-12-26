@@ -1,0 +1,100 @@
+{
+ "title": "Turning and cutting arrays",
+ "intro": "Your child is learning that turning or reshaping rows of dots does not change how many there are, and that × tells how many squares a rectangle holds.",
+ "errors": {
+  "goes-around-instead": {
+   "means": "Your child gave the way around, such as 22 for 4 by 7. They may mix up covering and going around.",
+   "next": "Draw the squares inside and count one row."
+  },
+  "adds-two-sides": {
+   "means": "Your child added the two sides, such as 11 for 4 by 7. They may add the numbers in sight.",
+   "next": "Draw the squares inside: 4 rows of 7."
+  },
+  "one-row-off": {
+   "means": "Your child was one row or column too many or too few. They may slip while counting rows.",
+   "next": "Write the total so far at the end of each row."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child picked one that has little to do with the question. It may be a guess.",
+   "next": "Draw it with dots, then look again."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child took a quarter turn for a half turn or the other way round, or had one number wrong. They may not follow the rows while the sheet turns.",
+   "next": "Draw it on paper, mark one row and turn the paper."
+  }
+ },
+ "tasks": {
+  "turn-the-sheet": {
+   "title": "Turn the sheet",
+   "about": "This checks whether your child can say how rows of dots look after a turn."
+  },
+  "how-many-squares-inside": {
+   "title": "Squares inside",
+   "about": "This checks whether your child can find how many squares a rectangle holds from its sides."
+  },
+  "cut-it-and-tape-it": {
+   "title": "Cut it and tape",
+   "materials": "Squared paper, blunt scissors and tape.",
+   "setup": "Your child draws a block of squares, {r} rows and {c} columns, and cuts it out.",
+   "say": "\"Cut it so the top half of the rows is one piece and the bottom half the other.\" \"Lay them side by side and tape them.\" Ask, \"How many rows now? How many columns? How many squares?\" Write both with ×. Ask, \"Why is the total the same?\" Answer: {ans} Half as many rows, twice as many in each.",
+   "watch": [
+    {
+     "see": "Says that one number was halved and the other doubled.",
+     "means": "Your child may see why such facts are equal.",
+     "next": "Ask, \"What if you cut from top to bottom and put the pieces one under the other?\""
+    },
+    {
+     "see": "Expects a new total.",
+     "means": "Your child may think that a new shape holds a new amount.",
+     "next": "Count one piece. Ask, \"Was any square thrown away?\""
+    },
+    {
+     "see": "Counts the squares one by one.",
+     "means": "That is fine, to be sure.",
+     "next": "Ask, \"How many in one row now?\""
+    }
+   ],
+   "safety": "Use blunt scissors, and your child sits down to cut. Paper cards and squares are a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "2 rows of 12 | 4 × 6 = 24 and 2 × 12 = 24": "2 rows of 12. 4 × 6 = 24 and 2 × 12 = 24.",
+    "3 rows of 10 | 6 × 5 = 30 and 3 × 10 = 30": "3 rows of 10. 6 × 5 = 30 and 3 × 10 = 30.",
+    "5 rows of 8 | 10 × 4 = 40 and 5 × 8 = 40": "5 rows of 8. 10 × 4 = 40 and 5 × 8 = 40.",
+    "4 rows of 6 | 8 × 3 = 24 and 4 × 6 = 24": "4 rows of 6. 8 × 3 = 24 and 4 × 6 = 24.",
+    "3 rows of 14 | 6 × 7 = 42 and 3 × 14 = 42": "3 rows of 14. 6 × 7 = 42 and 3 × 14 = 42."
+   }
+  },
+  "a-wall-with-a-window": {
+   "title": "A wall with window",
+   "materials": "Squared paper, a pencil and a crayon.",
+   "setup": "Draw a wall of squares, {r} rows and {c} columns. Somewhere inside, color a window of {a} rows and {b} columns.",
+   "say": "\"Each square is a tile, but there are no tiles in the window.\" Ask, \"How many tiles are on the wall? Find it without counting each one. Is there another way?\" Answer: {ans}. Adding pieces around the window is right too.",
+   "watch": [
+    {
+     "see": "Takes the window from the whole wall.",
+     "means": "Your child may see two arrays, one inside the other.",
+     "next": "Ask, \"What if the window moves to the corner?\""
+    },
+    {
+     "see": "Adds rows or blocks around the window.",
+     "means": "It is right, and another good way.",
+     "next": "Do the other way as a check."
+    },
+    {
+     "see": "Gives the whole wall or only the window.",
+     "means": "Your child may stop after the first ×.",
+     "next": "Ask, \"Where are there no tiles?\""
+    },
+    {
+     "see": "Takes away only the edge of the window.",
+     "means": "Your child may count around, not inside.",
+     "next": "Color each square of the window and count."
+    }
+   ],
+   "safety": "Crayon bits are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "turn": "A sheet with dots is turned. What do you see then? Tap one. Then tap the check mark.",
+  "turn.why": "After a quarter turn the old columns lie across, so they are the new rows. Upside down, rows are still rows. No dot comes or goes."
+ }
+}

@@ -21,10 +21,17 @@ status: validated
 # Distributive Property: Breaking Apart to Multiply
 
 ## Core Idea
-The distributive property states that 3 × 7 = 3 × (5 + 2) = (3 × 5) + (3 × 2). Breaking a number into parts and multiplying each part separately mirrors dividing a rectangle into smaller rectangles. This supports mental math and prepares for multi-digit algorithms.
+You can split a hard × into two easy ones. For 6 × 8, split the 8 into 5 and 3. 6 × 5 = 30 and 6 × 3 = 18, and together they make 48. Both parts are multiplied by 6. This is called the distributive property.
 
 ## How It's Best Learned
-Outline a 6-by-8 rectangle on grid paper. The learner draws one line to cut it into a 6-by-5 piece and a 6-by-3 piece, writes each piece's product inside it (30 and 18), and adds them to get 48. Then they cut the same rectangle a different way, into two 6-by-4 pieces, and see that the total is still 48.
+1. Think of 6 bags with 8 nuts in each: 5 brown ones and 3 light ones.
+2. Count all the brown ones: 6 × 5 = 30. Count all the light ones: 6 × 3 = 18. Together they make 48.
+3. Write it: 6 × 8 = 6 × (5 + 3) = 6 × 5 + 6 × 3.
+4. Split it another way. 8 = 4 + 4, and 24 + 24 = 48.
+5. Split the other number. 9 × 7 is 5 × 7 and 4 × 7: 35 + 28 = 63.
+6. Fill the gap: 7 × 9 = 7 × 5 + 7 × ?. Here 5 of the 9 are done, so 4 are left.
+
+If you are stuck, split off a 5. The rest is a small number.
 
 ## Common Misconceptions
 - You split one factor and then just add the leftover part: 6 × 7 = 6 × 5 + 2. (Both parts must be multiplied by 6: (6 × 5) + (6 × 2) = 30 + 12 = 42.)
@@ -42,7 +49,7 @@ Outline a 6-by-8 rectangle on grid paper. The learner draws one line to cut it i
     - "6 × 7 = (6 × 5) × (6 × 2), because you multiply each part"
     - "6 × 7 = 6 × 5 + 5, because you just add another 5"
   answer: 1
-  explanation: "The distributive property says you can break one factor into parts and multiply each part by the other factor, then add the products: 6 × 7 = 6 × (5 + 2) = (6 × 5) + (6 × 2) = 30 + 12 = 42. Option A adds 7 to the product instead of multiplying — a common error. Option C multiplies the partial products together instead of adding them. Option D arbitrarily adds 5 without mathematical justification."
+  explanation: "7 is 5 and 2, so 6 × 7 is 6 fives and 6 twos: 30 + 12 = 42. Adding only 7 gives 37, and adding only 5 gives 35. Multiplying the two parts gives 30 × 12, which is far too much."
 
 - question: "To check the distributive property for 4 × 8, a student draws a rectangle that is 4 units tall and 8 units wide, then splits it into a 4 × 3 section and a 4 × 5 section. What is the total area?"
   type: multiple-choice
@@ -52,30 +59,32 @@ Outline a 6-by-8 rectangle on grid paper. The learner draws one line to cut it i
     - "(4 × 3) × (4 × 5) = 12 × 20 = 240, because you multiply the parts"
     - "The total area cannot be determined without measuring the split"
   answer: 0
-  explanation: "The area of the full rectangle is 4 × 8 = 32. Splitting it with a vertical line creates two smaller rectangles: 4 × 3 = 12 and 4 × 5 = 20. Adding them: 12 + 20 = 32. The split does not change the total area — it just reorganizes it. The key is that you ADD the partial products, not multiply them. This is why the distributive property works: you're counting the same space in a different way."
+  explanation: "The area of the full rectangle is 4 × 8 = 32. Splitting it with a vertical line creates two smaller rectangles: 4 × 3 = 12 and 4 × 5 = 20. Adding them: 12 + 20 = 32. The line takes no space away and adds none. So you add the two parts, and you do not multiply them."
 
 - question: "The distributive property only works when you break apart the second factor, not the first."
   type: true-false
   answer: false
-  explanation: "The distributive property works symmetrically — you can break apart either factor. For 6 × 8, you could split the 6: (4 + 2) × 8 = (4 × 8) + (2 × 8) = 32 + 16 = 48. Or split the 8: 6 × (5 + 3) = (6 × 5) + (6 × 3) = 30 + 18 = 48. Both give the same answer. You choose which factor to split based on what makes the mental calculation easiest."
+  explanation: "You may split either number. For 6 × 8, you could split the 6: (4 + 2) × 8 = (4 × 8) + (2 × 8) = 32 + 16 = 48. Or split the 8: 6 × (5 + 3) = (6 × 5) + (6 × 3) = 30 + 18 = 48. Both give the same answer. Split the one that gives you facts you know."
 
 - question: "3 × (5 + 2) = (3 × 5) + (3 × 2) = 21 is a correct application of the distributive property."
   type: true-false
   answer: true
-  explanation: "Yes — this is the distributive property applied correctly. 5 + 2 = 7, so 3 × 7 = 3 × (5 + 2). Distributing the 3 to each part gives (3 × 5) + (3 × 2) = 15 + 6 = 21. And 3 × 7 = 21 directly confirms the result. Each part of the sum gets multiplied by the same factor, then the partial products are added."
+  explanation: "Both parts are multiplied by 3: 3 × 5 = 15 and 3 × 2 = 6, and 15 + 6 = 21. You can check it, because 5 + 2 = 7 and 3 × 7 = 21."
 
-- question: "Why doesn't drawing a vertical line inside a rectangle change its total area, and how does this explain why the distributive property works?"
+- question: "You draw a line down a rectangle. Why does its area stay the same, and how does this help you with a × fact?"
   type: short-answer
-  answer: "The line reorganizes the rectangle into two smaller pieces but doesn't remove or add any space. The total area stays the same — you're just counting it in two parts instead of one. This shows that (a × b) + (a × c) = a × (b + c): splitting the width into b and c and multiplying each piece by the height a gives the same total as multiplying a by the full width."
-  explanation: "The area model makes the distributive property feel inevitable rather than arbitrary. Students who can explain this connection understand multiplication as area — a deep geometric insight — rather than treating the property as a rule to apply by rote."
+  answer: "The line cuts the rectangle into two smaller ones, but it takes no square away and adds none. You just count it in two parts. With 6 × 8 you can count 6 × 5 = 30 and 6 × 3 = 18, and together they make 48, the same as 6 × 8. So you may split a number and add the two parts."
+  explanation: "A rectangle cut in two is still the same squares. That is why you can multiply each part and then add."
 ```
 
 ## Explainer
 
-You already know your multiplication facts from 3s through 9s. The distributive property is a strategy that lets you use facts you know to compute facts you haven't memorized — or to make hard facts easier. The key idea is that multiplication distributes across addition: if you break a number into smaller pieces, you can multiply each piece separately and add the results. The total is exactly what you would have gotten by multiplying the original number.
+Some × facts are hard to remember. You can split a hard one into two easy ones. This is called the **distributive property**.
 
-The best way to see why this works is through an **area model**. Draw a rectangle that is 3 units tall and 7 units wide. Its area is 3 × 7 = 21. Now draw a vertical line that divides the rectangle into a 3 × 5 piece and a 3 × 2 piece. The total area is still 21, but now it is (3 × 5) + (3 × 2) = 15 + 6 = 21. The dividing line did not change the total — it just reorganized it. This visual proof is what makes the distributive property feel true rather than arbitrary.
+A drawing shows why it works. Draw a rectangle on squared paper, 3 squares high and 7 squares wide. It holds 3 × 7 = 21 squares. Now draw a line from top to bottom after the fifth column. One piece holds 3 × 5 = 15 squares, and the other holds 3 × 2 = 6. Together they make 21. The line has not changed the number of squares.
 
-Why would you ever want to split a number up? Because some splits are much easier to compute mentally. Suppose you need 6 × 8 and you are more confident with 6 × 5. Break 8 into 5 + 3: then 6 × 8 = (6 × 5) + (6 × 3) = 30 + 18 = 48. The property lets you use a comfortable foothold — a fact you know — to reach a fact that feels shakier. You can break either factor. For 7 × 8, you might split 7 into 5 + 2: (5 × 8) + (2 × 8) = 40 + 16 = 56.
+Look at the numbers. The 7 was split into 5 and 2. The 3 was not split, so both parts are multiplied by 3: 3 × 7 = 3 × 5 + 3 × 2.
 
-This is not just a trick for 3rd grade — it is the same logic that powers long multiplication for larger numbers. When you multiply 34 × 6, you are actually computing (30 + 4) × 6 = (30 × 6) + (4 × 6) = 180 + 24 = 204. The algorithm you will learn for **two-digit by one-digit multiplication** is a structured way of applying the distributive property step by step. Understanding the property now means you will see the algorithm as a system that makes sense, not a set of steps to memorize.
+Now use it. For 6 × 8, split the 8 into 5 and 3: 30 + 18 = 48. You may split the first number instead. For 7 × 8, split the 7 into 5 and 2. Then 5 × 8 = 40 and 2 × 8 = 16, and 40 + 16 = 56. Choose a split that gives you facts you know.
+
+Later you will use this for larger numbers. 34 × 6 is 30 × 6 and 4 × 6: 180 + 24 = 204.

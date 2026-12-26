@@ -1,0 +1,132 @@
+{
+ "title": "Which tool for the job?",
+ "intro": "Your child is learning to choose a tool by the job first and then the number that tells how many times it multiplies a push.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and work it out again, slowly."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "forgets-force": {
+   "means": "Quick looks handy, so your child may pick a quick tool for a hard job.",
+   "next": "Ask, \"Would your fingers be strong enough?\""
+  },
+  "force-where-none-is-needed": {
+   "means": "Strong tools look better, so your child may pick force where a light, exact touch is needed.",
+   "next": "Ask, \"Would you pick up an egg with it?\""
+  },
+  "direction-is-force": {
+   "means": "It feels easier to pull down, so your child may take a turned pull for a stronger one.",
+   "next": "Ask, \"Is the pull smaller, or only pointed another way?\""
+  },
+  "more-is-better": {
+   "means": "Big numbers sound good, so your child may want the highest number for each job.",
+   "next": "Ask, \"How long would you have to crank?\""
+  },
+  "sum-is-all": {
+   "means": "Sums are clean, so your child may expect just what the sum gives.",
+   "next": "Ask, \"Where does it rub? Does anything bend?\""
+  },
+  "less-work": {
+   "means": "It feels easier, so your child may think the work gets less.",
+   "next": "Ask, \"Less force, but how much farther?\""
+  }
+ },
+ "tasks": {
+  "read-it-from-the-shape": {
+   "title": "Read it from the shape",
+   "about": "This checks whether your child can work out the number from the shape of a tool."
+  },
+  "what-does-the-job-need": {
+   "title": "What does the job need?",
+   "about": "This checks whether your child can tell what a job asks for most."
+  },
+  "too-much-too-little": {
+   "title": "Too much, too little",
+   "about": "This checks whether your child can say why a higher number is not always better."
+  },
+  "near-the-spine-or-far": {
+   "title": "Near the hinge or far",
+   "materials": "You need {thing}. Also a ruler and a small strip of paper tape to mark two places.",
+   "setup": "Mark two places. Far: {far}. Near: {near}.",
+   "say": "First ask, \"Which is easier? At which place does your finger move farther?\" Your child slowly lifts the moving part with one finger under it or against it, at the far mark, then at the near mark. Usually, far out is easy and the finger goes a long way, and near the hinge is hard and it moves a little. Measure both distances from the hinge and divide far by near: about that many times easier. Ask, \"Where does a real door have its handle, and why?\"",
+   "watch": [
+    {
+     "see": "Joins easy with a longer way.",
+     "means": "Your child has the trade.",
+     "next": "Ask, \"When would you want the hard place, near the hinge?\""
+    },
+    {
+     "see": "Pushes at a slant.",
+     "means": "Then one cannot compare.",
+     "next": "Say, \"Push straight against the cover both times.\""
+    },
+    {
+     "see": "Expects just the number of the sum.",
+     "means": "The cover bends and is heavy itself.",
+     "next": "It is good enough if near is clearly harder."
+    }
+   ],
+   "safety": "Use the book or the box, no real door: fingers get crushed at hinges. Let the cover down slowly, with fingers out."
+  },
+  "the-tool-shop": {
+   "title": "The tool shop",
+   "materials": "Paper and a pencil.",
+   "setup": "You are the customer in a tool shop. You want to {job}.",
+   "say": "Your child is the seller and must ask first: \"How heavy? How far? How quick? How careful?\" Then your child draws the tool and marks the hand side and the load side. Ask, \"Could I have a stronger one? Is that better?\" For you: {ans}. Ask, \"What does the customer pay in way or time?\" Then swap.",
+   "watch": [
+    {
+     "see": "Asks before offering.",
+     "means": "Your child starts with the job.",
+     "next": "Ask, \"Which question helped you most?\""
+    },
+    {
+     "see": "Sells the strongest tool each time.",
+     "means": "Strong sounds like good.",
+     "next": "As the customer, say, \"I turned the crank for an hour.\""
+    },
+    {
+     "see": "Draws a tool that nobody has seen.",
+     "means": "That is good: it is how tools begin.",
+     "next": "Ask, \"How would you test it with cardboard?\""
+    }
+   ],
+   "safety": "This is talking and drawing only. No cords are used, and nobody goes near a hot radiator."
+  }
+ },
+ "lines": {
+  "shp": "Leave out rubbing. How many times does it multiply the push? Tap one. Then tap the check mark.",
+  "shp.why": "Compare the way of the hand with the way of the load.",
+  "shp.ramp": "For a ramp, divide its length by its height.",
+  "shp.lever": "For a lever, divide the side of the hand by the side of the load.",
+  "shp.rope": "For a hoist, count the rope parts that hold the load.",
+  "shp.wheel": "For a wheel on an axle, divide the wide part by the thin part.",
+  "job": "A builder must choose a tool. What does the job ask for most? Tap one. Then tap the check mark.",
+  "job.f": "It hardly has to move, but it resists hard, so a high number helps.",
+  "job.q": "The load is light. Reach and touch count, so a low number is right.",
+  "job.d": "The pull may stay as it is. It just has to point another way.",
+  "tml.nut": "Why does nobody pick up salad with a nutcracker? Tap one. Then tap the check mark.",
+  "tml.nut.why": "Salad is light and wide, so it needs reach and a soft touch.",
+  "tml.slow": "Why do the workers hate it? Tap one. Then tap the check mark.",
+  "tml.slow.why": "200 times the force means 200 times the way.",
+  "tml.beam": "Which number is the least that will do, without rubbing? Tap one. Then tap the check mark.",
+  "tml.beam.why": "500 divided by 50 is 10. With rubbing the builder takes a bit more.",
+  "tml.real": "What is right? Tap one. Then tap the check mark.",
+  "tml.real.why": "The shape gives the best case, and the test gives the real one.",
+  "tml.work": "What part of the work do you save? Tap one. Then tap the check mark.",
+  "tml.work.why": "It takes a fifth of the force over five times the way.",
+  "tml.chop": "What is the price? Tap one. Then tap the check mark.",
+  "tml.chop.why": "You gain way and pay with force.",
+  "tml.two": "Which ramp? Tap one. Then tap the check mark.",
+  "tml.two.why": "Light boxes do not need the high number, and the short way saves time.",
+  "tml.flag": "What is its number? Tap one. Then tap the check mark.",
+  "tml.flag.why": "The pull stays as large and only points down.",
+  "tml.grip": "What should it have? Tap one. Then tap the check mark.",
+  "tml.grip.why": "The wider the grip, the farther the hand goes round and the stronger the turn.",
+  "tml.door": "What if the handle sat close to the hinges? Tap one. Then tap the check mark.",
+  "tml.door.why": "With a short side for the hand, you move a little and must push hard."
+ }
+}

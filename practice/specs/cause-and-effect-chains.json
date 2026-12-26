@@ -1,0 +1,1011 @@
+{
+ "topic": "cause-and-effect-chains",
+ "understand": {
+  "chain": "a chain: one thing makes the next happen, and that one makes the next",
+  "far": "the first link can be far from the last; the middle links show how it got there",
+  "break": "take out one needed link, and the end does not come, unless something else leads to it",
+  "where": "so one can help at any link, not only at the first",
+  "after": "after is not because: ask how one leads to the other",
+  "shape": "not all is a chain: one cause can have many effects, and one effect many causes",
+  "back": "when the end has happened, the beginning may still have been another one"
+ },
+ "can": {
+  "stop": {
+   "claim": "recognize",
+   "does": "judges whether breaking a link stops the end"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "puts the links of a chain in order"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "finds missing links, other causes and mere coincidence"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds a chain with real things and changes one link"
+  },
+  "help": {
+   "claim": "transfer",
+   "does": "finds the best place to break a chain"
+  }
+ },
+ "errors": {
+  "forgets-the-link": {
+   "looks": "says the end still comes although a link is gone",
+   "suggests": "may look only at the first cause",
+   "next": "say the chain with so; stop at the gap"
+  },
+  "breaks-what-does-not-matter": {
+   "looks": "says the chain is broken by something that is no part of it",
+   "suggests": "any change may feel like a break",
+   "next": "ask: which link does that touch?"
+  },
+  "jumps-a-link": {
+   "looks": "names a link too far forward or back",
+   "suggests": "has the story, not the step",
+   "next": "touch one link after the other"
+  },
+  "turns-the-arrow": {
+   "looks": "takes the effect for the cause",
+   "suggests": "may go by the order of telling",
+   "next": "ask: which had to be there first?"
+  },
+  "not-a-link": {
+   "looks": "names something that is no part of the story",
+   "suggests": "may be guessing",
+   "next": "ask: how would that lead to the next thing?"
+  },
+  "after-is-because": {
+   "looks": "takes what came before for the cause",
+   "suggests": "a mistake that people of all ages make",
+   "next": "take the first thing away: does the second still happen?"
+  },
+  "one-cause-only": {
+   "looks": "stops at one cause",
+   "suggests": "the last push is the easiest to see",
+   "next": "ask: would that alone have done it?"
+  },
+  "wrong-place-to-help": {
+   "looks": "helps where it changes nothing for long",
+   "suggests": "goes for what is nearest",
+   "next": "ask: will it come back?"
+  },
+  "breaks-the-wrong-link": {
+   "looks": "takes away something that would be there anyway",
+   "suggests": "mixes a cause with what is near it",
+   "next": "ask: does that need the first link?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the links backward",
+   "suggests": "may read from the end",
+   "next": "ask: which one could happen with nothing before it?"
+  },
+  "swaps-two-steps": {
+   "looks": "swaps two links",
+   "suggests": "close",
+   "next": "put so between them and listen"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-it-still-happen",
+   "can": "stop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "stop",
+    "groups": {
+     "x": "no, the chain is broken",
+     "y": "yes, it still happens"
+    },
+    "items": [
+     {
+      "t": "The tap drips, the tub fills up, the floor gets wet. Dad pulls the plug.",
+      "g": "x",
+      "e": {
+       "y": "forgets-the-link"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Seeds get rain, plants grow, bees come. The seeds stay in their bag.",
+      "g": "x",
+      "e": {
+       "y": "forgets-the-link"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The gate is open, the goat walks out, the lettuce is eaten. Ana shuts the gate in time.",
+      "g": "x",
+      "e": {
+       "y": "forgets-the-link"
+      }
+     },
+     {
+      "t": "The ball hits the cup, the cup tips over, the map gets wet. The cup is empty.",
+      "g": "x",
+      "e": {
+       "y": "forgets-the-link"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "It snows, the road is blocked, the bus stays away. A plow keeps the road clear all day.",
+      "g": "x",
+      "e": {
+       "y": "forgets-the-link"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The alarm rings, Leo gets up, Leo feeds the cat. The clock's battery is dead.",
+      "g": "x",
+      "e": {
+       "y": "forgets-the-link"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A dog barks, the baby wakes up, the baby cries. The dog sleeps at a neighbor's tonight.",
+      "g": "x",
+      "e": {
+       "y": "forgets-the-link"
+      }
+     },
+     {
+      "t": "The wind blows, the kite climbs, people look up. The kite is still in its box.",
+      "g": "x",
+      "e": {
+       "y": "forgets-the-link"
+      }
+     },
+     {
+      "t": "Milk stands in the sun, it turns sour, the cook throws it out. Ben puts it back in the cold at once.",
+      "g": "x",
+      "e": {
+       "y": "forgets-the-link"
+      }
+     },
+     {
+      "t": "The line of blocks falls, the last block rings the bell. Mia takes out three blocks in the middle.",
+      "g": "x",
+      "e": {
+       "y": "forgets-the-link"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The river rises, the bridge is closed, the market is empty. The new bridge is far too high for the water.",
+      "g": "x",
+      "e": {
+       "y": "forgets-the-link"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Kim tells Lou, Lou tells Max, Max brings a cake. Lou forgets to tell Max.",
+      "g": "x",
+      "e": {
+       "y": "forgets-the-link"
+      }
+     },
+     {
+      "t": "Leaves block the drain, water stands in the yard, the ball floats off. A neighbor rakes the leaves first.",
+      "g": "x",
+      "e": {
+       "y": "forgets-the-link"
+      }
+     },
+     {
+      "t": "The lamp goes out, nobody sees the step, Tom trips. Tom carries a flashlight.",
+      "g": "x",
+      "e": {
+       "y": "forgets-the-link"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A button falls off, the coat stays open, Ida gets cold. Grandpa sews the button on.",
+      "g": "x",
+      "e": {
+       "y": "forgets-the-link"
+      }
+     },
+     {
+      "t": "The bread is gone, Raj goes to the shop, he meets Zoe there. A new loaf was in the cupboard.",
+      "g": "x",
+      "e": {
+       "y": "forgets-the-link"
+      }
+     },
+     {
+      "t": "The tap drips, the tub fills up, the floor gets wet. Dad paints the wall blue.",
+      "g": "y",
+      "e": {
+       "x": "breaks-what-does-not-matter"
+      }
+     },
+     {
+      "t": "The gate is open, the goat walks out, the lettuce is eaten. Ana shuts the window.",
+      "g": "y",
+      "e": {
+       "x": "breaks-what-does-not-matter"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The ball hits the cup, the cup tips over, the map gets wet. The ball was red, not blue.",
+      "g": "y",
+      "e": {
+       "x": "breaks-what-does-not-matter"
+      }
+     },
+     {
+      "t": "It snows, the road is blocked, the bus stays away. The driver has a new hat.",
+      "g": "y",
+      "e": {
+       "x": "breaks-what-does-not-matter"
+      }
+     },
+     {
+      "t": "The dog barks and the phone rings, the baby wakes up. The dog is away, but the phone rings.",
+      "g": "y",
+      "e": {
+       "x": "breaks-what-does-not-matter"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A dog barks, the baby wakes up, the baby cries. The cat has gone out.",
+      "g": "y",
+      "e": {
+       "x": "breaks-what-does-not-matter"
+      }
+     },
+     {
+      "t": "The wind blows, the kite climbs, people look up. The string is white, not green.",
+      "g": "y",
+      "e": {
+       "x": "breaks-what-does-not-matter"
+      }
+     },
+     {
+      "t": "Milk stands in the sun, it turns sour, the cook throws it out. Ben turns the carton around.",
+      "g": "y",
+      "e": {
+       "x": "breaks-what-does-not-matter"
+      }
+     },
+     {
+      "t": "The line of blocks falls, the last block rings the bell. Mia takes away a block that lies beside the line.",
+      "g": "y",
+      "e": {
+       "x": "breaks-what-does-not-matter"
+      }
+     },
+     {
+      "t": "The river rises, the bridge is closed, the market is empty. It rains on the hills again.",
+      "g": "y",
+      "e": {
+       "x": "breaks-what-does-not-matter"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Kim tells Lou, Lou tells Max, Max brings a cake. Kim forgets to tell Ann.",
+      "g": "y",
+      "e": {
+       "x": "breaks-what-does-not-matter"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Leaves block the drain, water stands in the yard, the ball floats off. A neighbor rakes them the day after.",
+      "g": "y",
+      "e": {
+       "x": "breaks-what-does-not-matter"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Two hoses fill one pool, the pool runs over, the grass is wet. One hose is shut off, the other runs all night.",
+      "g": "y",
+      "e": {
+       "x": "breaks-what-does-not-matter"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A button falls off, the coat stays open, Ida gets cold. Grandpa finds the button in spring.",
+      "g": "y",
+      "e": {
+       "x": "breaks-what-does-not-matter"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The bread is gone, Raj goes to the shop, he meets Zoe there. Raj takes his blue bag along.",
+      "g": "y",
+      "e": {
+       "x": "breaks-what-does-not-matter"
+      }
+     },
+     {
+      "t": "The sun comes out, the snow melts, the brook gets loud. The rooster does not crow today.",
+      "g": "y",
+      "e": {
+       "x": "breaks-what-does-not-matter"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "link-by-link",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "link1",
+      "steps": [
+       "Wind tears a poster off the wall.",
+       "The poster sails over the street.",
+       "It lands on a sleeping dog.",
+       "The dog jumps up and barks.",
+       "A man looks out of his window.",
+       "He sees that his bike lights are on."
+      ]
+     },
+     {
+      "id": "link2",
+      "steps": [
+       "Rain pours down in the hills.",
+       "The river gets high.",
+       "Water covers the low road.",
+       "The school bus has to turn around.",
+       "The children stay home.",
+       "The cook has soup left over."
+      ]
+     },
+     {
+      "id": "link3",
+      "steps": [
+       "The baker sleeps too long.",
+       "The dough rises for hours.",
+       "It pushes the lid off the bowl.",
+       "The lid rolls down the stairs.",
+       "Its clatter wakes the baker.",
+       "She laughs and makes a giant loaf."
+      ]
+     },
+     {
+      "id": "link4",
+      "steps": [
+       "The days get warm early.",
+       "The apple trees bloom.",
+       "Bees come to the flowers.",
+       "Small apples begin to grow.",
+       "The branches hang low.",
+       "The farmer props them up."
+      ]
+     },
+     {
+      "id": "link5",
+      "steps": [
+       "A squirrel buries a nut.",
+       "It forgets the place.",
+       "The nut sprouts in spring.",
+       "A small tree stands in the yard.",
+       "A bird builds a nest in it.",
+       "The family hears singing at dawn."
+      ]
+     },
+     {
+      "id": "link6",
+      "steps": [
+       "A button hangs by a thread.",
+       "It drops into the paint pot.",
+       "Paint splashes on the wall.",
+       "The painter turns the spot into a sun.",
+       "The neighbors want suns, too.",
+       "The whole street has suns."
+      ]
+     },
+     {
+      "id": "link7",
+      "steps": [
+       "Tariq loses a glove.",
+       "A girl hangs it on a fence.",
+       "People begin to hang lost things there.",
+       "The fence gets full.",
+       "The town puts up a box for lost things.",
+       "Tariq finds his glove in the box."
+      ]
+     },
+     {
+      "id": "link8",
+      "steps": [
+       "No rain falls for weeks.",
+       "The grass stops growing.",
+       "The sheep find little to eat.",
+       "The shepherd leads them to the hills.",
+       "The village grows quiet.",
+       "Hikers hear bells in the hills."
+      ]
+     },
+     {
+      "id": "link9",
+      "steps": [
+       "Workers finish a bridge.",
+       "People can cross the river.",
+       "More guests come to the small town.",
+       "The café needs more bread.",
+       "The baker hires a helper.",
+       "The helper moves into the empty house."
+      ]
+     },
+     {
+      "id": "link10",
+      "steps": [
+       "A sign says FREE BEARS, not PEARS.",
+       "People crowd around the farm.",
+       "The farmer comes out, puzzled.",
+       "He reads his own sign.",
+       "He paints a P over the B.",
+       "The crowd buys pears and laughs."
+      ]
+     },
+     {
+      "id": "link11",
+      "steps": [
+       "It gets very cold at night.",
+       "The pond freezes over.",
+       "The ducks cannot swim.",
+       "They walk to the farmyard.",
+       "The hens crowd into a corner.",
+       "The farmer finds an egg in his boot."
+      ]
+     },
+     {
+      "id": "link12",
+      "steps": [
+       "A goat chews on a rope.",
+       "The rope snaps.",
+       "The hay cart rolls down the hill.",
+       "It stops in the pond.",
+       "Ducks climb onto the hay.",
+       "A photo of the ducks is in the paper."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "look-for-the-link",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "chain",
+    "items": [
+     {
+      "id": "q1",
+      "show": "The rope was old. It broke. The boat drifted off. The fisher had to swim.",
+      "a": "The rope broke.",
+      "no": {
+       "The rope was old.": "jumps-a-link",
+       "The fisher swam.": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "Rain fell. The path got muddy. Skip ran on the path. The rug got dirty.",
+      "a": "Skip came inside.",
+      "no": {
+       "The sun came out.": "not-a-link",
+       "Rain fell again.": "not-a-link"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "The shop had no eggs. The baker made no cake. We ate plums at the party.",
+      "a": "No eggs in the shop",
+      "no": {
+       "No cake at the party": "jumps-a-link",
+       "Plums on the table": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "Every morning the rooster crows. Then the sun comes up.",
+      "a": "The rooster does not bring the sun.",
+      "no": {
+       "The rooster pulls the sun up.": "after-is-because",
+       "The sun waits until he has crowed.": "after-is-because"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "Ivy put on green socks. Then her team won.",
+      "a": "Play many games with and without.",
+      "no": {
+       "Wear them once more and see who wins.": "after-is-because",
+       "Ask the team whether it liked them.": "after-is-because"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "The more ice cream is sold in a town, the more people get sunburn.",
+      "a": "Sunny days",
+      "no": {
+       "Cold ice cream": "after-is-because",
+       "Red skin": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "The power went out. The lamps went dark, the fridge got warm and the clock stopped.",
+      "a": "One cause, three effects",
+      "no": {
+       "Three causes, one effect": "turns-the-arrow",
+       "A chain of four links": "jumps-a-link"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "The field was dry, the wind was strong and somebody left a campfire burning. Then the grass burned.",
+      "a": "Three causes, one effect",
+      "no": {
+       "One cause, three effects": "turns-the-arrow",
+       "Only the wind did it": "one-cause-only"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "Mud on the floor. Before that, Dad came in. Before that, he dug in the garden.",
+      "a": "He dug in the garden.",
+      "no": {
+       "Mud was on the floor.": "turns-the-arrow",
+       "He came in.": "jumps-a-link"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "Lia missed the bus, because she looked for her shoe, because the dog had taken it.",
+      "a": "With the dog",
+      "no": {
+       "With the bus": "turns-the-arrow",
+       "With Lia's walk": "not-a-link"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "The pump broke, so the fish tank got dirty, so the fish hid.",
+      "a": "Mend the pump.",
+      "no": {
+       "Scare the fish out.": "wrong-place-to-help",
+       "Buy more fish.": "wrong-place-to-help"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "Weeds take the water, the beans stay small, the soup is thin.",
+      "a": "Pull the weeds.",
+      "no": {
+       "Salt the soup.": "wrong-place-to-help",
+       "Paint the fence.": "not-a-link"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "A sign fell down. Nobody knew the way. Three cars turned into the farm. The farmer sold them all his plums.",
+      "a": "The farmer, by chance",
+      "no": {
+       "The sign painter, that day": "not-a-link",
+       "Nobody, since bad things only do harm": "jumps-a-link"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "Jo says: \"I spilled the milk, so the whole day went wrong.\" Her bike had a flat tire, too.",
+      "a": "No, that is another chain.",
+      "no": {
+       "Yes, it came after the milk.": "after-is-because",
+       "Yes, bad things pull others.": "after-is-because"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "A seed lay in dry sand for 100 years. Then rain came, and it grew.",
+      "a": "Water was the missing link.",
+      "no": {
+       "A hundred years were enough.": "after-is-because",
+       "Sand turned into soil at last.": "not-a-link"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "When the bell rings, the ducks come to the pond. Then for a week the bell rang, but no food was thrown. Now the ducks stay away.",
+      "a": "The food",
+      "no": {
+       "The bell": "after-is-because",
+       "The pond": "not-a-link"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "The snow melts, the river rises, the mill wheel turns faster.",
+      "a": "The wheel turns slowly in spring.",
+      "no": {
+       "The river flows uphill.": "not-a-link",
+       "The snow melts in summer.": "not-a-link"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "The cook dropped a pan. At that moment the lights went out.",
+      "a": "A broken wire under the pan",
+      "no": {
+       "The loud bang of the pan": "after-is-because",
+       "That both came at once": "after-is-because"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "Wolves were gone. Deer became many. They ate the young trees. Birds lost their nesting places.",
+      "a": "Fewer wolves, in the end fewer nests",
+      "no": {
+       "Wolves had built the nests for them.": "jumps-a-link",
+       "Birds had fed the wolves.": "turns-the-arrow"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "Max is late. He says: \"The bus was late.\" The bus was late because of a cow on the road.",
+      "a": "No, but there is a link before it.",
+      "no": {
+       "Yes, only the cow counts.": "one-cause-only",
+       "Yes, he should say nothing about it.": "not-a-link"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "The door was open, so the cat got out. The cat got out, so Mia ran after it. She found a kitten.",
+      "a": "She would not have found it that way.",
+      "no": {
+       "The kitten would not have been there.": "breaks-the-wrong-link",
+       "There would be no cat any more.": "breaks-the-wrong-link"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "Ida watered the plant each day. It turned yellow. She gave it still more water. It died.",
+      "a": "Is the water itself the cause?",
+      "no": {
+       "Is yellow a nice color for a leaf?": "not-a-link",
+       "Is my can large enough for more?": "wrong-place-to-help"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "Two friends quarreled. One was hungry and tired, the other had just lost a game.",
+      "a": "Several things came together.",
+      "no": {
+       "The hungry one did it.": "one-cause-only",
+       "The game did it all.": "one-cause-only"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "A tower of blocks fell when the tenth block was put on. Two blocks at the bottom stood crooked.",
+      "a": "Crooked blocks and one more load",
+      "no": {
+       "Only the tenth block": "one-cause-only",
+       "The number ten": "after-is-because"
+      }
+     },
+     {
+      "id": "q25",
+      "show": "Birds fly low. Then it rains.",
+      "a": "What leads from one to the other",
+      "no": {
+       "How many birds there were that day": "after-is-because",
+       "What color the birds had when they flew": "not-a-link"
+      }
+     },
+     {
+      "id": "q26",
+      "show": "The class wrote to the town. The town put up a light. Now people cross the street more safely.",
+      "a": "The letter",
+      "no": {
+       "The light": "jumps-a-link",
+       "The safe street": "jumps-a-link"
+      }
+     },
+     {
+      "id": "q27",
+      "show": "Oil the hinge, and the door stops squeaking. The baby then sleeps on.",
+      "a": "There is no squeak to wake it.",
+      "no": {
+       "Oil smells good to babies.": "jumps-a-link",
+       "The door is prettier now.": "not-a-link"
+      }
+     },
+     {
+      "id": "q28",
+      "show": "\"If I step on a crack, it will rain,\" says Bo. He steps on one. It rains.",
+      "a": "Step on cracks on many days.",
+      "no": {
+       "Never step on one again.": "after-is-because",
+       "Tell everybody that it works.": "after-is-because"
+      }
+     },
+     {
+      "id": "q29",
+      "show": "The lake froze, so the ferry stopped, so the island ran out of flour.",
+      "a": "Store more flour in the fall.",
+      "no": {
+       "Paint the ferry a bright color.": "not-a-link",
+       "Wait until the lake is frozen.": "wrong-place-to-help"
+      }
+     },
+     {
+      "id": "q30",
+      "show": "A chain says: A makes B, B makes C. Today C happened.",
+      "a": "No, C may have another cause.",
+      "no": {
+       "Yes, chains mean that.": "one-cause-only",
+       "No, C comes before A.": "turns-the-arrow"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-book-line",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ch": "take out two or three neighbors in the middle, until the gap is wider than a book is tall",
+      "r": "the falling stops at the gap",
+      "c": "a shorter gap: can the push still get across?"
+     },
+     {
+      "ch": "put a wide box that stands firmly in the middle",
+      "r": "the falling mostly stops there, since the push is too weak",
+      "c": "put it at the start: what happens now?"
+     },
+     {
+      "ch": "let two lines meet at one book",
+      "r": "the last part falls whichever line you start",
+      "c": "take a book out of one line: does the end still fall?"
+     }
+    ]
+   },
+   "materials": "eight or more thin books or empty boxes that stand by themselves | a spoon at the end of the line",
+   "setup": "on the floor: stand them up in a line, a hand apart, so that the last one falls on the spoon",
+   "ask": "your child tells the chain before it starts: this makes that fall | push the first one | then change one thing: {ch} | ask before: how far will it go now? | try it | usual result: {r} | next: {c} | ask: what is needed for the end to come?",
+   "watch": [
+    {
+     "see": "points at the link where it will stop",
+     "means": "sees the chain and not only its start",
+     "next": "ask: where else could you stop it?"
+    },
+    {
+     "see": "says that the first push does it all",
+     "means": "forgets the middle",
+     "next": "take out one and push again"
+    },
+    {
+     "see": "is surprised by the result",
+     "means": "the best moment",
+     "next": "ask: what did you think would happen, and what was different?"
+    },
+    {
+     "see": "builds longer and longer",
+     "means": "fine",
+     "next": "ask: which spot is the weakest?"
+    }
+   ],
+   "safety": "on the floor, no heavy books and none falling from a table; fingers out of the line | no small blocks or dominoes if a child under 3 or one who mouths things is near"
+  },
+  {
+   "id": "where-would-you-help",
+   "can": "help",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Mornings are a rush, so the lunch is forgotten, so Ben is hungry, so he is cross in the afternoon.",
+      "a": "pack the lunch in the evening; keep a snack at school; get up a bit sooner",
+      "w": "telling Ben not to be cross: he is still hungry"
+     },
+     {
+      "p": "The bird feeder hangs low, so squirrels empty it, so no birds come, so Grandma is sad.",
+      "a": "hang it on a thin wire far from branches; put out squirrel food somewhere else",
+      "w": "buying more seed: the squirrels get it, too"
+     },
+     {
+      "p": "The pencil is not put back, so nobody finds one, so the list is not written, so the milk is forgotten.",
+      "a": "tie a pencil to the list; keep three in one cup; tell the list to a phone",
+      "w": "being angry about the milk"
+     },
+     {
+      "p": "It rains, so the path floods, so people walk through the flower bed, so the flowers are flat.",
+      "a": "lay stones on the path; dig a small ditch; put a string fence at the bed",
+      "w": "planting new flowers again and again"
+     }
+    ]
+   },
+   "materials": "paper strips and tape, or a drawn chain",
+   "setup": "read it: {p} | your child writes each link on a strip and joins them to rings",
+   "ask": "ask at each ring: could we break it here? how? | find ideas for at least two rings | some ideas: {a} | an idea that does not help for long: {w} | choose the best place, tear that ring open and say why there | ask: which link can nobody change? | then a chain from your own week, something small",
+   "watch": [
+    {
+     "see": "finds more than one place",
+     "means": "sees that the first cause is not the only place",
+     "next": "ask: which is the cheapest? which lasts longest?"
+    },
+    {
+     "see": "wants to change the first link only",
+     "means": "a common thought",
+     "next": "ask: and if we cannot? nobody can stop the rain"
+    },
+    {
+     "see": "blames somebody",
+     "means": "chains often get told that way",
+     "next": "ask: what could be changed so that it does not happen to anybody?"
+    },
+    {
+     "see": "asks whether it is really because of that",
+     "means": "an excellent question",
+     "next": "ask: what else could have led there?"
+    }
+   ],
+   "safety": "if something painful from home or school comes up, listen and thank your child, and do not use it as practice"
+  }
+ ],
+ "left_out": {
+  "causes in a story, and which made which": "cause-and-effect-in-plots",
+  "if-then rules": "if-then-statements",
+  "a chain with fire, falls or being hurt": "harmless chains do the same"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Post_hoc_ergo_propter_hoc"
+ ],
+ "lines": {
+  "stop": "somebody steps in. does the last thing still happen?",
+  "stop.x": "a link that is needed is gone, and nothing else in the story leads to the end",
+  "stop.y": "the links that lead to the end are all still there",
+  "stop.r1": "the water runs off, so the tub does not fill up",
+  "stop.r2": "no plants, so no flowers for the bees",
+  "stop.r4": "the cup still falls, but nothing is in it",
+  "stop.r5": "the snow falls, but the road is open",
+  "stop.r6": "no ring, and the story gives no other way to wake him",
+  "stop.r10": "the push cannot jump the gap",
+  "stop.r11": "the river rises, and people can still cross",
+  "stop.r14": "the lamp is out, but he sees the step",
+  "stop.r18": "the window is no part of the chain",
+  "stop.r21": "two things could wake the baby, and one is left",
+  "stop.r26": "more rain only makes the river higher",
+  "stop.r27": "Ann is not in the chain",
+  "stop.r28": "too late: it has happened by then",
+  "stop.r29": "it takes longer, but one hose is enough",
+  "stop.r30": "spring is too late for that cold day",
+  "stop.r32": "the rooster does not make the sun come out",
+  "chain.q1": "what made the boat drift off, right before?",
+  "chain.q1.why": "the old rope is one link farther back",
+  "chain.q2": "which link is missing between the last two?",
+  "chain.q2.why": "a dog on the path does not dirty a rug until it comes in",
+  "chain.q3": "what is the first cause that the story tells?",
+  "chain.q3.why": "go back link by link until the story gives no earlier one",
+  "chain.q4": "what is true?",
+  "chain.q4.why": "take the rooster away: the sun comes up all the same",
+  "chain.q5": "how could one test whether the socks did it?",
+  "chain.q5.why": "one time proves nothing; compare many times",
+  "chain.q6": "what is behind both?",
+  "chain.q6.why": "one cause, two effects: sunshine sells ice cream and burns skin",
+  "chain.q7": "what does this picture look like?",
+  "chain.q7.why": "the dark lamp did not stop the clock",
+  "chain.q8": "what does this picture look like?",
+  "chain.q8.why": "with one of them missing, it may not have happened",
+  "chain.q9": "tell it forward: what comes first?",
+  "chain.q9.why": "the story was told backward",
+  "chain.q10": "where did it begin?",
+  "chain.q10.why": "follow each because one step back",
+  "chain.q11": "a helper wants to see the fish again soon. which link comes first?",
+  "chain.q11.why": "the dirt comes back as long as the pump is broken",
+  "chain.q12": "where can the gardener break the chain?",
+  "chain.q12.why": "then the beans get the water",
+  "chain.q13": "who was helped by the fallen sign?",
+  "chain.q13.why": "a chain can lead from bad luck to good luck",
+  "chain.q14": "did the milk make the tire flat?",
+  "chain.q14.why": "nothing leads from the milk to the tire",
+  "chain.q15": "why did it grow just then?",
+  "chain.q15.why": "the seed was ready; the last cause was the rain",
+  "chain.q16": "what did the ducks really come for?",
+  "chain.q16.why": "the bell only told them of the food",
+  "chain.q17": "what if there is little snow this winter?",
+  "chain.q17.why": "less at the start, less at the end",
+  "chain.q18": "what would show that the pan did it?",
+  "chain.q18.why": "one needs a link between the two, and not just the same moment",
+  "chain.q19": "what did the birds have to do with wolves?",
+  "chain.q19.why": "the two are three links apart",
+  "chain.q20": "is what Max says wrong?",
+  "chain.q20.why": "the nearest cause and an earlier cause can both be true",
+  "chain.q21": "if the door had been shut, what is sure?",
+  "chain.q21.why": "the kitten was there anyway; only her way to it is gone",
+  "chain.q22": "what should she have asked?",
+  "chain.q22.why": "too much water can harm roots; then more of it makes things worse",
+  "chain.q23": "what is the fairest reading?",
+  "chain.q23.why": "most quarrels have more than one cause",
+  "chain.q24": "which is the best answer to why?",
+  "chain.q24.why": "the last push is easy to see; the weak spot was there before",
+  "chain.q25": "what do you need to know before you say that birds bring rain?",
+  "chain.q25.why": "coming before is not enough; how should it work?",
+  "chain.q26": "which link did the class make itself?",
+  "chain.q26.why": "the first link was theirs, and the rest came of it",
+  "chain.q27": "why does oil help the baby to sleep?",
+  "chain.q27.why": "without the middle link it sounds like magic",
+  "chain.q28": "what should he try next?",
+  "chain.q28.why": "count the times it does not rain, too",
+  "chain.q29": "what would help the island next winter?",
+  "chain.q29.why": "one can break a chain at its end, too, when the start cannot be changed",
+  "chain.q30": "must A have happened?",
+  "chain.q30.why": "wet grass can come from rain or from a hose",
+  "link1": "what leads to what? the story begins with a gust of wind",
+  "link1.why": "tell it with the word so between the parts; each thing has to be there before it can make the next one happen",
+  "link2": "what leads to what? the story begins with heavy rain in the hills",
+  "link2.why": "tell it with the word so between the parts; each thing has to be there before it can make the next one happen",
+  "link3": "what leads to what? the story begins with a sleepy baker",
+  "link3.why": "tell it with the word so between the parts; each thing has to be there before it can make the next one happen",
+  "link4": "what leads to what? the story begins with a warm spring",
+  "link4.why": "tell it with the word so between the parts; each thing has to be there before it can make the next one happen",
+  "link5": "what leads to what? the story begins with a squirrel",
+  "link5.why": "tell it with the word so between the parts; each thing has to be there before it can make the next one happen",
+  "link6": "what leads to what? the story begins with a loose button",
+  "link6.why": "tell it with the word so between the parts; each thing has to be there before it can make the next one happen",
+  "link7": "what leads to what? the story begins with a lost glove",
+  "link7.why": "tell it with the word so between the parts; each thing has to be there before it can make the next one happen",
+  "link8": "what leads to what? the story begins with a dry summer",
+  "link8.why": "tell it with the word so between the parts; each thing has to be there before it can make the next one happen",
+  "link9": "what leads to what? the story begins with a new bridge",
+  "link9.why": "tell it with the word so between the parts; each thing has to be there before it can make the next one happen",
+  "link10": "what leads to what? the story begins with a spelling mistake",
+  "link10.why": "tell it with the word so between the parts; each thing has to be there before it can make the next one happen",
+  "link11": "what leads to what? the story begins with a cold night",
+  "link11.why": "tell it with the word so between the parts; each thing has to be there before it can make the next one happen",
+  "link12": "what leads to what? the story begins with a curious goat",
+  "link12.why": "tell it with the word so between the parts; each thing has to be there before it can make the next one happen"
+ }
+}

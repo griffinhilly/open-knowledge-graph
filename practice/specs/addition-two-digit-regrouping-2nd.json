@@ -1,0 +1,717 @@
+{
+ "topic": "addition-two-digit-regrouping-2nd",
+ "understand": {
+  "little": "the little number above the tens says how many new tens the ones have made",
+  "one digit": "each place holds one digit, so ten ones go over as one ten",
+  "more": "with three numbers the ones can make two new tens",
+  "same": "the total does not change, it is only packed in another way"
+ },
+ "can": {
+  "write": {
+   "claim": "produce",
+   "does": "adds two numbers whose ones make a new ten"
+  },
+  "little": {
+   "claim": "recognize",
+   "does": "says how many tens go over with three numbers"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "tells every step of the written sum and why"
+  },
+  "limit": {
+   "claim": "transfer",
+   "does": "finds how large the little number can get"
+  }
+ },
+ "errors": {
+  "forgets-the-new-ten": {
+   "looks": "ten too few: 47 + 35 is 72",
+   "suggests": "may write the ones and leave the new ten out",
+   "next": "add only the ones: is there a full ten in them? where did it go?"
+  },
+  "writes-both-digits": {
+   "looks": "writes both digits of the ones: 47 + 35 is 712",
+   "suggests": "may put all 12 ones in the ones place",
+   "next": "ask: how many tens are in those 12 ones?"
+  },
+  "other-sum": {
+   "looks": "adds where the sign says minus, or takes away where it says plus",
+   "suggests": "may have read past the sign",
+   "next": "point to the sign and say aloud what it asks"
+  },
+  "sees-a-ten-too-soon": {
+   "looks": "sees a new ten where the ones make nine or fewer",
+   "suggests": "may look at the tens, or expect a new ten every time",
+   "next": "cover the tens and add only the ones"
+  },
+  "misses-the-new-ten": {
+   "looks": "does not see that the ones make ten or more",
+   "suggests": "may add only two of the three ones",
+   "next": "cover the tens; add the ones two at a time"
+  },
+  "one-ten-too-many": {
+   "looks": "says 2 where the ones make fewer than twenty",
+   "suggests": "may have added wrong, or counted three numbers as two tens",
+   "next": "ring ten ones: is there another full ten?"
+  },
+  "thinks-it-is-always-one": {
+   "looks": "says 1 where the ones make twenty or more",
+   "suggests": "may think that the little number is always 1",
+   "next": "ring the full tens in the ones: how many rings?"
+  }
+ },
+ "lines": {
+  "little": "Add these three. How many tens go over from the ones?",
+  "little.n01": "9 + 5 + 8 = 22: two full tens go over",
+  "little.n02": "9 + 6 + 7 = 22: two full tens go over",
+  "little.n03": "5 + 2 + 1 = 8: no full ten, so nothing goes over",
+  "little.n04": "8 + 6 + 9 = 23: two full tens go over",
+  "little.n05": "3 + 1 + 3 = 7: no full ten, so nothing goes over",
+  "little.n06": "3 + 6 + 5 = 14: one full ten goes over",
+  "little.n07": "7 + 5 + 3 = 15: one full ten goes over",
+  "little.n08": "5 + 1 + 1 = 7: no full ten, so nothing goes over",
+  "little.n09": "3 + 4 + 1 = 8: no full ten, so nothing goes over",
+  "little.n10": "4 + 3 + 2 = 9: no full ten, so nothing goes over",
+  "little.n11": "4 + 1 + 2 = 7: no full ten, so nothing goes over",
+  "little.n12": "1 + 4 + 3 = 8: no full ten, so nothing goes over",
+  "little.n13": "9 + 8 + 6 = 23: two full tens go over",
+  "little.n14": "9 + 9 + 4 = 22: two full tens go over",
+  "little.n15": "9 + 6 + 5 = 20: two full tens go over",
+  "little.n16": "9 + 6 + 7 = 22: two full tens go over",
+  "little.n17": "5 + 6 + 7 = 18: one full ten goes over",
+  "little.n18": "6 + 5 + 8 = 19: one full ten goes over",
+  "little.n19": "3 + 4 + 2 = 9: no full ten, so nothing goes over",
+  "little.n20": "9 + 7 + 7 = 23: two full tens go over",
+  "little.n21": "2 + 3 + 4 = 9: no full ten, so nothing goes over",
+  "little.n22": "1 + 4 + 2 = 7: no full ten, so nothing goes over",
+  "little.n23": "4 + 5 + 7 = 16: one full ten goes over",
+  "little.n24": "9 + 6 + 5 = 20: two full tens go over",
+  "little.n25": "2 + 3 + 2 = 7: no full ten, so nothing goes over",
+  "little.n26": "2 + 4 + 2 = 8: no full ten, so nothing goes over",
+  "little.n27": "6 + 9 + 6 = 21: two full tens go over",
+  "little.n28": "9 + 5 + 6 = 20: two full tens go over",
+  "little.n29": "6 + 3 + 2 = 11: one full ten goes over",
+  "little.n30": "3 + 5 + 1 = 9: no full ten, so nothing goes over",
+  "little.n31": "2 + 8 + 7 = 17: one full ten goes over",
+  "little.n32": "9 + 6 + 6 = 21: two full tens go over",
+  "little.n33": "9 + 6 + 9 = 24: two full tens go over",
+  "little.n34": "2 + 2 + 8 = 12: one full ten goes over",
+  "little.n35": "7 + 8 + 8 = 23: two full tens go over",
+  "little.n36": "8 + 5 + 4 = 17: one full ten goes over",
+  "little.n37": "8 + 8 + 3 = 19: one full ten goes over",
+  "little.n38": "5 + 2 + 5 = 12: one full ten goes over",
+  "little.n39": "1 + 2 + 6 = 9: no full ten, so nothing goes over",
+  "little.n40": "4 + 8 + 1 = 13: one full ten goes over",
+  "little.n41": "9 + 8 + 8 = 25: two full tens go over",
+  "little.n42": "6 + 4 + 6 = 16: one full ten goes over",
+  "little.n43": "2 + 8 + 5 = 15: one full ten goes over",
+  "little.n44": "3 + 4 + 2 = 9: no full ten, so nothing goes over",
+  "little.n45": "2 + 6 + 9 = 17: one full ten goes over"
+ },
+ "tasks": [
+  {
+   "id": "two-numbers-past-a-ten",
+   "can": "write",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     15,
+     79
+    ],
+    "b": [
+     15,
+     79
+    ],
+    "trades": [
+     1,
+     1
+    ],
+    "max": 99
+   },
+   "items": 8
+  },
+  {
+   "id": "how-big-is-the-little-number",
+   "can": "little",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "little",
+    "groups": {
+     "zero": "none",
+     "one": "1",
+     "two": "2"
+    },
+    "items": [
+     {
+      "t": "29 + 15 + 28",
+      "g": "two",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "one": "thinks-it-is-always-one"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "19 + 46 + 17",
+      "g": "two",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "one": "thinks-it-is-always-one"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "25 + 22 + 41",
+      "g": "zero",
+      "e": {
+       "one": "sees-a-ten-too-soon",
+       "two": "sees-a-ten-too-soon"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "28 + 16 + 29",
+      "g": "two",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "one": "thinks-it-is-always-one"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "33 + 41 + 23",
+      "g": "zero",
+      "e": {
+       "one": "sees-a-ten-too-soon",
+       "two": "sees-a-ten-too-soon"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "53 + 26 + 15",
+      "g": "one",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "two": "one-ten-too-many"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "57 + 15 + 13",
+      "g": "one",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "two": "one-ten-too-many"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "15 + 11 + 31",
+      "g": "zero",
+      "e": {
+       "one": "sees-a-ten-too-soon",
+       "two": "sees-a-ten-too-soon"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "43 + 44 + 11",
+      "g": "zero",
+      "e": {
+       "one": "sees-a-ten-too-soon",
+       "two": "sees-a-ten-too-soon"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "14 + 43 + 22",
+      "g": "zero",
+      "e": {
+       "one": "sees-a-ten-too-soon",
+       "two": "sees-a-ten-too-soon"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "14 + 51 + 12",
+      "g": "zero",
+      "e": {
+       "one": "sees-a-ten-too-soon",
+       "two": "sees-a-ten-too-soon"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "11 + 14 + 53",
+      "g": "zero",
+      "e": {
+       "one": "sees-a-ten-too-soon",
+       "two": "sees-a-ten-too-soon"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "29 + 28 + 36",
+      "g": "two",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "one": "thinks-it-is-always-one"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "19 + 29 + 14",
+      "g": "two",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "one": "thinks-it-is-always-one"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "49 + 16 + 25",
+      "g": "two",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "one": "thinks-it-is-always-one"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "19 + 16 + 27",
+      "g": "two",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "one": "thinks-it-is-always-one"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "55 + 26 + 17",
+      "g": "one",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "two": "one-ten-too-many"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "26 + 25 + 38",
+      "g": "one",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "two": "one-ten-too-many"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "23 + 34 + 42",
+      "g": "zero",
+      "e": {
+       "one": "sees-a-ten-too-soon",
+       "two": "sees-a-ten-too-soon"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "39 + 17 + 27",
+      "g": "two",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "one": "thinks-it-is-always-one"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "12 + 23 + 14",
+      "g": "zero",
+      "e": {
+       "one": "sees-a-ten-too-soon",
+       "two": "sees-a-ten-too-soon"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "21 + 24 + 12",
+      "g": "zero",
+      "e": {
+       "one": "sees-a-ten-too-soon",
+       "two": "sees-a-ten-too-soon"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "24 + 15 + 57",
+      "g": "one",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "two": "one-ten-too-many"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "39 + 16 + 15",
+      "g": "two",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "one": "thinks-it-is-always-one"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "32 + 13 + 42",
+      "g": "zero",
+      "e": {
+       "one": "sees-a-ten-too-soon",
+       "two": "sees-a-ten-too-soon"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "12 + 44 + 22",
+      "g": "zero",
+      "e": {
+       "one": "sees-a-ten-too-soon",
+       "two": "sees-a-ten-too-soon"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "26 + 39 + 16",
+      "g": "two",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "one": "thinks-it-is-always-one"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "19 + 15 + 56",
+      "g": "two",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "one": "thinks-it-is-always-one"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "26 + 53 + 12",
+      "g": "one",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "two": "one-ten-too-many"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "23 + 15 + 51",
+      "g": "zero",
+      "e": {
+       "one": "sees-a-ten-too-soon",
+       "two": "sees-a-ten-too-soon"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "12 + 18 + 17",
+      "g": "one",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "two": "one-ten-too-many"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "29 + 36 + 16",
+      "g": "two",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "one": "thinks-it-is-always-one"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "49 + 16 + 29",
+      "g": "two",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "one": "thinks-it-is-always-one"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "12 + 22 + 48",
+      "g": "one",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "two": "one-ten-too-many"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "47 + 18 + 28",
+      "g": "two",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "one": "thinks-it-is-always-one"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "28 + 45 + 24",
+      "g": "one",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "two": "one-ten-too-many"
+      },
+      "w": "n36"
+     },
+     {
+      "t": "18 + 48 + 13",
+      "g": "one",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "two": "one-ten-too-many"
+      },
+      "w": "n37"
+     },
+     {
+      "t": "35 + 32 + 25",
+      "g": "one",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "two": "one-ten-too-many"
+      },
+      "w": "n38"
+     },
+     {
+      "t": "11 + 52 + 16",
+      "g": "zero",
+      "e": {
+       "one": "sees-a-ten-too-soon",
+       "two": "sees-a-ten-too-soon"
+      },
+      "w": "n39"
+     },
+     {
+      "t": "14 + 28 + 31",
+      "g": "one",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "two": "one-ten-too-many"
+      },
+      "w": "n40"
+     },
+     {
+      "t": "39 + 38 + 18",
+      "g": "two",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "one": "thinks-it-is-always-one"
+      },
+      "w": "n41"
+     },
+     {
+      "t": "16 + 24 + 46",
+      "g": "one",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "two": "one-ten-too-many"
+      },
+      "w": "n42"
+     },
+     {
+      "t": "32 + 18 + 25",
+      "g": "one",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "two": "one-ten-too-many"
+      },
+      "w": "n43"
+     },
+     {
+      "t": "23 + 34 + 22",
+      "g": "zero",
+      "e": {
+       "one": "sees-a-ten-too-soon",
+       "two": "sees-a-ten-too-soon"
+      },
+      "w": "n44"
+     },
+     {
+      "t": "12 + 16 + 19",
+      "g": "one",
+      "e": {
+       "zero": "misses-the-new-ten",
+       "two": "one-ten-too-many"
+      },
+      "w": "n45"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "be-my-boss",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 38,
+      "b": 47,
+      "o": 15,
+      "r": 5,
+      "s": 85,
+      "w": 75,
+      "x": 715
+     },
+     {
+      "a": 56,
+      "b": 29,
+      "o": 15,
+      "r": 5,
+      "s": 85,
+      "w": 75,
+      "x": 715
+     },
+     {
+      "a": 27,
+      "b": 64,
+      "o": 11,
+      "r": 1,
+      "s": 91,
+      "w": 81,
+      "x": 811
+     },
+     {
+      "a": 45,
+      "b": 18,
+      "o": 13,
+      "r": 3,
+      "s": 63,
+      "w": 53,
+      "x": 513
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {a} and under it {b}, ones under ones | you hold the pencil, child gives the orders",
+   "ask": "say: I know nothing about adding; tell me what to write, one step after the other | do exactly what you hear, no more | if child says: carry the one, ask: where from? where to? what is it worth? | at the end ask: how can we be sure that it is right? | answer: {o} ones are 1 ten and {r} ones; {s}",
+   "watch": [
+    {
+     "see": "says: write {r}, and one ten goes over to the tens",
+     "means": "may know what the little 1 is",
+     "next": "ask: why not write {o} there?"
+    },
+    {
+     "see": "gives no order for the little 1",
+     "means": "may know it by hand and not say it",
+     "next": "go on without it, get {w}, and ask: can that be?"
+    },
+    {
+     "see": "lets you write {o} below the ones",
+     "means": "may not see that a place holds one digit",
+     "next": "read the answer aloud, {x}, and ask: can it be that much?"
+    },
+    {
+     "see": "starts with the tens",
+     "means": "that can work too",
+     "next": "do it, and see what has to be changed when the new ten comes"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "how-big-can-it-get",
+   "can": "limit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "two",
+      "m": 18,
+      "l": 1,
+      "ex": "19 + 29",
+      "s": 48
+     },
+     {
+      "k": "three",
+      "m": 27,
+      "l": 2,
+      "ex": "19 + 29 + 39",
+      "s": 87
+     },
+     {
+      "k": "four",
+      "m": 36,
+      "l": 3,
+      "ex": "19 + 29 + 19 + 19",
+      "s": 86
+     },
+     {
+      "k": "five",
+      "m": 45,
+      "l": 4,
+      "ex": "19 + 19 + 19 + 19 + 19",
+      "s": 95
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say: we add {k} numbers of two digits, one under the other",
+   "ask": "ask: what is the most that the ones can make? | ask: so what is the largest little number that can stand above the tens? how do you know that there is no larger one? | child writes a sum that shows it | answer: {k} nines make {m}, so {l} | such as {ex} = {s}",
+   "watch": [
+    {
+     "see": "takes 9 for every ones digit",
+     "means": "may see that no digit is larger than 9",
+     "next": "ask: and with one more number?"
+    },
+    {
+     "see": "tries sums until the number stops growing",
+     "means": "finds it too, but not why",
+     "next": "ask: which ones digit is the largest there is?"
+    },
+    {
+     "see": "says that it is always 1",
+     "means": "true for two numbers; with more it can be larger",
+     "next": "add 9 + 9 + 9: how many full tens?"
+    },
+    {
+     "see": "says 9",
+     "means": "may think of the largest digit, not of the new tens",
+     "next": "ask: how many full tens are in {m}?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one-digit number added past a ten": "regrouping-addition-trading-ones-for-tens",
+  "blocks, somebody else’s slips": "two-digit-addition-with-regrouping"
+ },
+ "sources": [
+  "https://iris.peabody.vanderbilt.edu/module/dbi2/cresource/q2/p07/",
+  "https://www.oise.utoronto.ca/robertson/blog/using-clinical-interviews-uncover-students-place-value-misconceptions-2022-08-29"
+ ]
+}

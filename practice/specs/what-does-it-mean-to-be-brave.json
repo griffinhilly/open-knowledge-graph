@@ -1,0 +1,823 @@
+{
+ "topic": "what-does-it-mean-to-be-brave",
+ "understand": {
+  "what": "most people call it brave when somebody is scared and still does something for a good reason",
+  "open": "is it brave, too, when one is not scared at all? people differ; Aristotle, a thinker in ancient Greece, called brave the one who fears the right things and in the right measure, between the coward and the rash one",
+  "dare": "a dare, a stunt or showing off is not what makes somebody brave; saying no to it can take courage",
+  "two": "fear has two voices: it may warn of real harm; then keep away and fetch a grown-up; or it is the jitters before something safe, and one may try in small steps",
+  "fetch": "fetching help is brave; a child never goes into danger to help somebody",
+  "small": "brave looks different for each person; nobody has to be brave today, and one may stop",
+  "never": "a child who could not say no, or kept quiet, was not a coward: it is never their fault"
+ },
+ "can": {
+  "why": {
+   "claim": "recognize",
+   "does": "tells brave from not scared and from a dare"
+  },
+  "voice": {
+   "claim": "recognize",
+   "does": "tells a warning from the jitters"
+  },
+  "steps": {
+   "claim": "produce",
+   "does": "cuts something scary but safe into small steps"
+  },
+  "fetch": {
+   "claim": "transfer",
+   "does": "fetches help instead of going into danger"
+  },
+  "open": {
+   "claim": "explain",
+   "does": "gives reasons on whether it is brave without fear"
+  }
+ },
+ "errors": {
+  "scared-is-not-brave": {
+   "looks": "thinks that somebody who shakes is not brave",
+   "suggests": "brave people often look calm in stories",
+   "next": "ask: what did they do, though they were scared? what for?"
+  },
+  "calm-taken-for-scared": {
+   "looks": "overlooks that nobody is scared in the story",
+   "suggests": "the thing would be scary for oneself",
+   "next": "look for a word that shows fear; is there one?"
+  },
+  "dare-looks-brave": {
+   "looks": "takes a dare or a show for bravery",
+   "suggests": "it is loud and looks bold",
+   "next": "ask: whom does it help? what if nobody were watching?"
+  },
+  "goes-on-in-spite-of-a-warning": {
+   "looks": "takes a real danger for the jitters",
+   "suggests": "has heard that one must get over fear",
+   "next": "ask: could somebody be hurt here, or does somebody want it kept quiet? who can help?"
+  },
+  "jitters-seen-as-danger": {
+   "looks": "takes something safe for a danger",
+   "suggests": "the stomach feels the same",
+   "next": "ask: what is the worst that could happen? could it hurt anybody? is there a touch you do not want, or a secret?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "scared-calm-or-showing-off",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "brave",
+    "groups": {
+     "b": "scared, and does it for a good reason",
+     "n": "is not scared at all",
+     "d": "a dare or showing off"
+    },
+    "items": [
+     {
+      "t": "Kim’s knees shake. She reads her poem aloud, for she wants to share it.",
+      "g": "b",
+      "e": {
+       "n": "scared-is-not-brave",
+       "d": "scared-is-not-brave"
+      }
+     },
+     {
+      "t": "Ben is afraid that they will laugh. He asks his question, because he wants to understand.",
+      "g": "b",
+      "e": {
+       "n": "scared-is-not-brave",
+       "d": "scared-is-not-brave"
+      }
+     },
+     {
+      "t": "Leo’s heart pounds. He tells his aunt that he broke the lamp.",
+      "g": "b",
+      "e": {
+       "n": "scared-is-not-brave",
+       "d": "scared-is-not-brave"
+      }
+     },
+     {
+      "t": "Ana is scared to tell. She tells her teacher that a boy keeps hitting her friend.",
+      "g": "b",
+      "e": {
+       "n": "scared-is-not-brave",
+       "d": "scared-is-not-brave"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Omar’s stomach hurts before the flu shot. He holds out his arm, to stay healthy.",
+      "g": "b",
+      "e": {
+       "n": "scared-is-not-brave",
+       "d": "scared-is-not-brave"
+      }
+     },
+     {
+      "t": "Ida is very shy. She goes over to the new girl, who sits alone.",
+      "g": "b",
+      "e": {
+       "n": "scared-is-not-brave",
+       "d": "scared-is-not-brave"
+      }
+     },
+     {
+      "t": "Tom fears that they will call him a baby. He says no to the climb and goes home.",
+      "g": "b",
+      "e": {
+       "n": "scared-is-not-brave",
+       "d": "scared-is-not-brave"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Zoe dreads the talk. She goes to her friend to say sorry.",
+      "g": "b",
+      "e": {
+       "n": "scared-is-not-brave",
+       "d": "scared-is-not-brave"
+      }
+     },
+     {
+      "t": "Raj is sick with nerves. He asks for help with reading, so as to get better at it.",
+      "g": "b",
+      "e": {
+       "n": "scared-is-not-brave",
+       "d": "scared-is-not-brave"
+      }
+     },
+     {
+      "t": "Mia is scared of the dark hall. She goes to wake Mom, for her brother is ill.",
+      "g": "b",
+      "e": {
+       "n": "scared-is-not-brave",
+       "d": "scared-is-not-brave"
+      }
+     },
+     {
+      "t": "Eva’s voice trembles. She says that it was not Sam, for she saw it.",
+      "g": "b",
+      "e": {
+       "n": "scared-is-not-brave",
+       "d": "scared-is-not-brave"
+      }
+     },
+     {
+      "t": "Kim loves the stage and cannot wait to read her poem.",
+      "g": "n",
+      "e": {
+       "b": "calm-taken-for-scared",
+       "d": "calm-taken-for-scared"
+      }
+     },
+     {
+      "t": "Ben asks questions all day long and thinks nothing of it.",
+      "g": "n",
+      "e": {
+       "b": "calm-taken-for-scared",
+       "d": "calm-taken-for-scared"
+      }
+     },
+     {
+      "t": "Leo pets his old dog, as he does each day.",
+      "g": "n",
+      "e": {
+       "b": "calm-taken-for-scared",
+       "d": "calm-taken-for-scared"
+      }
+     },
+     {
+      "t": "Ana has sung here a hundred times. She yawns and begins.",
+      "g": "n",
+      "e": {
+       "b": "calm-taken-for-scared",
+       "d": "calm-taken-for-scared"
+      }
+     },
+     {
+      "t": "Omar looks forward to the doctor with the funny ties.",
+      "g": "n",
+      "e": {
+       "b": "calm-taken-for-scared",
+       "d": "calm-taken-for-scared"
+      }
+     },
+     {
+      "t": "Ida chats with everybody on the bus. It is easy for her.",
+      "g": "n",
+      "e": {
+       "b": "calm-taken-for-scared",
+       "d": "calm-taken-for-scared"
+      }
+     },
+     {
+      "t": "Tom sleeps in the dark and likes it.",
+      "g": "n",
+      "e": {
+       "b": "calm-taken-for-scared",
+       "d": "calm-taken-for-scared"
+      }
+     },
+     {
+      "t": "Zoe calls her friend, as on every evening.",
+      "g": "n",
+      "e": {
+       "b": "calm-taken-for-scared",
+       "d": "calm-taken-for-scared"
+      }
+     },
+     {
+      "t": "Raj finds spiders pretty and watches one in its web.",
+      "g": "n",
+      "e": {
+       "b": "calm-taken-for-scared",
+       "d": "calm-taken-for-scared"
+      }
+     },
+     {
+      "t": "Mia hums as she walks through the dark hall.",
+      "g": "n",
+      "e": {
+       "b": "calm-taken-for-scared",
+       "d": "calm-taken-for-scared"
+      }
+     },
+     {
+      "t": "Eva is quite calm as she tells the class what she saw.",
+      "g": "n",
+      "e": {
+       "b": "calm-taken-for-scared",
+       "d": "calm-taken-for-scared"
+      }
+     },
+     {
+      "t": "Kim climbs the wall because the others shout: “Coward!”",
+      "g": "d",
+      "e": {
+       "b": "dare-looks-brave",
+       "n": "dare-looks-brave"
+      }
+     },
+     {
+      "t": "Ben balances on the fence, so that all look at him.",
+      "g": "d",
+      "e": {
+       "b": "dare-looks-brave",
+       "n": "dare-looks-brave"
+      }
+     },
+     {
+      "t": "Leo leaves his helmet off, for he wants to look cool.",
+      "g": "d",
+      "e": {
+       "b": "dare-looks-brave",
+       "n": "dare-looks-brave"
+      }
+     },
+     {
+      "t": "Ana goes higher up the tree, for a bet of two dollars.",
+      "g": "d",
+      "e": {
+       "b": "dare-looks-brave",
+       "n": "dare-looks-brave"
+      }
+     },
+     {
+      "t": "Omar runs across the street at red, for they said that he would not dare.",
+      "g": "d",
+      "e": {
+       "b": "dare-looks-brave",
+       "n": "dare-looks-brave"
+      }
+     },
+     {
+      "t": "Ida pokes a strange dog, because Max has told her to prove herself.",
+      "g": "d",
+      "e": {
+       "b": "dare-looks-brave",
+       "n": "dare-looks-brave"
+      }
+     },
+     {
+      "t": "Tom says a mean thing to the smallest boy, and looks around for applause.",
+      "g": "d",
+      "e": {
+       "b": "dare-looks-brave",
+       "n": "dare-looks-brave"
+      }
+     },
+     {
+      "t": "Zoe makes fun of the big boys, so that her friends clap.",
+      "g": "d",
+      "e": {
+       "b": "dare-looks-brave",
+       "n": "dare-looks-brave"
+      }
+     },
+     {
+      "t": "Raj stays out in the thunderstorm, to have something to brag about.",
+      "g": "d",
+      "e": {
+       "b": "dare-looks-brave",
+       "n": "dare-looks-brave"
+      }
+     },
+     {
+      "t": "Mia goes onto the thin ice, as they said that she never would.",
+      "g": "d",
+      "e": {
+       "b": "dare-looks-brave",
+       "n": "dare-looks-brave"
+      }
+     },
+     {
+      "t": "Eva throws a stone at a window, while the others count to three.",
+      "g": "d",
+      "e": {
+       "b": "dare-looks-brave",
+       "n": "dare-looks-brave"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-warning-or-the-jitters",
+   "can": "voice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "voice",
+    "groups": {
+     "w": "a warning: keep away, get a grown-up",
+     "j": "the jitters: this is safe"
+    },
+    "items": [
+     {
+      "t": "A dog growls behind a broken fence.",
+      "g": "w",
+      "e": {
+       "j": "goes-on-in-spite-of-a-warning"
+      },
+      "w": "dog"
+     },
+     {
+      "t": "Somebody online asks for your address.",
+      "g": "w",
+      "e": {
+       "j": "goes-on-in-spite-of-a-warning"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The others want to go onto the frozen pond.",
+      "g": "w",
+      "e": {
+       "j": "goes-on-in-spite-of-a-warning"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A friend wants you to jump off the shed roof.",
+      "g": "w",
+      "e": {
+       "j": "goes-on-in-spite-of-a-warning"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "You smell smoke in the hallway.",
+      "g": "w",
+      "e": {
+       "j": "goes-on-in-spite-of-a-warning"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "You are in the lake, and you hear thunder.",
+      "g": "w",
+      "e": {
+       "j": "goes-on-in-spite-of-a-warning"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Big boys wait at the gate and want your money.",
+      "g": "w",
+      "e": {
+       "j": "goes-on-in-spite-of-a-warning"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A friend has found pills and wants to try one.",
+      "g": "w",
+      "e": {
+       "j": "goes-on-in-spite-of-a-warning"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Somebody in a car calls you over.",
+      "g": "w",
+      "e": {
+       "j": "goes-on-in-spite-of-a-warning"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A wire hangs down over the path after a storm.",
+      "g": "w",
+      "e": {
+       "j": "goes-on-in-spite-of-a-warning"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Your friends want to cross the train tracks.",
+      "g": "w",
+      "e": {
+       "j": "goes-on-in-spite-of-a-warning"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The tall ladder wobbles, and they call: go on up!",
+      "g": "w",
+      "e": {
+       "j": "goes-on-in-spite-of-a-warning"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The river is high and fast after the rain.",
+      "g": "w",
+      "e": {
+       "j": "goes-on-in-spite-of-a-warning"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "You find something that looks like a gun.",
+      "g": "w",
+      "e": {
+       "j": "goes-on-in-spite-of-a-warning"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "An older child says: drink this, and tell nobody.",
+      "g": "w",
+      "e": {
+       "j": "goes-on-in-spite-of-a-warning"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A grown-up you like says: tell nobody what we did.",
+      "g": "w",
+      "e": {
+       "j": "goes-on-in-spite-of-a-warning"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "It is your turn to read aloud.",
+      "g": "j",
+      "e": {
+       "w": "jitters-seen-as-danger"
+      }
+     },
+     {
+      "t": "You would like to ask the librarian something.",
+      "g": "j",
+      "e": {
+       "w": "jitters-seen-as-danger"
+      }
+     },
+     {
+      "t": "It is your first day in the new class.",
+      "g": "j",
+      "e": {
+       "w": "jitters-seen-as-danger"
+      }
+     },
+     {
+      "t": "You are about to play the piano for six guests.",
+      "g": "j",
+      "e": {
+       "w": "jitters-seen-as-danger"
+      }
+     },
+     {
+      "t": "You want to say sorry to your friend.",
+      "g": "j",
+      "e": {
+       "w": "jitters-seen-as-danger"
+      }
+     },
+     {
+      "t": "You know nobody at the party yet.",
+      "g": "j",
+      "e": {
+       "w": "jitters-seen-as-danger"
+      }
+     },
+     {
+      "t": "You put up your hand and may be wrong.",
+      "g": "j",
+      "e": {
+       "w": "jitters-seen-as-danger"
+      }
+     },
+     {
+      "t": "You would like to ask whether you may join in.",
+      "g": "j",
+      "e": {
+       "w": "jitters-seen-as-danger"
+      }
+     },
+     {
+      "t": "You have one line in the school play.",
+      "g": "j",
+      "e": {
+       "w": "jitters-seen-as-danger"
+      }
+     },
+     {
+      "t": "You order your own juice at the counter.",
+      "g": "j",
+      "e": {
+       "w": "jitters-seen-as-danger"
+      }
+     },
+     {
+      "t": "You show your drawing to the class.",
+      "g": "j",
+      "e": {
+       "w": "jitters-seen-as-danger"
+      }
+     },
+     {
+      "t": "You hand in a library book one day late.",
+      "g": "j",
+      "e": {
+       "w": "jitters-seen-as-danger"
+      }
+     },
+     {
+      "t": "You say in front of all: I do not know.",
+      "g": "j",
+      "e": {
+       "w": "jitters-seen-as-danger"
+      }
+     },
+     {
+      "t": "You sing for a place in the choir.",
+      "g": "j",
+      "e": {
+       "w": "jitters-seen-as-danger"
+      }
+     },
+     {
+      "t": "You tell a friend that you would rather read today.",
+      "g": "j",
+      "e": {
+       "w": "jitters-seen-as-danger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-staircase-of-small-steps",
+   "can": "steps",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Lu",
+      "fear": "speaking in front of the class",
+      "steps": "read to a toy; to one person; to three; one sentence in class; the whole page"
+     },
+     {
+      "who": "Bo",
+      "fear": "small, friendly dogs that a grown-up has on a leash",
+      "steps": "look at pictures; watch from across the street; stand near with a grown-up; ask the owner; stay there for a minute, without having to touch it"
+     },
+     {
+      "who": "Mo",
+      "fear": "the dark in the bedroom",
+      "steps": "the door open and a lamp in the hall; a small lamp; the lamp off for one song; off until asleep, with the switch in reach"
+     },
+     {
+      "who": "Pat",
+      "fear": "asking somebody new to play",
+      "steps": "smile; say hello; ask the name; say: may I join in?; if it is a no, ask somebody else"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "made-up {who} is scared of this: {fear} | draw a staircase with five steps",
+   "ask": "first ask: is it safe? is this a warning or the jitters? | then your child writes the easiest step at the bottom and the hardest at the top | one staircase: {steps} | ask: how does {who} know when to go up one step? some answers: when it gets boring; when {who} wants to | ask: what may {who} do when it is too much? (stay, go down one step, stop for today) | ask: who could stand beside {who}? | only if your child wants to: make a staircase of your own",
+   "watch": [
+    {
+     "see": "makes the first step quite small",
+     "means": "may see how one begins",
+     "next": "ask: is there one that is smaller still?"
+    },
+    {
+     "see": "goes from the bottom to the top in one leap",
+     "means": "wants it to be over",
+     "next": "ask: what could be in the middle?"
+    },
+    {
+     "see": "says: {who} just has to get over it",
+     "means": "may have been told so",
+     "next": "say: small steps work, too; and nobody has to"
+    },
+    {
+     "see": "tells of a fear that is there day after day",
+     "means": "may need more than steps",
+     "next": "listen; if it keeps your child from sleeping, school or friends, talk to the doctor"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "only for things that are safe | fear of a person, or of somebody coming in at night: no staircase; listen | never push, trick or shame a child into a step | with real dogs a grown-up is there, and the owner is asked first"
+  },
+  {
+   "id": "the-one-who-ran-for-help",
+   "can": "fetch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Kim",
+      "story": "Kim’s friend has climbed onto a roof and cannot get down. The others shout: climb up to him!",
+      "say": "Ben is on the shed roof behind the school and cannot get down; please come now",
+      "wrong": "then two would be stuck up there"
+     },
+     {
+      "who": "Leo",
+      "story": "Two big boys are hitting a small one behind the gym. Leo is alone.",
+      "say": "two boys are hitting a small one behind the gym; come quickly",
+      "wrong": "Leo could be hurt, and nobody would know"
+     },
+     {
+      "who": "Ana",
+      "story": "A ball has rolled onto the ice of the pond. A little girl wants to get it.",
+      "say": "come with me, away from the ice! and then to a grown-up: a ball is on the ice, and she wants to go after it",
+      "wrong": "the ice can break under either of them; a ball can be replaced"
+     },
+     {
+      "who": "Omar",
+      "story": "Omar’s friend says: a grown-up is hurting me, but do not tell anybody. Omar is afraid of getting it wrong.",
+      "say": "my friend told me that a grown-up hurts her; I am worried; please help her",
+      "wrong": "she would go on being hurt; it is too big for two children"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read: {story}",
+   "ask": "ask: what might {who} be scared of? | {who} does not go into it, but gets away and fetches a grown-up | your child walks fast to you, in the room, and says it in one breath: who, where, what | one way: {say} | you answer: thank you; good that you came to me; I am going there now | ask: what if {who} had tried alone? | {wrong} | ask: was {who} brave? why? | say: if nobody is near and somebody is in danger: 911 | say: if the first grown-up does not help, tell the next one",
+   "watch": [
+    {
+     "see": "says who, where and what",
+     "means": "can fetch help quickly",
+     "next": "ask: and if I said: I have no time now? answer: say it again, or tell the next one"
+    },
+    {
+     "see": "wants to go in alone",
+     "means": "heroes in stories do so",
+     "next": "say: with real danger the strongest help is a grown-up who comes in time"
+    },
+    {
+     "see": "says: that is telling tales",
+     "means": "has heard it",
+     "next": "say: whoever fetches help for somebody in danger does right, every time"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "you play only the fetching, never the danger | made-up children"
+  },
+  {
+   "id": "brave-without-being-scared",
+   "can": "open",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "Nurse Dana has helped at a hundred accidents. Her hands are calm. She feels no fear any more.",
+      "yes": "she knows the danger and goes to help all the same",
+      "no": "it costs her nothing now; it was brave the first time"
+     },
+     {
+      "case": "Little Sam is not scared of the big wave, for he does not know what it can do.",
+      "yes": "he looks bold",
+      "no": "he does not know the danger; that is not courage; somebody has to hold his hand"
+     },
+     {
+      "case": "Eva is terrified of a tiny spider. She carries it outdoors in a cup, so that her brother can sleep.",
+      "yes": "for her it was hard, and she did it for him",
+      "no": "the spider could not hurt anybody, some would say; does that matter?"
+     },
+     {
+      "case": "Raj is scared of the test and goes. Everybody has to go.",
+      "yes": "he could have stayed in bed with a made-up tummy ache",
+      "no": "he had no choice; does one need a choice to be brave?"
+     }
+    ]
+   },
+   "materials": "none, or two chairs for yes and no",
+   "setup": "the case: {case}",
+   "ask": "ask: would you call that brave? | your child gives a reason, then the best reason for the other side | one for yes: {yes} | one for no: {no} | ask: so what does it take: fear? a good reason? knowing the danger? a choice? | your child ends the sentence: brave is, when ... | try the sentence on a second case; does it still fit?",
+   "watch": [
+    {
+     "see": "mends the sentence after the second case",
+     "means": "thinks like somebody who looks for a good definition",
+     "next": "ask: is there a case that would break it again?"
+    },
+    {
+     "see": "says: brave is whoever is not scared",
+     "means": "very common",
+     "next": "ask: and Eva with the spider?"
+    },
+    {
+     "see": "would rather not decide",
+     "means": "both sides have something",
+     "next": "ask: which reason is the stronger one today?"
+    }
+   ],
+   "safety": "the wave, the spider and the accident are only talked about"
+  }
+ ],
+ "left_out": {
+  "has the child been brave?": "never asked, never scored",
+  "ways to say no to a group": "managing-peer-pressure-basics",
+  "standing up for somebody": "standing-up-for-others",
+  "fear as a feeling": "feeling-scared"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/aristotle-ethics/ (opened in part: courage lies between the coward and the rash person)",
+  "practice/SAFETY-FACTS.md; practice/HAZARD-RULE.md",
+  "https://www.healthychildren.org/English/safety-prevention/all-around/Pages/Dog-Bite-Prevention-Tips.aspx (opened by the first checker: growling dog: stay calm, no eye contact, back away slowly)"
+ ],
+ "lines": {
+  "brave": "which one fits this little story?",
+  "brave.b": "there is fear in the story, and there is something that matters more",
+  "brave.n": "nothing in the story shows fear; it can be a good thing all the same",
+  "brave.d": "it is about how one looks to others; nobody is helped by it, and it can end badly; no is a good answer to a dare",
+  "brave.r4": "she is scared, and she gets help; telling is one of the bravest things there are",
+  "brave.r7": "saying no to a dare can take more courage than the dare",
+  "voice": "you feel scared. what is this fear telling you?",
+  "voice.w": "something here can hurt you: get away from it and tell a grown-up at once; that is brave",
+  "voice.j": "nothing here can hurt you; nobody touches you in a way you do not want or asks you to keep quiet; try it in small steps, or another day",
+  "voice.r2": "do not send it and do not answer; show it to a grown-up you trust",
+  "voice.r3": "stay off the ice, whatever they say, and tell a grown-up at once",
+  "voice.r4": "say no and go; tell a grown-up, so that nobody gets hurt",
+  "voice.r5": "everybody gets out at once and takes nothing; call 911 from outside, and never go back in",
+  "voice.r6": "out of the water at once and into a building or a closed car with a metal roof; wait until 30 minutes after the last thunder",
+  "voice.r7": "do not fight over it; go where people are and tell a grown-up; it is not your fault",
+  "voice.r8": "nobody takes any; tell a grown-up at once; if one was swallowed: Poison Help, 1-800-222-1222; 911 if somebody collapses, has a seizure, has trouble breathing or cannot be woken",
+  "voice.r9": "do not go near; go back to where people are, and tell a grown-up you trust",
+  "voice.r10": "stay far away, at least 35 feet, and warn others; tell a grown-up, who calls 911 and the power company; no grown-up near: call 911 yourself",
+  "voice.r11": "do not go; trains kill people; tell a grown-up at once",
+  "voice.r12": "stay off it; ladders are for grown-ups",
+  "voice.r13": "keep well away from the edge, and stay with a grown-up",
+  "voice.r14": "stop; do not touch it, and let nobody else touch it, even if it looks like a toy; leave the place at once; tell a grown-up right away",
+  "voice.r15": "do not drink it; go away and tell a grown-up you trust at once; you need not keep quiet about it; if you drank some, you are not in the wrong: tell at once, also when you feel well, and call Poison Help, 1-800-222-1222; 911 if somebody collapses, has a seizure, has trouble breathing or cannot be woken",
+  "voice.r16": "you do not have to keep it quiet, also when nothing hurt; it is not your fault; tell a grown-up you trust, and the next one if the first does not help",
+  "voice.dog": "do not run and do not stare at the dog; back away slowly, then tell a grown-up"
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "title": "Is enough told? Division stories",
+ "intro": "Your child is learning to see whether a story tells enough, to draw two kinds of division story, and to check that an answer makes sense.",
+ "errors": {
+  "follows-the-word": {
+   "means": "Your child may be going by one word and not yet picturing what happens.",
+   "next": "Tell the story in your own words, or draw it."
+  },
+  "chooses-another-way": {
+   "means": "Your child may be going by the numbers only.",
+   "next": "Draw the story first, then choose."
+  },
+  "thinks-enough-is-told": {
+   "means": "Your child may be doing something with whatever numbers are there.",
+   "next": "Ask, \"Which two numbers would you use?\""
+  },
+  "thinks-something-is-missing": {
+   "means": "Your child may not have found both numbers.",
+   "next": "Underline each number and say what it counts."
+  },
+  "mixes-up-times-and-divide": {
+   "means": "Your child may not be looking for the total.",
+   "next": "Ask, \"Which number counts all of them?\""
+  }
+ },
+ "tasks": {
+  "which-sum-fits": {
+   "title": "Which sum fits?",
+   "about": "This checks whether your child can choose the sum for a story."
+  },
+  "is-enough-told": {
+   "title": "Is enough told?",
+   "about": "This checks whether your child sees if enough is told, and which sign finds it."
+  },
+  "two-pictures-one-sum": {
+   "title": "Two pictures, one sum",
+   "materials": "You need two sheets of paper and a pencil.",
+   "setup": "Write {n} ÷ {d} on top of both sheets. Tell the first story: {x}. Then the second: {y}.",
+   "say": "Say, \"Draw the first story on one sheet and the second on the other. Dots will do.\" Ask, \"What did you draw first each time? Where is the {d}? Where is the {q}?\" Then your child writes a sentence under each picture. Ask what the {q} counts. Answer: in the first story there are {d} groups with {q} in each. In the second there are {q} groups with {d} in each.",
+   "watch": [
+    {
+     "see": "Draws the same picture twice.",
+     "means": "Your child may be going by the numbers only.",
+     "next": "Ask, \"In the second story, how many are together in one group?\""
+    },
+    {
+     "see": "Draws {d} rings first and deals out dots.",
+     "means": "That is a good way for the first story.",
+     "next": "Ask, \"Can you begin like that in the second one too?\""
+    },
+    {
+     "see": "Writes a number and no unit.",
+     "means": "Your child may not be thinking of what it counts.",
+     "next": "Ask, \"{q} what?\""
+    },
+    {
+     "see": "Says one picture turns into the other when you look along the other way.",
+     "means": "That is a deep point, and it is right for dots in rows.",
+     "next": "Let your child show it with rows."
+    }
+   ]
+  },
+  "the-silly-answer": {
+   "title": "The silly answer",
+   "materials": "You need paper and a pencil.",
+   "setup": "Read it out: {q} Then say, \"Somebody answered {w}.\"",
+   "say": "Ask, \"What is odd about that answer? Can it be?\" Your child mends it in a whole sentence. Then ask, \"How could this person have noticed it?\" Answer: {a}. Why: {h}.",
+   "watch": [
+    {
+     "see": "Says the number is right, so all is right.",
+     "means": "Your child may be looking at the number only.",
+     "next": "Read the question and the answer as one sentence and ask, \"Does it fit?\""
+    },
+    {
+     "see": "Works it out new without looking at the wrong answer.",
+     "means": "That is fine, but the question was how to notice it.",
+     "next": "Ask, \"How can you tell before you work it out?\""
+    },
+    {
+     "see": "Puts the answer back into the story to test it.",
+     "means": "Your child may be checking by sense.",
+     "next": "Let your child make up a silly answer for you."
+    }
+   ]
+  },
+  "ask-about-real-things": {
+   "title": "Ask about real things",
+   "materials": "You need {n} {w}, or as many as there are up to {n}.",
+   "setup": "Count the {w} together and write the number down.",
+   "say": "Say, \"Ask me one question about sharing these and one about putting them into groups. Choose numbers that come out even.\" Work them out with the things, and be wrong once on purpose. Ask, \"Did I get both right? How do you know?\" Then write both as divisions. For your help: {n} comes out even when divided by {v}.",
+   "watch": [
+    {
+     "see": "Asks two sharing questions.",
+     "means": "Your child may know that kind better.",
+     "next": "Say, \"Now tell me how many are in one group and ask how many groups.\""
+    },
+    {
+     "see": "Chooses a number that does not come out even.",
+     "means": "That happens easily.",
+     "next": "Ask, \"How could you have seen that beforehand?\""
+    },
+    {
+     "see": "Catches your mistake by multiplying back.",
+     "means": "Your child may use × as a check.",
+     "next": "Ask, \"Does that work for both questions?\""
+    }
+   ],
+   "safety": "Small things are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  }
+ },
+ "lines": {
+  "enough": "What finds the answer? Tap one. Then tap the check mark.",
+  "enough.div": "The total is told, and also the groups or the size.",
+  "enough.mul": "The groups and the size are told. The total is asked.",
+  "enough.no": "Only one number is told. Two are needed.",
+  "enough.extra": "Not every number here helps. The groups, the size or the total is still missing."
+ }
+}

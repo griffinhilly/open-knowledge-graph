@@ -20,43 +20,62 @@ status: validated
 # Switches and Control
 
 ## Core Idea
-A switch is a device that opens or closes a gap in a circuit, controlling whether current flows. When the switch is open, the circuit has a gap and the device is off. When the switch is closed, the gap is bridged and current flows. Engineers use switches to give users control over devices — every light switch, power button, keyboard key, and touchscreen involves a switch of some kind. Students can build switches from simple materials (a paper clip bridging two brads, or aluminum foil strips that touch when pressed). Understanding switches leads to the broader engineering concept of control: designing systems that respond to human input.
+A **switch** is a gap in a circuit that you can shut and open again. Closed, the current flows and the lamp is on. Open, there is a gap and the lamp is off. A switch makes no current: it only lets it pass or stops it. Some switches stay as you set them, some spring back, and some are worked by a door or a clock.
 
 ## How It's Best Learned
-After building a basic circuit, challenge students to add a switch so they can turn the light on and off without disconnecting wires. Use only a new plain zinc-carbon AA or AAA battery, 1.5 volts, in a holder, never a button, lithium, rechargeable, 9 volt or car battery, and never an outlet. A grown-up is beside the learner, builds the circuit and puts the battery in last. The bulb is always in the loop; never a wire, foil or paper clip from one battery end to the other: it gets hot enough to burn. If a wire or the battery gets warm, the learner lets go and steps back. The learner builds the switch with no battery near. A grown-up joins it into the loop, beside the bulb, never across the battery. Then the learner opens and closes it. Provide materials for building homemade switches: paper clips, aluminum foil, cardboard, and brads (a choking risk for a child under 3 or one who mouths things). A grown-up makes the holes, pushes in any thumbtack and tapes over its point. Have students design three different switch mechanisms — a press-button, a toggle, and a slide. Then discuss where switches appear in everyday life and how each type works. The key insight is that all switches do the same electrical thing (open or close a gap) but the mechanical designs vary enormously.
+You need no battery for this. The test is a strip of thin paper.
+
+1. Tape a foil strip to a piece of card. Tape a second one under a folded card roof above it, not touching.
+2. Lay the paper strip between the foils and press. Is it held? Without the paper, metal would touch metal: closed, on.
+3. Let go. Does it slide out? Open, off.
+4. Build a second kind: a slide that stays, or a box lid that is a switch.
+5. Draw a loop with battery, lamp and two switches in a row. Which must be closed? Both. Now draw them side by side: one is enough.
+6. Look at switches at home without taking any apart. Does it stay, spring back, or need no finger?
+
+Stuck? Walk round the drawn loop with a finger. Is there a gap?
+
+Foil never touches a battery: from one end to the other it gets hot fast and can burn. Nobody opens a real switch or an outlet: that electricity can kill. Use blunt scissors, sitting down; foil edges can scratch. Small bits are a choking risk for a child under 3 or one who mouths things.
 
 ## Common Misconceptions
 - A switch creates or destroys electricity. (A switch only opens or closes a gap in the circuit. It does not generate electricity or make it disappear — it just controls whether the existing circuit loop is complete.)
-- Switches are always the toggle type on a wall. (Switches come in many forms: push buttons, toggle switches, slide switches, rocker switches, rotary dials, touch sensors, and even motion detectors. The mechanism varies, but the electrical function is the same.)
-- You need to buy a switch — you cannot make one. (A simple switch is just a way to connect or disconnect two points in a circuit. A paper clip bent to touch two thumbtacks is a working switch.)
+- The wrong idea: a switch is the thing on the wall. Right: buttons, slides, knobs, keys and the hidden switch in a refrigerator door are switches too. Most touch screens feel your finger without a gap that shuts, and a chip does the switching.
+- The wrong idea: a switch is something complicated. Right: it is only two pieces of metal that can touch or not. Two foil strips on card show it, without a battery.
 
 ## Questions
 
 ```yaml
-- question: "What does a switch actually do inside a circuit?"
+- question: "What does a switch do in a circuit?"
   type: multiple-choice
-  options: ["It creates more electricity when turned on", "It opens or closes a gap in the circuit loop, controlling whether current can flow", "It stores electricity until you need it", "It changes the voltage of the battery"]
+  options: ["It makes more current when it is on", "It opens or shuts a gap in the loop", "It stores current until you need it", "It makes the battery stronger for a while"]
   answer: 1
-  explanation: "A switch is simply a controllable gap in the circuit. When closed, the gap is bridged and current flows through the complete loop. When open, the gap interrupts the loop and current stops. The switch does not create, store, or change electricity — it only controls the flow."
+  explanation: "Closed, the current gets round. Open, it stops. Making current is the job of the battery."
 
-- question: "All switches work by the same electrical principle — opening and closing a gap in a circuit."
+- question: "In a drawing the switch is open. That means the lamp is on."
   type: true-false
-  answer: true
-  explanation: "Whether it is a light switch on your wall, a key on your keyboard, a button on a remote control, or a touchscreen, every switch works by opening or closing a connection in a circuit. The mechanical designs look completely different, but the electrical function is identical: complete the loop or break it."
+  answer: false
+  explanation: "An open switch is a gap, like an open drawbridge: nothing gets across. Closed means on."
 
-- question: "Design a simple switch using a paper clip, two thumbtacks, and a piece of cardboard. Describe how it works."
+- question: "Two switches sit in a row in one loop with a lamp. Which of them must be closed for the lamp to light, and why?"
   type: short-answer
-  answer: "A grown-up pushes two brads (blunt paper fasteners) or thumbtacks into thick cardboard about an inch apart, covers the points with tape, and wraps the wires around each while the battery is out. The bulb is in the same loop. Attach a paper clip under one thumbtack so it can swing to touch the other. When the paper clip touches both thumbtacks, it bridges the gap and completes the circuit (switch closed). When the paper clip is swung away, the gap reopens and current stops (switch open)."
-  explanation: "This is one of the simplest switch designs and it clearly demonstrates the concept. The paper clip is a conductor that either bridges or does not bridge the gap between two connection points. Commercial switches use the same principle with better materials, springs for snap action, and housings for safety."
+  answer: "Both, since there is only one way round and one gap is enough to stop the current."
+  explanation: "Side by side it would be different: each switch would have its own way, and one closed switch would be enough."
 ```
 
 ## Explainer
-You built a circuit and the light turned on. But how do you turn it off without ripping out a wire? You add a **switch** — a device that lets you open and close a gap in the circuit on purpose, whenever you want.
+The lamp is on. How do you turn it off without pulling out a wire? With a **switch**.
 
-A switch does one simple thing: it controls a gap. When the switch is **closed** (on), it bridges the gap so current can flow through the complete loop. When the switch is **open** (off), the gap interrupts the loop and current stops. That is it. No electricity is created, destroyed, or stored. The switch is just a gate — open it and current stops, close it and current flows.
+A switch is a gap on purpose. **Closed:** metal touches metal, the current gets round and the lamp is on. **Open:** there is a gap and the lamp is off.
 
-You can build a switch from almost anything conductive. Here is one of the simplest designs: a grown-up pushes two **thumbtacks** into a thick piece of cardboard about an inch apart and tapes over the points. While the battery is out, a grown-up wraps the circuit wires around the thumbtacks. The bulb stays in the loop: a clip straight across the battery gets hot enough to burn. Now take a **paper clip** and slide one end under one thumbtack so it can swing like a little arm. When you swing the paper clip so it touches the other thumbtack, it bridges the gap — the circuit is complete, and your light bulb turns on. Swing the paper clip away, and the gap opens — the light goes off. Congratulations, you just built a toggle switch.
+Be careful with the words. Think of a drawbridge: down and closed, the cars cross. Open, they stop.
 
-Want a push-button switch instead? Fold a piece of cardboard in half. Put a strip of aluminum foil on each inside surface, positioned so they almost touch when the cardboard is flat. While the battery is out, a grown-up connects one wire to each foil strip, with the bulb in the same loop. The foil never touches both battery ends. When you press the cardboard flat, the foil strips touch, bridging the gap. Release the pressure, and the cardboard springs back, separating the foil strips. This is essentially how keyboard keys work — pressing a key pushes two contacts together, completing a circuit that tells the computer which letter you typed.
+The switch makes no current and stores none. It works at any place in the loop.
 
-The engineering concept behind switches is **control** — giving the user the ability to make a system do what they want. Every button, dial, lever, and touchscreen is a form of control. A light switch controls a lighting circuit. A volume knob controls a speaker circuit. A brake pedal controls a braking system. In each case, the user's physical action opens, closes, or adjusts a circuit to produce the desired effect. Learning to build switches is the first step toward understanding how engineers design systems that respond to human input.
+There are kinds. One stays as you set it, as on the wall. One springs back, as at a doorbell. Some need no finger: the light in a refrigerator comes on as the door opens.
+
+With two switches in a row, both must be closed. A big press starts so, to keep both hands safe. Side by side, one is enough, as with the stop buttons on a bus. They can be mixed too: first A, then B and C side by side. Then A must be closed, and B or C as well.
+
+A touch screen is different. It feels the finger through the glass, and a chip does the switching.
+
+A good switch fits its user: large for stiff fingers, one that lets go for a dangerous machine.
+
+Never open a real switch or an outlet: that electricity can kill.

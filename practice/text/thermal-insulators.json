@@ -1,0 +1,154 @@
+{
+ "title": "Keeping warmth in and out",
+ "intro": "Your child is learning that an insulator slows warmth down. It makes no warmth and no cold, and it works both ways.",
+ "errors": {
+  "good-one-missed": {
+   "means": "Your child may not see the air in it, and so overlook a good insulator.",
+   "next": "Ask, \"Is there still air trapped in it?\""
+  },
+  "metal-keeps": {
+   "means": "Cans and flasks are of metal outside, so your child may think metal keeps warmth or cold best.",
+   "next": "Ask, \"Does a metal spoon in soup stay cool at the handle?\""
+  },
+  "blanket-makes-warm": {
+   "means": "One feels warm in it, so your child may think the blanket itself is warm.",
+   "next": "Ask, \"Is a coat on a hook warm? Feel it.\""
+  },
+  "cold-comes-in": {
+   "means": "People say the cold comes in, so your child may think cold creeps in or out.",
+   "next": "Ask, \"Which way does the warmth go?\""
+  },
+  "counts-the-lines": {
+   "means": "Each line stands for more than one, and your child may type how many lines the bar reaches.",
+   "next": "Count along the side and ask, \"What does one line stand for?\""
+  },
+  "adds-instead": {
+   "means": "\"More\" may sound like add, so your child may add two bars where the difference is asked.",
+   "next": "Ask, \"How far above the short bar does the tall one reach?\""
+  },
+  "reads-one-bar": {
+   "means": "Your child may stop after the first step and give the height of the tall bar only.",
+   "next": "Ask, \"And how tall is the other one?\""
+  },
+  "reads-the-wrong-bar": {
+   "means": "Your child may have looked one bar too far.",
+   "next": "Put a finger on the name, then go straight up."
+  },
+  "one-line-off": {
+   "means": "The eye can slip to the next line, too high or too low.",
+   "next": "Lay the edge of a paper along the top of the bar."
+  },
+  "stops-for-ever": {
+   "means": "It works so well for an hour, so your child may think a good insulator stops all warmth.",
+   "next": "Ask, \"And tomorrow morning?\""
+  },
+  "thick-is-all": {
+   "means": "Thicker coats are often warmer, so your child may think only thickness counts.",
+   "next": "Ask, \"A thick iron plate or a thin fleece?\""
+  },
+  "two-changes": {
+   "means": "One looks at the winner only, so your child may not mind two differences at once.",
+   "next": "Ask, \"Was it the stuff, or how much there was?\""
+  }
+ },
+ "tasks": {
+  "slow-or-fast": {
+   "title": "Slow or fast?",
+   "about": "This checks whether your child can sort things by how quickly warmth gets through them."
+  },
+  "how-long-did-the-ice-last": {
+   "title": "How long did the ice last?",
+   "about": "This checks whether your child can read ice test results on a bar graph."
+  },
+  "coat-for-ice": {
+   "title": "A coat for ice",
+   "about": "This checks whether your child can explain what a wrapping does, both ways."
+  },
+  "which-ice-lasts": {
+   "title": "Which ice lasts?",
+   "materials": "Two equal plastic cups, equal ice cubes, two in each, a clock and paper. For the first cup: {a}. For the second cup: {b}.",
+   "setup": "Put two equal ice cubes into each cup. Wrap one cup with {a}. The other gets {b}. Stand both cups side by side, out of the sun.",
+   "say": "Ask your child to bet first: \"Which ice is gone later, and why?\" Look quickly every 15 minutes, draw how much is left and close up again. Usual result: {r}. Ask, \"Did the wrapping make cold? Would the same wrapping keep warm soup warm too? What did we keep the same?\"",
+   "watch": [
+    {
+     "see": "Says the sock keeps the warmth out.",
+     "means": "Your child knows that it works both ways.",
+     "next": "Ask, \"And in winter, what does it keep in?\""
+    },
+    {
+     "see": "Bets that the sock melts the ice.",
+     "means": "That is the usual idea: wool is warm.",
+     "next": "Do not say a word. Let the ice show it."
+    },
+    {
+     "see": "Looks every minute.",
+     "means": "Your child is curious, and each look lets warm air in.",
+     "next": "Agree on a time and set a clock."
+    },
+    {
+     "see": "Finds the difference small.",
+     "means": "The cubes may differ in size, or there is a draft.",
+     "next": "Take more ice and measure the water under it with a spoon."
+    }
+   ],
+   "safety": "Take the ice with a dry cloth or a spoon, not with a wet hand. Do not hold it for long. If it sticks, do not pull: run lukewarm water over it. Ice cubes are a choking risk for a child under 3 or one who mouths things. Use plastic cups, no glass. Empty them at once after and wipe the floor.",
+   "values": {
+    "nothing": "no wrapping at all"
+   }
+  },
+  "mend-the-warm-words": {
+   "title": "Mend the warm words",
+   "materials": "Paper and a pencil.",
+   "setup": "Say this sentence as if you meant it: \"{claim}\"",
+   "say": "Say, \"Everybody talks like that. How would you say it if a scientist listened?\" One good answer: {good}. Your child draws an arrow for the way the warmth goes. An idea to check it: {test}. Ask, \"When does it matter which words we use?\"",
+   "watch": [
+    {
+     "see": "Draws the arrow from warm to cool.",
+     "means": "Your child has the heart of it.",
+     "next": "Ask, \"How would the arrow look on a hot summer day?\""
+    },
+    {
+     "see": "Draws an arrow for the cold.",
+     "means": "These are daily words.",
+     "next": "Ask, \"Which of the two gets warmer, and which cooler?\""
+    },
+    {
+     "see": "Says, \"But it feels warm!\"",
+     "means": "It does feel so.",
+     "next": "Ask, \"What is it like in the first second, before you warmed it?\""
+    }
+   ],
+   "safety": "This is talking and drawing. Use a thermometer only without mercury."
+  }
+ },
+ "lines": {
+  "ins": "There is warmth on one side and cold on the other. How does warmth get through? Tap one. Then tap the check mark.",
+  "ins.s": "It has still air in tiny pockets, or it passes warmth on badly.",
+  "ins.f": "Metal, stone, water or moving air passes warmth on quickly.",
+  "ins.gap": "Almost nothing is in the gap, so almost nothing can pass the warmth on.",
+  "ins.wet": "Water has filled the air pockets, and water passes warmth on far better than still air.",
+  "ins.wind": "The wind carries off the thin layer of warmed air again and again.",
+  "ice.read": "Equal ice cubes sit in equal cups, each wrapped in something else. How many minutes did the ice in {a} last?",
+  "ice.more": "Equal ice cubes sit in equal cups, each wrapped in something else. How many more minutes did the ice in {a} last than in {b}?",
+  "cot.ice": "Which one melts later? Tap one. Then tap the check mark.",
+  "cot.ice.why": "The sock slows the warmth of the room on its way in.",
+  "cot.hook": "What does the thermometer show? Tap one. Then tap the check mark.",
+  "cot.hook.why": "A coat makes no warmth. It only slows yours on the way out.",
+  "cot.window": "What really happens? Tap one. Then tap the check mark.",
+  "cot.window.why": "Warmth always goes from the warmer thing to the cooler one.",
+  "cot.lunch": "What would you wrap it in? Tap one. Then tap the check mark.",
+  "cot.lunch.why": "The towel holds still air and slows the warmth of the room.",
+  "cot.day": "How cold is the juice then? Tap one. Then tap the check mark.",
+  "cot.day.why": "An insulator slows warmth, but it cannot stop it.",
+  "cot.bird": "What does that do? Tap one. Then tap the check mark.",
+  "cot.bird.why": "With more air between the feathers, warmth is lost more slowly.",
+  "cot.squash": "How well does it work? Tap one. Then tap the check mark.",
+  "cot.squash.why": "The air is pressed out, and the air did the work.",
+  "cot.fair": "What does that prove about paper and wool? Tap one. Then tap the check mark.",
+  "cot.fair.why": "Use the same number of layers, or the test cannot tell.",
+  "cot.spoon": "Which one has the lower temperature? Tap one. Then tap the check mark.",
+  "cot.spoon.why": "Metal takes the warmth of your hand away faster.",
+  "cot.lid": "Where does most of the warmth get away? Tap one. Then tap the check mark.",
+  "cot.lid.why": "Warm air and steam rise off the water, so a lid helps a lot."
+ }
+}

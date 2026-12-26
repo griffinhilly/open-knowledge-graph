@@ -1,0 +1,1172 @@
+{
+ "topic": "comparing-ordering-three-digit-numbers-2nd",
+ "understand": {
+  "first": "the hundreds decide; the tens count only when the hundreds are the same, then the ones",
+  "row": "a row in order is like the line: from left to right the numbers grow",
+  "place": "a new number has one place in the row"
+ },
+ "can": {
+  "order": {
+   "claim": "produce",
+   "does": "puts three numbers in order"
+  },
+  "insert": {
+   "claim": "recognize",
+   "does": "finds where a new number belongs"
+  },
+  "sign": {
+   "claim": "transfer",
+   "does": "uses order to find a room"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the one number that is out of place"
+  }
+ },
+ "errors": {
+  "starts-at-the-end": {
+   "looks": "puts them in order the other way round",
+   "suggests": "may have missed which end comes first",
+   "next": "read the question again: least first, or greatest first?"
+  },
+  "swaps-two-steps": {
+   "looks": "has at least one of the three in the wrong place",
+   "suggests": "may have compared the last digits, or not every pair",
+   "next": "write them one under the other and look at the hundreds first"
+  },
+  "too-far-to-the-left": {
+   "looks": "puts the new number too far to the left",
+   "suggests": "may look at a small last digit",
+   "next": "compare it with each number of the row, one after the other"
+  },
+  "too-far-to-the-right": {
+   "looks": "puts the new number too far to the right",
+   "suggests": "may look at a large last digit",
+   "next": "compare it with each number of the row, one after the other"
+  }
+ },
+ "lines": {
+  "n01": "Put them in order, least first.",
+  "n01.why": "all have the digits 3, 4 and 7; the hundreds decide first, then the tens; in order: 347, 374, 437, 473, 734, 743",
+  "n02": "Put them in order, least first.",
+  "n02.why": "all have the digits 2, 5 and 8; the hundreds decide first, then the tens; in order: 258, 285, 528, 582, 825, 852",
+  "n03": "Put them in order, greatest first.",
+  "n03.why": "all have the digits 1, 6 and 9; the hundreds decide first, then the tens; in order: 961, 916, 691, 619, 196, 169",
+  "n04": "Put them in order, least first.",
+  "n04.why": "all have the digits 4, 5 and 6; the hundreds decide first, then the tens; in order: 456, 465, 546, 564, 645, 654",
+  "n05": "Put them in order, least first.",
+  "n05.why": "all have the digits 2, 3 and 9; the hundreds decide first, then the tens; in order: 239, 293, 329, 392, 923, 932",
+  "n06": "Put them in order, greatest first.",
+  "n06.why": "all have the digits 1, 7 and 8; the hundreds decide first, then the tens; in order: 871, 817, 781, 718, 187, 178",
+  "n07": "Put them in order, least first.",
+  "n07.why": "all have the digits 3, 5 and 9; the hundreds decide first, then the tens; in order: 359, 395, 539, 593, 935, 953",
+  "n08": "Put them in order, least first.",
+  "n08.why": "all have the digits 2, 4 and 6; the hundreds decide first, then the tens; in order: 246, 264, 426, 462, 624, 642",
+  "n09": "Put them in order, greatest first.",
+  "n09.why": "all have the digits 1, 3 and 8; the hundreds decide first, then the tens; in order: 831, 813, 381, 318, 183, 138",
+  "n10": "Put them in order, least first.",
+  "n10.why": "all have the digits 5, 7 and 9; the hundreds decide first, then the tens; in order: 579, 597, 759, 795, 957, 975",
+  "n11": "Put them in order, least first.",
+  "n11.why": "191 still has 1 hundreds, 208 has 2; in order: 102, 162, 191, 208, 212, 254",
+  "n12": "Put them in order, greatest first.",
+  "n12.why": "298 still has 2 hundreds, 308 has 3; in order: 362, 323, 308, 298, 283, 217",
+  "n13": "Put them in order, least first.",
+  "n13.why": "391 still has 3 hundreds, 401 has 4; in order: 307, 344, 391, 401, 440, 485",
+  "n14": "Put them in order, least first.",
+  "n14.why": "494 still has 4 hundreds, 503 has 5; in order: 419, 443, 494, 503, 515, 594",
+  "n15": "Put them in order, greatest first.",
+  "n15.why": "597 still has 5 hundreds, 605 has 6; in order: 666, 638, 605, 597, 550, 503",
+  "n16": "Put them in order, least first.",
+  "n16.why": "692 still has 6 hundreds, 702 has 7; in order: 603, 688, 692, 702, 719, 782",
+  "n17": "Put them in order, least first.",
+  "n17.why": "795 still has 7 hundreds, 808 has 8; in order: 705, 763, 795, 808, 821, 857",
+  "n18": "Put them in order, greatest first.",
+  "n18.why": "892 still has 8 hundreds, 903 has 9; in order: 989, 936, 903, 892, 847, 818",
+  "n19": "Put them in order, least first.",
+  "n19.why": "all have 1 hundred, so the tens decide, and where they are the same too, the ones; 107 has no tens, 170 has 7; in order: 107, 117, 169, 170, 177, 178",
+  "n20": "Put them in order, least first.",
+  "n20.why": "all have 3 hundreds, so the tens decide, and where they are the same too, the ones; 307 has no tens, 370 has 7; in order: 307, 317, 369, 370, 377, 378",
+  "n21": "Put them in order, greatest first.",
+  "n21.why": "all have 4 hundreds, so the tens decide, and where they are the same too, the ones; 405 has no tens, 450 has 5; in order: 456, 455, 450, 449, 415, 405",
+  "n22": "Put them in order, least first.",
+  "n22.why": "all have 6 hundreds, so the tens decide, and where they are the same too, the ones; 607 has no tens, 670 has 7; in order: 607, 617, 669, 670, 677, 678",
+  "n23": "Put them in order, least first.",
+  "n23.why": "all have 7 hundreds, so the tens decide, and where they are the same too, the ones; 708 has no tens, 780 has 8; in order: 708, 718, 779, 780, 788, 789",
+  "n24": "Put them in order, greatest first.",
+  "n24.why": "all have 8 hundreds, so the tens decide, and where they are the same too, the ones; 807 has no tens, 870 has 7; in order: 878, 877, 870, 869, 817, 807",
+  "n25": "Put them in order, least first.",
+  "n25.why": "all have 9 hundreds, so the tens decide, and where they are the same too, the ones; 905 has no tens, 950 has 5; in order: 905, 915, 949, 950, 955, 956",
+  "n26": "Put them in order, least first.",
+  "n26.why": "look at the hundreds first; where they are the same, look at the tens, then at the ones; in order: 400, 614, 694, 752, 763, 995",
+  "n27": "Put them in order, greatest first.",
+  "n27.why": "look at the hundreds first; where they are the same, look at the tens, then at the ones; in order: 907, 901, 768, 334, 308, 278",
+  "n28": "Put them in order, least first.",
+  "n28.why": "look at the hundreds first; where they are the same, look at the tens, then at the ones; in order: 178, 200, 427, 570, 587, 991",
+  "n29": "Put them in order, least first.",
+  "n29.why": "look at the hundreds first; where they are the same, look at the tens, then at the ones; in order: 124, 215, 554, 645, 804, 847",
+  "n30": "Put them in order, greatest first.",
+  "n30.why": "look at the hundreds first; where they are the same, look at the tens, then at the ones; in order: 986, 926, 845, 385, 248, 229",
+  "n31": "Put them in order, least first.",
+  "n31.why": "look at the hundreds first; where they are the same, look at the tens, then at the ones; in order: 192, 206, 358, 703, 731, 963",
+  "n32": "Put them in order, least first.",
+  "n32.why": "look at the hundreds first; where they are the same, look at the tens, then at the ones; in order: 245, 393, 428, 450, 552, 808",
+  "row": "Where does the new number go in this row?",
+  "row.n01": "353 is less than 360",
+  "row.n02": "437 is less than 476",
+  "row.n03": "250 is more than 240 and less than 315",
+  "row.n04": "759 is less than 823",
+  "row.n05": "711 is more than 589",
+  "row.n06": "368 is more than 212 and less than 596",
+  "row.n07": "287 is more than 244",
+  "row.n08": "202 is less than 308",
+  "row.n09": "853 is more than 752",
+  "row.n10": "608 is more than 581 and less than 618",
+  "row.n11": "667 is more than 650 and less than 681",
+  "row.n12": "474 is less than 505",
+  "row.n13": "292 is more than 245 and less than 316",
+  "row.n14": "778 is more than 706",
+  "row.n15": "586 is less than 631",
+  "row.n16": "579 is more than 282 and less than 890",
+  "row.n17": "517 is more than 276 and less than 626",
+  "row.n18": "314 is more than 165 and less than 322",
+  "row.n19": "548 is more than 361 and less than 867",
+  "row.n20": "491 is more than 331 and less than 871",
+  "row.n21": "673 is more than 662 and less than 680",
+  "row.n22": "297 is less than 324",
+  "row.n23": "565 is less than 596",
+  "row.n24": "691 is more than 314 and less than 759",
+  "row.n25": "284 is less than 306",
+  "row.n26": "787 is more than 777",
+  "row.n27": "451 is more than 406 and less than 483",
+  "row.n28": "164 is less than 640",
+  "row.n29": "537 is more than 496",
+  "row.n30": "463 is more than 391 and less than 545",
+  "row.n31": "381 is more than 357",
+  "row.n32": "744 is more than 628 and less than 923",
+  "row.n33": "941 is more than 907",
+  "row.n34": "354 is less than 400",
+  "row.n35": "917 is more than 776 and less than 969",
+  "row.n36": "245 is less than 268",
+  "row.n37": "458 is more than 415 and less than 478",
+  "row.n38": "766 is more than 741 and less than 787",
+  "row.n39": "438 is more than 427 and less than 493",
+  "row.n40": "532 is more than 139 and less than 631",
+  "row.n41": "871 is more than 816",
+  "row.n42": "948 is more than 914",
+  "row.n43": "974 is more than 536",
+  "row.n44": "562 is more than 544 and less than 592",
+  "row.n45": "764 is more than 746 and less than 864",
+  "row.n46": "848 is more than 776 and less than 887",
+  "row.n47": "634 is more than 548 and less than 640",
+  "row.n48": "977 is more than 960"
+ },
+ "tasks": [
+  {
+   "id": "three-in-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "n01",
+      "steps": [
+       "347",
+       "374",
+       "437",
+       "473",
+       "734",
+       "743"
+      ]
+     },
+     {
+      "id": "n02",
+      "steps": [
+       "258",
+       "285",
+       "528",
+       "582",
+       "825",
+       "852"
+      ]
+     },
+     {
+      "id": "n03",
+      "steps": [
+       "961",
+       "916",
+       "691",
+       "619",
+       "196",
+       "169"
+      ]
+     },
+     {
+      "id": "n04",
+      "steps": [
+       "456",
+       "465",
+       "546",
+       "564",
+       "645",
+       "654"
+      ]
+     },
+     {
+      "id": "n05",
+      "steps": [
+       "239",
+       "293",
+       "329",
+       "392",
+       "923",
+       "932"
+      ]
+     },
+     {
+      "id": "n06",
+      "steps": [
+       "871",
+       "817",
+       "781",
+       "718",
+       "187",
+       "178"
+      ]
+     },
+     {
+      "id": "n07",
+      "steps": [
+       "359",
+       "395",
+       "539",
+       "593",
+       "935",
+       "953"
+      ]
+     },
+     {
+      "id": "n08",
+      "steps": [
+       "246",
+       "264",
+       "426",
+       "462",
+       "624",
+       "642"
+      ]
+     },
+     {
+      "id": "n09",
+      "steps": [
+       "831",
+       "813",
+       "381",
+       "318",
+       "183",
+       "138"
+      ]
+     },
+     {
+      "id": "n10",
+      "steps": [
+       "579",
+       "597",
+       "759",
+       "795",
+       "957",
+       "975"
+      ]
+     },
+     {
+      "id": "n11",
+      "steps": [
+       "102",
+       "162",
+       "191",
+       "208",
+       "212",
+       "254"
+      ]
+     },
+     {
+      "id": "n12",
+      "steps": [
+       "362",
+       "323",
+       "308",
+       "298",
+       "283",
+       "217"
+      ]
+     },
+     {
+      "id": "n13",
+      "steps": [
+       "307",
+       "344",
+       "391",
+       "401",
+       "440",
+       "485"
+      ]
+     },
+     {
+      "id": "n14",
+      "steps": [
+       "419",
+       "443",
+       "494",
+       "503",
+       "515",
+       "594"
+      ]
+     },
+     {
+      "id": "n15",
+      "steps": [
+       "666",
+       "638",
+       "605",
+       "597",
+       "550",
+       "503"
+      ]
+     },
+     {
+      "id": "n16",
+      "steps": [
+       "603",
+       "688",
+       "692",
+       "702",
+       "719",
+       "782"
+      ]
+     },
+     {
+      "id": "n17",
+      "steps": [
+       "705",
+       "763",
+       "795",
+       "808",
+       "821",
+       "857"
+      ]
+     },
+     {
+      "id": "n18",
+      "steps": [
+       "989",
+       "936",
+       "903",
+       "892",
+       "847",
+       "818"
+      ]
+     },
+     {
+      "id": "n19",
+      "steps": [
+       "107",
+       "117",
+       "169",
+       "170",
+       "177",
+       "178"
+      ]
+     },
+     {
+      "id": "n20",
+      "steps": [
+       "307",
+       "317",
+       "369",
+       "370",
+       "377",
+       "378"
+      ]
+     },
+     {
+      "id": "n21",
+      "steps": [
+       "456",
+       "455",
+       "450",
+       "449",
+       "415",
+       "405"
+      ]
+     },
+     {
+      "id": "n22",
+      "steps": [
+       "607",
+       "617",
+       "669",
+       "670",
+       "677",
+       "678"
+      ]
+     },
+     {
+      "id": "n23",
+      "steps": [
+       "708",
+       "718",
+       "779",
+       "780",
+       "788",
+       "789"
+      ]
+     },
+     {
+      "id": "n24",
+      "steps": [
+       "878",
+       "877",
+       "870",
+       "869",
+       "817",
+       "807"
+      ]
+     },
+     {
+      "id": "n25",
+      "steps": [
+       "905",
+       "915",
+       "949",
+       "950",
+       "955",
+       "956"
+      ]
+     },
+     {
+      "id": "n26",
+      "steps": [
+       "400",
+       "614",
+       "694",
+       "752",
+       "763",
+       "995"
+      ]
+     },
+     {
+      "id": "n27",
+      "steps": [
+       "907",
+       "901",
+       "768",
+       "334",
+       "308",
+       "278"
+      ]
+     },
+     {
+      "id": "n28",
+      "steps": [
+       "178",
+       "200",
+       "427",
+       "570",
+       "587",
+       "991"
+      ]
+     },
+     {
+      "id": "n29",
+      "steps": [
+       "124",
+       "215",
+       "554",
+       "645",
+       "804",
+       "847"
+      ]
+     },
+     {
+      "id": "n30",
+      "steps": [
+       "986",
+       "926",
+       "845",
+       "385",
+       "248",
+       "229"
+      ]
+     },
+     {
+      "id": "n31",
+      "steps": [
+       "192",
+       "206",
+       "358",
+       "703",
+       "731",
+       "963"
+      ]
+     },
+     {
+      "id": "n32",
+      "steps": [
+       "245",
+       "393",
+       "428",
+       "450",
+       "552",
+       "808"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-does-the-new-one-go",
+   "can": "insert",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "row",
+    "groups": {
+     "a": "before all three",
+     "b": "between the first and the second",
+     "c": "between the second and the third",
+     "d": "after all three"
+    },
+    "items": [
+     {
+      "t": "New number: 353. Row: 360, 403, 485.",
+      "g": "a",
+      "e": {
+       "b": "too-far-to-the-right",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "New number: 437. Row: 476, 598, 702.",
+      "g": "a",
+      "e": {
+       "b": "too-far-to-the-right",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "New number: 250. Row: 240, 315, 333.",
+      "g": "b",
+      "e": {
+       "a": "too-far-to-the-left",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "New number: 759. Row: 823, 860, 889.",
+      "g": "a",
+      "e": {
+       "b": "too-far-to-the-right",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "New number: 711. Row: 340, 540, 589.",
+      "g": "d",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "c": "too-far-to-the-left"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "New number: 368. Row: 180, 212, 596.",
+      "g": "c",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "New number: 287. Row: 223, 240, 244.",
+      "g": "d",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "c": "too-far-to-the-left"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "New number: 202. Row: 308, 410, 533.",
+      "g": "a",
+      "e": {
+       "b": "too-far-to-the-right",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "New number: 853. Row: 127, 635, 752.",
+      "g": "d",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "c": "too-far-to-the-left"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "New number: 608. Row: 581, 618, 686.",
+      "g": "b",
+      "e": {
+       "a": "too-far-to-the-left",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "New number: 667. Row: 650, 681, 977.",
+      "g": "b",
+      "e": {
+       "a": "too-far-to-the-left",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "New number: 474. Row: 505, 684, 737.",
+      "g": "a",
+      "e": {
+       "b": "too-far-to-the-right",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "New number: 292. Row: 245, 316, 335.",
+      "g": "b",
+      "e": {
+       "a": "too-far-to-the-left",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "New number: 778. Row: 658, 661, 706.",
+      "g": "d",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "c": "too-far-to-the-left"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "New number: 586. Row: 631, 647, 671.",
+      "g": "a",
+      "e": {
+       "b": "too-far-to-the-right",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "New number: 579. Row: 127, 282, 890.",
+      "g": "c",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "New number: 517. Row: 276, 626, 878.",
+      "g": "b",
+      "e": {
+       "a": "too-far-to-the-left",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "New number: 314. Row: 165, 322, 789.",
+      "g": "b",
+      "e": {
+       "a": "too-far-to-the-left",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "New number: 548. Row: 361, 867, 961.",
+      "g": "b",
+      "e": {
+       "a": "too-far-to-the-left",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "New number: 491. Row: 175, 331, 871.",
+      "g": "c",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "New number: 673. Row: 583, 662, 680.",
+      "g": "c",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "New number: 297. Row: 324, 419, 924.",
+      "g": "a",
+      "e": {
+       "b": "too-far-to-the-right",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "New number: 565. Row: 596, 619, 633.",
+      "g": "a",
+      "e": {
+       "b": "too-far-to-the-right",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "New number: 691. Row: 304, 314, 759.",
+      "g": "c",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "New number: 284. Row: 306, 313, 345.",
+      "g": "a",
+      "e": {
+       "b": "too-far-to-the-right",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "New number: 787. Row: 644, 769, 777.",
+      "g": "d",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "c": "too-far-to-the-left"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "New number: 451. Row: 360, 406, 483.",
+      "g": "c",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "New number: 164. Row: 640, 665, 824.",
+      "g": "a",
+      "e": {
+       "b": "too-far-to-the-right",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "New number: 537. Row: 470, 492, 496.",
+      "g": "d",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "c": "too-far-to-the-left"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "New number: 463. Row: 391, 545, 679.",
+      "g": "b",
+      "e": {
+       "a": "too-far-to-the-left",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "New number: 381. Row: 245, 283, 357.",
+      "g": "d",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "c": "too-far-to-the-left"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "New number: 744. Row: 441, 628, 923.",
+      "g": "c",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "New number: 941. Row: 234, 351, 907.",
+      "g": "d",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "c": "too-far-to-the-left"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "New number: 354. Row: 400, 416, 453.",
+      "g": "a",
+      "e": {
+       "b": "too-far-to-the-right",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "New number: 917. Row: 657, 776, 969.",
+      "g": "c",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "New number: 245. Row: 268, 302, 923.",
+      "g": "a",
+      "e": {
+       "b": "too-far-to-the-right",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n36"
+     },
+     {
+      "t": "New number: 458. Row: 397, 415, 478.",
+      "g": "c",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n37"
+     },
+     {
+      "t": "New number: 766. Row: 741, 787, 889.",
+      "g": "b",
+      "e": {
+       "a": "too-far-to-the-left",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n38"
+     },
+     {
+      "t": "New number: 438. Row: 394, 427, 493.",
+      "g": "c",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n39"
+     },
+     {
+      "t": "New number: 532. Row: 139, 631, 988.",
+      "g": "b",
+      "e": {
+       "a": "too-far-to-the-left",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n40"
+     },
+     {
+      "t": "New number: 871. Row: 773, 783, 816.",
+      "g": "d",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "c": "too-far-to-the-left"
+      },
+      "w": "n41"
+     },
+     {
+      "t": "New number: 948. Row: 663, 881, 914.",
+      "g": "d",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "c": "too-far-to-the-left"
+      },
+      "w": "n42"
+     },
+     {
+      "t": "New number: 974. Row: 125, 297, 536.",
+      "g": "d",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "c": "too-far-to-the-left"
+      },
+      "w": "n43"
+     },
+     {
+      "t": "New number: 562. Row: 449, 544, 592.",
+      "g": "c",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n44"
+     },
+     {
+      "t": "New number: 764. Row: 746, 864, 894.",
+      "g": "b",
+      "e": {
+       "a": "too-far-to-the-left",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n45"
+     },
+     {
+      "t": "New number: 848. Row: 756, 776, 887.",
+      "g": "c",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n46"
+     },
+     {
+      "t": "New number: 634. Row: 548, 640, 648.",
+      "g": "b",
+      "e": {
+       "a": "too-far-to-the-left",
+       "c": "too-far-to-the-right",
+       "d": "too-far-to-the-right"
+      },
+      "w": "n47"
+     },
+     {
+      "t": "New number: 977. Row: 804, 910, 960.",
+      "g": "d",
+      "e": {
+       "a": "too-far-to-the-left",
+       "b": "too-far-to-the-left",
+       "c": "too-far-to-the-left"
+      },
+      "w": "n48"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-way-to-the-room",
+   "can": "sign",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "201 to 239",
+      "r": "240 to 279",
+      "n": 243,
+      "a": "right",
+      "w": "243 lies between 240 and 279",
+      "x": 240
+     },
+     {
+      "l": "301 to 350",
+      "r": "351 to 399",
+      "n": 328,
+      "a": "left",
+      "w": "328 lies between 301 and 350",
+      "x": 350
+     },
+     {
+      "l": "510 to 548",
+      "r": "549 to 599",
+      "n": 550,
+      "a": "right",
+      "w": "550 lies between 549 and 599",
+      "x": 549
+     },
+     {
+      "l": "700 to 747",
+      "r": "748 to 790",
+      "n": 745,
+      "a": "left",
+      "w": "745 lies between 700 and 747",
+      "x": 747
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a sign: an arrow to the left with {l}, an arrow to the right with {r}",
+   "ask": "say: you look for room {n} | ask: which way do you go? how do you know? | then child says a room number and you find the way; make one slip | ask: which rooms are the first and the last on each side? | answer: {a}: {w}",
+   "watch": [
+    {
+     "see": "looks at both ends of a side",
+     "means": "may see that the number must lie between them",
+     "next": "ask: which room number is on neither side?"
+    },
+    {
+     "see": "goes by the hundreds only",
+     "means": "here both sides have the same hundreds",
+     "next": "ask: which digit decides here?"
+    },
+    {
+     "see": "goes to the side with the nearest number on the sign",
+     "means": "may work by luck",
+     "next": "ask: is {x} on the same side? would {n} come before or after it?"
+    },
+    {
+     "see": "asks whether all numbers are on the sign",
+     "means": "a good question",
+     "next": "say: the sign gives only the first and the last"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-is-out-of-place",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "137, 218, 173, 199, 245",
+      "x": 218,
+      "v": "137, 173, 199, 218, 245"
+     },
+     {
+      "s": "445, 454, 504, 405, 545",
+      "x": 405,
+      "v": "405, 445, 454, 504, 545"
+     },
+     {
+      "s": "719, 839, 765, 788, 815",
+      "x": 839,
+      "v": "719, 765, 788, 815, 839"
+     },
+     {
+      "s": "308, 338, 380, 383, 330",
+      "x": 330,
+      "v": "308, 330, 338, 380, 383"
+     }
+    ]
+   },
+   "materials": "five small pieces of paper | pencil",
+   "setup": "write one number on each piece and lay them in this row, seen from child’s side: {s}",
+   "ask": "say: somebody wanted them from least to greatest; one is out of place | ask: which one? move only that one | ask: how did you find it? how can you check the whole row? | answer: {x} moves; then {v}",
+   "watch": [
+    {
+     "see": "compares neighbors from left to right",
+     "means": "a sure way to check",
+     "next": "ask: where did it stop growing?"
+    },
+    {
+     "see": "moves two or more",
+     "means": "ends right too, with more work",
+     "next": "ask: can it be done with one move?"
+    },
+    {
+     "see": "lays the row from greatest to least",
+     "means": "in order, but the other way",
+     "next": "ask: which end should be the least?"
+    },
+    {
+     "see": "looks at the ones digits",
+     "means": "may read from the right",
+     "next": "ask: how many hundreds has each? where they are the same, how many tens?"
+    }
+   ],
+   "safety": "small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  }
+ ],
+ "left_out": {
+  "two numbers and the sign": "comparing-three-digit-numbers",
+  "two-digit numbers in a row": "ordering-two-digit-numbers"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/K5/teachers/grade-2/unit-5/lesson-12/lesson.html",
+  "https://www.thecorestandards.org/Math/Content/2/NBT/ (opened 2026-12-25)"
+ ]
+}

@@ -1,0 +1,849 @@
+{
+ "topic": "division-facts-2nd-grade",
+ "understand": {
+  "helper": "each division fact comes from a times fact",
+  "three": "three numbers belong together: two that are multiplied and their product",
+  "one": "÷ 1 changes nothing; any number but 0, divided by itself, is 1",
+  "order": "12 ÷ 3 and 3 ÷ 12 are not the same"
+ },
+ "can": {
+  "helper": {
+   "claim": "recognize",
+   "does": "finds the times fact that helps"
+  },
+  "divide": {
+   "claim": "produce",
+   "does": "types answers to small divisions"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells apart ÷ 1, ÷ itself and 0 ÷"
+  },
+  "cover": {
+   "claim": "explain",
+   "does": "finds the covered number of a family and says the fact"
+  },
+  "many": {
+   "claim": "transfer",
+   "does": "finds several families for one total"
+  }
+ },
+ "errors": {
+  "repeats-a-number": {
+   "looks": "writes the number that it is divided by",
+   "suggests": "may repeat a number that stands there",
+   "next": "ask: 5 times what is 30?"
+  },
+  "takes-away-instead": {
+   "looks": "takes the second number away, so 30 ÷ 5 is 25",
+   "suggests": "may see a take-away, not a division",
+   "next": "ask: 5 times what is 30?"
+  },
+  "one-group-off": {
+   "looks": "one too many or too few",
+   "suggests": "may slip while counting groups",
+   "next": "multiply back: does it fit?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses one that has little to do with the question",
+   "suggests": "may guess",
+   "next": "draw it with dots, then look again"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may guess or tap in a hurry",
+   "next": "read it again and draw it"
+  },
+  "mixes-up-near-ones": {
+   "looks": "chooses a fact with the wrong total, or the right total made from other numbers",
+   "suggests": "may match one number only",
+   "next": "the total and the number after ÷ must both be in the times fact"
+  },
+  "one-wins": {
+   "looks": "says that a number divided by 1, or times 1, is 1",
+   "suggests": "may think of the 1 that is there",
+   "next": "one person, 7 plums: how many for that person?"
+  },
+  "itself-stays": {
+   "looks": "says that a number divided by itself stays as it is",
+   "suggests": "may mix up ÷ 1 and ÷ itself",
+   "next": "7 plums, 7 people: how many each?"
+  },
+  "takes-away-to-zero": {
+   "looks": "says that a number divided by itself is 0",
+   "suggests": "may think of a take-away",
+   "next": "7 plums, 7 people: how many each?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-fact-helps",
+   "can": "helper",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "helps",
+    "pairs": [
+     {
+      "q": "6 ÷ 2",
+      "a": "2 × 3 = 6",
+      "near": [
+       "2 × 4 = 8",
+       "2 × 5 = 10"
+      ]
+     },
+     {
+      "q": "8 ÷ 2",
+      "a": "2 × 4 = 8",
+      "near": [
+       "2 × 5 = 10",
+       "2 × 3 = 6"
+      ]
+     },
+     {
+      "q": "10 ÷ 2",
+      "a": "2 × 5 = 10",
+      "near": [
+       "2 × 6 = 12",
+       "2 × 4 = 8"
+      ]
+     },
+     {
+      "q": "12 ÷ 2",
+      "a": "2 × 6 = 12",
+      "near": [
+       "3 × 4 = 12",
+       "2 × 7 = 14",
+       "2 × 5 = 10"
+      ]
+     },
+     {
+      "q": "14 ÷ 2",
+      "a": "2 × 7 = 14",
+      "near": [
+       "2 × 8 = 16",
+       "2 × 6 = 12"
+      ]
+     },
+     {
+      "q": "16 ÷ 2",
+      "a": "2 × 8 = 16",
+      "near": [
+       "2 × 9 = 18",
+       "2 × 7 = 14"
+      ]
+     },
+     {
+      "q": "18 ÷ 2",
+      "a": "2 × 9 = 18",
+      "near": [
+       "3 × 6 = 18",
+       "2 × 10 = 20",
+       "2 × 8 = 16"
+      ]
+     },
+     {
+      "q": "20 ÷ 2",
+      "a": "2 × 10 = 20",
+      "near": [
+       "4 × 5 = 20",
+       "2 × 9 = 18"
+      ]
+     },
+     {
+      "q": "6 ÷ 3",
+      "a": "3 × 2 = 6",
+      "near": [
+       "3 × 4 = 12",
+       "3 × 5 = 15"
+      ]
+     },
+     {
+      "q": "12 ÷ 3",
+      "a": "3 × 4 = 12",
+      "near": [
+       "2 × 6 = 12",
+       "3 × 5 = 15"
+      ]
+     },
+     {
+      "q": "15 ÷ 3",
+      "a": "3 × 5 = 15",
+      "near": [
+       "3 × 6 = 18",
+       "3 × 4 = 12"
+      ]
+     },
+     {
+      "q": "18 ÷ 3",
+      "a": "3 × 6 = 18",
+      "near": [
+       "2 × 9 = 18",
+       "3 × 7 = 21",
+       "3 × 5 = 15"
+      ]
+     },
+     {
+      "q": "21 ÷ 3",
+      "a": "3 × 7 = 21",
+      "near": [
+       "3 × 8 = 24",
+       "3 × 6 = 18"
+      ]
+     },
+     {
+      "q": "24 ÷ 3",
+      "a": "3 × 8 = 24",
+      "near": [
+       "4 × 6 = 24",
+       "3 × 9 = 27",
+       "3 × 7 = 21"
+      ]
+     },
+     {
+      "q": "27 ÷ 3",
+      "a": "3 × 9 = 27",
+      "near": [
+       "3 × 10 = 30",
+       "3 × 8 = 24"
+      ]
+     },
+     {
+      "q": "30 ÷ 3",
+      "a": "3 × 10 = 30",
+      "near": [
+       "5 × 6 = 30",
+       "3 × 9 = 27"
+      ]
+     },
+     {
+      "q": "8 ÷ 4",
+      "a": "4 × 2 = 8",
+      "near": [
+       "4 × 3 = 12",
+       "4 × 5 = 20"
+      ]
+     },
+     {
+      "q": "12 ÷ 4",
+      "a": "4 × 3 = 12",
+      "near": [
+       "2 × 6 = 12",
+       "4 × 2 = 8"
+      ]
+     },
+     {
+      "q": "20 ÷ 4",
+      "a": "4 × 5 = 20",
+      "near": [
+       "2 × 10 = 20",
+       "4 × 6 = 24"
+      ]
+     },
+     {
+      "q": "24 ÷ 4",
+      "a": "4 × 6 = 24",
+      "near": [
+       "3 × 8 = 24",
+       "4 × 7 = 28",
+       "4 × 5 = 20"
+      ]
+     },
+     {
+      "q": "28 ÷ 4",
+      "a": "4 × 7 = 28",
+      "near": [
+       "4 × 8 = 32",
+       "4 × 6 = 24"
+      ]
+     },
+     {
+      "q": "32 ÷ 4",
+      "a": "4 × 8 = 32",
+      "near": [
+       "4 × 9 = 36",
+       "4 × 7 = 28"
+      ]
+     },
+     {
+      "q": "36 ÷ 4",
+      "a": "4 × 9 = 36",
+      "near": [
+       "4 × 10 = 40",
+       "4 × 8 = 32"
+      ]
+     },
+     {
+      "q": "40 ÷ 4",
+      "a": "4 × 10 = 40",
+      "near": [
+       "5 × 8 = 40",
+       "4 × 9 = 36"
+      ]
+     },
+     {
+      "q": "10 ÷ 5",
+      "a": "5 × 2 = 10",
+      "near": [
+       "5 × 3 = 15",
+       "5 × 4 = 20"
+      ]
+     },
+     {
+      "q": "15 ÷ 5",
+      "a": "5 × 3 = 15",
+      "near": [
+       "5 × 4 = 20",
+       "5 × 2 = 10"
+      ]
+     },
+     {
+      "q": "20 ÷ 5",
+      "a": "5 × 4 = 20",
+      "near": [
+       "2 × 10 = 20",
+       "5 × 3 = 15"
+      ]
+     },
+     {
+      "q": "30 ÷ 5",
+      "a": "5 × 6 = 30",
+      "near": [
+       "3 × 10 = 30",
+       "5 × 7 = 35"
+      ]
+     },
+     {
+      "q": "35 ÷ 5",
+      "a": "5 × 7 = 35",
+      "near": [
+       "5 × 8 = 40",
+       "5 × 6 = 30"
+      ]
+     },
+     {
+      "q": "40 ÷ 5",
+      "a": "5 × 8 = 40",
+      "near": [
+       "4 × 10 = 40",
+       "5 × 9 = 45",
+       "5 × 7 = 35"
+      ]
+     },
+     {
+      "q": "45 ÷ 5",
+      "a": "5 × 9 = 45",
+      "near": [
+       "5 × 10 = 50",
+       "5 × 8 = 40"
+      ]
+     },
+     {
+      "q": "50 ÷ 5",
+      "a": "5 × 10 = 50",
+      "near": [
+       "5 × 9 = 45",
+       "5 × 8 = 40"
+      ]
+     },
+     {
+      "q": "20 ÷ 10",
+      "a": "10 × 2 = 20",
+      "near": [
+       "4 × 5 = 20",
+       "10 × 3 = 30"
+      ]
+     },
+     {
+      "q": "30 ÷ 10",
+      "a": "10 × 3 = 30",
+      "near": [
+       "5 × 6 = 30",
+       "10 × 4 = 40",
+       "10 × 2 = 20"
+      ]
+     },
+     {
+      "q": "40 ÷ 10",
+      "a": "10 × 4 = 40",
+      "near": [
+       "5 × 8 = 40",
+       "10 × 5 = 50",
+       "10 × 3 = 30"
+      ]
+     },
+     {
+      "q": "50 ÷ 10",
+      "a": "10 × 5 = 50",
+      "near": [
+       "10 × 6 = 60",
+       "10 × 4 = 40"
+      ]
+     },
+     {
+      "q": "60 ÷ 10",
+      "a": "10 × 6 = 60",
+      "near": [
+       "10 × 7 = 70",
+       "10 × 5 = 50"
+      ]
+     },
+     {
+      "q": "70 ÷ 10",
+      "a": "10 × 7 = 70",
+      "near": [
+       "10 × 8 = 80",
+       "10 × 6 = 60"
+      ]
+     },
+     {
+      "q": "80 ÷ 10",
+      "a": "10 × 8 = 80",
+      "near": [
+       "10 × 9 = 90",
+       "10 × 7 = 70"
+      ]
+     },
+     {
+      "q": "90 ÷ 10",
+      "a": "10 × 9 = 90",
+      "near": [
+       "10 × 8 = 80",
+       "10 × 7 = 70"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "small-divisions",
+   "can": "divide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "÷",
+    "a": [
+     3,
+     10
+    ],
+    "b": [
+     2,
+     5
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-itself-or-nothing",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "makes",
+    "groups": {
+     "same": "the large number itself",
+     "one": "1",
+     "zero": "0"
+    },
+    "items": [
+     {
+      "t": "5 ÷ 1",
+      "g": "same",
+      "e": {
+       "one": "one-wins"
+      }
+     },
+     {
+      "t": "5 × 1",
+      "g": "same",
+      "w": "times",
+      "e": {
+       "one": "one-wins"
+      }
+     },
+     {
+      "t": "5 ÷ 5",
+      "g": "one",
+      "e": {
+       "same": "itself-stays",
+       "zero": "takes-away-to-zero"
+      }
+     },
+     {
+      "t": "5 − 4",
+      "g": "one",
+      "w": "less",
+      "e": {}
+     },
+     {
+      "t": "0 ÷ 5",
+      "g": "zero",
+      "e": {}
+     },
+     {
+      "t": "5 − 5",
+      "g": "zero",
+      "w": "gone",
+      "e": {}
+     },
+     {
+      "t": "6 ÷ 1",
+      "g": "same",
+      "e": {
+       "one": "one-wins"
+      }
+     },
+     {
+      "t": "6 × 1",
+      "g": "same",
+      "w": "times",
+      "e": {
+       "one": "one-wins"
+      }
+     },
+     {
+      "t": "6 ÷ 6",
+      "g": "one",
+      "e": {
+       "same": "itself-stays",
+       "zero": "takes-away-to-zero"
+      }
+     },
+     {
+      "t": "6 − 5",
+      "g": "one",
+      "w": "less",
+      "e": {}
+     },
+     {
+      "t": "0 ÷ 6",
+      "g": "zero",
+      "e": {}
+     },
+     {
+      "t": "6 − 6",
+      "g": "zero",
+      "w": "gone",
+      "e": {}
+     },
+     {
+      "t": "7 ÷ 1",
+      "g": "same",
+      "e": {
+       "one": "one-wins"
+      }
+     },
+     {
+      "t": "7 × 1",
+      "g": "same",
+      "w": "times",
+      "e": {
+       "one": "one-wins"
+      }
+     },
+     {
+      "t": "7 ÷ 7",
+      "g": "one",
+      "e": {
+       "same": "itself-stays",
+       "zero": "takes-away-to-zero"
+      }
+     },
+     {
+      "t": "7 − 6",
+      "g": "one",
+      "w": "less",
+      "e": {}
+     },
+     {
+      "t": "0 ÷ 7",
+      "g": "zero",
+      "e": {}
+     },
+     {
+      "t": "7 − 7",
+      "g": "zero",
+      "w": "gone",
+      "e": {}
+     },
+     {
+      "t": "8 ÷ 1",
+      "g": "same",
+      "e": {
+       "one": "one-wins"
+      }
+     },
+     {
+      "t": "8 × 1",
+      "g": "same",
+      "w": "times",
+      "e": {
+       "one": "one-wins"
+      }
+     },
+     {
+      "t": "8 ÷ 8",
+      "g": "one",
+      "e": {
+       "same": "itself-stays",
+       "zero": "takes-away-to-zero"
+      }
+     },
+     {
+      "t": "8 − 7",
+      "g": "one",
+      "w": "less",
+      "e": {}
+     },
+     {
+      "t": "0 ÷ 8",
+      "g": "zero",
+      "e": {}
+     },
+     {
+      "t": "8 − 8",
+      "g": "zero",
+      "w": "gone",
+      "e": {}
+     },
+     {
+      "t": "9 ÷ 1",
+      "g": "same",
+      "e": {
+       "one": "one-wins"
+      }
+     },
+     {
+      "t": "9 × 1",
+      "g": "same",
+      "w": "times",
+      "e": {
+       "one": "one-wins"
+      }
+     },
+     {
+      "t": "9 ÷ 9",
+      "g": "one",
+      "e": {
+       "same": "itself-stays",
+       "zero": "takes-away-to-zero"
+      }
+     },
+     {
+      "t": "9 − 8",
+      "g": "one",
+      "w": "less",
+      "e": {}
+     },
+     {
+      "t": "0 ÷ 9",
+      "g": "zero",
+      "e": {}
+     },
+     {
+      "t": "9 − 9",
+      "g": "zero",
+      "w": "gone",
+      "e": {}
+     },
+     {
+      "t": "12 ÷ 1",
+      "g": "same",
+      "e": {
+       "one": "one-wins"
+      }
+     },
+     {
+      "t": "12 × 1",
+      "g": "same",
+      "w": "times",
+      "e": {
+       "one": "one-wins"
+      }
+     },
+     {
+      "t": "12 ÷ 12",
+      "g": "one",
+      "e": {
+       "same": "itself-stays",
+       "zero": "takes-away-to-zero"
+      }
+     },
+     {
+      "t": "12 − 11",
+      "g": "one",
+      "w": "less",
+      "e": {}
+     },
+     {
+      "t": "0 ÷ 12",
+      "g": "zero",
+      "e": {}
+     },
+     {
+      "t": "12 − 12",
+      "g": "zero",
+      "w": "gone",
+      "e": {}
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "the-covered-corner",
+   "can": "cover",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 3,
+      "b": 6,
+      "n": 18,
+      "ans": "cover 3: 18 ÷ 6 = 3 | cover 6: 18 ÷ 3 = 6 | cover 18: 3 × 6 = 18"
+     },
+     {
+      "a": 4,
+      "b": 5,
+      "n": 20,
+      "ans": "cover 4: 20 ÷ 5 = 4 | cover 5: 20 ÷ 4 = 5 | cover 20: 4 × 5 = 20"
+     },
+     {
+      "a": 2,
+      "b": 9,
+      "n": 18,
+      "ans": "cover 2: 18 ÷ 9 = 2 | cover 9: 18 ÷ 2 = 9 | cover 18: 2 × 9 = 18"
+     },
+     {
+      "a": 5,
+      "b": 7,
+      "n": 35,
+      "ans": "cover 5: 35 ÷ 7 = 5 | cover 7: 35 ÷ 5 = 7 | cover 35: 5 × 7 = 35"
+     },
+     {
+      "a": 10,
+      "b": 4,
+      "n": 40,
+      "ans": "cover 10: 40 ÷ 4 = 10 | cover 4: 40 ÷ 10 = 4 | cover 40: 10 × 4 = 40"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a large triangle | write {n} in the top corner, {a} and {b} in the other two",
+   "ask": "say: the two at the bottom multiplied make the one at the top | cover one corner with your hand | ask: which number is under my hand? say it with × or with ÷ | do all three corners, then your child covers one for you | answer: {ans}",
+   "watch": [
+    {
+     "see": "says the hidden number with a fact that fits",
+     "means": "may see the three numbers as one family",
+     "next": "your child draws a triangle of their own"
+    },
+    {
+     "see": "takes the bottom number from the top one",
+     "means": "may think of a plus family",
+     "next": "ask: do the two at the bottom make the top with + or with ×?"
+    },
+    {
+     "see": "only remembers the number, because it was just seen",
+     "means": "fair",
+     "next": "draw a new triangle, cover the corner before your child looks"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "many-families-for-one-total",
+   "can": "many",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 12,
+      "ans": "2 and 6: 2 × 6, 12 ÷ 2 = 6, 12 ÷ 6 = 2 | 3 and 4: 3 × 4, 12 ÷ 3 = 4, 12 ÷ 4 = 3",
+      "k": 2
+     },
+     {
+      "n": 16,
+      "ans": "2 and 8: 2 × 8, 16 ÷ 2 = 8, 16 ÷ 8 = 2 | 4 and 4: 4 × 4, 16 ÷ 4 = 4 (only one division, since both are the same)",
+      "k": 2
+     },
+     {
+      "n": 18,
+      "ans": "2 and 9: 2 × 9, 18 ÷ 2 = 9, 18 ÷ 9 = 2 | 3 and 6: 3 × 6, 18 ÷ 3 = 6, 18 ÷ 6 = 3",
+      "k": 2
+     },
+     {
+      "n": 20,
+      "ans": "2 and 10: 2 × 10, 20 ÷ 2 = 10, 20 ÷ 10 = 2 | 4 and 5: 4 × 5, 20 ÷ 4 = 5, 20 ÷ 5 = 4",
+      "k": 2
+     },
+     {
+      "n": 24,
+      "ans": "2 and 12: 2 × 12, 24 ÷ 2 = 12, 24 ÷ 12 = 2 | 3 and 8: 3 × 8, 24 ÷ 3 = 8, 24 ÷ 8 = 3 | 4 and 6: 4 × 6, 24 ÷ 4 = 6, 24 ÷ 6 = 4",
+      "k": 3
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "write {n} at the top of the paper",
+   "ask": "say: {n} is the product. Which two numbers can stand under it? leave out 1 | draw a block of squares for each pair | ask: which division facts does each block tell? | then: how do you know that you have found all pairs? | answer: {k} pairs | {ans}",
+   "watch": [
+    {
+     "see": "finds the pairs in order and reads divisions from each block",
+     "means": "may see how one total gives many facts",
+     "next": "ask: is there a number with no pair at all? such as 7"
+    },
+    {
+     "see": "finds pairs that add up to {n}",
+     "means": "may think of a plus family",
+     "next": "draw the block: how many squares does it have?"
+    },
+    {
+     "see": "writes each pair twice, turned round",
+     "means": "fine | the same block, turned",
+     "next": "ask: are they different blocks or one?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "sharing and packing stories": "division-as-grouping, division-equal-sharing-2nd",
+  "larger divisions, ÷ 0": "division-as-inverse-multiplication-3rd",
+  "a clock": "sure first; quick comes later"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/media/gplnzed3/pska-mult-q6.pdf",
+  "https://im.kendallhunt.com/K5/teachers/grade-3/unit-4/lesson-9/lesson.html"
+ ],
+ "lines": {
+  "helps": "Which times fact tells you the answer?",
+  "helps.why": "the total and the number after ÷ must both stand in the times fact; the third number is the answer",
+  "makes": "What does it make?",
+  "makes.same": "everything goes into one group, so that group has it all",
+  "makes.times": "one in each group, so there are as many as groups",
+  "makes.one": "as many people as things: one for each",
+  "makes.less": "all but one are taken away, so 1 is left",
+  "makes.zero": "there is nothing to share, so nobody gets anything",
+  "makes.gone": "all are taken away, so nothing is left"
+ }
+}

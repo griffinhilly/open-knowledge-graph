@@ -1,0 +1,262 @@
+{
+ "title": "Order and place",
+ "intro": "Your child is learning that first, second and third tell which place, while one, two and three tell how many. A place is counted from an end.",
+ "errors": {
+  "counts-the-one-asked-about": {
+   "means": "Your child may count the person or thing itself too. This is the most common slip with places.",
+   "next": "Draw dots in a row, circle the one, and count only the others."
+  },
+  "one-off": {
+   "means": "Your child may have counted an end that does not belong.",
+   "next": "Try the same with a line of three."
+  },
+  "looks-from-the-other-end": {
+   "means": "The question may have changed ends on your child.",
+   "next": "Put a finger on the end from which you count."
+  },
+  "takes-the-place-in-front": {
+   "means": "It may sound right to your child that passing the third makes you second.",
+   "next": "Draw the runners as dots and move one."
+  },
+  "moves-the-wrong-way": {
+   "means": "A larger place number means farther back, which may be new to your child.",
+   "next": "Ask, \"Are there more in front now?\""
+  },
+  "mixes-before-and-after": {
+   "means": "Your child may be following the order of telling.",
+   "next": "Write each name on a slip and lay them out."
+  },
+  "takes-count-for-place": {
+   "means": "The same digits serve both, so your child may mix them up.",
+   "next": "Ask, \"Could you count them?\""
+  },
+  "takes-count-for-name": {
+   "means": "Your child may be guessing.",
+   "next": "Ask, \"Could you count them?\""
+  },
+  "takes-place-for-count": {
+   "means": "The same digits serve both, so your child may mix them up.",
+   "next": "Ask, \"Is it one thing or many?\""
+  },
+  "takes-place-for-name": {
+   "means": "Your child may not see the order behind it.",
+   "next": "Ask, \"What comes right before it?\""
+  },
+  "takes-name-for-number": {
+   "means": "It looks like a number, so your child may treat it as one.",
+   "next": "Ask, \"What would change if it were called 13?\""
+  }
+ },
+ "tasks": {
+  "which-place-now": {
+   "title": "Which place now?",
+   "about": "This checks whether your child can work out places from the front, the back and between."
+  },
+  "count-place-or-name": {
+   "title": "Count, place or name?",
+   "about": "This checks whether your child can tell how many, which place and a mere name apart."
+  },
+  "line-them-up": {
+   "title": "Line them up",
+   "materials": "Paper slips, {n} in all: cat, owl, fox and hen.",
+   "setup": "Say which end is the front. Read the clues as often as your child wishes: \"{c}\"",
+   "say": "\"Lay the slips in a line. After each clue, ask yourself: does it still fit?\" At the end ask, \"Is there another way? Try to find one.\" Answer: {a}. Ask, \"Which place does the fox have from the front, and which from the back?\"",
+   "watch": [
+    {
+     "see": "Tries to find a second way.",
+     "means": "Your child knows that one fitting order is no proof.",
+     "next": "Ask, \"Which clue would settle it?\""
+    },
+    {
+     "see": "Lays them in the order in which they were said.",
+     "means": "Your child takes the order of telling for the order of standing.",
+     "next": "Ask, \"What does right behind mean?\""
+    },
+    {
+     "see": "Turns front and back round.",
+     "means": "Your child needs a marked end.",
+     "next": "Lay a pencil at the front."
+    },
+    {
+     "see": "Says that it cannot be solved.",
+     "means": "That can be right for one of the versions.",
+     "next": "Ask, \"How many ways did you find?\""
+    }
+   ]
+  },
+  "make-an-order-riddle": {
+   "title": "Make an order riddle",
+   "materials": "Paper and pencil.",
+   "setup": "Your child secretly draws {what}, in an order of their choice.",
+   "say": "\"Write clues with these words: before, after, between, from the front or from the bottom. No clue may name the place of more than one thing.\" You solve it aloud and lay slips. If two orders fit, show both, and your child adds one clue. Then ask, \"Can you take a clue away, and it still works?\" Swap.",
+   "watch": [
+    {
+     "see": "Uses \"between\" or counts from the other end.",
+     "means": "Your child knows more than first and last.",
+     "next": "Ask for a clue with \"not\" in it."
+    },
+    {
+     "see": "Gives a clue that fits two orders.",
+     "means": "This is normal at the start.",
+     "next": "Lay both orders and ask, \"How would I know?\""
+    },
+    {
+     "see": "Writes only first, second and third.",
+     "means": "That gives the answer away.",
+     "next": "Say, \"No numbers this time.\""
+    },
+    {
+     "see": "Finds a clue that nobody needs.",
+     "means": "Your child thinks about the whole set.",
+     "next": "Ask, \"How do you know that it can go?\""
+    }
+   ]
+  },
+  "the-same-line-from-behind": {
+   "title": "The same line from behind",
+   "materials": "Spoons, books or paper slips, {n} of them.",
+   "setup": "Lay {n} in a row. Turn over the {k} one from the left.",
+   "say": "Before anybody counts, ask, \"Which place does it have from the right?\" Your child guesses, then counts. Answer: {o}. Ask, \"How many lie to the left of it, and how many to the right?\" Answer: {b} and {f}. Ask, \"How do the two numbers and the turned one make {n}?\" Look for a rule and try it with another row.",
+   "watch": [
+    {
+     "see": "Adds left, right and one.",
+     "means": "Your child has seen how it hangs together.",
+     "next": "Ask, \"And if I tell you only the two places?\""
+    },
+    {
+     "see": "Adds the two places and gets one too many.",
+     "means": "The turned one is counted twice.",
+     "next": "Ask your child to touch it at each count, then ask, \"How often did you touch it?\""
+    },
+    {
+     "see": "Counts from the left again.",
+     "means": "Your child needs a sign for the end.",
+     "next": "Sit on the other side of the table."
+    },
+    {
+     "see": "Finds the rule and cannot say it.",
+     "means": "Your child knows it in the hands.",
+     "next": "Ask, \"What would you tell somebody on the phone?\""
+    }
+   ],
+   "safety": "No small things if a child under 3 or one who mouths things is near."
+  }
+ },
+ "lines": {
+  "place.q1": "How many people are in front of Mia? Tap one. Then tap the check mark.",
+  "place.q1.why": "The 7th has 6 before it: places 1 to 6.",
+  "place.q2": "How many people are in front of Tomas? Tap one. Then tap the check mark.",
+  "place.q2.why": "The 12th has 11 before it: places 1 to 11.",
+  "place.q3": "How many people are in front of Aisha? Tap one. Then tap the check mark.",
+  "place.q3.why": "The 15th has 14 before it: places 1 to 14.",
+  "place.q4": "How many people are in front of Jun? Tap one. Then tap the check mark.",
+  "place.q4.why": "The 9th has 8 before it: places 1 to 8.",
+  "place.q5": "How many people are in front of Lena? Tap one. Then tap the check mark.",
+  "place.q5.why": "The 21st has 20 before it: places 1 to 20.",
+  "place.q6": "How many people are in front of Omar? Tap one. Then tap the check mark.",
+  "place.q6.why": "The 11th has 10 before it: places 1 to 10.",
+  "place.q7": "How many cars are to the right of it? Tap one. Then tap the check mark.",
+  "place.q7.why": "14 in all, and 5 are used up when you reach it. 14 minus 5 leaves 9.",
+  "place.q8": "How many books are to the right of it? Tap one. Then tap the check mark.",
+  "place.q8.why": "20 in all, and 8 are used up when you reach it. 20 minus 8 leaves 12.",
+  "place.q9": "How many beads are to the right of it? Tap one. Then tap the check mark.",
+  "place.q9.why": "17 in all, and 12 are used up when you reach it. 17 minus 12 leaves 5.",
+  "place.q10": "How many boards are to the right of it? Tap one. Then tap the check mark.",
+  "place.q10.why": "25 in all, and 9 are used up when you reach it. 25 minus 9 leaves 16.",
+  "place.q11": "How many seats are to the right of it? Tap one. Then tap the check mark.",
+  "place.q11.why": "13 in all, and 4 are used up when you reach it. 13 minus 4 leaves 9.",
+  "place.q12": "How many pots are to the right of it? Tap one. Then tap the check mark.",
+  "place.q12.why": "18 in all, and 11 are used up when you reach it. 18 minus 11 leaves 7.",
+  "place.q13": "Which place does it have from the right? Tap one. Then tap the check mark.",
+  "place.q13.why": "7 stand to the right of it, so it is number 8 from that end.",
+  "place.q14": "Which place does it have from the right? Tap one. Then tap the check mark.",
+  "place.q14.why": "9 stand to the right of it, so it is number 10 from that end.",
+  "place.q15": "Which place does it have from the right? Tap one. Then tap the check mark.",
+  "place.q15.why": "3 stand to the right of it, so it is number 4 from that end.",
+  "place.q16": "Which place does it have from the right? Tap one. Then tap the check mark.",
+  "place.q16.why": "16 stand to the right of it, so it is number 17 from that end.",
+  "place.q17": "Which place does it have from the right? Tap one. Then tap the check mark.",
+  "place.q17.why": "7 stand to the right of it, so it is number 8 from that end.",
+  "place.q18": "Which place does it have from the right? Tap one. Then tap the check mark.",
+  "place.q18.why": "6 stand to the right of it, so it is number 7 from that end.",
+  "place.q19": "Which place does it have from the right? Tap one. Then tap the check mark.",
+  "place.q19.why": "9 stand to the right of it, so it is number 10 from that end.",
+  "place.q20": "How many lie between the two, without them? Tap one. Then tap the check mark.",
+  "place.q20.why": "From the 5th to the 8th: that makes 4.",
+  "place.q21": "How many lie between the two, without them? Tap one. Then tap the check mark.",
+  "place.q21.why": "From the 4th to the 10th: that makes 7.",
+  "place.q22": "How many lie between the two, without them? Tap one. Then tap the check mark.",
+  "place.q22.why": "From the 17th to the 19th: that makes 3.",
+  "place.q23": "How many lie between the two, without them? Tap one. Then tap the check mark.",
+  "place.q23.why": "From the 8th to the 12th: that makes 5.",
+  "place.q24": "How many lie between the two, without them? Tap one. Then tap the check mark.",
+  "place.q24.why": "From the 3rd to the 7th: that makes 5.",
+  "place.q25": "How many lie between the two, without them? Tap one. Then tap the check mark.",
+  "place.q25.why": "From the 13th to the 18th: that makes 6.",
+  "place.q26": "How many lie between the two, without them? Tap one. Then tap the check mark.",
+  "place.q26.why": "From the 11th to the 13th: that makes 3.",
+  "place.q27": "How many people are in the line? Tap one. Then tap the check mark.",
+  "place.q27.why": "4 plus 6 counts Ben twice. Take 1 away, and you have 9.",
+  "place.q28": "How many people are in the line? Tap one. Then tap the check mark.",
+  "place.q28.why": "8 plus 5 counts Cleo twice. Take 1 away, and you have 12.",
+  "place.q29": "How many people are in the line? Tap one. Then tap the check mark.",
+  "place.q29.why": "3 plus 3 counts Dina twice. Take 1 away, and you have 5.",
+  "place.q30": "How many people are in the line? Tap one. Then tap the check mark.",
+  "place.q30.why": "10 plus 7 counts Eli twice. Take 1 away, and you have 16.",
+  "place.q31": "How many people are in the line? Tap one. Then tap the check mark.",
+  "place.q31.why": "2 plus 9 counts Fay twice. Take 1 away, and you have 10.",
+  "place.q32": "How many people are in the line? Tap one. Then tap the check mark.",
+  "place.q32.why": "6 plus 6 counts Gus twice. Take 1 away, and you have 11.",
+  "place.q33": "How many people are in the line? Tap one. Then tap the check mark.",
+  "place.q33.why": "11 plus 4 counts Hana twice. Take 1 away, and you have 14.",
+  "place.q34": "Which place does Ivy have now? Tap one. Then tap the check mark.",
+  "place.q34.why": "Ivy takes the place of the runner passed, the 5th. The 4th is still ahead.",
+  "place.q35": "Which place does Kofi have now? Tap one. Then tap the check mark.",
+  "place.q35.why": "Kofi takes the place of the runner passed, the 3rd. The 2nd is still ahead.",
+  "place.q36": "Which place does Lou have now? Tap one. Then tap the check mark.",
+  "place.q36.why": "Lou takes the place of the runner passed, the 8th. The 7th is still ahead.",
+  "place.q37": "Which place does Mei have now? Tap one. Then tap the check mark.",
+  "place.q37.why": "Mei takes the place of the runner passed, the 6th. The 5th is still ahead.",
+  "place.q38": "Which place does Nora have now? Tap one. Then tap the check mark.",
+  "place.q38.why": "2 more are in front now. 4 plus 2 makes 6.",
+  "place.q39": "Which place does Pablo have now? Tap one. Then tap the check mark.",
+  "place.q39.why": "3 more are in front now. 9 plus 3 makes 12.",
+  "place.q40": "Which place does Rae have now? Tap one. Then tap the check mark.",
+  "place.q40.why": "4 more are in front now. 7 plus 4 makes 11.",
+  "place.q41": "Which place does Sol have now? Tap one. Then tap the check mark.",
+  "place.q41.why": "1 more is in front now. 5 plus 1 makes 6.",
+  "place.q42": "Which letter is the third one after D? Tap one. Then tap the check mark.",
+  "place.q42.why": "E, F, G: do not count D.",
+  "place.q43": "Which letter is the second one before H? Tap one. Then tap the check mark.",
+  "place.q43.why": "Before means toward A: G, then F.",
+  "place.q44": "On which day is it? Tap one. Then tap the check mark.",
+  "place.q44.why": "One day back and one day on: you are where you began.",
+  "place.q45": "Who came home between the other two? Tap one. Then tap the check mark.",
+  "place.q45.why": "The order is Ana, Ben, Cy.",
+  "place.q46": "Who was first? Tap one. Then tap the check mark.",
+  "place.q46.why": "Fred, Dot, Eve: the order of telling is not the order of finishing.",
+  "place.q47": "Who sits in front? Tap one. Then tap the check mark.",
+  "place.q47.why": "Front to back: Hal, Gil, Ira.",
+  "place.q48": "Which place does it have from the right? Tap one. Then tap the check mark.",
+  "place.q48.why": "In the middle of five, both ends are equally far.",
+  "place.q49": "Which place does Jo have from the front? Tap one. Then tap the check mark.",
+  "place.q49.why": "The last of six is the sixth.",
+  "num": "What does the number tell you here? Tap one. Then tap the check mark.",
+  "num.h": "You could count them, and this is what you would get.",
+  "num.p": "Something comes before it or after it in an order.",
+  "num.l": "It only tells one from another. It counts nothing and shows no place in line.",
+  "num.r5": "You could count all its floors.",
+  "num.r6": "This is the size of the whole book.",
+  "num.r13": "Eight floors are below it.",
+  "num.r14": "Page 79 comes before it.",
+  "num.r16": "Six days of May came before.",
+  "num.r19": "Four chapters come before it.",
+  "num.r20": "The rows are numbered from the front.",
+  "num.r21": "Five steps come before it.",
+  "num.r24": "25 people wait before him.",
+  "num.r25": "It does not say that eight players are better or come first.",
+  "num.r26": "Bus 11 need not come before it. The number names the route.",
+  "num.r31": "Here it is a name for the door. You need not know what stands beside it.",
+  "num.r35": "Its number did not tell its place in the race."
+ }
+}

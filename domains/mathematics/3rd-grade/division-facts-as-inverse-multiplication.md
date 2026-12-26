@@ -24,62 +24,77 @@ status: validated
 # Division Facts as Inverse of Multiplication
 
 ## Core Idea
-Division 'undoes' multiplication. If 3 × 4 = 12, then 12 ÷ 3 = 4 and 12 ÷ 4 = 3. Using fact families (e.g., 3, 4, 12) helps students see that division facts are determined once multiplication facts are known.
+You can undo a step with its opposite step. Times 7 is undone by divide by 7. So 6 × 7 = 42 takes you to 42, and 42 ÷ 7 = 6 takes you back. The fancy word for the opposite step is inverse. One step cannot be undone, and that is times 0.
 
 ## How It's Best Learned
-Use triangle flash cards with the product at the top corner and the two factors at the bottom. The learner covers one corner and names the fact that finds it. Covering the 4 on a 3-4-12 card means solving 12 ÷ 3 by thinking "3 times what is 12?" Start with families the learner already knows well, such as the 2s and 5s, then move to harder ones.
+1. Think of a number. Multiply it by 5 and tell somebody only the result. Can they find your number? How?
+2. Draw it with an arrow going there and an arrow coming back.
+3. Name the way back for each step: times 4, divide by 4, add 4 and take away 4.
+4. Do two steps, first times 2 and then times 3. Find a way back in two steps. Then find a way back in one single step.
+5. Try to undo times 0. Find out why it does not work.
+
+If you are stuck, write the steps with arrows. Then walk back from the end, and undo the last step first.
 
 ## Common Misconceptions
-- Division facts are a separate set that must be memorized on their own. (Each multiplication fact gives two division facts: 6 × 8 = 48 also tells you 48 ÷ 6 = 8 and 48 ÷ 8 = 6.)
-- The numbers in a division fact can be switched around, as in multiplication. (12 ÷ 3 = 4, but 3 ÷ 12 does not equal 4. In a division fact, the product comes first.)
-- Solving 35 ÷ 7 needs a special division method. (You can ask "7 times what equals 35?" and use the fact you know, 7 × 5 = 35.)
+- You may think that taking away undoes times. 6 × 7 = 42, but 42 − 7 = 35, not 6. Dividing brings you back.
+- You may think that the numbers may change places, as in times. 12 ÷ 3 = 4, but 3 ÷ 12 is less than one.
+- You may think that times 2 and then times 3 is undone by divide by 5. Test it with 4: you get 4, then 8, then 24. Since 24 ÷ 6 = 4, you must divide by 6.
+- You may think that every step has a way back. Times 0 makes every number 0, so nobody can tell where you began.
 
 ## Questions
 
 ```yaml
-- question: "One student memorizes division facts completely separately from multiplication facts, treating them as an unrelated subject. A classmate says this doubles unnecessary work. Who is right?"
+- question: "A machine multiplies by 6. Out came 48. What went in?"
   type: multiple-choice
   options:
-    - "The first student — division facts are a separate set with no connection to multiplication"
-    - "The classmate — every multiplication fact automatically provides two related division facts"
-    - "Both — some division facts are related to multiplication, but most are not"
-    - "Neither — both operations require the same amount of independent memorization"
-  answer: 1
-  explanation: "Division is the inverse of multiplication, meaning every multiplication fact is already a division fact in disguise. From 6 × 8 = 48, you immediately know 48 ÷ 6 = 8 and 48 ÷ 8 = 6. Memorizing them separately treats two views of the same relationship as unrelated facts — doubling effort for no gain. A student with strong multiplication fluency already has all their division facts."
+    - "8"
+    - "42"
+    - "54"
+    - "288"
+  answer: 0
+  explanation: "Divide by 6 undoes times 6: 48 ÷ 6 = 8. Check it: 8 × 6 = 48."
 
-- question: "A student knows that 6 × 8 = 48. Which of the following does NOT come from this fact family?"
+- question: "Which step cannot be undone?"
   type: multiple-choice
   options:
-    - "48 ÷ 6 = 8"
-    - "48 ÷ 8 = 6"
-    - "48 ÷ 4 = 12"
-    - "8 × 6 = 48"
-  answer: 2
-  explanation: "48 ÷ 4 = 12 belongs to the fact family of 4, 12, and 48 (since 4 × 12 = 48), not the family of 6, 8, and 48. A fact family consists of exactly three numbers — 6, 8, and 48 — producing four and only four equations. Introducing a fourth number (4) creates a different family entirely."
+    - "times 1"
+    - "times 0"
+    - "times 10"
+    - "add 0"
+  answer: 1
+  explanation: "3 × 0 and 8 × 0 are both 0. From 0 nobody can tell which number you began with."
 
 - question: "The problem 35 ÷ 7 = ? can be solved by asking 'What number times 7 equals 35?'"
   type: true-false
   answer: true
-  explanation: "This reframing is the key insight of this topic. Division with a missing quotient is identical to multiplication with a missing factor. 35 ÷ 7 = ? asks: 7 × ? = 35. Since 7 × 5 = 35 is a known fact, the answer is immediately available — no separate division procedure needed."
+  explanation: "35 ÷ 7 asks: 7 times what is 35? You know 7 × 5 = 35, so the answer is 5."
 
-- question: "Knowing the multiplication fact 5 × 9 = 45 helps with only that one specific multiplication problem."
+- question: "The fact 5 × 9 = 45 helps you with one line only."
   type: true-false
   answer: false
-  explanation: "One multiplication fact generates an entire fact family of four equations: 5 × 9 = 45, 9 × 5 = 45, 45 ÷ 5 = 9, and 45 ÷ 9 = 5. So a single memorized fact serves four different problems. This is why fluency with multiplication facts directly equals fluency with division facts — no extra memorization required."
+  explanation: "5 × 9 = 45 helps you four times: 5 × 9 = 45, 9 × 5 = 45, 45 ÷ 5 = 9 and 45 ÷ 9 = 5."
 
-- question: "Explain why a student who has memorized all multiplication facts up to 10 × 10 already knows all their division facts, even without studying division separately."
+- question: "Think of a number, multiply it by 2, then by 5. How can somebody find your number from the result in one step?"
   type: short-answer
-  answer: "Division is the inverse of multiplication — asking a division question is the same as asking a multiplication question with a missing factor. Every fact family contains three numbers and four equations: two multiplication and two division. If you know 7 × 8 = 56, you already know 56 ÷ 7 = 8 and 56 ÷ 8 = 7, because those division problems are asking 'what times 7 (or 8) gives 56?' — a question your multiplication knowledge answers directly."
-  explanation: "This is the conceptual payoff of the whole topic. Students who grasp the inverse relationship transform their multiplication fluency into division fluency at no additional cost. Those who treat the operations as unrelated are building a much larger and harder-to-maintain memory load than necessary."
+  answer: "By dividing by 10. Times 2 and then times 5 is the same as times 10, and divide by 10 undoes that."
+  explanation: "Test it with 7: 14, then 70. 70 ÷ 10 = 7."
 ```
 
 ## Explainer
 
-You already know division as fair sharing or equal grouping — for example, 12 ÷ 3 means "split 12 into 3 equal groups, how many in each?" You also know multiplication facts like 3 × 4 = 12. The big insight here is that these two operations are mirrors of each other: one builds up, the other breaks down.
+Think of a machine that multiplies by 7. You put in 3, and 21 comes out.
 
-Think of a fact family as three numbers that belong together: 3, 4, and 12. Multiplication combines the smaller two to make the larger one — 3 × 4 = 12 and 4 × 3 = 12. Division starts with the larger one and asks what the missing factor is — 12 ÷ 3 = ? is asking "3 times what equals 12?" The answer is 4. So instead of approaching division as a brand new operation, you can think of it as a multiplication question with a missing factor.
+Now 42 has come out. What went in? Run the machine backward: 42 ÷ 7 = 6. So 6 went in.
 
-A **fact family** makes this relationship concrete. From the three numbers 5, 7, and 35 you can write four equations: 5 × 7 = 35, 7 × 5 = 35, 35 ÷ 5 = 7, and 35 ÷ 7 = 5. All four equations live in the same fact family. Once you know one, you know all four. This means every multiplication fact you have memorized automatically gives you two division facts for free.
+Multiplying and dividing undo each other, like opening and closing a door.
 
-This connection is not just a memory trick — it reflects the structure of multiplication itself. When you arrange 12 objects in 3 rows of 4, you can read the array as 3 × 4 = 12 (rows times columns) or as 12 ÷ 3 = 4 (total items divided into 3 rows). The array hasn't changed; only the question has. Seeing this symmetry is what transforms your multiplication fluency into division fluency without having to memorize a separate set of facts.
+That is why a times fact can answer a division. To find 35 ÷ 7, ask yourself: 7 times what is 35? The answer is 5.
+
+You can undo two steps, too. Start with 7. Times 2 makes 14, and times 3 makes 42. To go back, divide by 3 to get 14, then divide by 2 to get 7. Or do it at once: 42 ÷ 6 = 7, because times 2 and times 3 together are times 6.
+
+With other steps, go back last step first. Say you did times 2 and then added 1. First take away 1. Then divide by 2.
+
+Times 1 changes nothing, and neither does divide by 1.
+
+One step cannot be undone, and that is times 0. 3 × 0 = 0, and 8 × 0 = 0. When all you see is 0, nobody can tell where you began.
 

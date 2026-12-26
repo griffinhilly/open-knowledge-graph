@@ -1,0 +1,657 @@
+{
+ "topic": "two-digit-by-one-digit-division",
+ "understand": {
+  "tens": "share the tens first; tens that are left over are traded for ones and shared with the ones",
+  "example": "48 ÷ 3: one ten each, one ten left; it becomes 10 ones, with the 8 that is 18; 6 more each; 16",
+  "split": "a clever split has two parts that both come out even: 48 is 30 + 18, not 40 + 8",
+  "check": "3 × 16 = 48"
+ },
+ "can": {
+  "calc": {
+   "claim": "produce",
+   "does": "divides past the times tables"
+  },
+  "split": {
+   "claim": "explain",
+   "does": "sees which split helps"
+  },
+  "trade": {
+   "claim": "produce",
+   "does": "shares tens and ones and trades"
+  },
+  "lost": {
+   "claim": "explain",
+   "does": "finds the ten that was lost"
+  }
+ },
+ "errors": {
+  "repeats-a-number": {
+   "looks": "gives a number that stands in the question",
+   "suggests": "may be a guess",
+   "next": "ask: what do we want to find out?"
+  },
+  "takes-away-instead": {
+   "looks": "takes the second number away once",
+   "suggests": "may read ÷ as −",
+   "next": "ask: how many groups of that size fit in?"
+  },
+  "one-group-off": {
+   "looks": "is one group too many or too few",
+   "suggests": "may have lost count of the groups",
+   "next": "ask: which fact next to it do you know for sure? go one group on or back"
+  },
+  "splits-into-tens-and-ones": {
+   "looks": "takes tens and ones, though they do not come out even",
+   "suggests": "may carry over the split from ×",
+   "next": "divide each part: is anything left?"
+  },
+  "misses-a-good-split": {
+   "looks": "says something is left, though both parts come out even",
+   "suggests": "may be a slip in a fact",
+   "next": "divide each part and multiply back"
+  },
+  "does-not-test-both": {
+   "looks": "says yes though both parts leave something",
+   "suggests": "may see only that the parts add up to the number",
+   "next": "divide one part and ask: is anything left?"
+  }
+ },
+ "lines": {
+  "split": "do both parts come out even?",
+  "split.yes": "both parts can be divided with nothing left",
+  "split.no": "both parts leave something over",
+  "split.64d4a20": "20 ÷ 4 = 5 and 44 ÷ 4 = 11, together 16",
+  "split.78d6a70": "70 ÷ 6 is 11 with 4 left, 8 ÷ 6 is 1 with 2 left; one that works: 60 + 18",
+  "split.76d4a36": "36 ÷ 4 = 9 and 40 ÷ 4 = 10, together 19",
+  "split.72d6a22": "22 ÷ 6 is 3 with 4 left, 50 ÷ 6 is 8 with 2 left; one that works: 60 + 12",
+  "split.51d3a15": "15 ÷ 3 = 5 and 36 ÷ 3 = 12, together 17",
+  "split.65d5a21": "21 ÷ 5 is 4 with 1 left, 44 ÷ 5 is 8 with 4 left; one that works: 50 + 15",
+  "split.57d3a33": "33 ÷ 3 = 11 and 24 ÷ 3 = 8, together 19",
+  "split.42d3a32": "32 ÷ 3 is 10 with 2 left, 10 ÷ 3 is 3 with 1 left; one that works: 30 + 12",
+  "split.39d3a33": "33 ÷ 3 = 11 and 6 ÷ 3 = 2, together 13",
+  "split.69d3a53": "53 ÷ 3 is 17 with 2 left, 16 ÷ 3 is 5 with 1 left; one that works: 30 + 39",
+  "split.78d6a66": "66 ÷ 6 = 11 and 12 ÷ 6 = 2, together 13",
+  "split.84d7a66": "66 ÷ 7 is 9 with 3 left, 18 ÷ 7 is 2 with 4 left; one that works: 70 + 14",
+  "split.72d4a40": "40 ÷ 4 = 10 and 32 ÷ 4 = 8, together 18",
+  "split.92d4a90": "90 ÷ 4 is 22 with 2 left, 2 ÷ 4 is 0 with 2 left; one that works: 40 + 52",
+  "split.56d4a36": "36 ÷ 4 = 9 and 20 ÷ 4 = 5, together 14",
+  "split.88d4a77": "77 ÷ 4 is 19 with 1 left, 11 ÷ 4 is 2 with 3 left; one that works: 40 + 48",
+  "split.54d3a33": "33 ÷ 3 = 11 and 21 ÷ 3 = 7, together 18",
+  "split.98d7a90": "90 ÷ 7 is 12 with 6 left, 8 ÷ 7 is 1 with 1 left; one that works: 70 + 28",
+  "split.92d4a20": "20 ÷ 4 = 5 and 72 ÷ 4 = 18, together 23",
+  "split.72d3a65": "65 ÷ 3 is 21 with 2 left, 7 ÷ 3 is 2 with 1 left; one that works: 30 + 42",
+  "split.69d3a15": "15 ÷ 3 = 5 and 54 ÷ 3 = 18, together 23",
+  "split.48d4a22": "22 ÷ 4 is 5 with 2 left, 26 ÷ 4 is 6 with 2 left; one that works: 40 + 8",
+  "split.48d3a27": "27 ÷ 3 = 9 and 21 ÷ 3 = 7, together 16",
+  "split.72d4a17": "17 ÷ 4 is 4 with 1 left, 55 ÷ 4 is 13 with 3 left; one that works: 40 + 32",
+  "split.42d3a21": "21 ÷ 3 = 7 and 21 ÷ 3 = 7, together 14",
+  "split.72d4a66": "66 ÷ 4 is 16 with 2 left, 6 ÷ 4 is 1 with 2 left; one that works: 40 + 32",
+  "split.66d3a15": "15 ÷ 3 = 5 and 51 ÷ 3 = 17, together 22",
+  "split.96d6a25": "25 ÷ 6 is 4 with 1 left, 71 ÷ 6 is 11 with 5 left; one that works: 60 + 36",
+  "split.51d3a30": "30 ÷ 3 = 10 and 21 ÷ 3 = 7, together 17",
+  "split.39d3a35": "35 ÷ 3 is 11 with 2 left, 4 ÷ 3 is 1 with 1 left; one that works: 30 + 9",
+  "split.65d5a55": "55 ÷ 5 = 11 and 10 ÷ 5 = 2, together 13",
+  "split.85d5a19": "19 ÷ 5 is 3 with 4 left, 66 ÷ 5 is 13 with 1 left; one that works: 50 + 35",
+  "split.84d6a42": "42 ÷ 6 = 7 and 42 ÷ 6 = 7, together 14",
+  "split.54d3a41": "41 ÷ 3 is 13 with 2 left, 13 ÷ 3 is 4 with 1 left; one that works: 30 + 24",
+  "split.84d6a66": "66 ÷ 6 = 11 and 18 ÷ 6 = 3, together 14",
+  "split.45d3a23": "23 ÷ 3 is 7 with 2 left, 22 ÷ 3 is 7 with 1 left; one that works: 30 + 15",
+  "split.72d3a33": "33 ÷ 3 = 11 and 39 ÷ 3 = 13, together 24",
+  "split.92d4a51": "51 ÷ 4 is 12 with 3 left, 41 ÷ 4 is 10 with 1 left; one that works: 40 + 52",
+  "split.39d3a15": "15 ÷ 3 = 5 and 24 ÷ 3 = 8, together 13",
+  "split.54d3a26": "26 ÷ 3 is 8 with 2 left, 28 ÷ 3 is 9 with 1 left; one that works: 30 + 24"
+ },
+ "tasks": [
+  {
+   "id": "past-the-tables",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "÷",
+    "a": [
+     11,
+     29
+    ],
+    "b": [
+     3,
+     7
+    ],
+    "max": 99
+   },
+   "items": 8
+  },
+  {
+   "id": "does-the-split-help",
+   "can": "split",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "split",
+    "groups": {
+     "yes": "yes, both do",
+     "no": "no, something is left in a part"
+    },
+    "items": [
+     {
+      "t": "64 ÷ 4,  64 = 20 + 44",
+      "g": "yes",
+      "w": "64d4a20",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "78 ÷ 6,  78 = 70 + 8",
+      "g": "no",
+      "w": "78d6a70",
+      "e": {
+       "yes": "splits-into-tens-and-ones"
+      }
+     },
+     {
+      "t": "76 ÷ 4,  76 = 36 + 40",
+      "g": "yes",
+      "w": "76d4a36",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "72 ÷ 6,  72 = 22 + 50",
+      "g": "no",
+      "w": "72d6a22",
+      "e": {
+       "yes": "does-not-test-both"
+      }
+     },
+     {
+      "t": "51 ÷ 3,  51 = 15 + 36",
+      "g": "yes",
+      "w": "51d3a15",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "65 ÷ 5,  65 = 21 + 44",
+      "g": "no",
+      "w": "65d5a21",
+      "e": {
+       "yes": "does-not-test-both"
+      }
+     },
+     {
+      "t": "57 ÷ 3,  57 = 33 + 24",
+      "g": "yes",
+      "w": "57d3a33",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "42 ÷ 3,  42 = 32 + 10",
+      "g": "no",
+      "w": "42d3a32",
+      "e": {
+       "yes": "does-not-test-both"
+      }
+     },
+     {
+      "t": "39 ÷ 3,  39 = 33 + 6",
+      "g": "yes",
+      "w": "39d3a33",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "69 ÷ 3,  69 = 53 + 16",
+      "g": "no",
+      "w": "69d3a53",
+      "e": {
+       "yes": "does-not-test-both"
+      }
+     },
+     {
+      "t": "78 ÷ 6,  78 = 66 + 12",
+      "g": "yes",
+      "w": "78d6a66",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "84 ÷ 7,  84 = 66 + 18",
+      "g": "no",
+      "w": "84d7a66",
+      "e": {
+       "yes": "does-not-test-both"
+      }
+     },
+     {
+      "t": "72 ÷ 4,  72 = 40 + 32",
+      "g": "yes",
+      "w": "72d4a40",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "92 ÷ 4,  92 = 90 + 2",
+      "g": "no",
+      "w": "92d4a90",
+      "e": {
+       "yes": "splits-into-tens-and-ones"
+      }
+     },
+     {
+      "t": "56 ÷ 4,  56 = 36 + 20",
+      "g": "yes",
+      "w": "56d4a36",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "88 ÷ 4,  88 = 77 + 11",
+      "g": "no",
+      "w": "88d4a77",
+      "e": {
+       "yes": "does-not-test-both"
+      }
+     },
+     {
+      "t": "54 ÷ 3,  54 = 33 + 21",
+      "g": "yes",
+      "w": "54d3a33",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "98 ÷ 7,  98 = 90 + 8",
+      "g": "no",
+      "w": "98d7a90",
+      "e": {
+       "yes": "splits-into-tens-and-ones"
+      }
+     },
+     {
+      "t": "92 ÷ 4,  92 = 20 + 72",
+      "g": "yes",
+      "w": "92d4a20",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "72 ÷ 3,  72 = 65 + 7",
+      "g": "no",
+      "w": "72d3a65",
+      "e": {
+       "yes": "does-not-test-both"
+      }
+     },
+     {
+      "t": "69 ÷ 3,  69 = 15 + 54",
+      "g": "yes",
+      "w": "69d3a15",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "48 ÷ 4,  48 = 22 + 26",
+      "g": "no",
+      "w": "48d4a22",
+      "e": {
+       "yes": "does-not-test-both"
+      }
+     },
+     {
+      "t": "48 ÷ 3,  48 = 27 + 21",
+      "g": "yes",
+      "w": "48d3a27",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "72 ÷ 4,  72 = 17 + 55",
+      "g": "no",
+      "w": "72d4a17",
+      "e": {
+       "yes": "does-not-test-both"
+      }
+     },
+     {
+      "t": "42 ÷ 3,  42 = 21 + 21",
+      "g": "yes",
+      "w": "42d3a21",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "72 ÷ 4,  72 = 66 + 6",
+      "g": "no",
+      "w": "72d4a66",
+      "e": {
+       "yes": "does-not-test-both"
+      }
+     },
+     {
+      "t": "66 ÷ 3,  66 = 15 + 51",
+      "g": "yes",
+      "w": "66d3a15",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "96 ÷ 6,  96 = 25 + 71",
+      "g": "no",
+      "w": "96d6a25",
+      "e": {
+       "yes": "does-not-test-both"
+      }
+     },
+     {
+      "t": "51 ÷ 3,  51 = 30 + 21",
+      "g": "yes",
+      "w": "51d3a30",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "39 ÷ 3,  39 = 35 + 4",
+      "g": "no",
+      "w": "39d3a35",
+      "e": {
+       "yes": "does-not-test-both"
+      }
+     },
+     {
+      "t": "65 ÷ 5,  65 = 55 + 10",
+      "g": "yes",
+      "w": "65d5a55",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "85 ÷ 5,  85 = 19 + 66",
+      "g": "no",
+      "w": "85d5a19",
+      "e": {
+       "yes": "does-not-test-both"
+      }
+     },
+     {
+      "t": "84 ÷ 6,  84 = 42 + 42",
+      "g": "yes",
+      "w": "84d6a42",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "54 ÷ 3,  54 = 41 + 13",
+      "g": "no",
+      "w": "54d3a41",
+      "e": {
+       "yes": "does-not-test-both"
+      }
+     },
+     {
+      "t": "84 ÷ 6,  84 = 66 + 18",
+      "g": "yes",
+      "w": "84d6a66",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "45 ÷ 3,  45 = 23 + 22",
+      "g": "no",
+      "w": "45d3a23",
+      "e": {
+       "yes": "does-not-test-both"
+      }
+     },
+     {
+      "t": "72 ÷ 3,  72 = 33 + 39",
+      "g": "yes",
+      "w": "72d3a33",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "92 ÷ 4,  92 = 51 + 41",
+      "g": "no",
+      "w": "92d4a51",
+      "e": {
+       "yes": "does-not-test-both"
+      }
+     },
+     {
+      "t": "39 ÷ 3,  39 = 15 + 24",
+      "g": "yes",
+      "w": "39d3a15",
+      "e": {
+       "no": "misses-a-good-split"
+      }
+     },
+     {
+      "t": "54 ÷ 3,  54 = 26 + 28",
+      "g": "no",
+      "w": "54d3a26",
+      "e": {
+       "yes": "does-not-test-both"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "trade-the-ten",
+   "can": "trade",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 48,
+      "d": 3,
+      "te": 4,
+      "o": 8,
+      "e": "1 strip",
+      "l": 1,
+      "s": 18,
+      "f": 6,
+      "q": 16
+     },
+     {
+      "n": 52,
+      "d": 4,
+      "te": 5,
+      "o": 2,
+      "e": "1 strip",
+      "l": 1,
+      "s": 12,
+      "f": 3,
+      "q": 13
+     },
+     {
+      "n": 75,
+      "d": 5,
+      "te": 7,
+      "o": 5,
+      "e": "1 strip",
+      "l": 2,
+      "s": 25,
+      "f": 5,
+      "q": 15
+     },
+     {
+      "n": 72,
+      "d": 3,
+      "te": 7,
+      "o": 2,
+      "e": "2 strips",
+      "l": 1,
+      "s": 12,
+      "f": 4,
+      "q": 24
+     },
+     {
+      "n": 56,
+      "d": 4,
+      "te": 5,
+      "o": 6,
+      "e": "1 strip",
+      "l": 1,
+      "s": 16,
+      "f": 4,
+      "q": 14
+     }
+    ]
+   },
+   "materials": "strips of paper for tens (about 8) and small paper squares for ones (about 40) | {d} sheets of paper as plates | pencil",
+   "setup": "your child builds {n}: {te} strips and {o} squares",
+   "ask": "say: share it fairly onto {d} plates; begin with the strips | ask: how many strips does each plate get? what can you do with the {l} that cannot be shared? | trade each for ten squares and go on | write down each step | check: put the plates together again | answer: {e} each, {l} left; with the squares that makes {s} ones, {f} each; {n} ÷ {d} = {q}",
+   "watch": [
+    {
+     "see": "leaves the extra strip lying",
+     "means": "may think that it cannot be shared",
+     "next": "ask: is there a way to change it so that it can be shared?"
+    },
+    {
+     "see": "begins with the squares",
+     "means": "may be used to beginning with the ones; it can work, with more trading",
+     "next": "try it once more, strips first, and compare"
+    },
+    {
+     "see": "counts out squares one by one",
+     "means": "may not know yet how many fit",
+     "next": "ask: how many can you safely give each plate at once?"
+    },
+    {
+     "see": "checks by multiplying",
+     "means": "may use × to be sure",
+     "next": "ask: {d} × {q}: how do you work that out?"
+    }
+   ],
+   "safety": "small things: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  },
+  {
+   "id": "the-lost-ten",
+   "can": "lost",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 56,
+      "d": 2,
+      "te": 5,
+      "e": 2,
+      "l": "1 ten",
+      "o": 6,
+      "f": 3,
+      "w": 23,
+      "b": 46,
+      "g": 10,
+      "q": 28
+     },
+     {
+      "n": 64,
+      "d": 4,
+      "te": 6,
+      "e": 1,
+      "l": "2 tens",
+      "o": 4,
+      "f": 1,
+      "w": 11,
+      "b": 44,
+      "g": 20,
+      "q": 16
+     },
+     {
+      "n": 75,
+      "d": 5,
+      "te": 7,
+      "e": 1,
+      "l": "2 tens",
+      "o": 5,
+      "f": 1,
+      "w": 11,
+      "b": 55,
+      "g": 20,
+      "q": 15
+     },
+     {
+      "n": 96,
+      "d": 6,
+      "te": 9,
+      "e": 1,
+      "l": "3 tens",
+      "o": 6,
+      "f": 1,
+      "w": 11,
+      "b": 66,
+      "g": 30,
+      "q": 16
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {n} ÷ {d} = {w}; and the work of somebody: {te} tens ÷ {d} is {e}, {o} ones ÷ {d} is {f}",
+   "ask": "ask: is it right? how can you check it without dividing again? | then: how much is missing? where did it get lost? | your child mends it | answer: {w} × {d} = {b}, so {g} is missing: {l} could not be shared and got forgotten; right is {q}",
+   "watch": [
+    {
+     "see": "says it is right, since both parts were divided",
+     "means": "may not notice what was left of the tens",
+     "next": "ask: {te} strips on {d} plates; are all of them gone?"
+    },
+    {
+     "see": "divides again and gets {q}",
+     "means": "right; the check by multiplying is a second way",
+     "next": "ask: and what became of the {g}?"
+    },
+    {
+     "see": "finds the lost tens from the gap",
+     "means": "may see how the check helps to mend it",
+     "next": "let your child hide such a slip for you"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "three digits and the written way": "intro-to-long-division",
+  "something left at the end": "remainders-and-quotients-3rd"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/lesson-19/lesson.html",
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/lesson-20/lesson.html"
+ ]
+}

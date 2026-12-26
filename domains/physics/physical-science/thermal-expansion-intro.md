@@ -18,25 +18,35 @@ status: validated
 # Thermal Expansion
 
 ## Core Idea
-When most materials are heated, they expand — they get a little bigger. This happens because the particles inside vibrate faster and push farther apart when they gain energy. When materials cool down, the particles slow down and move closer together, causing the material to contract (shrink). This effect happens in solids, liquids, and gases. Engineers must account for thermal expansion when building bridges, roads, and other structures.
+Most things around you get a tiny bit bigger when they warm up, and a tiny bit smaller when they cool. Their particles jiggle more when warm and need more room. This is **thermal expansion**. It happens in solids, liquids and gases. Builders leave room for it in bridges and roads.
 
 ## How It's Best Learned
-A grown-up stretches a balloon over the neck of an empty plastic bottle and stands it in a bowl of warm tap water, not hot. Watch it rise a little; then use a bowl of cold water: it goes down. The grown-up handles the balloon, throws away every piece and stays: balloons and pieces choke children under 8. Look for expansion joints on a sidewalk with a grown-up, and at bridges in photos (never on the roadway or near rails) and discuss why they exist. For metal, look at a video of a ball and ring, or at a drawing of a long bridge in winter and summer. No metal is heated.
+1. A grown-up is beside you and stays. Stand an empty, dry, stiff plastic bottle, without its cap, in the refrigerator for half an hour.
+2. Dip its mouth into a saucer with water and a good squirt of dish soap. A flat film closes it.
+3. Stand it on the table, touch nothing and wait a minute or two. The film rises like a dome: the air inside warms up and needs more room. Burst? Dip again.
+4. Stand it in a bowl of cold tap water and hold its neck. The film sinks.
+5. No air went in or out.
+6. Look at photos of a big bridge’s sliding joint. Draw the gap in winter and summer: widest in the cold.
+7. Sum: 100 meters of steel grow about 1 millimeter for each degree Celsius. And for 30 degrees?
+
+Stuck? Say: warmer, more jiggling, more room.
+
+Use plastic, not glass. No metal is heated and no hot water is used. Do not go onto a roadway or near rails. Soap water is not for drinking; if it gets in your eyes, rinse with lukewarm water. Empty saucer and bowl at once after and wipe the floor.
 
 ## Common Misconceptions
 - Only gases expand when heated. (Solids and liquids expand too, just by smaller amounts.)
 - Materials grow because new particles are added. (No new particles appear — the same particles just spread farther apart.)
 - Thermal expansion is too small to matter. (In large structures like bridges and railroad tracks, even tiny expansion per unit length adds up to significant changes.)
-- Water always expands when heated. (Water has an unusual property: it actually expands when cooled below 4 degrees Celsius, which is why ice floats.)
+- The wrong idea: water always gets bigger when warmed and smaller when cooled. Right: water is odd. Cooling from about 4 degrees Celsius down makes it a tiny bit bigger, and freezing makes it about one tenth bigger. That is why ice floats.
 
 ## Questions
 
 ```yaml
-- question: "Why do sidewalks have small gaps between the concrete sections?"
+- question: "A long steel bridge has a gap with sliding plates at its end. What is the gap for?"
   type: multiple-choice
-  options: ["To save concrete", "To let rain drain through", "To give the concrete room to expand when it gets hot", "To make the sidewalk look nice"]
-  answer: 2
-  explanation: "The gaps are expansion joints. Without them, concrete would push against itself when it expands in hot weather and could crack or buckle."
+  options: ["To let the rain run off the road", "To give the bridge some room to grow", "To save the money for more steel", "To make the bridge easier to paint"]
+  answer: 1
+  explanation: "In the heat the bridge gets a little longer. With no room it would push against its ends and could bend."
 
 - question: "When a solid is heated, its particles move farther apart."
   type: true-false
@@ -50,10 +60,20 @@ A grown-up stretches a balloon over the neck of an empty plastic bottle and stan
 ```
 
 ## Explainer
-Have you ever noticed that sidewalks have small gaps between the concrete slabs? Those gaps are not mistakes — they are there on purpose because of **thermal expansion**. When the Sun heats the concrete in summer, it expands slightly. Without those gaps, the expanding slabs would push against each other and crack or buckle. The gaps give the concrete room to grow.
+A long steel bridge is not joined to the road without a break. There is a gap with sliding plates or steel teeth, on purpose. In summer the bridge warms up and gets a little longer. In winter it is shorter, and the gap is wider. This is **thermal expansion**: most things grow a tiny bit when they warm up.
+
+Sidewalks have two kinds of lines. Shallow grooves are where the concrete may crack in a straight line when it shrinks. Here and there a wider joint with soft filler gives room.
 
 Thermal expansion happens because of what goes on at the particle level. Everything around you is made of tiny particles that are always vibrating. When you add heat, those particles gain energy and vibrate faster and harder. As they vibrate more, they push their neighbors farther away. The material does not gain new particles — the same particles just take up more space. When the material cools, the particles slow down and settle closer together, and the material **contracts** (shrinks).
 
-This effect is strongest in **gases**, noticeable in **liquids**, and smallest in **solids** — but it still matters in all three. You can see gas expansion when a grown-up stretches a balloon over a bottle and stands it in warm tap water. The air inside heats up, expands, and inflates the balloon without you blowing into it. Liquid expansion is what makes an old-fashioned thermometer work — the liquid inside expands up the tube as temperature rises. Solid expansion is harder to see with your eyes but is critical in engineering.
+Gases grow most, liquids less and solids least.
 
-Engineers take thermal expansion very seriously. Railroad tracks have small gaps between sections so the rails do not buckle in the heat. Long bridges have **expansion joints** — special gaps with sliding plates — that let the bridge grow and shrink without cracking. Even the Eiffel Tower grows about six inches taller in summer heat. Water has a special exception: it actually expands when it freezes, which is why ice floats and pipes can burst in winter. Thermal expansion is a small effect with big consequences, and understanding it is essential for building things that last.
+- **A gas:** a soap film over the mouth of a cold bottle rises when the bottle stands in a warm room. The air inside takes more room.
+- **A liquid:** in a thermometer the colored liquid grows and climbs up the thin tube.
+- **A solid:** you cannot see it, but in a long bridge it adds up.
+
+Builders plan for it. Long bridges have **expansion joints**, gaps with sliding parts. Power lines hang with some slack, since they get shorter in the cold. Old rails had small gaps. Many new ones are welded into long pieces and held down very firmly, and in great heat even they can bend.
+
+The Eiffel Tower is a few centimeters taller in summer than in winter, and its top leans a little away from the sunny side.
+
+Water is the odd one: it grows when it freezes, so ice floats and pipes can burst in winter. It is a small effect, but it must be planned for.

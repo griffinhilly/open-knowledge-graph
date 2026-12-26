@@ -1,0 +1,107 @@
+{
+ "title": "Division undoes multiplication",
+ "intro": "Your child is learning that ÷ undoes × by the same number, so 56 ÷ 7 asks \"7 times what is 56?\"",
+ "errors": {
+  "repeats-a-number": {
+   "means": "Your child wrote the number that it is divided by. They may repeat a number that stands there.",
+   "next": "Ask, \"6 times what is 42?\""
+  },
+  "takes-away-instead": {
+   "means": "Your child took the second number away, such as 36 for 42 ÷ 6. They may see a take-away, not a division.",
+   "next": "Ask, \"6 times what is 42?\""
+  },
+  "one-group-off": {
+   "means": "Your child was one too many or too few. They may take a neighbor in the times table.",
+   "next": "Multiply back together. Ask, \"Does it fit?\""
+  },
+  "uses-one-row-only": {
+   "means": "Your child took the jump from one row of the table and added or took it. They may see a plus where there is a times.",
+   "next": "Try your child's rule on all the rows."
+  },
+  "runs-it-the-wrong-way": {
+   "means": "Your child multiplied again to find the number that went in. They may not turn the machine round.",
+   "next": "Ask, \"Which number, times the same amount, gives this?\""
+  },
+  "looks-down-the-column": {
+   "means": "Your child went by the numbers above, not across the row. They may look for a pattern down the side.",
+   "next": "Put a finger on one row and read across."
+  },
+  "one-off": {
+   "means": "Your child was one too many or too few. It may be a slip in the count.",
+   "next": "Put the number in and work it out again."
+  }
+ },
+ "tasks": {
+  "think-of-times": {
+   "title": "Think of times",
+   "about": "This checks whether your child can work out divisions by 6 to 9."
+  },
+  "what-went-in": {
+   "title": "What went in",
+   "about": "This checks whether your child can find the number that went into a × machine."
+  },
+  "i-can-find-your-number": {
+   "title": "Find the secret number",
+   "materials": "Paper and a pencil.",
+   "setup": "Your child thinks of a number from 1 to 12 and keeps it secret.",
+   "say": "\"Multiply it by {k} and tell me only what comes out.\" Find it: {ans}. Ask, \"How did I do that? Now you find mine.\" Harder: \"Multiply by {k}, then add your number once more. How do you get back?\" Example: {l}. Harder one: {b}.",
+   "watch": [
+    {
+     "see": "Says that ÷ undoes ×, or asks \"{k} times what?\"",
+     "means": "Your child may see how the two belong together.",
+     "next": "Ask, \"What undoes plus 7?\""
+    },
+    {
+     "see": "Goes through the count by {k}s until it fits.",
+     "means": "It is right, the same question in small steps.",
+     "next": "Ask, \"Which times fact did you land on?\""
+    },
+    {
+     "see": "Says a number that leaves a remainder when you divide by {k}.",
+     "means": "There was a slip in the ×.",
+     "next": "Do the × again together."
+    },
+    {
+     "see": "Takes {k} away from what they hear.",
+     "means": "Your child may undo × with −.",
+     "next": "Try the secret number 2: do 2 × {k}, then take {k} away. Ask, \"Is that 2 again?\""
+    }
+   ]
+  },
+  "can-that-be-done": {
+   "title": "Can that be done",
+   "materials": "Paper and a pencil, and a calculator if you have one.",
+   "setup": "Write {q}.",
+   "say": "\"Write it as × with a gap.\" Ask, \"Is there a number that fits the gap? Which one? Are there others?\" Then, \"Tell a sharing story for it, if there is one.\" Answer: {m}. {a}. You can also try it on a calculator.",
+   "watch": [
+    {
+     "see": "Uses the gap to decide.",
+     "means": "Your child may use × to find out something new.",
+     "next": "Ask, \"What about 0 ÷ 0?\" Every number fits, so there is no one answer."
+    },
+    {
+     "see": "Says 0 for a division by 0.",
+     "means": "Your child may think that 0 always gives 0.",
+     "next": "Put the 0 into the gap. Ask, \"Does it make the number?\""
+    },
+    {
+     "see": "Says that a number divided by 1 is 1.",
+     "means": "Your child may think of the 1 that is there.",
+     "next": "Ask, \"One person has 9 plums to take. How many does that person get?\""
+    },
+    {
+     "see": "Says at once that it cannot be done, for 0 ÷ 6 as well.",
+     "means": "Your child may treat every 0 alike.",
+     "next": "Ask, \"Can you share 0 plums among 6 people?\""
+    }
+   ],
+   "values": {
+    "0: 6 times 0 is 0; nothing shared among 6 is nothing for each": "0, since 6 times 0 is 0. Share nothing among 6 people, and each gets nothing",
+    "it cannot be done: 0 times any number is 0, never 6": "It cannot be done, since 0 times any number is 0, never 6",
+    "9: 1 times 9 is 9; one person gets all": "9, since 1 times 9 is 9. One person gets all",
+    "1: 9 times 1 is 9": "1, since 9 times 1 is 9",
+    "it cannot be done: 0 times any number is 0, never 5": "It cannot be done, since 0 times any number is 0, never 5"
+   }
+  }
+ }
+}

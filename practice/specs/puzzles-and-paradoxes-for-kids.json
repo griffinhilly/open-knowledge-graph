@@ -1,0 +1,882 @@
+{
+ "topic": "puzzles-and-paradoxes-for-kids",
+ "understand": {
+  "what": "a paradox: each step looks right, and the end cannot be right; so one step, or something we took for granted, must be looked at again",
+  "self": "a sentence can speak about itself; most such sentences are simply true or false: this sentence has five words",
+  "loop": "some go round for ever: this sentence is false; if it is true, it is false; if it is false, it is true; people who study it have not agreed on what to say about it",
+  "ring": "two cards that speak about each other can do the same; it depends on whether something turns around on the way back",
+  "trick": "many riddles that look like paradoxes hide a slip, such as a word used in two ways or a wrong sum; those can be solved",
+  "zeno": "Zeno’s race: the runner has to reach endlessly many points before he catches the turtle; numbers show where and when he catches it; endlessly many shorter and shorter pieces can fit into a short time"
+ },
+ "can": {
+  "self": {
+   "claim": "recognize",
+   "does": "tests a sentence that speaks about itself"
+  },
+  "ring": {
+   "claim": "recognize",
+   "does": "finds out whether cards that speak about each other can fit"
+  },
+  "race": {
+   "claim": "explain",
+   "does": "shows with numbers that the runner does catch up"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in a riddle, or says that it is still open"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "makes a sentence or a card that goes round and round"
+  }
+ },
+ "errors": {
+  "believes-the-sentence": {
+   "looks": "takes the sentence at its word",
+   "suggests": "most sentences one reads are true",
+   "next": "say: test it; count, or look at the letters"
+  },
+  "doubts-the-sentence": {
+   "looks": "calls a true sentence false",
+   "suggests": "may have miscounted, or expects a trick",
+   "next": "put a finger on each word and count again"
+  },
+  "stops-halfway": {
+   "looks": "thinks that it fits, though it comes back turned around",
+   "suggests": "the first step went well",
+   "next": "say: call card A true and follow it all the way back to A; what is A now?"
+  },
+  "false-means-no-way": {
+   "looks": "thinks that it cannot fit because the word false is in it",
+   "suggests": "the word false sounds like trouble",
+   "next": "ask: may a card be false? then try it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "a-sentence-about-itself",
+   "can": "self",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "self",
+    "groups": {
+     "t": "true",
+     "f": "false"
+    },
+    "items": [
+     {
+      "t": "This sentence has five words.",
+      "g": "t",
+      "e": {
+       "f": "doubts-the-sentence"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "There are seven words in this sentence.",
+      "g": "t",
+      "e": {
+       "f": "doubts-the-sentence"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Here you can read eight words in all.",
+      "g": "t",
+      "e": {
+       "f": "doubts-the-sentence"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Nine words are what this sentence is made of.",
+      "g": "t",
+      "e": {
+       "f": "doubts-the-sentence"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Just four words here.",
+      "g": "t",
+      "e": {
+       "f": "doubts-the-sentence"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "This sentence has more than five words.",
+      "g": "t",
+      "e": {
+       "f": "doubts-the-sentence"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "My last word is blue.",
+      "g": "t",
+      "e": {
+       "f": "doubts-the-sentence"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The second word here is second.",
+      "g": "t",
+      "e": {
+       "f": "doubts-the-sentence"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "This sentence ends with a period.",
+      "g": "t",
+      "e": {
+       "f": "doubts-the-sentence"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "This sentence has a comma, as you see.",
+      "g": "t",
+      "e": {
+       "f": "doubts-the-sentence"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The word dog is in this sentence.",
+      "g": "t",
+      "e": {
+       "f": "doubts-the-sentence"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "There is a number in this sentence: 4.",
+      "g": "t",
+      "e": {
+       "f": "doubts-the-sentence"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "One word here has eight letters: sandwich.",
+      "g": "t",
+      "e": {
+       "f": "doubts-the-sentence"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "This sentence is written in English.",
+      "g": "t",
+      "e": {
+       "f": "doubts-the-sentence"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The longest word here is elephant.",
+      "g": "t",
+      "e": {
+       "f": "doubts-the-sentence"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "This sentence begins with the letter T.",
+      "g": "t",
+      "e": {
+       "f": "doubts-the-sentence"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The word here is here twice.",
+      "g": "t",
+      "e": {
+       "f": "doubts-the-sentence"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "This sentence has six words.",
+      "g": "f",
+      "e": {
+       "t": "believes-the-sentence"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "This sentence has exactly seven words in it.",
+      "g": "f",
+      "e": {
+       "t": "believes-the-sentence"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Ten words are what this sentence is made of.",
+      "g": "f",
+      "e": {
+       "t": "believes-the-sentence"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "You can count just six words here.",
+      "g": "f",
+      "e": {
+       "t": "believes-the-sentence"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Just four words stand here.",
+      "g": "f",
+      "e": {
+       "t": "believes-the-sentence"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "This sentence has fewer than five words.",
+      "g": "f",
+      "e": {
+       "t": "believes-the-sentence"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "My last word is red, not green.",
+      "g": "f",
+      "e": {
+       "t": "believes-the-sentence"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The third word here is cat.",
+      "g": "f",
+      "e": {
+       "t": "believes-the-sentence"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "There is no letter z in this sentence.",
+      "g": "f",
+      "e": {
+       "t": "believes-the-sentence"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "This sentence ends with a question mark.",
+      "g": "f",
+      "e": {
+       "t": "believes-the-sentence"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "This sentence has no comma, as you see.",
+      "g": "f",
+      "e": {
+       "t": "believes-the-sentence"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The word dog is not in this sentence.",
+      "g": "f",
+      "e": {
+       "t": "believes-the-sentence"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Every word here has four letters.",
+      "g": "f",
+      "e": {
+       "t": "believes-the-sentence"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "This sentence is written in Spanish.",
+      "g": "f",
+      "e": {
+       "t": "believes-the-sentence"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The longest word here is cat.",
+      "g": "f",
+      "e": {
+       "t": "believes-the-sentence"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "This sentence begins with the letter S.",
+      "g": "f",
+      "e": {
+       "t": "believes-the-sentence"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "The word blue is here three times: blue.",
+      "g": "f",
+      "e": {
+       "t": "believes-the-sentence"
+      },
+      "w": "r34"
+     }
+    ]
+   }
+  },
+  {
+   "id": "do-the-cards-fit",
+   "can": "ring",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "ring",
+    "groups": {
+     "y": "yes, there is a way",
+     "n": "no, it goes round and round"
+    },
+    "items": [
+     {
+      "t": "Card A: “This card is true.”",
+      "g": "y",
+      "e": {
+       "n": "false-means-no-way"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Card A: “Card B is true.” Card B: “Card A is true.”",
+      "g": "y",
+      "e": {
+       "n": "false-means-no-way"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Card A: “Card B is false.” Card B: “Card A is false.”",
+      "g": "y",
+      "e": {
+       "n": "false-means-no-way"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Card A: “Card B is true.” Card B: “Card C is false.” Card C: “Card A is false.”",
+      "g": "y",
+      "e": {
+       "n": "false-means-no-way"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Card A: “Card B is false.” Card B: “This card is true.”",
+      "g": "y",
+      "e": {
+       "n": "false-means-no-way"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Card A: “Card B is true.” Card B: “This card is true.”",
+      "g": "y",
+      "e": {
+       "n": "false-means-no-way"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Card A: “Card B is true.” Card B: “Card C is true.” Card C: “Card A is true.”",
+      "g": "y",
+      "e": {
+       "n": "false-means-no-way"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Card A: “Card B is true.” Card B: “Fire is hot.”",
+      "g": "y",
+      "e": {
+       "n": "false-means-no-way"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Card A: “Card B is false.” Card B: “2 + 2 = 4.”",
+      "g": "y",
+      "e": {
+       "n": "false-means-no-way"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Card A: “Card B is false.” Card B: “2 + 2 = 5.”",
+      "g": "y",
+      "e": {
+       "n": "false-means-no-way"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Card A: “Card B is true.” Card B: “Ice is cold.”",
+      "g": "y",
+      "e": {
+       "n": "false-means-no-way"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Card A: “Card B is false.” Card B: “A triangle has three sides.”",
+      "g": "y",
+      "e": {
+       "n": "false-means-no-way"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Card A: “Card B is true.” Card B: “Snow is black.”",
+      "g": "y",
+      "e": {
+       "n": "false-means-no-way"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Card A: “Card B is false.” Card B: “Card C is false.” Card C: “Snow is black.”",
+      "g": "y",
+      "e": {
+       "n": "false-means-no-way"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Card A: “Card B is true.” Card B: “Card C is false.” Card C: “A cat has two tails.”",
+      "g": "y",
+      "e": {
+       "n": "false-means-no-way"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Card A: “Card C is false.” Card B: “Card C is true.” Card C: “Fire is hot.”",
+      "g": "y",
+      "e": {
+       "n": "false-means-no-way"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Card A: “This card is false.”",
+      "g": "n",
+      "e": {
+       "y": "stops-halfway"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Card A: “Card B is true.” Card B: “Card A is false.”",
+      "g": "n",
+      "e": {
+       "y": "stops-halfway"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Card A: “Card B is false.” Card B: “Card A is true.”",
+      "g": "n",
+      "e": {
+       "y": "stops-halfway"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Card A: “Card B is false.” Card B: “Card C is false.” Card C: “Card A is false.”",
+      "g": "n",
+      "e": {
+       "y": "stops-halfway"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Card A: “Card B is true.” Card B: “Card C is true.” Card C: “Card A is false.”",
+      "g": "n",
+      "e": {
+       "y": "stops-halfway"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Card A: “This card is false.” Card B: “Ice is cold.”",
+      "g": "n",
+      "e": {
+       "y": "stops-halfway"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Card A: “Fire is hot.” Card B: “This card is false.”",
+      "g": "n",
+      "e": {
+       "y": "stops-halfway"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Card A: “Card B is true.” Card B: “Card C is true.” Card C: “Card B is false.”",
+      "g": "n",
+      "e": {
+       "y": "stops-halfway"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Card A: “Snow is black.” Card B: “This card is false.”",
+      "g": "n",
+      "e": {
+       "y": "stops-halfway"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Card A: “Card B is false.” Card B: “Card C is true.” Card C: “Card B is false.”",
+      "g": "n",
+      "e": {
+       "y": "stops-halfway"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Card A: “This card is false.” Card B: “2 + 2 = 5.”",
+      "g": "n",
+      "e": {
+       "y": "stops-halfway"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Card A: “Card B is true.” Card B: “This card is false.”",
+      "g": "n",
+      "e": {
+       "y": "stops-halfway"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Card A: “Card B is false.” Card B: “This card is false.”",
+      "g": "n",
+      "e": {
+       "y": "stops-halfway"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Card A: “Card B is true.” Card B: “Card A is false.” Card C: “Ice is cold.”",
+      "g": "n",
+      "e": {
+       "y": "stops-halfway"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Card A: “Card B is false.” Card B: “Card A is true.” Card C: “2 + 2 = 4.”",
+      "g": "n",
+      "e": {
+       "y": "stops-halfway"
+      },
+      "w": "r31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-runner-and-the-turtle",
+   "can": "race",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "head": "9",
+      "fast": "10",
+      "slow": "1",
+      "table": "after 0: runner 0, turtle 9; after 1: runner 10, turtle 10; after 2: runner 20, turtle 11",
+      "meet": "after 1 second, at step 10",
+      "gap": "the first gap is 9 steps; when the runner has closed it, the turtle is a little ahead: a new, smaller gap; and so on without end"
+     },
+     {
+      "head": "8",
+      "fast": "5",
+      "slow": "1",
+      "table": "after 0: runner 0, turtle 8; after 1: runner 5, turtle 9; after 2: runner 10, turtle 10; after 3: runner 15, turtle 11",
+      "meet": "after 2 seconds, at step 10",
+      "gap": "the first gap is 8 steps; when the runner has closed it, the turtle is a little ahead: a new, smaller gap; and so on without end"
+     },
+     {
+      "head": "12",
+      "fast": "4",
+      "slow": "1",
+      "table": "after 0: runner 0, turtle 12; after 1: runner 4, turtle 13; after 2: runner 8, turtle 14; after 3: runner 12, turtle 15; after 4: runner 16, turtle 16; after 5: runner 20, turtle 17",
+      "meet": "after 4 seconds, at step 16",
+      "gap": "the first gap is 12 steps; when the runner has closed it, the turtle is a little ahead: a new, smaller gap; and so on without end"
+     },
+     {
+      "head": "10",
+      "fast": "3",
+      "slow": "1",
+      "table": "after 0: runner 0, turtle 10; after 1: runner 3, turtle 11; after 2: runner 6, turtle 12; after 3: runner 9, turtle 13; after 4: runner 12, turtle 14; after 5: runner 15, turtle 15; after 6: runner 18, turtle 16",
+      "meet": "after 5 seconds, at step 15",
+      "gap": "the first gap is 10 steps; when the runner has closed it, the turtle is a little ahead: a new, smaller gap; and so on without end"
+     }
+    ]
+   },
+   "materials": "a long strip of paper with numbers 0 to 25 | two buttons or bits of paper | another strip of paper to fold",
+   "setup": "the turtle starts at {head}, the runner at 0 | each second the runner makes {fast} steps and the turtle {slow}",
+   "ask": "first tell the old puzzle by the Greek thinker Zeno: {gap} | so it seems that the runner never catches up | ask: what do you think? where could the slip be? | now move both, second by second, and write it down: {table} | ask: when is the runner level with the turtle? {meet} | so the end of the puzzle is wrong; but which step? | take the other strip: fold it in half, put one half down; fold the rest in half, put one half down; go on | ask: how many pieces could there be? (no end) how long are they all together? (never longer than the strip) | say: so it is with the gaps: there is no last one, but each takes less time, and all together they fit into a short time | say: how best to put this is something that thinkers still discuss",
+   "watch": [
+    {
+     "see": "says: he does catch him, so what is wrong with the story?",
+     "means": "has seen what a paradox is",
+     "next": "ask: which sentence of the story sounds right and leads us wrong?"
+    },
+    {
+     "see": "says: the runner just jumps over",
+     "means": "knows how it ends",
+     "next": "say: right; but Zeno says that he must come through every gap; do endless many gaps need endless time?"
+    },
+    {
+     "see": "folds until it no longer works",
+     "means": "paper has a limit",
+     "next": "say: in thought we can go on; what would the next piece be?"
+    },
+    {
+     "see": "mixes up the steps",
+     "means": "two movers at once are hard",
+     "next": "move only the runner first, then the turtle, second by second"
+    }
+   ],
+   "safety": "small buttons: away from a child under 3 or one who mouths things; bits of paper do as well"
+  },
+  {
+   "id": "find-the-slip",
+   "can": "slip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tale": "No cat has eight tails. One cat has one tail more than no cat. So one cat has nine tails.",
+      "hint": "what does: no cat, mean the first time, and what the second time?",
+      "answer": "solved: the first time it means: there is no such cat; the second time it is used as if: no cat, were an animal with eight tails",
+      "kind": "a word in two meanings"
+     },
+     {
+      "tale": "Three friends pay 10 dollars each for a boat ride, 30 in all. The ride costs only 25. The helper keeps 2 and gives each friend 1 back. So each paid 9. That makes 27, and 2 for the helper makes 29. Where is the last dollar?",
+      "hint": "who has the 27 dollars now?",
+      "answer": "solved: nothing is missing; of the 27 dollars 25 are with the owner and 2 with the helper; the 2 are already in the 27; add the 3 that the friends got back, and it is 30",
+      "kind": "a sum of things that do not belong together"
+     },
+     {
+      "tale": "Somebody says: Every rule has an exception. Is that a rule, too?",
+      "hint": "if it is a rule, what must it have?",
+      "answer": "solved: if it were true, it would itself need an exception, a rule with no exception, and then it would be false; so it cannot be true; it is simply false",
+      "kind": "a sentence that knocks itself over"
+     },
+     {
+      "tale": "A thousand grains of rice are a heap. Take one away: still a heap. One grain never makes the difference. So one single grain is a heap, too.",
+      "hint": "at which grain would you say: now it is no heap any more?",
+      "answer": "open: the end is wrong, but thinkers differ about which step to blame; the word heap has no sharp edge",
+      "kind": "a word with no sharp edge"
+     }
+    ]
+   },
+   "materials": "paper and pencil; ten small coins or paper dots for sums",
+   "setup": "read it aloud slowly, twice: {tale}",
+   "ask": "ask: what is odd about the end? | go through it step by step; each of you puts a check beside what is surely right | ask: which step is shaky? | a hint, if wanted: {hint} | our view: {answer} | the kind of trouble: {kind} | ask: did we solve it, or did we only find out where it is hard? | then your child tells it to somebody else, with a straight face",
+   "watch": [
+    {
+     "see": "points at one step",
+     "means": "does not take the whole thing or leave it",
+     "next": "ask: how would one have to say it so that it is right?"
+    },
+    {
+     "see": "says: that is just silly",
+     "means": "the end is silly, yes",
+     "next": "say: exactly; so one step must be wrong; which one?"
+    },
+    {
+     "see": "is annoyed at having been fooled",
+     "means": "such tales are made to fool people",
+     "next": "say: they have fooled very many people; that is their job"
+    },
+    {
+     "see": "finds another slip than ours",
+     "means": "may be right",
+     "next": "test it: mend that step and see whether the odd end is gone"
+    }
+   ],
+   "safety": "coins and dots: away from a child under 3 or one who mouths things"
+  },
+  {
+   "id": "make-one-that-goes-round",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "task": "a card whose front speaks about its back, and whose back speaks about its front, so that it goes round and round",
+      "one": "front: the back is true; back: the front is false",
+      "test": "call the front true and follow it round"
+     },
+     {
+      "task": "a sign that nobody can obey",
+      "one": "do not read this sign",
+      "test": "try to do what it says"
+     },
+     {
+      "task": "a yes-or-no question to which nobody can give a true answer",
+      "one": "will your answer to this question be no?",
+      "test": "say yes, and say no; does either one come true?"
+     },
+     {
+      "task": "a sentence about itself that is true, and becomes false when one word is added",
+      "one": "this sentence has five words; now add: only",
+      "test": "count both times"
+     }
+    ]
+   },
+   "materials": "slips of paper, pencil",
+   "setup": "the task: make {task}",
+   "ask": "your child tries first; only then one that works: {one} | test it: {test} | ask: what makes it go wrong: what does it speak about? | change one word so that it works like any other sentence | show it to somebody and let them think before you say anything",
+   "watch": [
+    {
+     "see": "tests it all the way round",
+     "means": "does not stop after the first step",
+     "next": "ask: can you make one with three cards?"
+    },
+    {
+     "see": "makes one that is simply false",
+     "means": "false is not yet a paradox",
+     "next": "say: call it false; does that settle it? then it is no paradox"
+    },
+    {
+     "see": "gets dizzy",
+     "means": "so do others",
+     "next": "write true or false on slips and lay them on the cards"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "puzzles with clues": "logical-puzzles",
+  "the first answer that comes to mind": "thinking-about-thinking",
+  "a ship with new planks": "ship-of-theseus-for-kids",
+  "what is the right thing to say about the liar sentence": "open"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/liar-paradox/ (opened by the first checker: discussed by the Megarians, Aristotle and Cicero, so more than 2,000 years old; proposals for a few thousand years, no agreed answer)",
+  "https://plato.stanford.edu/entries/paradox-zeno/ (opened)",
+  "every sentence and every ring of cards checked by program"
+ ],
+ "lines": {
+  "self": "this sentence speaks about itself. is it true?",
+  "self.t": "test it: what it says about itself is so",
+  "self.f": "test it: what it says about itself is not so",
+  "self.r1": "count: this, sentence, has, five, words: that makes five",
+  "self.r2": "count: it has seven",
+  "self.r3": "count: it has eight",
+  "self.r4": "count: it has nine",
+  "self.r5": "count: it has four",
+  "self.r6": "it has seven, and seven is more than five",
+  "self.r7": "the last word is indeed blue",
+  "self.r8": "the, second: so it is",
+  "self.r9": "look at its end: a small dot",
+  "self.r10": "the comma stands before: as",
+  "self.r11": "it is the third word",
+  "self.r12": "the number stands at the end",
+  "self.r13": "sandwich has eight letters, and no other word has",
+  "self.r14": "you are reading it in English",
+  "self.r15": "elephant has eight letters; no other word has as many",
+  "self.r16": "the first letter is a T",
+  "self.r17": "here stands at place three and at place five",
+  "self.r18": "count again: it has five",
+  "self.r19": "count again: it has eight",
+  "self.r20": "count again: it has nine",
+  "self.r21": "count again: it has seven",
+  "self.r22": "count again: it has five",
+  "self.r23": "it has seven, and seven is not fewer than five",
+  "self.r24": "the last word is green",
+  "self.r25": "the third word is: word",
+  "self.r26": "the letter stands there by itself: z",
+  "self.r27": "it ends with a period",
+  "self.r28": "there is one before: as",
+  "self.r29": "it says that it is not there, and there it is: the third word",
+  "self.r30": "every has five letters, and has has three",
+  "self.r31": "it is written in English",
+  "self.r32": "longest is itself longer than cat",
+  "self.r33": "it begins with a T",
+  "self.r34": "it is there only twice",
+  "ring": "can you mark every card true or false so that all of it fits?",
+  "ring.y": "try it: there is a way to mark them",
+  "ring.n": "whichever way you begin, a card comes back turned around",
+  "ring.r1": "one way that fits: A true; there is a second way as well",
+  "ring.r2": "one way that fits: A true, B true; there is a second way as well",
+  "ring.r3": "one way that fits: A false, B true; there is a second way as well",
+  "ring.r4": "one way that fits: A false, B false, C true; there is a second way as well",
+  "ring.r7": "one way that fits: A true, B true, C true; there is a second way as well",
+  "ring.r10": "one way that fits: A true, B false",
+  "ring.r11": "one way that fits: A true, B true",
+  "ring.r12": "one way that fits: A false, B true",
+  "ring.r13": "one way that fits: A false, B false",
+  "ring.r14": "one way that fits: A false, B true, C false",
+  "ring.r15": "one way that fits: A true, B true, C false",
+  "ring.r16": "one way that fits: A false, B true, C true",
+  "ring.r17": "follow it round from card A: call A true, and it comes back as false; call it false, and it comes back as true",
+  "ring.r18": "follow it round from card A: call A true, and it comes back as false; call it false, and it comes back as true",
+  "ring.r19": "follow it round from card A: call A true, and it comes back as false; call it false, and it comes back as true",
+  "ring.r20": "follow it round from card A: call A true, and it comes back as false; call it false, and it comes back as true",
+  "ring.r21": "follow it round from card A: call A true, and it comes back as false; call it false, and it comes back as true",
+  "ring.r24": "follow it round from card B: call B true, and it comes back as false; call it false, and it comes back as true",
+  "ring.r26": "follow it round from card B: call B true, and it comes back as false; call it false, and it comes back as true",
+  "ring.r28": "follow it round from card B: call B true, and it comes back as false; call it false, and it comes back as true",
+  "ring.r29": "follow it round from card B: call B true, and it comes back as false; call it false, and it comes back as true",
+  "ring.r30": "follow it round from card A: call A true, and it comes back as false; call it false, and it comes back as true",
+  "ring.r31": "follow it round from card A: call A true, and it comes back as false; call it false, and it comes back as true"
+ }
+}

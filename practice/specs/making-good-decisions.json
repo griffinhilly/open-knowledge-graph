@@ -1,0 +1,897 @@
+{
+ "topic": "making-good-decisions",
+ "understand": {
+  "steps": "what can I choose from? what matters to me here? what may come of each? then choose, and look back later",
+  "luck": "a well-made decision can end badly, and a careless one can end well; judge it by what one could know at that time",
+  "wishes": "write down what matters before you look at the choices; the one that fits all wishes is rare, so find out which wish weighs most",
+  "size": "small choices that one can undo need no long thinking; big ones or ones that cannot be undone need time and other people",
+  "whose": "some decisions are yours, some you make together, some are the job of grown-ups: safety, health, money for the family, who lives where; you may say how it is for you, and you need not carry them",
+  "turn": "you may change your mind when you learn something new; time already spent is gone whichever way you choose"
+ },
+ "can": {
+  "made": {
+   "claim": "recognize",
+   "does": "judges how a decision was made, not how it ended"
+  },
+  "fit": {
+   "claim": "recognize",
+   "does": "finds the choice that fits all the wishes"
+  },
+  "weigh": {
+   "claim": "produce",
+   "does": "weighs what matters in a choice of their own"
+  },
+  "whose": {
+   "claim": "explain",
+   "does": "knows which decisions are not a child’s burden"
+  },
+  "turn": {
+   "claim": "transfer",
+   "does": "thinks again halfway"
+  }
+ },
+ "errors": {
+  "goes-by-how-it-ended": {
+   "looks": "judges by how it ended",
+   "suggests": "the end is what one remembers",
+   "next": "cover the last sentence and ask: what did they know at that moment? did they look or ask?"
+  },
+  "overlooks-a-wish": {
+   "looks": "picks something that misses one wish",
+   "suggests": "two wishes fit, and that feels like enough",
+   "next": "go through the wishes one by one with a finger on each number"
+  }
+ },
+ "tasks": [
+  {
+   "id": "thought-through-or-left-to-luck",
+   "can": "made",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "made",
+    "groups": {
+     "t": "thought through",
+     "l": "left to luck"
+    },
+    "items": [
+     {
+      "t": "Ana reads the forecast: no rain. She leaves her coat at home. It rains.",
+      "g": "t",
+      "e": {
+       "l": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Ben asks three members about the club. Then he joins. He does not like it.",
+      "g": "t",
+      "e": {
+       "l": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Kim walks up and down in both pairs. The one she buys lasts for years.",
+      "g": "t",
+      "e": {
+       "l": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Leo looks up when the museum is open. That day a pipe bursts, and it is shut.",
+      "g": "t",
+      "e": {
+       "l": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Ida sleeps on it for a night. Then she says yes. It is a great trip.",
+      "g": "t",
+      "e": {
+       "l": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Tom compares two prices and picks the cheaper pen. It writes well.",
+      "g": "t",
+      "e": {
+       "l": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Zoe has the seller show her that the game works. At home it breaks.",
+      "g": "t",
+      "e": {
+       "l": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Raj writes a list of what the soup needs. He gets it all.",
+      "g": "t",
+      "e": {
+       "l": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Mia reads the first page before she borrows the book. The end is boring.",
+      "g": "t",
+      "e": {
+       "l": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Omar finds out which bus is faster and takes that one. It gets stuck in the snow.",
+      "g": "t",
+      "e": {
+       "l": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Eva asks who would like to sit where. Then she plans the seats. All are content.",
+      "g": "t",
+      "e": {
+       "l": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Finn tries the glue on a scrap first. The model holds.",
+      "g": "t",
+      "e": {
+       "l": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Sam asks his sister before he says yes for both. On the day she is ill.",
+      "g": "t",
+      "e": {
+       "l": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Nora counts the chairs. Then she invites ten. All can sit.",
+      "g": "t",
+      "e": {
+       "l": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Jo reads what the contest is about and draws that. Another drawing wins.",
+      "g": "t",
+      "e": {
+       "l": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Ivy measures the shelf before she buys the box. It fits.",
+      "g": "t",
+      "e": {
+       "l": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Ana grabs the first coat she sees. It is just right for the weather.",
+      "g": "l",
+      "e": {
+       "t": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Ben joins the club because its poster is red. He loves it.",
+      "g": "l",
+      "e": {
+       "t": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Kim buys the shoes without trying them on. They pinch.",
+      "g": "l",
+      "e": {
+       "t": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Leo gets on some bus or other. It stops right at the museum.",
+      "g": "l",
+      "e": {
+       "t": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Ida says yes before she has heard what it is about. It is fun.",
+      "g": "l",
+      "e": {
+       "t": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Tom buys the pen in the first shop. Next door it is half the price.",
+      "g": "l",
+      "e": {
+       "t": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Zoe takes the game because the box shines. It works well.",
+      "g": "l",
+      "e": {
+       "t": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Raj shops for the soup and says: “I will remember it all.” The salt is missing.",
+      "g": "l",
+      "e": {
+       "t": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Mia picks a book with her eyes shut. It becomes her favorite.",
+      "g": "l",
+      "e": {
+       "t": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Omar says: “It will work out somehow.” It does work out.",
+      "g": "l",
+      "e": {
+       "t": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Eva hands out the seats just as they come. By chance all are content.",
+      "g": "l",
+      "e": {
+       "t": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Finn glues the model with some old tube. It falls apart.",
+      "g": "l",
+      "e": {
+       "t": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Sam says yes for his sister without a word to her. She is glad.",
+      "g": "l",
+      "e": {
+       "t": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Nora invites “a lot of people”. There are just enough chairs.",
+      "g": "l",
+      "e": {
+       "t": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Jo sends in the first scribble. It wins.",
+      "g": "l",
+      "e": {
+       "t": "goes-by-how-it-ended"
+      }
+     },
+     {
+      "t": "Ivy buys a box that seems about right. It is too wide.",
+      "g": "l",
+      "e": {
+       "t": "goes-by-how-it-ended"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-one-fits-the-wishes",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "ask": "fits",
+    "items": [
+     {
+      "id": "n1",
+      "show": "Kim is looking for a club: on Monday, at most 5 dollars a week, at most 15 minutes away. Chess: Monday, 5 dollars, 13 minutes. Choir: Friday, 4 dollars, 13 minutes. Drums: Monday, 3 dollars, 16 minutes.",
+      "a": "Chess",
+      "no": {
+       "Choir": "overlooks-a-wish",
+       "Drums": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n2",
+      "show": "Ben is choosing a backpack: at most 20 dollars, at least 17 liters of room, at most 850 grams. Red: 25 dollars, 18 liters, 850 grams. Green: 10 dollars, 18 liters, 800 grams. Gray: 15 dollars, 16 liters, 750 grams.",
+      "a": "Green",
+      "no": {
+       "Red": "overlooks-a-wish",
+       "Gray": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n3",
+      "show": "Ana wants a book for the trip: at least 200 pages, at most 5 dollars, at most 400 grams. Dragons: 250 pages, 6 dollars, 400 grams. Pirates: 150 pages, 3 dollars, 300 grams. Robots: 250 pages, 3 dollars, 350 grams.",
+      "a": "Robots",
+      "no": {
+       "Dragons": "overlooks-a-wish",
+       "Pirates": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n4",
+      "show": "Raj’s family is planning a day out: at most 65 minutes by bus, at most 20 dollars each, at least 3 things to do. Lake: 55 minutes, 25 dollars, 5 things to do. Hill: 60 minutes, 15 dollars, 5 things to do. Forest: 75 minutes, 10 dollars, 4 things to do.",
+      "a": "Hill",
+      "no": {
+       "Lake": "overlooks-a-wish",
+       "Forest": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n5",
+      "show": "Ida is looking for a club: on Wednesday, at most 5 dollars a week, at most 15 minutes away. Clay: Wednesday, 5 dollars, 17 minutes. Dance: Thursday, 3 dollars, 15 minutes. Judo: Wednesday, 5 dollars, 15 minutes.",
+      "a": "Judo",
+      "no": {
+       "Clay": "overlooks-a-wish",
+       "Dance": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n6",
+      "show": "Tom is choosing a backpack: at most 40 dollars, at least 12 liters of room, at most 600 grams. Owl: 30 dollars, 14 liters, 500 grams. Fox: 30 dollars, 11 liters, 550 grams. Bear: 45 dollars, 12 liters, 550 grams.",
+      "a": "Owl",
+      "no": {
+       "Fox": "overlooks-a-wish",
+       "Bear": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n7",
+      "show": "Zoe wants a book for the trip: at least 200 pages, at most 10 dollars, at most 350 grams. Castles: 250 pages, 11 dollars, 300 grams. Comets: 200 pages, 8 dollars, 450 grams. Whales: 200 pages, 8 dollars, 350 grams.",
+      "a": "Whales",
+      "no": {
+       "Castles": "overlooks-a-wish",
+       "Comets": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n8",
+      "show": "Omar’s family is planning a day out: at most 80 minutes by bus, at most 15 dollars each, at least 4 things to do. Mill: 70 minutes, 14 dollars, 4 things to do. Harbor: 80 minutes, 17 dollars, 6 things to do. Castle: 90 minutes, 14 dollars, 4 things to do.",
+      "a": "Mill",
+      "no": {
+       "Harbor": "overlooks-a-wish",
+       "Castle": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n9",
+      "show": "Mia is looking for a club: on Wednesday, at most 8 dollars a week, at most 25 minutes away. Robots: Wednesday, 9 dollars, 20 minutes. Theater: Wednesday, 7 dollars, 25 minutes. Swimming: Monday, 8 dollars, 25 minutes.",
+      "a": "Theater",
+      "no": {
+       "Robots": "overlooks-a-wish",
+       "Swimming": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n10",
+      "show": "Sam is choosing a backpack: at most 25 dollars, at least 14 liters of room, at most 800 grams. North: 20 dollars, 15 liters, 750 grams. South: 25 dollars, 13 liters, 700 grams. West: 20 dollars, 16 liters, 850 grams.",
+      "a": "North",
+      "no": {
+       "South": "overlooks-a-wish",
+       "West": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n11",
+      "show": "Eva wants a book for the trip: at least 100 pages, at most 8 dollars, at most 300 grams. Bridges: 150 pages, 7 dollars, 400 grams. Volcanoes: 200 pages, 7 dollars, 200 grams. Kites: 100 pages, 9 dollars, 250 grams.",
+      "a": "Volcanoes",
+      "no": {
+       "Bridges": "overlooks-a-wish",
+       "Kites": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n12",
+      "show": "Finn’s family is planning a day out: at most 75 minutes by bus, at most 8 dollars each, at least 3 things to do. Zoo: 70 minutes, 10 dollars, 5 things to do. Farm: 85 minutes, 6 dollars, 5 things to do. Caves: 75 minutes, 7 dollars, 4 things to do.",
+      "a": "Caves",
+      "no": {
+       "Zoo": "overlooks-a-wish",
+       "Farm": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n13",
+      "show": "Kim is looking for a club: on Thursday, at most 6 dollars a week, at most 15 minutes away. Chess: Thursday, 8 dollars, 13 minutes. Choir: Thursday, 4 dollars, 14 minutes. Drums: Tuesday, 5 dollars, 13 minutes.",
+      "a": "Choir",
+      "no": {
+       "Chess": "overlooks-a-wish",
+       "Drums": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n14",
+      "show": "Ben is choosing a backpack: at most 20 dollars, at least 14 liters of room, at most 700 grams. Red: 25 dollars, 15 liters, 700 grams. Green: 20 dollars, 13 liters, 700 grams. Gray: 20 dollars, 16 liters, 700 grams.",
+      "a": "Gray",
+      "no": {
+       "Red": "overlooks-a-wish",
+       "Green": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n15",
+      "show": "Ana wants a book for the trip: at least 200 pages, at most 7 dollars, at most 300 grams. Dragons: 300 pages, 5 dollars, 300 grams. Pirates: 150 pages, 6 dollars, 200 grams. Robots: 200 pages, 9 dollars, 250 grams.",
+      "a": "Dragons",
+      "no": {
+       "Pirates": "overlooks-a-wish",
+       "Robots": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n16",
+      "show": "Raj’s family is planning a day out: at most 65 minutes by bus, at most 16 dollars each, at least 3 things to do. Lake: 65 minutes, 18 dollars, 4 things to do. Hill: 70 minutes, 16 dollars, 5 things to do. Forest: 60 minutes, 14 dollars, 4 things to do.",
+      "a": "Forest",
+      "no": {
+       "Lake": "overlooks-a-wish",
+       "Hill": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n17",
+      "show": "Ida is looking for a club: on Friday, at most 7 dollars a week, at most 10 minutes away. Clay: Friday, 5 dollars, 9 minutes. Dance: Wednesday, 5 dollars, 10 minutes. Judo: Friday, 6 dollars, 11 minutes.",
+      "a": "Clay",
+      "no": {
+       "Dance": "overlooks-a-wish",
+       "Judo": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n18",
+      "show": "Tom is choosing a backpack: at most 20 dollars, at least 19 liters of room, at most 600 grams. Owl: 10 dollars, 20 liters, 700 grams. Fox: 20 dollars, 21 liters, 500 grams. Bear: 15 dollars, 18 liters, 550 grams.",
+      "a": "Fox",
+      "no": {
+       "Owl": "overlooks-a-wish",
+       "Bear": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n19",
+      "show": "Zoe wants a book for the trip: at least 150 pages, at most 6 dollars, at most 500 grams. Castles: 150 pages, 4 dollars, 450 grams. Comets: 150 pages, 7 dollars, 400 grams. Whales: 250 pages, 5 dollars, 600 grams.",
+      "a": "Castles",
+      "no": {
+       "Comets": "overlooks-a-wish",
+       "Whales": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n20",
+      "show": "Omar’s family is planning a day out: at most 80 minutes by bus, at most 9 dollars each, at least 3 things to do. Mill: 70 minutes, 10 dollars, 3 things to do. Harbor: 80 minutes, 7 dollars, 5 things to do. Castle: 90 minutes, 7 dollars, 3 things to do.",
+      "a": "Harbor",
+      "no": {
+       "Mill": "overlooks-a-wish",
+       "Castle": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n21",
+      "show": "Mia is looking for a club: on Thursday, at most 4 dollars a week, at most 15 minutes away. Robots: Thursday, 5 dollars, 13 minutes. Theater: Thursday, 3 dollars, 17 minutes. Swimming: Thursday, 2 dollars, 14 minutes.",
+      "a": "Swimming",
+      "no": {
+       "Robots": "overlooks-a-wish",
+       "Theater": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n22",
+      "show": "Sam is choosing a backpack: at most 40 dollars, at least 16 liters of room, at most 900 grams. North: 30 dollars, 17 liters, 950 grams. South: 35 dollars, 18 liters, 800 grams. West: 50 dollars, 18 liters, 900 grams.",
+      "a": "South",
+      "no": {
+       "North": "overlooks-a-wish",
+       "West": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n23",
+      "show": "Eva wants a book for the trip: at least 150 pages, at most 11 dollars, at most 350 grams. Bridges: 150 pages, 11 dollars, 400 grams. Volcanoes: 100 pages, 10 dollars, 300 grams. Kites: 150 pages, 11 dollars, 350 grams.",
+      "a": "Kites",
+      "no": {
+       "Bridges": "overlooks-a-wish",
+       "Volcanoes": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n24",
+      "show": "Finn’s family is planning a day out: at most 40 minutes by bus, at most 9 dollars each, at least 4 things to do. Zoo: 35 minutes, 7 dollars, 6 things to do. Farm: 30 minutes, 9 dollars, 3 things to do. Caves: 30 minutes, 11 dollars, 4 things to do.",
+      "a": "Zoo",
+      "no": {
+       "Farm": "overlooks-a-wish",
+       "Caves": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n25",
+      "show": "Kim is looking for a club: on Tuesday, at most 5 dollars a week, at most 15 minutes away. Chess: Friday, 3 dollars, 14 minutes. Choir: Tuesday, 4 dollars, 17 minutes. Drums: Tuesday, 5 dollars, 15 minutes.",
+      "a": "Drums",
+      "no": {
+       "Chess": "overlooks-a-wish",
+       "Choir": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n26",
+      "show": "Ben is choosing a backpack: at most 30 dollars, at least 20 liters of room, at most 600 grams. Red: 25 dollars, 25 liters, 500 grams. Green: 20 dollars, 15 liters, 550 grams. Gray: 25 dollars, 30 liters, 700 grams.",
+      "a": "Red",
+      "no": {
+       "Green": "overlooks-a-wish",
+       "Gray": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n27",
+      "show": "Ana wants a book for the trip: at least 200 pages, at most 5 dollars, at most 400 grams. Dragons: 300 pages, 4 dollars, 450 grams. Pirates: 300 pages, 4 dollars, 350 grams. Robots: 300 pages, 6 dollars, 300 grams.",
+      "a": "Pirates",
+      "no": {
+       "Dragons": "overlooks-a-wish",
+       "Robots": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n28",
+      "show": "Raj’s family is planning a day out: at most 30 minutes by bus, at most 16 dollars each, at least 3 things to do. Lake: 20 minutes, 15 dollars, 5 things to do. Hill: 30 minutes, 18 dollars, 3 things to do. Forest: 35 minutes, 15 dollars, 3 things to do.",
+      "a": "Lake",
+      "no": {
+       "Hill": "overlooks-a-wish",
+       "Forest": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n29",
+      "show": "Ida is looking for a club: on Thursday, at most 8 dollars a week, at most 10 minutes away. Clay: Thursday, 10 dollars, 10 minutes. Dance: Thursday, 8 dollars, 9 minutes. Judo: Monday, 6 dollars, 9 minutes.",
+      "a": "Dance",
+      "no": {
+       "Clay": "overlooks-a-wish",
+       "Judo": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n30",
+      "show": "Tom is choosing a backpack: at most 20 dollars, at least 19 liters of room, at most 900 grams. Owl: 20 dollars, 18 liters, 800 grams. Fox: 25 dollars, 20 liters, 900 grams. Bear: 15 dollars, 19 liters, 800 grams.",
+      "a": "Bear",
+      "no": {
+       "Owl": "overlooks-a-wish",
+       "Fox": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n31",
+      "show": "Zoe wants a book for the trip: at least 150 pages, at most 12 dollars, at most 300 grams. Castles: 250 pages, 12 dollars, 400 grams. Comets: 150 pages, 11 dollars, 200 grams. Whales: 200 pages, 14 dollars, 250 grams.",
+      "a": "Comets",
+      "no": {
+       "Castles": "overlooks-a-wish",
+       "Whales": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n32",
+      "show": "Omar’s family is planning a day out: at most 35 minutes by bus, at most 19 dollars each, at least 3 things to do. Mill: 35 minutes, 20 dollars, 5 things to do. Harbor: 25 minutes, 19 dollars, 2 things to do. Castle: 25 minutes, 18 dollars, 4 things to do.",
+      "a": "Castle",
+      "no": {
+       "Mill": "overlooks-a-wish",
+       "Harbor": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n33",
+      "show": "Mia is looking for a club: on Wednesday, at most 6 dollars a week, at most 10 minutes away. Robots: Wednesday, 5 dollars, 9 minutes. Theater: Wednesday, 7 dollars, 8 minutes. Swimming: Friday, 5 dollars, 8 minutes.",
+      "a": "Robots",
+      "no": {
+       "Theater": "overlooks-a-wish",
+       "Swimming": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n34",
+      "show": "Sam is choosing a backpack: at most 40 dollars, at least 18 liters of room, at most 850 grams. North: 30 dollars, 20 liters, 900 grams. South: 50 dollars, 20 liters, 800 grams. West: 30 dollars, 19 liters, 750 grams.",
+      "a": "West",
+      "no": {
+       "North": "overlooks-a-wish",
+       "South": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n35",
+      "show": "Eva wants a book for the trip: at least 150 pages, at most 8 dollars, at most 400 grams. Bridges: 150 pages, 7 dollars, 350 grams. Volcanoes: 150 pages, 9 dollars, 300 grams. Kites: 100 pages, 8 dollars, 300 grams.",
+      "a": "Bridges",
+      "no": {
+       "Volcanoes": "overlooks-a-wish",
+       "Kites": "overlooks-a-wish"
+      }
+     },
+     {
+      "id": "n36",
+      "show": "Finn’s family is planning a day out: at most 60 minutes by bus, at most 16 dollars each, at least 4 things to do. Zoo: 65 minutes, 16 dollars, 4 things to do. Farm: 55 minutes, 15 dollars, 5 things to do. Caves: 60 minutes, 17 dollars, 4 things to do.",
+      "a": "Farm",
+      "no": {
+       "Zoo": "overlooks-a-wish",
+       "Caves": "overlooks-a-wish"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ten-beans-on-what-matters",
+   "can": "weigh",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "choice": "what to do on a free afternoon",
+      "wishes": "fun, being with somebody, being outside, getting something done"
+     },
+     {
+      "choice": "which thing to make for somebody’s birthday",
+      "wishes": "they like it, I can make it, it is ready in time, it costs little"
+     },
+     {
+      "choice": "which of three books to read next",
+      "wishes": "exciting, not too long, I learn something, a friend knows it, too"
+     },
+     {
+      "choice": "what to play when two friends come over",
+      "wishes": "all three like it, there is room, nobody is left out, it is not over at once"
+     }
+    ]
+   },
+   "materials": "ten dry beans or paper dots | paper and pencil",
+   "setup": "a real, small choice: {choice} | your child writes down two or three things to choose from",
+   "ask": "first: what matters here? write three or four wishes | some: {wishes} | your child shares out the ten beans among the wishes: more beans, more weight | then look at each choice: which wishes does it meet? add up their beans | ask: which one is ahead? are you glad about that? if not, which bean is lying in the wrong place? | your child decides | a day later look back: would you do it again? was it the choice, or was it luck?",
+   "watch": [
+    {
+     "see": "moves the beans after seeing the result",
+     "means": "has found out what really matters",
+     "next": "say: good, now you know it; which wish got more?"
+    },
+    {
+     "see": "gives every wish the same",
+     "means": "nothing stands out yet",
+     "next": "ask: which one would you give up first?"
+    },
+    {
+     "see": "cannot decide",
+     "means": "both may be fine",
+     "next": "say: then either is good; toss a coin, and notice whether you hope for one side"
+    },
+    {
+     "see": "is sorry about it afterward",
+     "means": "happens with good decisions, too",
+     "next": "ask: could you have known that before?"
+    }
+   ],
+   "safety": "dry beans: not for eating, away from a child under 3 or one who mouths things; paper dots do as well"
+  },
+  {
+   "id": "is-this-mine-to-decide",
+   "can": "whose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Kim",
+      "case": "which sweater to put on for a day in the library",
+      "whose": "Kim’s own",
+      "say": "I choose the green one"
+     },
+     {
+      "who": "Ben",
+      "case": "whether the family adopts a dog",
+      "whose": "one for all together; the grown-ups have the last word, for they have to care for it and pay for it",
+      "say": "I would love one, and I would walk it after school"
+     },
+     {
+      "who": "Ana",
+      "case": "her parents live apart, and somebody asks: with whom do you want to live?",
+      "whose": "one for the grown-ups; Ana may say what she feels and wishes, and she does not have to choose between them; if she does not feel safe with somebody, she tells a grown-up she trusts",
+      "say": "I love you both; please decide it between you"
+     },
+     {
+      "who": "Omar",
+      "case": "a friend has told him that somebody hurts her, and he wonders what to do about it",
+      "whose": "one for grown-ups, today; Omar’s part is to tell one he trusts",
+      "say": "I have to tell you something that is too big for me"
+     },
+     {
+      "who": "Zoe",
+      "case": "whether the ice on the pond is safe",
+      "whose": "one for grown-ups who know about ice; Zoe stays off it",
+      "say": "I am not going on it, and I will tell somebody that they are"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you talk; this is no quiz | {who} is thinking about this: {case}",
+   "ask": "ask: whose decision is that? {who}’s, everybody’s together, or one for grown-ups? | our view: it is {whose} | ask: what can {who} say? | one way: {say} | say: keeping children safe is the job of grown-ups; you may always say how it is for you, and you never have to carry such a thing alone; if one grown-up does not listen, tell the next one | ask: is there something that you would like to decide more often? find one thing that your child decides from now on",
+   "watch": [
+    {
+     "see": "wants to decide everything",
+     "means": "would like more of a say",
+     "next": "find one more thing that is truly your child’s"
+    },
+    {
+     "see": "would rather decide nothing",
+     "means": "may be afraid of getting it wrong",
+     "next": "offer small choices that can be undone"
+    },
+    {
+     "see": "worries about something grown-ups have to settle",
+     "means": "carries too much",
+     "next": "say: that is ours to solve; thank you for telling me; then tell your child what happens next"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "made-up children; do not ask your child to choose between grown-ups"
+  },
+  {
+   "id": "halfway-think-again",
+   "can": "turn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "Leo has watched half of a movie, and it bores him. He thinks: now I have to see it to the end.",
+      "new": "the first half is gone, whether he goes on or not",
+      "ask2": "what would he like to do with the next hour?"
+     },
+     {
+      "story": "Eva has knitted half a scarf. Now she sees that it is far too narrow.",
+      "new": "going on makes it longer, not wider",
+      "ask2": "what could she do with the wool, and what has she learned?"
+     },
+     {
+      "story": "Raj promised to paint the sign. Halfway he does not feel like it any more.",
+      "new": "others are counting on him; that is a reason that still holds",
+      "ask2": "whom would he have to ask before he stops?"
+     },
+     {
+      "story": "Mia wants to give up the flute after two weeks, for it squeaks.",
+      "new": "beginnings often squeak; she does not yet know how it will be",
+      "ask2": "how long would be a fair try, and what would she look at then?"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "read: {story}",
+   "ask": "ask: go on or stop? give a reason for each | then ask: which reasons look forward, and which look only at what is already spent? | something to think about: {new} | ask: {ask2} | decide together, and say what new thing would make you change your mind again | ask: have you ever been glad that you stopped? or that you went on?",
+   "watch": [
+    {
+     "see": "looks at what comes next",
+     "means": "does not let the time that is gone decide",
+     "next": "ask: when is it right to go on, though it is no fun?"
+    },
+    {
+     "see": "says: one must always finish",
+     "means": "has often heard it",
+     "next": "ask: whom does it help in this case?"
+    },
+    {
+     "see": "says: I would stop at once",
+     "means": "likes to be free",
+     "next": "ask: is somebody counting on it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what is right when reasons pull apart": "right-and-wrong",
+  "being pressed by others": "managing-peer-pressure-basics",
+  "which wish should weigh most": "the child’s own; never scored"
+ },
+ "sources": [
+  "https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/How-to-Talk-to-Your-Children-about-Divorce.aspx (opened: decision and conflict belong to the grown-ups, not for the child to fix)",
+  "https://uwaterloo.ca/psychology-discovery-conference/sites/default/files/uploads/documents/pdc_2026_luck_poster.pdf (opened by the first checker: children of 3 to 7 match a good or bad end with skill, and do not use luck to explain it)",
+  "all number items made and checked by program"
+ ],
+ "lines": {
+  "made": "how was this decided? never mind how it ended.",
+  "made.t": "before the choice there was a look, a question or a test; how it ended is another matter",
+  "made.l": "nobody looked, asked or tested first; how it ended is another matter",
+  "fits.n1": "which one fits all three wishes?",
+  "fits.n1.why": "Choir misses a wish: Friday, and the wish was on Monday; Drums misses a wish: 16 minutes, and the wish was at most 15 minutes away; Chess fits all three",
+  "fits.n2": "which one fits all three wishes?",
+  "fits.n2.why": "Red misses a wish: 25 dollars, and the wish was at most 20 dollars; Gray misses a wish: 16 liters, and the wish was at least 17 liters of room; Green fits all three",
+  "fits.n3": "which one fits all three wishes?",
+  "fits.n3.why": "Dragons misses a wish: 6 dollars, and the wish was at most 5 dollars; Pirates misses a wish: 150 pages, and the wish was at least 200 pages; Robots fits all three",
+  "fits.n4": "which one fits all three wishes?",
+  "fits.n4.why": "Lake misses a wish: 25 dollars, and the wish was at most 20 dollars each; Forest misses a wish: 75 minutes, and the wish was at most 65 minutes by bus; Hill fits all three",
+  "fits.n5": "which one fits all three wishes?",
+  "fits.n5.why": "Clay misses a wish: 17 minutes, and the wish was at most 15 minutes away; Dance misses a wish: Thursday, and the wish was on Wednesday; Judo fits all three",
+  "fits.n6": "which one fits all three wishes?",
+  "fits.n6.why": "Fox misses a wish: 11 liters, and the wish was at least 12 liters of room; Bear misses a wish: 45 dollars, and the wish was at most 40 dollars; Owl fits all three",
+  "fits.n7": "which one fits all three wishes?",
+  "fits.n7.why": "Castles misses a wish: 11 dollars, and the wish was at most 10 dollars; Comets misses a wish: 450 grams, and the wish was at most 350 grams; Whales fits all three",
+  "fits.n8": "which one fits all three wishes?",
+  "fits.n8.why": "Harbor misses a wish: 17 dollars, and the wish was at most 15 dollars each; Castle misses a wish: 90 minutes, and the wish was at most 80 minutes by bus; Mill fits all three",
+  "fits.n9": "which one fits all three wishes?",
+  "fits.n9.why": "Robots misses a wish: 9 dollars, and the wish was at most 8 dollars a week; Swimming misses a wish: Monday, and the wish was on Wednesday; Theater fits all three",
+  "fits.n10": "which one fits all three wishes?",
+  "fits.n10.why": "South misses a wish: 13 liters, and the wish was at least 14 liters of room; West misses a wish: 850 grams, and the wish was at most 800 grams; North fits all three",
+  "fits.n11": "which one fits all three wishes?",
+  "fits.n11.why": "Bridges misses a wish: 400 grams, and the wish was at most 300 grams; Kites misses a wish: 9 dollars, and the wish was at most 8 dollars; Volcanoes fits all three",
+  "fits.n12": "which one fits all three wishes?",
+  "fits.n12.why": "Zoo misses a wish: 10 dollars, and the wish was at most 8 dollars each; Farm misses a wish: 85 minutes, and the wish was at most 75 minutes by bus; Caves fits all three",
+  "fits.n13": "which one fits all three wishes?",
+  "fits.n13.why": "Chess misses a wish: 8 dollars, and the wish was at most 6 dollars a week; Drums misses a wish: Tuesday, and the wish was on Thursday; Choir fits all three",
+  "fits.n14": "which one fits all three wishes?",
+  "fits.n14.why": "Red misses a wish: 25 dollars, and the wish was at most 20 dollars; Green misses a wish: 13 liters, and the wish was at least 14 liters of room; Gray fits all three",
+  "fits.n15": "which one fits all three wishes?",
+  "fits.n15.why": "Pirates misses a wish: 150 pages, and the wish was at least 200 pages; Robots misses a wish: 9 dollars, and the wish was at most 7 dollars; Dragons fits all three",
+  "fits.n16": "which one fits all three wishes?",
+  "fits.n16.why": "Lake misses a wish: 18 dollars, and the wish was at most 16 dollars each; Hill misses a wish: 70 minutes, and the wish was at most 65 minutes by bus; Forest fits all three",
+  "fits.n17": "which one fits all three wishes?",
+  "fits.n17.why": "Dance misses a wish: Wednesday, and the wish was on Friday; Judo misses a wish: 11 minutes, and the wish was at most 10 minutes away; Clay fits all three",
+  "fits.n18": "which one fits all three wishes?",
+  "fits.n18.why": "Owl misses a wish: 700 grams, and the wish was at most 600 grams; Bear misses a wish: 18 liters, and the wish was at least 19 liters of room; Fox fits all three",
+  "fits.n19": "which one fits all three wishes?",
+  "fits.n19.why": "Comets misses a wish: 7 dollars, and the wish was at most 6 dollars; Whales misses a wish: 600 grams, and the wish was at most 500 grams; Castles fits all three",
+  "fits.n20": "which one fits all three wishes?",
+  "fits.n20.why": "Mill misses a wish: 10 dollars, and the wish was at most 9 dollars each; Castle misses a wish: 90 minutes, and the wish was at most 80 minutes by bus; Harbor fits all three",
+  "fits.n21": "which one fits all three wishes?",
+  "fits.n21.why": "Robots misses a wish: 5 dollars, and the wish was at most 4 dollars a week; Theater misses a wish: 17 minutes, and the wish was at most 15 minutes away; Swimming fits all three",
+  "fits.n22": "which one fits all three wishes?",
+  "fits.n22.why": "North misses a wish: 950 grams, and the wish was at most 900 grams; West misses a wish: 50 dollars, and the wish was at most 40 dollars; South fits all three",
+  "fits.n23": "which one fits all three wishes?",
+  "fits.n23.why": "Bridges misses a wish: 400 grams, and the wish was at most 350 grams; Volcanoes misses a wish: 100 pages, and the wish was at least 150 pages; Kites fits all three",
+  "fits.n24": "which one fits all three wishes?",
+  "fits.n24.why": "Farm misses a wish: 3 things to do, and the wish was at least 4 things to do; Caves misses a wish: 11 dollars, and the wish was at most 9 dollars each; Zoo fits all three",
+  "fits.n25": "which one fits all three wishes?",
+  "fits.n25.why": "Chess misses a wish: Friday, and the wish was on Tuesday; Choir misses a wish: 17 minutes, and the wish was at most 15 minutes away; Drums fits all three",
+  "fits.n26": "which one fits all three wishes?",
+  "fits.n26.why": "Green misses a wish: 15 liters, and the wish was at least 20 liters of room; Gray misses a wish: 700 grams, and the wish was at most 600 grams; Red fits all three",
+  "fits.n27": "which one fits all three wishes?",
+  "fits.n27.why": "Dragons misses a wish: 450 grams, and the wish was at most 400 grams; Robots misses a wish: 6 dollars, and the wish was at most 5 dollars; Pirates fits all three",
+  "fits.n28": "which one fits all three wishes?",
+  "fits.n28.why": "Hill misses a wish: 18 dollars, and the wish was at most 16 dollars each; Forest misses a wish: 35 minutes, and the wish was at most 30 minutes by bus; Lake fits all three",
+  "fits.n29": "which one fits all three wishes?",
+  "fits.n29.why": "Clay misses a wish: 10 dollars, and the wish was at most 8 dollars a week; Judo misses a wish: Monday, and the wish was on Thursday; Dance fits all three",
+  "fits.n30": "which one fits all three wishes?",
+  "fits.n30.why": "Owl misses a wish: 18 liters, and the wish was at least 19 liters of room; Fox misses a wish: 25 dollars, and the wish was at most 20 dollars; Bear fits all three",
+  "fits.n31": "which one fits all three wishes?",
+  "fits.n31.why": "Castles misses a wish: 400 grams, and the wish was at most 300 grams; Whales misses a wish: 14 dollars, and the wish was at most 12 dollars; Comets fits all three",
+  "fits.n32": "which one fits all three wishes?",
+  "fits.n32.why": "Mill misses a wish: 20 dollars, and the wish was at most 19 dollars each; Harbor misses a wish: 2 things to do, and the wish was at least 3 things to do; Castle fits all three",
+  "fits.n33": "which one fits all three wishes?",
+  "fits.n33.why": "Theater misses a wish: 7 dollars, and the wish was at most 6 dollars a week; Swimming misses a wish: Friday, and the wish was on Wednesday; Robots fits all three",
+  "fits.n34": "which one fits all three wishes?",
+  "fits.n34.why": "North misses a wish: 900 grams, and the wish was at most 850 grams; South misses a wish: 50 dollars, and the wish was at most 40 dollars; West fits all three",
+  "fits.n35": "which one fits all three wishes?",
+  "fits.n35.why": "Volcanoes misses a wish: 9 dollars, and the wish was at most 8 dollars; Kites misses a wish: 100 pages, and the wish was at least 150 pages; Bridges fits all three",
+  "fits.n36": "which one fits all three wishes?",
+  "fits.n36.why": "Zoo misses a wish: 65 minutes, and the wish was at most 60 minutes by bus; Caves misses a wish: 17 dollars, and the wish was at most 16 dollars each; Farm fits all three"
+ }
+}

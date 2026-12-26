@@ -1,0 +1,614 @@
+{
+ "topic": "building-prototypes",
+ "understand": {
+  "q": "a prototype is a first, rough thing built to answer a question",
+  "one": "ask one question at a time: does it fit, does it hold, can people use it?",
+  "cheap": "cheap and quick on purpose: then nobody minds changing it",
+  "look": "it may look odd; it need not be whole: one part, a smaller size, or only paper",
+  "news": "when it fails, it has told you something",
+  "other": "let somebody else use it and watch in silence",
+  "not": "what it cannot tell: a paper model says nothing about rain or years of use"
+ },
+ "can": {
+  "ask": {
+   "claim": "recognize",
+   "does": "says which question a prototype answers"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "says what a prototype can and cannot tell"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "builds a quick model that answers one question"
+  },
+  "watch": {
+   "claim": "explain",
+   "does": "lets somebody use a paper model and learns by watching"
+  }
+ },
+ "errors": {
+  "question-is-missed": {
+   "looks": "takes one kind of question for another",
+   "suggests": "one model can seem to answer everything",
+   "next": "ask: what would you look at while testing: size, strength or people?"
+  },
+  "fails-means-bad": {
+   "looks": "throws the idea away after one failure",
+   "suggests": "breaking feels like losing",
+   "next": "ask: what do you know now that you did not know before?"
+  },
+  "must-be-pretty": {
+   "looks": "wants the first model to look finished",
+   "suggests": "finished things are praised",
+   "next": "ask: what do we want to find out?"
+  },
+  "proves-too-much": {
+   "looks": "believes the model answers more than it can",
+   "suggests": "a model looks like the real thing",
+   "next": "ask: did we test that, or do we only hope it?"
+  },
+  "explains-too-soon": {
+   "looks": "helps the tester at once",
+   "suggests": "it hurts to watch",
+   "next": "ask: will you stand beside each buyer?"
+  },
+  "needs-costly-stuff": {
+   "looks": "waits for the real material",
+   "suggests": "the real thing seems better",
+   "next": "ask: what can cardboard tell us today?"
+  }
+ },
+ "lines": {
+  "prq": "what does this first model help to find out?",
+  "prq.f": "it shows size and room, before anything strong is built",
+  "prq.h": "it is loaded, pulled or bumped to see what it can take",
+  "prq.u": "people try it, and one watches what they do",
+  "prt.break": "what is the best next step?",
+  "prt.break.why": "the fold shows the weak spot",
+  "prt.rain": "what do we not know yet?",
+  "prt.rain.why": "paper told us about size, not about weather",
+  "prt.gold": "who will probably learn more?",
+  "prt.gold.why": "each rough model can answer another question",
+  "prt.quiet": "what do you do?",
+  "prt.quiet.why": "a buyer would be alone with it, so the puzzle is the news",
+  "prt.half": "may that be called a prototype?",
+  "prt.half.why": "a part is enough if the question is about that part",
+  "prt.wait": "what can the team do today?",
+  "prt.wait.why": "size, shape and use can be tested right away",
+  "prt.one": "what is the trouble?",
+  "prt.one.why": "one question at a time gives a clear answer",
+  "prt.small": "does a real boat of paper float as well?",
+  "prt.small.why": "a small model does not prove how a big one behaves",
+  "prt.love": "what makes it hard for him?",
+  "prt.love.why": "the more work is in it, the harder it is to change",
+  "prt.wright": "why small ones?",
+  "prt.wright.why": "many cheap tries showed which shape was worth building large"
+ },
+ "tasks": [
+  {
+   "id": "what-does-it-ask",
+   "can": "ask",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "groups": {
+     "f": "Does it fit?",
+     "h": "Does it hold?",
+     "u": "Can people use it?"
+    },
+    "items": [
+     {
+      "t": "A paper desk is laid out on the bedroom floor",
+      "g": "f",
+      "e": {
+       "h": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A cardboard phone is slipped into a pocket",
+      "g": "f",
+      "e": {
+       "h": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "An empty box stands where the shelf will go",
+      "g": "f",
+      "e": {
+       "h": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A tape line on the wall shows the new mirror",
+      "g": "f",
+      "e": {
+       "h": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A paper drawer is pushed into the gap",
+      "g": "f",
+      "e": {
+       "h": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A lunch box of card is put into a school bag",
+      "g": "f",
+      "e": {
+       "h": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A foam model of a tooth guard is held to a plaster jaw",
+      "g": "f",
+      "e": {
+       "h": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "String on the lawn shows the new flower bed",
+      "g": "f",
+      "e": {
+       "h": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A cardboard car seat is carried through the car door",
+      "g": "f",
+      "e": {
+       "h": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A paper lid is laid on a pot",
+      "g": "f",
+      "e": {
+       "h": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "Newspaper is cut as big as the rug and laid down",
+      "g": "f",
+      "e": {
+       "h": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A card model of a wardrobe is turned in the hall",
+      "g": "f",
+      "e": {
+       "h": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "Coins are added to a paper shelf until it bends",
+      "g": "h",
+      "e": {
+       "f": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A taped handle is pulled harder and harder",
+      "g": "h",
+      "e": {
+       "f": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A model table is bumped again and again",
+      "g": "h",
+      "e": {
+       "f": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A bag of old cloth is filled, book by book",
+      "g": "h",
+      "e": {
+       "f": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A cardboard stool carries more and more books",
+      "g": "h",
+      "e": {
+       "f": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A straw frame is pushed from the side",
+      "g": "h",
+      "e": {
+       "f": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A paper hook gets one more key each time",
+      "g": "h",
+      "e": {
+       "f": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A glued corner is pulled for a whole minute",
+      "g": "h",
+      "e": {
+       "f": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A model roof gets a load of wet sponges",
+      "g": "h",
+      "e": {
+       "f": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A rope sample is tugged a hundred times",
+      "g": "h",
+      "e": {
+       "f": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A card bridge is loaded until it gives way",
+      "g": "h",
+      "e": {
+       "f": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "A new zipper is torn at with both hands",
+      "g": "h",
+      "e": {
+       "f": "question-is-missed",
+       "u": "question-is-missed"
+      }
+     },
+     {
+      "t": "Grandma tries a paper remote and looks for the button",
+      "g": "u",
+      "e": {
+       "f": "question-is-missed",
+       "h": "question-is-missed"
+      }
+     },
+     {
+      "t": "Six visitors look for the exit on a paper map",
+      "g": "u",
+      "e": {
+       "f": "question-is-missed",
+       "h": "question-is-missed"
+      }
+     },
+     {
+      "t": "A left-handed girl cuts with the clay model of a grip",
+      "g": "u",
+      "e": {
+       "f": "question-is-missed",
+       "h": "question-is-missed"
+      }
+     },
+     {
+      "t": "A friend plays a board game from the written rules only",
+      "g": "u",
+      "e": {
+       "f": "question-is-missed",
+       "h": "question-is-missed"
+      }
+     },
+     {
+      "t": "A boy with thick gloves tries to open the clay latch",
+      "g": "u",
+      "e": {
+       "f": "question-is-missed",
+       "h": "question-is-missed"
+      }
+     },
+     {
+      "t": "Three strangers read a sign and say what it means",
+      "g": "u",
+      "e": {
+       "f": "question-is-missed",
+       "h": "question-is-missed"
+      }
+     },
+     {
+      "t": "A driver points at the paper dashboard to turn on the lamp",
+      "g": "u",
+      "e": {
+       "f": "question-is-missed",
+       "h": "question-is-missed"
+      }
+     },
+     {
+      "t": "A cook reaches for the spoon in a drawn kitchen plan",
+      "g": "u",
+      "e": {
+       "f": "question-is-missed",
+       "h": "question-is-missed"
+      }
+     },
+     {
+      "t": "People tap a paper screen, and somebody swaps the pages",
+      "g": "u",
+      "e": {
+       "f": "question-is-missed",
+       "h": "question-is-missed"
+      }
+     },
+     {
+      "t": "A small girl shows where she would push the door",
+      "g": "u",
+      "e": {
+       "f": "question-is-missed",
+       "h": "question-is-missed"
+      }
+     },
+     {
+      "t": "A blind man feels a clay button and says what it does",
+      "g": "u",
+      "e": {
+       "f": "question-is-missed",
+       "h": "question-is-missed"
+      }
+     },
+     {
+      "t": "New players hold a foam game controller and talk about it",
+      "g": "u",
+      "e": {
+       "f": "question-is-missed",
+       "h": "question-is-missed"
+      }
+     }
+    ],
+    "ask": "prq"
+   },
+   "items": 10
+  },
+  {
+   "id": "what-does-the-model-tell",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "prt",
+    "items": [
+     {
+      "id": "break",
+      "show": "A cardboard phone stand folds over at once.",
+      "a": "See where it folded, change that",
+      "no": {
+       "Give up the idea, it is bad": "fails-means-bad",
+       "Paint it, so that it looks better": "must-be-pretty"
+      }
+     },
+     {
+      "id": "rain",
+      "show": "A paper birdhouse has just the right size for the branch.",
+      "a": "Whether it stands a week of rain",
+      "no": {
+       "Whether it fits on the branch": "question-is-missed",
+       "Nothing, the paper one shows us everything": "proves-too-much"
+      }
+     },
+     {
+      "id": "gold",
+      "show": "Two teams have an hour. One makes one shiny model, the other makes four rough ones.",
+      "a": "The team with four rough ones",
+      "no": {
+       "The team with the shiny one": "must-be-pretty",
+       "Neither, models teach nothing": "fails-means-bad"
+      }
+     },
+     {
+      "id": "quiet",
+      "show": "Your tester turns your model upside down and looks puzzled.",
+      "a": "Watch, say nothing and take notes",
+      "no": {
+       "Show quickly how it is held": "explains-too-soon",
+       "Say that it is easy and that others managed": "explains-too-soon"
+      }
+     },
+     {
+      "id": "half",
+      "show": "Only the handle of a new umbrella is built, out of clay.",
+      "a": "Yes, it asks one thing: the grip",
+      "no": {
+       "No, since the whole umbrella is needed": "must-be-pretty",
+       "No, since clay is the wrong stuff": "needs-costly-stuff"
+      }
+     },
+     {
+      "id": "wait",
+      "show": "Real steel for the model comes in six weeks.",
+      "a": "Build it from cardboard",
+      "no": {
+       "Wait, since only steel can show anything": "needs-costly-stuff",
+       "Skip the model and build the real thing": "proves-too-much"
+      }
+     },
+     {
+      "id": "one",
+      "show": "A model tests size, strength and color at once, and people dislike it.",
+      "a": "Nobody knows what they disliked",
+      "no": {
+       "It was too cheap": "needs-costly-stuff",
+       "People are always wrong": "fails-means-bad"
+      }
+     },
+     {
+      "id": "small",
+      "show": "A paper boat as long as a hand floats well.",
+      "a": "We cannot tell from this one",
+      "no": {
+       "Yes, size makes no difference": "proves-too-much",
+       "No, since the model failed": "fails-means-bad"
+      }
+     },
+     {
+      "id": "love",
+      "show": "Ed worked on his first model for three weeks. Now a test shows a big flaw.",
+      "a": "He does not like to change it now",
+      "no": {
+       "He has learned how to be quick": "must-be-pretty",
+       "The flaw will go away by itself": "fails-means-bad"
+      }
+     },
+     {
+      "id": "wright",
+      "show": "Before their airplane flew, the Wright brothers tried between 100 and 200 small wing shapes in a box with wind.",
+      "a": "Quick to make, quick to compare",
+      "no": {
+       "Large wings do not fly": "proves-too-much",
+       "They only wanted toys": "must-be-pretty"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "fifteen-minutes-one-question",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a stand that holds a picture postcard upright on a table",
+      "q": "does it hold the card when somebody blows at it?",
+      "hint": "a folded strip with a slit, or two feet that slide together"
+     },
+     {
+      "thing": "a holder that keeps three pencils from rolling off a desk",
+      "q": "can a friend take one out with one hand?",
+      "hint": "a strip folded into waves, or a small tray"
+     },
+     {
+      "thing": "a sleeve that keeps a pair of sunglasses from scratches",
+      "q": "do they slip in easily and stay in when it is tilted over a bed?",
+      "hint": "a folded card with a tuck-in flap"
+     }
+    ]
+   },
+   "materials": "scrap cardboard and paper | tape | blunt scissors | a timer | the thing it is for",
+   "setup": "the job: {thing} | the one question: {q}",
+   "ask": "set the timer to 15 minutes; your child builds, ugly is fine | when it rings: stop and test only the one question | write: what did the model tell us? what does it not tell us? | five more minutes for one change, test again | if stuck: {hint} | ask: what do you know now that you did not know before you built it?",
+   "watch": [
+    {
+     "see": "stops at the bell and tests",
+     "means": "knows what the model is for",
+     "next": "ask: which question comes next?"
+    },
+    {
+     "see": "decorates before testing",
+     "means": "pretty is fun",
+     "next": "say: first the question, colors after"
+    },
+    {
+     "see": "is sad that it fell over",
+     "means": "failing hurts, also in play",
+     "next": "ask: which way did it fall? so what does it need?"
+    },
+    {
+     "see": "nothing is ready after 15 minutes",
+     "means": "the plan was too big",
+     "next": "ask: which part answers the question all alone?"
+    }
+   ],
+   "safety": "blunt scissors, sitting down; you cut thick cardboard | nobody carries scissors about"
+  },
+  {
+   "id": "the-paper-machine",
+   "can": "watch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "machine": "a ticket machine at a bus stop",
+      "task": "buy two tickets for tomorrow"
+     },
+     {
+      "machine": "a washing machine for people who cannot read",
+      "task": "wash a wool sweater without hot water"
+     },
+     {
+      "machine": "an alarm clock with only two buttons",
+      "task": "set it to half past six"
+     }
+    ]
+   },
+   "materials": "three sheets of paper as the screens or the front of the machine | pencil",
+   "setup": "your child draws the front of {machine} with its buttons, and what it shows after each press",
+   "ask": "you are the customer; your job: {task} | your child is the machine: they swap the sheets or change the picture as you press, and say not a word | think aloud: I would press this, since ... | make an honest mistake where it is not clear | then your child tells what they saw, changes one thing, and you try again | ask: was I too slow, or was the machine unclear?",
+   "watch": [
+    {
+     "see": "keeps quiet and takes notes",
+     "means": "the hardest part, done",
+     "next": "ask: what surprised you most?"
+    },
+    {
+     "see": "says: no, not there!",
+     "means": "wants to help",
+     "next": "say: machines do not talk; note what I did"
+    },
+    {
+     "see": "says that you did it wrong",
+     "means": "a common first thought",
+     "next": "ask: what could the machine do so that I get it right?"
+    }
+   ],
+   "safety": "paper only | make up names and numbers: no real passwords, addresses or cards"
+  }
+ ],
+ "left_out": {
+  "the whole circle of designing": "in engineering-design-process",
+  "fair tests, one change at a time": "in testing-and-improving",
+  "launchers and egg drops": "left out: things that fly or fall"
+ },
+ "sources": [
+  "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/1901-wind-tunnel-tests/",
+  "https://en.wikipedia.org/wiki/Prototype"
+ ]
+}

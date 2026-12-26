@@ -1,0 +1,480 @@
+{
+ "topic": "telling-time-to-minute",
+ "understand": {
+  "hands": "the short hand tells the hour it has passed; the long hand tells the minutes: fives to the last number, then single marks",
+  "half": "a.m. runs from midnight to noon, p.m. from noon to midnight; a dial does not tell which",
+  "change": "the letters change when noon or midnight is passed, not when the hour changes"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads a dial to the minute"
+  },
+  "label": {
+   "claim": "recognize",
+   "does": "tells a.m. from p.m., also after some time has gone by"
+  },
+  "mirror": {
+   "claim": "transfer",
+   "does": "reads a dial that is turned left to right"
+  },
+  "use": {
+   "claim": "explain",
+   "does": "tells what goes wrong with the wrong letters"
+  }
+ },
+ "errors": {
+  "takes-the-next-hour": {
+   "looks": "takes the number that the short hand has not reached yet",
+   "suggests": "may go to the nearest number",
+   "next": "ask: which hour has begun? has the next one?"
+  },
+  "drops-the-small-marks": {
+   "looks": "stops at the full five",
+   "suggests": "may leave out the small marks",
+   "next": "ask: is the long hand right on a number?"
+  },
+  "mixes-full-and-half": {
+   "looks": "mixes up o’clock and half past",
+   "suggests": "may not look at the long hand",
+   "next": "ask: is the long hand at the top or at the bottom?"
+  },
+  "reads-the-number-as-minutes": {
+   "looks": "reads the number at the long hand as minutes",
+   "suggests": "may not count by fives",
+   "next": "count by fives around the dial"
+  },
+  "swaps-the-hands": {
+   "looks": "reads the short hand as minutes",
+   "suggests": "may not know yet which hand is which",
+   "next": "cover the long hand: which hour are we in?"
+  },
+  "keeps-the-label": {
+   "looks": "keeps a.m. or p.m. although noon or midnight was passed",
+   "suggests": "may think that the letters belong to the thing, not to the time",
+   "next": "ask: did we go past 12 on the way?"
+  },
+  "changes-the-label-for-nothing": {
+   "looks": "changes the letters although neither noon nor midnight was passed",
+   "suggests": "may change them with each new hour",
+   "next": "say the hours on the way: is 12 among them?"
+  },
+  "mixes-the-two-halves": {
+   "looks": "mixes up before noon and after noon",
+   "suggests": "may not know the two halves yet",
+   "next": "draw a line for a day: midnight, noon, midnight"
+  }
+ },
+ "lines": {
+  "half": "is that a.m. or p.m.?",
+  "half.am": "that time lies after midnight and before noon",
+  "half.pm": "that time lies after noon and before midnight"
+ },
+ "tasks": [
+  {
+   "id": "read-any-minute",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "readClock",
+   "params": {
+    "step": 1
+   },
+   "items": 8
+  },
+  {
+   "id": "morning-half-or-second-half",
+   "can": "label",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "half",
+    "groups": {
+     "am": "a.m.",
+     "pm": "p.m."
+    },
+    "items": [
+     {
+      "t": "5 hours before 6:41 a.m.",
+      "g": "am",
+      "e": {
+       "pm": "changes-the-label-for-nothing"
+      }
+     },
+     {
+      "t": "15 minutes before 9:23 a.m.",
+      "g": "am",
+      "e": {
+       "pm": "changes-the-label-for-nothing"
+      }
+     },
+     {
+      "t": "2 hours before 3:11 a.m.",
+      "g": "am",
+      "e": {
+       "pm": "changes-the-label-for-nothing"
+      }
+     },
+     {
+      "t": "7 minutes before noon",
+      "g": "am",
+      "e": {
+       "pm": "mixes-the-two-halves"
+      }
+     },
+     {
+      "t": "3 hours after 5:32 a.m.",
+      "g": "am",
+      "e": {
+       "pm": "changes-the-label-for-nothing"
+      }
+     },
+     {
+      "t": "20 minutes after midnight",
+      "g": "am",
+      "e": {
+       "pm": "mixes-the-two-halves"
+      }
+     },
+     {
+      "t": "3 hours before 5:01 a.m.",
+      "g": "am",
+      "e": {
+       "pm": "changes-the-label-for-nothing"
+      }
+     },
+     {
+      "t": "20 minutes before noon",
+      "g": "am",
+      "e": {
+       "pm": "mixes-the-two-halves"
+      }
+     },
+     {
+      "t": "4 hours before 12:40 p.m.",
+      "g": "am",
+      "e": {
+       "pm": "keeps-the-label"
+      }
+     },
+     {
+      "t": "20 minutes after 5:02 a.m.",
+      "g": "am",
+      "e": {
+       "pm": "changes-the-label-for-nothing"
+      }
+     },
+     {
+      "t": "1 hour before 6:07 a.m.",
+      "g": "am",
+      "e": {
+       "pm": "changes-the-label-for-nothing"
+      }
+     },
+     {
+      "t": "45 minutes after midnight",
+      "g": "am",
+      "e": {
+       "pm": "mixes-the-two-halves"
+      }
+     },
+     {
+      "t": "3 hours after 11:48 p.m.",
+      "g": "am",
+      "e": {
+       "pm": "keeps-the-label"
+      }
+     },
+     {
+      "t": "45 minutes before noon",
+      "g": "am",
+      "e": {
+       "pm": "mixes-the-two-halves"
+      }
+     },
+     {
+      "t": "35 minutes before noon",
+      "g": "am",
+      "e": {
+       "pm": "mixes-the-two-halves"
+      }
+     },
+     {
+      "t": "1 hour before 10:03 a.m.",
+      "g": "am",
+      "e": {
+       "pm": "changes-the-label-for-nothing"
+      }
+     },
+     {
+      "t": "7 minutes after midnight",
+      "g": "am",
+      "e": {
+       "pm": "mixes-the-two-halves"
+      }
+     },
+     {
+      "t": "3 hours after 5:43 a.m.",
+      "g": "am",
+      "e": {
+       "pm": "changes-the-label-for-nothing"
+      }
+     },
+     {
+      "t": "7 minutes after noon",
+      "g": "pm",
+      "e": {
+       "am": "mixes-the-two-halves"
+      }
+     },
+     {
+      "t": "25 minutes before midnight",
+      "g": "pm",
+      "e": {
+       "am": "mixes-the-two-halves"
+      }
+     },
+     {
+      "t": "12 minutes after noon",
+      "g": "pm",
+      "e": {
+       "am": "mixes-the-two-halves"
+      }
+     },
+     {
+      "t": "4 hours after 4:13 p.m.",
+      "g": "pm",
+      "e": {
+       "am": "changes-the-label-for-nothing"
+      }
+     },
+     {
+      "t": "20 minutes before midnight",
+      "g": "pm",
+      "e": {
+       "am": "mixes-the-two-halves"
+      }
+     },
+     {
+      "t": "2 hours after 10:56 a.m.",
+      "g": "pm",
+      "e": {
+       "am": "keeps-the-label"
+      }
+     },
+     {
+      "t": "35 minutes after 11:28 a.m.",
+      "g": "pm",
+      "e": {
+       "am": "keeps-the-label"
+      }
+     },
+     {
+      "t": "4 minutes after noon",
+      "g": "pm",
+      "e": {
+       "am": "mixes-the-two-halves"
+      }
+     },
+     {
+      "t": "2 hours before 1:37 a.m.",
+      "g": "pm",
+      "e": {
+       "am": "keeps-the-label"
+      }
+     },
+     {
+      "t": "4 hours before 6:18 p.m.",
+      "g": "pm",
+      "e": {
+       "am": "changes-the-label-for-nothing"
+      }
+     },
+     {
+      "t": "10 minutes before midnight",
+      "g": "pm",
+      "e": {
+       "am": "mixes-the-two-halves"
+      }
+     },
+     {
+      "t": "40 minutes before 2:27 p.m.",
+      "g": "pm",
+      "e": {
+       "am": "changes-the-label-for-nothing"
+      }
+     },
+     {
+      "t": "3 hours after 8:33 p.m.",
+      "g": "pm",
+      "e": {
+       "am": "changes-the-label-for-nothing"
+      }
+     },
+     {
+      "t": "4 hours before 1:18 a.m.",
+      "g": "pm",
+      "e": {
+       "am": "keeps-the-label"
+      }
+     },
+     {
+      "t": "2 hours after 11:15 a.m.",
+      "g": "pm",
+      "e": {
+       "am": "keeps-the-label"
+      }
+     },
+     {
+      "t": "40 minutes after 9:05 p.m.",
+      "g": "pm",
+      "e": {
+       "am": "changes-the-label-for-nothing"
+      }
+     },
+     {
+      "t": "1 hour after 2:13 p.m.",
+      "g": "pm",
+      "e": {
+       "am": "changes-the-label-for-nothing"
+      }
+     },
+     {
+      "t": "5 hours before 12:23 a.m.",
+      "g": "pm",
+      "e": {
+       "am": "keeps-the-label"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "a-clock-in-the-mirror",
+   "can": "mirror",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "4:23",
+      "m": "7:37"
+     },
+     {
+      "t": "1:52",
+      "m": "10:08"
+     },
+     {
+      "t": "8:16",
+      "m": "3:44"
+     },
+     {
+      "t": "10:41",
+      "m": "1:19"
+     }
+    ]
+   },
+   "materials": "paper | a dark pencil or pen | a mirror on a wall that your child can see into from the floor",
+   "setup": "draw a round dial with a mark for each hour, a longer mark at the top, and no numbers | draw a short and a long hand for {t}",
+   "ask": "ask: what time is it on the paper? | hold the paper up to the mirror | ask: what time does the clock in the mirror show? why? | then turn the paper around: which one is real? | answer: {m} in the mirror; left and right change places, top and bottom stay",
+   "watch": [
+    {
+     "see": "reads both and says that left and right are swapped",
+     "means": "reads by the place of the hands",
+     "next": "ask: at what time do both look alike?"
+    },
+    {
+     "see": "reads {t} in the mirror too",
+     "means": "may read from memory",
+     "next": "cover the paper and look only at the mirror"
+    },
+    {
+     "see": "short hand seems not to fit in the drawing",
+     "means": "the hour hand was drawn right on a mark",
+     "next": "ask: how far should it have crept by now?"
+    },
+    {
+     "see": "notices that the two times together make 12 hours",
+     "means": "a fine find",
+     "next": "ask: does it work for another time?"
+    }
+   ],
+   "safety": "only a mirror that hangs firmly on the wall; both feet on the floor"
+  },
+  {
+   "id": "the-wrong-letters",
+   "can": "use",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "A clock radio is set for 6:45 p.m. to wake somebody for breakfast.",
+      "a": "it rings in the evening; it has to be 6:45 a.m."
+     },
+     {
+      "s": "A ticket for an evening show says 8:05 a.m.",
+      "a": "that is in the morning; it has to be 8:05 p.m."
+     },
+     {
+      "s": "A note says: lunch at 12:20 a.m.",
+      "a": "that is 20 minutes after midnight; lunch is at 12:20 p.m."
+     },
+     {
+      "s": "A list says: the train leaves at 5:48.",
+      "a": "nobody can know: it may be early in the morning or late in the afternoon; the letters are missing"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "read aloud and write down: {s}",
+   "ask": "ask: what could go wrong? how would you write it? | then your child writes three things of a made-up day, each to the minute, with the letters | answer: {a}",
+   "watch": [
+    {
+     "see": "says what would happen and puts it right",
+     "means": "uses the letters to tell something",
+     "next": "ask: how could one write it without letters at all?"
+    },
+    {
+     "see": "puts a.m. after noon because it is still early",
+     "means": "may link a.m. with the feeling of morning",
+     "next": "ask: has noon been passed?"
+    },
+    {
+     "see": "says 12:20 p.m. is at night",
+     "means": "the 12 is the hard one",
+     "next": "draw the line: noon, then 12:20, then 1:00"
+    },
+    {
+     "see": "writes a time such as 18:45",
+     "means": "right in many countries and on trains",
+     "next": "ask: what is that with letters?"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  }
+ ],
+ "left_out": {
+  "hands told in words": "telling-time-minute-3rd",
+  "one minute more and over the hour": "telling-time-three-digit-precision-3rd",
+  "12:00 noon and 12:00 midnight with letters": "NIST calls 12 a.m. and 12 p.m. unclear, so no question asks for them"
+ },
+ "sources": [
+  "https://www.cambridgemaths.org/Images/espresso_32_developing_concepts_of_time.pdf",
+  "https://www.nist.gov/pml/time-and-frequency-division/times-day-faqs-0"
+ ]
+}

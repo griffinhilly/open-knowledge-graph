@@ -31,66 +31,77 @@ status: validated
 # Relationship Between Multiplication and Division
 
 ## Core Idea
-Multiplication and division are inverse operations — each undoes the other. Every multiplication fact generates two division facts: from 3×8=24, we get 24÷3=8 and 24÷8=3. These four equations form a fact family. Understanding this relationship allows students to use multiplication to check division and vice versa.
+Multiplying and dividing undo each other, and that is why × can check ÷. Is 84 ÷ 6 = 14 right? Since 6 × 14 = 84, the answer is yes. To change weeks into days you multiply by 7, and to change days into weeks you divide by 7.
 
 ## How It's Best Learned
-Fact-family triangles with the product at the top and two factors at the bottom make the four related equations visual. Have students generate all four equations from a single triangle.
+1. Deal 24 paper slips into 4 piles: 24 ÷ 4 = 6. Put them together again: 4 × 6 = 24.
+2. Put one more slip on each pile. That makes 4 more, not one.
+3. Check divisions by multiplying. Is 91 ÷ 7 = 12? 7 × 12 = 84, so 12 is too small.
+4. Mend it. 7 are still missing, which is one more 7, so the answer is 13.
+5. Change weeks into days and back. Ask first: will there be more or fewer?
+
+If you are stuck, write the times line with your answer in it. Compare it with the first number.
+
+Small things are a choking risk for a child under 3 or one who mouths things. Count them out and back in.
 
 ## Common Misconceptions
-- Students may not yet realize that division 'undoes' multiplication, treating them as completely separate operations.
-- They may list only two equations from a fact family instead of all four.
+- You may think that doing the same sum twice is a check. You can make the same slip twice. Multiply back.
+- You may think that if the check gives too little, you take one away. 7 × 12 = 84 is less than 91, so the answer must be larger.
+- You may think that days into weeks is times 7, since there is a 7. A week is longer than a day, so there are fewer weeks: divide.
+- You may think that one more on each of 4 piles is one more. It is 4 more.
 
 ## Questions
 
 ```yaml
-- question: "A student knows that 9 × 6 = 54. Which division problems can they solve immediately using this fact?"
+- question: "Ana says 91 ÷ 7 = 12. You work out 7 × 12 = 84. What does that show?"
   type: multiple-choice
   options:
-    - "Only 54 ÷ 9 = 6, because division only reverses the first number"
-    - "Both 54 ÷ 9 = 6 and 54 ÷ 6 = 9, because the fact family has two division equations"
-    - "Neither — division facts must be memorized separately from multiplication"
-    - "54 ÷ 54 = 1, because any number divided by itself is 1"
+    - "12 is right"
+    - "12 is too small"
+    - "12 is too large, because 84 is not 91"
   answer: 1
-  explanation: "Every multiplication fact generates two division facts. The three numbers 9, 6, and 54 form a fact family: 9 × 6 = 54 and 6 × 9 = 54, plus 54 ÷ 9 = 6 and 54 ÷ 6 = 9. Knowing one fact gives you all four equations for free. Option A is the most common error — students often generate only one division fact instead of both."
+  explanation: "84 is 7 less than 91. One more 7 fits: 91 ÷ 7 = 13."
 
-- question: "A student is stuck on 63 ÷ 7. Which strategy best uses the relationship between multiplication and division?"
+- question: "How many weeks are 35 days?"
   type: multiple-choice
   options:
-    - "Count up from 7 until you reach 63 and keep track of how many times you added"
-    - "Think: what number times 7 equals 63? Since 9 × 7 = 63, the answer is 9"
-    - "Subtract 7 from 63 repeatedly and count the subtractions"
-    - "Use the division algorithm: 63 ÷ 7 requires long division"
-  answer: 1
-  explanation: "The 'think multiplication' strategy reframes division as a missing-factor problem. Instead of computing 63 ÷ 7, you ask: '? × 7 = 63.' If you know your 7-times table, you recall 9 × 7 = 63 and immediately have your answer. This is far faster than counting up or repeated subtraction, and it directly uses the inverse relationship between the operations."
+    - "5"
+    - "28"
+    - "42"
+    - "245"
+  answer: 0
+  explanation: "A week is longer than a day, so there are fewer weeks: 35 ÷ 7 = 5. Check: 5 × 7 = 35."
 
-- question: "Knowing 7 × 8 = 56 immediately tells you the answers to both 56 ÷ 7 and 56 ÷ 8."
-  type: true-false
-  answer: true
-  explanation: "The three numbers 7, 8, and 56 form a complete fact family: 7 × 8 = 56, 8 × 7 = 56, 56 ÷ 7 = 8, and 56 ÷ 8 = 7. A single multiplication fact unlocks both division facts because all four equations describe the same relationship among the same three numbers."
-
-- question: "Multiplication and division are separate operations with no predictable relationship, so division facts should be learned independently."
+- question: "Doing the same division again is the best check."
   type: true-false
   answer: false
-  explanation: "Multiplication and division are inverse operations — each undoes the other — and they share fact families. Every division fact is a rearrangement of a multiplication fact. This is why learning your multiplication facts makes division dramatically easier: you already have the answer, just accessed from a different direction. Treating them as unrelated doubles the memorization load unnecessarily."
+  explanation: "You can make the same slip again. Multiply back: your answer times the number you divided by must give the first number."
 
-- question: "Why does knowing multiplication facts make division problems easier to solve?"
+- question: "Times facts do not help you with division facts."
+  type: true-false
+  answer: false
+  explanation: "Multiplying and dividing undo each other. If you know 3 × 8 = 24, you can find 24 ÷ 3 = 8."
+
+- question: "Why do times facts help you to divide?"
   type: short-answer
-  answer: "Because division can be rephrased as a missing-factor multiplication problem. '48 ÷ 6 = ?' becomes '? × 6 = 48.' If you know 8 × 6 = 48, you immediately have your answer. The multiplication table works in both directions."
-  explanation: "The inverse relationship means every division problem has a corresponding multiplication problem. Instead of computing division from scratch, you search your multiplication knowledge for a match. This is not a trick — it reflects the true structure: multiplication and division describe the same relationship between three numbers (groups, size, total), just from different angles."
+  answer: "Dividing undoes multiplying. For 48 ÷ 6 I ask: 6 times what is 48? I know 6 × 8 = 48, so the answer is 8."
+  explanation: "You look for the missing number in a times fact. Then the same fact is your check: 6 × 8 = 48."
 ```
 
 ## Explainer
 
-Multiplication and division are two sides of the same coin. Multiplication asks: "I have 3 groups of 8 — how many total?" Division asks: "I have 24 things and I want 3 equal groups — how many in each group?" Both questions are about the same relationship between three numbers: 3, 8, and 24. Understanding that these operations are **inverse operations** — each one undoes the other — is one of the most useful ideas in elementary arithmetic.
+Deal out 24 cards into 4 piles. There are 6 in each pile. Now push the piles together, and you have 24 again.
 
-A **fact family** makes this concrete. The three numbers 3, 8, and 24 form a complete family of four equations:
-- 3 × 8 = 24
-- 8 × 3 = 24
-- 24 ÷ 3 = 8
-- 24 ÷ 8 = 3
+So 24 ÷ 4 = 6 and 4 × 6 = 24 tell the same thing, there and back.
 
-Every multiplication fact you've memorized is secretly two division facts in disguise. Knowing 6 × 7 = 42 instantly gives you 42 ÷ 6 = 7 and 42 ÷ 7 = 6 — for free. This is why memorizing multiplication facts makes division easier: you're building a lookup table that works in both directions.
+You can use this as a check. Is 84 ÷ 6 = 14? Work out 6 × 14 = 84. It is right.
 
-The **fact-family triangle** is a useful tool for seeing this structure. Place the product (24) at the top and the two factors (3 and 8) at the bottom corners. Covering the top gives you a multiplication problem (3 × 8 = ?). Covering a bottom corner gives you a division problem (24 ÷ 3 = ? or 24 ÷ 8 = ?). The triangle shows that all four equations come from the same underlying relationship.
+Is 96 ÷ 6 = 15? Work out 6 × 15 = 90. That is 6 too few, so one more 6 fits, and the answer is 16.
 
-This inverse relationship also gives you a powerful way to check your work. If you compute 56 ÷ 7 and get 8, verify it by multiplying back: 8 × 7 = 56. That confirms the answer. Division problems become "missing factor" problems — 56 ÷ 7 = ? is the same as asking 7 × ? = 56. Framing it that way lets you use your multiplication facts to answer division questions you haven't memorized directly.
+If the check gives too much, the answer was too large. 48 ÷ 3 = 18 is wrong, since 3 × 18 = 54. The right answer is 16.
+
+Why not do the division again? The same slip can happen again. Going another way finds it.
+
+This also helps with units. 1 week is 7 days, 1 yard is 3 feet and 1 gallon is 4 quarts.
+
+So 3 weeks are 3 × 7 = 21 days, and 21 days are 21 ÷ 7 = 3 weeks. With smaller pieces, you get more of them.

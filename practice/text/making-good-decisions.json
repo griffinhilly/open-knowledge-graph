@@ -1,0 +1,191 @@
+{
+ "title": "Making good decisions",
+ "intro": "Your child is learning to ask what there is to choose from, what matters, and what may come of each. A decision is judged by what one could know at the time, since a well-made one can still end badly.",
+ "errors": {
+  "goes-by-how-it-ended": {
+   "means": "The end is often what one remembers.",
+   "next": "Cover the last sentence. Ask, \"What did they know at that moment? Did they look or ask?\""
+  },
+  "overlooks-a-wish": {
+   "means": "Two wishes fit, and that may feel like enough.",
+   "next": "Go through the wishes one by one, with a finger on each number."
+  }
+ },
+ "lines": {
+  "made": "How was this decided? Never mind how it ended. Tap one. Then tap the check mark.",
+  "made.t": "Before the choice there was a look, a question or a test. The ending is another matter.",
+  "made.l": "Nobody looked, asked or tested first. The ending is another matter.",
+  "fits.n1": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n1.why": "Choir is on Friday, but the wish was Monday. Drums takes 16 minutes, but the wish was at most 15 minutes away. Chess fits all three.",
+  "fits.n2": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n2.why": "Red costs 25 dollars, but the wish was at most 20 dollars. Gray has 16 liters, but the wish was at least 17 liters of room. Green fits all three.",
+  "fits.n3": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n3.why": "Dragons costs 6 dollars, but the wish was at most 5 dollars. Pirates has 150 pages, but the wish was at least 200 pages. Robots fits all three.",
+  "fits.n4": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n4.why": "Lake costs 25 dollars, but the wish was at most 20 dollars each. Forest takes 75 minutes, but the wish was at most 65 minutes by bus. Hill fits all three.",
+  "fits.n5": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n5.why": "Clay takes 17 minutes, but the wish was at most 15 minutes away. Dance is on Thursday, but the wish was Wednesday. Judo fits all three.",
+  "fits.n6": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n6.why": "Fox has 11 liters, but the wish was at least 12 liters of room. Bear costs 45 dollars, but the wish was at most 40 dollars. Owl fits all three.",
+  "fits.n7": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n7.why": "Castles costs 11 dollars, but the wish was at most 10 dollars. Comets weighs 450 grams, but the wish was at most 350 grams. Whales fits all three.",
+  "fits.n8": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n8.why": "Harbor costs 17 dollars, but the wish was at most 15 dollars each. Castle takes 90 minutes, but the wish was at most 80 minutes by bus. Mill fits all three.",
+  "fits.n9": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n9.why": "Robots costs 9 dollars, but the wish was at most 8 dollars a week. Swimming is on Monday, but the wish was Wednesday. Theater fits all three.",
+  "fits.n10": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n10.why": "South has 13 liters, but the wish was at least 14 liters of room. West weighs 850 grams, but the wish was at most 800 grams. North fits all three.",
+  "fits.n11": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n11.why": "Bridges weighs 400 grams, but the wish was at most 300 grams. Kites costs 9 dollars, but the wish was at most 8 dollars. Volcanoes fits all three.",
+  "fits.n12": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n12.why": "Zoo costs 10 dollars, but the wish was at most 8 dollars each. Farm takes 85 minutes, but the wish was at most 75 minutes by bus. Caves fits all three.",
+  "fits.n13": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n13.why": "Chess costs 8 dollars, but the wish was at most 6 dollars a week. Drums is on Tuesday, but the wish was Thursday. Choir fits all three.",
+  "fits.n14": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n14.why": "Red costs 25 dollars, but the wish was at most 20 dollars. Green has 13 liters, but the wish was at least 14 liters of room. Gray fits all three.",
+  "fits.n15": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n15.why": "Pirates has 150 pages, but the wish was at least 200 pages. Robots costs 9 dollars, but the wish was at most 7 dollars. Dragons fits all three.",
+  "fits.n16": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n16.why": "Lake costs 18 dollars, but the wish was at most 16 dollars each. Hill takes 70 minutes, but the wish was at most 65 minutes by bus. Forest fits all three.",
+  "fits.n17": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n17.why": "Dance is on Wednesday, but the wish was Friday. Judo takes 11 minutes, but the wish was at most 10 minutes away. Clay fits all three.",
+  "fits.n18": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n18.why": "Owl weighs 700 grams, but the wish was at most 600 grams. Bear has 18 liters, but the wish was at least 19 liters of room. Fox fits all three.",
+  "fits.n19": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n19.why": "Comets costs 7 dollars, but the wish was at most 6 dollars. Whales weighs 600 grams, but the wish was at most 500 grams. Castles fits all three.",
+  "fits.n20": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n20.why": "Mill costs 10 dollars, but the wish was at most 9 dollars each. Castle takes 90 minutes, but the wish was at most 80 minutes by bus. Harbor fits all three.",
+  "fits.n21": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n21.why": "Robots costs 5 dollars, but the wish was at most 4 dollars a week. Theater takes 17 minutes, but the wish was at most 15 minutes away. Swimming fits all three.",
+  "fits.n22": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n22.why": "North weighs 950 grams, but the wish was at most 900 grams. West costs 50 dollars, but the wish was at most 40 dollars. South fits all three.",
+  "fits.n23": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n23.why": "Bridges weighs 400 grams, but the wish was at most 350 grams. Volcanoes has 100 pages, but the wish was at least 150 pages. Kites fits all three.",
+  "fits.n24": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n24.why": "Farm has 3 things to do, but the wish was at least 4 things to do. Caves costs 11 dollars, but the wish was at most 9 dollars each. Zoo fits all three.",
+  "fits.n25": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n25.why": "Chess is on Friday, but the wish was Tuesday. Choir takes 17 minutes, but the wish was at most 15 minutes away. Drums fits all three.",
+  "fits.n26": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n26.why": "Green has 15 liters, but the wish was at least 20 liters of room. Gray weighs 700 grams, but the wish was at most 600 grams. Red fits all three.",
+  "fits.n27": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n27.why": "Dragons weighs 450 grams, but the wish was at most 400 grams. Robots costs 6 dollars, but the wish was at most 5 dollars. Pirates fits all three.",
+  "fits.n28": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n28.why": "Hill costs 18 dollars, but the wish was at most 16 dollars each. Forest takes 35 minutes, but the wish was at most 30 minutes by bus. Lake fits all three.",
+  "fits.n29": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n29.why": "Clay costs 10 dollars, but the wish was at most 8 dollars a week. Judo is on Monday, but the wish was Thursday. Dance fits all three.",
+  "fits.n30": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n30.why": "Owl has 18 liters, but the wish was at least 19 liters of room. Fox costs 25 dollars, but the wish was at most 20 dollars. Bear fits all three.",
+  "fits.n31": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n31.why": "Castles weighs 400 grams, but the wish was at most 300 grams. Whales costs 14 dollars, but the wish was at most 12 dollars. Comets fits all three.",
+  "fits.n32": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n32.why": "Mill costs 20 dollars, but the wish was at most 19 dollars each. Harbor has 2 things to do, but the wish was at least 3 things to do. Castle fits all three.",
+  "fits.n33": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n33.why": "Theater costs 7 dollars, but the wish was at most 6 dollars a week. Swimming is on Friday, but the wish was Wednesday. Robots fits all three.",
+  "fits.n34": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n34.why": "North weighs 900 grams, but the wish was at most 850 grams. South costs 50 dollars, but the wish was at most 40 dollars. West fits all three.",
+  "fits.n35": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n35.why": "Volcanoes costs 9 dollars, but the wish was at most 8 dollars. Kites has 100 pages, but the wish was at least 150 pages. Bridges fits all three.",
+  "fits.n36": "Which one fits all three wishes? Tap one. Then tap the check mark.",
+  "fits.n36.why": "Zoo takes 65 minutes, but the wish was at most 60 minutes by bus. Caves costs 17 dollars, but the wish was at most 16 dollars each. Farm fits all three."
+ },
+ "tasks": {
+  "thought-through-or-left-to-luck": {
+   "title": "Thought or luck?",
+   "about": "This checks whether your child can judge how a decision was made."
+  },
+  "which-one-fits-the-wishes": {
+   "title": "All three wishes",
+   "about": "This checks whether your child can find the choice that fits all the wishes."
+  },
+  "ten-beans-on-what-matters": {
+   "title": "Ten beans",
+   "materials": "Ten dry beans or paper dots, paper and a pencil.",
+   "setup": "Take a real, small choice: {choice}. Your child writes down two or three things to choose from.",
+   "say": "Ask, \"What matters here?\" Write three or four wishes. Some examples: {wishes}. Your child shares out the ten beans among them: more beans, more weight. See which wishes each choice meets, and add up their beans. Ask, \"Which one is ahead? Are you glad about that? If not, which bean is in the wrong place?\" Your child decides. A day later, ask, \"Would you do it again? Was it the choice, or was it luck?\"",
+   "watch": [
+    {
+     "see": "Moves the beans after seeing the result.",
+     "means": "Your child has found out what really matters.",
+     "next": "Say, \"Good, now you know it.\" Ask, \"Which wish got more?\""
+    },
+    {
+     "see": "Gives every wish the same.",
+     "means": "Nothing stands out yet.",
+     "next": "Ask, \"Which one would you give up first?\""
+    },
+    {
+     "see": "Cannot decide.",
+     "means": "Both may be fine.",
+     "next": "Say, \"Then either is good.\" Toss a coin and ask your child to notice which side they hope for."
+    },
+    {
+     "see": "Is sorry about it afterward.",
+     "means": "That happens with good decisions, too.",
+     "next": "Ask, \"Could you have known that before?\""
+    }
+   ],
+   "safety": "Dry beans are not for eating. Keep them away from a child under 3 or one who mouths things. Paper dots do as well."
+  },
+  "is-this-mine-to-decide": {
+   "title": "Whose choice?",
+   "materials": "Nothing needed.",
+   "setup": "You talk together. This is no quiz. {who} is thinking about this: {case}.",
+   "say": "Ask, \"Whose decision is that: {who}’s, everybody’s together, or one for grown-ups?\" Our view: it is {whose}. Ask, \"What can {who} say?\" One way: \"{say}.\" Say, \"Keeping children safe is the job of grown-ups. You may always say how it is for you, and you never have to carry such a thing alone. If one grown-up does not listen, tell the next one.\" Ask, \"Would you like to decide something more often?\" Find one thing that your child decides from now on.",
+   "watch": [
+    {
+     "see": "Wants to decide everything.",
+     "means": "Your child would like more of a say.",
+     "next": "Find one more thing that is truly your child’s."
+    },
+    {
+     "see": "Would rather decide nothing.",
+     "means": "Your child may be afraid of getting it wrong.",
+     "next": "Offer small choices that can be undone."
+    },
+    {
+     "see": "Worries about something grown-ups have to settle.",
+     "means": "Your child carries too much.",
+     "next": "Say, \"That is ours to solve. Thank you for telling me.\" Then tell your child what happens next."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use made-up children. Do not ask your child to choose between grown-ups.",
+   "values": {
+    "her parents live apart, and somebody asks: with whom do you want to live?": "her parents live apart, and somebody asks her to say which of them she wants to live with"
+   }
+  },
+  "halfway-think-again": {
+   "title": "Go on or stop?",
+   "materials": "Nothing needed.",
+   "setup": "Read this: {story}",
+   "say": "Ask, \"Go on or stop?\" Give a reason for each. Then ask, \"Which reasons look forward, and which look only at what is already spent?\" Something to think about: {new}. Ask, \"{ask2}\" Decide together, and say what new thing would make you change your mind again. Ask, \"Have you ever been glad that you stopped? Or that you went on?\"",
+   "watch": [
+    {
+     "see": "Looks at what comes next.",
+     "means": "Your child does not let the time that is gone decide.",
+     "next": "Ask, \"When is it right to go on, though it is no fun?\""
+    },
+    {
+     "see": "Says, \"One must always finish.\"",
+     "means": "Your child has often heard it.",
+     "next": "Ask, \"Whom does it help in this case?\""
+    },
+    {
+     "see": "Says, \"I would stop at once.\"",
+     "means": "Your child likes to be free.",
+     "next": "Ask, \"Is somebody counting on it?\""
+    }
+   ],
+   "values": {
+    "how long would be a fair try, and what would she look at then?": "How long would be a fair try, and what would she look at then?",
+    "what could she do with the wool, and what has she learned?": "What could she do with the wool, and what has she learned?",
+    "what would he like to do with the next hour?": "What would he like to do with the next hour?",
+    "whom would he have to ask before he stops?": "Whom would he have to ask before he stops?"
+   }
+  }
+ }
+}

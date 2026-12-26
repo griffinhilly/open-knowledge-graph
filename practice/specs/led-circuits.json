@@ -1,0 +1,614 @@
+{
+ "topic": "led-circuits",
+ "understand": {
+  "way": "an LED lets current through one way only: in at the long leg, out at the short one",
+  "long": "long leg toward plus, short leg toward minus",
+  "back": "the wrong way round it stays dark; turned round it lights, if it was not harmed",
+  "res": "a resistor in the loop holds the current down; without it far too much can flow and the LED burns out",
+  "where": "the resistor may sit before or after the LED: the current is the same all round the loop",
+  "two": "two in one loop: one wrong way round, and both stay dark; two loops, each with its own resistor: each works by itself",
+  "less": "an LED turns much more of its energy into light than an old bulb does",
+  "safe": "children draw and check; button and coin batteries stay shut in and away"
+ },
+ "can": {
+  "loop": {
+   "claim": "explain",
+   "does": "checks a drawn loop for direction, resistor and gaps"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains what LED and resistor do"
+  },
+  "paper": {
+   "claim": "transfer",
+   "does": "lays an LED loop of paper and checks it"
+  },
+  "hunt": {
+   "claim": "explain",
+   "does": "tells LEDs by what they do and says why they were chosen"
+  }
+ },
+ "errors": {
+  "misses-the-loop": {
+   "looks": "overlooks a gap, or sees one where there is none",
+   "suggests": "the way round has many places to look at",
+   "next": "go round with a finger from plus to minus"
+  },
+  "fears-each-new-part": {
+   "looks": "calls a sound loop dangerous",
+   "suggests": "careful is good; now look closer",
+   "next": "ask: is there a resistor? is there a gap? which way does the LED sit?"
+  },
+  "resistor-place": {
+   "looks": "thinks the resistor must come first",
+   "suggests": "it seems to have to protect what comes after it",
+   "next": "ask: is the current in the loop different in different places?"
+  },
+  "direction-does-not-matter": {
+   "looks": "overlooks that the LED sits the wrong way round",
+   "suggests": "an old bulb does not mind",
+   "next": "ask: at which leg does the current come in?"
+  },
+  "forgets-the-resistor": {
+   "looks": "overlooks that nothing holds the current down",
+   "suggests": "a lamp needs no such part",
+   "next": "ask: what in this loop holds the current back?"
+  },
+  "broken-at-once": {
+   "looks": "says at once that the LED is broken",
+   "suggests": "dark looks broken",
+   "next": "ask: what could be wrong that costs nothing?"
+  },
+  "led-is-a-tiny-bulb": {
+   "looks": "thinks an LED works like an old bulb",
+   "suggests": "both shine",
+   "next": "ask: does it have a wire that glows?"
+  },
+  "opens-it": {
+   "looks": "would open a light-up toy or card",
+   "suggests": "one wants to see how it works",
+   "next": "say: it stays shut; the small battery in it is very dangerous if swallowed"
+  }
+ },
+ "lines": {
+  "led": "a drawing: a 3 volt battery pack and one LED. go round from plus to minus. what would happen?",
+  "led.y": "whole loop, a resistor in it, long leg toward plus",
+  "led.d": "no current gets round",
+  "led.h": "nothing in the way round holds the current down",
+  "led.place": "the resistor may sit before or after the LED: the current is the same all round",
+  "led.back": "the current would have to come in at the short leg, and the LED blocks it",
+  "led.gap": "the way from plus to minus has a gap: open switch, wood, plastic, string or a missing piece",
+  "led.short": "plus and minus are joined by metal alone: a short circuit, wire and battery get hot and can burn",
+  "lwy.dark": "what is the likeliest reason?",
+  "lwy.dark.why": "it sits the wrong way round, and an LED lets current through one way only",
+  "lwy.turn": "what now?",
+  "lwy.turn.why": "a glowing wire works both ways, an LED one way only",
+  "lwy.two": "what do you see?",
+  "lwy.two.why": "one shut gate stops the whole loop",
+  "lwy.job": "what is its job?",
+  "lwy.job.why": "too much current makes an LED burn out, often in a moment",
+  "lwy.place": "does it still protect the LED?",
+  "lwy.place.why": "the current is the same all round the loop",
+  "lwy.card": "what is right?",
+  "lwy.card.why": "it holds a button battery: deadly if swallowed",
+  "lwy.warm": "which takes in less energy?",
+  "lwy.warm.why": "the old bulb turns most of its energy into warmth",
+  "lwy.own": "what about the other?",
+  "lwy.own.why": "its own loop is still whole",
+  "lwy.legs": "what does the long one tell?",
+  "lwy.legs.why": "current comes in at the long leg and leaves at the short one",
+  "lwy.wire": "what is a good reason?",
+  "lwy.wire.why": "they turn more of the energy into light and need changing less often"
+ },
+ "tasks": [
+  {
+   "id": "light-dark-or-too-much",
+   "can": "loop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "groups": {
+     "y": "the LED lights",
+     "d": "it stays dark",
+     "h": "too much current: never build it"
+    },
+    "items": [
+     {
+      "t": "Plus, resistor, long leg, short leg, minus",
+      "g": "y",
+      "e": {
+       "d": "misses-the-loop",
+       "h": "fears-each-new-part"
+      }
+     },
+     {
+      "t": "Plus, long leg, short leg, resistor, minus",
+      "g": "y",
+      "e": {
+       "d": "misses-the-loop",
+       "h": "resistor-place"
+      },
+      "w": "place"
+     },
+     {
+      "t": "Plus, closed switch, resistor, long leg, short leg, minus",
+      "g": "y",
+      "e": {
+       "d": "misses-the-loop",
+       "h": "fears-each-new-part"
+      }
+     },
+     {
+      "t": "Plus, resistor, long leg, short leg, closed switch, minus",
+      "g": "y",
+      "e": {
+       "d": "misses-the-loop",
+       "h": "fears-each-new-part"
+      }
+     },
+     {
+      "t": "Plus, long leg, short leg, closed switch, resistor, minus",
+      "g": "y",
+      "e": {
+       "d": "misses-the-loop",
+       "h": "resistor-place"
+      },
+      "w": "place"
+     },
+     {
+      "t": "Plus, red wire, resistor, long leg, short leg, black wire, minus",
+      "g": "y",
+      "e": {
+       "d": "misses-the-loop",
+       "h": "fears-each-new-part"
+      }
+     },
+     {
+      "t": "Plus, resistor, closed switch, long leg, short leg, minus",
+      "g": "y",
+      "e": {
+       "d": "misses-the-loop",
+       "h": "fears-each-new-part"
+      }
+     },
+     {
+      "t": "Plus, resistor, steel clip, long leg, short leg, minus",
+      "g": "y",
+      "e": {
+       "d": "misses-the-loop",
+       "h": "fears-each-new-part"
+      }
+     },
+     {
+      "t": "Plus, long leg, short leg, steel clip, resistor, minus",
+      "g": "y",
+      "e": {
+       "d": "misses-the-loop",
+       "h": "resistor-place"
+      },
+      "w": "place"
+     },
+     {
+      "t": "Plus, foil strip, resistor, long leg, short leg, minus",
+      "g": "y",
+      "e": {
+       "d": "misses-the-loop",
+       "h": "fears-each-new-part"
+      }
+     },
+     {
+      "t": "Plus, resistor, long wire, long leg, short leg, long wire, minus",
+      "g": "y",
+      "e": {
+       "d": "misses-the-loop",
+       "h": "fears-each-new-part"
+      }
+     },
+     {
+      "t": "Plus, resistor, short leg, long leg, minus",
+      "g": "d",
+      "e": {
+       "y": "direction-does-not-matter",
+       "h": "fears-each-new-part"
+      },
+      "w": "back"
+     },
+     {
+      "t": "Plus, short leg, long leg, resistor, minus",
+      "g": "d",
+      "e": {
+       "y": "direction-does-not-matter",
+       "h": "fears-each-new-part"
+      },
+      "w": "back"
+     },
+     {
+      "t": "Plus, closed switch, resistor, short leg, long leg, minus",
+      "g": "d",
+      "e": {
+       "y": "direction-does-not-matter",
+       "h": "fears-each-new-part"
+      },
+      "w": "back"
+     },
+     {
+      "t": "Plus, foil strip, resistor, short leg, long leg, minus",
+      "g": "d",
+      "e": {
+       "y": "direction-does-not-matter",
+       "h": "fears-each-new-part"
+      },
+      "w": "back"
+     },
+     {
+      "t": "Plus, resistor, long leg, short leg, open switch, minus",
+      "g": "d",
+      "e": {
+       "y": "misses-the-loop",
+       "h": "fears-each-new-part"
+      },
+      "w": "gap"
+     },
+     {
+      "t": "Plus, open switch, resistor, long leg, short leg, minus",
+      "g": "d",
+      "e": {
+       "y": "misses-the-loop",
+       "h": "fears-each-new-part"
+      },
+      "w": "gap"
+     },
+     {
+      "t": "Plus, resistor, long leg, short leg, and there the wire ends",
+      "g": "d",
+      "e": {
+       "y": "misses-the-loop",
+       "h": "fears-each-new-part"
+      },
+      "w": "gap"
+     },
+     {
+      "t": "Plus, wooden stick, resistor, long leg, short leg, minus",
+      "g": "d",
+      "e": {
+       "y": "misses-the-loop",
+       "h": "fears-each-new-part"
+      },
+      "w": "gap"
+     },
+     {
+      "t": "Plus, resistor, plastic clip, long leg, short leg, minus",
+      "g": "d",
+      "e": {
+       "y": "misses-the-loop",
+       "h": "fears-each-new-part"
+      },
+      "w": "gap"
+     },
+     {
+      "t": "Plus, resistor, long leg, short leg, dry string, minus",
+      "g": "d",
+      "e": {
+       "y": "misses-the-loop",
+       "h": "fears-each-new-part"
+      },
+      "w": "gap"
+     },
+     {
+      "t": "Plus, resistor, long leg, short leg, back to plus",
+      "g": "d",
+      "e": {
+       "y": "misses-the-loop",
+       "h": "fears-each-new-part"
+      },
+      "w": "gap"
+     },
+     {
+      "t": "Plus, long leg, short leg, minus",
+      "g": "h",
+      "e": {
+       "y": "forgets-the-resistor",
+       "d": "forgets-the-resistor"
+      }
+     },
+     {
+      "t": "Plus, closed switch, long leg, short leg, minus",
+      "g": "h",
+      "e": {
+       "y": "forgets-the-resistor",
+       "d": "forgets-the-resistor"
+      }
+     },
+     {
+      "t": "Plus, red wire, long leg, short leg, black wire, minus",
+      "g": "h",
+      "e": {
+       "y": "forgets-the-resistor",
+       "d": "forgets-the-resistor"
+      }
+     },
+     {
+      "t": "Plus, steel clip, long leg, short leg, minus",
+      "g": "h",
+      "e": {
+       "y": "forgets-the-resistor",
+       "d": "forgets-the-resistor"
+      }
+     },
+     {
+      "t": "Plus, long leg, short leg, foil strip, minus",
+      "g": "h",
+      "e": {
+       "y": "forgets-the-resistor",
+       "d": "forgets-the-resistor"
+      }
+     },
+     {
+      "t": "Plus, long leg, short leg, closed switch, minus",
+      "g": "h",
+      "e": {
+       "y": "forgets-the-resistor",
+       "d": "forgets-the-resistor"
+      }
+     },
+     {
+      "t": "Plus, closed switch, minus, with nothing else in the way",
+      "g": "h",
+      "e": {
+       "y": "misses-the-loop",
+       "d": "misses-the-loop"
+      },
+      "w": "short"
+     },
+     {
+      "t": "Plus, wire, minus; the LED lies beside it",
+      "g": "h",
+      "e": {
+       "y": "misses-the-loop",
+       "d": "misses-the-loop"
+      },
+      "w": "short"
+     },
+     {
+      "t": "Plus, foil strip, minus; resistor and LED are left out",
+      "g": "h",
+      "e": {
+       "y": "misses-the-loop",
+       "d": "misses-the-loop"
+      },
+      "w": "short"
+     },
+     {
+      "t": "Plus, long wire, long leg, short leg, long wire, minus",
+      "g": "h",
+      "e": {
+       "y": "forgets-the-resistor",
+       "d": "forgets-the-resistor"
+      }
+     }
+    ],
+    "ask": "led"
+   },
+   "items": 10
+  },
+  {
+   "id": "why-is-it-dark-or-gone",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "lwy",
+    "items": [
+     {
+      "id": "dark",
+      "show": "The drawing is a whole loop with a resistor. The real LED, built by a grown-up, stays dark. The batteries are new.",
+      "a": "It sits the wrong way round",
+      "no": {
+       "It is worn out from lying in the box": "broken-at-once",
+       "LEDs only work with a wall outlet": "led-is-a-tiny-bulb"
+      }
+     },
+     {
+      "id": "turn",
+      "show": "An old bulb and an LED, each in its own loop, both shine. In both loops the battery is turned round.",
+      "a": "The bulb shines, the LED is dark",
+      "no": {
+       "Both shine as they did before": "direction-does-not-matter",
+       "Both are dark": "misses-the-loop"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Two LEDs sit in one loop, one behind the other. One of them is the wrong way round.",
+      "a": "Both of them stay dark",
+      "no": {
+       "One shines, one is dark": "misses-the-loop",
+       "Both shine, but weakly": "direction-does-not-matter"
+      }
+     },
+     {
+      "id": "job",
+      "show": "Sam wants to leave the resistor out, since it gives no light.",
+      "a": "It keeps the current low",
+      "no": {
+       "It stores current for later": "forgets-the-resistor",
+       "It turns the current round": "forgets-the-resistor"
+      }
+     },
+     {
+      "id": "place",
+      "show": "The resistor comes after the LED, on the way back to minus.",
+      "a": "Yes, it is in the very same loop",
+      "no": {
+       "No, the current has already passed the LED": "resistor-place",
+       "Only half as well as before it": "resistor-place"
+      }
+     },
+     {
+      "id": "card",
+      "show": "A birthday card plays a song and blinks. Lea wants to see how it works.",
+      "a": "Look at it from outside and leave it shut",
+      "no": {
+       "Open it gently and take out the small battery": "opens-it",
+       "Cut it with scissors, far from her face": "opens-it"
+      }
+     },
+     {
+      "id": "warm",
+      "show": "An old bulb and an LED lamp are equally bright.",
+      "a": "The LED lamp",
+      "no": {
+       "The old bulb": "led-is-a-tiny-bulb",
+       "Both take the same, as the light is equal": "led-is-a-tiny-bulb"
+      }
+     },
+     {
+      "id": "own",
+      "show": "Two LEDs have a loop each, on one battery pack. Each loop has its own resistor. One LED is taken out.",
+      "a": "It just goes on shining",
+      "no": {
+       "It goes dark as well": "misses-the-loop",
+       "It burns out at once": "fears-each-new-part"
+      }
+     },
+     {
+      "id": "legs",
+      "show": "A new LED has two thin legs. One is longer.",
+      "a": "It goes toward plus",
+      "no": {
+       "It is the one to cut off": "direction-does-not-matter",
+       "It carries more current than the other one": "direction-does-not-matter"
+      }
+     },
+     {
+      "id": "wire",
+      "show": "A traffic light used to have bulbs with a glowing wire. Now it has LEDs.",
+      "a": "Less energy, and they last longer",
+      "no": {
+       "LEDs need no current": "led-is-a-tiny-bulb",
+       "LEDs are always brighter than any bulb": "led-is-a-tiny-bulb"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-loop-with-a-gate",
+   "can": "paper",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "one LED that lights",
+      "ans": "plus, resistor, LED with its arrow pointing away from plus, minus; resistor before or after the LED"
+     },
+     {
+      "job": "two LEDs in one loop, both lit",
+      "ans": "both arrows point the same way round, one resistor is enough on this drawing; a real pack may be too weak for two"
+     },
+     {
+      "job": "two LEDs; one stays lit when the other is taken out",
+      "ans": "two loops, each with its own LED and its own resistor"
+     }
+    ]
+   },
+   "materials": "paper slips: one battery pack with plus and minus, two LEDs with a big arrow from the long leg to the short leg, two resistors | six pieces of string as long as a hand | no real battery, no real LED",
+   "setup": "slips and strings on the table | the job: {job}",
+   "ask": "your child lays the loop | you are the current: your finger starts at plus and walks; at an LED you may only pass along the arrow; at a gap you stop | ask: did I get home? did I pass a resistor? | answer: {ans} | then you change one thing while your child looks away: turn an LED, take the resistor out, open a gap; your child finds it and says what would happen",
+   "watch": [
+    {
+     "see": "checks three things: whole loop, direction, resistor",
+     "means": "has a method",
+     "next": "ask: in what order would you check twenty LEDs?"
+    },
+    {
+     "see": "turns the arrow round without seeing that it matters",
+     "means": "an old bulb has no direction",
+     "next": "walk your finger against the arrow and stop: the gate is shut"
+    },
+    {
+     "see": "leaves out the resistor",
+     "means": "it does nothing one can see",
+     "next": "say: now a crowd rushes through the gate; what happens to it?"
+    },
+    {
+     "see": "says the resistor must come first",
+     "means": "it sounds right",
+     "next": "ask: is there more current before it than after it? no, it is one loop"
+    }
+   ],
+   "safety": "paper only: no battery, no LED and no wire on the table | string never around a neck, wrist or finger; put it away after | small slips: keep from a child who puts things in the mouth"
+  },
+  {
+   "id": "lights-around-the-house",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "the living room",
+      "look": "the small light on a TV, a charger or a router",
+      "ans": "LED: tiny, cool, on day and night, so it must need little energy"
+     },
+     {
+      "place": "the street, seen from the window",
+      "look": "traffic lights, brake lights of cars, street lamps",
+      "ans": "many are LEDs now: they need less energy and last long, so nobody has to climb up so often"
+     },
+     {
+      "place": "the kitchen, with a grown-up",
+      "look": "the display of the oven or microwave, the lamp on the ceiling",
+      "ans": "displays: many are LEDs, some are of other kinds; the ceiling lamp may be either; the box or the print on it tells"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "look from where you stand: {place}; begin with: {look}",
+   "ask": "your child writes or draws five lights | for each: is it a tiny point, a panel or a glowing wire? | ask: why did the makers take this kind? | for you: {ans} | ask: which light in the house may still be an old bulb? how could we find out without touching? read the box",
+   "watch": [
+    {
+     "see": "names energy, warmth or long life as a reason",
+     "means": "has the use of it",
+     "next": "ask: when would the warmth of an old bulb be welcome?"
+    },
+    {
+     "see": "calls every small light an LED",
+     "means": "most are today",
+     "next": "ask: how could you be sure?"
+    },
+    {
+     "see": "wants to touch a lamp or open a toy",
+     "means": "curious",
+     "next": "say: hands off; a lamp can burn, and a toy may hold a button battery"
+    }
+   ],
+   "safety": "look only: no touching of lamps, no opening of anything, no climbing | no looking into a bright LED or flashlight from close by | light-up cards, badges and toys often hold a button or coin battery: do not open them; if a battery comes out, a grown-up takes it at once; swallowed, or maybe swallowed: emergency room at once, do not wait for signs; National Battery Ingestion Hotline 1-800-498-8666"
+  }
+ ],
+ "left_out": {
+  "building one": "LED, small batteries and wires are a live job with rules of their own; paper shows direction, resistor and loop",
+  "which size of resistor": "later; needs sums with volts"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Light-emitting_diode",
+  "https://en.wikipedia.org/wiki/Incandescent_light_bulb",
+  "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Button-Cell-Coin-Battery-Information-Center (opened by an earlier batch)"
+ ]
+}

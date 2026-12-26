@@ -1,0 +1,620 @@
+{
+ "topic": "two-digit-multiplication-one-digit-3rd",
+ "understand": {
+  "split": "24 × 3: three times 20 and three times 4, 60 + 12 = 72",
+  "exact": "splitting changes nothing, because the parts together are the whole number",
+  "free": "any split works: 28 is 20 + 8, 25 + 3, or 30 − 2; choose the one that is easy for you",
+  "each": "every part is multiplied, also the small one"
+ },
+ "can": {
+  "part": {
+   "claim": "produce",
+   "does": "finds the missing part"
+  },
+  "calc": {
+   "claim": "produce",
+   "does": "multiplies a two-digit number under 40 by 3 to 6"
+  },
+  "same": {
+   "claim": "explain",
+   "does": "tells which splits keep the value"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds it with tens and ones and trades"
+  },
+  "ways": {
+   "claim": "transfer",
+   "does": "finds three splits and picks one"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "adds the two numbers",
+   "suggests": "may be a quick slip, or may read × as +",
+   "next": "ask: how many groups, and how many in each one?"
+  },
+  "multiplies-one-part-only": {
+   "looks": "multiplies the tens or the ones, not both",
+   "suggests": "may forget one part",
+   "next": "draw a rectangle in two parts and write a number into each"
+  },
+  "one-group-off": {
+   "looks": "is one group too many or too few",
+   "suggests": "may have lost count of the groups",
+   "next": "ask: which fact next to it do you know for sure? go one group on or back"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number that stands in the question",
+   "suggests": "may be a guess",
+   "next": "ask: what do we want to find out?"
+  },
+  "uses-the-whole-number": {
+   "looks": "puts in the whole number again",
+   "suggests": "may not see that one part is done",
+   "next": "ask: which part of it has not been multiplied yet?"
+  },
+  "gives-the-product": {
+   "looks": "gives the finished product, where a part is asked",
+   "suggests": "may read past the gap",
+   "next": "cover the left side and look at what the gap must add"
+  },
+  "trusts-only-tens-and-ones": {
+   "looks": "says another right split changes the value",
+   "suggests": "may know one way of splitting only",
+   "next": "work out both and compare"
+  },
+  "thinks-it-is-the-same": {
+   "looks": "says the value is the same, though a part was not multiplied or a place was lost",
+   "suggests": "may look at the digits only",
+   "next": "ask: how many times does each part come?"
+  }
+ },
+ "lines": {
+  "same": "does the second line have the same value as the first?",
+  "same.yes": "both come to the same number",
+  "same.no": "the two lines come to different numbers",
+  "same.6x28a": "6 × 28 = 168; 6 × 20 + 6 × 8 = 168, the same",
+  "same.6x28b": "6 × 28 = 168; 6 × 30 − 6 × 2 = 168, the same",
+  "same.6x28c": "6 × 28 = 168; 6 × 20 + 8 = 128, not the same",
+  "same.6x28d": "6 × 28 = 168; 6 × 2 + 6 × 8 = 60, not the same",
+  "same.4x35a": "4 × 35 = 140; 4 × 30 + 4 × 5 = 140, the same",
+  "same.4x35b": "4 × 35 = 140; 3 × 35 + 35 = 140, the same",
+  "same.4x35c": "4 × 35 = 140; 4 × 3 + 4 × 5 = 32, not the same",
+  "same.4x35d": "4 × 35 = 140; 4 × 40 − 5 = 155, not the same",
+  "same.7x19a": "7 × 19 = 133; 7 × 10 + 7 × 9 = 133, the same",
+  "same.7x19b": "7 × 19 = 133; 7 × 14 + 7 × 5 = 133, the same",
+  "same.7x19c": "7 × 19 = 133; 7 × 20 − 1 = 139, not the same",
+  "same.7x19d": "7 × 19 = 133; 7 × 10 + 9 = 79, not the same",
+  "same.3x46a": "3 × 46 = 138; 3 × 40 + 3 × 6 = 138, the same",
+  "same.3x46b": "3 × 46 = 138; 3 × 50 − 3 × 4 = 138, the same",
+  "same.3x46c": "3 × 46 = 138; 3 × 40 + 6 = 126, not the same",
+  "same.3x46d": "3 × 46 = 138; 3 × 4 + 3 × 6 = 30, not the same",
+  "same.5x18a": "5 × 18 = 90; 5 × 10 + 5 × 8 = 90, the same",
+  "same.5x18b": "5 × 18 = 90; 4 × 18 + 18 = 90, the same",
+  "same.5x18c": "5 × 18 = 90; 5 × 1 + 5 × 8 = 45, not the same",
+  "same.5x18d": "5 × 18 = 90; 5 × 20 − 2 = 98, not the same",
+  "same.8x27a": "8 × 27 = 216; 8 × 20 + 8 × 7 = 216, the same",
+  "same.8x27b": "8 × 27 = 216; 8 × 22 + 8 × 5 = 216, the same",
+  "same.8x27c": "8 × 27 = 216; 8 × 30 − 3 = 237, not the same",
+  "same.8x27d": "8 × 27 = 216; 8 × 20 + 7 = 167, not the same",
+  "same.6x39a": "6 × 39 = 234; 6 × 30 + 6 × 9 = 234, the same",
+  "same.6x39b": "6 × 39 = 234; 6 × 40 − 6 × 1 = 234, the same",
+  "same.6x39c": "6 × 39 = 234; 6 × 30 + 9 = 189, not the same",
+  "same.6x39d": "6 × 39 = 234; 6 × 3 + 6 × 9 = 72, not the same",
+  "same.4x58a": "4 × 58 = 232; 4 × 50 + 4 × 8 = 232, the same",
+  "same.4x58b": "4 × 58 = 232; 3 × 58 + 58 = 232, the same",
+  "same.4x58c": "4 × 58 = 232; 4 × 5 + 4 × 8 = 52, not the same",
+  "same.4x58d": "4 × 58 = 232; 4 × 60 − 2 = 238, not the same",
+  "same.9x23a": "9 × 23 = 207; 9 × 20 + 9 × 3 = 207, the same",
+  "same.9x23b": "9 × 23 = 207; 9 × 18 + 9 × 5 = 207, the same",
+  "same.9x23c": "9 × 23 = 207; 9 × 30 − 7 = 263, not the same",
+  "same.9x23d": "9 × 23 = 207; 9 × 20 + 3 = 183, not the same"
+ },
+ "tasks": [
+  {
+   "id": "the-missing-part",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "splitProduct",
+   "params": {
+    "a": [
+     3,
+     9
+    ],
+    "b": [
+     21,
+     89
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "up-to-forty-times-six",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     13,
+     39
+    ],
+    "b": [
+     3,
+     6
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "same-value-or-not",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "same",
+    "groups": {
+     "yes": "the same",
+     "no": "not the same"
+    },
+    "items": [
+     {
+      "t": "6 × 28;  6 × 20 + 6 × 8",
+      "g": "yes",
+      "w": "6x28a",
+      "e": {
+       "no": "trusts-only-tens-and-ones"
+      }
+     },
+     {
+      "t": "6 × 28;  6 × 30 − 6 × 2",
+      "g": "yes",
+      "w": "6x28b",
+      "e": {
+       "no": "trusts-only-tens-and-ones"
+      }
+     },
+     {
+      "t": "6 × 28;  6 × 20 + 8",
+      "g": "no",
+      "w": "6x28c",
+      "e": {
+       "yes": "thinks-it-is-the-same"
+      }
+     },
+     {
+      "t": "6 × 28;  6 × 2 + 6 × 8",
+      "g": "no",
+      "w": "6x28d",
+      "e": {
+       "yes": "thinks-it-is-the-same"
+      }
+     },
+     {
+      "t": "4 × 35;  4 × 30 + 4 × 5",
+      "g": "yes",
+      "w": "4x35a",
+      "e": {
+       "no": "trusts-only-tens-and-ones"
+      }
+     },
+     {
+      "t": "4 × 35;  3 × 35 + 35",
+      "g": "yes",
+      "w": "4x35b",
+      "e": {
+       "no": "trusts-only-tens-and-ones"
+      }
+     },
+     {
+      "t": "4 × 35;  4 × 3 + 4 × 5",
+      "g": "no",
+      "w": "4x35c",
+      "e": {
+       "yes": "thinks-it-is-the-same"
+      }
+     },
+     {
+      "t": "4 × 35;  4 × 40 − 5",
+      "g": "no",
+      "w": "4x35d",
+      "e": {
+       "yes": "thinks-it-is-the-same"
+      }
+     },
+     {
+      "t": "7 × 19;  7 × 10 + 7 × 9",
+      "g": "yes",
+      "w": "7x19a",
+      "e": {
+       "no": "trusts-only-tens-and-ones"
+      }
+     },
+     {
+      "t": "7 × 19;  7 × 14 + 7 × 5",
+      "g": "yes",
+      "w": "7x19b",
+      "e": {
+       "no": "trusts-only-tens-and-ones"
+      }
+     },
+     {
+      "t": "7 × 19;  7 × 20 − 1",
+      "g": "no",
+      "w": "7x19c",
+      "e": {
+       "yes": "thinks-it-is-the-same"
+      }
+     },
+     {
+      "t": "7 × 19;  7 × 10 + 9",
+      "g": "no",
+      "w": "7x19d",
+      "e": {
+       "yes": "thinks-it-is-the-same"
+      }
+     },
+     {
+      "t": "3 × 46;  3 × 40 + 3 × 6",
+      "g": "yes",
+      "w": "3x46a",
+      "e": {
+       "no": "trusts-only-tens-and-ones"
+      }
+     },
+     {
+      "t": "3 × 46;  3 × 50 − 3 × 4",
+      "g": "yes",
+      "w": "3x46b",
+      "e": {
+       "no": "trusts-only-tens-and-ones"
+      }
+     },
+     {
+      "t": "3 × 46;  3 × 40 + 6",
+      "g": "no",
+      "w": "3x46c",
+      "e": {
+       "yes": "thinks-it-is-the-same"
+      }
+     },
+     {
+      "t": "3 × 46;  3 × 4 + 3 × 6",
+      "g": "no",
+      "w": "3x46d",
+      "e": {
+       "yes": "thinks-it-is-the-same"
+      }
+     },
+     {
+      "t": "5 × 18;  5 × 10 + 5 × 8",
+      "g": "yes",
+      "w": "5x18a",
+      "e": {
+       "no": "trusts-only-tens-and-ones"
+      }
+     },
+     {
+      "t": "5 × 18;  4 × 18 + 18",
+      "g": "yes",
+      "w": "5x18b",
+      "e": {
+       "no": "trusts-only-tens-and-ones"
+      }
+     },
+     {
+      "t": "5 × 18;  5 × 1 + 5 × 8",
+      "g": "no",
+      "w": "5x18c",
+      "e": {
+       "yes": "thinks-it-is-the-same"
+      }
+     },
+     {
+      "t": "5 × 18;  5 × 20 − 2",
+      "g": "no",
+      "w": "5x18d",
+      "e": {
+       "yes": "thinks-it-is-the-same"
+      }
+     },
+     {
+      "t": "8 × 27;  8 × 20 + 8 × 7",
+      "g": "yes",
+      "w": "8x27a",
+      "e": {
+       "no": "trusts-only-tens-and-ones"
+      }
+     },
+     {
+      "t": "8 × 27;  8 × 22 + 8 × 5",
+      "g": "yes",
+      "w": "8x27b",
+      "e": {
+       "no": "trusts-only-tens-and-ones"
+      }
+     },
+     {
+      "t": "8 × 27;  8 × 30 − 3",
+      "g": "no",
+      "w": "8x27c",
+      "e": {
+       "yes": "thinks-it-is-the-same"
+      }
+     },
+     {
+      "t": "8 × 27;  8 × 20 + 7",
+      "g": "no",
+      "w": "8x27d",
+      "e": {
+       "yes": "thinks-it-is-the-same"
+      }
+     },
+     {
+      "t": "6 × 39;  6 × 30 + 6 × 9",
+      "g": "yes",
+      "w": "6x39a",
+      "e": {
+       "no": "trusts-only-tens-and-ones"
+      }
+     },
+     {
+      "t": "6 × 39;  6 × 40 − 6 × 1",
+      "g": "yes",
+      "w": "6x39b",
+      "e": {
+       "no": "trusts-only-tens-and-ones"
+      }
+     },
+     {
+      "t": "6 × 39;  6 × 30 + 9",
+      "g": "no",
+      "w": "6x39c",
+      "e": {
+       "yes": "thinks-it-is-the-same"
+      }
+     },
+     {
+      "t": "6 × 39;  6 × 3 + 6 × 9",
+      "g": "no",
+      "w": "6x39d",
+      "e": {
+       "yes": "thinks-it-is-the-same"
+      }
+     },
+     {
+      "t": "4 × 58;  4 × 50 + 4 × 8",
+      "g": "yes",
+      "w": "4x58a",
+      "e": {
+       "no": "trusts-only-tens-and-ones"
+      }
+     },
+     {
+      "t": "4 × 58;  3 × 58 + 58",
+      "g": "yes",
+      "w": "4x58b",
+      "e": {
+       "no": "trusts-only-tens-and-ones"
+      }
+     },
+     {
+      "t": "4 × 58;  4 × 5 + 4 × 8",
+      "g": "no",
+      "w": "4x58c",
+      "e": {
+       "yes": "thinks-it-is-the-same"
+      }
+     },
+     {
+      "t": "4 × 58;  4 × 60 − 2",
+      "g": "no",
+      "w": "4x58d",
+      "e": {
+       "yes": "thinks-it-is-the-same"
+      }
+     },
+     {
+      "t": "9 × 23;  9 × 20 + 9 × 3",
+      "g": "yes",
+      "w": "9x23a",
+      "e": {
+       "no": "trusts-only-tens-and-ones"
+      }
+     },
+     {
+      "t": "9 × 23;  9 × 18 + 9 × 5",
+      "g": "yes",
+      "w": "9x23b",
+      "e": {
+       "no": "trusts-only-tens-and-ones"
+      }
+     },
+     {
+      "t": "9 × 23;  9 × 30 − 7",
+      "g": "no",
+      "w": "9x23c",
+      "e": {
+       "yes": "thinks-it-is-the-same"
+      }
+     },
+     {
+      "t": "9 × 23;  9 × 20 + 3",
+      "g": "no",
+      "w": "9x23d",
+      "e": {
+       "yes": "thinks-it-is-the-same"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "build-and-trade",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": 3,
+      "n": 24,
+      "x": 6,
+      "y": 12,
+      "z": "once",
+      "o": 4,
+      "r": 2,
+      "t": 7,
+      "p": 72
+     },
+     {
+      "m": 4,
+      "n": 23,
+      "x": 8,
+      "y": 12,
+      "z": "once",
+      "o": 3,
+      "r": 2,
+      "t": 9,
+      "p": 92
+     },
+     {
+      "m": 5,
+      "n": 17,
+      "x": 5,
+      "y": 35,
+      "z": "3 times",
+      "o": 7,
+      "r": 5,
+      "t": 8,
+      "p": 85
+     },
+     {
+      "m": 3,
+      "n": 26,
+      "x": 6,
+      "y": 18,
+      "z": "once",
+      "o": 6,
+      "r": 8,
+      "t": 7,
+      "p": 78
+     }
+    ]
+   },
+   "materials": "strips of paper for tens (about 12) and small paper squares for ones (about 40) | paper and pencil",
+   "setup": "one strip stands for ten, one square for one",
+   "ask": "say: build {n} once, then again, until it lies there {m} times | ask: how many tens are there? how many ones? | then: trade every ten ones for one strip | your child writes down each step | ask: is it still the same amount after trading? | answer: {x} tens and {y} ones; trade {z}; then {t} tens and {r} ones: {p}",
+   "watch": [
+    {
+     "see": "counts every square one by one",
+     "means": "may not use the tens yet",
+     "next": "cover the ones and ask: how much do the strips make?"
+    },
+    {
+     "see": "writes {x} and {y} side by side",
+     "means": "may forget that {x} means tens",
+     "next": "ask: how much are {x} strips worth?"
+    },
+    {
+     "see": "trades before being asked",
+     "means": "may see how the written way will work",
+     "next": "ask: how many tens will {m} × {o} ones give?"
+    },
+    {
+     "see": "trades nine or eleven for a strip",
+     "means": "may be a slip in counting",
+     "next": "lay ten squares along one strip"
+    }
+   ],
+   "safety": "small things: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  },
+  {
+   "id": "three-ways-to-cut-it",
+   "can": "ways",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": 6,
+      "n": 28,
+      "p": 168,
+      "e": "6 × 20 + 6 × 8 = 120 + 48 | 6 × 30 − 6 × 2 = 180 − 12 | 6 × 25 + 6 × 3 = 150 + 18"
+     },
+     {
+      "m": 4,
+      "n": 35,
+      "p": 140,
+      "e": "4 × 30 + 4 × 5 = 120 + 20 | 4 × 40 − 4 × 5 = 160 − 20 | 4 × 20 + 4 × 15 = 80 + 60"
+     },
+     {
+      "m": 3,
+      "n": 49,
+      "p": 147,
+      "e": "3 × 40 + 3 × 9 = 120 + 27 | 3 × 50 − 3 × 1 = 150 − 3 | 3 × 25 + 3 × 24 = 75 + 72"
+     },
+     {
+      "m": 5,
+      "n": 18,
+      "p": 90,
+      "e": "5 × 10 + 5 × 8 = 50 + 40 | 5 × 20 − 5 × 2 = 100 − 10 | 5 × 9 + 5 × 9 = 45 + 45"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {m} × {n}",
+   "ask": "say: cut the {n} into two parts, multiply both, put them together | then do it with another cut, and a third one; one may use a number that is too big and take some off | ask: did you get the same each time? must that be so? which way was the easiest for you? | answer: {p} each time, for example {e}",
+   "watch": [
+    {
+     "see": "multiplies one part and adds the other as it is",
+     "means": "may forget that every part comes {m} times",
+     "next": "draw a rectangle {m} high: how high is the small part?"
+    },
+    {
+     "see": "finds only tens and ones",
+     "means": "the usual cut; there are more",
+     "next": "ask: is there a round number close to {n}?"
+    },
+    {
+     "see": "gets two different results",
+     "means": "a slip somewhere; that is why two ways are useful",
+     "next": "ask: which one fits your estimate?"
+    },
+    {
+     "see": "names one way as the easiest and says why",
+     "means": "may choose by the numbers",
+     "next": "ask for a number where another way is easier"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the written column": "two-digit-by-one-digit-multiplication",
+  "splits within the tables": "distributive-property-intro"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-4/unit-6/lesson-6/lesson.html",
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/lesson-20/lesson.html"
+ ]
+}

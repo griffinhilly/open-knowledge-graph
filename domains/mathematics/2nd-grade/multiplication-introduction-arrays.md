@@ -22,53 +22,60 @@ status: validated
 # Multiplication: Arrays
 
 ## Core Idea
-An array is a rectangular arrangement showing rows and columns. The product is rows × columns. Arrays bridge concrete and abstract multiplication. Arrays reveal commutativity: a 3×4 array rotated becomes 4×3, showing both equal 12.
+An array is things in straight rows and columns, with none missing. Rows go across, and columns go up and down. 3 rows with 4 in each row make 3 × 4 = 12. Turn the paper a quarter turn, and now there are 4 rows with 3 in each, still 12.
 
 ## How It's Best Learned
-Have learners build arrays with square tiles or draw them on grid paper, circling each row to see it as one equal group. For a 3 × 4 array, they skip count by rows (4, 8, 12) and by columns (3, 6, 9, 12), then turn the paper a quarter turn to see a 4 × 3 array with the same 12 squares. Finding arrays around the room, such as egg cartons or window panes, gives practice naming rows and columns.
+1. On squared paper your child draws 3 rows with 5 squares in each.
+2. A finger runs across: that is a row. Down: that is a column. Ask how many there are of each. There are 3 rows and 5 columns.
+3. Here is a surprise. 5 in each row means 5 columns, and 3 in each column means 3 rows.
+4. Count by rows: 5, 10, 15. Write 3 × 5 = 15.
+5. Grow it. Your child guesses first, then draws one more row: 5 more, which makes 20. Then one more column: 4 more, since there are 4 rows now, which makes 24.
+6. Plan 24 chairs in equal rows, with no row longer than 5. One way is 6 rows of 4.
+
+If your child is stuck, ring one row and ask how many such rows there are.
 
 ## Common Misconceptions
 - Rows go up and down. (Rows run across from left to right; columns run up and down.)
-- A 3 × 5 array has 3 items in each row. (A 3 × 5 array has 3 rows with 5 items in each row.)
+- A 3 × 5 array has 3 items in each row. (This page writes the rows first, so 3 × 5 is 3 rows with 5 in each. Draw one row and count it.)
 - Turning an array a quarter turn changes the total. (Rotating a 3 × 4 array gives a 4 × 3 array with the same 12 items.)
 
 ## Questions
 
 ```yaml
-- question: "A student draws a 4×6 array (4 rows, 6 columns) to solve 4 × 6. Her classmate says '6 × 4 must be a different answer because 6 rows of 4 looks different.' Who is correct?"
+- question: "Ana draws 4 rows of 6 dots. Leo turns the paper a quarter turn and sees 6 rows of 4. Who has more dots?"
   type: multiple-choice
   options:
-    - "The classmate — the two arrays look different, so they represent different totals"
-    - "The student — both describe the same rectangle rotated 90°, and all 24 items are still there"
-    - "Neither — you must count both arrays separately to verify they match"
-    - "The classmate — but only when the rows are longer than the columns"
-  answer: 1
-  explanation: "Rotating an array 90° changes its orientation but not the number of items in it. A 4×6 array and a 6×4 array are the same rectangle viewed from different angles. No new items appear; none disappear. This physical demonstration is exactly why multiplication is commutative: 4 × 6 = 6 × 4 = 24. The most tempting wrong answer (A) confuses 'looks different' with 'has a different count.'"
+    - "Ana, because her rows are longer"
+    - "Leo, because he has more rows"
+    - "Both have the same number: 24 dots"
+    - "You have to count both again to know"
+  answer: 2
+  explanation: "It is one paper with the same dots. 4 × 6 = 24 and 6 × 4 = 24. Turning adds nothing and takes nothing away."
 
-- question: "A classroom has 5 rows of desks with 4 desks in each row. Which answer correctly represents the total number of desks?"
+- question: "There are 5 rows of desks with 4 desks in each row. Which one does not give the number of desks?"
   type: multiple-choice
   options:
-    - "5 + 4 = 9"
-    - "4 × 5 = 20, reading it as 4 groups of 5"
-    - "5 × 4 = 20, reading rows × columns"
-    - "Both B and C, since 4 × 5 and 5 × 4 both equal 20"
-  answer: 3
-  explanation: "Both 5 × 4 and 4 × 5 correctly represent the situation — and both equal 20. This is precisely the point of commutativity: you can read the array as 5 rows of 4 (5 × 4) or 4 columns of 5 (4 × 5), and the product is the same. Option A (addition) finds how many total rows and columns exist, not how many desks."
+    - "5 × 4"
+    - "4 + 4 + 4 + 4 + 4"
+    - "5 + 4"
+    - "4 × 5"
+  answer: 2
+  explanation: "5 rows of 4 are 20 desks. 5 × 4, 4 × 5 and 4 + 4 + 4 + 4 + 4 all make 20. 5 + 4 = 9 adds the rows to the desks in one row."
 
 - question: "In a 3×5 array (3 rows, 5 columns), there are exactly 3 items in each row."
   type: true-false
   answer: false
-  explanation: "In a 3×5 array, there are 3 rows and 5 columns. Each row contains 5 items; each column contains 3 items. So rows have 5 items each, not 3. The misconception comes from confusing the row count with the row size — '3 rows' tells you how many rows there are, not how many items are in each one."
+  explanation: "In a 3×5 array, there are 3 rows and 5 columns. Each row contains 5 items; each column contains 3 items. So rows have 5 items each, not 3. The words 3 rows tell how many rows there are, not how many items are in each one."
 
 - question: "You can read a rectangular array by counting rows or by counting columns, and either way gives you the same total number of items."
   type: true-false
   answer: true
-  explanation: "This is the visual proof of commutativity. Whether you count 3 rows of 4 (reading across) or 4 columns of 3 (reading down), the total is always 12. The array is the same arrangement of dots — the total doesn't change based on which direction you count."
+  explanation: "Count 3 rows of 4 or 4 columns of 3. You count the same dots, so the total is 12 both times."
 
 - question: "How does a rectangular array prove that multiplication is commutative — that 3 × 4 equals 4 × 3?"
   type: short-answer
   answer: "An array can be read in two directions: 3 rows of 4 gives 3 × 4, and 4 columns of 3 gives 4 × 3. Because it's the same physical arrangement of objects, both calculations count the same dots. Rotating the array 90° turns a 3×4 array into a 4×3 array, but the total number of dots hasn't changed — proving the two products must be equal."
-  explanation: "The key insight is that commutativity isn't just a rule to memorize — it has a geometric explanation. The array makes it visible: you can count the same objects in two directions and always arrive at the same number. This understanding matters because it cuts the number of multiplication facts students must memorize nearly in half."
+  explanation: "You count the same dots in two directions, so you get the same number. When you know 3 × 4, you know 4 × 3 as well."
 ```
 
 ## Explainer

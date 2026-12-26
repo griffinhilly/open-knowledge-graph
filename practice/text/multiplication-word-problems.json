@@ -1,0 +1,90 @@
+{
+ "title": "Times as many and more than",
+ "intro": "Your child is learning that times as many is different from more than. The word times does not always mean multiply, and two bars can show who has more.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may be mixing up times as many and more, or who has more.",
+   "next": "Ask, \"Who has more?\" Draw a bar for each person."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may be guessing.",
+   "next": "Do one together, step by step."
+  },
+  "follows-the-word": {
+   "means": "Your child may be going by one word and not yet picturing what happens.",
+   "next": "Tell the story in your own words, or draw it."
+  },
+  "chooses-another-way": {
+   "means": "Your child may be going by the numbers only.",
+   "next": "Draw the story first, then choose."
+  }
+ },
+ "tasks": {
+  "which-sum-fits": {
+   "title": "Which sum fits?",
+   "about": "This checks whether your child can choose the sum for a story."
+  },
+  "how-many-has-ben": {
+   "title": "How many has Ben?",
+   "about": "This checks whether your child can answer comparing stories with times as many and more than."
+  },
+  "times-as-long": {
+   "title": "Times as long",
+   "materials": "You need paper, a pencil and a ruler with inches.",
+   "setup": "Your child draws a line {a} inches long.",
+   "say": "Say, \"Now draw one that is {k} times as long. Under it draw one that is {k} inches longer than the first.\" Before any drawing, ask, \"Will they be the same? Which one is longer?\" Measure both. Ask, \"How many of the first line fit into each?\" Answer: {k} times as long is {t} inches. {k} inches longer is {p} inches.",
+   "watch": [
+    {
+     "see": "Draws both alike.",
+     "means": "Your child may be reading times as long as longer by.",
+     "next": "Lay the first line end to end {k} times with a strip of paper."
+    },
+    {
+     "see": "Says that one is always longer.",
+     "means": "Your child may not have tried other numbers.",
+     "next": "Try a line of 2 inches with 2 times as long and 2 inches longer. Both give 4."
+    },
+    {
+     "see": "Explains it with copies of the first line.",
+     "means": "Your child may see what times as long means.",
+     "next": "Ask for a line half as long."
+    },
+    {
+     "see": "Gets the ends a little off.",
+     "means": "It is a slip of the hand.",
+     "next": "Pass over it."
+    }
+   ]
+  },
+  "one-bar-four-bars": {
+   "title": "One box, many boxes",
+   "materials": "You need paper and a pencil.",
+   "setup": "Draw one box with {a} in it for Mia. Under it draw {k} boxes like that in a row for Tom.",
+   "say": "Say, \"Tell me a story that fits.\" Then ask three different questions about it, and your child answers them. Many stories fit. Tom has {k} × {a} = {t}. Tom has {d} more than Mia. Together they have {s}.",
+   "watch": [
+    {
+     "see": "Says Tom has {k} more.",
+     "means": "Your child may be counting the boxes, not what is in them.",
+     "next": "Ask, \"How much is in one box?\""
+    },
+    {
+     "see": "Finds only the first question.",
+     "means": "Your child may think each picture has one answer.",
+     "next": "Ask, \"What about both together? What about the difference?\""
+    },
+    {
+     "see": "Tells it the other way: Mia has one part of what Tom has.",
+     "means": "That is just as right.",
+     "next": "Ask, \"Then how do you find what Mia has, if you know Tom?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "who": "How many does Ben have? Tap one. Then tap the check mark.",
+  "who.times": "Ben has as many groups of the first number as the story says, so multiply.",
+  "who.more": "More tells how much must be added. Nothing is multiplied.",
+  "who.back": "Ana has the larger amount. Ben has one part of it, so divide.",
+  "who.less": "Ana is the one with more, so Ben has that many fewer: take away."
+ }
+}

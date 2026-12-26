@@ -17,28 +17,39 @@ status: validated
 # Line Symmetry in Shapes
 
 ## Core Idea
-A shape has line symmetry if it can be folded along a line so both halves match exactly. Some shapes have multiple lines of symmetry. Squares have 4, rectangles have 2, circles have infinite.
+A shape has a line of symmetry if you can fold it on that line and both halves lie right on each other. Some shapes have no such line, and some have one or more. A rectangle has 2, a square 4 and a triangle with three equal sides 3. In a circle every line through the middle works, so you never come to an end.
 
 ## How It's Best Learned
-Have the learner trace each shape onto thin paper, fold the tracing along a proposed line, and hold it up to a window to see whether the edges overlap. Work through shapes in an order that adds lines: scalene triangle (0), isosceles triangle (1), rectangle (2), equilateral triangle (3), square (4). Finish with a paper circle, where every fold through the center works.
+1. Draw a shape on thin paper and cut it out sitting down, with blunt scissors. Put them away after.
+2. Guess: how many folds will work?
+3. Fold. Do all edges and corners meet? If yes, draw the fold with a pencil.
+4. Open it, turn it and try the next fold: up and down, across, from corner to corner.
+
+Go in this order: a triangle with three different sides, one with two equal sides, a rectangle, a triangle with three equal sides, a square.
+
+Write the sides on each shape and how many lines you found. What do you notice?
+
+Last comes a circle. Can you find a fold through the middle that does not work?
+
+Stuck? Lay the folded shape on dark paper. You see what sticks out.
 
 ## Common Misconceptions
-- A shape with more sides has more lines of symmetry. (A rectangle that is not a square has 4 sides and 2 lines of symmetry, while an equilateral triangle has 3 sides and 3 lines.)
-- If a shape has one line of symmetry, it must have a second one crossing it. (An isosceles triangle that is not equilateral has exactly one line of symmetry.)
+- A shape with more sides has more lines of symmetry. (A rectangle that is not a square has 4 sides and 2 lines of symmetry, while a triangle with three equal sides has 3 lines.)
+- If a shape has one line of symmetry, it must have a second one crossing it. (A triangle with just two equal sides has only one.)
 - A circle has a set number of lines of symmetry, such as 4 or 8. (Every line through the center of a circle is a line of symmetry, so there are infinitely many.)
 
 ## Questions
 
 ```yaml
-- question: "A student tries to fold a non-square rectangle along its diagonal. The two halves don't match. Why not?"
+- question: "You fold a rectangle, 3 inches by 7, from corner to corner. The halves do not meet. Why?"
   type: multiple-choice
   options:
-    - "The student didn't fold precisely enough — a diagonal fold always works for rectangles"
-    - "A rectangle's length and width are different, so folding corner-to-corner lands a short side on a long side"
-    - "Rectangles have no lines of symmetry at all"
-    - "Diagonal folds only work for triangles and circles, never for quadrilaterals"
+    - "The fold was not made carefully enough; it always works"
+    - "A short side comes to lie on a long side"
+    - "A rectangle has no line of symmetry at all"
+    - "The two halves do not have the same size"
   answer: 1
-  explanation: "A diagonal cuts a rectangle into two right triangles of the same size, but folding along the diagonal does not lay one exactly on the other. Because the rectangle's length ≠ width, the fold lands a short side on a long side, so corners stick out. Compare this to a square: because all sides are equal, the diagonal fold lands each side on a side of the same length, and the halves match perfectly. A diagonal fold works only when the sides it brings together are equal."
+  explanation: "Both halves are the same size, but 3 inches and 7 inches cannot cover each other. In a square all sides are equal, so there it works."
 
 - question: "A shape has 4 equal sides and 4 right angles. How many lines of symmetry does it have?"
   type: multiple-choice
@@ -68,10 +79,14 @@ Have the learner trace each shape onto thin paper, fold the tracing along a prop
 
 ## Explainer
 
-You already know what a **line of symmetry** is: it's the fold line that cuts a shape into two mirror-image halves. Now the question is: how many such lines can a shape have? The answer depends entirely on the shape's structure, and exploring different shapes reveals some satisfying patterns.
+Fold a paper shape. If both halves lie right on each other, the fold is a line of symmetry. How many such lines can a shape have? Look at its sides.
 
-Start with the simplest case: a rectangle that is not a square. You can fold it top-to-bottom (a horizontal line through the middle) or left-to-right (a vertical line through the middle), and both halves will match. But try folding it corner-to-corner diagonally — the halves won't match because the rectangle is longer in one direction than the other. So a rectangle has exactly **2 lines of symmetry**.
+A triangle with three different sides, 3, 4 and 5, has none, because no side can lie on another. A triangle with two equal sides, 5, 5 and 8, has one: one fold brings them together.
 
-A square is different. Because all four sides are equal, the diagonal fold works too: folding corner-to-corner produces two matching right triangles. A square has 4 lines of symmetry: horizontal, vertical, and both diagonals. The more equal and regular a shape is, the more lines of symmetry it tends to have.
+A rectangle, 3 by 7, has two. Fold it up and down, or across. From corner to corner does not work: both halves are the same size, but corners stick out. A square has those two folds and both folds from corner to corner, so four. A triangle with three equal sides has three.
 
-At the extreme is the circle, which has **infinite lines of symmetry** — any diameter divides it into two identical halves. This is because every point on a circle is exactly the same distance from the center, so any fold through the center works. Some shapes, like a scalene triangle (all sides different), have zero lines of symmetry. The number of lines of symmetry is a property that captures something deep about a shape's regularity: the more symmetrical a shape, the more ways it can be folded onto itself.
+Do more sides mean more lines? No. The rectangle has four sides and only two lines. Only if all sides and all corners are equal are there as many lines as sides: five sides, five lines.
+
+A kite has one, which runs between the equal sides. A leaning shape with two long and two short sides has none. If all four sides are equal, it has two, from corner to corner.
+
+In a circle each fold through the middle works. However many you draw, there is always one more.

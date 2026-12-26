@@ -1,0 +1,140 @@
+{
+ "title": "Motors and movement",
+ "intro": "Your child is learning that an electric motor spins, and that other parts change the spin into the move a job needs.",
+ "errors": {
+  "mixes-the-moves": {
+   "means": "Both look straight, so your child may mix up to and fro with a straight way.",
+   "next": "Ask, \"Does it come back again and again by itself?\""
+  },
+  "only-round": {
+   "means": "The shaft only goes round, so your child may think a motor can only make things go round.",
+   "next": "Ask, \"What does the wiper do, and what sits in between?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and work it out again, slowly."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "gear-the-wrong-way": {
+   "means": "Large looks fast, so your child may think the large gear turns faster.",
+   "next": "Ask, \"How many times does the small one go round until the large one is round once?\""
+  },
+  "more-of-both": {
+   "means": "A better gear sounds possible, so your child may want more speed and more force at once.",
+   "next": "Ask, \"What gets worse when this gets better?\""
+  },
+  "leaves-it-stuck": {
+   "means": "Nothing seems to happen, so your child may leave a stuck motor switched on.",
+   "next": "Say, \"It gets hot. A grown-up switches it off.\""
+  },
+  "motor-makes-energy": {
+   "means": "The motor is the lively part, so your child may think it makes the energy.",
+   "next": "Ask, \"What goes in through the wires?\""
+  },
+  "engine-is-the-same": {
+   "means": "Both are called motor, so your child may take a gasoline engine for an electric motor.",
+   "next": "Ask, \"What does it take in, fuel or current?\""
+  }
+ },
+ "tasks": {
+  "what-move-comes-out": {
+   "title": "What move comes out?",
+   "about": "This checks whether your child can tell what kind of move comes out of a machine with a motor."
+  },
+  "how-often-does-the-wheel-turn": {
+   "title": "How often does it turn?",
+   "about": "This checks whether your child can work out how often a wheel gear turns."
+  },
+  "motor-riddles": {
+   "title": "Motor riddles",
+   "about": "This checks whether your child can explain what gears, cranks and motors do."
+  },
+  "a-bump-that-lifts": {
+   "title": "A bump that lifts",
+   "materials": "Stiff cardboard as big as a hand for the disc, an unsharpened round pencil as the shaft, a cardboard strip as wide as a thumb and as long as a hand, and tape.",
+   "setup": "The disc: {cam}. You make the hole with a pointed tool, push the pencil through and tape it so that both turn together. Your child holds the pencil level with both hands and turns it: your child is the motor. You hold the strip loosely upright, with its lower end on the rim of the disc.",
+   "say": "Ask, \"What will the strip do in one turn?\" Your child turns slowly, one full round. Usual result: {r}. Ask, \"The pencil only spins. Where does the up and down come from?\" Draw a dancer on the strip. Ask, \"Which disc would you need for two hops in each turn?\"",
+   "watch": [
+    {
+     "see": "Says the strip is up where the rim is far from the shaft.",
+     "means": "Your child has found the rule.",
+     "next": "Ask, \"Can you draw the disc for one long rest and one quick hop?\""
+    },
+    {
+     "see": "Turns and watches only the hand.",
+     "means": "The spin takes all the attention.",
+     "next": "Ask, \"Watch the strip. When is it highest?\""
+    },
+    {
+     "see": "The disc slips on the pencil.",
+     "means": "The join is too loose.",
+     "next": "Add tape. Ask, \"What would a real machine do about that?\""
+    },
+    {
+     "see": "The strip slides off the rim.",
+     "means": "Cardboard is thin.",
+     "next": "Hold it more upright, or fold its end into a small foot."
+    }
+   ],
+   "safety": "You alone make the holes. Your child is the motor: use no real motor and no battery. Tape and card scraps are a choking risk for a child under 3 or one who mouths things, so keep them from a child who puts things in the mouth."
+  },
+  "from-spin-to-job": {
+   "title": "From spin to job",
+   "materials": "Paper and a pencil.",
+   "setup": "The job: {job}.",
+   "say": "Your child draws the motor at the left and the job at the right. Then they ask, \"Too fast? Too weak? Wrong kind of move?\" and draw what must sit in between. You are the motor and spin your finger. Follow the drawing and say what each part does to the spin. For you: {ans}. Ask, \"What happens if the last part gets stuck? Who switches off?\"",
+   "watch": [
+    {
+     "see": "Asks which move the job needs.",
+     "means": "Your child starts at the right end.",
+     "next": "Ask, \"How often in a minute?\""
+    },
+    {
+     "see": "Joins the motor straight to the job.",
+     "means": "It is the shortest way.",
+     "next": "Spin your finger very fast and ask, \"Would the bear like that?\""
+    },
+    {
+     "see": "Draws two motors.",
+     "means": "That works too.",
+     "next": "Ask, \"Could one do both jobs?\""
+    }
+   ],
+   "safety": "This is drawing only: no motor is opened or built in. Hair, fingers and cords stay away from anything that spins."
+  }
+ },
+ "lines": {
+  "mov": "A motor spins inside. What does this part do? Tap one. Then tap the check mark.",
+  "mov.r": "The spin is passed on as spin.",
+  "mov.t": "A crank or a bump turns the spin into to and fro.",
+  "mov.l": "Wheels, a belt, a drum or a screw turn the spin into a way along.",
+  "gmo": "How many times does the wheel gear turn? Tap one. Then tap the check mark.",
+  "gmo.why": "Find how many times the small gear fits into the large one, and divide the turns by that.",
+  "mot.hill": "Which change of gears helps? Tap one. Then tap the check mark.",
+  "mot.hill.why": "It turns slower, but it is stronger.",
+  "mot.both": "What do you tell him? Tap one. Then tap the check mark.",
+  "mot.both.why": "What you gain in force you pay in speed.",
+  "mot.stuck": "What is right? Tap one. Then tap the check mark.",
+  "mot.stuck.why": "A stuck motor gets hot fast.",
+  "mot.rev": "What does the car do? Tap one. Then tap the check mark.",
+  "mot.rev.why": "With the current the other way round, the spin goes the other way round.",
+  "mot.wip": "What sits in between? Tap one. Then tap the check mark.",
+  "mot.wip.why": "The crank turns round, and the rod turns that into to and fro.",
+  "mot.gen": "What has the motor become? Tap one. Then tap the check mark.",
+  "mot.gen.why": "Motion goes in and electrical energy comes out.",
+  "mot.car": "What is the main difference? Tap one. Then tap the check mark.",
+  "mot.car.why": "An engine burns fuel, and a motor needs current.",
+  "mot.buzz": "Why does the phone shake? Tap one. Then tap the check mark.",
+  "mot.buzz.why": "A balanced weight would hardly be felt.",
+  "mot.warm": "Where does that warmth come from? Tap one. Then tap the check mark.",
+  "mot.warm.why": "Not all of the energy turns into motion.",
+  "mot.gear": "What is true for the wheel? Tap one. Then tap the check mark.",
+  "mot.gear.why": "The motor must go round 3 times for one turn of the wheel."
+ },
+ "words": {
+  "You spin the shaft of a small motor by hand. A tiny meter at its wires moves.": "In a story, somebody spins a motor’s shaft. A tiny meter moves."
+ }
+}

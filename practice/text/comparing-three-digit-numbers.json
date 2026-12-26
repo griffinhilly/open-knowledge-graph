@@ -1,0 +1,226 @@
+{
+ "title": "Which number is larger?",
+ "intro": "Your child is learning to compare numbers from the left: the first place that differs decides. The wide end of the sign opens toward the larger number.",
+ "errors": {
+  "misses-equal": {
+   "means": "Your child puts < or > between equal numbers. Your child may expect a larger one every time.",
+   "next": "Compare place by place and ask, \"Does any differ?\""
+  },
+  "calls-them-equal": {
+   "means": "Your child says that different numbers are equal. Your child may see the same digits or the same hundreds and stop.",
+   "next": "Compare every place from the left."
+  },
+  "sign-the-other-way": {
+   "means": "Your child has the sign the wrong way round. Your child may be mixing up the sign or the numbers.",
+   "next": "Ask, \"Which number is larger?\" Then ask, \"Where is the wide end?\""
+  },
+  "looks-too-far-left": {
+   "means": "Your child names a place where both are the same. Your child may stop at the first place without comparing.",
+   "next": "Read both digits in that place aloud and ask, \"Do they differ?\""
+  },
+  "looks-too-far-right": {
+   "means": "Your child names a later place, though an earlier one differs already. Your child may think that every digit has to be compared.",
+   "next": "Start at the left and ask, \"Which is the first place that differs?\""
+  },
+  "sees-a-difference-that-is-not-there": {
+   "means": "Your child names a place although both numbers are equal. Your child may not expect equal numbers.",
+   "next": "Write the numbers one under the other."
+  },
+  "decides-too-soon": {
+   "means": "Your child picks one although either could be larger. Your child may fill the hidden place with a digit in mind.",
+   "next": "Put the smallest digit and then the largest into each hidden place and ask, \"Does the answer change?\""
+  },
+  "picks-the-smaller-one": {
+   "means": "Your child picks the smaller number. Your child may go by a digit further right, or by the largest digit in sight.",
+   "next": "Write both one under the other and begin at the hundreds."
+  },
+  "thinks-every-digit-is-needed": {
+   "means": "Your child says that one cannot tell, though one can. Your child may think that hidden digits always matter.",
+   "next": "Put the smallest digit and then the largest into each hidden place and ask, \"Does the answer change?\""
+  }
+ },
+ "tasks": {
+  "which-sign": {
+   "title": "Which sign?",
+   "about": "This checks whether your child can put the right sign between two numbers."
+  },
+  "which-place-decides": {
+   "title": "Which place decides?",
+   "about": "This checks whether your child can name the place that decides."
+  },
+  "some-digits-are-hidden": {
+   "title": "Hidden digits",
+   "about": "This checks whether your child can decide with digits missing, or see that it cannot be decided."
+  },
+  "three-boxes-each": {
+   "title": "Three boxes each",
+   "materials": "Ten small paper cards with the digits 0 to 9, with a line under each to show which way up. Paper and pencil.",
+   "setup": "Each of you draws three boxes in a row for hundreds, tens and ones. Lay the cards face down. Say the rule: {r}.",
+   "say": "Turn over one card. Each of you writes the digit into one of your own boxes before the next card is turned, with no changing later. After three cards, read both numbers aloud and compare. Play three rounds. Ask, \"Where did you put a large digit, and where a small one? Why?\" Then ask, \"{q}\" A good plan: {b}.",
+   "watch": [
+    {
+     "see": "Thinks about which digits may still come.",
+     "means": "Your child plans with places and chances.",
+     "next": "Ask, \"Would you do the same with the last card?\""
+    },
+    {
+     "see": "Fills the boxes from left to right.",
+     "means": "Your child may not see that the hundreds count most.",
+     "next": "Ask, \"Which box would you give away last?\""
+    },
+    {
+     "see": "Gets the same number as you.",
+     "means": "You both wrote the same digits in the same places. It is a tie.",
+     "next": "Write the equals sign between the numbers."
+    },
+    {
+     "see": "Is sad about bad luck.",
+     "means": "The cards decide part of it.",
+     "next": "Say, \"The plan is what counts.\" Ask, \"Which choice was a good one?\""
+    }
+   ],
+   "safety": "Paper cards are small pieces: a choking risk for a child under 3 or one who mouths things. Count them out and back in.",
+   "values": {
+    "you draw a 5 first: where does it go?": "You draw a 5 first. Where does it go?",
+    "you draw a 0 first: where does it go?": "You draw a 0 first. Where does it go?",
+    "which is nearer to 500: 489 or 520?": "Which is nearer to 500: 489 or 520?",
+    "the smallest number wins; 0 may not stand in front; if only the front box is free and the 0 comes, turn over another card": "the smallest number wins, and 0 may not stand in front. If only the front box is free and the 0 comes, turn over another card",
+    "a large digit goes into the hundreds, a small one into the ones, a middle one such as 5 into the tens": "a large digit goes into the hundreds, a small one into the ones, and a middle one such as 5 into the tens",
+    "a small digit goes into the hundreds, a large one into the ones, the 0 into the tens": "a small digit goes into the hundreds, a large one into the ones, and the 0 into the tens",
+    "4 or 5 goes into the hundreds; after a 4 you want a 9 in the tens, after a 5 a 0; 489 is nearer, 11 away, 520 is 20 away": "4 or 5 goes into the hundreds. After a 4 you want a 9 in the tens, and after a 5 a 0. Here 489 is nearer, 11 away, and 520 is 20 away"
+   }
+  },
+  "answer-the-claim": {
+   "title": "Is that right?",
+   "materials": "Paper and pencil.",
+   "setup": "Read this out: \"Somebody says: {c}.\"",
+   "say": "Ask, \"Is that right? What do you say to this person?\" Your child explains with a drawing, blocks or a number line. Answer: {a}. The reason: {g}. Then ask, \"{q}\" Answer: {z}.",
+   "watch": [
+    {
+     "see": "Gives a reason with hundreds and tens.",
+     "means": "Your child may know why the left place decides.",
+     "next": "Ask, \"Does it work the same way with four digits?\""
+    },
+    {
+     "see": "Gives only the rule: start at the left.",
+     "means": "Your child knows what to do, perhaps not why.",
+     "next": "Ask, \"Why not at the right?\""
+    },
+    {
+     "see": "Agrees with every claim.",
+     "means": "Your child may trust what sounds sure.",
+     "next": "Say, \"Draw both numbers with squares and strips.\""
+    },
+    {
+     "see": "Says no to every claim.",
+     "means": "Your child may expect a slip each time.",
+     "next": "Ask, \"What is right in it?\""
+    }
+   ],
+   "values": {
+    "572 is more than 568, because 7 is more than 6; and I did not look at the ones": "572 is more than 568, because 7 is more than 6. And I did not look at the ones",
+    "what is one more than 299?": "What is one more than 299?",
+    "how many tens are in 120?": "How many tens are in 120?",
+    "how much more is 460?": "How much more is 460?",
+    "when would you need the ones?": "When would you need the ones?"
+   }
+  }
+ },
+ "lines": {
+  "place": "What tells you which one is larger? Tap one. Then tap the check mark.",
+  "place.n01": "The hundreds differ: 8 and 9. So 930 is more.",
+  "place.n02": "The hundreds differ: 4 and 3. So 446 is more.",
+  "place.n03": "The hundreds are the same. The tens differ: 4 and 3. So 542 is more.",
+  "place.n04": "Every place is the same: 471 = 471.",
+  "place.n05": "The hundreds are the same and the tens are the same. The ones differ: 5 and 8. So 728 is more.",
+  "place.n06": "The hundreds differ: 5 and 4. So 515 is more.",
+  "place.n07": "The hundreds are the same. The tens differ: 4 and 2. So 441 is more.",
+  "place.n08": "The hundreds are the same. The tens differ: 3 and 0. So 931 is more.",
+  "place.n09": "The hundreds are the same and the tens are the same. The ones differ: 4 and 7. So 797 is more.",
+  "place.n10": "Every place is the same: 828 = 828.",
+  "place.n11": "The hundreds are the same and the tens are the same. The ones differ: 0 and 1. So 131 is more.",
+  "place.n12": "The hundreds differ: 4 and 1. So 408 is more.",
+  "place.n13": "The hundreds differ: 6 and 5. So 607 is more.",
+  "place.n14": "The hundreds differ: 9 and 7. So 940 is more.",
+  "place.n15": "Every place is the same: 456 = 456.",
+  "place.n16": "The hundreds differ: 7 and 9. So 949 is more.",
+  "place.n17": "The hundreds are the same. The tens differ: 6 and 4. So 661 is more.",
+  "place.n18": "The hundreds are the same and the tens are the same. The ones differ: 1 and 5. So 865 is more.",
+  "place.n19": "The hundreds are the same. The tens differ: 8 and 4. So 888 is more.",
+  "place.n20": "Every place is the same: 498 = 498.",
+  "place.n21": "The hundreds are the same and the tens are the same. The ones differ: 8 and 4. So 668 is more.",
+  "place.n22": "The hundreds are the same. The tens differ: 6 and 3. So 460 is more.",
+  "place.n23": "Every place is the same: 385 = 385.",
+  "place.n24": "The hundreds are the same. The tens differ: 8 and 7. So 887 is more.",
+  "place.n25": "Every place is the same: 319 = 319.",
+  "place.n26": "Every place is the same: 251 = 251.",
+  "place.n27": "The hundreds are the same and the tens are the same. The ones differ: 8 and 4. So 308 is more.",
+  "place.n28": "Every place is the same: 322 = 322.",
+  "place.n29": "The hundreds are the same. The tens differ: 8 and 5. So 184 is more.",
+  "place.n30": "The hundreds are the same and the tens are the same. The ones differ: 0 and 2. So 772 is more.",
+  "place.n31": "The hundreds are the same and the tens are the same. The ones differ: 7 and 8. So 428 is more.",
+  "place.n32": "The hundreds are the same. The tens differ: 1 and 5. So 358 is more.",
+  "place.n33": "The hundreds are the same. The tens differ: 2 and 0. So 620 is more.",
+  "place.n34": "The hundreds are the same and the tens are the same. The ones differ: 7 and 8. So 168 is more.",
+  "place.n35": "The hundreds differ: 2 and 3. So 329 is more.",
+  "place.n36": "The hundreds are the same. The tens differ: 1 and 3. So 434 is more.",
+  "place.n37": "The hundreds are the same and the tens are the same. The ones differ: 3 and 5. So 545 is more.",
+  "place.n38": "The hundreds differ: 1 and 5. So 541 is more.",
+  "place.n39": "Every place is the same: 358 = 358.",
+  "place.n40": "Every place is the same: 582 = 582.",
+  "place.n41": "The hundreds are the same and the tens are the same. The ones differ: 9 and 5. So 789 is more.",
+  "place.n42": "The hundreds are the same and the tens are the same. The ones differ: 9 and 7. So 459 is more.",
+  "place.n43": "The hundreds are the same. The tens differ: 3 and 7. So 275 is more.",
+  "place.n44": "The hundreds differ: 1 and 3. So 306 is more.",
+  "place.n45": "Every place is the same: 329 = 329.",
+  "place.n46": "Every place is the same: 487 = 487.",
+  "place.n47": "The hundreds differ: 1 and 5. So 553 is more.",
+  "place.n48": "The hundreds differ: 6 and 2. So 642 is more.",
+  "hidden": "Each box hides one digit. Can you tell which is larger? Tap one. Then tap the check mark.",
+  "hidden.n01": "49▢ is from 490 to 499. All of these are more than 355.",
+  "hidden.n02": "75▢ is from 750 to 759. All of these are less than 796.",
+  "hidden.n03": "67▢ is from 670 to 679. 64▢ is from 640 to 649. The first is larger every time.",
+  "hidden.n04": "50▢ is from 500 to 509. All of these are less than 559.",
+  "hidden.n05": "62▢ is from 620 to 629. All of these are more than 606.",
+  "hidden.n06": "7▢▢ is from 700 to 799. 7▢8 is from 708 to 798. Either one can be larger.",
+  "hidden.n07": "28▢ is from 280 to 289. All of these are more than 212.",
+  "hidden.n08": "75▢ is from 750 to 759. All of these are less than 790.",
+  "hidden.n09": "67▢ is from 670 to 679. All of these are less than 686.",
+  "hidden.n10": "3▢1 is from 301 to 391. All of these are more than 262.",
+  "hidden.n11": "49▢ is from 490 to 499. All of these are less than 583.",
+  "hidden.n12": "Both are from 190 to 199. Either one can be larger.",
+  "hidden.n13": "69▢ is from 690 to 699. 6▢▢ is from 600 to 699. Either one can be larger.",
+  "hidden.n14": "1▢6 is from 106 to 196. All of these are less than 554.",
+  "hidden.n15": "52▢ is from 520 to 529. All of these are less than 533.",
+  "hidden.n16": "1▢▢ is from 100 to 199. Some of these are less than 162, some are more.",
+  "hidden.n17": "3▢5 is from 305 to 395. All of these are more than 298.",
+  "hidden.n18": "8▢▢ is from 800 to 899. 39▢ is from 390 to 399. The first is larger every time.",
+  "hidden.n19": "6▢3 is from 603 to 693. All of these are more than 408.",
+  "hidden.n20": "65▢ is from 650 to 659. All of these are more than 581.",
+  "hidden.n21": "5▢▢ is from 500 to 599. Some of these are less than 561, some are more.",
+  "hidden.n22": "1▢6 is from 106 to 196. All of these are less than 599.",
+  "hidden.n23": "33▢ is from 330 to 339. All of these are less than 364.",
+  "hidden.n24": "37▢ is from 370 to 379. All of these are less than 388.",
+  "hidden.n25": "▢0▢ is from 100 to 909. 9▢7 is from 907 to 997. Either one can be larger.",
+  "hidden.n26": "Both are from 700 to 799. Either one can be larger.",
+  "hidden.n27": "▢7▢ is from 170 to 979. 6▢4 is from 604 to 694. Either one can be larger.",
+  "hidden.n28": "44▢ is from 440 to 449. All of these are more than 406.",
+  "hidden.n29": "37▢ is from 370 to 379. All of these are less than 642.",
+  "hidden.n30": "42▢ is from 420 to 429. All of these are less than 499.",
+  "hidden.n31": "98▢ is from 980 to 989. All of these are more than 957.",
+  "hidden.n32": "8▢▢ is from 800 to 899. Some of these are less than 891, some are more.",
+  "hidden.n33": "8▢8 is from 808 to 898. Some of these are less than 836, some are more.",
+  "hidden.n34": "7▢▢ is from 700 to 799. Some of these are less than 719, some are more.",
+  "hidden.n35": "Both are from 720 to 729. Either one can be larger.",
+  "hidden.n36": "4▢9 is from 409 to 499. ▢65 is from 165 to 965. Either one can be larger.",
+  "hidden.n37": "69▢ is from 690 to 699. 8▢▢ is from 800 to 899. The second is larger every time.",
+  "hidden.n38": "31▢ is from 310 to 319. All of these are less than 335.",
+  "hidden.n39": "5▢▢ is from 500 to 599. All of these are more than 406.",
+  "hidden.n40": "52▢ is from 520 to 529. All of these are more than 117.",
+  "hidden.n41": "69▢ is from 690 to 699. All of these are less than 899.",
+  "hidden.n42": "46▢ is from 460 to 469. All of these are less than 493.",
+  "hidden.n43": "3▢9 is from 309 to 399. All of these are more than 304.",
+  "hidden.n44": "Both are from 300 to 399. Either one can be larger.",
+  "hidden.n45": "8▢▢ is from 800 to 899. ▢5▢ is from 150 to 959. Either one can be larger."
+ }
+}

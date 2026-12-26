@@ -28,60 +28,78 @@ status: validated
 # Complex and Compound-Complex Sentences
 
 ## Core Idea
-A complex sentence combines one independent clause with one or more dependent clauses, allowing writers to signal hierarchy between ideas (the main idea in the independent clause, supporting or qualifying ideas in dependent clauses). A compound-complex sentence contains at least two independent clauses and one dependent clause. These sentence types provide the range and sophistication needed for expository and analytical writing.
+A main part can stand alone: we stayed in. A leaning part cannot: because it rained. Its first word makes it wait, and that word tells how the two belong together. A complex sentence has one main part and at least one leaning part: because it rained, we stayed in. A compound-complex sentence has two main parts and at least one leaning part: because it rained, we stayed in, and Dad made soup.
 
 ## How It's Best Learned
-Diagram or label clauses by type within longer published sentences. Then combine sets of simple sentences into complex structures, choosing which idea to subordinate and which to emphasize in the main clause.
+1. Write short parts on strips: it rained, we stayed in, Dad made soup.
+2. Write hinge words on slips: because, although, when, if, until, and, but, so.
+3. Join two strips and read them aloud. Which part leans?
+4. Put the leaning part first, with a comma after it. Then put it last, with no comma.
+5. Swap the word: use although for because. How must the end change?
+6. Join three strips.
+7. Find a sentence with a leaning part in a book, and cover that part. Read what is left.
+
+Stuck? Take away the first word of a part. Can the part stand alone now? Then it was leaning.
 
 ## Common Misconceptions
-- Treating all multi-clause sentences as equally 'complex,' ignoring the independent/dependent distinction.
-- Over-using subordination so that readers lose track of the main idea.
+- The wrong idea: a long sentence is a complex one. Right: count the parts, not the words.
+- The wrong idea: because of the rain is a leaning part. Right: it has no verb, so it is only a phrase.
+- The wrong idea: each and makes a new part. Right: Ana and Ben sang has one main part.
+- The wrong idea: although and because are alike. Right: because gives a reason, and although gives a surprise.
+- The wrong idea: a sentence must not begin with because. Right: it may, if the main part follows.
+- The wrong idea: more leaning parts make a sentence better. Right: too many hide the main point.
 
 ## Questions
 
 ```yaml
-- question: "A student wants to write a sentence emphasizing that the project was finished on time, even though the team faced obstacles. Which version best achieves this?"
+- question: "Which sentence has one main part and one part that leans on it?"
   type: multiple-choice
   options:
-    - "The team finished the project on time, although they faced many obstacles."
-    - "Although the team finished the project on time, they faced many obstacles."
-    - "The team faced obstacles, and they finished the project on time."
-    - "Because the team finished on time, they faced obstacles."
-  answer: 0
-  explanation: "Option A places 'finished on time' in the independent clause (main position) and treats the obstacles as background via 'although' — exactly the emphasis requested. Option B reverses the emphasis, foregrounding obstacles. Option C uses coordination ('and'), which treats both ideas as equal rather than establishing hierarchy. Option D misuses 'because,' claiming the on-time finish caused the obstacles."
+    - "The bell rang, and we ran out to the yard."
+    - "We ran out to the yard when the bell rang."
+    - "After the loud bell we ran out to the yard."
+    - "We ran out, but the bell had not rung yet."
+  answer: 1
+  explanation: "We ran out to the yard can stand alone. When the bell rang waits for it. After the loud bell has no verb, so it is only a phrase."
 
-- question: "Which sentence uses a subordinating conjunction to correctly signal a cause-and-effect relationship?"
+- question: "Which sentence says that the studying was the reason?"
   type: multiple-choice
   options:
-    - "She studied every night, and she passed the exam."
-    - "She studied every night, although she passed the exam."
-    - "Because she studied every night, she passed the exam."
-    - "She passed the exam while she studied every night."
+    - "She studied every night, and she passed the test."
+    - "She studied every night, although she passed the test."
+    - "Because she studied every night, she passed the test."
+    - "She studied every night until the day when she passed the test."
   answer: 2
-  explanation: "'Because' explicitly marks causation: the studying is presented as the cause of the passing. Option A uses 'and' (coordination), which only sequences events without claiming one caused the other. Option B uses 'although,' which signals concession — implying some conflict between studying and passing, which is illogical here. Option D uses 'while,' which signals simultaneity, not causation."
+  explanation: "Because gives a reason. And only puts two things side by side. Although shows a surprise. Until gives a time."
 
-- question: "The sentence 'Although she was exhausted, she finished the report' emphasizes that she finished the report."
-  type: true-false
-  answer: true
-  explanation: "The main claim — the independent clause — is 'she finished the report.' The exhaustion is placed in the dependent clause as background context, a concession introduced by 'although.' The sentence says: the finishing is the main story; the exhaustion is acknowledged but subordinated. To emphasize the exhaustion instead, you would write: 'She was exhausted, although she finished the report.'"
-
-- question: "A complex sentence is simply a longer compound sentence with more ideas joined by 'and' or 'but.'"
+- question: "'Although it was late' is a whole sentence."
   type: true-false
   answer: false
-  explanation: "A complex sentence uses a subordinating conjunction (because, although, when, if, since, etc.) to join an independent clause with a dependent clause — the two are unequal partners. A compound sentence joins two independent clauses of equal status with coordinating conjunctions like 'and' or 'but.' The distinction is about logical hierarchy between ideas, not length."
+  explanation: "It has a subject and a verb, but although makes it wait. What happened? Although it was late, we played one more game."
 
-- question: "Why is choosing which idea to put in the dependent clause a meaning decision rather than just a stylistic one? Give an example."
+- question: "A complex sentence is just a long sentence with and or but in it."
+  type: true-false
+  answer: false
+  explanation: "Length does not count. One part must lean on the other. We left when it rained is short and complex. It rained, and we left is compound."
+
+- question: "Finish both and say what changed: 'Because the soup was hot, ...' and 'Although the soup was hot, ...'."
   type: short-answer
-  answer: "The independent clause carries the main claim; the dependent clause is background. Putting an idea in the dependent clause signals it is secondary. For example: 'Because the road was icy, she drove slowly' (driving slowly is the main fact; the ice explains it) versus 'Although the road was icy, she drove quickly' (the risky driving is the main point; the ice is acknowledged). Same facts, opposite emphasis and logical relationship."
-  explanation: "This is the core skill of complex sentences: subordination is a logical tool, not decoration. Students who use subordinating conjunctions randomly produce ambiguous or contradictory sentences — 'because' claims causation, 'although' claims concession, and choosing the wrong one changes the meaning of the sentence entirely."
+  answer: "For example: Because the soup was hot, we waited. Although the soup was hot, Omar ate it at once."
+  explanation: "Because promises what came of it. Although promises a surprise. So the ends must differ."
 ```
 
 ## Explainer
 
-You already know two building blocks: the independent clause (a complete thought that can stand alone, as in compound sentences) and the dependent clause (a subordinate unit that can't stand alone). A **complex sentence** combines exactly one independent clause with one or more dependent clauses. The key structural insight is that the two clause types are not equal partners — the independent clause carries the main idea, and the dependent clause qualifies, conditions, or contextualizes it. This grammatical hierarchy maps directly onto logical hierarchy: what you put in the dependent clause is what you're treating as background or supporting information.
+A **main part** has a subject and a verb and can stand alone: *the owl called*. A **leaning part** has both too, but its first word makes it wait: *when the owl called* ... what then?
 
-The choice of which idea to subordinate is a meaning decision, not just a stylistic one. Compare "Although she was exhausted, she finished the report" with "She was exhausted, although she finished the report." Same facts, different emphasis. In the first version, the exhaustion is background and the completion is the main message. In the second, the completion is background and the exhaustion is foregrounded. The **subordinating conjunction** (although, because, when, if, since, while, unless, before, after) does double duty: it marks the clause as dependent *and* signals the logical relationship — concession with "although," causation with "because," condition with "if," time with "when." When you choose a subordinator, you're making a logical claim about how the ideas relate.
+Put one main part and one leaning part together, and you have a **complex sentence**: *When the owl called, the mice sat still.* Join two main parts with and, but, or or so, and you have a **compound sentence**: *The owl called, and the mice sat still.* Two main parts and a leaning part make a **compound-complex sentence**: *When the owl called, the mice sat still, and the cat looked up.*
 
-A **compound-complex sentence** adds a second independent clause to the mix. It must have at least two independent clauses (coordinated like a compound sentence) and at least one dependent clause. "When the storm arrived, the game was canceled and spectators ran for cover." Here "when the storm arrived" is the dependent clause; the two independent clauses are joined by "and." The challenge is tracking which clauses are which so the main ideas stay clear and the sentence doesn't collapse under its own complexity.
+Each joining word makes a promise. *Because* gives a reason. *Although* gives a surprise. *If* tells what must happen first. *Unless* means if not. *When*, *before*, *after*, *while* and *until* give a time.
 
-The most important skill these sentence types develop is **subordination judgment** — deciding which ideas deserve the main clause position and which belong in a dependent clause. Inexperienced writers often string ideas together with "and" (compound structure) even when the ideas have an unequal logical relationship. If one event causes another, "because" in a complex sentence states that relationship explicitly. If one event qualifies another, "although" signals the concession. Using coordination when subordination is appropriate flattens the logic; using too much subordination buries the main point. Practice by taking a set of simple sentences and asking: which one is the main claim? That's your independent clause. The others become dependent clauses using the subordinating conjunction that best captures their logical relationship to the main idea.
+You can turn the parts around: *We stayed in because it rained. Because it rained, we stayed in.* A comma follows the leaning part when it comes first.
+
+Check for a verb. *Because of the fog* has none, so it does not count as a part.
+
+The main part often sounds more important. *Although Pip is small, he is brave.* *Although Pip is brave, he is small.*
+
+A short sentence is fine, too. Use a leaning part when it shows how two things belong together.

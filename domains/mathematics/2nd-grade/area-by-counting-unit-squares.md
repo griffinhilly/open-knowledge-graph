@@ -22,28 +22,39 @@ status: validated
 # Finding Area by Counting Unit Squares
 
 ## Core Idea
-Area is the amount of space a flat shape covers, measured in square units. By counting the unit squares that fit inside a shape, you find its area. Rectangular areas can also be found by multiplying length times width.
+Area is how much a flat shape covers. You find it by covering the shape with squares of the same size and counting them. Leave no gap, put no square on top of another and let none stick out. A larger square gives a smaller number, so say which square you used. In a rectangle the rows are all alike, so you can count row by row.
 
 ## How It's Best Learned
-Use graph paper or tiles to cover shapes. Count the squares inside. For rectangles, show how multiplying the number of rows by the number of columns gives the same answer as counting.
+1. Cut some squares of the same size out of paper, or use square notes.
+2. Your child covers a book or a tray with them: no gap, none on top of another.
+3. Count together and say what you counted: 12 squares.
+4. Lay the squares badly on purpose, with a gap or an overlap. Ask what is wrong.
+5. Cover the same thing with larger squares. Will it take more or fewer? Guess first.
+6. Draw different shapes on squared paper that all have 5 squares.
+
+Your child cuts sitting down, with blunt scissors. Put them away after.
+
+If your child is stuck, put a dot into each square while counting, so that none is counted twice.
 
 ## Common Misconceptions
-- Counting edge squares instead of interior squares.
-- Confusing area with perimeter.
-- Not covering the entire shape completely.
+- Your child leaves out the squares at the edge. Show that every square inside counts, also those at the edge.
+- Your child counts the way around. That is not the area: around a rectangle of 3 by 4 it is 14 steps, and inside there are 12 squares.
+- Your child leaves a gap or an overlap. Point out that this spoils the count, even if the counting is good.
+- Your child says a shape got larger when turned, or cut and put together in another way. It does not.
+- Your child gives a number alone. Ask which square they used: 6 large squares can cover the same as 24 small ones.
 
 ## Questions
 
 ```yaml
-- question: "A rectangle is 4 squares wide and 3 squares tall. A student counts only the squares along the outside edge and gets 14. What did the student measure?"
+- question: "A rectangle is 4 squares wide and 3 squares high. Ben walks around it with a finger and counts 14 steps. What did he find?"
   type: multiple-choice
   options:
-    - "The area — they correctly counted all the squares inside the rectangle"
-    - "The perimeter — they counted only the edge squares, missing the interior squares"
-    - "Both area and perimeter at the same time"
-    - "The volume of the rectangle"
+    - "How many squares fit inside"
+    - "How long the way around is"
+    - "How many squares lie at the edge"
+    - "How many rows and columns there are"
   answer: 1
-  explanation: "Counting only the edge squares gives the perimeter (the distance around the outside), not the area. The area of a 4×3 rectangle is 12 square units — all 12 squares inside, not just the 14 edge squares (which is actually the perimeter in square-counting terms: 4+3+4+3=14). Area measures how much surface is covered; it requires counting every unit square inside the shape, not just tracing the boundary. This perimeter/area confusion is the most common mistake at this stage."
+  explanation: "The way around is 4 and 3 and 4 and 3 steps, 14 in all. Inside there are 12 squares."
 
 - question: "A rectangle has 5 rows of unit squares and 4 columns. What is its area?"
   type: multiple-choice
@@ -73,11 +84,13 @@ Use graph paper or tiles to cover shapes. Count the squares inside. For rectangl
 
 ## Explainer
 
-You already know how to count squares inside a shape — that counting process is exactly what **area** means. Area is the answer to the question: "How many equal-sized squares fit perfectly inside this shape, with no gaps and no overlaps?" Each of those squares is called a **unit square**, and the area tells you how many of them it takes to cover the shape completely.
+How much paper does a shape cover? That is its area. To find out, cover it with squares that are all the same size and count them. One such square is called a unit square.
 
-Think about a shape drawn on graph paper. Every small square on the grid is one unit square. If you can count 12 squares inside a rectangle, the area is 12 square units. This is concrete and direct — you are literally counting the covering. The unit square is the measuring tile, just like inches are the measuring unit for length.
+There are three rules: no gap, none on top of another, none sticking out. If a rectangle has 3 rows of 4 squares, 12 tiles can fit just right. With 10 tiles there must be a gap somewhere. With 14 tiles that all stay inside, some must lie on top of others.
 
-Here is where your work with arrays connects. You have seen that an array of 3 rows and 4 columns has 3 × 4 = 12 dots. A rectangle that is 3 squares tall and 4 squares wide has exactly 3 × 4 = 12 unit squares inside it. The rows and columns of the rectangle are the same structure as the array. So instead of counting every square one by one, you can multiply **length × width** and get the same answer. For a 5-by-6 rectangle, instead of counting 30 squares, you multiply: 5 × 6 = 30.
+In a rectangle you can count by rows: 4, 8, 12. Later you will write that as 3 times 4.
 
-This is why area and multiplication grow up together. For now, both approaches — counting squares and multiplying — give the same result, and seeing that they match is the key insight. Later you will use the multiplication shortcut for bigger shapes, but the meaning is always rooted in counting unit squares.
+Now take larger squares, each as big as 4 small ones, 2 by 2. A shape of 24 small squares needs only 6 of them. The shape has not changed, so always say which squares you counted.
+
+Shapes can look very different and still cover the same. Draw 4 squares in a row, then 4 squares as a block. The way around is something else: around the row it is 10 steps, around the block 8. So ask yourself: do I cover it, or do I walk around it?
 

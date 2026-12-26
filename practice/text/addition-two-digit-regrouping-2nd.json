@@ -1,0 +1,148 @@
+{
+ "title": "Adding two-digit numbers with a new ten",
+ "intro": "Your child is learning that ten ones go over to the tens as one ten. The little number above the tens says how many new tens the ones have made.",
+ "errors": {
+  "forgets-the-new-ten": {
+   "means": "Your child's total is ten too few, such as 72 for 47 + 35. Your child may write the ones and leave the new ten out.",
+   "next": "Add only the ones. Ask, \"Is there a full ten in them? Where did it go?\""
+  },
+  "writes-both-digits": {
+   "means": "Your child writes both digits of the ones, so 47 + 35 comes out as 712. Your child may put all 12 ones in the ones place.",
+   "next": "Ask, \"How many tens are in those 12 ones?\""
+  },
+  "other-sum": {
+   "means": "Your child adds where the sign says minus, or takes away where it says plus. Your child may have read past the sign.",
+   "next": "Point to the sign and say aloud what it asks."
+  },
+  "sees-a-ten-too-soon": {
+   "means": "Your child sees a new ten where the ones make nine or fewer. Your child may be looking at the tens, or expecting a new ten every time.",
+   "next": "Cover the tens and add only the ones."
+  },
+  "misses-the-new-ten": {
+   "means": "Your child does not see that the ones make ten or more. Your child may be adding only two of the three ones.",
+   "next": "Cover the tens. Add the ones two at a time."
+  },
+  "one-ten-too-many": {
+   "means": "Your child says 2 where the ones make fewer than twenty. Your child may have added wrong, or counted three numbers as two tens.",
+   "next": "Ring ten ones and ask, \"Is there another full ten?\""
+  },
+  "thinks-it-is-always-one": {
+   "means": "Your child says 1 where the ones make twenty or more. Your child may think that the little number is always 1.",
+   "next": "Ring the full tens in the ones and ask, \"How many rings?\""
+  }
+ },
+ "tasks": {
+  "two-numbers-past-a-ten": {
+   "title": "Add past a ten",
+   "about": "This checks whether your child can add two numbers whose ones make a new ten."
+  },
+  "how-big-is-the-little-number": {
+   "title": "The little number",
+   "about": "This checks whether your child can say how many tens go over with three numbers."
+  },
+  "be-my-boss": {
+   "title": "You be the boss",
+   "materials": "Paper and pencil.",
+   "setup": "Write {a} and under it {b}, ones under ones. You hold the pencil and your child gives the orders.",
+   "say": "Say, \"I know nothing about adding. Tell me what to write, one step after the other.\" Do exactly what you hear, no more. If your child says \"carry the one\", ask, \"Where from? Where to? What is it worth?\" At the end ask, \"How can we be sure that it is right?\" Answer: {o} ones are 1 ten and {r} ones. The total is {s}.",
+   "watch": [
+    {
+     "see": "Says to write {r}, and that one ten goes over to the tens.",
+     "means": "Your child may know what the little 1 is.",
+     "next": "Ask, \"Why not write {o} there?\""
+    },
+    {
+     "see": "Gives no order for the little 1.",
+     "means": "Your child may know it by hand and not say it.",
+     "next": "Go on without it, get {w}, and ask, \"Can that be?\""
+    },
+    {
+     "see": "Lets you write {o} below the ones.",
+     "means": "Your child may not see that a place holds one digit.",
+     "next": "Read the answer aloud, {x}, and ask, \"Can it be that much?\""
+    },
+    {
+     "see": "Starts with the tens.",
+     "means": "That can work too.",
+     "next": "Do it, and see what has to be changed when the new ten comes."
+    }
+   ]
+  },
+  "how-big-can-it-get": {
+   "title": "How big can it get?",
+   "materials": "Paper and pencil.",
+   "setup": "Say, \"We add {k} numbers of two digits, one under the other.\"",
+   "say": "Ask, \"What is the most that the ones can make?\" Then ask, \"So what is the largest little number that can stand above the tens? How do you know that there is no larger one?\" Your child writes a sum that shows it. Answer: the most is {k} nines, which make {m}, so the little number is {l}. One such sum is {ex} = {s}.",
+   "watch": [
+    {
+     "see": "Takes 9 for every ones digit.",
+     "means": "Your child may see that no digit is larger than 9.",
+     "next": "Ask, \"And with one more number?\""
+    },
+    {
+     "see": "Tries sums until the number stops growing.",
+     "means": "Your child finds it too, but not why.",
+     "next": "Ask, \"Which ones digit is the largest there is?\""
+    },
+    {
+     "see": "Says that it is always 1.",
+     "means": "That is true for two numbers. With more it can be larger.",
+     "next": "Add 9 + 9 + 9 and ask, \"How many full tens?\""
+    },
+    {
+     "see": "Says 9.",
+     "means": "Your child may be thinking of the largest digit, not of the new tens.",
+     "next": "Ask, \"How many full tens are in {m}?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "little": "Add these three. How many tens go over from the ones? Tap one. Then tap the check mark.",
+  "little.n01": "9 + 5 + 8 = 22. Two full tens go over.",
+  "little.n02": "9 + 6 + 7 = 22. Two full tens go over.",
+  "little.n03": "5 + 2 + 1 = 8. No full ten, so nothing goes over.",
+  "little.n04": "8 + 6 + 9 = 23. Two full tens go over.",
+  "little.n05": "3 + 1 + 3 = 7. No full ten, so nothing goes over.",
+  "little.n06": "3 + 6 + 5 = 14. One full ten goes over.",
+  "little.n07": "7 + 5 + 3 = 15. One full ten goes over.",
+  "little.n08": "5 + 1 + 1 = 7. No full ten, so nothing goes over.",
+  "little.n09": "3 + 4 + 1 = 8. No full ten, so nothing goes over.",
+  "little.n10": "4 + 3 + 2 = 9. No full ten, so nothing goes over.",
+  "little.n11": "4 + 1 + 2 = 7. No full ten, so nothing goes over.",
+  "little.n12": "1 + 4 + 3 = 8. No full ten, so nothing goes over.",
+  "little.n13": "9 + 8 + 6 = 23. Two full tens go over.",
+  "little.n14": "9 + 9 + 4 = 22. Two full tens go over.",
+  "little.n15": "9 + 6 + 5 = 20. Two full tens go over.",
+  "little.n16": "9 + 6 + 7 = 22. Two full tens go over.",
+  "little.n17": "5 + 6 + 7 = 18. One full ten goes over.",
+  "little.n18": "6 + 5 + 8 = 19. One full ten goes over.",
+  "little.n19": "3 + 4 + 2 = 9. No full ten, so nothing goes over.",
+  "little.n20": "9 + 7 + 7 = 23. Two full tens go over.",
+  "little.n21": "2 + 3 + 4 = 9. No full ten, so nothing goes over.",
+  "little.n22": "1 + 4 + 2 = 7. No full ten, so nothing goes over.",
+  "little.n23": "4 + 5 + 7 = 16. One full ten goes over.",
+  "little.n24": "9 + 6 + 5 = 20. Two full tens go over.",
+  "little.n25": "2 + 3 + 2 = 7. No full ten, so nothing goes over.",
+  "little.n26": "2 + 4 + 2 = 8. No full ten, so nothing goes over.",
+  "little.n27": "6 + 9 + 6 = 21. Two full tens go over.",
+  "little.n28": "9 + 5 + 6 = 20. Two full tens go over.",
+  "little.n29": "6 + 3 + 2 = 11. One full ten goes over.",
+  "little.n30": "3 + 5 + 1 = 9. No full ten, so nothing goes over.",
+  "little.n31": "2 + 8 + 7 = 17. One full ten goes over.",
+  "little.n32": "9 + 6 + 6 = 21. Two full tens go over.",
+  "little.n33": "9 + 6 + 9 = 24. Two full tens go over.",
+  "little.n34": "2 + 2 + 8 = 12. One full ten goes over.",
+  "little.n35": "7 + 8 + 8 = 23. Two full tens go over.",
+  "little.n36": "8 + 5 + 4 = 17. One full ten goes over.",
+  "little.n37": "8 + 8 + 3 = 19. One full ten goes over.",
+  "little.n38": "5 + 2 + 5 = 12. One full ten goes over.",
+  "little.n39": "1 + 2 + 6 = 9. No full ten, so nothing goes over.",
+  "little.n40": "4 + 8 + 1 = 13. One full ten goes over.",
+  "little.n41": "9 + 8 + 8 = 25. Two full tens go over.",
+  "little.n42": "6 + 4 + 6 = 16. One full ten goes over.",
+  "little.n43": "2 + 8 + 5 = 15. One full ten goes over.",
+  "little.n44": "3 + 4 + 2 = 9. No full ten, so nothing goes over.",
+  "little.n45": "2 + 6 + 9 = 17. One full ten goes over."
+ }
+}

@@ -1,0 +1,549 @@
+{
+ "topic": "multiplication-facts-twos-fives-tens",
+ "understand": {
+  "last-digit": "the last digit tells: 0 is in the 2s, 5s and 10s; 5 only in the 5s; 2, 4, 6, 8 only in the 2s",
+  "half": "5 times a number is half of 10 times the number",
+  "helpers": "these facts are starting points for harder ones"
+ },
+ "can": {
+  "missing": {
+   "claim": "produce",
+   "does": "finds the missing number in facts with 5"
+  },
+  "live": {
+   "claim": "recognize",
+   "does": "tells from the last digit in which tables a number is"
+  },
+  "half": {
+   "claim": "explain",
+   "does": "finds a five from a ten and says why"
+  },
+  "coins": {
+   "claim": "transfer",
+   "does": "compares the same money in dimes and in nickels"
+  }
+ },
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "looks": "multiplies the two numbers in sight, so ? × 6 = 24 gives 144",
+   "suggests": "may do the sign without asking what is missing",
+   "next": "read it aloud: how many sixes make 24?"
+  },
+  "one-off": {
+   "looks": "one too many or too few",
+   "suggests": "may be a slip in the count",
+   "next": "put the number in and work it out again"
+  },
+  "adds-instead": {
+   "looks": "gives the sum of the two numbers, so 3 × 6 is 9",
+   "suggests": "may add the numbers in sight",
+   "next": "draw 3 rows with 6 dots in each; is that 9 dots?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few, so 3 × 8 is 32 or 16",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the total so far after each group, then count the groups"
+  },
+  "goes-by-the-first-digit": {
+   "looks": "puts 52 with the 5s because it begins with 5",
+   "suggests": "may look at the first digit",
+   "next": "count by 5s to 50 and one further: 55, not 52"
+  },
+  "forgets-a-table": {
+   "looks": "puts a number that ends in 0 into one table only",
+   "suggests": "may stop at the first table that fits",
+   "next": "count to 30 by 2s, by 5s and by 10s"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may guess or tap in a hurry",
+   "next": "read it again and draw it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "five-times-what",
+   "can": "missing",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     3,
+     10
+    ],
+    "b": [
+     5,
+     5
+    ],
+    "empty": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "where-does-it-live",
+   "can": "live",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "live",
+    "groups": {
+     "two": "only the 2s",
+     "five": "only the 5s",
+     "all": "the 2s, 5s and 10s",
+     "none": "none of them"
+    },
+    "items": [
+     {
+      "t": "14",
+      "g": "two",
+      "e": {}
+     },
+     {
+      "t": "15",
+      "g": "five",
+      "e": {}
+     },
+     {
+      "t": "20",
+      "g": "all",
+      "e": {
+       "two": "forgets-a-table",
+       "five": "forgets-a-table"
+      }
+     },
+     {
+      "t": "21",
+      "g": "none",
+      "e": {
+       "two": "goes-by-the-first-digit"
+      }
+     },
+     {
+      "t": "22",
+      "g": "two",
+      "e": {}
+     },
+     {
+      "t": "23",
+      "g": "none",
+      "e": {
+       "two": "goes-by-the-first-digit"
+      }
+     },
+     {
+      "t": "24",
+      "g": "two",
+      "e": {}
+     },
+     {
+      "t": "25",
+      "g": "five",
+      "e": {
+       "two": "goes-by-the-first-digit"
+      }
+     },
+     {
+      "t": "26",
+      "g": "two",
+      "e": {}
+     },
+     {
+      "t": "27",
+      "g": "none",
+      "e": {
+       "two": "goes-by-the-first-digit"
+      }
+     },
+     {
+      "t": "28",
+      "g": "two",
+      "e": {}
+     },
+     {
+      "t": "29",
+      "g": "none",
+      "e": {
+       "two": "goes-by-the-first-digit"
+      }
+     },
+     {
+      "t": "30",
+      "g": "all",
+      "e": {
+       "two": "forgets-a-table",
+       "five": "forgets-a-table"
+      }
+     },
+     {
+      "t": "35",
+      "g": "five",
+      "e": {}
+     },
+     {
+      "t": "40",
+      "g": "all",
+      "e": {
+       "two": "forgets-a-table",
+       "five": "forgets-a-table"
+      }
+     },
+     {
+      "t": "41",
+      "g": "none",
+      "e": {
+       "two": "goes-by-the-first-digit"
+      }
+     },
+     {
+      "t": "42",
+      "g": "two",
+      "e": {}
+     },
+     {
+      "t": "43",
+      "g": "none",
+      "e": {
+       "two": "goes-by-the-first-digit"
+      }
+     },
+     {
+      "t": "44",
+      "g": "two",
+      "e": {}
+     },
+     {
+      "t": "45",
+      "g": "five",
+      "e": {
+       "two": "goes-by-the-first-digit"
+      }
+     },
+     {
+      "t": "46",
+      "g": "two",
+      "e": {}
+     },
+     {
+      "t": "47",
+      "g": "none",
+      "e": {
+       "two": "goes-by-the-first-digit"
+      }
+     },
+     {
+      "t": "48",
+      "g": "two",
+      "e": {}
+     },
+     {
+      "t": "49",
+      "g": "none",
+      "e": {
+       "two": "goes-by-the-first-digit"
+      }
+     },
+     {
+      "t": "50",
+      "g": "all",
+      "e": {
+       "two": "forgets-a-table",
+       "five": "forgets-a-table"
+      }
+     },
+     {
+      "t": "51",
+      "g": "none",
+      "e": {
+       "five": "goes-by-the-first-digit"
+      }
+     },
+     {
+      "t": "52",
+      "g": "two",
+      "e": {
+       "five": "goes-by-the-first-digit"
+      }
+     },
+     {
+      "t": "53",
+      "g": "none",
+      "e": {
+       "five": "goes-by-the-first-digit"
+      }
+     },
+     {
+      "t": "54",
+      "g": "two",
+      "e": {
+       "five": "goes-by-the-first-digit"
+      }
+     },
+     {
+      "t": "55",
+      "g": "five",
+      "e": {}
+     },
+     {
+      "t": "56",
+      "g": "two",
+      "e": {
+       "five": "goes-by-the-first-digit"
+      }
+     },
+     {
+      "t": "57",
+      "g": "none",
+      "e": {
+       "five": "goes-by-the-first-digit"
+      }
+     },
+     {
+      "t": "58",
+      "g": "two",
+      "e": {
+       "five": "goes-by-the-first-digit"
+      }
+     },
+     {
+      "t": "59",
+      "g": "none",
+      "e": {
+       "five": "goes-by-the-first-digit"
+      }
+     },
+     {
+      "t": "60",
+      "g": "all",
+      "e": {
+       "two": "forgets-a-table",
+       "five": "forgets-a-table"
+      }
+     },
+     {
+      "t": "63",
+      "g": "none",
+      "e": {}
+     },
+     {
+      "t": "65",
+      "g": "five",
+      "e": {}
+     },
+     {
+      "t": "70",
+      "g": "all",
+      "e": {
+       "two": "forgets-a-table",
+       "five": "forgets-a-table"
+      }
+     },
+     {
+      "t": "75",
+      "g": "five",
+      "e": {}
+     },
+     {
+      "t": "77",
+      "g": "none",
+      "e": {}
+     },
+     {
+      "t": "80",
+      "g": "all",
+      "e": {
+       "two": "forgets-a-table",
+       "five": "forgets-a-table"
+      }
+     },
+     {
+      "t": "84",
+      "g": "two",
+      "e": {}
+     },
+     {
+      "t": "85",
+      "g": "five",
+      "e": {}
+     },
+     {
+      "t": "90",
+      "g": "all",
+      "e": {
+       "two": "forgets-a-table",
+       "five": "forgets-a-table"
+      }
+     },
+     {
+      "t": "91",
+      "g": "none",
+      "e": {}
+     },
+     {
+      "t": "95",
+      "g": "five",
+      "e": {}
+     },
+     {
+      "t": "98",
+      "g": "two",
+      "e": {}
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "half-of-ten-times",
+   "can": "half",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 6,
+      "ans": "10 × 6 = 60, so 5 × 6 = 30",
+      "how": "half of 60 is 30"
+     },
+     {
+      "n": 8,
+      "ans": "10 × 8 = 80, so 5 × 8 = 40",
+      "how": "half of 80 is 40"
+     },
+     {
+      "n": 4,
+      "ans": "10 × 4 = 40, so 5 × 4 = 20",
+      "how": "half of 40 is 20"
+     },
+     {
+      "n": 7,
+      "ans": "10 × 7 = 70, so 5 × 7 = 35",
+      "how": "half of 70 is 35: half of 60 is 30, and half of the last ten is 5"
+     },
+     {
+      "n": 9,
+      "ans": "10 × 9 = 90, so 5 × 9 = 45",
+      "how": "half of 90 is 45: half of 80 is 40, and half of the last ten is 5"
+     },
+     {
+      "n": 12,
+      "ans": "10 × 12 = 120, so 5 × 12 = 60",
+      "how": "half of 120 is 60"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "your child draws the outline of a block, 10 rows and {n} columns",
+   "ask": "ask: how many squares? | say: fold it, or draw a line, so that there are 5 rows above and 5 below | ask: how many squares in the top half? which × is that? why do you not need to count? | then: use it for 5 × 14 | answer: {ans} | {how} | 5 × 14 = 70, half of 140",
+   "watch": [
+    {
+     "see": "halves the ten times fact and says why",
+     "means": "may use tens to find fives",
+     "next": "ask: how could 5 times help you to find 10 times?"
+    },
+    {
+     "see": "gets stuck at half of an odd number of tens",
+     "means": "may only halve even tens",
+     "next": "say: halve all but one ten, then halve that ten: 5"
+    },
+    {
+     "see": "takes 5 away instead of half",
+     "means": "may mix up 5 rows fewer and 5 fewer",
+     "next": "ask: how many squares are in one of the rows that you took away?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "dimes-and-nickels",
+   "can": "coins",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": 3,
+      "ans": "3 dimes: 3 × 10 = 30 cents | 6 nickels: 6 × 5 = 30 cents",
+      "q2": 8,
+      "a2": "8 nickels are 40 cents, the same as 4 dimes"
+     },
+     {
+      "d": 4,
+      "ans": "4 dimes: 4 × 10 = 40 cents | 8 nickels: 8 × 5 = 40 cents",
+      "q2": 10,
+      "a2": "10 nickels are 50 cents, the same as 5 dimes"
+     },
+     {
+      "d": 6,
+      "ans": "6 dimes: 6 × 10 = 60 cents | 12 nickels: 12 × 5 = 60 cents",
+      "q2": 14,
+      "a2": "14 nickels are 70 cents, the same as 7 dimes"
+     },
+     {
+      "d": 7,
+      "ans": "7 dimes: 7 × 10 = 70 cents | 14 nickels: 14 × 5 = 70 cents",
+      "q2": 16,
+      "a2": "16 nickels are 80 cents, the same as 8 dimes"
+     },
+     {
+      "d": 9,
+      "ans": "9 dimes: 9 × 10 = 90 cents | 18 nickels: 18 × 5 = 90 cents",
+      "q2": 20,
+      "a2": "20 nickels are 100 cents, the same as 10 dimes"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw {d} circles and write 10¢ in each",
+   "ask": "say: these are dimes | ask: how many cents are they? | say: now pay the same with nickels, 5¢ each; draw them | ask before drawing: will you need more coins or fewer? how many? why? | then: {q2} nickels; how many dimes is that? | answer: {ans} | {a2}",
+   "watch": [
+    {
+     "see": "says twice as many, because each is worth half",
+     "means": "may see how fives and tens hang together",
+     "next": "ask: and with pennies?"
+    },
+    {
+     "see": "draws as many nickels as dimes",
+     "means": "may count coins, not cents",
+     "next": "write the cents so far under each coin"
+    },
+    {
+     "see": "counts by 5s until the total fits",
+     "means": "right",
+     "next": "ask: how many nickels make one dime?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one more or one less than a five": "multiplication-facts-0-through-10s",
+  "doubles": "multiplication-facts-basic-2nd",
+  "bare fives with the answer missing": "skip-counting-as-multiplication"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/K5/teachers/grade-3/unit-4/lesson-9/lesson.html",
+  "https://files.eric.ed.gov/fulltext/EJ776257.pdf"
+ ],
+ "lines": {
+  "live": "Count by 2s, by 5s and by 10s. Which counts land on this number?",
+  "live.two": "it ends in 2, 4, 6 or 8, so only the count by 2s lands on it",
+  "live.five": "it ends in 5, so only the count by 5s lands on it",
+  "live.all": "it ends in 0, so all three counts land on it",
+  "live.none": "it ends in 1, 3, 7 or 9, and none of the three counts lands on it"
+ }
+}

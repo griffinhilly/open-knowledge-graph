@@ -17,16 +17,30 @@ status: validated
 # Cooking as Chemical Change
 
 ## Core Idea
-Cooking is one of the most common chemical changes you experience. When you heat food, the ingredients transform into new substances with different colors, textures, smells, and tastes. A raw egg is runny and clear; a cooked egg is firm and white. Bread dough becomes fluffy toast. Raw batter becomes a spongy cake. These changes cannot be reversed — you cannot uncook an egg or unbake bread. The heat provides energy that causes the ingredients to react and form new substances.
+Cooking often makes new substances, with a new color, smell, taste and firmness. A runny, clear egg white turns firm and white, pale bread turns brown, and batter turns into cake. Cooling does not bring the raw food back. Not all kitchen work does this: melted butter is still butter, and boiling water is still water. A substance is one kind of stuff. Ask: is there a substance now that was not there before?
 
 ## How It's Best Learned
-Compare raw and cooked versions of the same food side by side, in photos, or have a grown-up bring them: a raw egg in a closed clear plastic jar vs. a cooked egg on a plate, raw dough in a closed clear bag vs. baked bread, unpopped vs. popped popcorn. A grown-up does all the cooking. Children do not touch or taste raw egg, dough or batter: they can carry germs. Hard and popped popcorn is not eaten by children under 4, because of choking. Wash hands, and ask about egg and wheat allergy. Have students list the properties that changed (color, texture, smell, flexibility) and discuss why these are chemical changes, not just physical changes like melting.
+A grown-up does all the heat: stove, oven, toaster, hot pans. Children stay 3 feet (1 meter) from the stove. Nobody tastes raw dough, batter, egg or meat: they can carry germs. Wash your hands after touching flour or egg.
+
+1. Take two photos of one food, before and after: bread and toast, batter and cake, butter firm and melted.
+2. Write what changed: color, smell, firmness, taste.
+3. Ask: is there a substance that was not there before? Would cooling bring the old one back?
+4. Ask somebody who cooks to tell you the steps of a dish. Sort them: same stuff, new stuff.
+5. Look for a change without heat: yogurt, or an apple that a grown-up has cut and that turns brown.
+
+Stuck? Compare your food with butter, which goes back, and with toast, which does not.
+
+Burn: Get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
+
+Fire in a pan or in the oven: Get out and shout for a grown-up. Do not fight the fire, and put no water on it. If no grown-up comes at once, or the fire does not go out, everyone leaves the home and calls 911 from outside.
 
 ## Common Misconceptions
-- Thinking cooking is just melting food or heating it up (physical change) rather than creating new substances (chemical change).
-- Believing you can uncook food if you cool it down fast enough.
-- Assuming all heating of food is a chemical change (warming up soup is mostly physical; baking a cake is chemical).
-- Thinking the brown color on toast is just a tan from the heat rather than a sign of new substances forming.
+- The wrong idea: cooking is only heating. Right: butter gets hot too and stays butter, but toast does not go back.
+- The wrong idea: cooling uncooks food. Right: a cold cake is still a cake.
+- The wrong idea: all heating makes new stuff. Right: warm soup is the same soup.
+- The wrong idea: the brown on toast is a tan. Right: it is new substances, made from sugars and proteins.
+- The wrong idea: a new color always proves new stuff. Right: food coloring is only mixed in.
+- The wrong idea: only heat changes food. Right: milk turns to yogurt, and apples turn brown, without cooking.
 
 ## Questions
 
@@ -39,27 +53,27 @@ Compare raw and cooked versions of the same food side by side, in photos, or hav
     - "Chemical change — heat made a new substance out of the egg white"
     - "No change — the egg was always white"
   answer: 2
-  explanation: "Cooking an egg is a chemical change. The heat breaks apart the protein structures in the egg and causes them to reform in a completely new arrangement. The result — a firm, white, opaque solid — has entirely different properties from the raw egg. You cannot reverse this by cooling the egg."
+  explanation: "Heat makes the long proteins in the egg unfold and join into a firm net. The firm white is not the same as the runny one. Cooling does not make it runny again. That is a clue, too."
 
 - question: "If you cool a baked cake back down to room temperature, it will turn back into raw batter."
   type: true-false
   answer: false
-  explanation: "False. Baking a cake is an irreversible chemical change. The heat caused the flour, eggs, sugar, and other ingredients to react and form new substances. Cooling the cake just makes it a cold cake — it does not reverse the chemical reactions that occurred during baking."
+  explanation: "False. In the oven new substances formed, such as the gas in the holes and the brown of the crust. Cooling takes heat out, but the new substances stay. You get a cold cake."
 
 - question: "Why is cooking an egg a chemical change but melting butter a physical change?"
   type: short-answer
-  answer: "Cooking an egg creates new substances — the proteins change permanently and cannot go back to their raw form. Melting butter just changes its state from solid to liquid without creating new substances. You can re-solidify butter by cooling it, but you cannot uncook an egg."
-  explanation: "The key difference is whether new substances form. Melted butter is still butter — same substance, different state. A cooked egg is a different substance entirely from a raw egg — different color, texture, and properties. The chemical bonds in the egg proteins were broken and reformed into a new arrangement."
+  answer: "In the cooked egg something new is there: the proteins have joined into a firm net. Melted butter is still butter, only liquid instead of solid."
+  explanation: "The test is whether a new substance is there. Butter sets again in the cold, and the egg stays firm: these are clues. The egg is a close case, because the same proteins are still in it, joined in a new way. At school it counts as chemical."
 ```
 
 ## Explainer
 
-Your kitchen is a chemistry lab. Every time someone cooks a meal, chemical changes are happening — and you can spot them using the signs you already learned. Color changes, new smells, texture changes, and irreversibility are all clues that cooking creates new substances, not just warmer versions of the old ones.
+Your kitchen is a chemistry lab. Every time someone cooks a meal, chemical changes are happening — and you can spot them using the signs you already learned. A new color, a new smell, a new firmness and no way back are each a clue. One clue alone is no proof: food coloring changes the color and is only mixed in. So ask whether a new substance is there.
 
 Think about **toast**. A grown-up puts a soft, pale slice of bread in the toaster. Out comes a firm, brown, crispy piece of toast with a completely different smell. What happened? The heat triggered chemical reactions between the sugars and proteins in the bread, creating hundreds of new compounds that give toast its brown color and distinctive flavor. This reaction has a name — the **Maillard reaction** — and it is responsible for the brown, tasty crust on bread, the sear on a steak, and the golden color of French fries.
 
-**Eggs** are another dramatic example. A raw egg white is clear, slimy, and liquid. Heated in a pan, it transforms into a firm, white, opaque solid. This happens because the long, tangled protein molecules in the egg unwind and bond together in a completely new structure. The result is a substance with entirely different properties. Cool it down and it stays solid — the change cannot be reversed. That is the hallmark of a chemical change.
+**Eggs** are another dramatic example. A raw egg white is clear, slimy, and liquid. Heated in a pan, it transforms into a firm, white, opaque solid. This happens because the long, tangled protein molecules in the egg unwind and bond together in a completely new structure. The result is a substance with entirely different properties. Cool it down and it stays solid. That is only a clue: a torn sheet does not go back either. The mark of a chemical change is that something new is there. The egg is a close case: the same proteins are in it, joined in a new way. At school it counts as chemical.
 
-**Baking** is full of chemistry too. When you bake a cake, the baking powder produces carbon dioxide gas (those are the bubbles that make the cake fluffy), the egg proteins solidify to give the cake structure, and the sugars react to create browning and flavor. Raw cake batter and a finished cake are completely different substances — you could never turn a slice of cake back into a bowl of batter.
+**Baking** is full of chemistry too. When a grown-up bakes a cake, the baking powder makes a gas, carbon dioxide, and the bubbles make the cake light. The egg proteins set and hold the cake up, and sugars and proteins brown the crust. Nobody can turn a slice of cake back into batter. Nobody tastes the raw batter: raw flour and raw egg can carry germs.
 
-It is worth noting that not every change in the kitchen is chemical. Warming up leftover soup is mostly a physical change — the soup gets hotter but does not transform into a new substance. Boiling water for pasta is a physical change. Melting butter is a physical change. The distinction is whether new substances are formed. If the food just gets warmer or changes state but could easily go back to how it was, that is physical. If the food transforms into something permanently different — brown toast, a cooked egg, a baked cake — that is chemical.
+It is worth noting that not every change in the kitchen is chemical. When a grown-up warms up soup, that is a physical change: it gets hotter and is the same soup. Boiling water for pasta is a physical change. Melting butter is a physical change. The test is one question: is it still the same substance? If it is, and it is only warmer, melted or cut, the change is physical. If something new is there, as in brown toast, a cooked egg or a baked cake, the change is chemical.

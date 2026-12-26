@@ -1,0 +1,174 @@
+{
+ "title": "Which part comes first",
+ "intro": "Your child is learning the agreed order: parentheses first, then times and division, then adding and taking away. On one level you go from left to right.",
+ "errors": {
+  "works-left-to-right": {
+   "means": "Your child may be reading the line like a sentence.",
+   "next": "Ring the part that comes first."
+  },
+  "adds-or-takes-first": {
+   "means": "Your child may think the order does not matter.",
+   "next": "Ring the × or ÷ first."
+  },
+  "skips-the-parentheses": {
+   "means": "Your child may not know what the parentheses tell.",
+   "next": "Cover all but what stands inside them."
+  },
+  "adds-before-it-takes-away": {
+   "means": "Your child may think that + always comes before −.",
+   "next": "They stand on one level, so go from the left together."
+  },
+  "multiplies-before-it-divides": {
+   "means": "Your child may think that × always comes before ÷.",
+   "next": "They stand on one level, so go from the left together."
+  },
+  "names-a-sign-that-is-not-there": {
+   "means": "It may be a slip of the finger.",
+   "next": "Read the line aloud, sign by sign."
+  }
+ },
+ "tasks": {
+  "which-sign-comes-first": {
+   "title": "Which sign is first?",
+   "about": "This checks whether your child can say which sign is worked first."
+  },
+  "two-signs": {
+   "title": "Two signs",
+   "about": "This checks whether your child can work out a line with two signs."
+  },
+  "ring-it-and-write-it-again": {
+   "title": "Ring it, write it again",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write {s} at the top of a sheet.",
+   "say": "Say, \"Ring the one part that comes first. Work out only that part. Write the whole line again below.\" Go on until one number is left. At every line ask, \"Why this part?\" Answer, line by line: {a}.",
+   "watch": [
+    {
+     "see": "Leaves out the rest of the line when writing it again.",
+     "means": "Your child may be thinking of one part only.",
+     "next": "Say, \"Copy everything that you have not touched.\""
+    },
+    {
+     "see": "Starts from the left each time.",
+     "means": "Your child may be reading it like a sentence.",
+     "next": "Ask, \"Which signs do you see? Which stand on the higher level?\""
+    },
+    {
+     "see": "Writes a chain that is not true, such as 4 × 2 = 8 + 3 = 11.",
+     "means": "The thinking may be right, but the line says 4 × 2 is 11.",
+     "next": "Write each new line below the last one."
+    },
+    {
+     "see": "Explains why each part comes first.",
+     "means": "Your child may know the rule, not only the result.",
+     "next": "Let your child make a line with three signs for you."
+    }
+   ],
+   "values": {
+    "3 + 8 − 5 | 11 − 5 | 6": "3 + 8 − 5, then 11 − 5, then 6",
+    "5 × 2 + 1 | 10 + 1 | 11": "5 × 2 + 1, then 10 + 1, then 11",
+    "2 × 5 + 6 | 10 + 6 | 16": "2 × 5 + 6, then 10 + 6, then 16",
+    "18 − 4 × 2 | 18 − 8 | 10": "18 − 4 × 2, then 18 − 8, then 10",
+    "30 − 6 × 3 | 30 − 18 | 12": "30 − 6 × 3, then 30 − 18, then 12"
+   }
+  },
+  "the-land-that-reads-from-the-left": {
+   "title": "Leftland",
+   "materials": "You need paper and a pencil.",
+   "setup": "Say, \"In Leftland people always work from left to right. Only parentheses come first there, as they do here.\"",
+   "say": "Write {s}. Ask, \"What is it here? What is it in Leftland?\" Then ask, \"A friend from Leftland means {th}. How must we write that here?\" And, \"We mean {u}. How do we write it so that they get {u} too?\" Ask, \"Is their way wrong? What would happen if everybody had a way of their own?\" Answer: here it is {u}, and there {th}. For us the friend's line is {x}. For them, one way to write ours is {y}.",
+   "watch": [
+    {
+     "see": "Says that Leftland is just wrong.",
+     "means": "Your child may take the order for a law of nature.",
+     "next": "Ask, \"On which side of the road do cars drive? Is it the same in every country?\""
+    },
+    {
+     "see": "Writes the same line for both.",
+     "means": "Your child may not see that a line depends on the agreement.",
+     "next": "Work it out the Leftland way, one step at a time."
+    },
+    {
+     "see": "Puts in parentheses or changes the order of the parts.",
+     "means": "Your child may be using the rules as tools.",
+     "next": "Let your child send you a line in Leftland writing."
+    }
+   ]
+  },
+  "four-twos": {
+   "title": "Four twos",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write 2 2 2 2 with wide gaps.",
+   "say": "Say, \"Put signs between the four twos so that the line gives {g}. Parentheses are allowed.\" Your child works each line out in the agreed order before saying that it is done. Ask, \"What does your line give to somebody who works from the left?\" Answer: for example {a}. Other lines count too, if they give the number.",
+   "watch": [
+    {
+     "see": "Works the line from the left.",
+     "means": "Your child may be forgetting the order while building.",
+     "next": "Ask, \"Can you ring the part that comes first?\""
+    },
+    {
+     "see": "Tries signs without a plan.",
+     "means": "That is fine for a start.",
+     "next": "Say, \"Write down every value you find. Which ones are close?\""
+    },
+    {
+     "see": "Changes one sign at a time to get nearer.",
+     "means": "Your child may see what each sign does.",
+     "next": "Ask, \"Which numbers up to 10 can you make?\""
+    }
+   ],
+   "values": {
+    "2 ÷ 2 + 2 − 2 = 1; 2 × 2 × 2 − 2 = 6": "2 ÷ 2 + 2 − 2 = 1 and 2 × 2 × 2 − 2 = 6",
+    "2 ÷ 2 + 2 ÷ 2 = 2; 2 × 2 + 2 ÷ 2 = 5": "2 ÷ 2 + 2 ÷ 2 = 2 and 2 × 2 + 2 ÷ 2 = 5",
+    "2 × 2 − 2 ÷ 2 = 3; 2 + 2 + 2 × 2 = 8": "2 × 2 − 2 ÷ 2 = 3 and 2 + 2 + 2 × 2 = 8",
+    "2 + 2 + 2 − 2 = 4; 2 × 2 × 2 + 2 = 10": "2 + 2 + 2 − 2 = 4 and 2 × 2 × 2 + 2 = 10"
+   }
+  }
+ },
+ "lines": {
+  "first": "Which sign is worked out first? Tap one. Then tap the check mark.",
+  "first.mul": "It stands in parentheses, or × comes before + and −.",
+  "first.div": "÷ comes before + and −. Beside a × the one further left comes first.",
+  "first.add": "The parentheses tell that this part comes first.",
+  "first.sub": "It stands in parentheses, or it is the one further left on the same level as +.",
+  "first.e1": "× comes before +: 3 + 4 × 2, then 3 + 8, then 11.",
+  "first.e2": "× comes before +: 5 × 2 + 6, then 10 + 6, then 16.",
+  "first.e3": "× comes before −: 20 − 3 × 4, then 20 − 12, then 8.",
+  "first.e4": "× comes before −: 4 × 5 − 6, then 20 − 6, then 14.",
+  "first.e5": "The part in the parentheses comes first: 24 ÷ (2 × 3), then 24 ÷ 6, then 4.",
+  "first.e6": "× comes before +: 9 + 2 × 7, then 9 + 14, then 23.",
+  "first.e7": "× comes before −: 30 − 5 × 2, then 30 − 10, then 20.",
+  "first.e8": "The part in the parentheses comes first: 40 ÷ (5 × 2), then 40 ÷ 10, then 4.",
+  "first.e9": "× comes before −: 7 × 3 − 9, then 21 − 9, then 12.",
+  "first.e10": "× comes before +: 6 + 8 × 3, then 6 + 24, then 30.",
+  "first.e11": "× and ÷ stand on one level, so go from the left: 20 ÷ 4 × 2, then 5 × 2, then 10.",
+  "first.e12": "÷ comes before +: 12 + 8 ÷ 4, then 12 + 2, then 14.",
+  "first.e13": "÷ comes before −: 20 − 12 ÷ 4, then 20 − 3, then 17.",
+  "first.e14": "÷ comes before +: 18 ÷ 3 + 6, then 6 + 6, then 12.",
+  "first.e15": "÷ comes before −: 18 ÷ 3 − 2, then 6 − 2, then 4.",
+  "first.e16": "× and ÷ stand on one level, so go from the left: 36 ÷ 6 × 3, then 6 × 3, then 18.",
+  "first.e17": "÷ comes before +: 10 + 15 ÷ 5, then 10 + 3, then 13.",
+  "first.e18": "× and ÷ stand on one level, so go from the left: 24 ÷ 4 × 2, then 6 × 2, then 12.",
+  "first.e19": "÷ comes before −: 30 − 10 ÷ 2, then 30 − 5, then 25.",
+  "first.e20": "÷ comes before +: 40 ÷ 8 + 2, then 5 + 2, then 7.",
+  "first.e21": "The part in the parentheses comes first: (3 + 4) × 2, then 7 × 2, then 14.",
+  "first.e22": "The part in the parentheses comes first: 5 × (2 + 6), then 5 × 8, then 40.",
+  "first.e23": "The part in the parentheses comes first: 20 − (3 + 4), then 20 − 7, then 13.",
+  "first.e24": "The part in the parentheses comes first: 24 ÷ (2 + 6), then 24 ÷ 8, then 3.",
+  "first.e25": "The part in the parentheses comes first: (8 + 4) ÷ 2, then 12 ÷ 2, then 6.",
+  "first.e26": "The part in the parentheses comes first: 7 × (1 + 3), then 7 × 4, then 28.",
+  "first.e27": "The part in the parentheses comes first: 30 − (9 + 6), then 30 − 15, then 15.",
+  "first.e28": "The part in the parentheses comes first: (5 + 7) ÷ 3, then 12 ÷ 3, then 4.",
+  "first.e29": "The part in the parentheses comes first: 18 ÷ (4 + 2), then 18 ÷ 6, then 3.",
+  "first.e30": "The part in the parentheses comes first: (9 + 6) × 2, then 15 × 2, then 30.",
+  "first.e31": "+ and − stand on one level, so go from the left: 10 − 3 + 2, then 7 + 2, then 9.",
+  "first.e32": "The part in the parentheses comes first: (9 − 4) × 2, then 5 × 2, then 10.",
+  "first.e33": "The part in the parentheses comes first: 3 × (8 − 2), then 3 × 6, then 18.",
+  "first.e34": "The part in the parentheses comes first: 20 − (9 − 4), then 20 − 5, then 15.",
+  "first.e35": "The part in the parentheses comes first: 18 ÷ (9 − 3), then 18 ÷ 6, then 3.",
+  "first.e36": "+ and − stand on one level, so go from the left: 15 − 6 + 4, then 9 + 4, then 13.",
+  "first.e37": "The part in the parentheses comes first: (20 − 8) ÷ 4, then 12 ÷ 4, then 3.",
+  "first.e38": "The part in the parentheses comes first: 6 × (7 − 5), then 6 × 2, then 12.",
+  "first.e39": "+ and − stand on one level, so go from the left: 30 − 12 + 5, then 18 + 5, then 23.",
+  "first.e40": "+ and − stand on one level, so go from the left: 25 − 9 + 6, then 16 + 6, then 22."
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "title": "Bar graphs with larger steps",
+ "intro": "Your child is learning to read and draw bar graphs where one line or square stands for more than one.",
+ "errors": {
+  "counts-the-lines": {
+   "means": "Your child may be reading each line as one.",
+   "next": "Ask, \"What is written at the side?\""
+  },
+  "adds-instead": {
+   "means": "Your child may not have noticed the words how many more.",
+   "next": "Put a finger at the top of each bar. Ask, \"What lies between?\""
+  },
+  "reads-one-bar": {
+   "means": "Your child may be stopping halfway.",
+   "next": "Ask, \"And the other bar?\""
+  },
+  "leaves-a-bar-out": {
+   "means": "Your child may be losing track while adding.",
+   "next": "Write the number above each bar."
+  },
+  "draws-the-number": {
+   "means": "Your child may be taking one square for one.",
+   "next": "Ask, \"How many people are in one square?\""
+  },
+  "takes-the-step-away": {
+   "means": "Your child may be using the numbers without a picture.",
+   "next": "Draw one square and write its number. Go on until it is enough."
+  },
+  "one-square-off": {
+   "means": "Your child may be losing one while counting by steps.",
+   "next": "Write the numbers at the side, beginning with 0."
+  },
+  "gives-the-step": {
+   "means": "Your child may be taking the wrong number from the text.",
+   "next": "Ask, \"Does that number belong to one square or to the whole bar?\""
+  },
+  "leaves-the-half-out": {
+   "means": "Your child may not know what to do with the rest.",
+   "next": "Ask, \"How many people are still missing?\""
+  },
+  "makes-the-half-a-whole": {
+   "means": "Your child may be rounding up.",
+   "next": "Ask, \"How many people would that bar show?\""
+  }
+ },
+ "tasks": {
+  "threes-eights-and-thirties": {
+   "title": "Read the bars",
+   "about": "This checks whether your child can compare and add bars with larger steps."
+  },
+  "how-high-must-the-bar-be": {
+   "title": "How high is the bar?",
+   "about": "This checks whether your child can find how high a bar must be."
+  },
+  "where-does-the-side-begin": {
+   "title": "Where does the side begin?",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Draw a side line with the numbers {side}, one on each line, the first at the bottom. Draw two bars from the bottom: {b}.",
+   "say": "Say, \"Kim says the dog bar is {look} as the cat bar, so there are {many} as many dogs.\" Ask, \"Is Kim right about the bar? And about the dogs?\" Then say, \"Draw it again with a side that begins at 0, in larger steps.\" Ask, \"What do you see now?\" Answer: {a}. The side began at {lo}, so the bottom part of both bars was missing.",
+   "watch": [
+    {
+     "see": "Looks at the numbers and not at the height.",
+     "means": "Your child knows where to look first.",
+     "next": "Ask, \"Why might somebody draw it like that?\""
+    },
+    {
+     "see": "Says that there really are that many more dogs.",
+     "means": "Your child may be going by the height.",
+     "next": "Read both numbers at the side."
+    },
+    {
+     "see": "Finds that the new graph needs too many squares.",
+     "means": "The step is too small for a side from 0.",
+     "next": "Ask, \"What could one square be worth now?\""
+    },
+    {
+     "see": "Says that the first graph is wrong.",
+     "means": "Its numbers are right. It only fools the eye.",
+     "next": "Ask, \"What could be written on it as a warning?\""
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  },
+  "questions-with-two-steps": {
+   "title": "Two steps",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Write these votes: {n}. Your child draws the bars, and one square is worth {s}.",
+   "say": "Ask, \"How many more chose soccer than tennis and chess together?\" Then ask, \"How many voted in all?\" Then your child makes a question for you that takes two steps. Answer: {q}. In all: {all}.",
+   "watch": [
+    {
+     "see": "Adds two bars first, then compares.",
+     "means": "Your child sees both steps.",
+     "next": "Ask, \"Could you do it with a finger on the graph?\""
+    },
+    {
+     "see": "Compares soccer with only one of them.",
+     "means": "Your child may be stopping after the first step.",
+     "next": "Read the question again. Ask, \"Which bars belong together?\""
+    },
+    {
+     "see": "Adds all three.",
+     "means": "Your child may be adding because there are many numbers.",
+     "next": "Ask, \"Is soccer part of together?\""
+    },
+    {
+     "see": "Draws bars that do not fit the numbers.",
+     "means": "There was a slip while drawing.",
+     "next": "Check each bar: squares times {s}."
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  }
+ },
+ "lines": {
+  "high.k20v60": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k20v60.why": "3 × 20 = 60. So the bar is 3 squares high.",
+  "high.k20v80": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k20v80.why": "4 × 20 = 80. So the bar is 4 squares high.",
+  "high.k20v110": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k20v110.why": "5 × 20 = 100, and 10 more is half a square. So the bar is 5 1/2 squares high.",
+  "high.k2v19": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k2v19.why": "9 × 2 = 18, and 1 more is half a square. So the bar is 9 1/2 squares high.",
+  "high.k2v16": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k2v16.why": "8 × 2 = 16. So the bar is 8 squares high.",
+  "high.k100v950": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k100v950.why": "9 × 100 = 900, and 50 more is half a square. So the bar is 9 1/2 squares high.",
+  "high.k100v750": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k100v750.why": "7 × 100 = 700, and 50 more is half a square. So the bar is 7 1/2 squares high.",
+  "high.k20v150": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k20v150.why": "7 × 20 = 140, and 10 more is half a square. So the bar is 7 1/2 squares high.",
+  "high.k100v350": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k100v350.why": "3 × 100 = 300, and 50 more is half a square. So the bar is 3 1/2 squares high.",
+  "high.k4v22": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k4v22.why": "5 × 4 = 20, and 2 more is half a square. So the bar is 5 1/2 squares high.",
+  "high.k20v160": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k20v160.why": "8 × 20 = 160. So the bar is 8 squares high.",
+  "high.k10v75": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k10v75.why": "7 × 10 = 70, and 5 more is half a square. So the bar is 7 1/2 squares high.",
+  "high.k10v65": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k10v65.why": "6 × 10 = 60, and 5 more is half a square. So the bar is 6 1/2 squares high.",
+  "high.k100v900": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k100v900.why": "9 × 100 = 900. So the bar is 9 squares high.",
+  "high.k50v475": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k50v475.why": "9 × 50 = 450, and 25 more is half a square. So the bar is 9 1/2 squares high.",
+  "high.k10v70": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k10v70.why": "7 × 10 = 70. So the bar is 7 squares high.",
+  "high.k4v10": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k4v10.why": "2 × 4 = 8, and 2 more is half a square. So the bar is 2 1/2 squares high.",
+  "high.k2v18": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k2v18.why": "9 × 2 = 18. So the bar is 9 squares high.",
+  "high.k50v150": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k50v150.why": "3 × 50 = 150. So the bar is 3 squares high.",
+  "high.k5v15": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k5v15.why": "3 × 5 = 15. So the bar is 3 squares high.",
+  "high.k2v5": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k2v5.why": "2 × 2 = 4, and 1 more is half a square. So the bar is 2 1/2 squares high.",
+  "high.k10v95": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k10v95.why": "9 × 10 = 90, and 5 more is half a square. So the bar is 9 1/2 squares high.",
+  "high.k20v180": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k20v180.why": "9 × 20 = 180. So the bar is 9 squares high.",
+  "high.k4v28": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k4v28.why": "7 × 4 = 28. So the bar is 7 squares high.",
+  "high.k4v32": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k4v32.why": "8 × 4 = 32. So the bar is 8 squares high.",
+  "high.k50v250": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k50v250.why": "5 × 50 = 250. So the bar is 5 squares high.",
+  "high.k5v35": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k5v35.why": "7 × 5 = 35. So the bar is 7 squares high.",
+  "high.k100v200": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k100v200.why": "2 × 100 = 200. So the bar is 2 squares high.",
+  "high.k10v50": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k10v50.why": "5 × 10 = 50. So the bar is 5 squares high.",
+  "high.k10v25": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k10v25.why": "2 × 10 = 20, and 5 more is half a square. So the bar is 2 1/2 squares high.",
+  "high.k4v18": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k4v18.why": "4 × 4 = 16, and 2 more is half a square. So the bar is 4 1/2 squares high.",
+  "high.k5v45": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k5v45.why": "9 × 5 = 45. So the bar is 9 squares high.",
+  "high.k20v130": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k20v130.why": "6 × 20 = 120, and 10 more is half a square. So the bar is 6 1/2 squares high.",
+  "high.k2v13": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k2v13.why": "6 × 2 = 12, and 1 more is half a square. So the bar is 6 1/2 squares high.",
+  "high.k50v425": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k50v425.why": "8 × 50 = 400, and 25 more is half a square. So the bar is 8 1/2 squares high.",
+  "high.k100v850": "How high must the bar be? Tap one. Then tap the check mark.",
+  "high.k100v850.why": "8 × 100 = 800, and 50 more is half a square. So the bar is 8 1/2 squares high."
+ }
+}

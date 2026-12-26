@@ -1,0 +1,930 @@
+{
+ "topic": "measuring-length-feet-meters",
+ "understand": {
+  "link": "12 inches make a foot, 3 feet make a yard, 100 centimeters make a meter",
+  "meter": "a meter is a bit more than 3 feet, so the same way takes fewer meters than feet",
+  "fit": "for long things take a long unit, or the number gets too large to picture"
+ },
+ "can": {
+  "mix": {
+   "claim": "produce",
+   "does": "changes feet and inches into inches"
+  },
+  "cmp": {
+   "claim": "explain",
+   "does": "tells which of two lengths is longer when the units differ"
+  },
+  "two": {
+   "claim": "produce",
+   "does": "measures one way in feet and in meters"
+  },
+  "say": {
+   "claim": "transfer",
+   "does": "says a length in a unit that people can picture"
+  }
+ },
+ "errors": {
+  "takes-ten-for-a-foot": {
+   "looks": "counts ten inches for a foot, or writes the numbers side by side",
+   "suggests": "may think that units always change at ten",
+   "next": "count the inches on a ruler of one foot"
+  },
+  "takes-a-hundred-for-a-foot": {
+   "looks": "counts a hundred for a foot",
+   "suggests": "may think of a meter with its 100 centimeters",
+   "next": "ask: how many inches are on the ruler?"
+  },
+  "adds-the-two-numbers": {
+   "looks": "adds feet and inches",
+   "suggests": "may not look at the units",
+   "next": "lay one ruler for each foot, then the inches"
+  },
+  "leaves-the-inches-out": {
+   "looks": "stops at the full feet",
+   "suggests": "may forget the rest",
+   "next": "ask: what comes after the last full foot?"
+  },
+  "one-foot-off": {
+   "looks": "one foot too many or too few",
+   "suggests": "may lose one while counting by twelves",
+   "next": "count aloud: 12, 24, 36"
+  },
+  "goes-by-the-larger-number": {
+   "looks": "takes the larger number for the longer way",
+   "suggests": "may not look at the units",
+   "next": "ask: which steps are longer?"
+  },
+  "thinks-a-meter-always-wins": {
+   "looks": "takes the meters although there are many more feet",
+   "suggests": "may only know that a meter is longer than a foot",
+   "next": "count 3 feet for each meter: which way is longer?"
+  },
+  "takes-the-foot-for-longer": {
+   "looks": "takes the feet for longer",
+   "suggests": "may mix up which unit is larger",
+   "next": "lay a ruler of one foot along a meter"
+  },
+  "takes-them-for-the-same": {
+   "looks": "takes feet and meters for the same",
+   "suggests": "may see only the equal numbers",
+   "next": "show one of each on the floor"
+  },
+  "does-not-compare": {
+   "looks": "says that they are the same",
+   "suggests": "may not work out either of them",
+   "next": "count 3 feet for each meter"
+  },
+  "does-not-know-the-link": {
+   "looks": "does not see that both are the same",
+   "suggests": "may not know yet how many go into one",
+   "next": "say the link first: how many of the small ones make one large one?"
+  }
+ },
+ "lines": {
+  "mix.f7i11": "how many inches is that?",
+  "mix.f7i11.why": "7 × 12 = 84, and 11 more is 95",
+  "mix.f7i5": "how many inches is that?",
+  "mix.f7i5.why": "7 × 12 = 84, and 5 more is 89",
+  "mix.f7i1": "how many inches is that?",
+  "mix.f7i1.why": "7 × 12 = 84, and 1 more is 85",
+  "mix.f6i3": "how many inches is that?",
+  "mix.f6i3.why": "6 × 12 = 72, and 3 more is 75",
+  "mix.f5i1": "how many inches is that?",
+  "mix.f5i1.why": "5 × 12 = 60, and 1 more is 61",
+  "mix.f3i4": "how many inches is that?",
+  "mix.f3i4.why": "3 × 12 = 36, and 4 more is 40",
+  "mix.f2i3": "how many inches is that?",
+  "mix.f2i3.why": "2 × 12 = 24, and 3 more is 27",
+  "mix.f6i6": "how many inches is that?",
+  "mix.f6i6.why": "6 × 12 = 72, and 6 more is 78",
+  "mix.f6i2": "how many inches is that?",
+  "mix.f6i2.why": "6 × 12 = 72, and 2 more is 74",
+  "mix.f1i5": "how many inches is that?",
+  "mix.f1i5.why": "1 × 12 = 12, and 5 more is 17",
+  "mix.f5i9": "how many inches is that?",
+  "mix.f5i9.why": "5 × 12 = 60, and 9 more is 69",
+  "mix.f4i5": "how many inches is that?",
+  "mix.f4i5.why": "4 × 12 = 48, and 5 more is 53",
+  "mix.f7i9": "how many inches is that?",
+  "mix.f7i9.why": "7 × 12 = 84, and 9 more is 93",
+  "mix.f7i3": "how many inches is that?",
+  "mix.f7i3.why": "7 × 12 = 84, and 3 more is 87",
+  "mix.f6i10": "how many inches is that?",
+  "mix.f6i10.why": "6 × 12 = 72, and 10 more is 82",
+  "mix.f1i8": "how many inches is that?",
+  "mix.f1i8.why": "1 × 12 = 12, and 8 more is 20",
+  "mix.f4i7": "how many inches is that?",
+  "mix.f4i7.why": "4 × 12 = 48, and 7 more is 55",
+  "mix.f2i9": "how many inches is that?",
+  "mix.f2i9.why": "2 × 12 = 24, and 9 more is 33",
+  "mix.f5i7": "how many inches is that?",
+  "mix.f5i7.why": "5 × 12 = 60, and 7 more is 67",
+  "mix.f5i11": "how many inches is that?",
+  "mix.f5i11.why": "5 × 12 = 60, and 11 more is 71",
+  "mix.f3i8": "how many inches is that?",
+  "mix.f3i8.why": "3 × 12 = 36, and 8 more is 44",
+  "mix.f6i1": "how many inches is that?",
+  "mix.f6i1.why": "6 × 12 = 72, and 1 more is 73",
+  "mix.f7i4": "how many inches is that?",
+  "mix.f7i4.why": "7 × 12 = 84, and 4 more is 88",
+  "mix.f1i2": "how many inches is that?",
+  "mix.f1i2.why": "1 × 12 = 12, and 2 more is 14",
+  "mix.f3i3": "how many inches is that?",
+  "mix.f3i3.why": "3 × 12 = 36, and 3 more is 39",
+  "mix.f4i4": "how many inches is that?",
+  "mix.f4i4.why": "4 × 12 = 48, and 4 more is 52",
+  "mix.f6i8": "how many inches is that?",
+  "mix.f6i8.why": "6 × 12 = 72, and 8 more is 80",
+  "mix.f1i1": "how many inches is that?",
+  "mix.f1i1.why": "1 × 12 = 12, and 1 more is 13",
+  "mix.f5i10": "how many inches is that?",
+  "mix.f5i10.why": "5 × 12 = 60, and 10 more is 70",
+  "mix.f7i6": "how many inches is that?",
+  "mix.f7i6.why": "7 × 12 = 84, and 6 more is 90",
+  "mix.f4i10": "how many inches is that?",
+  "mix.f4i10.why": "4 × 12 = 48, and 10 more is 58",
+  "mix.f2i11": "how many inches is that?",
+  "mix.f2i11.why": "2 × 12 = 24, and 11 more is 35",
+  "mix.f4i3": "how many inches is that?",
+  "mix.f4i3.why": "4 × 12 = 48, and 3 more is 51",
+  "mix.f3i2": "how many inches is that?",
+  "mix.f3i2.why": "3 × 12 = 36, and 2 more is 38",
+  "mix.f6i7": "how many inches is that?",
+  "mix.f6i7.why": "6 × 12 = 72, and 7 more is 79",
+  "mix.f2i2": "how many inches is that?",
+  "mix.f2i2.why": "2 × 12 = 24, and 2 more is 26",
+  "far": "which one is longer?",
+  "far.first": "a meter is a little more than 3 feet; with that the first one is longer",
+  "far.second": "a meter is a little more than 3 feet; with that the second one is longer",
+  "far.same": "two names for one length: 12 inches make a foot, 3 feet a yard, 100 centimeters a meter"
+ },
+ "tasks": [
+  {
+   "id": "feet-and-a-few-inches",
+   "can": "mix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mix",
+    "items": [
+     {
+      "id": "f7i11",
+      "show": "7 feet 11 inches",
+      "a": "95 inches",
+      "no": {
+       "107 inches": "one-foot-off",
+       "711 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f7i5",
+      "show": "7 feet 5 inches",
+      "a": "89 inches",
+      "no": {
+       "84 inches": "leaves-the-inches-out",
+       "705 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f7i1",
+      "show": "7 feet 1 inch",
+      "a": "85 inches",
+      "no": {
+       "71 inches": "takes-ten-for-a-foot",
+       "84 inches": "leaves-the-inches-out"
+      }
+     },
+     {
+      "id": "f6i3",
+      "show": "6 feet 3 inches",
+      "a": "75 inches",
+      "no": {
+       "87 inches": "one-foot-off",
+       "603 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f5i1",
+      "show": "5 feet 1 inch",
+      "a": "61 inches",
+      "no": {
+       "60 inches": "leaves-the-inches-out",
+       "73 inches": "one-foot-off"
+      }
+     },
+     {
+      "id": "f3i4",
+      "show": "3 feet 4 inches",
+      "a": "40 inches",
+      "no": {
+       "34 inches": "takes-ten-for-a-foot",
+       "28 inches": "one-foot-off"
+      }
+     },
+     {
+      "id": "f2i3",
+      "show": "2 feet 3 inches",
+      "a": "27 inches",
+      "no": {
+       "39 inches": "one-foot-off",
+       "203 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f6i6",
+      "show": "6 feet 6 inches",
+      "a": "78 inches",
+      "no": {
+       "12 inches": "adds-the-two-numbers",
+       "606 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f6i2",
+      "show": "6 feet 2 inches",
+      "a": "74 inches",
+      "no": {
+       "62 inches": "takes-ten-for-a-foot",
+       "72 inches": "leaves-the-inches-out"
+      }
+     },
+     {
+      "id": "f1i5",
+      "show": "1 foot 5 inches",
+      "a": "17 inches",
+      "no": {
+       "29 inches": "one-foot-off",
+       "105 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f5i9",
+      "show": "5 feet 9 inches",
+      "a": "69 inches",
+      "no": {
+       "57 inches": "one-foot-off",
+       "509 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f4i5",
+      "show": "4 feet 5 inches",
+      "a": "53 inches",
+      "no": {
+       "45 inches": "takes-ten-for-a-foot",
+       "41 inches": "one-foot-off"
+      }
+     },
+     {
+      "id": "f7i9",
+      "show": "7 feet 9 inches",
+      "a": "93 inches",
+      "no": {
+       "105 inches": "one-foot-off",
+       "709 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f7i3",
+      "show": "7 feet 3 inches",
+      "a": "87 inches",
+      "no": {
+       "73 inches": "takes-ten-for-a-foot",
+       "703 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f6i10",
+      "show": "6 feet 10 inches",
+      "a": "82 inches",
+      "no": {
+       "70 inches": "takes-ten-for-a-foot",
+       "72 inches": "leaves-the-inches-out"
+      }
+     },
+     {
+      "id": "f1i8",
+      "show": "1 foot 8 inches",
+      "a": "20 inches",
+      "no": {
+       "32 inches": "one-foot-off",
+       "108 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f4i7",
+      "show": "4 feet 7 inches",
+      "a": "55 inches",
+      "no": {
+       "47 inches": "takes-ten-for-a-foot",
+       "407 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f2i9",
+      "show": "2 feet 9 inches",
+      "a": "33 inches",
+      "no": {
+       "11 inches": "adds-the-two-numbers",
+       "24 inches": "leaves-the-inches-out"
+      }
+     },
+     {
+      "id": "f5i7",
+      "show": "5 feet 7 inches",
+      "a": "67 inches",
+      "no": {
+       "79 inches": "one-foot-off",
+       "507 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f5i11",
+      "show": "5 feet 11 inches",
+      "a": "71 inches",
+      "no": {
+       "59 inches": "one-foot-off",
+       "511 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f3i8",
+      "show": "3 feet 8 inches",
+      "a": "44 inches",
+      "no": {
+       "36 inches": "leaves-the-inches-out",
+       "32 inches": "one-foot-off"
+      }
+     },
+     {
+      "id": "f6i1",
+      "show": "6 feet 1 inch",
+      "a": "73 inches",
+      "no": {
+       "85 inches": "one-foot-off",
+       "601 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f7i4",
+      "show": "7 feet 4 inches",
+      "a": "88 inches",
+      "no": {
+       "76 inches": "one-foot-off",
+       "704 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f1i2",
+      "show": "1 foot 2 inches",
+      "a": "14 inches",
+      "no": {
+       "3 inches": "adds-the-two-numbers",
+       "2 inches": "one-foot-off"
+      }
+     },
+     {
+      "id": "f3i3",
+      "show": "3 feet 3 inches",
+      "a": "39 inches",
+      "no": {
+       "51 inches": "one-foot-off",
+       "303 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f4i4",
+      "show": "4 feet 4 inches",
+      "a": "52 inches",
+      "no": {
+       "48 inches": "leaves-the-inches-out",
+       "404 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f6i8",
+      "show": "6 feet 8 inches",
+      "a": "80 inches",
+      "no": {
+       "14 inches": "adds-the-two-numbers",
+       "72 inches": "leaves-the-inches-out"
+      }
+     },
+     {
+      "id": "f1i1",
+      "show": "1 foot 1 inch",
+      "a": "13 inches",
+      "no": {
+       "25 inches": "one-foot-off",
+       "101 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f5i10",
+      "show": "5 feet 10 inches",
+      "a": "70 inches",
+      "no": {
+       "15 inches": "adds-the-two-numbers",
+       "82 inches": "one-foot-off"
+      }
+     },
+     {
+      "id": "f7i6",
+      "show": "7 feet 6 inches",
+      "a": "90 inches",
+      "no": {
+       "76 inches": "takes-ten-for-a-foot",
+       "84 inches": "leaves-the-inches-out"
+      }
+     },
+     {
+      "id": "f4i10",
+      "show": "4 feet 10 inches",
+      "a": "58 inches",
+      "no": {
+       "70 inches": "one-foot-off",
+       "410 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f2i11",
+      "show": "2 feet 11 inches",
+      "a": "35 inches",
+      "no": {
+       "23 inches": "one-foot-off",
+       "211 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f4i3",
+      "show": "4 feet 3 inches",
+      "a": "51 inches",
+      "no": {
+       "48 inches": "leaves-the-inches-out",
+       "39 inches": "one-foot-off"
+      }
+     },
+     {
+      "id": "f3i2",
+      "show": "3 feet 2 inches",
+      "a": "38 inches",
+      "no": {
+       "50 inches": "one-foot-off",
+       "302 inches": "takes-a-hundred-for-a-foot"
+      }
+     },
+     {
+      "id": "f6i7",
+      "show": "6 feet 7 inches",
+      "a": "79 inches",
+      "no": {
+       "67 inches": "takes-ten-for-a-foot",
+       "91 inches": "one-foot-off"
+      }
+     },
+     {
+      "id": "f2i2",
+      "show": "2 feet 2 inches",
+      "a": "26 inches",
+      "no": {
+       "4 inches": "adds-the-two-numbers",
+       "24 inches": "leaves-the-inches-out"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "feet-or-meters",
+   "can": "cmp",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "far",
+    "groups": {
+     "first": "the first",
+     "second": "the second",
+     "same": "both the same"
+    },
+    "items": [
+     {
+      "t": "First: 11 feet. Second: 7 meters.",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 4 meters. Second: 16 feet.",
+      "g": "second",
+      "e": {
+       "first": "thinks-a-meter-always-wins",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 2 yards. Second: 6 feet.",
+      "g": "same",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "first": "does-not-know-the-link"
+      }
+     },
+     {
+      "t": "First: 12 feet. Second: 6 meters.",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 12 inches. Second: 1 foot.",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "second": "does-not-know-the-link"
+      }
+     },
+     {
+      "t": "First: 36 inches. Second: 3 feet.",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "second": "does-not-know-the-link"
+      }
+     },
+     {
+      "t": "First: 6 feet. Second: 1 meter.",
+      "g": "first",
+      "e": {
+       "second": "thinks-a-meter-always-wins",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 2 meters. Second: 17 feet.",
+      "g": "second",
+      "e": {
+       "first": "thinks-a-meter-always-wins",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 29 feet. Second: 7 meters.",
+      "g": "first",
+      "e": {
+       "second": "thinks-a-meter-always-wins",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 2 feet. Second: 24 inches.",
+      "g": "same",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "first": "does-not-know-the-link"
+      }
+     },
+     {
+      "t": "First: 25 feet. Second: 5 meters.",
+      "g": "first",
+      "e": {
+       "second": "thinks-a-meter-always-wins",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 7 meters. Second: 16 feet.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 3 feet. Second: 1 yard.",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "second": "does-not-know-the-link"
+      }
+     },
+     {
+      "t": "First: 9 feet. Second: 3 yards.",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "second": "does-not-know-the-link"
+      }
+     },
+     {
+      "t": "First: 2 meters. Second: 8 feet.",
+      "g": "second",
+      "e": {
+       "first": "thinks-a-meter-always-wins",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 10 feet. Second: 5 meters.",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 7 feet. Second: 6 meters.",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 8 feet. Second: 6 meters.",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 24 feet. Second: 5 meters.",
+      "g": "first",
+      "e": {
+       "second": "thinks-a-meter-always-wins",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 5 meters. Second: 500 centimeters.",
+      "g": "same",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "first": "does-not-know-the-link"
+      }
+     },
+     {
+      "t": "First: 3 meters. Second: 7 feet.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 4 meters. Second: 28 feet.",
+      "g": "second",
+      "e": {
+       "first": "thinks-a-meter-always-wins",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 1 meter. Second: 10 feet.",
+      "g": "second",
+      "e": {
+       "first": "thinks-a-meter-always-wins",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 9 meters. Second: 16 feet.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 1 meter. Second: 4 feet.",
+      "g": "second",
+      "e": {
+       "first": "thinks-a-meter-always-wins",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 400 centimeters. Second: 4 meters.",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "second": "does-not-know-the-link"
+      }
+     },
+     {
+      "t": "First: 4 yards. Second: 12 feet.",
+      "g": "same",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "first": "does-not-know-the-link"
+      }
+     },
+     {
+      "t": "First: 6 meters. Second: 9 feet.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 8 meters. Second: 8 feet.",
+      "g": "first",
+      "e": {
+       "second": "takes-the-foot-for-longer",
+       "same": "takes-them-for-the-same"
+      }
+     },
+     {
+      "t": "First: 5 feet. Second: 60 inches.",
+      "g": "same",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "first": "does-not-know-the-link"
+      }
+     },
+     {
+      "t": "First: 100 centimeters. Second: 1 meter.",
+      "g": "same",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "second": "does-not-know-the-link"
+      }
+     },
+     {
+      "t": "First: 19 feet. Second: 4 meters.",
+      "g": "first",
+      "e": {
+       "second": "thinks-a-meter-always-wins",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 4 feet. Second: 2 meters.",
+      "g": "second",
+      "e": {
+       "first": "goes-by-the-larger-number",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 27 feet. Second: 4 meters.",
+      "g": "first",
+      "e": {
+       "second": "thinks-a-meter-always-wins",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 5 meters. Second: 12 feet.",
+      "g": "first",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "same": "does-not-compare"
+      }
+     },
+     {
+      "t": "First: 2 meters. Second: 200 centimeters.",
+      "g": "same",
+      "e": {
+       "second": "goes-by-the-larger-number",
+       "first": "does-not-know-the-link"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "one-way-two-numbers",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a long table",
+      "h": "hold the start of the tape down with a piece of paper tape"
+     },
+     {
+      "x": "a rug, along its longer side",
+      "h": "smooth it out first"
+     },
+     {
+      "x": "the longest free strip of floor you can find indoors",
+      "h": "mark start and end with a strip of paper tape"
+     }
+    ]
+   },
+   "materials": "a tape measure or yardstick with feet, and one with meters | paper",
+   "setup": "choose {x} | {h}",
+   "ask": "ask first: how many feet will it be? write it down | your child measures in whole feet and the inches left over | ask: will the number of meters be larger or smaller? about how large? | then measure in meters and the centimeters left over | answer: your own numbers; the feet are a little more than 3 times the meters",
+   "watch": [
+    {
+     "see": "says fewer meters, because each is longer",
+     "means": "sees how unit and number go together",
+     "next": "ask: and in inches?"
+    },
+    {
+     "see": "expects more meters",
+     "means": "may link the larger unit with the larger number",
+     "next": "lay 3 one-foot rulers along the meter"
+    },
+    {
+     "see": "moves the ruler and leaves a gap",
+     "means": "the length comes out too small",
+     "next": "mark the end with a finger or a pencil before you move it"
+    },
+    {
+     "see": "the two numbers do not fit together",
+     "means": "one of the two has a slip",
+     "next": "measure again; ask: did it start at 0 both times?"
+    }
+   ],
+   "safety": "a metal tape can snap back: a grown-up lets it in slowly | clear floor, not on stairs"
+  },
+  {
+   "id": "say-it-so-that-i-can-see-it",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "A hallway is 432 inches long.",
+      "a": "36 feet: 432 shared into groups of 12",
+      "k": "12 inches"
+     },
+     {
+      "w": "A room is 600 centimeters long.",
+      "a": "6 meters: 600 shared into groups of 100",
+      "k": "100 centimeters"
+     },
+     {
+      "w": "A door is 84 inches high.",
+      "a": "7 feet: 84 shared into groups of 12",
+      "k": "12 inches"
+     },
+     {
+      "w": "A bus is 1200 centimeters long.",
+      "a": "12 meters: 1200 shared into groups of 100",
+      "k": "100 centimeters"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write: {w}",
+   "ask": "say: that is true, but hard to picture | ask: how could you say it better? how do you find the number? | then your child writes one like it for you | answer: {a}",
+   "watch": [
+    {
+     "see": "takes a longer unit and shares into groups",
+     "means": "knows the link and what it is good for",
+     "next": "ask: when would the small unit be better?"
+    },
+    {
+     "see": "takes a longer unit and keeps the number",
+     "means": "may think that only the word changes",
+     "next": "ask: how long would that be? show it"
+    },
+    {
+     "see": "adds groups until it fits",
+     "means": "a good way too",
+     "next": "write how many groups so far: {k} each time"
+    },
+    {
+     "see": "says that nothing is wrong",
+     "means": "true: it is right, only hard to picture",
+     "next": "ask: could you show me how long that is?"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  }
+ ],
+ "left_out": {
+  "which unit fits a thing": "measuring-in-feet-and-meters",
+  "meters with centimeters left over": "converting-centimeters-meters-2nd"
+ },
+ "sources": [
+  "https://www.nist.gov/document/2026-nist-handbook-44-appendix-c",
+  "https://files.eric.ed.gov/fulltext/EJ1093323.pdf"
+ ]
+}

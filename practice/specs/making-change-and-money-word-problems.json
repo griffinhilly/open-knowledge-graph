@@ -1,0 +1,1023 @@
+{
+ "topic": "making-change-and-money-word-problems",
+ "understand": {
+  "gap": "change is what lies between the price and what was paid",
+  "up": "count up from the price: pennies to the next five or ten, then larger coins",
+  "worth": "first find what the coins are worth; 3 quarters are 75 cents, not 3",
+  "many": "the same change can be given with different coins"
+ },
+ "can": {
+  "story": {
+   "claim": "produce",
+   "does": "finds the change in a story"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "checks change that was given"
+  },
+  "count": {
+   "claim": "produce",
+   "does": "counts a handful of small coins"
+  },
+  "give": {
+   "claim": "produce",
+   "does": "gives change by counting up"
+  },
+  "clever": {
+   "claim": "transfer",
+   "does": "explains why somebody pays a few cents more"
+  }
+ },
+ "errors": {
+  "takes-the-smaller-from-the-larger": {
+   "looks": "takes the smaller digit from the larger each time",
+   "suggests": "may not break a ten",
+   "next": "count up from the price instead"
+  },
+  "ten-cents-off": {
+   "looks": "ten cents too many or too few",
+   "suggests": "may lose a ten on the way",
+   "next": "write each stop: price, next ten, and so on"
+  },
+  "gives-the-price": {
+   "looks": "gives the price again",
+   "suggests": "may not know what is asked",
+   "next": "ask: who gets the change, and why?"
+  },
+  "adds-instead": {
+   "looks": "adds price and payment",
+   "suggests": "may add because there are two numbers",
+   "next": "ask: can more come back than was paid?"
+  },
+  "one-cent-off": {
+   "looks": "one cent too many or too few",
+   "suggests": "may count the price itself as the first step",
+   "next": "say the price, then lay down a penny and say the next number"
+  },
+  "doubts-right-change": {
+   "looks": "doubts change that is right",
+   "suggests": "may slip while counting the coins",
+   "next": "count up from the price with the coins"
+  },
+  "misses-wrong-change": {
+   "looks": "takes wrong change for right",
+   "suggests": "may not count the coins",
+   "next": "count up from the price with the coins: do you land on what was paid?"
+  },
+  "mixes-too-much-and-too-little": {
+   "looks": "sees that it is wrong, but not on which side",
+   "suggests": "may compare the wrong way round",
+   "next": "ask: who is glad about it, buyer or seller?"
+  },
+  "counts-the-coins": {
+   "looks": "counts the coins, not the cents",
+   "suggests": "may take each coin for one cent",
+   "next": "name each coin and what it is worth"
+  },
+  "swaps-dime-and-nickel": {
+   "looks": "mixes up dime and nickel",
+   "suggests": "may go by the size",
+   "next": "lay them side by side: the smaller one is worth ten"
+  },
+  "one-off": {
+   "looks": "one cent too many or too few",
+   "suggests": "may lose one while counting on",
+   "next": "start with the coin that is worth the most"
+  }
+ },
+ "lines": {
+  "back.p60c34w4": "how much change comes back?",
+  "back.p60c34w4.why": "2 quarters and 1 dime are 60¢; from 34¢ up to 60¢ it is 26¢",
+  "back.p90c81w10": "how much change comes back?",
+  "back.p90c81w10.why": "9 dimes are 90¢; from 81¢ up to 90¢ it is 9¢",
+  "back.p50c21w0": "how much change comes back?",
+  "back.p50c21w0.why": "2 quarters are 50¢; from 21¢ up to 50¢ it is 29¢",
+  "back.p100c63w2": "how much change comes back?",
+  "back.p100c63w2.why": "a $1 bill is 100¢; from 63¢ up to 100¢ it is 37¢",
+  "back.p85c52w7": "how much change comes back?",
+  "back.p85c52w7.why": "3 quarters and 1 dime are 85¢; from 52¢ up to 85¢ it is 33¢",
+  "back.p75c53w1": "how much change comes back?",
+  "back.p75c53w1.why": "3 quarters are 75¢; from 53¢ up to 75¢ it is 22¢",
+  "back.p50c23w0": "how much change comes back?",
+  "back.p50c23w0.why": "2 quarters are 50¢; from 23¢ up to 50¢ it is 27¢",
+  "back.p50c33w0": "how much change comes back?",
+  "back.p50c33w0.why": "2 quarters are 50¢; from 33¢ up to 50¢ it is 17¢",
+  "back.p70c47w9": "how much change comes back?",
+  "back.p70c47w9.why": "7 dimes are 70¢; from 47¢ up to 70¢ it is 23¢",
+  "back.p85c81w7": "how much change comes back?",
+  "back.p85c81w7.why": "3 quarters and 1 dime are 85¢; from 81¢ up to 85¢ it is 4¢",
+  "back.p80c64w5": "how much change comes back?",
+  "back.p80c64w5.why": "8 dimes are 80¢; from 64¢ up to 80¢ it is 16¢",
+  "back.p85c57w7": "how much change comes back?",
+  "back.p85c57w7.why": "3 quarters and 1 dime are 85¢; from 57¢ up to 85¢ it is 28¢",
+  "back.p80c55w5": "how much change comes back?",
+  "back.p80c55w5.why": "8 dimes are 80¢; from 55¢ up to 80¢ it is 25¢",
+  "back.p40c14w6": "how much change comes back?",
+  "back.p40c14w6.why": "4 dimes are 40¢; from 14¢ up to 40¢ it is 26¢",
+  "back.p40c21w6": "how much change comes back?",
+  "back.p40c21w6.why": "4 dimes are 40¢; from 21¢ up to 40¢ it is 19¢",
+  "back.p75c63w1": "how much change comes back?",
+  "back.p75c63w1.why": "3 quarters are 75¢; from 63¢ up to 75¢ it is 12¢",
+  "back.p85c58w7": "how much change comes back?",
+  "back.p85c58w7.why": "3 quarters and 1 dime are 85¢; from 58¢ up to 85¢ it is 27¢",
+  "back.p75c39w1": "how much change comes back?",
+  "back.p75c39w1.why": "3 quarters are 75¢; from 39¢ up to 75¢ it is 36¢",
+  "back.p40c36w6": "how much change comes back?",
+  "back.p40c36w6.why": "4 dimes are 40¢; from 36¢ up to 40¢ it is 4¢",
+  "back.p60c42w4": "how much change comes back?",
+  "back.p60c42w4.why": "2 quarters and 1 dime are 60¢; from 42¢ up to 60¢ it is 18¢",
+  "back.p70c23w9": "how much change comes back?",
+  "back.p70c23w9.why": "7 dimes are 70¢; from 23¢ up to 70¢ it is 47¢",
+  "back.p75c44w1": "how much change comes back?",
+  "back.p75c44w1.why": "3 quarters are 75¢; from 44¢ up to 75¢ it is 31¢",
+  "back.p40c28w6": "how much change comes back?",
+  "back.p40c28w6.why": "4 dimes are 40¢; from 28¢ up to 40¢ it is 12¢",
+  "back.p50c17w0": "how much change comes back?",
+  "back.p50c17w0.why": "2 quarters are 50¢; from 17¢ up to 50¢ it is 33¢",
+  "back.p70c54w9": "how much change comes back?",
+  "back.p70c54w9.why": "7 dimes are 70¢; from 54¢ up to 70¢ it is 16¢",
+  "back.p80c35w5": "how much change comes back?",
+  "back.p80c35w5.why": "8 dimes are 80¢; from 35¢ up to 80¢ it is 45¢",
+  "back.p85c54w7": "how much change comes back?",
+  "back.p85c54w7.why": "3 quarters and 1 dime are 85¢; from 54¢ up to 85¢ it is 31¢",
+  "back.p45c18w8": "how much change comes back?",
+  "back.p45c18w8.why": "1 quarter and 2 dimes are 45¢; from 18¢ up to 45¢ it is 27¢",
+  "back.p50c16w0": "how much change comes back?",
+  "back.p50c16w0.why": "2 quarters are 50¢; from 16¢ up to 50¢ it is 34¢",
+  "back.p85c66w7": "how much change comes back?",
+  "back.p85c66w7.why": "3 quarters and 1 dime are 85¢; from 66¢ up to 85¢ it is 19¢",
+  "back.p75c57w1": "how much change comes back?",
+  "back.p75c57w1.why": "3 quarters are 75¢; from 57¢ up to 75¢ it is 18¢",
+  "back.p60c23w3": "how much change comes back?",
+  "back.p60c23w3.why": "6 dimes are 60¢; from 23¢ up to 60¢ it is 37¢",
+  "back.p85c73w7": "how much change comes back?",
+  "back.p85c73w7.why": "3 quarters and 1 dime are 85¢; from 73¢ up to 85¢ it is 12¢",
+  "back.p60c29w3": "how much change comes back?",
+  "back.p60c29w3.why": "6 dimes are 60¢; from 29¢ up to 60¢ it is 31¢",
+  "back.p70c61w9": "how much change comes back?",
+  "back.p70c61w9.why": "7 dimes are 70¢; from 61¢ up to 70¢ it is 9¢",
+  "back.p50c15w0": "how much change comes back?",
+  "back.p50c15w0.why": "2 quarters are 50¢; from 15¢ up to 50¢ it is 35¢",
+  "back.p45c23w8": "how much change comes back?",
+  "back.p45c23w8.why": "1 quarter and 2 dimes are 45¢; from 23¢ up to 45¢ it is 22¢",
+  "back.p60c15w3": "how much change comes back?",
+  "back.p60c15w3.why": "6 dimes are 60¢; from 15¢ up to 60¢ it is 45¢",
+  "back.p60c27w3": "how much change comes back?",
+  "back.p60c27w3.why": "6 dimes are 60¢; from 27¢ up to 60¢ it is 33¢",
+  "back.p75c41w1": "how much change comes back?",
+  "back.p75c41w1.why": "3 quarters are 75¢; from 41¢ up to 75¢ it is 34¢",
+  "chk": "count the coins that come back: is the change right?",
+  "chk.right": "price and change together make what was paid",
+  "chk.much": "price and change together make more than was paid",
+  "chk.little": "price and change together make less than was paid"
+ },
+ "tasks": [
+  {
+   "id": "a-handful-of-change",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "coinSum",
+   "params": {
+    "coins": {
+     "dime": [
+      0,
+      3
+     ],
+     "nickel": [
+      0,
+      2
+     ],
+     "penny": [
+      1,
+      4
+     ]
+    },
+    "mixed": true,
+    "max": 49
+   },
+   "items": 8
+  },
+  {
+   "id": "how-much-comes-back",
+   "can": "story",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "back",
+    "items": [
+     {
+      "id": "p60c34w4",
+      "show": "An apple costs 34¢. Somebody pays with 2 quarters and 1 dime.",
+      "a": "26¢",
+      "no": {
+       "36¢": "ten-cents-off",
+       "34¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "p90c81w10",
+      "show": "A bookmark costs 81¢. Somebody pays with 9 dimes.",
+      "a": "9¢",
+      "no": {
+       "11¢": "takes-the-smaller-from-the-larger",
+       "8¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p50c21w0",
+      "show": "A postcard costs 21¢. Somebody pays with 2 quarters.",
+      "a": "29¢",
+      "no": {
+       "21¢": "gives-the-price",
+       "28¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p100c63w2",
+      "show": "A pencil costs 63¢. Somebody pays with a $1 bill.",
+      "a": "37¢",
+      "no": {
+       "47¢": "ten-cents-off",
+       "38¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p85c52w7",
+      "show": "A paper kite costs 52¢. Somebody pays with 3 quarters and 1 dime.",
+      "a": "33¢",
+      "no": {
+       "23¢": "ten-cents-off",
+       "34¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p75c53w1",
+      "show": "A postcard costs 53¢. Somebody pays with 3 quarters.",
+      "a": "22¢",
+      "no": {
+       "12¢": "ten-cents-off",
+       "21¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p50c23w0",
+      "show": "A marble costs 23¢. Somebody pays with 2 quarters.",
+      "a": "27¢",
+      "no": {
+       "33¢": "takes-the-smaller-from-the-larger",
+       "37¢": "ten-cents-off"
+      }
+     },
+     {
+      "id": "p50c33w0",
+      "show": "A marble costs 33¢. Somebody pays with 2 quarters.",
+      "a": "17¢",
+      "no": {
+       "83¢": "adds-instead",
+       "16¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p70c47w9",
+      "show": "A pencil costs 47¢. Somebody pays with 7 dimes.",
+      "a": "23¢",
+      "no": {
+       "13¢": "ten-cents-off",
+       "22¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p85c81w7",
+      "show": "A marble costs 81¢. Somebody pays with 3 quarters and 1 dime.",
+      "a": "4¢",
+      "no": {
+       "14¢": "ten-cents-off",
+       "166¢": "adds-instead"
+      }
+     },
+     {
+      "id": "p80c64w5",
+      "show": "A sticker costs 64¢. Somebody pays with 8 dimes.",
+      "a": "16¢",
+      "no": {
+       "6¢": "ten-cents-off",
+       "64¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "p85c57w7",
+      "show": "A button costs 57¢. Somebody pays with 3 quarters and 1 dime.",
+      "a": "28¢",
+      "no": {
+       "18¢": "ten-cents-off",
+       "27¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p80c55w5",
+      "show": "A bookmark costs 55¢. Somebody pays with 8 dimes.",
+      "a": "25¢",
+      "no": {
+       "35¢": "takes-the-smaller-from-the-larger",
+       "135¢": "adds-instead"
+      }
+     },
+     {
+      "id": "p40c14w6",
+      "show": "A paper kite costs 14¢. Somebody pays with 4 dimes.",
+      "a": "26¢",
+      "no": {
+       "16¢": "ten-cents-off",
+       "54¢": "adds-instead"
+      }
+     },
+     {
+      "id": "p40c21w6",
+      "show": "A marble costs 21¢. Somebody pays with 4 dimes.",
+      "a": "19¢",
+      "no": {
+       "9¢": "ten-cents-off",
+       "18¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p75c63w1",
+      "show": "A sticker costs 63¢. Somebody pays with 3 quarters.",
+      "a": "12¢",
+      "no": {
+       "138¢": "adds-instead",
+       "13¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p85c58w7",
+      "show": "A pencil costs 58¢. Somebody pays with 3 quarters and 1 dime.",
+      "a": "27¢",
+      "no": {
+       "17¢": "ten-cents-off",
+       "28¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p75c39w1",
+      "show": "A sticker costs 39¢. Somebody pays with 3 quarters.",
+      "a": "36¢",
+      "no": {
+       "26¢": "ten-cents-off",
+       "35¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p40c36w6",
+      "show": "A postcard costs 36¢. Somebody pays with 4 dimes.",
+      "a": "4¢",
+      "no": {
+       "14¢": "ten-cents-off",
+       "36¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "p60c42w4",
+      "show": "A pencil costs 42¢. Somebody pays with 2 quarters and 1 dime.",
+      "a": "18¢",
+      "no": {
+       "42¢": "gives-the-price",
+       "17¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p70c23w9",
+      "show": "A postcard costs 23¢. Somebody pays with 7 dimes.",
+      "a": "47¢",
+      "no": {
+       "23¢": "gives-the-price",
+       "46¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p75c44w1",
+      "show": "A bookmark costs 44¢. Somebody pays with 3 quarters.",
+      "a": "31¢",
+      "no": {
+       "41¢": "ten-cents-off",
+       "44¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "p40c28w6",
+      "show": "An apple costs 28¢. Somebody pays with 4 dimes.",
+      "a": "12¢",
+      "no": {
+       "2¢": "ten-cents-off",
+       "13¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p50c17w0",
+      "show": "An apple costs 17¢. Somebody pays with 2 quarters.",
+      "a": "33¢",
+      "no": {
+       "23¢": "ten-cents-off",
+       "32¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p70c54w9",
+      "show": "A marble costs 54¢. Somebody pays with 7 dimes.",
+      "a": "16¢",
+      "no": {
+       "26¢": "ten-cents-off",
+       "124¢": "adds-instead"
+      }
+     },
+     {
+      "id": "p80c35w5",
+      "show": "A sticker costs 35¢. Somebody pays with 8 dimes.",
+      "a": "45¢",
+      "no": {
+       "115¢": "adds-instead",
+       "44¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p85c54w7",
+      "show": "A sticker costs 54¢. Somebody pays with 3 quarters and 1 dime.",
+      "a": "31¢",
+      "no": {
+       "21¢": "ten-cents-off",
+       "30¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p45c18w8",
+      "show": "A button costs 18¢. Somebody pays with 1 quarter and 2 dimes.",
+      "a": "27¢",
+      "no": {
+       "37¢": "ten-cents-off",
+       "63¢": "adds-instead"
+      }
+     },
+     {
+      "id": "p50c16w0",
+      "show": "A paper kite costs 16¢. Somebody pays with 2 quarters.",
+      "a": "34¢",
+      "no": {
+       "46¢": "takes-the-smaller-from-the-larger",
+       "33¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p85c66w7",
+      "show": "A postcard costs 66¢. Somebody pays with 3 quarters and 1 dime.",
+      "a": "19¢",
+      "no": {
+       "9¢": "ten-cents-off",
+       "18¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p75c57w1",
+      "show": "A pencil costs 57¢. Somebody pays with 3 quarters.",
+      "a": "18¢",
+      "no": {
+       "28¢": "ten-cents-off",
+       "19¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p60c23w3",
+      "show": "A postcard costs 23¢. Somebody pays with 6 dimes.",
+      "a": "37¢",
+      "no": {
+       "27¢": "ten-cents-off",
+       "83¢": "adds-instead"
+      }
+     },
+     {
+      "id": "p85c73w7",
+      "show": "A bookmark costs 73¢. Somebody pays with 3 quarters and 1 dime.",
+      "a": "12¢",
+      "no": {
+       "2¢": "ten-cents-off",
+       "11¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p60c29w3",
+      "show": "A bookmark costs 29¢. Somebody pays with 6 dimes.",
+      "a": "31¢",
+      "no": {
+       "49¢": "takes-the-smaller-from-the-larger",
+       "32¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p70c61w9",
+      "show": "A button costs 61¢. Somebody pays with 7 dimes.",
+      "a": "9¢",
+      "no": {
+       "61¢": "gives-the-price",
+       "8¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p50c15w0",
+      "show": "A button costs 15¢. Somebody pays with 2 quarters.",
+      "a": "35¢",
+      "no": {
+       "15¢": "gives-the-price",
+       "34¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p45c23w8",
+      "show": "A button costs 23¢. Somebody pays with 1 quarter and 2 dimes.",
+      "a": "22¢",
+      "no": {
+       "32¢": "ten-cents-off",
+       "68¢": "adds-instead"
+      }
+     },
+     {
+      "id": "p60c15w3",
+      "show": "A marble costs 15¢. Somebody pays with 6 dimes.",
+      "a": "45¢",
+      "no": {
+       "55¢": "takes-the-smaller-from-the-larger",
+       "44¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p60c27w3",
+      "show": "A marble costs 27¢. Somebody pays with 6 dimes.",
+      "a": "33¢",
+      "no": {
+       "27¢": "gives-the-price",
+       "32¢": "one-cent-off"
+      }
+     },
+     {
+      "id": "p75c41w1",
+      "show": "A postcard costs 41¢. Somebody pays with 3 quarters.",
+      "a": "34¢",
+      "no": {
+       "44¢": "ten-cents-off",
+       "41¢": "gives-the-price"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "is-the-change-right",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "chk",
+    "groups": {
+     "right": "it is right",
+     "much": "too much",
+     "little": "too little"
+    },
+    "items": [
+     {
+      "t": "Price 39¢. Paid 50¢. Back: 1 dime, 1 penny.",
+      "g": "right",
+      "e": {
+       "much": "doubts-right-change",
+       "little": "doubts-right-change"
+      }
+     },
+     {
+      "t": "Price 60¢. Paid 80¢. Back: 2 dimes.",
+      "g": "right",
+      "e": {
+       "much": "doubts-right-change",
+       "little": "doubts-right-change"
+      }
+     },
+     {
+      "t": "Price 74¢. Paid 80¢. Back: 1 nickel, 1 penny.",
+      "g": "right",
+      "e": {
+       "much": "doubts-right-change",
+       "little": "doubts-right-change"
+      }
+     },
+     {
+      "t": "Price 56¢. Paid 100¢. Back: 1 quarter, 1 dime, 1 nickel, 4 pennies.",
+      "g": "right",
+      "e": {
+       "much": "doubts-right-change",
+       "little": "doubts-right-change"
+      }
+     },
+     {
+      "t": "Price 76¢. Paid 100¢. Back: 2 dimes, 4 pennies.",
+      "g": "right",
+      "e": {
+       "much": "doubts-right-change",
+       "little": "doubts-right-change"
+      }
+     },
+     {
+      "t": "Price 44¢. Paid 75¢. Back: 1 quarter, 1 nickel, 1 penny.",
+      "g": "right",
+      "e": {
+       "much": "doubts-right-change",
+       "little": "doubts-right-change"
+      }
+     },
+     {
+      "t": "Price 35¢. Paid 75¢. Back: 1 quarter, 1 dime, 1 nickel.",
+      "g": "right",
+      "e": {
+       "much": "doubts-right-change",
+       "little": "doubts-right-change"
+      }
+     },
+     {
+      "t": "Price 71¢. Paid 80¢. Back: 1 nickel, 4 pennies.",
+      "g": "right",
+      "e": {
+       "much": "doubts-right-change",
+       "little": "doubts-right-change"
+      }
+     },
+     {
+      "t": "Price 31¢. Paid 60¢. Back: 1 quarter, 4 pennies.",
+      "g": "right",
+      "e": {
+       "much": "doubts-right-change",
+       "little": "doubts-right-change"
+      }
+     },
+     {
+      "t": "Price 48¢. Paid 80¢. Back: 1 quarter, 1 nickel, 2 pennies.",
+      "g": "right",
+      "e": {
+       "much": "doubts-right-change",
+       "little": "doubts-right-change"
+      }
+     },
+     {
+      "t": "Price 83¢. Paid 100¢. Back: 1 dime, 1 nickel, 2 pennies.",
+      "g": "right",
+      "e": {
+       "much": "doubts-right-change",
+       "little": "doubts-right-change"
+      }
+     },
+     {
+      "t": "Price 90¢. Paid 100¢. Back: 1 dime.",
+      "g": "right",
+      "e": {
+       "much": "doubts-right-change",
+       "little": "doubts-right-change"
+      }
+     },
+     {
+      "t": "Price 25¢. Paid 50¢. Back: 1 quarter, 1 penny.",
+      "g": "much",
+      "e": {
+       "right": "misses-wrong-change",
+       "little": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 66¢. Paid 80¢. Back: 1 dime, 1 nickel, 4 pennies.",
+      "g": "much",
+      "e": {
+       "right": "misses-wrong-change",
+       "little": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 69¢. Paid 100¢. Back: 1 quarter, 1 nickel, 2 pennies.",
+      "g": "much",
+      "e": {
+       "right": "misses-wrong-change",
+       "little": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 6¢. Paid 50¢. Back: 1 quarter, 2 dimes.",
+      "g": "much",
+      "e": {
+       "right": "misses-wrong-change",
+       "little": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 78¢. Paid 100¢. Back: 1 quarter, 1 nickel, 2 pennies.",
+      "g": "much",
+      "e": {
+       "right": "misses-wrong-change",
+       "little": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 13¢. Paid 50¢. Back: 1 quarter, 1 dime, 1 nickel, 2 pennies.",
+      "g": "much",
+      "e": {
+       "right": "misses-wrong-change",
+       "little": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 23¢. Paid 50¢. Back: 1 quarter, 3 pennies.",
+      "g": "much",
+      "e": {
+       "right": "misses-wrong-change",
+       "little": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 31¢. Paid 50¢. Back: 2 dimes, 4 pennies.",
+      "g": "much",
+      "e": {
+       "right": "misses-wrong-change",
+       "little": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 34¢. Paid 50¢. Back: 1 quarter, 1 penny.",
+      "g": "much",
+      "e": {
+       "right": "misses-wrong-change",
+       "little": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 81¢. Paid 100¢. Back: 2 dimes.",
+      "g": "much",
+      "e": {
+       "right": "misses-wrong-change",
+       "little": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 27¢. Paid 60¢. Back: 1 quarter, 1 nickel, 4 pennies.",
+      "g": "much",
+      "e": {
+       "right": "misses-wrong-change",
+       "little": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 56¢. Paid 75¢. Back: 2 dimes, 4 pennies.",
+      "g": "much",
+      "e": {
+       "right": "misses-wrong-change",
+       "little": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 22¢. Paid 50¢. Back: 1 quarter, 2 pennies.",
+      "g": "little",
+      "e": {
+       "right": "misses-wrong-change",
+       "much": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 63¢. Paid 100¢. Back: 1 quarter, 1 dime, 1 penny.",
+      "g": "little",
+      "e": {
+       "right": "misses-wrong-change",
+       "much": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 61¢. Paid 100¢. Back: 1 quarter, 1 nickel, 4 pennies.",
+      "g": "little",
+      "e": {
+       "right": "misses-wrong-change",
+       "much": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 39¢. Paid 60¢. Back: 2 dimes.",
+      "g": "little",
+      "e": {
+       "right": "misses-wrong-change",
+       "much": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 40¢. Paid 75¢. Back: 1 quarter, 1 nickel.",
+      "g": "little",
+      "e": {
+       "right": "misses-wrong-change",
+       "much": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 89¢. Paid 100¢. Back: 1 nickel, 1 penny.",
+      "g": "little",
+      "e": {
+       "right": "misses-wrong-change",
+       "much": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 69¢. Paid 100¢. Back: 1 quarter, 1 nickel.",
+      "g": "little",
+      "e": {
+       "right": "misses-wrong-change",
+       "much": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 40¢. Paid 50¢. Back: 1 nickel, 4 pennies.",
+      "g": "little",
+      "e": {
+       "right": "misses-wrong-change",
+       "much": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 41¢. Paid 60¢. Back: 1 nickel, 4 pennies.",
+      "g": "little",
+      "e": {
+       "right": "misses-wrong-change",
+       "much": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 68¢. Paid 75¢. Back: 2 pennies.",
+      "g": "little",
+      "e": {
+       "right": "misses-wrong-change",
+       "much": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 64¢. Paid 75¢. Back: 1 nickel, 1 penny.",
+      "g": "little",
+      "e": {
+       "right": "misses-wrong-change",
+       "much": "mixes-too-much-and-too-little"
+      }
+     },
+     {
+      "t": "Price 7¢. Paid 50¢. Back: 1 quarter, 1 nickel, 3 pennies.",
+      "g": "little",
+      "e": {
+       "right": "misses-wrong-change",
+       "much": "mixes-too-much-and-too-little"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "count-up-from-the-price",
+   "can": "give",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "37¢",
+      "w": "2 quarters",
+      "s": "penny: 38, penny: 39, penny: 40, dime: 50",
+      "a": "13¢; 50 − 37 = 13"
+     },
+     {
+      "q": "28¢",
+      "w": "2 quarters",
+      "s": "penny: 29, penny: 30, dime: 40, dime: 50",
+      "a": "22¢; 50 − 28 = 22"
+     },
+     {
+      "q": "61¢",
+      "w": "3 quarters",
+      "s": "penny: 62, penny: 63, penny: 64, penny: 65, dime: 75",
+      "a": "14¢; 75 − 61 = 14"
+     },
+     {
+      "q": "84¢",
+      "w": "a $1 bill",
+      "s": "penny: 85, nickel: 90, dime: 100",
+      "a": "16¢; 100 − 84 = 16"
+     }
+    ]
+   },
+   "materials": "paper circles as large as your palm, marked 1 penny, 5 nickel, 10 dime and 25 quarter | a paper $1 bill | paper for a price tag",
+   "setup": "a play shop with made-up prices | put a tag on something: {q} | you buy it and pay with {w}",
+   "ask": "your child is the seller: say the price, lay down one coin after another and count on until you reach what I paid | ask: how much was that together? how can you check it? | answer: one way is {s}; change {a}",
+   "watch": [
+    {
+     "see": "starts at the price and stops at what was paid",
+     "means": "uses counting up",
+     "next": "change places; give one coin too few: does your child see it?"
+    },
+    {
+     "see": "first subtracts, then lays the coins",
+     "means": "right too",
+     "next": "ask: do the coins say the same?"
+    },
+    {
+     "see": "gives other coins with the same worth",
+     "means": "just as right",
+     "next": "ask: can you do it with fewer coins?"
+    },
+    {
+     "see": "counts each coin as one",
+     "means": "may count coins, not cents",
+     "next": "say what each coin is worth before you lay it down"
+    }
+   ],
+   "safety": "paper only, no coins"
+  },
+  {
+   "id": "why-pay-a-little-more",
+   "can": "clever",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "37¢",
+      "w": "2 quarters",
+      "x": "2 pennies",
+      "a": "without them 13¢ comes back: 1 dime, 3 pennies; with them 15¢: 1 dime, 1 nickel"
+     },
+     {
+      "q": "41¢",
+      "w": "2 quarters",
+      "x": "1 penny",
+      "a": "without them 9¢ comes back: 1 nickel, 4 pennies; with them 10¢: 1 dime"
+     },
+     {
+      "q": "68¢",
+      "w": "3 quarters",
+      "x": "3 pennies",
+      "a": "without them 7¢ comes back: 1 nickel, 2 pennies; with them 10¢: 1 dime"
+     },
+     {
+      "q": "56¢",
+      "w": "3 quarters",
+      "x": "1 penny",
+      "a": "without them 19¢ comes back: 1 dime, 1 nickel, 4 pennies; with them 20¢: 2 dimes"
+     }
+    ]
+   },
+   "materials": "paper circles as large as your palm, marked 1 penny, 5 nickel, 10 dime and 25 quarter",
+   "setup": "say: something costs {q} | a buyer puts down {w} and then {x} more, although the {w} were enough",
+   "ask": "ask: is that a mistake? find the change both ways and lay it out | then: what does the buyer gain? | answer: no mistake; {a}",
+   "watch": [
+    {
+     "see": "sees that fewer coins come back",
+     "means": "can think from the buyer’s side",
+     "next": "ask for a price where this trick helps too"
+    },
+    {
+     "see": "says that the buyer loses money",
+     "means": "may look only at what goes out",
+     "next": "ask: how much comes back each time? what was paid in the end?"
+    },
+    {
+     "see": "finds both amounts but no reason",
+     "means": "the reason is the harder part",
+     "next": "count the coins in both heaps"
+    },
+    {
+     "see": "is not sure that it is allowed",
+     "means": "it is, and the seller may say no",
+     "next": "play it: you are the seller"
+    }
+   ],
+   "safety": "paper only, no coins"
+  }
+ ],
+ "left_out": {
+  "dollars with cents behind the point": "dollars-and-cents-notation",
+  "shops that round to five cents": "money-coins-paper-bills-2nd",
+  "what a family has or can pay": "no question here asks about it"
+ },
+ "sources": [
+  "https://www.bankofcanadamuseum.ca/2021/05/counting-money-and-making-change/"
+ ]
+}

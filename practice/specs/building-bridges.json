@@ -1,0 +1,910 @@
+{
+ "topic": "building-bridges",
+ "understand": {
+  "gap": "a bridge carries a load over a gap to firm ground on both sides",
+  "beam": "beam: a flat piece on supports; simple, good for short gaps; it sags in the middle",
+  "truss": "truss: a frame of triangles; light and stiff",
+  "arch": "arch: a curve that is squeezed and pushes its feet outward; the banks must hold the feet",
+  "susp": "suspension: the road hangs on big cables over tall towers; for the longest gaps",
+  "best": "the best bridge is the one that fits the place, the load, the stuff and the money",
+  "weak": "load it little by little and watch where it gives way; mend that place"
+ },
+ "can": {
+  "type": {
+   "claim": "recognize",
+   "does": "tells four kinds of bridges by what carries the load"
+  },
+  "posts": {
+   "claim": "produce",
+   "does": "works out the supports for a long gap"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "chooses a bridge for a place and says what to mend"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "builds, loads and mends a paper bridge"
+  },
+  "draw": {
+   "claim": "explain",
+   "does": "draws a bridge for a place and defends it"
+  }
+ },
+ "errors": {
+  "mixes-the-types": {
+   "looks": "takes one kind of bridge for another",
+   "suggests": "a real bridge has many parts to look at",
+   "next": "ask: what carries the road: a bar from below, triangles, a curve or cables?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and work it out again, slowly"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "strongest-is-best": {
+   "looks": "picks the biggest or strongest bridge for any place",
+   "suggests": "strong sounds good",
+   "next": "ask: how wide is the gap? who pays for it?"
+  },
+  "overlooks-the-place": {
+   "looks": "does not look at the banks or the water",
+   "suggests": "the bridge itself catches the eye",
+   "next": "ask: what does it stand on?"
+  },
+  "falling-only": {
+   "looks": "calls a bridge fine as long as it does not fall",
+   "suggests": "falling is what one sees",
+   "next": "ask: would you like to walk on it while it sways?"
+  },
+  "mends-the-wrong-spot": {
+   "looks": "makes the strong part stronger",
+   "suggests": "more stuff feels safer",
+   "next": "ask: where did it give way?"
+  },
+  "all-at-once": {
+   "looks": "wants the full load at once, or no test",
+   "suggests": "it is quicker",
+   "next": "ask: what would you learn if it broke at once?"
+  }
+ },
+ "lines": {
+  "brt": "which kind of bridge is it?",
+  "brt.b": "a stiff flat piece lies on its supports and bends a little under the load",
+  "brt.t": "a frame of triangles carries the load",
+  "brt.a": "a curve is squeezed and passes the load to its feet",
+  "brt.s": "the road hangs from above on cables or ropes",
+  "pst": "the banks hold the two ends. how many posts must stand in between?",
+  "pst.why": "gap divided by beam tells the number of beams; between them stands one post fewer than that",
+  "chb.creek": "which bridge fits?",
+  "chb.creek.why": "short gap, light load: the simple one is enough",
+  "chb.strait": "which bridge fits?",
+  "chb.strait.why": "only cables over tall towers span so far without posts",
+  "chb.rock": "why does an arch suit it?",
+  "chb.rock.why": "an arch pushes outward, and the rock pushes back",
+  "chb.mud": "why is an arch a poor choice here?",
+  "chb.mud.why": "the banks must stand up to the outward push",
+  "chb.sag": "what would you mend?",
+  "chb.sag.why": "mend the place that gives way",
+  "chb.slow": "why add them one by one?",
+  "chb.slow.why": "the slow way shows the weak spot before all falls",
+  "chb.sway": "does it do its job?",
+  "chb.sway.why": "a bridge can fail without falling",
+  "chb.over": "what is the trouble?",
+  "chb.over.why": "strong enough with some to spare is the goal",
+  "chb.long": "what happens in the middle?",
+  "chb.long.why": "the longer the reach, the more it bends",
+  "chb.tri": "what helps most?",
+  "chb.tri.why": "triangles cannot lean over"
+ },
+ "tasks": [
+  {
+   "id": "which-kind-of-bridge",
+   "can": "type",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "groups": {
+     "b": "beam bridge",
+     "t": "truss bridge",
+     "a": "arch bridge",
+     "s": "suspension bridge"
+    },
+    "items": [
+     {
+      "t": "A flat stone slab lies across a ditch",
+      "g": "b",
+      "e": {
+       "t": "mixes-the-types",
+       "a": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "A log lies from bank to bank",
+      "g": "b",
+      "e": {
+       "t": "mixes-the-types",
+       "a": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "A plank rests on two crates",
+      "g": "b",
+      "e": {
+       "t": "mixes-the-types",
+       "a": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "Straight steel bars lie on posts under a highway",
+      "g": "b",
+      "e": {
+       "t": "mixes-the-types",
+       "a": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "A ruler lies over the gap between two books",
+      "g": "b",
+      "e": {
+       "t": "mixes-the-types",
+       "a": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "A flat concrete deck rests on a row of pillars",
+      "g": "b",
+      "e": {
+       "t": "mixes-the-types",
+       "a": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "A short footpath on two thick wooden bars",
+      "g": "b",
+      "e": {
+       "t": "mixes-the-types",
+       "a": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "One long bar holds the road from below",
+      "g": "b",
+      "e": {
+       "t": "mixes-the-types",
+       "a": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "Steel bars form a row of triangles beside the rails",
+      "g": "t",
+      "e": {
+       "b": "mixes-the-types",
+       "a": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "A frame of zigzag bars carries a train",
+      "g": "t",
+      "e": {
+       "b": "mixes-the-types",
+       "a": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "Many thin slanting bars, joined end to end",
+      "g": "t",
+      "e": {
+       "b": "mixes-the-types",
+       "a": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "A wooden roof over it, and triangles in its sides",
+      "g": "t",
+      "e": {
+       "b": "mixes-the-types",
+       "a": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "Drinking straws, taped into a chain of triangles",
+      "g": "t",
+      "e": {
+       "b": "mixes-the-types",
+       "a": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "A light frame that looks like a crane laid flat",
+      "g": "t",
+      "e": {
+       "b": "mixes-the-types",
+       "a": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "Bars go up and down in a W pattern along the road",
+      "g": "t",
+      "e": {
+       "b": "mixes-the-types",
+       "a": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "No bar is thick, but three and three lock together",
+      "g": "t",
+      "e": {
+       "b": "mixes-the-types",
+       "a": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "Old stones lean on one another in a half circle",
+      "g": "a",
+      "e": {
+       "b": "mixes-the-types",
+       "t": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "A curve below the road pushes against both cliffs",
+      "g": "a",
+      "e": {
+       "b": "mixes-the-types",
+       "t": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "A round opening of wedge-shaped stones",
+      "g": "a",
+      "e": {
+       "b": "mixes-the-types",
+       "t": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "A Roman bridge with a row of half circles",
+      "g": "a",
+      "e": {
+       "b": "mixes-the-types",
+       "t": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "A steel bow under the road, its feet in the rock",
+      "g": "a",
+      "e": {
+       "b": "mixes-the-types",
+       "t": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "A curved strip of card held between two books",
+      "g": "a",
+      "e": {
+       "b": "mixes-the-types",
+       "t": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "Its middle stone at the top locks the curve",
+      "g": "a",
+      "e": {
+       "b": "mixes-the-types",
+       "t": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "The load runs down a curve into both banks",
+      "g": "a",
+      "e": {
+       "b": "mixes-the-types",
+       "t": "mixes-the-types",
+       "s": "mixes-the-types"
+      }
+     },
+     {
+      "t": "Two tall towers with thick cables hanging in between",
+      "g": "s",
+      "e": {
+       "b": "mixes-the-types",
+       "t": "mixes-the-types",
+       "a": "mixes-the-types"
+      }
+     },
+     {
+      "t": "The road hangs on many thin upright ropes",
+      "g": "s",
+      "e": {
+       "b": "mixes-the-types",
+       "t": "mixes-the-types",
+       "a": "mixes-the-types"
+      }
+     },
+     {
+      "t": "A rope footbridge that sways as you walk",
+      "g": "s",
+      "e": {
+       "b": "mixes-the-types",
+       "t": "mixes-the-types",
+       "a": "mixes-the-types"
+      }
+     },
+     {
+      "t": "Big cables are anchored in the ground at both ends",
+      "g": "s",
+      "e": {
+       "b": "mixes-the-types",
+       "t": "mixes-the-types",
+       "a": "mixes-the-types"
+      }
+     },
+     {
+      "t": "The deck would drop if the main cable were cut",
+      "g": "s",
+      "e": {
+       "b": "mixes-the-types",
+       "t": "mixes-the-types",
+       "a": "mixes-the-types"
+      }
+     },
+     {
+      "t": "A long sagging cable holds the deck from above",
+      "g": "s",
+      "e": {
+       "b": "mixes-the-types",
+       "t": "mixes-the-types",
+       "a": "mixes-the-types"
+      }
+     },
+     {
+      "t": "Towers carry the cables, cables carry the road",
+      "g": "s",
+      "e": {
+       "b": "mixes-the-types",
+       "t": "mixes-the-types",
+       "a": "mixes-the-types"
+      }
+     },
+     {
+      "t": "String over two chairs holds a paper road",
+      "g": "s",
+      "e": {
+       "b": "mixes-the-types",
+       "t": "mixes-the-types",
+       "a": "mixes-the-types"
+      }
+     }
+    ],
+    "ask": "brt"
+   },
+   "items": 10
+  },
+  {
+   "id": "how-many-posts",
+   "can": "posts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "pst",
+    "pairs": [
+     {
+      "q": "The gap is 20 feet wide. Each beam reaches 10 feet.",
+      "a": "1 post",
+      "near": [
+       "2 posts",
+       "3 posts"
+      ]
+     },
+     {
+      "q": "The gap is 30 feet wide. Each beam reaches 10 feet.",
+      "a": "2 posts",
+      "near": [
+       "3 posts",
+       "1 post"
+      ]
+     },
+     {
+      "q": "The gap is 40 feet wide. Each beam reaches 10 feet.",
+      "a": "3 posts",
+      "near": [
+       "4 posts",
+       "5 posts"
+      ]
+     },
+     {
+      "q": "The gap is 50 feet wide. Each beam reaches 10 feet.",
+      "a": "4 posts",
+      "near": [
+       "5 posts",
+       "3 posts"
+      ]
+     },
+     {
+      "q": "The gap is 60 feet wide. Each beam reaches 10 feet.",
+      "a": "5 posts",
+      "near": [
+       "6 posts",
+       "7 posts"
+      ]
+     },
+     {
+      "q": "The gap is 70 feet wide. Each beam reaches 10 feet.",
+      "a": "6 posts",
+      "near": [
+       "7 posts",
+       "5 posts"
+      ]
+     },
+     {
+      "q": "The gap is 80 feet wide. Each beam reaches 10 feet.",
+      "a": "7 posts",
+      "near": [
+       "8 posts",
+       "6 posts"
+      ]
+     },
+     {
+      "q": "The gap is 90 feet wide. Each beam reaches 10 feet.",
+      "a": "8 posts",
+      "near": [
+       "7 posts",
+       "6 posts"
+      ]
+     },
+     {
+      "q": "The gap is 40 feet wide. Each beam reaches 20 feet.",
+      "a": "1 post",
+      "near": [
+       "2 posts",
+       "3 posts"
+      ]
+     },
+     {
+      "q": "The gap is 60 feet wide. Each beam reaches 20 feet.",
+      "a": "2 posts",
+      "near": [
+       "3 posts",
+       "4 posts"
+      ]
+     },
+     {
+      "q": "The gap is 80 feet wide. Each beam reaches 20 feet.",
+      "a": "3 posts",
+      "near": [
+       "4 posts",
+       "2 posts"
+      ]
+     },
+     {
+      "q": "The gap is 100 feet wide. Each beam reaches 20 feet.",
+      "a": "4 posts",
+      "near": [
+       "5 posts",
+       "6 posts"
+      ]
+     },
+     {
+      "q": "The gap is 120 feet wide. Each beam reaches 20 feet.",
+      "a": "5 posts",
+      "near": [
+       "6 posts",
+       "4 posts"
+      ]
+     },
+     {
+      "q": "The gap is 140 feet wide. Each beam reaches 20 feet.",
+      "a": "6 posts",
+      "near": [
+       "7 posts",
+       "8 posts"
+      ]
+     },
+     {
+      "q": "The gap is 160 feet wide. Each beam reaches 20 feet.",
+      "a": "7 posts",
+      "near": [
+       "8 posts",
+       "6 posts"
+      ]
+     },
+     {
+      "q": "The gap is 180 feet wide. Each beam reaches 20 feet.",
+      "a": "8 posts",
+      "near": [
+       "7 posts",
+       "6 posts"
+      ]
+     },
+     {
+      "q": "The gap is 60 feet wide. Each beam reaches 30 feet.",
+      "a": "1 post",
+      "near": [
+       "2 posts",
+       "3 posts"
+      ]
+     },
+     {
+      "q": "The gap is 90 feet wide. Each beam reaches 30 feet.",
+      "a": "2 posts",
+      "near": [
+       "3 posts",
+       "1 post"
+      ]
+     },
+     {
+      "q": "The gap is 120 feet wide. Each beam reaches 30 feet.",
+      "a": "3 posts",
+      "near": [
+       "4 posts",
+       "5 posts"
+      ]
+     },
+     {
+      "q": "The gap is 150 feet wide. Each beam reaches 30 feet.",
+      "a": "4 posts",
+      "near": [
+       "5 posts",
+       "3 posts"
+      ]
+     },
+     {
+      "q": "The gap is 180 feet wide. Each beam reaches 30 feet.",
+      "a": "5 posts",
+      "near": [
+       "6 posts",
+       "7 posts"
+      ]
+     },
+     {
+      "q": "The gap is 210 feet wide. Each beam reaches 30 feet.",
+      "a": "6 posts",
+      "near": [
+       "7 posts",
+       "5 posts"
+      ]
+     },
+     {
+      "q": "The gap is 240 feet wide. Each beam reaches 30 feet.",
+      "a": "7 posts",
+      "near": [
+       "8 posts",
+       "6 posts"
+      ]
+     },
+     {
+      "q": "The gap is 270 feet wide. Each beam reaches 30 feet.",
+      "a": "8 posts",
+      "near": [
+       "7 posts",
+       "6 posts"
+      ]
+     },
+     {
+      "q": "The gap is 100 feet wide. Each beam reaches 50 feet.",
+      "a": "1 post",
+      "near": [
+       "2 posts",
+       "3 posts"
+      ]
+     },
+     {
+      "q": "The gap is 150 feet wide. Each beam reaches 50 feet.",
+      "a": "2 posts",
+      "near": [
+       "3 posts",
+       "4 posts"
+      ]
+     },
+     {
+      "q": "The gap is 200 feet wide. Each beam reaches 50 feet.",
+      "a": "3 posts",
+      "near": [
+       "4 posts",
+       "2 posts"
+      ]
+     },
+     {
+      "q": "The gap is 250 feet wide. Each beam reaches 50 feet.",
+      "a": "4 posts",
+      "near": [
+       "5 posts",
+       "6 posts"
+      ]
+     },
+     {
+      "q": "The gap is 300 feet wide. Each beam reaches 50 feet.",
+      "a": "5 posts",
+      "near": [
+       "6 posts",
+       "4 posts"
+      ]
+     },
+     {
+      "q": "The gap is 350 feet wide. Each beam reaches 50 feet.",
+      "a": "6 posts",
+      "near": [
+       "7 posts",
+       "8 posts"
+      ]
+     },
+     {
+      "q": "The gap is 400 feet wide. Each beam reaches 50 feet.",
+      "a": "7 posts",
+      "near": [
+       "8 posts",
+       "6 posts"
+      ]
+     },
+     {
+      "q": "The gap is 450 feet wide. Each beam reaches 50 feet.",
+      "a": "8 posts",
+      "near": [
+       "7 posts",
+       "6 posts"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "choose-and-mend",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "chb",
+    "items": [
+     {
+      "id": "creek",
+      "show": "A path must cross a creek 8 feet wide. A few walkers use it each day.",
+      "a": "A simple beam bridge of wood",
+      "no": {
+       "A suspension bridge, as it is the strongest": "strongest-is-best",
+       "None, 8 feet is too far": "overlooks-the-place"
+      }
+     },
+     {
+      "id": "strait",
+      "show": "The gap is 4,000 feet of deep water. Large ships pass, so no posts may stand in the middle.",
+      "a": "A suspension bridge on towers",
+      "no": {
+       "A beam bridge with one long beam": "overlooks-the-place",
+       "A row of short stone arches": "overlooks-the-place"
+      }
+     },
+     {
+      "id": "rock",
+      "show": "A deep valley has walls of hard rock on both sides.",
+      "a": "The rock holds the feet of the arch",
+      "no": {
+       "An arch needs no feet at all": "overlooks-the-place",
+       "Arches weigh nothing": "strongest-is-best"
+      }
+     },
+     {
+      "id": "mud",
+      "show": "Both banks are soft mud.",
+      "a": "Its feet would slide apart",
+      "no": {
+       "It would be too strong for mud": "strongest-is-best",
+       "It would look too round": "falling-only"
+      }
+     },
+     {
+      "id": "sag",
+      "show": "A paper bridge sinks in the middle. Its ends lie well on the books.",
+      "a": "The middle, where it gives way",
+      "no": {
+       "The two ends, with more tape": "mends-the-wrong-spot",
+       "The books, with heavier ones": "mends-the-wrong-spot"
+      }
+     },
+     {
+      "id": "slow",
+      "show": "A model bridge is tested with coins.",
+      "a": "You see where it bends first",
+      "no": {
+       "The coins would run out too soon": "all-at-once",
+       "It makes the bridge stronger": "all-at-once"
+      }
+     },
+     {
+      "id": "sway",
+      "show": "A new footbridge has never broken, but it sways so much that people feel sick.",
+      "a": "No, for people cannot use it well",
+      "no": {
+       "Yes, since it has never fallen down": "falling-only",
+       "Yes, swaying means it is strong": "falling-only"
+      }
+     },
+     {
+      "id": "over",
+      "show": "A bridge for ten walkers is built to hold a hundred trucks.",
+      "a": "Far too much stuff and money",
+      "no": {
+       "None, stronger is always better": "strongest-is-best",
+       "It will fall sooner": "falling-only"
+      }
+     },
+     {
+      "id": "long",
+      "show": "A beam over a gap is made twice as long, with the same thickness.",
+      "a": "It sags more than it did before",
+      "no": {
+       "It sags less, as there is more of it": "strongest-is-best",
+       "It stays as straight as before": "mends-the-wrong-spot"
+      }
+     },
+     {
+      "id": "tri",
+      "show": "A model of straws leans to one side, as its side frames are squares.",
+      "a": "A straw from corner to corner",
+      "no": {
+       "A second layer of coins on top": "mends-the-wrong-spot",
+       "A longer road on the same frame": "overlooks-the-place"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "three-rounds-one-sheet",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "limit": "one sheet of paper, no tape",
+      "hint": "fold it into a fan with the folds running from bank to bank"
+     },
+     {
+      "limit": "one sheet of paper and a strip of tape as long as a hand",
+      "hint": "fold up both long sides like a gutter and tape the corners"
+     },
+     {
+      "limit": "two sheets of paper, no tape",
+      "hint": "bend one into an arch between the books and lay the other one on top"
+     }
+    ]
+   },
+   "materials": "copy paper: {limit} | two equal stacks of books, no higher than a fist | as many coins of one kind as you have, up to fifty | a ruler | paper for notes",
+   "setup": "on the table: the stacks stand 8 inches apart | allowed: {limit}",
+   "ask": "round 1: your child builds and lays coins in the middle one by one until it gives way; writes the number | ask: where did it give way first? | round 2: change just that place, test again | round 3 the same | if stuck: {hint} | ask: which change helped most? how do you know? | then lay a flat sheet over the same gap: how many coins? hardly any",
+   "watch": [
+    {
+     "see": "looks closely at the bend before changing anything",
+     "means": "works like a builder",
+     "next": "ask: what do you think bends next?"
+    },
+    {
+     "see": "builds a new one each time",
+     "means": "a new start is tempting",
+     "next": "ask: what was good about the old one?"
+    },
+    {
+     "see": "pushes the books closer together",
+     "means": "clever, and another task",
+     "next": "say: the river stays as wide as it is"
+    },
+    {
+     "see": "the coins slide off",
+     "means": "a low heap is hard on a slope",
+     "next": "lay them flat and in a row over the middle"
+    },
+    {
+     "see": "the bridge carries all the coins",
+     "means": "a sheet folded like a fan is very stiff",
+     "next": "move both stacks one inch apart, note the new width, start again with a flat heap in the middle"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things; count them before and after | low on the table: nothing heavier than coins, and nobody steps on a model or on a plank over a gap"
+  },
+  {
+   "id": "a-bridge-for-this-place",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "a park path over a ditch 6 feet wide, with little money",
+      "ans": "a beam: short, simple, cheap"
+     },
+     {
+      "place": "a railroad over a gap of 200 feet; the train is heavy",
+      "ans": "a truss, or an arch if the banks are of rock"
+     },
+     {
+      "place": "a road over a rocky gorge 300 feet wide; no posts can stand down there",
+      "ans": "an arch that pushes against the rock"
+     },
+     {
+      "place": "a highway over a sea arm nearly a mile wide, where big ships pass",
+      "ans": "a suspension bridge with tall towers and a high road"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a crayon in another color",
+   "setup": "the place: {place}",
+   "ask": "your child asks you three questions about the place first; make up fair answers | then draws the bridge from the side and colors the parts that carry the load | you are the mayor and ask: why not a cheaper one? why not a stronger one? | for you: {ans}; another kind is fine with a good reason | ask: where would you look first after a storm?",
+   "watch": [
+    {
+     "see": "asks about banks, ships, money or load",
+     "means": "starts with the place",
+     "next": "ask: which answer would change your drawing?"
+    },
+    {
+     "see": "draws the biggest one for the ditch",
+     "means": "big bridges are exciting",
+     "next": "ask as mayor: and who pays for that?"
+    },
+    {
+     "see": "forgets what holds the ends",
+     "means": "the ends look dull",
+     "next": "ask: what does this cable hold on to?"
+    }
+   ],
+   "safety": "drawing only: nobody lays or walks on a plank over water or a ditch"
+  }
+ ],
+ "left_out": {
+  "arches held between books, triangles": "in shapes-in-structures",
+  "columns of folded paper": "in what-makes-a-strong-structure",
+  "cable-stayed bridges": "one line in the lesson"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bridge",
+  "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+  "https://nap.nationalacademies.org/read/22617/chapter/3 (summary only)"
+ ]
+}

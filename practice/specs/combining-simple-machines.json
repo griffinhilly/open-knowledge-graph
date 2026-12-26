@@ -1,0 +1,937 @@
+{
+ "topic": "combining-simple-machines",
+ "understand": {
+  "def": "a compound machine: two or more simple machines that work together",
+  "pass": "what comes out of one goes into the next",
+  "parts": "look for: a bar that turns at a point, a wheel fixed to an axle, a wedge, a thread, a ramp, a pulley",
+  "mult": "the gains multiply: 2 times, then 3 times, makes 6 times; and the ways multiply too",
+  "price": "no free gift: more force means a longer way for the hand, and each join rubs",
+  "plan": "plan from the job backward: what must happen last? what could do that?"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "names the simple machines inside a machine"
+  },
+  "mult": {
+   "claim": "produce",
+   "does": "works out the gain of two machines in a chain"
+  },
+  "chain": {
+   "claim": "explain",
+   "does": "follows a push through several machines"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "joins simple machines into a chain"
+  },
+  "see": {
+   "claim": "explain",
+   "does": "finds the simple machines in a real tool by looking"
+  }
+ },
+ "errors": {
+  "mixes-the-parts": {
+   "looks": "takes one simple machine for another",
+   "suggests": "one part can look like several",
+   "next": "ask: what does it do: turn at a point, turn together, split, or wind along?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and work it out again, slowly"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "parts-work-alone": {
+   "looks": "does not see that one part drives the next",
+   "suggests": "one looks at each part by itself",
+   "next": "ask: what pushes this part?"
+  },
+  "wrong-spot": {
+   "looks": "mends a part that works",
+   "suggests": "the end is where one looks",
+   "next": "ask: which was the last thing that still moved?"
+  },
+  "only-big-ones": {
+   "looks": "thinks a compound machine must be big or have a motor",
+   "suggests": "the name sounds large",
+   "next": "ask: how many parts does a pair of scissors have?"
+  },
+  "free-gift": {
+   "looks": "thinks two machines cheat the trade",
+   "suggests": "more machines, more help",
+   "next": "ask: how far does your hand go now?"
+  }
+ },
+ "lines": {
+  "prt": "which simple machine is this part?",
+  "prt.l": "a stiff bar turns at one point",
+  "prt.w": "a wide round part and a thin one turn together, or a wheel rolls on its axle",
+  "prt.d": "a thick end that thins to an edge or point pushes things apart",
+  "prt.s": "a winding ridge turns and moves along",
+  "mul": "leave out rubbing. how many times stronger is the push in the end?",
+  "mul.why": "the second machine makes the whole result of the first one stronger: multiply",
+  "drv.bike": "what does the pedal arm turn first?",
+  "drv.bike.why": "pedal, front gear, chain, back gear, back wheel",
+  "drv.stuck": "where do you look?",
+  "drv.stuck.why": "the last thing that moved was the lever",
+  "drv.small": "what would you say?",
+  "drv.small.why": "two or more simple machines working together: that is all it takes",
+  "drv.gift": "how far does the hand have to go?",
+  "drv.gift.why": "force gained, way paid, also in a chain",
+  "drv.barrow": "which part makes the lifting easier?",
+  "drv.barrow.why": "lever for lifting, wheel for rolling: each has its own job",
+  "drv.nowheel": "what still works?",
+  "drv.nowheel.why": "the lever works; now you must drag",
+  "drv.rub": "what eats up the push?",
+  "drv.rub.why": "each join takes its share",
+  "drv.back": "what do you think about first?",
+  "drv.back.why": "plan from the job backward",
+  "drv.open": "what is the wide key for?",
+  "drv.open.why": "the key is a wheel: your hand goes a long way round, the axle turns with force",
+  "drv.order": "why?",
+  "drv.order.why": "what comes out of one must fit into the next"
+ },
+ "tasks": [
+  {
+   "id": "which-machine-is-this-part",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "groups": {
+     "l": "a lever",
+     "w": "a wheel and axle",
+     "d": "a wedge",
+     "s": "a screw"
+    },
+    "items": [
+     {
+      "t": "Scissors: each arm, from handle to tip",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-parts",
+       "d": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Wheelbarrow: the long handles that you lift",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-parts",
+       "d": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Bicycle: the brake handle under your fingers",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-parts",
+       "d": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Nail clipper: the bar on top that you press",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-parts",
+       "d": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Stapler: the arm you push down",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-parts",
+       "d": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Shovel: the shaft that you press down on",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-parts",
+       "d": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Tongs: each of the two arms",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-parts",
+       "d": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Trash can: the pedal that lifts the lid",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-parts",
+       "d": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Hole punch: the handle you squeeze",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-parts",
+       "d": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Wheelbarrow: the round part in front that rolls",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-parts",
+       "d": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Bicycle: the back tire and the rod it sits on",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-parts",
+       "d": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Car: the steering wheel and its rod",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-parts",
+       "d": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Can opener: the wide key that you twist round",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-parts",
+       "d": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Skateboard: what it rolls on",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-parts",
+       "d": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Door: the round knob and its thin rod",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-parts",
+       "d": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Toy car: what turns under its floor",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-parts",
+       "d": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Water tap: the round knob and its thin stem",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-parts",
+       "d": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Old ship: the steering wheel and its drum",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-parts",
+       "d": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Scissors: the two sharp edges",
+      "g": "d",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Shovel: the thin front that goes into soil",
+      "g": "d",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Nail clipper: the two cutting edges",
+      "g": "d",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Stapler: the two sharp points of a staple",
+      "g": "d",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Knife: its blade",
+      "g": "d",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Axe: the head that splits a log",
+      "g": "d",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Hole punch: the edge that cuts the paper",
+      "g": "d",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Pencil sharpener: the blade that shaves the wood",
+      "g": "d",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Plow: the iron that opens the ground",
+      "g": "d",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "s": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Vise: the long rod that winds its jaws shut",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "d": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Bottle: the neck where the cap twists on",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "d": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Piano stool: the post that climbs as the seat spins",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "d": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Meat grinder: the winding part that pushes meat along",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "d": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Hand drill: the winding groove of the bit",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "d": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Clamp: the threaded rod that presses down",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "d": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Car jack: the threaded rod that you crank",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "d": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Glue stick: the ridged rod inside",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "d": "mixes-the-parts"
+      }
+     },
+     {
+      "t": "Wine press: the thick ridged post",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-parts",
+       "w": "mixes-the-parts",
+       "d": "mixes-the-parts"
+      }
+     }
+    ],
+    "ask": "prt"
+   },
+   "items": 10
+  },
+  {
+   "id": "gains-that-multiply",
+   "can": "mult",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "matchUp",
+   "params": {
+    "ask": "mul",
+    "pairs": [
+     {
+      "q": "The first machine makes the push 2 times stronger. The second takes that and makes it 2 times stronger.",
+      "a": "4 times",
+      "near": [
+       "6 times",
+       "8 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 2 times stronger. The second takes that and makes it 3 times stronger.",
+      "a": "6 times",
+      "near": [
+       "4 times",
+       "8 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 2 times stronger. The second takes that and makes it 4 times stronger.",
+      "a": "8 times",
+      "near": [
+       "6 times",
+       "4 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 2 times stronger. The second takes that and makes it 5 times stronger.",
+      "a": "10 times",
+      "near": [
+       "12 times",
+       "15 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 2 times stronger. The second takes that and makes it 6 times stronger.",
+      "a": "12 times",
+      "near": [
+       "8 times",
+       "15 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 2 times stronger. The second takes that and makes it 8 times stronger.",
+      "a": "16 times",
+      "near": [
+       "10 times",
+       "15 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 2 times stronger. The second takes that and makes it 10 times stronger.",
+      "a": "20 times",
+      "near": [
+       "12 times",
+       "24 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 3 times stronger. The second takes that and makes it 2 times stronger.",
+      "a": "6 times",
+      "near": [
+       "8 times",
+       "9 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 3 times stronger. The second takes that and makes it 3 times stronger.",
+      "a": "9 times",
+      "near": [
+       "6 times",
+       "8 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 3 times stronger. The second takes that and makes it 4 times stronger.",
+      "a": "12 times",
+      "near": [
+       "15 times",
+       "16 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 3 times stronger. The second takes that and makes it 5 times stronger.",
+      "a": "15 times",
+      "near": [
+       "8 times",
+       "16 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 3 times stronger. The second takes that and makes it 6 times stronger.",
+      "a": "18 times",
+      "near": [
+       "9 times",
+       "16 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 3 times stronger. The second takes that and makes it 10 times stronger.",
+      "a": "30 times",
+      "near": [
+       "40 times",
+       "60 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 4 times stronger. The second takes that and makes it 2 times stronger.",
+      "a": "8 times",
+      "near": [
+       "6 times",
+       "9 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 4 times stronger. The second takes that and makes it 3 times stronger.",
+      "a": "12 times",
+      "near": [
+       "10 times",
+       "9 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 4 times stronger. The second takes that and makes it 4 times stronger.",
+      "a": "16 times",
+      "near": [
+       "8 times",
+       "18 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 4 times stronger. The second takes that and makes it 5 times stronger.",
+      "a": "20 times",
+      "near": [
+       "9 times",
+       "18 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 4 times stronger. The second takes that and makes it 10 times stronger.",
+      "a": "40 times",
+      "near": [
+       "30 times",
+       "60 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 5 times stronger. The second takes that and makes it 2 times stronger.",
+      "a": "10 times",
+      "near": [
+       "12 times",
+       "15 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 5 times stronger. The second takes that and makes it 3 times stronger.",
+      "a": "15 times",
+      "near": [
+       "8 times",
+       "12 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 5 times stronger. The second takes that and makes it 4 times stronger.",
+      "a": "20 times",
+      "near": [
+       "9 times",
+       "24 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 5 times stronger. The second takes that and makes it 5 times stronger.",
+      "a": "25 times",
+      "near": [
+       "10 times",
+       "24 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 5 times stronger. The second takes that and makes it 6 times stronger.",
+      "a": "30 times",
+      "near": [
+       "40 times",
+       "60 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 6 times stronger. The second takes that and makes it 2 times stronger.",
+      "a": "12 times",
+      "near": [
+       "8 times",
+       "15 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 6 times stronger. The second takes that and makes it 3 times stronger.",
+      "a": "18 times",
+      "near": [
+       "9 times",
+       "16 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 6 times stronger. The second takes that and makes it 4 times stronger.",
+      "a": "24 times",
+      "near": [
+       "10 times",
+       "25 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 6 times stronger. The second takes that and makes it 5 times stronger.",
+      "a": "30 times",
+      "near": [
+       "40 times",
+       "60 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 10 times stronger. The second takes that and makes it 2 times stronger.",
+      "a": "20 times",
+      "near": [
+       "12 times",
+       "18 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 10 times stronger. The second takes that and makes it 3 times stronger.",
+      "a": "30 times",
+      "near": [
+       "40 times",
+       "60 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 10 times stronger. The second takes that and makes it 4 times stronger.",
+      "a": "40 times",
+      "near": [
+       "30 times",
+       "60 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 10 times stronger. The second takes that and makes it 6 times stronger.",
+      "a": "60 times",
+      "near": [
+       "16 times",
+       "40 times"
+      ]
+     },
+     {
+      "q": "The first machine makes the push 8 times stronger. The second takes that and makes it 3 times stronger.",
+      "a": "24 times",
+      "near": [
+       "25 times",
+       "30 times"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-drives-what",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "drv",
+    "items": [
+     {
+      "id": "bike",
+      "show": "You press a pedal of a bicycle.",
+      "a": "The front gear",
+      "no": {
+       "The back wheel, straight away": "parts-work-alone",
+       "The brakes": "parts-work-alone"
+      }
+     },
+     {
+      "id": "stuck",
+      "show": "A chain machine: a car rolls down a ramp, hits a lever, the lever pushes a box. The car rolls, the lever swings, the box stays.",
+      "a": "Between the lever and the box",
+      "no": {
+       "At the top of the ramp": "wrong-spot",
+       "At the wheels of the car": "wrong-spot"
+      }
+     },
+     {
+      "id": "small",
+      "show": "Zoe says: scissors are too simple to be a compound machine.",
+      "a": "Two levers and two wedges are in there",
+      "no": {
+       "True, since they have no motor": "only-big-ones",
+       "True, since they are far too small": "only-big-ones"
+      }
+     },
+     {
+      "id": "gift",
+      "show": "Two machines in a row make the push 6 times stronger.",
+      "a": "6 times as far as the load",
+      "no": {
+       "Less far than the load": "free-gift",
+       "Just as far, since there are two of them": "free-gift"
+      }
+     },
+     {
+      "id": "barrow",
+      "show": "You lift the handles of a wheelbarrow and walk.",
+      "a": "The long handles",
+      "no": {
+       "The wheel in front, since it is round": "mixes-the-parts",
+       "The load itself": "parts-work-alone"
+      }
+     },
+     {
+      "id": "nowheel",
+      "show": "The wheel of a wheelbarrow is stuck and cannot turn.",
+      "a": "Lifting the load by the handles",
+      "no": {
+       "Nothing at all": "parts-work-alone",
+       "Everything, the wheel is only for looks": "parts-work-alone"
+      }
+     },
+     {
+      "id": "rub",
+      "show": "A machine is a chain of eight simple machines. Little comes out at the end.",
+      "a": "Rubbing at every single join",
+      "no": {
+       "The gains, they cancel out": "free-gift",
+       "Nothing, eight always give more than one": "free-gift"
+      }
+     },
+     {
+      "id": "back",
+      "show": "You plan a machine that must ring a bell at the end.",
+      "a": "What could hit the bell",
+      "no": {
+       "Which color the ramp gets": "wrong-spot",
+       "How to use as many parts as possible": "only-big-ones"
+      }
+     },
+     {
+      "id": "open",
+      "show": "A hand can opener has a wide key, a sharp wheel and two long handles.",
+      "a": "It makes the turning easier",
+      "no": {
+       "It cuts the metal": "mixes-the-parts",
+       "It holds the can upright": "mixes-the-parts"
+      }
+     },
+     {
+      "id": "order",
+      "show": "Ramp, then lever, then paper flag. Someone swaps ramp and lever. The flag stays down.",
+      "a": "Each part needs the one before it",
+      "no": {
+       "The flag has become too heavy": "wrong-spot",
+       "Ramps only work indoors": "parts-work-alone"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "three-things-in-a-row",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "end": "a folded paper flag falls over",
+      "hint": "start with the flag: what could tip it? the end of a strip that swings"
+     },
+     {
+      "end": "a second toy car starts to roll",
+      "hint": "set the second car on the floor, so that the end of the strip pushes it from behind"
+     },
+     {
+      "end": "a spoon slides against a plastic cup and clinks",
+      "hint": "let the swinging strip push the spoon"
+     }
+    ]
+   },
+   "materials": "a toy car | a stiff piece of cardboard as a ramp, with one book under it | a strip of stiff cardboard as long as a ruler, with a loose paper loop taped under its middle | a fat marker that you hold upright through the loop | paper, tape, a plastic cup and a spoon",
+   "setup": "on the floor | the goal: {end}",
+   "ask": "your child starts with the goal and draws backward: what makes that happen? and what sets that off? | at least two simple machines; the ramp may be one, the strip that swings flat round the marker may be another | build it from the end, test each join alone, then all of it | if it stops: what was the last thing that moved? | if stuck: {hint} | ask: which simple machines are in it? what goes out of one and into the next?",
+   "watch": [
+    {
+     "see": "tests each join alone",
+     "means": "works like a builder",
+     "next": "ask: which join fails most often?"
+    },
+    {
+     "see": "builds from the start and gets stuck",
+     "means": "the natural order",
+     "next": "ask: what does the last thing need?"
+    },
+    {
+     "see": "wants ten steps at once",
+     "means": "it is exciting",
+     "next": "say: two that work, then add one"
+    },
+    {
+     "see": "helps with a finger",
+     "means": "everybody does",
+     "next": "ask: what could do the job of your finger?"
+    },
+    {
+     "see": "the car hits the strip and the strip only slides",
+     "means": "the loop is too tight, or the car hits too near the marker",
+     "next": "widen the loop; let the car hit the far end of the strip"
+    }
+   ],
+   "safety": "on the floor, one book high, light things only: nothing heavy hangs or falls, nothing is shot | small wheels: choking risk for a child under 3 or one who mouths things | clear the floor after"
+  },
+  {
+   "id": "take-it-apart-on-paper",
+   "can": "see",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tool": "a wheelbarrow, real or in a picture",
+      "ans": "lever: the handles turn round the wheel; wheel and axle: it rolls"
+     },
+     {
+      "tool": "a pair of blunt scissors, shut, lying on the table",
+      "ans": "two levers that turn at the pin; two wedges: the blades"
+     },
+     {
+      "tool": "a bicycle on its stand, or in a picture",
+      "ans": "pedal arms and brake handles are levers; wheels on axles; gears; screws hold it together"
+     },
+     {
+      "tool": "a stapler in a picture",
+      "ans": "a lever: the top arm; wedges: the points of the staple"
+     }
+    ]
+   },
+   "materials": "paper, two crayons | {tool}",
+   "setup": "look with hands behind the back: {tool}",
+   "ask": "your child draws it big and puts a ring round each simple machine | ask: where does your hand push? follow the push with a crayon to the place where the work is done | ask: what goes out of the first machine and into the second? | for you: {ans} | ask: which part could you leave out, and what would be harder then?",
+   "watch": [
+    {
+     "see": "follows the push all the way",
+     "means": "sees the chain and not only parts",
+     "next": "ask: where is force gained, where is way gained?"
+    },
+    {
+     "see": "names one machine and stops",
+     "means": "the big part hides the others",
+     "next": "ask: what does the work at the very end?"
+    },
+    {
+     "see": "finds more than you did",
+     "means": "often happens: screws are everywhere",
+     "next": "good; ask what that one does"
+    }
+   ],
+   "safety": "look, draw and point: hands off blades, points and chains; nothing is taken apart | a bicycle: nobody turns pedals or wheels while fingers are near the chain"
+  }
+ ],
+ "left_out": {
+  "one lever, one pulley, one gear": "in levers-in-action, pulleys-in-action, gears-and-wheels",
+  "can openers and sharpeners in the hand": "left out: blades; pictures and drawings serve"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Simple_machine"
+ ]
+}

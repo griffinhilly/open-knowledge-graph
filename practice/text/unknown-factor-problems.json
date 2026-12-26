@@ -1,0 +1,97 @@
+{
+ "title": "Find the missing number",
+ "intro": "Your child is learning to find a gap in a line, such as 7 × ? = 42, with a times fact or by dividing. The sign in the line shows the way.",
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "means": "Your child may not be looking at which number is missing.",
+   "next": "Put the answer in the gap and read the line aloud. Ask, \"Is it true?\""
+  },
+  "one-off": {
+   "means": "It may be a slip in the fact.",
+   "next": "Put the answer in and work the line out together."
+  },
+  "takes-away-for-times": {
+   "means": "Your child may be treating every gap like a plus gap.",
+   "next": "Read it aloud: \"5 times what is 40?\""
+  },
+  "divides-for-plus": {
+   "means": "Your child may not be looking at the sign.",
+   "next": "Read it aloud: \"5 and how many more is 40?\""
+  },
+  "repeats-the-sign": {
+   "means": "Your child may be doing what they see.",
+   "next": "Put your child's answer into the gap and ask, \"Is the line true?\""
+  },
+  "takes-another-sign": {
+   "means": "Your child may be guessing.",
+   "next": "Think of small numbers with the same sign first."
+  }
+ },
+ "tasks": {
+  "gap-comes-second": {
+   "title": "The gap comes second",
+   "about": "This checks whether your child can fill the gap when it stands second."
+  },
+  "gap-comes-first": {
+   "title": "The gap comes first",
+   "about": "This checks whether your child can fill the gap when it stands first."
+  },
+  "which-sign-finds-it": {
+   "title": "Which sign finds it?",
+   "about": "This checks whether your child can say which sign finds the gap."
+  },
+  "one-box-twice": {
+   "title": "One box, twice",
+   "materials": "You need paper and a pencil.",
+   "setup": "Draw two lines with empty boxes: box × box = {n}, and box + box = {n}.",
+   "say": "Say, \"In one line both boxes hide the same number. What is it in the first line? And in the second?\" Ask, \"Why is it not the same number?\" Then make it box × other box = {n} and ask, \"How many answers can you find now?\" Answer: in the first line it is {a}, since {a} × {a} = {n}. In the second it is {h}, since {h} + {h} = {n}. With two different boxes there are several answers.",
+   "watch": [
+    {
+     "see": "Halves {n} in both lines.",
+     "means": "Your child may be reading both signs as adding.",
+     "next": "Put {h} into the × line and ask, \"What does it give?\""
+    },
+    {
+     "see": "Gives two different numbers in the first line.",
+     "means": "Your child may be forgetting that the same box is the same number.",
+     "next": "Say, \"The two boxes are twins.\""
+    },
+    {
+     "see": "Tries numbers and gets nearer.",
+     "means": "That is a good way to look for it.",
+     "next": "Ask, \"Was that too much or too little? What next?\""
+    }
+   ]
+  },
+  "rows-under-the-paper": {
+   "title": "Rows under the paper",
+   "materials": "You need two sheets of paper and a pencil.",
+   "setup": "Draw {k} even rows with {r} dots in each. Before your child looks, cover all but the first row with the second sheet.",
+   "say": "Say, \"All rows are alike. There are {n} dots altogether.\" Ask, \"How many rows are there? How many are under the paper?\" Your child writes it with a gap, then lifts the sheet. Answer: {r} × ? = {n}, so there are {k} rows, {h} of them under the paper.",
+   "watch": [
+    {
+     "see": "Says {k} are under the paper.",
+     "means": "Your child may be forgetting the row in sight.",
+     "next": "Ask, \"Does your {k} count this row too?\""
+    },
+    {
+     "see": "Takes {r} from {n}.",
+     "means": "Your child finds how many dots are hidden, not the rows.",
+     "next": "Ask, \"How many rows do these dots make?\""
+    },
+    {
+     "see": "Counts in steps of {r}.",
+     "means": "That is a right way.",
+     "next": "Ask, \"Which fact would tell you at once?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "sign": "Which sign finds the missing number? Tap one. Then tap the check mark.",
+  "sign.div": "The line multiplies, so divide the total by the number you know.",
+  "sign.sub": "The line adds, so take the number you know from the total.",
+  "sign.mul": "The line divides the missing number, so multiply back.",
+  "sign.add": "The line takes something from the missing number, so put it back."
+ }
+}

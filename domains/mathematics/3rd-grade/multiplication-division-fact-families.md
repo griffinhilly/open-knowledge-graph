@@ -22,61 +22,76 @@ status: validated
 # Multiplication and Division Fact Families
 
 ## Core Idea
-A fact family ties four related number sentences: 3 × 4 = 12, 4 × 3 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3. Understanding these relationships reinforces that division undoes multiplication and shows how a single quantity can be expressed multiple ways.
+Dots in 3 rows of 4 tell four sentences: 3 × 4 = 12, 4 × 3 = 12, 12 ÷ 3 = 4 and 12 ÷ 4 = 3. They are a fact family, because they use the same three numbers. A sentence can be true and still belong to another family.
 
 ## How It's Best Learned
-Start with 12 tiles in 3 rows of 4. Have learners write one sentence for reading the rows, one for the columns, and one each for splitting the 12 into 3 equal rows and into 4 equal rows. Then move to fact-family triangles with one corner covered, such as 56 on top with 8 and a blank below, and ask which sentence finds the blank.
+1. Draw 12 dots in 3 rows of 4. Read them by rows, then turn the sheet and read them again.
+2. Draw a loop around one row, for 12 ÷ 3 = 4. Draw a loop around one column, for 12 ÷ 4 = 3.
+3. Write all four sentences next to the picture.
+4. Find things in even rows, such as an egg carton. Say all four sentences with words, for example: 12 eggs in 2 rows are 6 in each row.
+5. Sort sentences into three piles: in the family, true but from another family, and not true.
+
+If you are stuck, go back to the dots and ask what is being split up.
 
 ## Common Misconceptions
-- A fact family is just one times fact and one division fact. (Three numbers such as 3, 4 and 12 give four sentences: two multiplication facts with the factors swapped and two division facts.)
-- In the division sentences, the numbers can go in any order, like 3 ÷ 12 = 4. (The product is the total being split, so it comes first: 12 ÷ 3 = 4 and 12 ÷ 4 = 3.)
-- Division facts have to be memorized separately from multiplication facts. (Each division fact can be read from a known multiplication fact: 7 × 8 = 56 gives 56 ÷ 8 = 7 and 56 ÷ 7 = 8.)
+- You may think that a family has one × sentence and one ÷ sentence. With two different numbers it has two of each.
+- You may think that 3 ÷ 12 = 4 belongs to it. The 12 dots are split up, so 12 comes first.
+- You may think that every true sentence with 12 in it belongs. 2 × 6 = 12 is true, but 2 and 6 are another family.
+- You may think that a picture shows only one sentence. Turn it and look along the other way.
 
 ## Questions
 
 ```yaml
-- question: "You are stuck on 56 ÷ 8. Which strategy using fact families helps you most directly?"
+- question: "Which sentence belongs to the family of 4, 6 and 24?"
   type: multiple-choice
   options:
-    - "Count up from 8 until you reach 56"
-    - "Ask yourself: 'What number times 8 equals 56?' and use your multiplication facts"
-    - "Subtract 8 repeatedly from 56 and count the steps"
-    - "Look for a pattern in multiples of 5"
+    - "3 × 8 = 24"
+    - "24 ÷ 6 = 4"
+    - "6 ÷ 24 = 4"
+    - "4 + 6 = 10"
   answer: 1
-  explanation: "Fact families reveal that division and multiplication are inverses. Instead of solving 56 ÷ 8 directly, you can ask the equivalent multiplication question: '? × 8 = 56.' If you know 7 × 8 = 56, the division answer is immediately 7. This is the core value of fact families: converting an unfamiliar division problem into a familiar multiplication problem from the same family."
+  explanation: "3 × 8 = 24 is true, but 3 and 8 are another family. 6 ÷ 24 = 4 is not true."
 
-- question: "Which set of three numbers forms a complete multiplication/division fact family with the equation 7 × 9 = 63?"
+- question: "You see dots in 2 rows of 7. Which sentence is not in the picture?"
   type: multiple-choice
   options:
-    - "7, 9, and 63 — giving four sentences: 7×9=63, 9×7=63, 63÷7=9, 63÷9=7"
-    - "7, 9, and 63 — giving six sentences, since there are three division forms"
-    - "7, 63, and 7 — because 63 divided by 7 equals 9, which should replace 9"
-    - "7 and 9 only — 63 is the product, not a member of the family"
-  answer: 0
-  explanation: "A fact family with two different factors consists of three numbers (here 7, 9, and 63) and exactly four number sentences: two multiplication (7×9=63 and 9×7=63) and two division (63÷7=9 and 63÷9=7). The product (63) is just as much a member of the family as the factors. Option B introduces a false idea about six sentences — a family like this one has exactly four."
+    - "14 ÷ 2 = 7"
+    - "7 × 2 = 14"
+    - "2 + 7 = 9"
+    - "14 ÷ 7 = 2"
+  answer: 2
+  explanation: "There are 14 dots, in 2 rows or in 7 columns. Nothing in the picture shows 9 dots."
 
-- question: "Knowing 6 × 7 = 42 automatically gives you the division fact 42 ÷ 7 = 6 without any additional calculation."
+- question: "If you know 6 × 7 = 42, you also know 42 ÷ 7 = 6."
   type: true-false
   answer: true
-  explanation: "This is exactly what fact families demonstrate: the three numbers 6, 7, and 42 are connected by four equations, and knowing any one gives you all four. Division is the inverse of multiplication, so 6 × 7 = 42 directly implies 42 ÷ 7 = 6 and 42 ÷ 6 = 7. No separate memorization of division facts is required if you fully understand the family relationship."
+  explanation: "The numbers 6, 7 and 42 are one family. 7 times what is 42? It is 6."
 
-- question: "A fact family typically contains exactly six number sentences — three using multiplication and three using division."
+- question: "The sentence 28 ÷ 2 = 14 is true, so it belongs to the family of 4, 7 and 28."
   type: true-false
   answer: false
-  explanation: "A standard fact family contains exactly four number sentences: two multiplication facts (a×b and b×a) and two division facts (the product ÷ first factor, and the product ÷ second factor). There is one exception: when the two factors are the same (like 5×5=25), the family collapses to just two distinct sentences (5×5=25 and 25÷5=5) because the swapped multiplication is identical."
+  explanation: "It is true, but 2 and 14 are another pair. The family of 4, 7, 28 uses only these three numbers."
 
-- question: "Why can knowing a multiplication fact help you solve a division problem? Explain the relationship between multiplication and division in fact families."
+- question: "How can a times fact help you with 42 ÷ 6?"
   type: short-answer
-  answer: "Multiplication and division are inverse operations — each undoes the other. In a fact family, the same three numbers (two factors and their product) can be arranged into four equations. A division problem is equivalent to asking a missing-factor multiplication question: 42 ÷ 6 = ? is the same as asking ? × 6 = 42. If you know the multiplication fact, you have the division answer."
-  explanation: "This is the deepest idea in fact families and the bridge into algebraic thinking. 'Missing factor' problems (? × 6 = 42) are essentially equations to solve, and multiplication fluency is the tool for solving them. Students who understand this relationship stop treating multiplication and division as separate topics and start seeing them as two views of the same arithmetic structure."
+  answer: "42 ÷ 6 asks: 6 times what is 42? I know 6 × 7 = 42, so the answer is 7."
+  explanation: "One picture shows both. 6 rows of 7 dots are 42 dots, and 42 dots in 6 equal rows are 7 in each."
 ```
 
 ## Explainer
 
-You have already memorized multiplication and division facts — you know that 3 × 4 = 12 and that 12 ÷ 4 = 3. A **fact family** makes the connection between these facts explicit: three numbers (like 3, 4, and 12) are related, and knowing any one multiplication fact gives you three more facts for free. When the two factors are different, the family contains four sentences, and they all say the same thing in different ways.
+One picture can tell four sentences.
 
-Think of a rectangle made of 12 tiles arranged in 3 rows of 4. That single picture captures all four facts at once: 3 rows of 4 equals 12 tiles (3 × 4 = 12). 4 columns of 3 equals 12 tiles (4 × 3 = 12). If you have 12 tiles and arrange them in 3 equal rows, you get 4 per row (12 ÷ 3 = 4). If you arrange them in 4 equal rows, you get 3 per row (12 ÷ 4 = 3). The rectangle hasn't changed — you are just reading it from different directions.
+Draw 3 rows with 4 dots in each. That is 3 × 4 = 12. Turn the sheet, and you see 4 rows of 3: 4 × 3 = 12.
 
-The deepest idea here is that **division is the inverse of multiplication**. If multiplication asks "I have 3 groups of 4 — how many total?" then division asks "I have 12 and want 3 equal groups — how many in each?" or "I have 12 and each group has 4 — how many groups?" Knowing this lets you use multiplication facts to solve division problems. Stuck on 56 ÷ 7? Ask yourself: "What times 7 equals 56?" If you know 7 × 8 = 56, you have your answer.
+Now split the dots. 12 dots in 3 equal rows are 4 in each row: 12 ÷ 3 = 4. 12 dots put in rows of 4 make 3 rows: 12 ÷ 4 = 3.
 
-Fact families are most useful when one of the four numbers is missing. Seeing "? × 6 = 42" stops being a mystery once you recognize the fact family: 6, 7, and 42. You already know 6 × 7 = 42, so the missing number is 7. This is early algebraic thinking — using known relationships to find unknowns — which will become central in future math courses.
+The three numbers 3, 4 and 12 are the family. The total is 12, and it comes first in each division.
+
+Each sentence answers another question. How many dots are there? Use 3 × 4. How many are in one row? Use 12 ÷ 3. How many rows are there? Use 12 ÷ 4.
+
+Some sentences are only visitors. 24 ÷ 6 = 4 is true, but it does not belong to 3, 8 and 24.
+
+Also check that a sentence is true. 3 ÷ 24 = 8 uses the right numbers and is still false.
+
+When you know one of the four facts, it helps you to find the other three.

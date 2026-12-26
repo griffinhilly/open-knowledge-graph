@@ -1,0 +1,258 @@
+{
+ "title": "Physical or chemical change",
+ "intro": "Your child is learning to decide with one question: is the same stuff still there, or is there a new one? A clue such as bubbles or light is not a proof. A substance is one kind of stuff.",
+ "errors": {
+  "looks-new-so-is-new": {
+   "means": "The eye sees shape and size first, so your child may take a new look for new stuff.",
+   "next": "Ask, \"What is each bit made of?\""
+  },
+  "misses-the-new-stuff": {
+   "means": "Slow or quiet changes may hide the new stuff from your child.",
+   "next": "Ask, \"Does it look, smell, bend and weigh like the old one?\""
+  },
+  "one-clue-is-proof": {
+   "means": "Your child may have learned a list of signs.",
+   "next": "Ask, \"Could the bubbles, the light or the color come from something else?\""
+  },
+  "no-way-back-is-proof": {
+   "means": "Sorting by whether it can be undone works for many examples, so your child may trust it.",
+   "next": "Think of a torn sheet of paper: it cannot be undone, and it is still paper."
+  },
+  "heat-means-chemical": {
+   "means": "Burning and baking need heat, so your child may link the two.",
+   "next": "Think of ice in the sun."
+  },
+  "mixing-is-chemical": {
+   "means": "The salt cannot be seen any more. Many teenagers call this chemical too.",
+   "next": "Ask, \"Could you get both back?\""
+  },
+  "looks-the-same-kind": {
+   "means": "Both kinds can end in something soft or runny, which may mislead your child.",
+   "next": "Ask, \"Would it set again as the old stuff?\""
+  },
+  "thinks-it-is-gone": {
+   "means": "It cannot be seen, so your child may think it is gone.",
+   "next": "Ask, \"Where is it now?\""
+  },
+  "tastes-to-find-out": {
+   "means": "Food is tasted all the time, so your child may want to taste.",
+   "next": "Say, \"In science nobody tastes, and nobody mixes cleaners.\""
+  },
+  "does-not-use-the-text": {
+   "means": "Your child may be guessing.",
+   "next": "Ask the one question: \"Is it still the same stuff?\""
+  }
+ },
+ "tasks": {
+  "same-stuff-or-new": {
+   "title": "Same stuff or new?",
+   "about": "This checks whether your child can tell a physical from a chemical change, also when the look deceives."
+  },
+  "what-does-the-clue-show": {
+   "title": "What does the clue show?",
+   "about": "This checks whether your child can judge what a clue shows and what it does not."
+  },
+  "the-change-court": {
+   "title": "The change court",
+   "materials": "Two chairs and a coin to throw.",
+   "setup": "The case is {c}. Throw the coin to decide who speaks for physical and who for chemical.",
+   "say": "\"Each of us speaks for one minute and gives a reason that one could see or test.\" Reasons to have ready. {p}. {x}. Then change chairs and argue the other side. Last, your child is the judge. Ask, \"Which reason was the strongest?\" What is usually said: {v}.",
+   "watch": [
+    {
+     "see": "Asks whether a new substance is there.",
+     "means": "Your child is using the one good test.",
+     "next": "Ask, \"What could we look for to find out?\""
+    },
+    {
+     "see": "Argues with how big, hot or loud it was.",
+     "means": "Your child may be going by the show.",
+     "next": "Ask, \"Does that tell us what it is made of?\""
+    },
+    {
+     "see": "Says that some cases sit between.",
+     "means": "That is true: people made the two boxes.",
+     "next": "Ask, \"Which case would you put right in the middle?\""
+    },
+    {
+     "see": "Only wants to win.",
+     "means": "Fun is fine.",
+     "next": "Ask for one thing the other side got right."
+    }
+   ],
+   "safety": "Words only: nothing is mixed, heated or tasted.",
+   "values": {
+    "physical: dry it up and the salt is back; nothing new is there": "Physical: dry it up and the salt is back; nothing new is there",
+    "physical: the proteins are still there and only unfolded": "Physical: the proteins are still there and only unfolded",
+    "physical: it only dries, as mud does": "Physical: it only dries, as mud does",
+    "physical: red stuff was put on, as with paint": "Physical: red stuff was put on, as with paint",
+    "chemical: you cannot see it any more, and the water behaves otherwise, for example it freezes later": "Chemical: you cannot see it any more, and the water behaves differently, for example it freezes later",
+    "chemical: they joined up in a new way, and it never gets runny again": "Chemical: they joined up in a new way, and it never gets runny again",
+    "chemical: it hardens under water too and gets warm by itself": "Chemical: it hardens under water too and gets warm by itself",
+    "chemical: it does not wash out, so the dye holds on to the cloth": "Chemical: it does not wash out, so the dye holds on to the cloth"
+   }
+  },
+  "one-sheet-two-fates": {
+   "title": "Two sides of the page",
+   "materials": "Paper and pencil.",
+   "setup": "Draw {thing} in the middle, with a line down the page: same stuff on the left, new stuff on the right.",
+   "say": "\"Draw or write three things that could happen to it on each side.\" Some for the left: {phys}. Some for the right: {chem}. At each one ask, \"What is it made of afterward?\" Then ask, \"Which side was harder to fill? Which of these happen without any person?\"",
+   "watch": [
+    {
+     "see": "Asks what it is made of afterward.",
+     "means": "Your child has the test.",
+     "next": "Ask for a case that is hard to place."
+    },
+    {
+     "see": "Puts tearing or breaking on the right.",
+     "means": "Your child is going by no way back.",
+     "next": "Ask, \"Is a scrap of it still the same stuff?\""
+    },
+    {
+     "see": "Puts drying or freezing on the right.",
+     "means": "The feel has changed much.",
+     "next": "Ask, \"What left it, or what turned to ice?\""
+    },
+    {
+     "see": "Writes only fire on the right.",
+     "means": "Fire is the best-known one.",
+     "next": "Ask, \"What happens to it in a year outdoors?\""
+    }
+   ],
+   "safety": "On paper only: nobody handles a nail, a saw or a stove. Nobody lights anything for this: no flame, candle, match, lighter or stove. A child who finds matches or a lighter does not touch them and tells a grown-up."
+  },
+  "a-day-of-changes": {
+   "title": "A day of changes",
+   "materials": "Paper and pencil.",
+   "setup": "Think of {place}. Nobody makes the changes: you only notice them.",
+   "say": "\"Write five changes you saw there today or remember. Mark each one P or C, with one reason that begins: it is still ..., or: there is new ...\" Your child circles the one they are least sure of. Ask, \"What would settle it? Which one happened inside a living thing?\"",
+   "watch": [
+    {
+     "see": "Gives the reason with the stuff in it.",
+     "means": "Your child judges by the stuff.",
+     "next": "Ask for one that is both at once."
+    },
+    {
+     "see": "Finds only physical ones.",
+     "means": "They are easier to see.",
+     "next": "Ask, \"What about breath, growing, rust and food that goes brown?\""
+    },
+    {
+     "see": "Writes a reason such as \"it looks different.\"",
+     "means": "Your child has a clue and no stuff yet.",
+     "next": "Ask, \"What is it made of?\""
+    },
+    {
+     "see": "Names something that only moved.",
+     "means": "A move is a change of place, not of stuff.",
+     "next": "Ask, \"Did the thing itself change?\""
+    }
+   ],
+   "safety": "Look and write. Nothing is touched, tasted, mixed or lit. Outdoors a grown-up is with your child."
+  }
+ },
+ "lines": {
+  "kind": "Physical change or chemical change? Tap one. Then tap the check mark.",
+  "kind.p": "The stuff is what it was. Only its shape, size, place or state is different.",
+  "kind.c": "Something is there now that was not there before.",
+  "kind.r1": "Each crumb is still cracker, though nobody can put it back together.",
+  "kind.r2": "The water went into the air as a gas, and it is still water.",
+  "kind.r3": "Water from the air became tiny drops.",
+  "kind.r4": "Hot, liquid iron is iron. It sets again.",
+  "kind.r5": "Sawdust is wood in tiny bits.",
+  "kind.r6": "The salt is there still. It stays behind when the water dries up.",
+  "kind.r7": "A new shape, and the same clay.",
+  "kind.r8": "The blue paint lies on top. The wall under it did not change.",
+  "kind.r9": "Let go, and it is as it was.",
+  "kind.r10": "Water from the air turned to ice.",
+  "kind.r11": "Thin gold is gold.",
+  "kind.r12": "It gives light, but the wire is the same metal when it is off.",
+  "kind.r13": "You could pick them apart.",
+  "kind.r14": "It is carbon dioxide, first solid and then gas.",
+  "kind.r15": "The flakes are the same plastic.",
+  "kind.r16": "The iron is still iron.",
+  "kind.r17": "It sets again and is still wax.",
+  "kind.r18": "The ink is only thinned out.",
+  "kind.r19": "The same air takes up more room.",
+  "kind.r20": "The gas was pressed into the drink before. It only gets out.",
+  "kind.r21": "Ash and gases are not paper.",
+  "kind.r22": "Iron joined with oxygen and water: rust is not iron.",
+  "kind.r23": "Burning makes new substances, heat and light.",
+  "kind.r24": "Tiny living things turn the leaves into other substances.",
+  "kind.r25": "Sugar was in neither of them.",
+  "kind.r26": "Its substances react and make others. That drives the current.",
+  "kind.r27": "Sunlight breaks up some of the dyes into substances with no color.",
+  "kind.r28": "Sugars are other substances than starch.",
+  "kind.r29": "A substance in its body reacts with oxygen. The light comes from that.",
+  "kind.r30": "Tiny living things turned its sugar into an acid.",
+  "kind.r31": "The gas was in neither cup before.",
+  "kind.r32": "Wood was in neither of them.",
+  "kind.r33": "The yeast made the gas out of sugar. It was not in the dough before.",
+  "kind.r34": "Carbon dioxide and ash are left, and heat was given off.",
+  "kind.r35": "Tiny living things make first alcohol and then an acid.",
+  "kind.r36": "A substance in the paper reacts with oxygen and light.",
+  "kind.r37": "The two react and make a new, solid substance.",
+  "kind.r38": "The acid turns the stone into a gas and a salt.",
+  "kind.r39": "The rubber reacted with oxygen over the years.",
+  "kind.r40": "Acid from the sugar that germs eat takes the hard stuff apart.",
+  "case.q1": "Which kind, and why? Tap one. Then tap the check mark.",
+  "case.q1.why": "Snow is water, and the drops are water.",
+  "case.q2": "Tim says: \"No way back, so it is chemical.\" What is wrong with that? Tap one. Then tap the check mark.",
+  "case.q2.why": "A way back is a clue, not the test. The test is whether the stuff is new.",
+  "case.q3": "What is the best clue to a chemical change? Tap one. Then tap the check mark.",
+  "case.q3.why": "A solid that comes out of two clear liquids is a strong clue to new stuff.",
+  "case.q4": "What is in the big bubbles? Tap one. Then tap the check mark.",
+  "case.q4.why": "Bubbles from heating are water vapor. Bubbles are a clue only when nothing boils and no gas was pressed in.",
+  "case.q5": "What do the bubbles hint at? Tap one. Then tap the check mark.",
+  "case.q5.why": "Cold water does not boil. The tablet reacted and made carbon dioxide.",
+  "case.q6": "What does the plate show? Tap one. Then tap the check mark.",
+  "case.q6.why": "Getting the same stuff back shows that it was only mixed in.",
+  "case.q7": "What does the sweet water weigh? Tap one. Then tap the check mark.",
+  "case.q7.why": "Nothing left the glass.",
+  "case.q8": "Chemical or physical? Tap one. Then tap the check mark.",
+  "case.q8.why": "The water changes how the cloth looks, not what the dye is.",
+  "case.q9": "Which kind? Tap one. Then tap the check mark.",
+  "case.q9.why": "A new black substance and gases are there. A flame is not needed for that.",
+  "case.q10": "What is true? Tap one. Then tap the check mark.",
+  "case.q10.why": "The wax that sets was only melted. The wax in the flame became gases.",
+  "case.q11": "Which step is chemical? Tap one. Then tap the check mark.",
+  "case.q11.why": "Cut paper is paper. Rotted paper has become other substances.",
+  "case.q12": "Which step makes a new substance? Tap one. Then tap the check mark.",
+  "case.q12.why": "Ore is mostly iron joined with oxygen. The coal takes the oxygen away.",
+  "case.q13": "What is the best reply? Tap one. Then tap the check mark.",
+  "case.q13.why": "Shape and stuff are two things.",
+  "case.q14": "Which example shows that he is wrong? Tap one. Then tap the check mark.",
+  "case.q14.why": "Growing is chemical and gentle. The word does not mean dangerous.",
+  "case.q15": "Which example shows that she is wrong? Tap one. Then tap the check mark.",
+  "case.q15.why": "Rusting is slow and silent, and yet it makes a new substance.",
+  "case.q16": "What kind is it? Tap one. Then tap the check mark.",
+  "case.q16.why": "Ice needs more room than water and pushes the rock apart.",
+  "case.q17": "What kind is it? Tap one. Then tap the check mark.",
+  "case.q17.why": "A weak acid in the rain reacts with the stone.",
+  "case.q18": "What kind is it? Tap one. Then tap the check mark.",
+  "case.q18.why": "How often or how hard does not matter. The stuff is the same.",
+  "case.q19": "How can one find out safely? Tap one. Then tap the check mark.",
+  "case.q19.why": "Salt crystals look like little boxes. In science nobody tastes.",
+  "case.q20": "What does the bad smell hint at? Tap one. Then tap the check mark.",
+  "case.q20.why": "Germs changed the egg and made a gas that was not there before.",
+  "case.q21": "Is the smell a sign of new stuff here? Tap one. Then tap the check mark.",
+  "case.q21.why": "The perfume was there before. It turned to gas and spread.",
+  "case.q22": "Does the light prove a chemical change in the screen? Tap one. Then tap the check mark.",
+  "case.q22.why": "The screen is the same stuff when it is dark again.",
+  "case.q23": "Where does the warmth come from? Tap one. Then tap the check mark.",
+  "case.q23.why": "It is fast rusting. Warmth that nobody put in is a good clue.",
+  "case.q24": "What can be said of the bar? Tap one. Then tap the check mark.",
+  "case.q24.why": "Melting and setting go both ways here.",
+  "case.q25": "What can be said of it? Tap one. Then tap the check mark.",
+  "case.q25.why": "Its sugar broke up into carbon and gases.",
+  "case.q26": "What are the two clues? Tap one. Then tap the check mark.",
+  "case.q26.why": "The powder takes the water into its crystals: it does not only dry.",
+  "case.q27": "What happened? Tap one. Then tap the check mark.",
+  "case.q27.why": "Both came back as they were.",
+  "case.q28": "What kind of change was it? Tap one. Then tap the check mark.",
+  "case.q28.why": "Warm steel is steel.",
+  "case.q29": "Which question works better? Tap one. Then tap the check mark.",
+  "case.q29.why": "Sawdust cannot be undone, and yet it is wood.",
+  "case.q30": "Which kind? Tap one. Then tap the check mark.",
+  "case.q30.why": "The fibers moved. They are still paper."
+ }
+}

@@ -21,55 +21,73 @@ status: draft
 # Apologizing and Forgiveness
 
 ## Core Idea
-A real apology has three parts: saying what you did wrong, saying you are sorry, and trying to make it better. Forgiveness means letting go of anger toward someone who has hurt you — not because what they did was OK, but because holding onto anger hurts you too. Both apologizing and forgiving take courage, and neither one has to happen instantly.
+A sorry that mends says what I did, sees how it was for the other one, and puts something right. Forgiving means that you let the anger go; it does not mean that what happened was all right. The one who was hurt decides whether and when, and nobody owes it. If somebody hurts you, you never have to forgive or hug them. Tell a grown-up you trust.
 
 ## How It's Best Learned
-Teach the parts of a genuine apology and practice them: 'I'm sorry I ___. That was wrong because ___. Next time I will ___.' Discuss what forgiveness does and does not mean (it does not mean pretending it did not happen). Role-play scenarios where both apologizing and forgiving are difficult and discuss what makes it hard.
+1. Take a made-up mishap: Omar lost Mia’s ball.
+2. Build Omar’s sorry from three parts: what I did, how it was for you, and what I do now.
+3. Cross out the words *but*, *if* and *only*.
+4. Say the sorry to somebody who plays Mia.
+5. Mia chooses an answer. “It is over for me” is all right. “Not yet” is all right. “I do not want to play with you now” is all right too.
+6. Practice taking “Not yet.” Say, “Thank you for telling me,” and leave Mia in peace.
+
+Stuck? Do not begin with the word *sorry*. Begin with “I ...”
+
+Nobody needs to hug or shake hands.
+
+If somebody hurts you, this is not for you to mend. Tell a grown-up you trust.
 
 ## Common Misconceptions
-- Thinking that saying 'sorry' automatically fixes everything; a real apology includes changed behavior.
-- Believing forgiveness means what happened was OK; forgiveness means you are choosing to move forward, not that the hurt was acceptable.
-- Assuming you have to forgive immediately when someone apologizes; forgiveness can take time, and that is perfectly valid.
+- You may think: I said sorry, so it is over. The ball is still lost. What can you do about it?
+- You may think: “Sorry, but ...” is a sorry. The word *but* takes it back.
+- You may think: I said sorry, so the other one has to forgive me. Nobody owes that. The other one may need time, or say no.
+- You may think: forgiving means that it was all right. It was not. It only means that the anger may go.
+- You may think: if I forgive, I must trust again at once. Trust grows back slowly, or not at all.
+- You may think: somebody who hurts me said sorry, so I must keep quiet. No. Tell a grown-up you trust, and the next one if the first does not help.
 
 ## Questions
 
 ```yaml
-- question: "What does it mean to apologize sincerely?"
+- question: "Omar lost Mia’s ball. Which sentence belongs to a sorry that mends?"
   type: multiple-choice
-  options: ["Just saying sorry without meaning it", "Understanding how you hurt someone and genuinely wanting to fix it", "Proving you are better than the other person", "Making the other person feel bad"]
+  options: ["You should not have left it lying around.", "I lost it, and I will look for it today.", "It was old anyway."]
   answer: 1
-  explanation: "A sincere apology means you understand how your actions affected the other person and genuinely want to make things better. It comes from the heart, not just from your lips."
+  explanation: "It says what he did and what he will do about it. The other two push it away."
 
 - question: "Forgiveness means you have to be friends with the person again immediately."
   type: true-false
   answer: false
   explanation: "Forgiveness and friendship are different. You can forgive someone without immediately going back to being close friends. Trust often takes longer to rebuild than forgiveness."
 
-- question: "When someone keeps hurting you on purpose, should you keep forgiving them over and over?"
+- question: "Somebody hurts you again and again and says sorry each time. You have to forgive them."
   type: true-false
   answer: false
-  explanation: "Forgiveness is important, but it does not mean letting someone keep hurting you. You can forgive someone and still set a boundary that says 'if you hurt me again, I will not be able to continue this friendship.'"
+  explanation: "You never have to. It is not your fault, and it is not your job to stop it. Tell a grown-up you trust, and the next one if the first does not help."
 
-- question: "What should you do if you hurt someone's feelings?"
+- question: "You said a good sorry. Your friend says: “Not yet.” What now?"
   type: multiple-choice
-  options: ["Pretend it didn't happen", "Say sorry, explain what you did wrong, and ask how you can help", "Blame them for being too sensitive", "Wait for them to apologize first"]
+  options: ["Say it louder, until your friend gives in.", "Say: thank you for telling me, and wait.", "Take the sorry back."]
   answer: 1
-  explanation: "Taking responsibility and expressing genuine remorse is the foundation of a real apology. Explaining what you did wrong shows you understand the impact, and offering to help repairs the relationship."
+  explanation: "Your friend decides when, and whether. In the meantime you can put right what you broke."
 
-- question: "Describe a time you had to apologize to a friend. What did you say and do?"
+- question: "Make up a sorry that does not work, and then mend it."
   type: short-answer
-  answer: "I said I was sorry for taking their toy without asking. I explained that I should have asked first, and I let them play with something of mine in return."
-  explanation: "A good answer shows understanding of what went wrong, genuine remorse, and concrete steps taken to make things right. It demonstrates both words and actions matter in an apology."
+  answer: "Broken: Sorry if you felt bad. Mended: I laughed at your song. That hurt you. I will tell the others to stop."
+  explanation: "The mended one says what was done, sees the other one, and changes something. No if and no but."
 ```
 
 ## Explainer
 
-Apologizing is one of the bravest things you can do. When you hurt someone's feelings — even by accident — a real apology means stopping, understanding how they feel, and genuinely wanting to fix things. **Sincere apologies** go beyond just saying the word 'sorry'; they include recognizing what you did wrong and showing that you care about making it better.
+Leo lost Ana’s kite. “Sorry!” he says. Is it mended? Not yet.
 
-**Forgiveness** is what happens next, but it is not always immediate. Sometimes people need time to feel their hurt feelings before they can let go of anger. Forgiveness does not mean forgetting what happened or becoming best friends again instantly. It means deciding to release the anger and move forward, whether or not the friendship stays exactly the same.
+A sorry that mends has parts you can learn. The first is **what I did**: “I took your kite and let go of the string.” The second is **how it was for you**: “You had built it for a week.” The third is **what I do now**: “I will help you build a new one, and I will ask before I take something.”
 
-The tricky part is that apologizing does not always guarantee forgiveness. You might do everything right — say you are sorry, explain what you did, try to fix it — and the other person might still need more time. That is okay. What matters is that you take responsibility and show through your actions that you care about the relationship.
+Some words take a sorry back. Watch out for *but*, *if*, *only a joke* and *you started it*.
 
-When someone apologizes to you, you get to decide if and when you are ready to forgive. You might forgive quickly, or you might need space. Both are valid. The goal is to get back to a place where you can both move forward, whether together or apart.
+A deed can help too. In one study, a person knocked over the towers of children of six and seven. The children felt better when the person helped to build them up again. The word sorry alone did not take the hurt away, though the children were kinder to that person afterward.
 
-In the long run, knowing how to apologize and forgive makes you a person others trust. People know that if you hurt them, you will own it. And if they hurt you, you will give them a fair chance to make things right.
+Now it is Ana’s turn, and she decides: yes, later, or no. Leo cannot ask for forgiveness as if she owed it to him.
+
+**Forgiving** means that the anger may go. It does not mean “It was all right.” It does not mean “We are friends again,” and it does not mean “I trust you again.” Trust comes back slowly, by small things that go well. Sometimes it does not come back.
+
+If somebody hurts you, a sorry or a present does not settle it. You never have to forgive, hug or say that it is all right. It is not your fault. Tell a grown-up you trust, and the next one if the first does not help. In danger, call 911.

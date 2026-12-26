@@ -1,0 +1,113 @@
+{
+ "title": "Cutting arrays apart",
+ "intro": "Your child is learning to cut a block of rows and columns into two easy pieces and add them. Only one number is split.",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "Your child picked one that has little to do with the question. It may be a guess.",
+   "next": "Draw it with dots, then look again."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child took the pieces of another cut. They may split the wrong number, or cut one line too early or too late.",
+   "next": "Draw it, put a pencil on the cut and count both sides."
+  },
+  "overlooks-a-gap": {
+   "means": "Your child said all of it, though squares are missing. They may see two pieces and stop.",
+   "next": "Draw the whole block and color the two pieces."
+  },
+  "overlooks-too-many": {
+   "means": "Your child said all of it, though the pieces hold more than the block. They may not add the parts.",
+   "next": "Add the two split numbers. Ask, \"Do they make the whole one?\""
+  },
+  "doubts-a-good-cut": {
+   "means": "Your child said something is missing or too much, though the pieces fit. They may think only one cut is right, or that halves are needed.",
+   "next": "Color both pieces in a drawing."
+  },
+  "wrong-group": {
+   "means": "Your child put it in another group. It may be a guess or a quick tap.",
+   "next": "Read it again together and draw it."
+  }
+ },
+ "tasks": {
+  "which-two-pieces": {
+   "title": "Which two pieces",
+   "about": "This checks whether your child can name the two pieces after a cut."
+  },
+  "is-it-all-there": {
+   "title": "Is it all there",
+   "about": "This checks whether your child can tell if the pieces make the whole block."
+  },
+  "find-the-best-cut": {
+   "title": "Find a good cut",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Your child draws the outline of a block, {r} rows and {c} columns, without counting the squares inside.",
+   "say": "\"Draw one line from top to bottom so both pieces are easy for you.\" \"Write in each piece how many squares it holds.\" Ask, \"How many altogether?\" \"Draw the block again with another line. Which was better for you? Why?\" Answer: {t}. For example: {ans}",
+   "watch": [
+    {
+     "see": "Chooses a line because of facts they know.",
+     "means": "Your child may use the cut as a tool.",
+     "next": "Ask, \"Where would you cut 7 columns if you only knew twos and fives?\""
+    },
+    {
+     "see": "Cuts exactly in the middle or not at all.",
+     "means": "Your child may think both pieces must be the same.",
+     "next": "Say, \"They may be different. Try after the fifth column.\""
+    },
+    {
+     "see": "Multiplies the two pieces.",
+     "means": "Your child may mix up putting together and multiplying.",
+     "next": "Ask, \"Is there more than the whole block here?\""
+    },
+    {
+     "see": "Counts the squares one by one.",
+     "means": "That is safe.",
+     "next": "Ask, \"How many in one row of this piece?\""
+    }
+   ],
+   "values": {
+    "after column 5: 30 + 12 = 42 | after column 4: 24 + 18 = 42": "After column 5: 30 + 12 = 42. After column 4: 24 + 18 = 42.",
+    "after column 5: 40 + 8 = 48 | after column 3: 24 + 24 = 48": "After column 5: 40 + 8 = 48. After column 3: 24 + 24 = 48.",
+    "after column 5: 35 + 21 = 56 | after column 4: 28 + 28 = 56": "After column 5: 35 + 21 = 56. After column 4: 28 + 28 = 56.",
+    "after column 5: 45 + 18 = 63 | after column 6: 54 + 9 = 63": "After column 5: 45 + 18 = 63. After column 6: 54 + 9 = 63.",
+    "after column 5: 20 + 12 = 32 | after column 4: 16 + 16 = 32": "After column 5: 20 + 12 = 32. After column 4: 16 + 16 = 32."
+   }
+  },
+  "four-pieces-two-forgotten": {
+   "title": "Two pieces forgotten",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Write {r} × {c}. Under it write: {w}",
+   "say": "\"Someone split both numbers.\" \"Draw the block {r} by {c}, with a line after row {a} and one after column {b}.\" Ask, \"How many pieces are there? Which two did they count? Which did they forget? How would you do it with one line?\" Answer: {ans}",
+   "watch": [
+    {
+     "see": "Points to the forgotten pieces in the drawing.",
+     "means": "Your child may see why splitting both numbers makes four pieces.",
+     "next": "Ask, \"Add all four. Does it fit?\""
+    },
+    {
+     "see": "Only says that the answer is wrong.",
+     "means": "Your child knows the fact, and the reason is a second step.",
+     "next": "Color the two pieces that were counted."
+    },
+    {
+     "see": "Says that you may never split both.",
+     "means": "That is a safe habit, but it works with all four pieces.",
+     "next": "Fill in all four and add."
+    }
+   ],
+   "values": {
+    "6 × 7 is 42, not 21; the pieces 3 × 2 = 6 and 3 × 5 = 15 were forgotten; 21 + 6 + 15 = 42": "6 × 7 is 42, not 21; the pieces 3 × 2 = 6 and 3 × 5 = 15 were forgotten; 21 + 6 + 15 = 42.",
+    "8 × 6 is 48, not 26; the pieces 5 × 2 = 10 and 3 × 4 = 12 were forgotten; 26 + 10 + 12 = 48": "8 × 6 is 48, not 26; the pieces 5 × 2 = 10 and 3 × 4 = 12 were forgotten; 26 + 10 + 12 = 48.",
+    "7 × 8 is 56, not 31; the pieces 5 × 3 = 15 and 2 × 5 = 10 were forgotten; 31 + 15 + 10 = 56": "7 × 8 is 56, not 31; the pieces 5 × 3 = 15 and 2 × 5 = 10 were forgotten; 31 + 15 + 10 = 56.",
+    "9 × 6 is 54, not 29; the pieces 5 × 1 = 5 and 4 × 5 = 20 were forgotten; 29 + 5 + 20 = 54": "9 × 6 is 54, not 29; the pieces 5 × 1 = 5 and 4 × 5 = 20 were forgotten; 29 + 5 + 20 = 54."
+   }
+  }
+ },
+ "lines": {
+  "cut": "A block of squares is cut along one line. Which two pieces do you get? Tap one. Then tap the check mark.",
+  "cut.why": "A cut from top to bottom splits the columns and leaves all the rows in both pieces. A cut across splits the rows and leaves all the columns.",
+  "all": "Do these pieces make the whole block, with nothing missing and nothing extra? Tap one. Then tap the check mark.",
+  "all.all": "One number stays whole in both pieces, and the parts of the other add up to it.",
+  "all.less": "One number stays whole, but the parts of the other add up to too little.",
+  "all.more": "One number stays whole, but the parts of the other add up to too much.",
+  "all.both": "Both numbers were made smaller. That makes four pieces, and only two are named."
+ }
+}

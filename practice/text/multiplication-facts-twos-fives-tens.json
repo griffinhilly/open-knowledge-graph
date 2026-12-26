@@ -1,0 +1,112 @@
+{
+ "title": "Twos, fives and tens",
+ "intro": "Your child is learning what the last digit tells about the 2s, 5s and 10s, and that 5 times a number is half of 10 times it.",
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "means": "Your child multiplied the two numbers in sight, such as 144 for ? × 6 = 24. They may do the sign without asking what is missing.",
+   "next": "Read it aloud: \"How many sixes make 24?\""
+  },
+  "one-off": {
+   "means": "Your child was one too many or too few. It may be a slip in the count.",
+   "next": "Put the number in and work it out again."
+  },
+  "adds-instead": {
+   "means": "Your child gave the sum of the two numbers, such as 9 for 3 × 6. They may add the numbers in sight.",
+   "next": "Draw 3 rows with 6 dots in each. Ask, \"Is that 9 dots?\""
+  },
+  "one-group-off": {
+   "means": "Your child had one group too many or too few, such as 32 or 16 for 3 × 8. They may lose track of the groups while counting on.",
+   "next": "Write the total so far after each group. Then count the groups."
+  },
+  "goes-by-the-first-digit": {
+   "means": "Your child put a number with the 5s because it begins with 5, such as 52. They may look at the first digit.",
+   "next": "Count by 5s to 50 and one further: 55, not 52."
+  },
+  "forgets-a-table": {
+   "means": "Your child put a number that ends in 0 into one table only. They may stop at the first table that fits.",
+   "next": "Count to 30 by 2s, by 5s and by 10s."
+  },
+  "wrong-group": {
+   "means": "Your child put it in another group. It may be a guess or a quick tap.",
+   "next": "Read it again together and draw it."
+  }
+ },
+ "tasks": {
+  "five-times-what": {
+   "title": "Five times what",
+   "about": "This checks whether your child can find the missing number in facts with 5."
+  },
+  "where-does-it-live": {
+   "title": "Which counts land",
+   "about": "This checks whether your child can tell from the last digit which tables a number is in."
+  },
+  "half-of-ten-times": {
+   "title": "Half of ten times",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Your child draws the outline of a block, 10 rows and {n} columns.",
+   "say": "Ask, \"How many squares?\" \"Draw a line so there are 5 rows above and 5 below.\" Ask, \"How many squares in the top half? Which × is that? Why do you not need to count?\" \"Now use it for 5 × 14.\" Answer: {ans}. {how} And 5 × 14 = 70, half of 140.",
+   "watch": [
+    {
+     "see": "Halves the ten times fact and says why.",
+     "means": "Your child may use tens to find fives.",
+     "next": "Ask, \"How could 5 times help you find 10 times?\""
+    },
+    {
+     "see": "Gets stuck at half of an odd number of tens.",
+     "means": "Your child may only halve even tens.",
+     "next": "Say, \"Halve all but one ten, then halve that ten: 5.\""
+    },
+    {
+     "see": "Takes 5 away instead of taking half.",
+     "means": "Your child may mix up 5 rows fewer and 5 fewer.",
+     "next": "Ask, \"How many squares are in one of the rows that you took away?\""
+    }
+   ],
+   "values": {
+    "half of 60 is 30": "Half of 60 is 30.",
+    "half of 80 is 40": "Half of 80 is 40.",
+    "half of 40 is 20": "Half of 40 is 20.",
+    "half of 70 is 35: half of 60 is 30, and half of the last ten is 5": "Half of 70 is 35: half of 60 is 30, and half of the last ten is 5.",
+    "half of 90 is 45: half of 80 is 40, and half of the last ten is 5": "Half of 90 is 45: half of 80 is 40, and half of the last ten is 5.",
+    "half of 120 is 60": "Half of 120 is 60."
+   }
+  },
+  "dimes-and-nickels": {
+   "title": "Dimes and nickels",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw {d} circles and write 10¢ in each.",
+   "say": "\"These are dimes. How many cents are they?\" \"Now pay the same with nickels, 5¢ each. Draw them.\" Before drawing, ask, \"Will you need more coins or fewer? How many? Why?\" Then, \"{q2} nickels: how many dimes is that?\" Answer: {ans} {a2}.",
+   "watch": [
+    {
+     "see": "Says twice as many, because each is worth half.",
+     "means": "Your child may see how fives and tens hang together.",
+     "next": "Ask, \"And with pennies?\""
+    },
+    {
+     "see": "Draws as many nickels as dimes.",
+     "means": "Your child may count coins, not cents.",
+     "next": "Write the cents so far under each coin."
+    },
+    {
+     "see": "Counts by 5s until the total fits.",
+     "means": "That is right.",
+     "next": "Ask, \"How many nickels make one dime?\""
+    }
+   ],
+   "values": {
+    "3 dimes: 3 × 10 = 30 cents | 6 nickels: 6 × 5 = 30 cents": "3 dimes: 3 × 10 = 30 cents. 6 nickels: 6 × 5 = 30 cents.",
+    "4 dimes: 4 × 10 = 40 cents | 8 nickels: 8 × 5 = 40 cents": "4 dimes: 4 × 10 = 40 cents. 8 nickels: 8 × 5 = 40 cents.",
+    "6 dimes: 6 × 10 = 60 cents | 12 nickels: 12 × 5 = 60 cents": "6 dimes: 6 × 10 = 60 cents. 12 nickels: 12 × 5 = 60 cents.",
+    "7 dimes: 7 × 10 = 70 cents | 14 nickels: 14 × 5 = 70 cents": "7 dimes: 7 × 10 = 70 cents. 14 nickels: 14 × 5 = 70 cents.",
+    "9 dimes: 9 × 10 = 90 cents | 18 nickels: 18 × 5 = 90 cents": "9 dimes: 9 × 10 = 90 cents. 18 nickels: 18 × 5 = 90 cents."
+   }
+  }
+ },
+ "lines": {
+  "live": "Count by 2s, by 5s and by 10s. Which counts land on this number? Tap one. Then tap the check mark.",
+  "live.two": "It ends in 2, 4, 6 or 8, so only the count by 2s lands on it.",
+  "live.five": "It ends in 5, so only the count by 5s lands on it.",
+  "live.all": "It ends in 0, so all three counts land on it.",
+  "live.none": "It ends in 1, 3, 7 or 9, and none of the three counts lands on it."
+ }
+}

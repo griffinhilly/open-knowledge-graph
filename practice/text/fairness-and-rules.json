@@ -1,0 +1,129 @@
+{
+ "title": "Fairness and rules",
+ "intro": "Your child is learning three tests for a rule: can everybody tell what it means, does it hold for all unless there is a good reason, and does it do what it is for. Rules are made by people and can be changed, with reasons.",
+ "errors": {
+  "unclear-looks-fine": {
+   "means": "One often fills in one’s own meaning.",
+   "next": "Ask two people to keep the rule. Ask, \"Would both do the same?\""
+  },
+  "favor-looks-fine": {
+   "means": "The aim may sound so good that the favor is missed.",
+   "next": "Ask, \"Would you still like it if you were the other one?\""
+  },
+  "useless-looks-fine": {
+   "means": "A good-sounding aim may hide that the rule does not reach it.",
+   "next": "Ask, \"Suppose all keep it. Is the aim reached?\""
+  },
+  "slides-over-a-word": {
+   "means": "Small words such as only, or, unless and at most are read fast.",
+   "next": "Read the rule again and put a finger on each small word."
+  },
+  "stricter-than-the-rule": {
+   "means": "A case that looks odd may seem wrong.",
+   "next": "Ask, \"Which word of the rule forbids this?\""
+  }
+ },
+ "lines": {
+  "fault": "What is wrong with this rule? Tap one. Then tap the check mark.",
+  "fault.u": "Two people could keep it in quite different ways.",
+  "fault.f": "It treats some better or worse, for something that has nothing to do with the aim.",
+  "fault.n": "If all kept it, the aim would still be missed.",
+  "kept": "Go by the words of the rule. Is it kept or broken? Tap one. Then tap the check mark.",
+  "kept.k": "No word of the rule forbids what happened.",
+  "kept.b": "One word of the rule was not kept.",
+  "kept.r1": "At most two can mean two, one or none.",
+  "kept.r2": "Half past ten is after ten.",
+  "kept.r3": "Members may play. Nobody says that they must.",
+  "kept.r4": "Or means that one of the two is enough.",
+  "kept.r5": "She has both things. Bringing more is not forbidden.",
+  "kept.r6": "This is the very case that the word unless is there for.",
+  "kept.r7": "Eight is not under eight.",
+  "kept.r8": "By five means at five or earlier.",
+  "kept.r9": "Goldfish are fish, and fish are allowed.",
+  "kept.r10": "It is his first turn, and nobody had a second one.",
+  "kept.r11": "She did both, and one was enough.",
+  "kept.r12": "The rule names no color.",
+  "kept.r13": "Silent means without a sound.",
+  "kept.r14": "With no coat, there is nothing to hang up.",
+  "kept.r15": "At least three can be three or more.",
+  "kept.r16": "He asked first.",
+  "kept.r17": "Three is more than two. The rule says nothing about thin books.",
+  "kept.r18": "One grape is food, too.",
+  "kept.r19": "Only members may vote, and a guest is not a member.",
+  "kept.r20": "Hiding a ball is not putting it back.",
+  "kept.r21": "And means that both are needed. The ruler is missing.",
+  "kept.r22": "Everyone includes the coach.",
+  "kept.r23": "A game score is no emergency.",
+  "kept.r24": "He asked, but not before he took it.",
+  "kept.r25": "By five means at five or earlier.",
+  "kept.r26": "A whisper is not silent.",
+  "kept.r27": "Once is once, whatever number comes up.",
+  "kept.r28": "Seven is under eight.",
+  "kept.r29": "One of the two was needed, and she did neither.",
+  "kept.r30": "Only fish are the exception.",
+  "kept.r31": "All means everybody, and one is still missing.",
+  "kept.r32": "At least three means two are too few."
+ },
+ "tasks": {
+  "what-is-wrong-with-this-rule": {
+   "title": "What is wrong?",
+   "about": "This checks whether your child can find what is wrong with a rule."
+  },
+  "kept-or-broken": {
+   "title": "Kept or broken?",
+   "about": "This checks whether your child can tell from the words if a case breaks a rule."
+  },
+  "the-gap-in-the-rule": {
+   "title": "The gap",
+   "materials": "Paper and a pencil, plus what the rule needs if you want to act it out.",
+   "setup": "The rule: \"{rule}\" You keep it in a silly way: {trick}.",
+   "say": "Ask, \"Did I keep the rule? Then what is wrong?\" Your child says what the rule is for. Our view: the rule is there so {aim}. Your child writes it again, as short as it can be, so that your trick no longer works. One way: {mend}. You look for a new gap. Swap: your child finds the gap in a rule you make. After three rounds ask, \"Can a rule be without any gap? What helps people when there is one?\" They ask what the rule is for.",
+   "watch": [
+    {
+     "see": "Mends it by the aim.",
+     "means": "Your child sees what the rule is for.",
+     "next": "Ask, \"Does the new one forbid something harmless?\""
+    },
+    {
+     "see": "Forbids each trick, one by one.",
+     "means": "The list gets long.",
+     "next": "Ask, \"What do all these tricks have in common?\""
+    },
+    {
+     "see": "Says, \"That is not what it means!\"",
+     "means": "Your child is right about the aim.",
+     "next": "Say, \"True. Now write it so that a stranger would know, too.\""
+    }
+   ],
+   "safety": "Use only rules about play and tidying up. Do not hunt for gaps in safety rules."
+  },
+  "two-cases-one-rule": {
+   "title": "Two judges",
+   "materials": "Nothing needed.",
+   "setup": "You are two judges. The rule: {rule} Case 1: {a}. Case 2: {b}.",
+   "say": "Each judge first says, without a reason, whether both cases get the same. Then name a difference between them. Ask of each one, \"Does it matter for this rule?\" One difference that does not count: {not}. Our view: {matters}. Now decide, and say it in one sentence that both people could hear. Ask, \"Would you decide the same if case 1 were your friend?\"",
+   "watch": [
+    {
+     "see": "Names a difference that has to do with the rule.",
+     "means": "Your child can treat like cases alike.",
+     "next": "Ask, \"What would you add to the rule, so that the next judge knows?\""
+    },
+    {
+     "see": "Says, \"A rule is a rule.\"",
+     "means": "Your child wants it to be the same for all.",
+     "next": "Ask, \"Could case 2 have kept it?\""
+    },
+    {
+     "see": "Decides for the one they like better.",
+     "means": "That is how it often goes.",
+     "next": "Cover the names and read it once more."
+    },
+    {
+     "see": "The two of you differ.",
+     "means": "Real judges do, too.",
+     "next": "Say your reasons. Find out which difference you weigh differently."
+    }
+   ]
+  }
+ }
+}

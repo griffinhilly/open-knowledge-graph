@@ -1,0 +1,97 @@
+{
+ "title": "Helpers for hard facts",
+ "intro": "Your child is learning to get to a hard times fact from an easier one, and to come back to it on later days.",
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "means": "Your child multiplied the two numbers in sight, such as 144 for ? × 6 = 24. They may do the sign without asking what is missing.",
+   "next": "Read it aloud: \"How many sixes make 24?\""
+  },
+  "one-off": {
+   "means": "Your child was one too many or too few. It may be a slip in the count.",
+   "next": "Put the number in and work it out again."
+  },
+  "adds-instead": {
+   "means": "Your child gave the sum of the two numbers, such as 9 for 3 × 6. They may add the numbers in sight.",
+   "next": "Draw 3 rows with 6 dots in each. Ask, \"Is that 9 dots?\""
+  },
+  "one-group-off": {
+   "means": "Your child had one group too many or too few, such as 32 or 16 for 3 × 8. They may lose track of the groups while counting on.",
+   "next": "Write the total so far after each group. Then count the groups."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child picked one that has little to do with the question. It may be a guess.",
+   "next": "Draw it with dots, then look again."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child chose the helper of another table. They may not follow what doubling or taking away does to the number of groups.",
+   "next": "Say it with rows. Ask, \"Double 3 rows are how many rows?\""
+  }
+ },
+ "tasks": {
+  "which-helper": {
+   "title": "Which helper",
+   "about": "This checks whether your child can choose the helper that leads to a fact."
+  },
+  "a-gap-in-the-hard-facts": {
+   "title": "Gaps in hard facts",
+   "about": "This checks whether your child can find the missing number in facts with 6 to 9."
+  },
+  "two-ways-one-fact": {
+   "title": "Two ways, one fact",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {f} and under it two ways. First: {a}. Second: {b}.",
+   "say": "\"Both people got {t}.\" Ask, \"How did each of them think? Which way would you take? Why? Do you know a third way?\" Your child may like the way with more steps. Ask for the reason.",
+   "watch": [
+    {
+     "see": "Explains both ways and gives a reason for the choice.",
+     "means": "Your child may choose ways on purpose.",
+     "next": "Ask, \"Would your way also work for 7 × 9?\""
+    },
+    {
+     "see": "Likes a way because they know those facts well.",
+     "means": "That is a good reason.",
+     "next": "Ask, \"Which fact would you have to know for the other way?\""
+    },
+    {
+     "see": "Cannot say where a number in one way comes from.",
+     "means": "Your child may follow the lines without seeing the groups.",
+     "next": "Draw the block and show that piece."
+    }
+   ]
+  },
+  "three-facts-that-come-back": {
+   "title": "Three facts come back",
+   "materials": "Paper cards and a pencil.",
+   "setup": "Write these on cards, without the answer: {x}.",
+   "say": "\"Look without hurry. Choose the three you are least sure of.\" \"Find a way to each answer and write it on the back.\" \"Cover the back, say the answer, look.\" Put the cards where you will see them. Do them again tomorrow, in three days and in a week. No clock, no score.",
+   "watch": [
+    {
+     "see": "Chooses honestly and finds a way for each.",
+     "means": "Your child may know what helps.",
+     "next": "Next time take three others and mix in one old card."
+    },
+    {
+     "see": "Chooses facts that they know well.",
+     "means": "Your child may not want to show a gap.",
+     "next": "Say, \"I will choose one that I find hard, too.\""
+    },
+    {
+     "see": "Knows it today and not in three days.",
+     "means": "That is how memory works, and coming back is what makes it stay.",
+     "next": "Go the way on the back again, then one more time tomorrow."
+    },
+    {
+     "see": "Gets tired or cross.",
+     "means": "Three may be too many.",
+     "next": "One card is enough today."
+    }
+   ],
+   "safety": "Paper cards and squares are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "helper": "You forgot this fact. Which way leads to it? Tap one. Then tap the check mark.",
+  "helper.flip": "Which fact does this way lead to? Tap one. Then tap the check mark.",
+  "helper.why": "The size of the group stays. Look at how many groups there are at the end: double 2 is 4, double 3 is 6, double 4 is 8, 5 and 2 are 7, and 10 less 1 is 9."
+ }
+}

@@ -25,61 +25,76 @@ status: validated
 # Associative Property of Multiplication
 
 ## Core Idea
-The associative property of multiplication states that grouping factors differently does not change the product: (2×3)×4 = 2×(3×4) = 24. This allows students to choose the most convenient grouping when multiplying three or more numbers. It is the foundation for mental multiplication strategies.
+With three numbers and only ×, you may begin with the first two or with the last two. (2 × 3) × 4 = 6 × 4 = 24, and 2 × (3 × 4) = 2 × 12 = 24. The parentheses show what comes first, and here the product stays the same. This is called the associative property.
 
 ## How It's Best Learned
-Use volume or 3D arrays — a 2×3×4 box of unit cubes can be grouped as (2×3) layers of 4, or 2 slabs of (3×4). Numerical examples with three small factors work well before formalizing.
+1. Build a block with 3 rows of 4 cubes, 2 layers high, or draw the two layers.
+2. Count by layers. There are 3 × 4 = 12 in each, and 2 × 12 = 24.
+3. Count by slices from the side. There are 2 × 3 = 6 in each, and 6 × 4 = 24.
+4. Write both: 2 × (3 × 4) and (2 × 3) × 4.
+5. Tell a story: 2 shelves, 3 boxes on each, 4 cars in each box. 2 × 3 = 6 counts the boxes. 3 × 4 = 12 counts the cars on one shelf.
+6. Read both lines aloud from left to right. If the numbers come in the same order, only the grouping has changed. If not, there was a swap as well.
+
+If you are stuck, do one pair and write the result down. Then ask which number is not used yet.
+
+Small things are a choking risk for a child under 3 or one who mouths things. Count them out and back in.
 
 ## Common Misconceptions
-- Students confuse associative (regrouping) with commutative (reordering).
-- Some students think the parentheses must always be evaluated first and don't see that they can choose a more convenient grouping.
+- You call every change a swap. In (2 × 3) × 4 and 2 × (3 × 4) the numbers stand in the same order. Read them aloud to see that only the parentheses moved.
+- You use a number twice. (2 × 3) × 4 is not (2 × 3) × (2 × 4), which is 48. Follow each number with a finger.
+- You add the last number. Do 2 × 3 = 6, then 6 × 4, not 6 + 4. Say the sign aloud.
+- You think that you must begin at the left. With only × you may choose. Try both ways and compare.
 
 ## Questions
 
 ```yaml
-- question: "A student needs to multiply 4 × 5 × 7. She groups it as (4 × 5) × 7 = 20 × 7 = 140, choosing to multiply 4 and 5 first because 20 is easy to work with. Which property justifies this choice?"
+- question: "Which one shows only a new grouping, with no number moved?"
   type: multiple-choice
   options:
-    - "Commutative property — she swapped two of the numbers"
-    - "Associative property — she chose which pair of numbers to multiply first, without changing their positions"
-    - "Distributive property — she split one number into smaller parts"
-    - "Identity property — she multiplied by 1"
+    - "2 × 5 × 7 and 7 × 5 × 2"
+    - "(4 × 5) × 7 and 4 × (5 × 7)"
+    - "(4 × 5) × 7 and (4 × 5) × (4 × 7)"
+    - "4 × 5 and 5 × 4"
   answer: 1
-  explanation: "The associative property says that the grouping of factors (which two you multiply first) does not change the product. She didn't swap any numbers' positions — 4 still comes before 5, which comes before 7. She only changed which multiplication to perform first by choosing the parentheses. That is exactly what associativity permits."
+  explanation: "Read (4 × 5) × 7 and 4 × (5 × 7) from left to right: you get 4, 5, 7 both times. In 2 × 5 × 7 and 7 × 5 × 2, and in 4 × 5 and 5 × 4, the numbers change places. In (4 × 5) × (4 × 7) the 4 is used twice, which gives 560, not 140."
 
-- question: "What is the key difference between the commutative property and the associative property of multiplication?"
+- question: "What do you do when you regroup, and what when you swap?"
   type: multiple-choice
   options:
-    - "Commutative applies to addition; associative applies only to multiplication"
-    - "Commutative lets you reorder factors (swap their positions); associative lets you regroup factors (choose which to multiply first, without swapping)"
-    - "Commutative works with two factors; associative only works with four or more"
-    - "There is no real difference — both say you can rearrange numbers freely"
+    - "Regroup: move a number. Swap: move the parentheses."
+    - "Regroup: move the parentheses. Swap: move a number."
+    - "Both words mean the same: you may add or multiply first."
+    - "Regroup is for two numbers. Swap is for three."
   answer: 1
-  explanation: "Commutative: 3 × 4 = 4 × 3 — the numbers swap positions. Associative: (2 × 3) × 4 = 2 × (3 × 4) — the numbers stay in the same order, but the parentheses move to show a different pairing. Confusing them is the most common error with this property. In practice you often use both together, but they are logically distinct operations."
+  explanation: "Regrouping changes which pair you multiply first. Swapping changes the places of the numbers. With × both leave the product as it is."
 
 - question: "The associative property of multiplication says that you can swap the positions of two factors without changing the product."
   type: true-false
   answer: false
-  explanation: "Swapping the positions of factors is the commutative property (3 × 4 = 4 × 3). The associative property is about regrouping — changing which pair of factors you multiply first — without moving any factor to a different position. (2 × 3) × 4 = 2 × (3 × 4): the order left-to-right is identical in both; only the parentheses (the grouping) changed."
+  explanation: "Swapping two numbers is the commutative property: 3 × 4 = 4 × 3. The associative property is about grouping. In (2 × 3) × 4 = 2 × (3 × 4) the numbers stand in the same order. Only the parentheses have moved."
 
-- question: "Using the associative property to compute 4 × 5 × 7 as (4 × 5) × 7 = 20 × 7 = 140 gives the same answer as (4 × 7) × 5 = 28 × 5 = 140."
+- question: "(4 × 5) × 7 and (4 × 7) × 5 have the same product, but to get from one to the other you need more than a new grouping."
   type: true-false
   answer: true
-  explanation: "The associative property guarantees that any grouping produces the same product. Both computations yield 140, even though (4 × 5) × 7 is typically easier because multiplying by 20 is simpler than multiplying by 28. The property gives you the freedom to pick the most convenient grouping — that freedom is its practical value."
+  explanation: "Both make 140: 20 × 7 and 28 × 5. The 5 and the 7 have changed places, so there was a swap as well."
 
-- question: "Explain in your own words how the associative property lets you choose the most convenient grouping when multiplying three numbers, and give an example where a strategic choice makes the calculation significantly easier."
+- question: "You multiply three numbers. How can a new grouping make the work easier? Give an example."
   type: short-answer
-  answer: "The associative property says that when multiplying three numbers, it doesn't matter which two you multiply first — the product will always be the same. This means you can look for a pair that produces a round number or a fact you know well. For example, to compute 7 × 2 × 5: multiplying left to right gives (7 × 2) × 5 = 14 × 5 = 70, which works but requires a two-digit multiplication. Instead, group the 2 and 5 first: 7 × (2 × 5) = 7 × 10 = 70. Multiplying by 10 is trivial, making the calculation much easier."
-  explanation: "The strategic value of the associative property is that it turns a potentially hard calculation into an easy one by choosing a grouping that produces a round number (multiples of 10, 100, etc.). This is the engine behind many mental multiplication tricks: look for pairs that make friendly products, then multiply by the third factor."
+  answer: "The associative property says that with three numbers and only ×, you may multiply the first two first or the last two first, and the product is the same. To begin with the first and the last, you swap as well. So you can look for a pair that makes ten or a fact you know well. For example, 7 × 2 × 5 from the left is (7 × 2) × 5 = 14 × 5 = 70. It is easier to do 2 × 5 first: 7 × (2 × 5) = 7 × 10 = 70."
+  explanation: "Look for two neighbors that make full tens and do them first. Then multiply by the third number."
 ```
 
 ## Explainer
 
-You already know the **commutative property**: 3 × 4 = 4 × 3 — the order of two factors does not matter. The **associative property** extends this idea to three or more factors: when you multiply three numbers, it does not matter which two you multiply first. (2 × 3) × 4 gives the same result as 2 × (3 × 4). Both equal 24. The parentheses tell you which multiplication to do first, but the final product is unchanged no matter how you group them.
+You already know the **commutative property**: 3 × 4 = 4 × 3. Two numbers may change places. The **associative property** is another rule. It is for three numbers with only ×. The numbers stay where they are, and you may begin with the first two or the last two. The parentheses show which two you do first.
 
-The cleanest way to see why this is true is with a three-dimensional array — a box of unit cubes. Imagine a box that is 2 layers high, 3 rows wide, and 4 cubes deep. You can count those cubes by slicing the box different ways. Slice into 2 horizontal layers, each containing a 3-by-4 grid of 12 cubes: 2 × 12 = 24. Or slice into 4 depth layers, each containing a 2-by-3 grid of 6 cubes: 4 × 6 = 24. The same 24 cubes appear regardless of how you cut. The associative property is not a rule you memorize — it is a physical fact about how groups-within-groups combine.
+Here is one example, a block of small cubes. It has 3 rows with 4 cubes in each row, and it is 2 layers high.
 
-The real power of the associative property is **choosing a convenient grouping**. Suppose you need to compute 4 × 7 × 5. Multiplying left to right gives (4 × 7) × 5 = 28 × 5 = 140. That is correct but requires you to multiply 28 × 5. Regroup instead: 4 × (7 × 5) = 4 × 35 = 140. Still correct, but harder. Try: (4 × 5) × 7 = 20 × 7 = 140. Multiplying by 20 is easy because 20 is a round number. The associative property gave you the freedom to pick the easiest path.
+Count by layers. There are 3 × 4 = 12 cubes in one layer. There are 2 layers, so 2 × 12 = 24. You wrote 2 × (3 × 4).
 
-Notice the difference between associative and commutative: commutative lets you **reorder** (swap two factors' positions), while associative lets you **regroup** (change which multiplication you do first, without swapping anything). In practice, you use both together — commutativity lets you move the 5 next to the 4, then associativity lets you group them first. The two properties work as a team whenever you multiply three or more numbers, and that team is the engine behind mental multiplication strategies you will use throughout math.
+Now count by slices from the side. There are 2 × 3 = 6 cubes in one slice. There are 4 slices, so 6 × 4 = 24. You wrote (2 × 3) × 4.
+
+The block is the same, so the total is the same. The numbers still read 2, 3, 4. Only the parentheses moved.
+
+This can make your work easier. Look at 4 × 7 × 5. The 4 and the 5 make 20, but they are not side by side. First swap the 7 and the 5 to get 4 × 5 × 7. That swap is the commutative property. Then do (4 × 5) × 7 = 20 × 7 = 140.
 

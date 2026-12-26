@@ -24,24 +24,33 @@ status: validated
 # Building Bridges
 
 ## Core Idea
-A bridge is a structure that spans a gap, carrying loads from one side to the other. Engineers choose bridge types based on the span length, the expected load, the available materials, and the environment. Beam bridges are the simplest — a flat platform resting on supports. Truss bridges use triangles to make a lighter, stronger frame. Arch bridges use the compressive strength of arches. Suspension bridges hang the deck from cables attached to tall towers, allowing very long spans. Each type has trade-offs: beam bridges are easy to build but weak over long spans; suspension bridges can cross enormous gaps but are expensive and complex.
+A bridge carries people and loads over a gap. There are four main kinds. A **beam** lies flat on its supports, and a **truss** is a frame of triangles. An **arch** is a curve that pushes against its banks. On a **suspension bridge** the road hangs on cables over tall towers. Beams suit short gaps, and suspension bridges suit the longest. The best bridge is the one that fits the place, the load and the money.
 
 ## How It's Best Learned
-Challenge students to build a bridge from limited materials (craft sticks, straws, string, tape, cardboard) that spans a 12-inch gap and holds the most weight (pennies in a cup). Do three rounds: first a free build, then a build restricted to beam or truss design, then a final optimized build incorporating lessons from rounds one and two. Compare results and discuss why certain designs outperformed others. Show photos of real bridges and have students identify the type and explain why that type was chosen for that location.
+1. Make two equal stacks of books, no higher than your fist, 8 inches apart on the table.
+2. Lay one flat sheet of paper across. How many coins does it hold? Hardly any.
+3. Now fold the paper like a fan, with the folds running from bank to bank, or fold up its long sides.
+4. Add coins in the middle one by one and watch where it bends.
+5. Change only that place. Do three rounds and write the numbers. All coins stay up? Move the stacks one inch apart.
+6. Draw a bridge for a place near you.
+
+Stuck? Where did it give way first?
+
+Coins are a choking and swallowing risk for a child under 3 or one who mouths things. If somebody swallows a coin, or may have, shout for a grown-up. The grown-up calls a doctor at once, even if the person seems fine. If it could have been a button battery, they go to the emergency room at once. If there is trouble breathing, or the person cannot cough or talk, call 911 at once. Build low and load only with coins. Nobody steps on a model or on a plank over water.
 
 ## Common Misconceptions
-- The strongest bridge is always the best. (The best bridge is the one that is strong enough, affordable, buildable with available materials, and appropriate for the span. Overbuilding is as much an engineering failure as underbuilding.)
+- The wrong idea: the strongest bridge is the best. Right: a bridge must be strong enough with a good bit to spare. Beyond that, more stuff only costs more.
 - Suspension bridges are always the best because they span the farthest. (Suspension bridges are expensive, complex, and susceptible to wind. For a short span, a simple beam or arch bridge is far more practical.)
 - A bridge fails only if it collapses. (A bridge can fail by bending too much, vibrating dangerously, cracking under repeated loads, or becoming unsafe even if it does not fall.)
 
 ## Questions
 
 ```yaml
-- question: "Which type of bridge uses triangular frames to create a strong, lightweight structure?"
+- question: "Which kind of bridge gets its strength from a frame of triangles?"
   type: multiple-choice
-  options: ["Beam bridge", "Arch bridge", "Truss bridge", "Suspension bridge"]
+  options: ["A beam bridge", "An arch bridge", "A truss bridge", "A suspension bridge"]
   answer: 2
-  explanation: "A truss bridge uses connected triangles to form a rigid framework. Triangles cannot deform without breaking, so truss bridges are both strong and relatively lightweight. The triangular structure distributes force efficiently across all the members."
+  explanation: "Three bars joined in a triangle cannot lean over. So many light bars together make a stiff frame."
 
 - question: "A suspension bridge is generally the best choice because it can span the longest distances."
   type: true-false
@@ -55,14 +64,18 @@ Challenge students to build a bridge from limited materials (craft sticks, straw
 ```
 
 ## Explainer
-Bridges are one of humanity's oldest and most important engineering challenges: how do you get people and things across a gap — a river, a valley, a highway? The answer depends on how wide the gap is, how heavy the loads are, what materials are available, and how much money you can spend. Engineers have developed several bridge types, each with its own strengths and trade-offs.
+How do you get people over a river? It depends on the gap, the load, the banks and the money.
 
-The **beam bridge** is the simplest: a flat platform (the deck) resting on supports at each end. A board laid across a creek is a beam bridge. They are easy and cheap to build, but they have a weakness: the longer the span, the more the beam sags in the middle under its own weight. For short spans (a stream, a pedestrian walkway), beam bridges work great. For longer spans, you need a different approach.
+A **beam bridge** is a flat, stiff piece on supports. Most highway overpasses are of this kind. The longer the reach, the more the middle sags. More posts help.
 
-The **truss bridge** improves on the beam by replacing the solid beam with a framework of triangles. Remember that triangles are rigid — they cannot deform without breaking. A truss bridge uses this rigidity to create a structure that is both strong and lightweight. The triangles distribute force throughout the frame so no single piece bears all the load. Many highway overpasses and railroad bridges are truss bridges.
+A **truss bridge** is a frame of triangles. Three joined bars cannot lean over, so the frame is light and stiff. Many railroad bridges are trusses.
 
-The **arch bridge** uses the compressive strength of an arch to carry loads. The downward weight on the bridge is converted into outward and downward pushes along the arch's curve, delivering the force into solid supports (called abutments) on each side. Arch bridges are incredibly strong and durable — some Roman arch bridges are still standing after 2,000 years. They work best when the supports can handle the outward push, which means they need strong ground or rock on each side.
+An **arch bridge** is a curve that is squeezed. It pushes its feet outward, so it needs strong banks. Some Roman arch bridges still stand after about 2,000 years.
 
-The **suspension bridge** is the most dramatic. Tall towers support enormous cables, and the bridge deck hangs from those cables on vertical hangers. The cables transfer the deck's weight to the towers, and the towers carry it down into the ground. Suspension bridges can span distances that would be impossible for any other type — the Golden Gate Bridge spans over 4,000 feet. But they are expensive to build, require years of construction, and can sway dangerously in strong winds.
+A **suspension bridge** has thick cables over tall towers, firmly anchored at both ends. The road hangs on them. The middle part of the Golden Gate Bridge is 4,200 feet long. Such a bridge is costly, and wind can make it sway.
 
-Each bridge type exists because no single design is best for every situation. An engineer choosing a bridge type asks: How wide is the gap? How heavy are the loads? What are the soil and rock conditions at the supports? What is the budget? How quickly must it be built? The answer to these questions points to the right type — or sometimes to a hybrid that combines features from multiple types.
+There are more kinds. On some, straight cables run from the tower right down to the road.
+
+Builders ask: how wide is the gap? What are the banks like? How heavy is the load? How much money is there? They load a model bit by bit and watch where it bends first. A bridge can also fail by swaying or cracking, not only by falling.
+
+Build your models low on a table. Never lay or walk on a plank over water.

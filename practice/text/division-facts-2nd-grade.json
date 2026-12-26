@@ -1,0 +1,127 @@
+{
+ "title": "Small division facts",
+ "intro": "Your child is learning that each division fact comes from a times fact. Three numbers belong together: two that are multiplied and their product.",
+ "errors": {
+  "repeats-a-number": {
+   "means": "Your child wrote the number that it is divided by. They may repeat a number that stands there.",
+   "next": "Ask, \"5 times what is 30?\""
+  },
+  "takes-away-instead": {
+   "means": "Your child took the second number away, such as 25 for 30 ÷ 5. They may see a take-away, not a division.",
+   "next": "Ask, \"5 times what is 30?\""
+  },
+  "one-group-off": {
+   "means": "Your child was one too many or too few. They may slip while counting groups.",
+   "next": "Multiply back together. Ask, \"Does it fit?\""
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child picked one that has little to do with the question. It may be a guess.",
+   "next": "Draw it with dots, then look again."
+  },
+  "wrong-group": {
+   "means": "Your child put it in another group. It may be a guess or a quick tap.",
+   "next": "Read it again together and draw it."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child chose a fact with the wrong total, or the right total made from other numbers. They may match one number only.",
+   "next": "Show that the total and the number after ÷ must both be in the times fact."
+  },
+  "one-wins": {
+   "means": "Your child said that a number divided by 1, or times 1, is 1. They may think of the 1 that is there.",
+   "next": "Ask, \"One person gets all 7 plums. How many for that person?\""
+  },
+  "itself-stays": {
+   "means": "Your child said that a number divided by itself stays as it is. They may mix up ÷ 1 and ÷ itself.",
+   "next": "Ask, \"7 plums and 7 people: how many each?\""
+  },
+  "takes-away-to-zero": {
+   "means": "Your child said that a number divided by itself is 0. They may think of a take-away.",
+   "next": "Ask, \"7 plums and 7 people: how many each?\""
+  }
+ },
+ "tasks": {
+  "which-fact-helps": {
+   "title": "Which fact helps",
+   "about": "This checks whether your child can find the times fact that helps with a division."
+  },
+  "small-divisions": {
+   "title": "Small divisions",
+   "about": "This checks whether your child can work out small divisions."
+  },
+  "one-itself-or-nothing": {
+   "title": "One, itself or nothing",
+   "about": "This checks whether your child can tell apart ÷ 1, ÷ itself and 0 ÷."
+  },
+  "the-covered-corner": {
+   "title": "The covered corner",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a large triangle. Write {n} in the top corner, and {a} and {b} in the other two.",
+   "say": "\"The two at the bottom multiplied make the one at the top.\" Cover one corner with your hand. Ask, \"Which number is under my hand? Say it with × or with ÷.\" Do all three corners. Then your child covers one for you. Answer: {ans}",
+   "watch": [
+    {
+     "see": "Says the hidden number with a fact that fits.",
+     "means": "Your child may see the three numbers as one family.",
+     "next": "Ask your child to draw a triangle of their own."
+    },
+    {
+     "see": "Takes the bottom number from the top one.",
+     "means": "Your child may think of a plus family.",
+     "next": "Ask, \"Do the two at the bottom make the top with + or with ×?\""
+    },
+    {
+     "see": "Only remembers the number, because it was just seen.",
+     "means": "That is fair.",
+     "next": "Draw a new triangle and cover the corner before your child looks."
+    }
+   ],
+   "values": {
+    "cover 3: 18 ÷ 6 = 3 | cover 6: 18 ÷ 3 = 6 | cover 18: 3 × 6 = 18": "Cover 3: 18 ÷ 6 = 3. Cover 6: 18 ÷ 3 = 6. Cover 18: 3 × 6 = 18.",
+    "cover 4: 20 ÷ 5 = 4 | cover 5: 20 ÷ 4 = 5 | cover 20: 4 × 5 = 20": "Cover 4: 20 ÷ 5 = 4. Cover 5: 20 ÷ 4 = 5. Cover 20: 4 × 5 = 20.",
+    "cover 2: 18 ÷ 9 = 2 | cover 9: 18 ÷ 2 = 9 | cover 18: 2 × 9 = 18": "Cover 2: 18 ÷ 9 = 2. Cover 9: 18 ÷ 2 = 9. Cover 18: 2 × 9 = 18.",
+    "cover 5: 35 ÷ 7 = 5 | cover 7: 35 ÷ 5 = 7 | cover 35: 5 × 7 = 35": "Cover 5: 35 ÷ 7 = 5. Cover 7: 35 ÷ 5 = 7. Cover 35: 5 × 7 = 35.",
+    "cover 10: 40 ÷ 4 = 10 | cover 4: 40 ÷ 10 = 4 | cover 40: 10 × 4 = 40": "Cover 10: 40 ÷ 4 = 10. Cover 4: 40 ÷ 10 = 4. Cover 40: 10 × 4 = 40."
+   }
+  },
+  "many-families-for-one-total": {
+   "title": "Many families, one total",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Write {n} at the top of the paper.",
+   "say": "\"{n} is the product. Which two numbers can stand under it? Leave out 1.\" \"Draw a block of squares for each pair.\" Ask, \"Which division facts does each block tell? How do you know you have found all pairs?\" There are {k} pairs. {ans}",
+   "watch": [
+    {
+     "see": "Finds the pairs in order and reads divisions from each block.",
+     "means": "Your child may see how one total gives many facts.",
+     "next": "Ask, \"Is there a number with no pair at all, such as 7?\""
+    },
+    {
+     "see": "Finds pairs that add up to {n}.",
+     "means": "Your child may think of a plus family.",
+     "next": "Draw the block. Ask, \"How many squares does it have?\""
+    },
+    {
+     "see": "Writes each pair twice, turned round.",
+     "means": "That is fine. It is the same block, turned.",
+     "next": "Ask, \"Are they different blocks or one?\""
+    }
+   ],
+   "values": {
+    "2 and 6: 2 × 6, 12 ÷ 2 = 6, 12 ÷ 6 = 2 | 3 and 4: 3 × 4, 12 ÷ 3 = 4, 12 ÷ 4 = 3": "2 and 6: 2 × 6, 12 ÷ 2 = 6, 12 ÷ 6 = 2. 3 and 4: 3 × 4, 12 ÷ 3 = 4, 12 ÷ 4 = 3.",
+    "2 and 8: 2 × 8, 16 ÷ 2 = 8, 16 ÷ 8 = 2 | 4 and 4: 4 × 4, 16 ÷ 4 = 4 (only one division, since both are the same)": "2 and 8: 2 × 8, 16 ÷ 2 = 8, 16 ÷ 8 = 2. 4 and 4: 4 × 4, 16 ÷ 4 = 4 (only one division, since both are the same).",
+    "2 and 9: 2 × 9, 18 ÷ 2 = 9, 18 ÷ 9 = 2 | 3 and 6: 3 × 6, 18 ÷ 3 = 6, 18 ÷ 6 = 3": "2 and 9: 2 × 9, 18 ÷ 2 = 9, 18 ÷ 9 = 2. 3 and 6: 3 × 6, 18 ÷ 3 = 6, 18 ÷ 6 = 3.",
+    "2 and 10: 2 × 10, 20 ÷ 2 = 10, 20 ÷ 10 = 2 | 4 and 5: 4 × 5, 20 ÷ 4 = 5, 20 ÷ 5 = 4": "2 and 10: 2 × 10, 20 ÷ 2 = 10, 20 ÷ 10 = 2. 4 and 5: 4 × 5, 20 ÷ 4 = 5, 20 ÷ 5 = 4.",
+    "2 and 12: 2 × 12, 24 ÷ 2 = 12, 24 ÷ 12 = 2 | 3 and 8: 3 × 8, 24 ÷ 3 = 8, 24 ÷ 8 = 3 | 4 and 6: 4 × 6, 24 ÷ 4 = 6, 24 ÷ 6 = 4": "2 and 12: 2 × 12, 24 ÷ 2 = 12, 24 ÷ 12 = 2. 3 and 8: 3 × 8, 24 ÷ 3 = 8, 24 ÷ 8 = 3. 4 and 6: 4 × 6, 24 ÷ 4 = 6, 24 ÷ 6 = 4."
+   }
+  }
+ },
+ "lines": {
+  "helps": "Which times fact tells you the answer? Tap one. Then tap the check mark.",
+  "helps.why": "The total and the number after ÷ must both stand in the times fact. The third number is the answer.",
+  "makes": "What does it make? Tap one. Then tap the check mark.",
+  "makes.same": "Everything goes into one group, so that group has it all.",
+  "makes.times": "One in each group, so there are as many as there are groups.",
+  "makes.one": "There are as many people as things, so there is one for each.",
+  "makes.less": "All but one are taken away, so 1 is left.",
+  "makes.zero": "There is nothing to share, so nobody gets anything.",
+  "makes.gone": "All are taken away, so nothing is left."
+ }
+}

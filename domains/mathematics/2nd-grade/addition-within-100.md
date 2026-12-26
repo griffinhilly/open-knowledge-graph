@@ -26,30 +26,39 @@ status: validated
 # Addition Within 100
 
 ## Core Idea
-Adding any two whole numbers whose sum is 100 or less is a core second-grade skill. Students develop fluency through multiple strategies: the standard regrouping algorithm, counting on from the larger number, making tens, decomposing addends, and using number-line jumps. The goal is flexible, efficient computation — choosing the best strategy for a given pair of numbers.
+There are many good ways to add two numbers up to 100. You can fill up to the next ten: 48 + 35 is the same as 50 + 33, which is 83. You can also add the tens and then the ones, jump on a line, or write in columns. Look at the numbers first, then choose, and try a second way to check. Two numbers make 100 when the ones make ten and the tens make nine more, as in 64 + 36.
 
 ## How It's Best Learned
-Rotate among strategies rather than drilling one. Pose pairs like 48 + 25 and ask students to solve two ways and compare. Hundred charts are excellent for building intuition about how numbers relate. Games like 'race to 100' with base-ten blocks build fluency through repetition in context.
+1. Give one sum, such as 48 + 25. Ask your child for two different ways. Both must give 73.
+2. Ask, "Which was easier for you? Would you choose the same for 64 + 7?"
+3. Play partners of a hundred. You say 64 and your child says 36. Check: 4 + 6 makes ten, and 6 + 3 and the new ten make ten tens.
+4. Lay out four digit cards, such as 2, 4, 5 and 7. Your child makes two numbers whose total is as near to 100 as can be, such as 24 + 75 = 99.
+5. Fill a boat with 100 seats from four groups, such as 38, 27, 45 and 34. Ask, "Which go together best?" Here 38 + 27 + 34 = 99.
+
+If your child is stuck, say a sum and ask without working it out: "More or less than 100? How do you know?"
+
+Paper cards are small pieces: a choking risk for a child under 3 or one who mouths things. Count them out and back in.
 
 ## Common Misconceptions
-- Reverting to finger-counting instead of using learned strategies.
-- Misapplying the standard algorithm without understanding place value.
-- Not checking whether an answer is reasonable.
+- Your child counts every step on the fingers. The answer comes out right, but it takes long. Ask, "How far is it to the next ten?"
+- Your child takes 64 and 46 for partners of a hundred, because 6 + 4 makes ten twice. Add the ones first: they make a ten already, so the tens have to make only nine. 64 + 46 is 110.
+- Your child writes the columns without a thought for the size. Before the work, ask, "More or less than 100?"
+- Your child uses only one way. Now and then ask for a second one, as a check, not as a duty.
 
 ## Questions
 
 ```yaml
-- question: "A student adding 48 + 35 thinks: '48 needs 2 more to reach 50, so I'll take 2 from 35, leaving 33, and compute 50 + 33 = 83.' What strategy is she using?"
+- question: "You add 48 + 35 by filling up to 50 first. What is left to do?"
   type: multiple-choice
   options:
-    - "The standard regrouping algorithm"
-    - "Counting on from the larger number"
-    - "Making tens by decomposing an addend"
-    - "Using a hundred chart"
-  answer: 2
-  explanation: "The student is using the making tens strategy. She splits 35 into 2 + 33, uses the 2 to bring 48 up to the friendly number 50, then completes the addition as 50 + 33. This works because addition is associative: reorganizing how the parts are grouped doesn't change the total. The strategy is especially powerful because multiples of ten are easy to add to any number."
+    - "50 + 35 = 85"
+    - "50 + 33 = 83"
+    - "50 + 37 = 87"
+    - "50 + 30 = 80"
+  answer: 1
+  explanation: "48 needs 2 to reach 50. The 2 comes out of the 35, so 33 is left, and 50 + 33 = 83. Whoever writes 50 + 35 has used the 2 twice."
 
-- question: "Which pair of numbers is BEST suited for the 'counting on' strategy?"
+- question: "For which sum is counting on, one by one, a good way?"
   type: multiple-choice
   options:
     - "37 + 48"
@@ -57,30 +66,40 @@ Rotate among strategies rather than drilling one. Pose pairs like 48 + 25 and as
     - "64 + 7"
     - "28 + 35"
   answer: 2
-  explanation: "Counting on works best when one addend is small. For 64 + 7, you start at 64 and count up just 7 steps: 65, 66, 67, 68, 69, 70, 71. For large addends like 37 + 48, counting on 48 steps is slow and error-prone — decomposing or the standard algorithm is better. For 50 + 30, mental math (add the tens) is instant. Fluency means choosing the right strategy for the numbers at hand."
+  explanation: "Counting on is quick when one number is small. From 64 you count only 7 steps: 65, 66, 67, 68, 69, 70, 71. For 37 + 48 you would count 37 steps or more, and a slip is likely. For 50 + 30, just add the tens."
 
-- question: "When using the making tens strategy on 47 + 36, taking 3 from 36 to make 50 + 33 gives the correct total of 83."
+- question: "For 47 + 36, you can take 3 from the 36 and work out 50 + 33. The total is 83 both times."
   type: true-false
   answer: true
-  explanation: "Taking 3 from 36 brings 47 up to 50, leaving 33 from the 36. Then 50 + 33 = 83. This works because of the associative property: (47 + 3) + 33 = 50 + 33 = 83. No quantity was added or removed — only the grouping changed. The total 47 + 36 = 83 is preserved."
+  explanation: "47 and 3 make 50, and 33 are left of the 36. 50 + 33 = 83. The 3 only moves from one number to the other. Nothing is added and nothing is lost."
 
-- question: "Fluency in addition within 100 means a student can quickly and accurately execute the standard regrouping algorithm for any problem."
+- question: "If you can add in columns, you never need another way."
   type: true-false
   answer: false
-  explanation: "Fluency means flexible, efficient computation — choosing the best strategy for a given pair of numbers. A student who only knows the standard algorithm is not truly fluent. For 50 + 30, mental math is far faster; for 99 + 1, counting on is instant. Fluency includes knowing when NOT to use the standard algorithm. The goal is owning number relationships well enough to navigate adaptively across multiple strategies."
+  explanation: "Columns always work, but often another way is quicker. For 50 + 30, just add the tens. For 99 + 1, count on one. Look at the numbers first, then choose. A second way is also a good check."
 
-- question: "Why is the making tens strategy mathematically valid? What property of arithmetic allows you to reorganize addends without changing the total?"
+- question: "Why is 48 + 35 the same as 50 + 33?"
   type: short-answer
-  answer: "Because addition is associative: you can regroup and reorder addends in any way and the total stays the same. Taking part of one addend and giving it to the other reorganizes the pieces without adding or removing any quantity. The total depends only on what is being combined, not on how it is grouped."
-  explanation: "The making tens strategy is not a trick — it is a consequence of the associative property. (a + b) = ((a − x) + (b + x)) for any x, because the two changes cancel out. Students who understand this recognize they are not 'cheating' or changing the problem; they are using arithmetic's structure to create friendlier numbers. This understanding separates strategy comprehension from rote procedure."
+  answer: "2 goes from one number to the other. Nothing is added and nothing is lost, so the total stays 83"
+  explanation: "Think of two piles of blocks. Move 2 from the second pile to the first. There are just as many blocks as before."
 ```
 
 ## Explainer
 
-You already know how to add two-digit numbers when regrouping is needed — that's the foundation this topic builds on. Now the goal shifts from just getting the right answer to choosing the *best* strategy for a given problem. Not every pair of numbers calls for the standard algorithm. With 50 + 30, mental math (just add the tens) is far faster. With 48 + 25, the algorithm works well. With 37 + 43, **making tens** (37 + 3 = 40, then + 40 = 80) is elegant. Recognizing which approach fits is what this topic is about.
+Look at the numbers before you start. A good way for one pair can be a long way for another pair.
 
-The making tens strategy is especially powerful. It exploits the structure of our base-ten system: once you reach a multiple of ten, adding becomes much easier. To add 48 + 35, notice that 48 needs 2 more to reach 50. Take 2 from the 35, leaving 33. Now 50 + 33 = 83. You haven't changed the total — you've just reorganized the parts into friendlier pieces. This is called **decomposing an addend**, and you can do it with either number.
+Way 1 is to fill up to a ten. Try 48 + 35. The 48 needs 2 to reach 50. Take the 2 from the 35, and 33 is left. Now it is 50 + 33 = 83.
 
-The **counting on** strategy works best when one addend is small. To compute 76 + 8, start at 76 and count up 8: 77, 78, 79, 80, 81, 82, 83, 84. It's slower for large addends, but it reinforces number-line thinking — you're locating 76 on a mental number line and hopping forward. The hundred chart makes this visual: moving right adds 1, moving down adds 10, so 48 + 25 is five steps right and two steps down from 48.
+Way 2 is tens first, then ones. Try 34 + 25. First do 34 + 20 = 54. Then add 5 more, and you get 59.
 
-All these strategies are equivalent — they always give the same answer because addition is commutative and associative. Fluency isn't about memorizing one procedure; it's about owning number relationships well enough to navigate flexibly. The test of fluency is being able to solve a problem like 63 + 28 two different ways and explain why both work. That flexibility — not speed alone — is the real goal.
+Way 3 is to count on. It works well when one number is small. For 64 + 7, start at 64 and count 65, 66 and so on, up to 71.
+
+Way 4 is to write the numbers in columns. Use it when nothing else looks easy.
+
+All the ways give the same total. That is why a second way is a good check. Try 63 + 28. You can do 63 + 30 − 2. You can also do 80 + 11. Both give 91.
+
+What makes 100? Look at 64 + 36. The ones make ten. The tens, with this new ten, make ten tens. So the total is 100.
+
+Look out for 64 + 46. It is 110, not 100. The ones already make a ten, and the tens make ten more.
+
+Before you add, say: will it be less than 100, or more? After you add, look at your answer. Does it fit what you said?

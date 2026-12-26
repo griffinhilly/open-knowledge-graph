@@ -1,0 +1,562 @@
+{
+ "topic": "elapsed-time-calculation-3rd",
+ "understand": {
+  "stop": "stop at the full hour: first the minutes up to it, then the minutes after it",
+  "sixty": "the hour is full at 60 minutes, not at 100, so clock times cannot be taken away like plain numbers",
+  "later": "a ride that ends later need not be longer"
+ },
+ "can": {
+  "over": {
+   "claim": "produce",
+   "does": "finds the minutes between two times on both sides of a full hour"
+  },
+  "back": {
+   "claim": "produce",
+   "does": "goes back over the full hour to find a start"
+  },
+  "compare": {
+   "claim": "transfer",
+   "does": "compares two rides in a timetable"
+  },
+  "table": {
+   "claim": "transfer",
+   "does": "reads a small timetable to choose a bus"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why taking away like plain numbers goes wrong"
+  }
+ },
+ "errors": {
+  "reads-the-end-time": {
+   "looks": "gives the minutes of the end time",
+   "suggests": "may take when it ends for how long it takes",
+   "next": "ask: how much of that had gone by before the start?"
+  },
+  "one-step-off": {
+   "looks": "one step too many or too few",
+   "suggests": "may count the starting mark, or lose one",
+   "next": "stand on the start and say nothing; count only when you hop"
+  },
+  "wrong-hour": {
+   "looks": "the minutes fit, the hour does not",
+   "suggests": "may not notice whether the full hour was passed",
+   "next": "ask: did the long hand go past the 12?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "goes on where it should go back",
+   "suggests": "may add because two numbers are there",
+   "next": "ask: was the start before or after this time?"
+  },
+  "counts-an-hour-as-100": {
+   "looks": "works as if an hour had 100 minutes",
+   "suggests": "may treat a time like a plain number",
+   "next": "go to the full hour first: how many minutes are left to it?"
+  },
+  "looks-at-minutes-only": {
+   "looks": "takes the smaller minutes from the larger",
+   "suggests": "may leave out that the hour has changed",
+   "next": "draw a line: start, full hour, end"
+  },
+  "takes-the-smaller-from-the-larger": {
+   "looks": "takes the smaller minutes from the larger, whichever way round",
+   "suggests": "may work with plain numbers",
+   "next": "go back to the full hour first, then the rest"
+  },
+  "does-not-work-out-both": {
+   "looks": "chooses the ride that is not longer",
+   "suggests": "may go by the clock times or work out only one",
+   "next": "write the minutes beside each ride, then compare"
+  }
+ },
+ "lines": {
+  "ride": "two rides on the same day: which one takes longer?",
+  "ride.a": "work out both; if a full hour lies between, stop there first: ride A has more minutes",
+  "ride.b": "work out both; if a full hour lies between, stop there first: ride B has more minutes",
+  "ride.s": "work out both; if a full hour lies between, stop there first: they have the same number of minutes"
+ },
+ "tasks": [
+  {
+   "id": "over-the-full-hour",
+   "can": "over",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "timeBetween",
+   "params": {
+    "step": 5,
+    "long": [
+     20,
+     55
+    ],
+    "over": 1
+   },
+   "items": 8
+  },
+  {
+   "id": "when-must-it-start",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "timeWhen",
+   "params": {
+    "ask": "start",
+    "step": 5,
+    "long": [
+     15,
+     50
+    ],
+    "over": 1
+   },
+   "items": 8
+  },
+  {
+   "id": "which-ride-takes-longer",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "ride",
+    "groups": {
+     "a": "ride A",
+     "b": "ride B",
+     "s": "both the same"
+    },
+    "items": [
+     {
+      "t": "A: 3:30 to 4:20. B: 8:30 to 9:10.",
+      "g": "a",
+      "e": {
+       "b": "does-not-work-out-both",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 3:05 to 3:50. B: 8:30 to 9:10.",
+      "g": "a",
+      "e": {
+       "b": "counts-an-hour-as-100",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 1:10 to 1:45. B: 10:40 to 11:05.",
+      "g": "a",
+      "e": {
+       "b": "counts-an-hour-as-100",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 6:00 to 6:55. B: 9:35 to 10:25.",
+      "g": "a",
+      "e": {
+       "b": "counts-an-hour-as-100",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 2:15 to 2:45. B: 7:50 to 8:10.",
+      "g": "a",
+      "e": {
+       "b": "counts-an-hour-as-100",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 4:05 to 4:55. B: 5:45 to 6:20.",
+      "g": "a",
+      "e": {
+       "b": "counts-an-hour-as-100",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 5:20 to 5:50. B: 8:45 to 9:10.",
+      "g": "a",
+      "e": {
+       "b": "counts-an-hour-as-100",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 5:30 to 6:05. B: 8:10 to 8:35.",
+      "g": "a",
+      "e": {
+       "b": "does-not-work-out-both",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 1:50 to 2:40. B: 7:20 to 7:55.",
+      "g": "a",
+      "e": {
+       "b": "does-not-work-out-both",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 3:40 to 4:30. B: 6:20 to 7:05.",
+      "g": "a",
+      "e": {
+       "b": "does-not-work-out-both",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 5:55 to 6:50. B: 10:05 to 10:40.",
+      "g": "a",
+      "e": {
+       "b": "does-not-work-out-both",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 4:25 to 5:05. B: 9:50 to 10:10.",
+      "g": "a",
+      "e": {
+       "b": "does-not-work-out-both",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 6:20 to 6:40. B: 10:50 to 11:15.",
+      "g": "b",
+      "e": {
+       "a": "does-not-work-out-both",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 2:35 to 3:05. B: 6:10 to 6:50.",
+      "g": "b",
+      "e": {
+       "a": "counts-an-hour-as-100",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 1:50 to 2:15. B: 4:20 to 4:55.",
+      "g": "b",
+      "e": {
+       "a": "counts-an-hour-as-100",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 3:40 to 4:25. B: 9:05 to 9:55.",
+      "g": "b",
+      "e": {
+       "a": "counts-an-hour-as-100",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 7:45 to 8:05. B: 10:15 to 10:45.",
+      "g": "b",
+      "e": {
+       "a": "counts-an-hour-as-100",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 5:30 to 6:10. B: 8:00 to 8:45.",
+      "g": "b",
+      "e": {
+       "a": "counts-an-hour-as-100",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 4:50 to 5:05. B: 6:25 to 6:45.",
+      "g": "b",
+      "e": {
+       "a": "counts-an-hour-as-100",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 5:15 to 5:40. B: 10:30 to 11:05.",
+      "g": "b",
+      "e": {
+       "a": "does-not-work-out-both",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 6:50 to 7:25. B: 9:20 to 10:10.",
+      "g": "b",
+      "e": {
+       "a": "does-not-work-out-both",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 2:15 to 2:40. B: 4:40 to 5:20.",
+      "g": "b",
+      "e": {
+       "a": "does-not-work-out-both",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 2:30 to 3:20. B: 6:40 to 7:35.",
+      "g": "b",
+      "e": {
+       "a": "does-not-work-out-both",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 3:35 to 4:05. B: 9:35 to 10:20.",
+      "g": "b",
+      "e": {
+       "a": "does-not-work-out-both",
+       "s": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 1:40 to 2:35. B: 6:50 to 7:45.",
+      "g": "s",
+      "e": {
+       "a": "does-not-work-out-both",
+       "b": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 3:10 to 3:45. B: 5:40 to 6:15.",
+      "g": "s",
+      "e": {
+       "a": "does-not-work-out-both",
+       "b": "counts-an-hour-as-100"
+      }
+     },
+     {
+      "t": "A: 2:20 to 2:45. B: 9:50 to 10:15.",
+      "g": "s",
+      "e": {
+       "a": "does-not-work-out-both",
+       "b": "counts-an-hour-as-100"
+      }
+     },
+     {
+      "t": "A: 6:05 to 6:45. B: 8:35 to 9:15.",
+      "g": "s",
+      "e": {
+       "a": "does-not-work-out-both",
+       "b": "counts-an-hour-as-100"
+      }
+     },
+     {
+      "t": "A: 1:45 to 2:15. B: 4:20 to 4:50.",
+      "g": "s",
+      "e": {
+       "a": "counts-an-hour-as-100",
+       "b": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 7:40 to 8:25. B: 10:10 to 10:55.",
+      "g": "s",
+      "e": {
+       "a": "counts-an-hour-as-100",
+       "b": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 5:55 to 6:15. B: 9:30 to 9:50.",
+      "g": "s",
+      "e": {
+       "a": "counts-an-hour-as-100",
+       "b": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 3:30 to 4:20. B: 5:30 to 6:20.",
+      "g": "s",
+      "e": {
+       "a": "does-not-work-out-both",
+       "b": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 6:55 to 7:20. B: 9:40 to 10:05.",
+      "g": "s",
+      "e": {
+       "a": "does-not-work-out-both",
+       "b": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 6:35 to 7:05. B: 7:15 to 7:45.",
+      "g": "s",
+      "e": {
+       "a": "counts-an-hour-as-100",
+       "b": "does-not-work-out-both"
+      }
+     },
+     {
+      "t": "A: 2:05 to 2:25. B: 5:55 to 6:15.",
+      "g": "s",
+      "e": {
+       "a": "does-not-work-out-both",
+       "b": "counts-an-hour-as-100"
+      }
+     },
+     {
+      "t": "A: 1:45 to 2:20. B: 8:50 to 9:25.",
+      "g": "s",
+      "e": {
+       "a": "does-not-work-out-both",
+       "b": "does-not-work-out-both"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "read-the-timetable",
+   "can": "table",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "bus 1: 9:40 to 10:25 | bus 2: 9:55 to 10:30 | bus 3: 10:20 to 11:10",
+      "by": "10:35",
+      "a": "45, 35, 50 minutes; bus 2 is the shortest ride",
+      "l": "bus 2, at 9:55"
+     },
+     {
+      "t": "bus 1: 1:35 to 2:20 | bus 2: 1:50 to 2:25 | bus 3: 2:10 to 2:35",
+      "by": "2:30",
+      "a": "45, 35, 25 minutes; bus 3 is the shortest ride",
+      "l": "bus 2, at 1:50"
+     },
+     {
+      "t": "bus 1: 3:45 to 4:30 | bus 2: 4:05 to 4:35 | bus 3: 4:20 to 5:10",
+      "by": "5:15",
+      "a": "45, 30, 50 minutes; bus 2 is the shortest ride",
+      "l": "bus 3, at 4:20"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write this timetable: {t} | all go from the park to the lake",
+   "ask": "ask: which bus has the shortest ride? | then: you must be at the lake by {by}; which is the last bus you can take? | ask: how did you find the minutes? | answer: {a}; the last one in time is {l}",
+   "watch": [
+    {
+     "see": "stops at the full hour for each bus",
+     "means": "has a way that holds",
+     "next": "ask: what if bus 2 is ten minutes late?"
+    },
+    {
+     "see": "chooses the bus that gets there first as the shortest",
+     "means": "may mix early with short",
+     "next": "ask: when did that one leave?"
+    },
+    {
+     "see": "chooses the bus with the smaller numbers",
+     "means": "may compare times, not lengths",
+     "next": "write the minutes beside each bus"
+    },
+    {
+     "see": "looks only at when the buses leave for the second question",
+     "means": "may not see which column is needed",
+     "next": "ask: which number tells when it gets there?"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  },
+  {
+   "id": "always-forty-too-many",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "1:15",
+      "e": "3:00",
+      "p": "300 − 115 = 185",
+      "a": "1 hour 45 minutes",
+      "r": "85 minutes",
+      "k": "45 minutes"
+     },
+     {
+      "s": "2:35",
+      "e": "4:10",
+      "p": "410 − 235 = 175",
+      "a": "1 hour 35 minutes",
+      "r": "75 minutes",
+      "k": "35 minutes"
+     },
+     {
+      "s": "9:40",
+      "e": "10:25",
+      "p": "1025 − 940 = 85",
+      "a": "45 minutes",
+      "r": "85 minutes",
+      "k": "45 minutes"
+     },
+     {
+      "s": "5:50",
+      "e": "8:15",
+      "p": "815 − 550 = 265",
+      "a": "2 hours 25 minutes",
+      "r": "65 minutes",
+      "k": "25 minutes"
+     }
+    ]
+   },
+   "materials": "paper | pencil | a calculator",
+   "setup": "write: from {s} to {e} | say: a calculator knows no clocks; it does {p}",
+   "ask": "ask: how long is it really? use a line and stop at the full hour | then: the last two digits say {r}, the clock says {k}: how much too many? | ask: why just that many? try two rides of your own, each shorter than an hour, with a full hour in between | answer: {a}; 40 too many, because the calculator fills an hour with 100, the clock with 60",
+   "watch": [
+    {
+     "see": "explains the 40 by 100 and 60",
+     "means": "may see how an hour is built",
+     "next": "ask: when does the calculator get it right?"
+    },
+    {
+     "see": "finds the 40 but not the reason",
+     "means": "has seen the pattern; the reason is harder",
+     "next": "ask: after how many minutes does a new hour begin? and for the calculator?"
+    },
+    {
+     "see": "trusts the calculator",
+     "means": "may take a time for a plain number",
+     "next": "ask: can a clock ever show that many minutes?"
+    },
+    {
+     "see": "own times stay in one hour, and it fits",
+     "means": "right: then no full hour is passed",
+     "next": "ask: now choose an end after the full hour"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  }
+ ],
+ "left_out": {
+  "several hours": "elapsed-time-multiple-hours-3rd",
+  "one hour only": "elapsed-time-within-hour-3rd"
+ },
+ "sources": [
+  "https://www.cambridgemaths.org/Images/espresso_32_developing_concepts_of_time.pdf"
+ ]
+}

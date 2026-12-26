@@ -1,0 +1,135 @@
+{
+ "title": "Energy changes form",
+ "intro": "Your child is learning that energy changes from one form to another, such as from motion to sound. The amount stays the same, and some of it ends as warmth.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and work it out again, slowly."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "made-from-nothing": {
+   "means": "It looks as if the energy came from the plug, so your child may think a device makes it.",
+   "next": "Ask, \"And where did that come from?\""
+  },
+  "skips-a-link": {
+   "means": "The middle cannot be seen, so your child may leave out a step in the chain.",
+   "next": "Ask, \"What must happen in between?\""
+  },
+  "energy-used-up": {
+   "means": "People say it is used up, so your child may think the energy is gone at the end.",
+   "next": "Ask, \"What got warmer?\""
+  },
+  "forgets-the-warmth": {
+   "means": "One looks at what a thing is made for, so your child may forget the warmth nobody asked for.",
+   "next": "Ask, \"Is it a bit warm after a while?\""
+  },
+  "only-machines": {
+   "means": "The examples are mostly devices, so your child may think only machines change energy.",
+   "next": "Ask, \"What does your body do with breakfast?\""
+  }
+ },
+ "tasks": {
+  "from-what-to-what": {
+   "title": "From what to what?",
+   "about": "This checks whether your child can name the change of energy in an everyday thing."
+  },
+  "follow-the-chain": {
+   "title": "Follow the chain",
+   "about": "This checks whether your child can follow energy through a chain of changes."
+  },
+  "find-the-missing-link": {
+   "title": "Find the missing link",
+   "materials": "Ten paper slips, a pencil and a table edge as the line.",
+   "setup": "Write two slips, one for each end of the table: {a} at the left, {z} at the right.",
+   "say": "Your child fills the space with slips. Each slip says what it is and which form of energy it has. You play the doubter and ask at each gap, \"How does it get from here to there?\" One way: {ans}. Others are fine if every step can really happen. Then take one slip out while your child looks away and ask, \"Which one is missing?\" Ask, \"At which steps does some warmth get away?\" At nearly all of them.",
+   "watch": [
+    {
+     "see": "Adds a step without being asked.",
+     "means": "Your child sees the gap.",
+     "next": "Ask, \"Can you put one more before the first slip?\""
+    },
+    {
+     "see": "Writes the thing but no form of energy.",
+     "means": "Things are easier to see.",
+     "next": "Ask, \"What does it have there: motion, light, warmth, electrical, stored?\""
+    },
+    {
+     "see": "Writes, \"Energy is used up.\"",
+     "means": "These are daily words.",
+     "next": "Ask, \"What is a little warmer now than before?\""
+    }
+   ],
+   "safety": "Use paper only: no outlet, no stove, no fire. Small slips are a choking risk for a child under 3 or one who mouths things, so keep them from a child who puts things in the mouth."
+  },
+  "a-row-that-falls": {
+   "title": "A row that falls",
+   "materials": "Eight to twelve light, empty boxes, such as cereal or tea boxes, and {end}.",
+   "setup": "On the floor, stand the boxes upright in a row, a hand’s width apart. At the end: {end}.",
+   "say": "Before the push ask, \"Tell the whole story of the energy: who puts it in, where does it wait, what does it turn into?\" Your child gives one light push at the first box. Then compare with the story. Ask, \"{more}\" Answer: {r}. Ask, \"Where did the energy of a standing box come from?\" From you, when you stood it up.",
+   "watch": [
+    {
+     "see": "Says that standing boxes hold stored energy.",
+     "means": "Your child has seen what is hidden.",
+     "next": "Ask, \"When did it go in?\""
+    },
+    {
+     "see": "Says, \"My push did it all.\"",
+     "means": "That is a natural idea.",
+     "next": "Ask, \"Was your small push enough for all twelve? What helped?\""
+    },
+    {
+     "see": "Sees the row stop in the middle.",
+     "means": "A gap is too wide or too narrow.",
+     "next": "It is a good riddle. Ask, \"What did the next box not get?\""
+    }
+   ],
+   "safety": "Use light, empty boxes only, on the floor, none higher than your child’s knee. Clear the floor after, so that nobody trips.",
+   "values": {
+    "could the last box push over a box half as high again?": "Could the last box push over a box half as high again?",
+    "which form comes in at the very end?": "Which form comes in at the very end?",
+    "why does the car stop after a while?": "Why does the car stop after a while?"
+   }
+  }
+ },
+ "lines": {
+  "cnv": "Which change of energy is it made for, or is it mostly? Tap one. Then tap the check mark.",
+  "cnv.why": "Look at what goes in and at what comes out.",
+  "chn.link": "What is missing in between? Tap one. Then tap the check mark.",
+  "chn.link.why": "Motion must first become electrical energy.",
+  "chn.end": "Where is its energy in the end? Tap one. Then tap the check mark.",
+  "chn.end.why": "Sound dies out in walls and air and warms them a tiny bit.",
+  "chn.bulb": "Where does the rest go? Tap one. Then tap the check mark.",
+  "chn.bulb.why": "The old bulb turns most of its energy into warmth.",
+  "chn.body": "Which changes happen in your body? Tap one. Then tap the check mark.",
+  "chn.body.why": "Muscles warm you up as they work.",
+  "chn.two": "How long does it go on? Tap one. Then tap the check mark.",
+  "chn.two.why": "At each change a large part ends as warmth.",
+  "chn.car": "What comes first in the chain? Tap one. Then tap the check mark.",
+  "chn.car.why": "Energy is stored in fuel, then becomes warmth, then motion.",
+  "chn.pair": "What does the generator do? Tap one. Then tap the check mark.",
+  "chn.pair.why": "It is the same change, the other way round.",
+  "chn.heat": "What is special about the warmth here? Tap one. Then tap the check mark.",
+  "chn.heat.why": "In other devices warmth is a side effect. Here it is the job.",
+  "chn.plant": "What stands near the start? Tap one. Then tap the check mark.",
+  "chn.plant.why": "Light becomes stored energy in grass, and grass feeds the cow.",
+  "chn.plug": "What would you tell him? Tap one. Then tap the check mark.",
+  "chn.plug.why": "The energy comes from a power plant, a wind turbine or solar panels.",
+  "cnv.em": "Electrical energy goes in, and something moves.",
+  "cnv.me": "Something is turned, and current comes out.",
+  "cnv.le": "Light falls on it, and current comes out.",
+  "cnv.el": "Electrical energy goes in, and it shines.",
+  "cnv.es": "Electrical energy goes in, and you hear it.",
+  "cnv.se": "Sound goes in, and an electrical signal comes out.",
+  "cnv.ms": "Something moves and hits, and you hear it.",
+  "cnv.mw": "Things rub on each other and get warm.",
+  "cnv.fm": "Food goes in, and muscles move.",
+  "cnv.fw": "Fuel burns, and it gets warm.",
+  "cnv.hm": "It was high up, and it speeds up on the way down.",
+  "cnv.ew": "Electrical energy goes in, and it gets hot.",
+  "cnv.eb": "Electrical energy goes in and is kept in the battery.",
+  "cnv.lp": "Light goes in, and the plant keeps the energy in what it builds."
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "title": "Equal groups in stories",
+ "intro": "Your child is learning that × fits when all groups have the same size. The story tells which number counts the groups, and the answer counts things.",
+ "errors": {
+  "follows-the-word": {
+   "means": "Your child may be going by one word and not yet picturing what happens.",
+   "next": "Tell the story in your own words, or draw it."
+  },
+  "chooses-another-way": {
+   "means": "Your child may be going by the numbers only.",
+   "next": "Draw the story first, then choose."
+  },
+  "uses-the-extra-number": {
+   "means": "Your child may think that the numbers nearest to each other belong together.",
+   "next": "Ask, \"What does this number count? Does it change how many there are?\""
+  },
+  "adds-instead": {
+   "means": "Your child may read a story with two numbers as putting together.",
+   "next": "Draw one group and ask, \"How many like that are there?\""
+  }
+ },
+ "tasks": {
+  "which-sum-fits": {
+   "title": "Which sum fits?",
+   "about": "This checks whether your child can choose the sum for a story."
+  },
+  "three-numbers-two-matter": {
+   "title": "Which numbers matter?",
+   "about": "This checks whether your child can pick the two numbers that matter out of three."
+  },
+  "a-story-under-a-rule": {
+   "title": "A story with a rule",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write {s} on a sheet.",
+   "say": "Say, \"Make up a story that this finds. One rule: {r}.\" Your child tells it and ends with a question. You answer it, with the unit. Ask, \"Which number tells how many groups there are?\" Answer: {a}. For example: {e}.",
+   "watch": [
+    {
+     "see": "Tells a plus story.",
+     "means": "Your child may be putting the two amounts together.",
+     "next": "Draw it as told and ask, \"How many groups do you see?\""
+    },
+    {
+     "see": "Tells the groups and forgets the question.",
+     "means": "Your child may be thinking of the sum only.",
+     "next": "Ask, \"What do you want me to find out?\""
+    },
+    {
+     "see": "Swaps the two numbers in the story.",
+     "means": "That is fine. The total is the same, and people read × both ways.",
+     "next": "Ask, \"How would the picture change?\""
+    },
+    {
+     "see": "Gives a number with no unit.",
+     "means": "Your child may see the number only.",
+     "next": "Ask, \"{a} what?\""
+    }
+   ]
+  },
+  "a-number-nobody-needs": {
+   "title": "A number nobody needs",
+   "materials": "You need paper and a pencil.",
+   "setup": "Read it out twice: {q}",
+   "say": "Ask, \"What do we want to know? Which number do we not need? How do you know?\" Your child works it out and says the whole answer with its unit. Then say, \"Change the question so that the extra number is needed.\" Answer: {x} is not needed, and {a}. Many new questions are right.",
+   "watch": [
+    {
+     "see": "Uses all the numbers.",
+     "means": "Your child may think that every number must be used.",
+     "next": "Cover the extra number, read it again and ask, \"Is anything missing?\""
+    },
+    {
+     "see": "Leaves out the right one and cannot say why.",
+     "means": "Your child may be going by the feel of it.",
+     "next": "Ask, \"What does that number tell us?\""
+    },
+    {
+     "see": "Names the answer with the unit.",
+     "means": "Your child may be keeping the story in mind while reckoning.",
+     "next": "Let your child hide a number in a story for you."
+    }
+   ]
+  },
+  "equal-groups-at-home": {
+   "title": "Equal groups at home",
+   "materials": "You need paper and a pencil.",
+   "setup": "Look together {p}, without opening or lifting anything heavy.",
+   "say": "Say, \"Find something in equal groups. Tell me how many groups there are and how many in each.\" Your child writes it with × and says what the answer counts. Then say, \"Find something that comes in groups that are not equal. What can you do there?\" For example: {e}.",
+   "watch": [
+    {
+     "see": "Finds a crowd of things without groups.",
+     "means": "Your child may be looking for many, not for groups.",
+     "next": "Ask, \"How many are in one group? Are the others the same?\""
+    },
+    {
+     "see": "Makes the groups on their own, for example by twos.",
+     "means": "That works too.",
+     "next": "Ask, \"Is anything left over?\""
+    },
+    {
+     "see": "Uses × for the equal part and adds the rest.",
+     "means": "Your child may know when × fits and when not.",
+     "next": "Ask, \"Can you write all of it in one line?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "pick.n1-1": "How many rolls does he pack? Tap one. Then tap the check mark.",
+  "pick.n1-1.why": "7 groups of 6: 7 × 6 = 42. The 5 does not matter.",
+  "pick.n1-2": "How many rolls does he pack? Tap one. Then tap the check mark.",
+  "pick.n1-2.why": "7 groups of 4: 7 × 4 = 28. The 11 does not matter.",
+  "pick.n1-3": "How many rolls does he pack? Tap one. Then tap the check mark.",
+  "pick.n1-3.why": "5 groups of 9: 5 × 9 = 45. The 8 does not matter.",
+  "pick.n1-4": "How many rolls does he pack? Tap one. Then tap the check mark.",
+  "pick.n1-4.why": "8 groups of 6: 8 × 6 = 48. The 5 does not matter.",
+  "pick.n1-5": "How many rolls does he pack? Tap one. Then tap the check mark.",
+  "pick.n1-5.why": "5 groups of 4: 5 × 4 = 20. The 11 does not matter.",
+  "pick.n1-6": "How many rolls does he pack? Tap one. Then tap the check mark.",
+  "pick.n1-6.why": "3 groups of 6: 3 × 6 = 18. The 5 does not matter.",
+  "pick.n2-1": "How many players come? Tap one. Then tap the check mark.",
+  "pick.n2-1.why": "5 groups of 6: 5 × 6 = 30. The 9 does not matter.",
+  "pick.n2-2": "How many players come? Tap one. Then tap the check mark.",
+  "pick.n2-2.why": "6 groups of 8: 6 × 8 = 48. The 5 does not matter.",
+  "pick.n2-3": "How many players come? Tap one. Then tap the check mark.",
+  "pick.n2-3.why": "3 groups of 8: 3 × 8 = 24. The 6 does not matter.",
+  "pick.n2-4": "How many players come? Tap one. Then tap the check mark.",
+  "pick.n2-4.why": "7 groups of 6: 7 × 6 = 42. The 10 does not matter.",
+  "pick.n2-5": "How many players come? Tap one. Then tap the check mark.",
+  "pick.n2-5.why": "7 groups of 4: 7 × 4 = 28. The 3 does not matter.",
+  "pick.n2-6": "How many players come? Tap one. Then tap the check mark.",
+  "pick.n2-6.why": "4 groups of 8: 4 × 8 = 32. The 5 does not matter.",
+  "pick.n3-1": "How many stamps are on that page? Tap one. Then tap the check mark.",
+  "pick.n3-1.why": "3 groups of 8: 3 × 8 = 24. The 10 does not matter.",
+  "pick.n3-2": "How many stamps are on that page? Tap one. Then tap the check mark.",
+  "pick.n3-2.why": "7 groups of 9: 7 × 9 = 63. The 5 does not matter.",
+  "pick.n3-3": "How many stamps are on that page? Tap one. Then tap the check mark.",
+  "pick.n3-3.why": "4 groups of 9: 4 × 9 = 36. The 7 does not matter.",
+  "pick.n3-4": "How many stamps are on that page? Tap one. Then tap the check mark.",
+  "pick.n3-4.why": "3 groups of 6: 3 × 6 = 18. The 9 does not matter.",
+  "pick.n3-5": "How many stamps are on that page? Tap one. Then tap the check mark.",
+  "pick.n3-5.why": "8 groups of 6: 8 × 6 = 48. The 4 does not matter.",
+  "pick.n3-6": "How many stamps are on that page? Tap one. Then tap the check mark.",
+  "pick.n3-6.why": "5 groups of 8: 5 × 8 = 40. The 6 does not matter.",
+  "pick.n4-1": "How many children play? Tap one. Then tap the check mark.",
+  "pick.n4-1.why": "5 groups of 9: 5 × 9 = 45. The 12 does not matter.",
+  "pick.n4-2": "How many children play? Tap one. Then tap the check mark.",
+  "pick.n4-2.why": "6 groups of 7: 6 × 7 = 42. The 3 does not matter.",
+  "pick.n4-3": "How many children play? Tap one. Then tap the check mark.",
+  "pick.n4-3.why": "3 groups of 6: 3 × 6 = 18. The 4 does not matter.",
+  "pick.n4-4": "How many children play? Tap one. Then tap the check mark.",
+  "pick.n4-4.why": "7 groups of 9: 7 × 9 = 63. The 6 does not matter.",
+  "pick.n4-5": "How many children play? Tap one. Then tap the check mark.",
+  "pick.n4-5.why": "5 groups of 4: 5 × 4 = 20. The 6 does not matter.",
+  "pick.n4-6": "How many children play? Tap one. Then tap the check mark.",
+  "pick.n4-6.why": "7 groups of 4: 7 × 4 = 28. The 6 does not matter.",
+  "pick.n5-1": "How many pages does she read? Tap one. Then tap the check mark.",
+  "pick.n5-1.why": "8 groups of 9: 8 × 9 = 72. The 5 does not matter.",
+  "pick.n5-2": "How many pages does she read? Tap one. Then tap the check mark.",
+  "pick.n5-2.why": "3 groups of 7: 3 × 7 = 21. The 4 does not matter.",
+  "pick.n5-3": "How many pages does she read? Tap one. Then tap the check mark.",
+  "pick.n5-3.why": "4 groups of 5: 4 × 5 = 20. The 7 does not matter.",
+  "pick.n5-4": "How many pages does she read? Tap one. Then tap the check mark.",
+  "pick.n5-4.why": "3 groups of 8: 3 × 8 = 24. The 4 does not matter.",
+  "pick.n5-5": "How many pages does she read? Tap one. Then tap the check mark.",
+  "pick.n5-5.why": "4 groups of 8: 4 × 8 = 32. The 12 does not matter.",
+  "pick.n5-6": "How many pages does she read? Tap one. Then tap the check mark.",
+  "pick.n5-6.why": "6 groups of 7: 6 × 7 = 42. The 5 does not matter.",
+  "pick.n6-1": "How many chairs are there? Tap one. Then tap the check mark.",
+  "pick.n6-1.why": "6 groups of 9: 6 × 9 = 54. The 4 does not matter.",
+  "pick.n6-2": "How many chairs are there? Tap one. Then tap the check mark.",
+  "pick.n6-2.why": "5 groups of 6: 5 × 6 = 30. The 12 does not matter.",
+  "pick.n6-3": "How many chairs are there? Tap one. Then tap the check mark.",
+  "pick.n6-3.why": "3 groups of 6: 3 × 6 = 18. The 4 does not matter.",
+  "pick.n6-4": "How many chairs are there? Tap one. Then tap the check mark.",
+  "pick.n6-4.why": "6 groups of 8: 6 × 8 = 48. The 9 does not matter.",
+  "pick.n6-5": "How many chairs are there? Tap one. Then tap the check mark.",
+  "pick.n6-5.why": "7 groups of 6: 7 × 6 = 42. The 4 does not matter.",
+  "pick.n6-6": "How many chairs are there? Tap one. Then tap the check mark.",
+  "pick.n6-6.why": "4 groups of 9: 4 × 9 = 36. The 8 does not matter."
+ }
+}

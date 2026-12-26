@@ -24,60 +24,79 @@ status: validated
 # Sentence Combining and Sentence Variety
 
 ## Core Idea
-Sentence combining is the practice of merging short, choppy sentences into longer, more sophisticated structures using subordination, coordination, relative clauses, participial phrases, and appositives. Varied sentence structure — mixing short and long sentences, simple and complex forms — creates rhythm, emphasis, and readability. It is the bridge between grammar instruction and stylistic fluency.
+Combining means making one good sentence out of several short ones. Keep each fact and add none: The dog is old. The dog sleeps. These become The old dog sleeps. A joining word such as because, but, when or although shows how two facts belong together. A mix of long and short sentences is good to hear.
 
 ## How It's Best Learned
-Work from sets of four or five kernel sentences and combine them in multiple ways, then evaluate which combination best serves the intended meaning and emphasis. Compare student combinations to published prose handling similar content.
+1. Write three short sentences about one thing on strips.
+2. Make one sentence out of them, and tick off each fact.
+3. Do it again in another way.
+4. Ask yourself: did I claim something new, such as a reason nobody told?
+5. Read both aloud and choose.
+6. Do it with a few lines of your own. Join what hops, cut what is too long and leave one short sentence on purpose.
+
+Stuck? Begin with the describing words and put them in front of the thing.
+
+Use combining while you mend your own texts. That is where it helps.
 
 ## Common Misconceptions
-- Equating longer sentences with better writing; effective combining is about clarity and emphasis, not length.
-- Avoiding all short sentences after learning to combine; short sentences are powerful tools for emphasis and pacing.
+- The wrong idea: longer is better. Right: clear is better.
+- The wrong idea: and joins everything well. Right: it keeps the facts but says little about how they belong together.
+- The wrong idea: because always fits. Right: use it only when one thing is the reason.
+- The wrong idea: all short sentences must go. Right: a short one can be the strongest.
+- The wrong idea: a describing word can stand anywhere. Right: a tiny frog on my green thumb is not a green frog.
+- The wrong idea: there is one right way. Right: there are many, if the facts stay.
 
 ## Questions
 
 ```yaml
-- question: "A writer has two kernel sentences: 'She studied all night. She passed the test.' Which combined version best encodes the causal relationship between the two ideas?"
+- question: "The lamp broke. For that reason the room was dark. Which sentence says the same?"
   type: multiple-choice
   options:
-    - "'She studied all night and she passed the test.' — coordination treats both ideas as equally weighted"
-    - "'Because she studied all night, she passed the test.' — subordination makes studying the cause and passing the effect"
-    - "'She studied all night; she passed the test.' — a semicolon joins them without showing a relationship"
-    - "'She studied all night, then passed the test.' — sequence implies but doesn't state causation"
+    - "The lamp broke, although the room was already quite dark."
+    - "The room was dark because the lamp broke."
+    - "The lamp broke because the room was dark."
+    - "The room was dark until the lamp broke."
   answer: 1
-  explanation: "Subordination with 'because' is the only option that explicitly encodes cause and effect — it tells the reader that studying explains passing. Coordination with 'and' (option A) presents the two events at equal weight, suggesting sequence or coincidence rather than causation. The semicolon (option C) merely juxtaposes. Option D implies a sequence but not a cause. The structure you choose doesn't just compress sentences — it assigns logical relationships among ideas."
+  explanation: "The broken lamp is the reason, so it follows because. 'The lamp broke because the room was dark' turns the reason round."
 
-- question: "A student has combined all their short sentences into long, complex sentences. What should they consider next?"
+- question: "Ben has joined all his short sentences into very long ones. What should he try now?"
   type: multiple-choice
   options:
-    - "Check that every sentence is at least 15 words long for maximum sophistication"
-    - "Add more subordinating conjunctions to make the relationships clearer"
-    - "Look for places where a short sentence could create emphasis or mark a key moment"
-    - "Convert every complex sentence into a compound sentence for variety"
-  answer: 2
-  explanation: "After combining, the next craft move is to assess rhythm. Well-placed short sentences are among the most powerful tools a writer has — they stop the reader, create emphasis, and make the surrounding complexity land harder. A sequence of long sentences alone becomes monotonous. Sentence combining is not about eliminating short sentences; it is about choosing the structure that best serves meaning and pace at each moment."
+    - "Make every sentence at least fifteen words long"
+    - "Read it aloud and cut where it is too long"
+    - "Put the word because into each of the sentences"
+    - "Take out all of the describing words"
+  answer: 1
+  explanation: "Long sentences alone are tiring. A short one here and there makes the text clear and strong."
 
-- question: "Two sets of kernel sentences can be combined in more than one way, and different combinations can produce sentences with different meanings or emphases."
+- question: "The same short sentences can be joined in more than one good way."
   type: true-false
   answer: true
-  explanation: "Combining choices are meaning choices. 'The storm arrived. It was sudden. The lights went out.' can become 'When the storm suddenly arrived, the lights went out' (arrival causes darkness) or 'The storm arrived suddenly, and the lights went out' (two equal events in sequence) or 'The storm, arriving suddenly, knocked out the lights' (storm is the actor). Each version encodes a slightly different causal relationship or emphasis. This is why combining is a revision craft — you evaluate which version best serves your intent."
+  explanation: "The box was old. It was strong. The old box was strong. The box was old but strong. The facts are the same, and but shows a surprise."
 
-- question: "Sentence combining improves writing primarily because longer sentences are inherently better than short ones."
+- question: "Joining short sentences is good because long sentences are always better."
   type: true-false
   answer: false
-  explanation: "Combining improves writing by encoding logical relationships clearly and creating varied rhythm — not by adding length. Short sentences are powerful tools for emphasis and pacing. The misconception that longer = better leads writers to create bloated, over-subordinated sentences that bury the main point. Effective combining matches sentence length and complexity to the content's texture and the reader's needs, which sometimes means splitting a sentence, not joining more."
+  explanation: "Joining shows how ideas belong together. A short sentence can be strong, and sometimes it is best to cut a long one."
 
-- question: "Why does the technique you choose for combining sentences (subordination vs. coordination vs. a participial phrase) matter beyond just making the sentence longer?"
+- question: "Join in two ways: 'Mia was tired. Mia finished the puzzle.' What does each way tell the reader?"
   type: short-answer
-  answer: "Each technique assigns a different logical relationship among the ideas. Subordination (because, when, although) makes one idea dependent on or caused by another. Coordination (and, but, so) treats ideas as equal in weight. A participial phrase makes one action background context for another. The structure chosen tells the reader which idea is primary, what the relationship is, and how much emphasis each idea deserves."
-  explanation: "Structure encodes meaning. Two kernel sentences joined with 'and' suggest equality or sequence; joined with 'although' they suggest contrast or concession; embedded as an appositive they add texture to a noun. Choosing the wrong structure can actively mislead a reader about how the ideas relate. This is why sentence combining is a meaning craft, not just a compression technique."
+  answer: "For example: Mia was tired, but she finished the puzzle. Although Mia was tired, she finished the puzzle."
+  explanation: "Both show a surprise. With because it would sound as if being tired had helped her. With and nobody would notice the surprise."
 ```
 
 ## Explainer
 
-You already know how to build complex sentences using subordination and coordination, and you know the errors to avoid — run-ons, fragments, dangling modifiers. Sentence combining is where that knowledge becomes craft. The starting point is a set of short, grammatically correct "kernel" sentences, each carrying one idea. Individually they are flat and repetitive; the combining task is to find the relationships among the ideas and let those relationships determine the structure. "The storm arrived. It was sudden. The lights went out." gives you three kernels. The combining choice — "When the storm suddenly arrived, the lights went out" — does not just compress the sentences; it makes *sudden arrival* the cause and *lights out* the effect. Structure encodes meaning.
+Short sentences are easy to write: *The fox was thin. The fox was red. It crossed the road.* Too many in a row sound chopped. Combining makes one sentence: *The thin red fox crossed the road.* Then check: is each fact still there? Is anything new?
 
-The toolkit for combining comes from your prerequisite on complex sentences: **subordination** (because, when, although, if, while) buries one idea inside another and signals a logical relationship; **coordination** (and, but, or, so, yet) places ideas at equal weight; **relative clauses** (who, which, that) embed information about a noun without creating a new sentence; **participial phrases** (arriving late, exhausted from the run) attach background action to a subject without adding a new verb; **appositives** (the detective, a notoriously patient man) rename a noun and add texture in a compact structure. Each technique answers a different question: which idea is primary? what is the logical relationship? how much weight does this information deserve?
+Here are five tools.
 
-The rhythm variable is the one most writers overlook. Sentence length controls tempo: long sentences flow and accumulate, short sentences stop. A sequence of long, elaborate sentences lulls attention; a well-placed short sentence after them hits like a slap. Read Hemingway alongside Faulkner and the point becomes visceral. Effective combining means varying sentence architecture deliberately — not mechanically alternating short and long, but matching sentence length and structure to the texture of the content. Moments of complexity need complex sentences; moments of revelation or emphasis need brevity.
+1. Move a describing word in front of its thing: *the thin red fox*.
+2. Give one doer several verbs: *Kai sings, dances and juggles.*
+3. Use a joining word: *We went home because it rained. Although it rained, we stayed.*
+4. Use who, that or which: *Ben has a parrot that can count.*
+5. Put a second name between commas: *Ms. Reyes, our coach, rides a bike.*
 
-The practical discipline is revision, not draft. In a first draft, write whatever sentences come naturally, including simple kernel-level sentences. In revision, look for clusters of short sentences whose ideas belong together — that is where combining adds value. But also look for overly long sentences that bury the main point in subordinate clauses — sometimes the best revision is to split. The goal is never complexity for its own sake. It is the sentence structure that best conveys what you mean, at the pace the reader needs to receive it.
+A joining word makes a claim, so write *because* only if one thing is the reason. Keep a describing word beside its thing: a frog on my green thumb is not the same as a green frog on my thumb.
+
+Longer is not better. A very long sentence can hide the main point, and then you cut it. A short sentence after long ones stands out: *Then the lamp went out.* Read your work aloud. Your ear hears where to join and where to cut.

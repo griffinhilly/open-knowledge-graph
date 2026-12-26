@@ -1,0 +1,208 @@
+{
+ "title": "Making change",
+ "intro": "Your child is learning that change is what lies between the price and what was paid, and to find it by counting up from the price.",
+ "errors": {
+  "takes-the-smaller-from-the-larger": {
+   "means": "Your child may not be breaking a ten.",
+   "next": "Count up from the price instead."
+  },
+  "ten-cents-off": {
+   "means": "Your child may be losing a ten on the way.",
+   "next": "Write each stop: price, next ten, and so on."
+  },
+  "gives-the-price": {
+   "means": "Your child may not know what is asked.",
+   "next": "Ask, \"Who gets the change, and why?\""
+  },
+  "adds-instead": {
+   "means": "Your child may be adding because there are two numbers.",
+   "next": "Ask, \"Can more come back than was paid?\""
+  },
+  "one-cent-off": {
+   "means": "Your child may be counting the price itself as the first step.",
+   "next": "Say the price, then lay down a penny and say the next number."
+  },
+  "doubts-right-change": {
+   "means": "Your child may have slipped while counting the coins.",
+   "next": "Count up from the price with the coins."
+  },
+  "misses-wrong-change": {
+   "means": "Your child may not be counting the coins.",
+   "next": "Count up from the price with the coins and ask, \"Do you land on what was paid?\""
+  },
+  "mixes-too-much-and-too-little": {
+   "means": "Your child may be comparing the wrong way round.",
+   "next": "Ask, \"Who is glad about it, buyer or seller?\""
+  },
+  "counts-the-coins": {
+   "means": "Your child may be taking each coin for one cent.",
+   "next": "Name each coin and what it is worth."
+  },
+  "swaps-dime-and-nickel": {
+   "means": "Your child may be going by the size.",
+   "next": "Lay them side by side. The smaller one is worth ten."
+  },
+  "one-off": {
+   "means": "Your child may be losing one while counting on.",
+   "next": "Start with the coin that is worth the most."
+  }
+ },
+ "tasks": {
+  "a-handful-of-change": {
+   "title": "A handful of change",
+   "about": "This checks whether your child can count a handful of small coins."
+  },
+  "how-much-comes-back": {
+   "title": "How much comes back?",
+   "about": "This checks whether your child can find the change in a story."
+  },
+  "is-the-change-right": {
+   "title": "Is the change right?",
+   "about": "This checks whether your child can check change that was given."
+  },
+  "count-up-from-the-price": {
+   "title": "Count up from the price",
+   "materials": "You need paper circles as large as your palm, marked 1 penny, 5 nickel, 10 dime and 25 quarter. Also a paper $1 bill and paper for a price tag.",
+   "setup": "Set up a play shop with made-up prices. Put a tag on something: {q}. You buy it and pay with {w}.",
+   "say": "Your child is the seller. Say, \"Say the price, lay down one paper coin after another and count on until you reach what I paid.\" Ask, \"How much was that together? How can you check it?\" One way is {s}. The change is {a}.",
+   "watch": [
+    {
+     "see": "Starts at the price and stops at what was paid.",
+     "means": "Your child uses counting up.",
+     "next": "Change places. Give one coin too few and see if your child notices."
+    },
+    {
+     "see": "Takes away first, then lays the coins.",
+     "means": "That is right too.",
+     "next": "Ask, \"Do the coins say the same?\""
+    },
+    {
+     "see": "Gives other coins with the same worth.",
+     "means": "That is just as right.",
+     "next": "Ask, \"Can you do it with fewer coins?\""
+    },
+    {
+     "see": "Counts each coin as one.",
+     "means": "Your child may be counting coins, not cents.",
+     "next": "Say what each coin is worth before you lay it down."
+    }
+   ],
+   "safety": "Use paper only, no coins."
+  },
+  "why-pay-a-little-more": {
+   "title": "Why pay a little more?",
+   "materials": "You need paper circles as large as your palm, marked 1 penny, 5 nickel, 10 dime and 25 quarter.",
+   "setup": "Say, \"Something costs {q}. A buyer puts down {w} and then {x} more, although the {w} were enough.\"",
+   "say": "Ask, \"Is that a mistake? Find the change both ways and lay it out.\" Then ask, \"What does the buyer gain?\" It is no mistake: {a}.",
+   "watch": [
+    {
+     "see": "Sees that fewer coins come back.",
+     "means": "Your child can think from the buyer's side.",
+     "next": "Ask for a price where this trick helps too."
+    },
+    {
+     "see": "Says that the buyer loses money.",
+     "means": "Your child may be looking only at what goes out.",
+     "next": "Ask, \"How much comes back each time? What was paid in the end?\""
+    },
+    {
+     "see": "Finds both amounts but no reason.",
+     "means": "The reason is the harder part.",
+     "next": "Count the coins in both heaps."
+    },
+    {
+     "see": "Is not sure that it is allowed.",
+     "means": "It is, and the seller may say no.",
+     "next": "Play it: you are the seller."
+    }
+   ],
+   "safety": "Use paper only, no coins."
+  }
+ },
+ "lines": {
+  "back.p60c34w4": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p60c34w4.why": "2 quarters and 1 dime are 60¢. From 34¢ up to 60¢ it is 26¢.",
+  "back.p90c81w10": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p90c81w10.why": "9 dimes are 90¢. From 81¢ up to 90¢ it is 9¢.",
+  "back.p50c21w0": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p50c21w0.why": "2 quarters are 50¢. From 21¢ up to 50¢ it is 29¢.",
+  "back.p100c63w2": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p100c63w2.why": "A $1 bill is 100¢. From 63¢ up to 100¢ it is 37¢.",
+  "back.p85c52w7": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p85c52w7.why": "3 quarters and 1 dime are 85¢. From 52¢ up to 85¢ it is 33¢.",
+  "back.p75c53w1": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p75c53w1.why": "3 quarters are 75¢. From 53¢ up to 75¢ it is 22¢.",
+  "back.p50c23w0": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p50c23w0.why": "2 quarters are 50¢. From 23¢ up to 50¢ it is 27¢.",
+  "back.p50c33w0": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p50c33w0.why": "2 quarters are 50¢. From 33¢ up to 50¢ it is 17¢.",
+  "back.p70c47w9": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p70c47w9.why": "7 dimes are 70¢. From 47¢ up to 70¢ it is 23¢.",
+  "back.p85c81w7": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p85c81w7.why": "3 quarters and 1 dime are 85¢. From 81¢ up to 85¢ it is 4¢.",
+  "back.p80c64w5": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p80c64w5.why": "8 dimes are 80¢. From 64¢ up to 80¢ it is 16¢.",
+  "back.p85c57w7": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p85c57w7.why": "3 quarters and 1 dime are 85¢. From 57¢ up to 85¢ it is 28¢.",
+  "back.p80c55w5": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p80c55w5.why": "8 dimes are 80¢. From 55¢ up to 80¢ it is 25¢.",
+  "back.p40c14w6": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p40c14w6.why": "4 dimes are 40¢. From 14¢ up to 40¢ it is 26¢.",
+  "back.p40c21w6": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p40c21w6.why": "4 dimes are 40¢. From 21¢ up to 40¢ it is 19¢.",
+  "back.p75c63w1": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p75c63w1.why": "3 quarters are 75¢. From 63¢ up to 75¢ it is 12¢.",
+  "back.p85c58w7": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p85c58w7.why": "3 quarters and 1 dime are 85¢. From 58¢ up to 85¢ it is 27¢.",
+  "back.p75c39w1": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p75c39w1.why": "3 quarters are 75¢. From 39¢ up to 75¢ it is 36¢.",
+  "back.p40c36w6": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p40c36w6.why": "4 dimes are 40¢. From 36¢ up to 40¢ it is 4¢.",
+  "back.p60c42w4": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p60c42w4.why": "2 quarters and 1 dime are 60¢. From 42¢ up to 60¢ it is 18¢.",
+  "back.p70c23w9": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p70c23w9.why": "7 dimes are 70¢. From 23¢ up to 70¢ it is 47¢.",
+  "back.p75c44w1": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p75c44w1.why": "3 quarters are 75¢. From 44¢ up to 75¢ it is 31¢.",
+  "back.p40c28w6": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p40c28w6.why": "4 dimes are 40¢. From 28¢ up to 40¢ it is 12¢.",
+  "back.p50c17w0": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p50c17w0.why": "2 quarters are 50¢. From 17¢ up to 50¢ it is 33¢.",
+  "back.p70c54w9": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p70c54w9.why": "7 dimes are 70¢. From 54¢ up to 70¢ it is 16¢.",
+  "back.p80c35w5": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p80c35w5.why": "8 dimes are 80¢. From 35¢ up to 80¢ it is 45¢.",
+  "back.p85c54w7": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p85c54w7.why": "3 quarters and 1 dime are 85¢. From 54¢ up to 85¢ it is 31¢.",
+  "back.p45c18w8": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p45c18w8.why": "1 quarter and 2 dimes are 45¢. From 18¢ up to 45¢ it is 27¢.",
+  "back.p50c16w0": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p50c16w0.why": "2 quarters are 50¢. From 16¢ up to 50¢ it is 34¢.",
+  "back.p85c66w7": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p85c66w7.why": "3 quarters and 1 dime are 85¢. From 66¢ up to 85¢ it is 19¢.",
+  "back.p75c57w1": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p75c57w1.why": "3 quarters are 75¢. From 57¢ up to 75¢ it is 18¢.",
+  "back.p60c23w3": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p60c23w3.why": "6 dimes are 60¢. From 23¢ up to 60¢ it is 37¢.",
+  "back.p85c73w7": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p85c73w7.why": "3 quarters and 1 dime are 85¢. From 73¢ up to 85¢ it is 12¢.",
+  "back.p60c29w3": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p60c29w3.why": "6 dimes are 60¢. From 29¢ up to 60¢ it is 31¢.",
+  "back.p70c61w9": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p70c61w9.why": "7 dimes are 70¢. From 61¢ up to 70¢ it is 9¢.",
+  "back.p50c15w0": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p50c15w0.why": "2 quarters are 50¢. From 15¢ up to 50¢ it is 35¢.",
+  "back.p45c23w8": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p45c23w8.why": "1 quarter and 2 dimes are 45¢. From 23¢ up to 45¢ it is 22¢.",
+  "back.p60c15w3": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p60c15w3.why": "6 dimes are 60¢. From 15¢ up to 60¢ it is 45¢.",
+  "back.p60c27w3": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p60c27w3.why": "6 dimes are 60¢. From 27¢ up to 60¢ it is 33¢.",
+  "back.p75c41w1": "How much change comes back? Tap one. Then tap the check mark.",
+  "back.p75c41w1.why": "3 quarters are 75¢. From 41¢ up to 75¢ it is 34¢.",
+  "chk": "Count the coins that come back. Is the change right? Tap one. Then tap the check mark.",
+  "chk.right": "Price and change together make what was paid.",
+  "chk.much": "Price and change together make more than was paid.",
+  "chk.little": "Price and change together make less than was paid."
+ }
+}

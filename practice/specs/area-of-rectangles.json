@@ -1,0 +1,914 @@
+{
+ "topic": "area-of-rectangles",
+ "understand": {
+  "times": "the area is length times width, because every row has the same number of squares",
+  "back": "from the area and one side you can find the other side",
+  "unit": "the unit for area is a square, such as a square foot; the unit for the way around is a length, such as a foot",
+  "move": "cutting and moving pieces keeps the area, but may change the way around"
+ },
+ "can": {
+  "times": {
+   "claim": "produce",
+   "does": "finds the area from two sides"
+  },
+  "back": {
+   "claim": "produce",
+   "does": "finds a side from the area and the other side"
+  },
+  "unit": {
+   "claim": "recognize",
+   "does": "tells whether something is measured in feet or in square feet"
+  },
+  "move": {
+   "claim": "transfer",
+   "does": "sees what changes when a rectangle is cut and put together again"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "finds and explains a mistake in somebody’s answer"
+  }
+ },
+ "errors": {
+  "goes-around-instead": {
+   "looks": "gives the way around",
+   "suggests": "may count the edge and not the inside",
+   "next": "color the inside with a finger, then follow the edge: which one was asked?"
+  },
+  "adds-two-sides": {
+   "looks": "adds the two sides",
+   "suggests": "may put the numbers together without a picture",
+   "next": "draw the first row: how many rows like this?"
+  },
+  "one-row-off": {
+   "looks": "one row or column too many or too few",
+   "suggests": "may lose a row while counting",
+   "next": "touch each row and say how many so far"
+  },
+  "takes-one-side-away": {
+   "looks": "takes the side away from the area",
+   "suggests": "may add and take away where times and sharing belong",
+   "next": "draw one row: how many rows until the area is full?"
+  },
+  "takes-it-for-the-way-around": {
+   "looks": "works as if the number were the way around",
+   "suggests": "may mix up area and the way around",
+   "next": "ask: does it count squares or steps along the edge?"
+  },
+  "repeats-a-number": {
+   "looks": "gives the side that is known already",
+   "suggests": "may think that all sides are alike",
+   "next": "multiply both sides: do you get the area?"
+  },
+  "slips-in-the-times-table": {
+   "looks": "one off in the times table",
+   "suggests": "may know the way but not this fact",
+   "next": "count up by the side you know"
+  },
+  "takes-a-surface-for-a-length": {
+   "looks": "chooses feet for something that is covered",
+   "suggests": "may think of one side only",
+   "next": "ask: could you lay square tiles on it?"
+  },
+  "takes-a-length-for-a-surface": {
+   "looks": "chooses square feet for something along a line",
+   "suggests": "may think of the thing, not of what is measured",
+   "next": "ask: could you lay a string along it?"
+  }
+ },
+ "lines": {
+  "side.a99s11": "a rectangle: how long is the other side?",
+  "side.a99s11.why": "11 × 9 = 99, so rows of 11 squares fit 9 times",
+  "side.a32s4": "a rectangle: how long is the other side?",
+  "side.a32s4.why": "4 × 8 = 32, so rows of 4 squares fit 8 times",
+  "side.a36s4": "a rectangle: how long is the other side?",
+  "side.a36s4.why": "4 × 9 = 36, so rows of 4 squares fit 9 times",
+  "side.a84s12": "a rectangle: how long is the other side?",
+  "side.a84s12.why": "12 × 7 = 84, so rows of 12 squares fit 7 times",
+  "side.a80s8": "a rectangle: how long is the other side?",
+  "side.a80s8.why": "8 × 10 = 80, so rows of 8 squares fit 10 times",
+  "side.a55s5": "a rectangle: how long is the other side?",
+  "side.a55s5.why": "5 × 11 = 55, so rows of 5 squares fit 11 times",
+  "side.a42s6": "a rectangle: how long is the other side?",
+  "side.a42s6.why": "6 × 7 = 42, so rows of 6 squares fit 7 times",
+  "side.a132s12": "a rectangle: how long is the other side?",
+  "side.a132s12.why": "12 × 11 = 132, so rows of 12 squares fit 11 times",
+  "side.a36s3": "a rectangle: how long is the other side?",
+  "side.a36s3.why": "3 × 12 = 36, so rows of 3 squares fit 12 times",
+  "side.a70s10": "a rectangle: how long is the other side?",
+  "side.a70s10.why": "10 × 7 = 70, so rows of 10 squares fit 7 times",
+  "side.a24s8": "a rectangle: how long is the other side?",
+  "side.a24s8.why": "8 × 3 = 24, so rows of 8 squares fit 3 times",
+  "side.a120s10": "a rectangle: how long is the other side?",
+  "side.a120s10.why": "10 × 12 = 120, so rows of 10 squares fit 12 times",
+  "side.a50s10": "a rectangle: how long is the other side?",
+  "side.a50s10.why": "10 × 5 = 50, so rows of 10 squares fit 5 times",
+  "side.a44s11": "a rectangle: how long is the other side?",
+  "side.a44s11.why": "11 × 4 = 44, so rows of 11 squares fit 4 times",
+  "side.a70s7": "a rectangle: how long is the other side?",
+  "side.a70s7.why": "7 × 10 = 70, so rows of 7 squares fit 10 times",
+  "side.a110s10": "a rectangle: how long is the other side?",
+  "side.a110s10.why": "10 × 11 = 110, so rows of 10 squares fit 11 times",
+  "side.a30s3": "a rectangle: how long is the other side?",
+  "side.a30s3.why": "3 × 10 = 30, so rows of 3 squares fit 10 times",
+  "side.a84s7": "a rectangle: how long is the other side?",
+  "side.a84s7.why": "7 × 12 = 84, so rows of 7 squares fit 12 times",
+  "side.a80s10": "a rectangle: how long is the other side?",
+  "side.a80s10.why": "10 × 8 = 80, so rows of 10 squares fit 8 times",
+  "side.a60s12": "a rectangle: how long is the other side?",
+  "side.a60s12.why": "12 × 5 = 60, so rows of 12 squares fit 5 times",
+  "side.a48s6": "a rectangle: how long is the other side?",
+  "side.a48s6.why": "6 × 8 = 48, so rows of 6 squares fit 8 times",
+  "side.a24s4": "a rectangle: how long is the other side?",
+  "side.a24s4.why": "4 × 6 = 24, so rows of 4 squares fit 6 times",
+  "side.a63s9": "a rectangle: how long is the other side?",
+  "side.a63s9.why": "9 × 7 = 63, so rows of 9 squares fit 7 times",
+  "side.a21s3": "a rectangle: how long is the other side?",
+  "side.a21s3.why": "3 × 7 = 21, so rows of 3 squares fit 7 times",
+  "side.a28s4": "a rectangle: how long is the other side?",
+  "side.a28s4.why": "4 × 7 = 28, so rows of 4 squares fit 7 times",
+  "side.a24s3": "a rectangle: how long is the other side?",
+  "side.a24s3.why": "3 × 8 = 24, so rows of 3 squares fit 8 times",
+  "side.a108s9": "a rectangle: how long is the other side?",
+  "side.a108s9.why": "9 × 12 = 108, so rows of 9 squares fit 12 times",
+  "side.a48s8": "a rectangle: how long is the other side?",
+  "side.a48s8.why": "8 × 6 = 48, so rows of 8 squares fit 6 times",
+  "side.a32s8": "a rectangle: how long is the other side?",
+  "side.a32s8.why": "8 × 4 = 32, so rows of 8 squares fit 4 times",
+  "side.a48s4": "a rectangle: how long is the other side?",
+  "side.a48s4.why": "4 × 12 = 48, so rows of 4 squares fit 12 times",
+  "side.a50s5": "a rectangle: how long is the other side?",
+  "side.a50s5.why": "5 × 10 = 50, so rows of 5 squares fit 10 times",
+  "side.a110s11": "a rectangle: how long is the other side?",
+  "side.a110s11.why": "11 × 10 = 110, so rows of 11 squares fit 10 times",
+  "side.a27s3": "a rectangle: how long is the other side?",
+  "side.a27s3.why": "3 × 9 = 27, so rows of 3 squares fit 9 times",
+  "side.a30s10": "a rectangle: how long is the other side?",
+  "side.a30s10.why": "10 × 3 = 30, so rows of 10 squares fit 3 times",
+  "side.a77s11": "a rectangle: how long is the other side?",
+  "side.a77s11.why": "11 × 7 = 77, so rows of 11 squares fit 7 times",
+  "side.a40s5": "a rectangle: how long is the other side?",
+  "side.a40s5.why": "5 × 8 = 40, so rows of 5 squares fit 8 times",
+  "unit": "you want to know how much or how far: which unit fits?",
+  "unit.ft": "you go along a line, so you measure a length",
+  "unit.sq": "you cover something flat, so you count squares"
+ },
+ "tasks": [
+  {
+   "id": "times-and-not-plus",
+   "can": "times",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "rect",
+   "params": {
+    "asks": [
+     "area"
+    ],
+    "as": [
+     "sides"
+    ],
+    "side": [
+     6,
+     12
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-other-side",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "side",
+    "items": [
+     {
+      "id": "a99s11",
+      "show": "Area: 99 square centimeters. One side: 11 centimeters.",
+      "a": "9 centimeters",
+      "no": {
+       "88 centimeters": "takes-one-side-away",
+       "11 centimeters": "repeats-a-number"
+      }
+     },
+     {
+      "id": "a32s4",
+      "show": "Area: 32 square centimeters. One side: 4 centimeters.",
+      "a": "8 centimeters",
+      "no": {
+       "4 centimeters": "repeats-a-number",
+       "9 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a36s4",
+      "show": "Area: 36 square centimeters. One side: 4 centimeters.",
+      "a": "9 centimeters",
+      "no": {
+       "4 centimeters": "repeats-a-number",
+       "8 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a84s12",
+      "show": "Area: 84 square centimeters. One side: 12 centimeters.",
+      "a": "7 centimeters",
+      "no": {
+       "30 centimeters": "takes-it-for-the-way-around",
+       "12 centimeters": "repeats-a-number"
+      }
+     },
+     {
+      "id": "a80s8",
+      "show": "Area: 80 square centimeters. One side: 8 centimeters.",
+      "a": "10 centimeters",
+      "no": {
+       "32 centimeters": "takes-it-for-the-way-around",
+       "9 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a55s5",
+      "show": "Area: 55 square centimeters. One side: 5 centimeters.",
+      "a": "11 centimeters",
+      "no": {
+       "5 centimeters": "repeats-a-number",
+       "10 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a42s6",
+      "show": "Area: 42 square centimeters. One side: 6 centimeters.",
+      "a": "7 centimeters",
+      "no": {
+       "15 centimeters": "takes-it-for-the-way-around",
+       "8 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a132s12",
+      "show": "Area: 132 square centimeters. One side: 12 centimeters.",
+      "a": "11 centimeters",
+      "no": {
+       "12 centimeters": "repeats-a-number",
+       "10 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a36s3",
+      "show": "Area: 36 square centimeters. One side: 3 centimeters.",
+      "a": "12 centimeters",
+      "no": {
+       "3 centimeters": "repeats-a-number",
+       "11 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a70s10",
+      "show": "Area: 70 square centimeters. One side: 10 centimeters.",
+      "a": "7 centimeters",
+      "no": {
+       "10 centimeters": "repeats-a-number",
+       "8 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a24s8",
+      "show": "Area: 24 square centimeters. One side: 8 centimeters.",
+      "a": "3 centimeters",
+      "no": {
+       "16 centimeters": "takes-one-side-away",
+       "2 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a120s10",
+      "show": "Area: 120 square centimeters. One side: 10 centimeters.",
+      "a": "12 centimeters",
+      "no": {
+       "10 centimeters": "repeats-a-number",
+       "11 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a50s10",
+      "show": "Area: 50 square centimeters. One side: 10 centimeters.",
+      "a": "5 centimeters",
+      "no": {
+       "15 centimeters": "takes-it-for-the-way-around",
+       "6 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a44s11",
+      "show": "Area: 44 square centimeters. One side: 11 centimeters.",
+      "a": "4 centimeters",
+      "no": {
+       "11 centimeters": "takes-it-for-the-way-around",
+       "3 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a70s7",
+      "show": "Area: 70 square centimeters. One side: 7 centimeters.",
+      "a": "10 centimeters",
+      "no": {
+       "7 centimeters": "repeats-a-number",
+       "9 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a110s10",
+      "show": "Area: 110 square centimeters. One side: 10 centimeters.",
+      "a": "11 centimeters",
+      "no": {
+       "45 centimeters": "takes-it-for-the-way-around",
+       "12 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a30s3",
+      "show": "Area: 30 square centimeters. One side: 3 centimeters.",
+      "a": "10 centimeters",
+      "no": {
+       "27 centimeters": "takes-one-side-away",
+       "3 centimeters": "repeats-a-number"
+      }
+     },
+     {
+      "id": "a84s7",
+      "show": "Area: 84 square centimeters. One side: 7 centimeters.",
+      "a": "12 centimeters",
+      "no": {
+       "7 centimeters": "repeats-a-number",
+       "11 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a80s10",
+      "show": "Area: 80 square centimeters. One side: 10 centimeters.",
+      "a": "8 centimeters",
+      "no": {
+       "10 centimeters": "repeats-a-number",
+       "9 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a60s12",
+      "show": "Area: 60 square centimeters. One side: 12 centimeters.",
+      "a": "5 centimeters",
+      "no": {
+       "48 centimeters": "takes-one-side-away",
+       "4 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a48s6",
+      "show": "Area: 48 square centimeters. One side: 6 centimeters.",
+      "a": "8 centimeters",
+      "no": {
+       "6 centimeters": "repeats-a-number",
+       "7 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a24s4",
+      "show": "Area: 24 square centimeters. One side: 4 centimeters.",
+      "a": "6 centimeters",
+      "no": {
+       "8 centimeters": "takes-it-for-the-way-around",
+       "7 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a63s9",
+      "show": "Area: 63 square centimeters. One side: 9 centimeters.",
+      "a": "7 centimeters",
+      "no": {
+       "9 centimeters": "repeats-a-number",
+       "6 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a21s3",
+      "show": "Area: 21 square centimeters. One side: 3 centimeters.",
+      "a": "7 centimeters",
+      "no": {
+       "3 centimeters": "repeats-a-number",
+       "6 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a28s4",
+      "show": "Area: 28 square centimeters. One side: 4 centimeters.",
+      "a": "7 centimeters",
+      "no": {
+       "24 centimeters": "takes-one-side-away",
+       "8 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a24s3",
+      "show": "Area: 24 square centimeters. One side: 3 centimeters.",
+      "a": "8 centimeters",
+      "no": {
+       "9 centimeters": "takes-it-for-the-way-around",
+       "7 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a108s9",
+      "show": "Area: 108 square centimeters. One side: 9 centimeters.",
+      "a": "12 centimeters",
+      "no": {
+       "9 centimeters": "repeats-a-number",
+       "11 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a48s8",
+      "show": "Area: 48 square centimeters. One side: 8 centimeters.",
+      "a": "6 centimeters",
+      "no": {
+       "40 centimeters": "takes-one-side-away",
+       "8 centimeters": "repeats-a-number"
+      }
+     },
+     {
+      "id": "a32s8",
+      "show": "Area: 32 square centimeters. One side: 8 centimeters.",
+      "a": "4 centimeters",
+      "no": {
+       "24 centimeters": "takes-one-side-away",
+       "3 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a48s4",
+      "show": "Area: 48 square centimeters. One side: 4 centimeters.",
+      "a": "12 centimeters",
+      "no": {
+       "4 centimeters": "repeats-a-number",
+       "11 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a50s5",
+      "show": "Area: 50 square centimeters. One side: 5 centimeters.",
+      "a": "10 centimeters",
+      "no": {
+       "45 centimeters": "takes-one-side-away",
+       "20 centimeters": "takes-it-for-the-way-around"
+      }
+     },
+     {
+      "id": "a110s11",
+      "show": "Area: 110 square centimeters. One side: 11 centimeters.",
+      "a": "10 centimeters",
+      "no": {
+       "44 centimeters": "takes-it-for-the-way-around",
+       "9 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a27s3",
+      "show": "Area: 27 square centimeters. One side: 3 centimeters.",
+      "a": "9 centimeters",
+      "no": {
+       "3 centimeters": "repeats-a-number",
+       "8 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a30s10",
+      "show": "Area: 30 square centimeters. One side: 10 centimeters.",
+      "a": "3 centimeters",
+      "no": {
+       "20 centimeters": "takes-one-side-away",
+       "4 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a77s11",
+      "show": "Area: 77 square centimeters. One side: 11 centimeters.",
+      "a": "7 centimeters",
+      "no": {
+       "66 centimeters": "takes-one-side-away",
+       "6 centimeters": "slips-in-the-times-table"
+      }
+     },
+     {
+      "id": "a40s5",
+      "show": "Area: 40 square centimeters. One side: 5 centimeters.",
+      "a": "8 centimeters",
+      "no": {
+       "5 centimeters": "repeats-a-number",
+       "7 centimeters": "slips-in-the-times-table"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "feet-or-square-feet",
+   "can": "unit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "unit",
+    "groups": {
+     "ft": "feet",
+     "sq": "square feet"
+    },
+    "items": [
+     {
+      "t": "rope for a swing",
+      "g": "ft",
+      "e": {
+       "sq": "takes-a-length-for-a-surface"
+      }
+     },
+     {
+      "t": "a fence around a garden",
+      "g": "ft",
+      "e": {
+       "sq": "takes-a-length-for-a-surface"
+      }
+     },
+     {
+      "t": "ribbon around a gift",
+      "g": "ft",
+      "e": {
+       "sq": "takes-a-length-for-a-surface"
+      }
+     },
+     {
+      "t": "the way along a hallway",
+      "g": "ft",
+      "e": {
+       "sq": "takes-a-length-for-a-surface"
+      }
+     },
+     {
+      "t": "a rod for a curtain",
+      "g": "ft",
+      "e": {
+       "sq": "takes-a-length-for-a-surface"
+      }
+     },
+     {
+      "t": "tape along the edge of a stage",
+      "g": "ft",
+      "e": {
+       "sq": "takes-a-length-for-a-surface"
+      }
+     },
+     {
+      "t": "the height of a tree",
+      "g": "ft",
+      "e": {
+       "sq": "takes-a-length-for-a-surface"
+      }
+     },
+     {
+      "t": "a frame around a picture",
+      "g": "ft",
+      "e": {
+       "sq": "takes-a-length-for-a-surface"
+      }
+     },
+     {
+      "t": "the depth of a well",
+      "g": "ft",
+      "e": {
+       "sq": "takes-a-length-for-a-surface"
+      }
+     },
+     {
+      "t": "a chain for a gate",
+      "g": "ft",
+      "e": {
+       "sq": "takes-a-length-for-a-surface"
+      }
+     },
+     {
+      "t": "lights around a window",
+      "g": "ft",
+      "e": {
+       "sq": "takes-a-length-for-a-surface"
+      }
+     },
+     {
+      "t": "how far a ball rolls",
+      "g": "ft",
+      "e": {
+       "sq": "takes-a-length-for-a-surface"
+      }
+     },
+     {
+      "t": "the white line around a field",
+      "g": "ft",
+      "e": {
+       "sq": "takes-a-length-for-a-surface"
+      }
+     },
+     {
+      "t": "how long a shelf is",
+      "g": "ft",
+      "e": {
+       "sq": "takes-a-length-for-a-surface"
+      }
+     },
+     {
+      "t": "the edge of a pond, once around",
+      "g": "ft",
+      "e": {
+       "sq": "takes-a-length-for-a-surface"
+      }
+     },
+     {
+      "t": "the width of a road",
+      "g": "ft",
+      "e": {
+       "sq": "takes-a-length-for-a-surface"
+      }
+     },
+     {
+      "t": "a hose for a garden",
+      "g": "ft",
+      "e": {
+       "sq": "takes-a-length-for-a-surface"
+      }
+     },
+     {
+      "t": "the part of a floor under a carpet",
+      "g": "sq",
+      "e": {
+       "ft": "takes-a-surface-for-a-length"
+      }
+     },
+     {
+      "t": "a lawn that needs new grass",
+      "g": "sq",
+      "e": {
+       "ft": "takes-a-surface-for-a-length"
+      }
+     },
+     {
+      "t": "paper to wrap a box",
+      "g": "sq",
+      "e": {
+       "ft": "takes-a-surface-for-a-length"
+      }
+     },
+     {
+      "t": "the part of a wall you paint",
+      "g": "sq",
+      "e": {
+       "ft": "takes-a-surface-for-a-length"
+      }
+     },
+     {
+      "t": "glass for a window",
+      "g": "sq",
+      "e": {
+       "ft": "takes-a-surface-for-a-length"
+      }
+     },
+     {
+      "t": "the part of a table under a cloth",
+      "g": "sq",
+      "e": {
+       "ft": "takes-a-surface-for-a-length"
+      }
+     },
+     {
+      "t": "tiles for a kitchen floor",
+      "g": "sq",
+      "e": {
+       "ft": "takes-a-surface-for-a-length"
+      }
+     },
+     {
+      "t": "the wall space for a poster",
+      "g": "sq",
+      "e": {
+       "ft": "takes-a-surface-for-a-length"
+      }
+     },
+     {
+      "t": "the cloth of a sail",
+      "g": "sq",
+      "e": {
+       "ft": "takes-a-surface-for-a-length"
+      }
+     },
+     {
+      "t": "foil to line a tray",
+      "g": "sq",
+      "e": {
+       "ft": "takes-a-surface-for-a-length"
+      }
+     },
+     {
+      "t": "the top of a mattress under a sheet",
+      "g": "sq",
+      "e": {
+       "ft": "takes-a-surface-for-a-length"
+      }
+     },
+     {
+      "t": "a parking lot to pave",
+      "g": "sq",
+      "e": {
+       "ft": "takes-a-surface-for-a-length"
+      }
+     },
+     {
+      "t": "the ice of a skating rink",
+      "g": "sq",
+      "e": {
+       "ft": "takes-a-surface-for-a-length"
+      }
+     },
+     {
+      "t": "the ground a big roof shades",
+      "g": "sq",
+      "e": {
+       "ft": "takes-a-surface-for-a-length"
+      }
+     },
+     {
+      "t": "cork for a notice board",
+      "g": "sq",
+      "e": {
+       "ft": "takes-a-surface-for-a-length"
+      }
+     },
+     {
+      "t": "the leather on a sofa",
+      "g": "sq",
+      "e": {
+       "ft": "takes-a-surface-for-a-length"
+      }
+     },
+     {
+      "t": "solar panels that fill a roof",
+      "g": "sq",
+      "e": {
+       "ft": "takes-a-surface-for-a-length"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "cut-it-and-slide-it",
+   "can": "move",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "4 by 6",
+      "c": "across the middle, so that there are two pieces of 2 by 6",
+      "d": "2 by 12",
+      "A": "24 square centimeters",
+      "p": "20 centimeters",
+      "q": "28 centimeters"
+     },
+     {
+      "a": "6 by 6",
+      "c": "across the middle, so that there are two pieces of 3 by 6",
+      "d": "3 by 12",
+      "A": "36 square centimeters",
+      "p": "24 centimeters",
+      "q": "30 centimeters"
+     },
+     {
+      "a": "4 by 9",
+      "c": "across the middle, so that there are two pieces of 2 by 9",
+      "d": "2 by 18",
+      "A": "36 square centimeters",
+      "p": "26 centimeters",
+      "q": "40 centimeters"
+     },
+     {
+      "a": "6 by 8",
+      "c": "across the middle, so that there are two pieces of 3 by 8",
+      "d": "3 by 16",
+      "A": "48 square centimeters",
+      "p": "28 centimeters",
+      "q": "38 centimeters"
+     }
+    ]
+   },
+   "materials": "paper | pencil | a ruler with centimeters | blunt scissors",
+   "setup": "your child draws and cuts out a rectangle, {a} centimeters",
+   "ask": "ask: how large is its area? how long is the way around? write both down | then: cut it {c}; put the pieces end to end: now it is {d} | ask before measuring: what is the area now? and the way around? | answer: the area stays {A}; the way around goes from {p} to {q}",
+   "watch": [
+    {
+     "see": "says that the area stays, because it is the same paper",
+     "means": "may see what area is",
+     "next": "ask: what happens if you cut and lengthen it once more?"
+    },
+    {
+     "see": "says that both stay the same",
+     "means": "may think that the two always go together",
+     "next": "lay a string or a finger along the new edges"
+    },
+    {
+     "see": "works out the new area with length times width",
+     "means": "checks it with numbers",
+     "next": "ask: did you have to?"
+    },
+    {
+     "see": "pieces of different height",
+     "means": "the cut was not quite in the middle",
+     "next": "fold first, then cut on the fold"
+    }
+   ],
+   "safety": "your child cuts sitting down, with blunt scissors; scissors go away after"
+  },
+  {
+   "id": "what-do-you-tell-kim",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "8 feet by 5 feet",
+      "w": "13 square feet",
+      "a": "Kim added two sides; it is 40 square feet"
+     },
+     {
+      "r": "9 feet by 6 feet",
+      "w": "30 square feet",
+      "a": "Kim went once around; it is 54 square feet"
+     },
+     {
+      "r": "7 feet by 4 feet",
+      "w": "28 feet",
+      "a": "the number is right, the unit is not: feet measure a line; it must be square feet"
+     },
+     {
+      "r": "12 feet by 3 feet",
+      "w": "36 square feet",
+      "a": "nothing is wrong"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "say: Kim wants to cover a stage floor, {r} | Kim writes: {w}",
+   "ask": "ask: is that right? draw it if you like | then: what did Kim do, and how would you explain it so that Kim sees it? | answer: {a}",
+   "watch": [
+    {
+     "see": "explains with rows of squares",
+     "means": "has more than a rule",
+     "next": "ask: how would you explain it with no drawing?"
+    },
+    {
+     "see": "says only: you have to multiply",
+     "means": "knows the rule; the reason is still missing",
+     "next": "ask: why times and not plus?"
+    },
+    {
+     "see": "looks only at the number, not at the unit",
+     "means": "the unit is part of the answer",
+     "next": "ask: that many of what?"
+    },
+    {
+     "see": "finds a mistake where there is none",
+     "means": "Kim can be right too",
+     "next": "draw it and count one row"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  }
+ ],
+ "left_out": {
+  "shapes like an L": "area-of-irregular-shapes-3rd",
+  "counting squares": "the two pages for second grade"
+ },
+ "sources": [
+  "https://teachers.yale.edu/curriculum/units/2019/5/7/2"
+ ]
+}

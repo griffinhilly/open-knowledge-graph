@@ -23,38 +23,51 @@ status: validated
 # Measuring Length: Feet and Meters
 
 ## Core Idea
-For longer distances, feet (customary) or meters (metric) are more useful than inches or centimeters. One foot equals 12 inches; one meter equals 100 centimeters. Choosing appropriate units makes measurement practical.
+For long things you take a long unit: feet or meters. 12 inches make a foot, 3 feet make a yard, and 100 centimeters make a meter. A meter is a little more than 3 feet. So the same length has fewer meters than feet.
 
 ## How It's Best Learned
-Measure longer distances in the classroom or hallway with both types of measuring tapes. Count the number of feet or meters to feel the scale difference. Compare the same distance in both customary and metric units.
+1. Choose something long: a table, a rug, a free piece of floor.
+2. Guess together: how many feet?
+3. Your child measures in feet and says what is left over in inches.
+4. Ask: will it be more meters than feet, or fewer? Then measure in meters.
+5. Write both down. About 3 feet go into each meter.
+6. Say a length in another way: 2 feet 5 inches are 24 and 5, so 29 inches.
+
+With a short ruler, mark the end before you move it, so that there is no gap.
+
+A metal tape can snap back, so let it in yourself, slowly. Measure on a clear floor, not on stairs.
+
+If your child is stuck, lay out rulers of one foot, one behind the other, and count.
 
 ## Common Misconceptions
-- Forgetting the relationships (12 inches in a foot, 100 centimeters in a meter).
-- Choosing inappropriate units for the object being measured.
-- Confusing feet and meters as equivalent when they are not.
+- Your child counts 10 inches in a foot. Show the ruler: 2 feet 5 inches are 29 inches, not 25.
+- Your child takes feet and meters for the same. Lay them side by side: a meter is a little more than 3 feet.
+- Your child says the larger number is the longer way. Compare the units: 4 feet are shorter than 2 meters.
+- Your child thinks meters always win. Count it out: 29 feet are longer than 7 meters.
+- Your child measures a hallway in inches. That is not wrong, but 432 inches is hard to picture; 36 feet is easier.
 
 ## Questions
 
 ```yaml
-- question: "A student needs to measure the width of a classroom. Which unit makes the most sense to use?"
+- question: "A hallway is 432 inches long. Kim says 36 feet instead. What is better about that?"
   type: multiple-choice
   options:
-    - "Inches, because smaller units give more precise readings"
-    - "Centimeters, because the metric system is more accurate"
-    - "Feet or meters, because larger units give manageable numbers for long distances"
-    - "Miles, because classrooms can be quite large"
-  answer: 2
-  explanation: "When measuring long distances like a classroom width, feet or meters produce reasonable numbers (e.g., 30 feet or 9 meters) rather than awkward large ones (e.g., 360 inches or 900 centimeters). Choosing a unit whose size matches the object being measured is what makes measurement practical and easy to work with."
+    - "The hallway gets shorter, so it is easier to walk"
+    - "It is easier to picture, and the length is the same"
+    - "Feet are always right, and inches are always wrong"
+    - "It is not so exact, so nobody has to measure it again"
+  answer: 1
+  explanation: "36 times 12 is 432, so both are the same length. The smaller number is easier to picture."
 
-- question: "A student measures a doorway and says it is 2 meters tall. Her friend claims '2 meters is about the same as 2 feet.' What is wrong with this thinking?"
+- question: "A door is 2 meters high. Kim says: that is about 2 feet. What is true?"
   type: multiple-choice
   options:
-    - "Nothing — feet and meters measure the same distance"
-    - "Meters are smaller than feet, so 2 meters is actually less than 2 feet"
-    - "Feet and meters come from different systems and have different sizes; a meter is about 3.28 feet, so 2 meters is roughly 6.5 feet"
-    - "You should always measure doors in inches, not feet or meters"
+    - "Kim is right; feet and meters are two words for one length"
+    - "It is less than 2 feet, because a meter is shorter"
+    - "It is more than 6 feet, because a meter is over 3 feet"
+    - "It is 200 feet, because there are 100 feet in each meter"
   answer: 2
-  explanation: "Feet and meters are NOT equivalent units. A meter is about 3.28 feet — roughly three times as long. The customary system (feet) and the metric system (meters) are separate measurement systems. Treating them as interchangeable gives wildly incorrect results: a 2-meter door is roughly 6.5 feet tall, not 2 feet."
+  explanation: "1 meter is about 3.3 feet, so 2 meters are about 6 and a half feet."
 
 - question: "A meter is longer than a foot."
   type: true-false
@@ -74,10 +87,12 @@ Measure longer distances in the classroom or hallway with both types of measurin
 
 ## Explainer
 
-You already know how to measure length using inches and centimeters — two small units suited for short objects like pencils, books, or a hand span. But what happens when you need to measure the length of a hallway, the height of a door, or the width of a classroom? Writing "the hallway is 432 inches long" is technically correct but awkward to read and work with. This is where **larger units** come in: **feet** in the customary system and **meters** in the metric system.
+A pencil is a few inches long. But how long is a hallway? 432 inches is true, but hard to picture. For long things take a longer unit.
 
-A **foot** is exactly 12 inches. You can feel what a foot is: it is roughly the length of a standard ruler (30 cm), or close to the length of an adult shoe. A **meter** is exactly 100 centimeters — about the distance from the floor to a door handle, or roughly one large adult step. These conversion facts — 12 inches per foot, 100 centimeters per meter — connect the new larger units directly to the smaller ones you already know. Measuring the same hallway in feet instead of inches gives you a smaller number that is much easier to work with.
+In feet, 12 inches make 1 foot, as long as a school ruler. The hallway is 36 feet long. Sometimes a few inches are left over: 2 feet 5 inches. In inches that is 12 and 12 and 5, which is 29. Three feet make a yard.
 
-Choosing the right unit is part of measuring well. If you measure a pencil in feet, you get an awkward fraction (about 0.6 feet). If you measure a hallway in inches, you get an unwieldy large number. A practical rule: when an object is shorter than a foot (or meter), use inches (or centimeters); when it is longer, switch to feet (or meters). Matching the scale of the unit to the scale of the object keeps your numbers manageable.
+Most countries use meters, and 100 centimeters make 1 meter. A meter is a little longer than 3 feet. So if you measure a rug in feet and then in meters, the number of meters is smaller. The rug is still the same.
 
-An important thing to notice: feet and meters are **not equal** — they come from different measurement systems and have different sizes. A meter is about 3.28 feet, which is substantially longer. The customary system (inches, feet, yards, miles) is used mainly in the United States. The metric system (centimeters, meters, kilometers) is used in most of the world and in all scientific contexts. Knowing both systems and their key conversions gives you fluency wherever measurement appears.
+Which is longer, 4 feet or 2 meters? Do not look at the numbers only. 2 meters are a little more than 6 feet, so 2 meters are longer. And 29 feet or 7 meters? 7 meters are about 23 feet, so 29 feet are longer.
+
+First ask: which unit? Then ask: how many?

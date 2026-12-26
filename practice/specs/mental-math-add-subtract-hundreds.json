@@ -1,0 +1,1120 @@
+{
+ "topic": "mental-math-add-subtract-hundreds",
+ "understand": {
+  "hundreds": "300 is 3 hundreds, so only the hundreds are counted on or back",
+  "stay": "the tens and ones stay as they are",
+  "thousand": "when the hundreds make ten or more, a thousand comes in front"
+ },
+ "can": {
+  "round": {
+   "claim": "produce",
+   "does": "adds and takes away full hundreds"
+  },
+  "which": {
+   "claim": "recognize",
+   "does": "says which digit will change"
+  },
+  "mix": {
+   "claim": "produce",
+   "does": "keeps hundreds, tens and ones apart"
+  },
+  "rule": {
+   "claim": "explain",
+   "does": "finds where a rule stops working"
+  },
+  "score": {
+   "claim": "transfer",
+   "does": "keeps a score in the head"
+  }
+ },
+ "errors": {
+  "other-sum": {
+   "looks": "adds where the sign says minus, or takes away where it says plus",
+   "suggests": "may have read past the sign",
+   "next": "point to the sign and say aloud what it asks"
+  },
+  "uses-the-sign-it-sees": {
+   "looks": "does the sign with the two numbers in sight",
+   "suggests": "may not look at which number is missing",
+   "next": "say it as a story: which part do we not know yet?"
+  },
+  "one-off": {
+   "looks": "one too many or one too few",
+   "suggests": "may have a slip in counting",
+   "next": "put your answer into the empty place and work it out"
+  },
+  "looks-at-another-place": {
+   "looks": "names a digit that stays the same",
+   "suggests": "may not see what the added or taken number is made of",
+   "next": "say it in words: how many hundreds, tens or ones is it?"
+  },
+  "changes-the-hundreds-digit": {
+   "looks": "changes the hundreds where tens or ones were meant",
+   "suggests": "may read past the zeros",
+   "next": "count the zeros: is it 30 or 300?"
+  },
+  "changes-the-tens-digit": {
+   "looks": "says 450 + 300 is 480",
+   "suggests": "may put the 3 in the tens place",
+   "next": "say: 4 hundreds and 3 hundreds"
+  },
+  "changes-the-ones-digit": {
+   "looks": "says 450 + 300 is 453",
+   "suggests": "may add the first digit only",
+   "next": "say the whole number aloud: three what?"
+  }
+ },
+ "lines": {
+  "which": "Which digit will change?",
+  "which.n01": "3 is 3 ones: 352 + 3 = 355",
+  "which.n02": "30 is 3 tens: 758 + 30 = 788",
+  "which.n03": "400 is 4 hundreds: 234 + 400 = 634",
+  "which.n04": "2 is 2 ones: 612 + 2 = 614",
+  "which.n05": "6 is 6 ones: 318 − 6 = 312",
+  "which.n06": "30 is 3 tens: 439 + 30 = 469",
+  "which.n07": "50 is 5 tens: 857 − 50 = 807",
+  "which.n08": "500 is 5 hundreds: 462 + 500 = 962",
+  "which.n09": "30 is 3 tens: 296 − 30 = 266",
+  "which.n10": "40 is 4 tens: 869 − 40 = 829",
+  "which.n11": "200 is 2 hundreds: 639 − 200 = 439",
+  "which.n12": "30 is 3 tens: 618 + 30 = 648",
+  "which.n13": "4 is 4 ones: 267 − 4 = 263",
+  "which.n14": "2 is 2 ones: 546 + 2 = 548",
+  "which.n15": "40 is 4 tens: 521 + 40 = 561",
+  "which.n16": "500 is 5 hundreds: 914 − 500 = 414",
+  "which.n17": "400 is 4 hundreds: 589 − 400 = 189",
+  "which.n18": "2 is 2 ones: 874 + 2 = 876",
+  "which.n19": "3 is 3 ones: 624 + 3 = 627",
+  "which.n20": "50 is 5 tens: 376 − 50 = 326",
+  "which.n21": "20 is 2 tens: 837 − 20 = 817",
+  "which.n22": "500 is 5 hundreds: 142 + 500 = 642",
+  "which.n23": "500 is 5 hundreds: 625 − 500 = 125",
+  "which.n24": "5 is 5 ones: 815 − 5 = 810",
+  "which.n25": "3 is 3 ones: 946 + 3 = 949",
+  "which.n26": "40 is 4 tens: 649 + 40 = 689",
+  "which.n27": "60 is 6 tens: 827 + 60 = 887",
+  "which.n28": "4 is 4 ones: 835 + 4 = 839",
+  "which.n29": "5 is 5 ones: 148 − 5 = 143",
+  "which.n30": "500 is 5 hundreds: 156 + 500 = 656",
+  "which.n31": "600 is 6 hundreds: 983 − 600 = 383",
+  "which.n32": "5 is 5 ones: 246 − 5 = 241",
+  "which.n33": "5 is 5 ones: 326 − 5 = 321",
+  "which.n34": "60 is 6 tens: 192 − 60 = 132",
+  "which.n35": "400 is 4 hundreds: 631 − 400 = 231",
+  "which.n36": "500 is 5 hundreds: 398 + 500 = 898",
+  "which.n37": "50 is 5 tens: 423 + 50 = 473",
+  "which.n38": "2 is 2 ones: 594 − 2 = 592",
+  "which.n39": "400 is 4 hundreds: 278 + 400 = 678",
+  "which.n40": "20 is 2 tens: 351 + 20 = 371",
+  "which.n41": "300 is 3 hundreds: 567 + 300 = 867",
+  "which.n42": "200 is 2 hundreds: 863 − 200 = 663",
+  "which.n43": "300 is 3 hundreds: 196 + 300 = 496",
+  "which.n44": "30 is 3 tens: 295 − 30 = 265",
+  "which.n45": "3 is 3 ones: 543 + 3 = 546",
+  "mix.n01": "What do you get?",
+  "mix.n01.why": "2 is 2 ones, so only the ones digit changes: 469",
+  "mix.n02": "What do you get?",
+  "mix.n02.why": "4 is 4 ones, so only the ones digit changes: 527",
+  "mix.n03": "What do you get?",
+  "mix.n03.why": "20 is 2 tens, so only the tens digit changes: 758",
+  "mix.n04": "What do you get?",
+  "mix.n04.why": "40 is 4 tens, so only the tens digit changes: 509",
+  "mix.n05": "What do you get?",
+  "mix.n05.why": "4 is 4 ones, so only the ones digit changes: 147",
+  "mix.n06": "What do you get?",
+  "mix.n06.why": "20 is 2 tens, so only the tens digit changes: 577",
+  "mix.n07": "What do you get?",
+  "mix.n07.why": "4 is 4 ones, so only the ones digit changes: 563",
+  "mix.n08": "What do you get?",
+  "mix.n08.why": "300 is 3 hundreds, so only the hundreds digit changes: 458",
+  "mix.n09": "What do you get?",
+  "mix.n09.why": "20 is 2 tens, so only the tens digit changes: 433",
+  "mix.n10": "What do you get?",
+  "mix.n10.why": "5 is 5 ones, so only the ones digit changes: 774",
+  "mix.n11": "What do you get?",
+  "mix.n11.why": "200 is 2 hundreds, so only the hundreds digit changes: 741",
+  "mix.n12": "What do you get?",
+  "mix.n12.why": "300 is 3 hundreds, so only the hundreds digit changes: 645",
+  "mix.n13": "What do you get?",
+  "mix.n13.why": "30 is 3 tens, so only the tens digit changes: 763",
+  "mix.n14": "What do you get?",
+  "mix.n14.why": "30 is 3 tens, so only the tens digit changes: 342",
+  "mix.n15": "What do you get?",
+  "mix.n15.why": "20 is 2 tens, so only the tens digit changes: 456",
+  "mix.n16": "What do you get?",
+  "mix.n16.why": "2 is 2 ones, so only the ones digit changes: 360",
+  "mix.n17": "What do you get?",
+  "mix.n17.why": "20 is 2 tens, so only the tens digit changes: 685",
+  "mix.n18": "What do you get?",
+  "mix.n18.why": "2 is 2 ones, so only the ones digit changes: 524",
+  "mix.n19": "What do you get?",
+  "mix.n19.why": "300 is 3 hundreds, so only the hundreds digit changes: 923",
+  "mix.n20": "What do you get?",
+  "mix.n20.why": "4 is 4 ones, so only the ones digit changes: 753",
+  "mix.n21": "What do you get?",
+  "mix.n21.why": "400 is 4 hundreds, so only the hundreds digit changes: 842",
+  "mix.n22": "What do you get?",
+  "mix.n22.why": "20 is 2 tens, so only the tens digit changes: 867",
+  "mix.n23": "What do you get?",
+  "mix.n23.why": "2 is 2 ones, so only the ones digit changes: 652",
+  "mix.n24": "What do you get?",
+  "mix.n24.why": "3 is 3 ones, so only the ones digit changes: 415",
+  "mix.n25": "What do you get?",
+  "mix.n25.why": "40 is 4 tens, so only the tens digit changes: 494",
+  "mix.n26": "What do you get?",
+  "mix.n26.why": "2 is 2 ones, so only the ones digit changes: 483",
+  "mix.n27": "What do you get?",
+  "mix.n27.why": "400 is 4 hundreds, so only the hundreds digit changes: 166",
+  "mix.n28": "What do you get?",
+  "mix.n28.why": "30 is 3 tens, so only the tens digit changes: 485",
+  "mix.n29": "What do you get?",
+  "mix.n29.why": "20 is 2 tens, so only the tens digit changes: 359",
+  "mix.n30": "What do you get?",
+  "mix.n30.why": "3 is 3 ones, so only the ones digit changes: 353",
+  "mix.n31": "What do you get?",
+  "mix.n31.why": "300 is 3 hundreds, so only the hundreds digit changes: 274",
+  "mix.n32": "What do you get?",
+  "mix.n32.why": "200 is 2 hundreds, so only the hundreds digit changes: 353",
+  "mix.n33": "What do you get?",
+  "mix.n33.why": "200 is 2 hundreds, so only the hundreds digit changes: 369",
+  "mix.n34": "What do you get?",
+  "mix.n34.why": "300 is 3 hundreds, so only the hundreds digit changes: 740",
+  "mix.n35": "What do you get?",
+  "mix.n35.why": "300 is 3 hundreds, so only the hundreds digit changes: 583",
+  "mix.n36": "What do you get?",
+  "mix.n36.why": "200 is 2 hundreds, so only the hundreds digit changes: 463"
+ },
+ "tasks": [
+  {
+   "id": "full-hundreds",
+   "can": "round",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": [
+     "+",
+     "-"
+    ],
+    "a": [
+     2,
+     8
+    ],
+    "b": [
+     1,
+     7
+    ],
+    "of10": 100,
+    "trades": [
+     0,
+     0
+    ],
+    "max": 900,
+    "empty": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "which-digit-moves",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "which",
+    "groups": {
+     "h": "the hundreds digit",
+     "t": "the tens digit",
+     "o": "the ones digit"
+    },
+    "items": [
+     {
+      "t": "352 + 3",
+      "g": "o",
+      "e": {
+       "h": "looks-at-another-place",
+       "t": "looks-at-another-place"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "758 + 30",
+      "g": "t",
+      "e": {
+       "h": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "234 + 400",
+      "g": "h",
+      "e": {
+       "t": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "612 + 2",
+      "g": "o",
+      "e": {
+       "h": "looks-at-another-place",
+       "t": "looks-at-another-place"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "318 − 6",
+      "g": "o",
+      "e": {
+       "h": "looks-at-another-place",
+       "t": "looks-at-another-place"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "439 + 30",
+      "g": "t",
+      "e": {
+       "h": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "857 − 50",
+      "g": "t",
+      "e": {
+       "h": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "462 + 500",
+      "g": "h",
+      "e": {
+       "t": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "296 − 30",
+      "g": "t",
+      "e": {
+       "h": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "869 − 40",
+      "g": "t",
+      "e": {
+       "h": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "639 − 200",
+      "g": "h",
+      "e": {
+       "t": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "618 + 30",
+      "g": "t",
+      "e": {
+       "h": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "267 − 4",
+      "g": "o",
+      "e": {
+       "h": "looks-at-another-place",
+       "t": "looks-at-another-place"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "546 + 2",
+      "g": "o",
+      "e": {
+       "h": "looks-at-another-place",
+       "t": "looks-at-another-place"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "521 + 40",
+      "g": "t",
+      "e": {
+       "h": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "914 − 500",
+      "g": "h",
+      "e": {
+       "t": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "589 − 400",
+      "g": "h",
+      "e": {
+       "t": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "874 + 2",
+      "g": "o",
+      "e": {
+       "h": "looks-at-another-place",
+       "t": "looks-at-another-place"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "624 + 3",
+      "g": "o",
+      "e": {
+       "h": "looks-at-another-place",
+       "t": "looks-at-another-place"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "376 − 50",
+      "g": "t",
+      "e": {
+       "h": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "837 − 20",
+      "g": "t",
+      "e": {
+       "h": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "142 + 500",
+      "g": "h",
+      "e": {
+       "t": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "625 − 500",
+      "g": "h",
+      "e": {
+       "t": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "815 − 5",
+      "g": "o",
+      "e": {
+       "h": "looks-at-another-place",
+       "t": "looks-at-another-place"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "946 + 3",
+      "g": "o",
+      "e": {
+       "h": "looks-at-another-place",
+       "t": "looks-at-another-place"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "649 + 40",
+      "g": "t",
+      "e": {
+       "h": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "827 + 60",
+      "g": "t",
+      "e": {
+       "h": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "835 + 4",
+      "g": "o",
+      "e": {
+       "h": "looks-at-another-place",
+       "t": "looks-at-another-place"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "148 − 5",
+      "g": "o",
+      "e": {
+       "h": "looks-at-another-place",
+       "t": "looks-at-another-place"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "156 + 500",
+      "g": "h",
+      "e": {
+       "t": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "983 − 600",
+      "g": "h",
+      "e": {
+       "t": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "246 − 5",
+      "g": "o",
+      "e": {
+       "h": "looks-at-another-place",
+       "t": "looks-at-another-place"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "326 − 5",
+      "g": "o",
+      "e": {
+       "h": "looks-at-another-place",
+       "t": "looks-at-another-place"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "192 − 60",
+      "g": "t",
+      "e": {
+       "h": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "631 − 400",
+      "g": "h",
+      "e": {
+       "t": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "398 + 500",
+      "g": "h",
+      "e": {
+       "t": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n36"
+     },
+     {
+      "t": "423 + 50",
+      "g": "t",
+      "e": {
+       "h": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n37"
+     },
+     {
+      "t": "594 − 2",
+      "g": "o",
+      "e": {
+       "h": "looks-at-another-place",
+       "t": "looks-at-another-place"
+      },
+      "w": "n38"
+     },
+     {
+      "t": "278 + 400",
+      "g": "h",
+      "e": {
+       "t": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n39"
+     },
+     {
+      "t": "351 + 20",
+      "g": "t",
+      "e": {
+       "h": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n40"
+     },
+     {
+      "t": "567 + 300",
+      "g": "h",
+      "e": {
+       "t": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n41"
+     },
+     {
+      "t": "863 − 200",
+      "g": "h",
+      "e": {
+       "t": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n42"
+     },
+     {
+      "t": "196 + 300",
+      "g": "h",
+      "e": {
+       "t": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n43"
+     },
+     {
+      "t": "295 − 30",
+      "g": "t",
+      "e": {
+       "h": "looks-at-another-place",
+       "o": "looks-at-another-place"
+      },
+      "w": "n44"
+     },
+     {
+      "t": "543 + 3",
+      "g": "o",
+      "e": {
+       "h": "looks-at-another-place",
+       "t": "looks-at-another-place"
+      },
+      "w": "n45"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "hundreds-tens-or-ones",
+   "can": "mix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mix",
+    "items": [
+     {
+      "id": "n01",
+      "show": "467 + 2",
+      "a": "469",
+      "no": {
+       "667": "changes-the-hundreds-digit",
+       "487": "changes-the-tens-digit"
+      }
+     },
+     {
+      "id": "n02",
+      "show": "523 + 4",
+      "a": "527",
+      "no": {
+       "923": "changes-the-hundreds-digit",
+       "563": "changes-the-tens-digit"
+      }
+     },
+     {
+      "id": "n03",
+      "show": "778 − 20",
+      "a": "758",
+      "no": {
+       "578": "changes-the-hundreds-digit",
+       "776": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n04",
+      "show": "549 − 40",
+      "a": "509",
+      "no": {
+       "149": "changes-the-hundreds-digit",
+       "545": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n05",
+      "show": "143 + 4",
+      "a": "147",
+      "no": {
+       "543": "changes-the-hundreds-digit",
+       "183": "changes-the-tens-digit"
+      }
+     },
+     {
+      "id": "n06",
+      "show": "557 + 20",
+      "a": "577",
+      "no": {
+       "757": "changes-the-hundreds-digit",
+       "559": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n07",
+      "show": "567 − 4",
+      "a": "563",
+      "no": {
+       "167": "changes-the-hundreds-digit",
+       "527": "changes-the-tens-digit"
+      }
+     },
+     {
+      "id": "n08",
+      "show": "758 − 300",
+      "a": "458",
+      "no": {
+       "728": "changes-the-tens-digit",
+       "755": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n09",
+      "show": "453 − 20",
+      "a": "433",
+      "no": {
+       "253": "changes-the-hundreds-digit",
+       "451": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n10",
+      "show": "779 − 5",
+      "a": "774",
+      "no": {
+       "279": "changes-the-hundreds-digit",
+       "729": "changes-the-tens-digit"
+      }
+     },
+     {
+      "id": "n11",
+      "show": "541 + 200",
+      "a": "741",
+      "no": {
+       "561": "changes-the-tens-digit",
+       "543": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n12",
+      "show": "345 + 300",
+      "a": "645",
+      "no": {
+       "375": "changes-the-tens-digit",
+       "348": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n13",
+      "show": "793 − 30",
+      "a": "763",
+      "no": {
+       "493": "changes-the-hundreds-digit",
+       "790": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n14",
+      "show": "312 + 30",
+      "a": "342",
+      "no": {
+       "612": "changes-the-hundreds-digit",
+       "315": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n15",
+      "show": "436 + 20",
+      "a": "456",
+      "no": {
+       "636": "changes-the-hundreds-digit",
+       "438": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n16",
+      "show": "362 − 2",
+      "a": "360",
+      "no": {
+       "162": "changes-the-hundreds-digit",
+       "342": "changes-the-tens-digit"
+      }
+     },
+     {
+      "id": "n17",
+      "show": "665 + 20",
+      "a": "685",
+      "no": {
+       "865": "changes-the-hundreds-digit",
+       "667": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n18",
+      "show": "526 − 2",
+      "a": "524",
+      "no": {
+       "326": "changes-the-hundreds-digit",
+       "506": "changes-the-tens-digit"
+      }
+     },
+     {
+      "id": "n19",
+      "show": "623 + 300",
+      "a": "923",
+      "no": {
+       "653": "changes-the-tens-digit",
+       "626": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n20",
+      "show": "757 − 4",
+      "a": "753",
+      "no": {
+       "357": "changes-the-hundreds-digit",
+       "717": "changes-the-tens-digit"
+      }
+     },
+     {
+      "id": "n21",
+      "show": "442 + 400",
+      "a": "842",
+      "no": {
+       "482": "changes-the-tens-digit",
+       "446": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n22",
+      "show": "887 − 20",
+      "a": "867",
+      "no": {
+       "687": "changes-the-hundreds-digit",
+       "885": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n23",
+      "show": "650 + 2",
+      "a": "652",
+      "no": {
+       "850": "changes-the-hundreds-digit",
+       "670": "changes-the-tens-digit"
+      }
+     },
+     {
+      "id": "n24",
+      "show": "412 + 3",
+      "a": "415",
+      "no": {
+       "712": "changes-the-hundreds-digit",
+       "442": "changes-the-tens-digit"
+      }
+     },
+     {
+      "id": "n25",
+      "show": "454 + 40",
+      "a": "494",
+      "no": {
+       "854": "changes-the-hundreds-digit",
+       "458": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n26",
+      "show": "485 − 2",
+      "a": "483",
+      "no": {
+       "285": "changes-the-hundreds-digit",
+       "465": "changes-the-tens-digit"
+      }
+     },
+     {
+      "id": "n27",
+      "show": "566 − 400",
+      "a": "166",
+      "no": {
+       "526": "changes-the-tens-digit",
+       "562": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n28",
+      "show": "455 + 30",
+      "a": "485",
+      "no": {
+       "755": "changes-the-hundreds-digit",
+       "458": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n29",
+      "show": "379 − 20",
+      "a": "359",
+      "no": {
+       "179": "changes-the-hundreds-digit",
+       "377": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n30",
+      "show": "350 + 3",
+      "a": "353",
+      "no": {
+       "650": "changes-the-hundreds-digit",
+       "380": "changes-the-tens-digit"
+      }
+     },
+     {
+      "id": "n31",
+      "show": "574 − 300",
+      "a": "274",
+      "no": {
+       "544": "changes-the-tens-digit",
+       "571": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n32",
+      "show": "153 + 200",
+      "a": "353",
+      "no": {
+       "173": "changes-the-tens-digit",
+       "155": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n33",
+      "show": "569 − 200",
+      "a": "369",
+      "no": {
+       "549": "changes-the-tens-digit",
+       "567": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n34",
+      "show": "440 + 300",
+      "a": "740",
+      "no": {
+       "470": "changes-the-tens-digit",
+       "443": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n35",
+      "show": "883 − 300",
+      "a": "583",
+      "no": {
+       "853": "changes-the-tens-digit",
+       "880": "changes-the-ones-digit"
+      }
+     },
+     {
+      "id": "n36",
+      "show": "663 − 200",
+      "a": "463",
+      "no": {
+       "643": "changes-the-tens-digit",
+       "661": "changes-the-ones-digit"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-does-the-rule-stop",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "If you add 200 to a number with three digits, only one digit changes.",
+      "a": "only sometimes",
+      "y": "340 + 200 = 540",
+      "n": "850 + 200 = 1050: ten hundreds make a thousand",
+      "h": "what if there are 8 or 9 hundreds already?"
+     },
+     {
+      "r": "If you add 100, the last two digits stay as they are.",
+      "a": "always",
+      "y": "467 + 100 = 567 and 958 + 100 = 1058",
+      "n": "there is none: 100 has no tens and no ones left over",
+      "h": "what do the last two digits count?"
+     },
+     {
+      "r": "If you take 200 away from a number with three digits, three digits are left.",
+      "a": "only sometimes",
+      "y": "640 − 200 = 440",
+      "n": "250 − 200 = 50",
+      "h": "what if there are only 2 hundreds?"
+     },
+     {
+      "r": "If you add 300 and then take 300 away, you are back where you began.",
+      "a": "always",
+      "y": "275, 575, 275",
+      "n": "there is none: the same hundreds come and go",
+      "h": "what if you take away first?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read out: {r}",
+   "ask": "ask: is that always so, or only sometimes? | child looks for a number where it goes wrong | if none turns up, ask: {h} | answer: {a} | it works: {y} | it does not work: {n}",
+   "watch": [
+    {
+     "see": "tries very large and very small numbers",
+     "means": "looks where a rule may break",
+     "next": "ask: how would you change the rule so that it is always true?"
+    },
+    {
+     "see": "tries numbers from the middle only",
+     "means": "may find no case that breaks it",
+     "next": "ask: {h}"
+    },
+    {
+     "see": "gives the reason with hundreds and tens",
+     "means": "may see why, not only that",
+     "next": "ask: does the same go for tens, one place further right?"
+    },
+    {
+     "see": "is unsure about numbers past 1,000",
+     "means": "that is new ground",
+     "next": "say: ten hundreds are one thousand; write 1000 and add the rest"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-boxes-in-the-head",
+   "can": "score",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": 236,
+      "th": "100, 10, 100",
+      "p": "336, 346, 446"
+     },
+     {
+      "s": 415,
+      "th": "10, 100, 1",
+      "p": "425, 525, 526"
+     },
+     {
+      "s": 352,
+      "th": "100, 100, 10",
+      "p": "452, 552, 562"
+     },
+     {
+      "s": 174,
+      "th": "1, 100, 100",
+      "p": "175, 275, 375"
+     }
+    ]
+   },
+   "materials": "three boxes, baskets or pots, marked 100, 10 and 1 | one sheet of paper, crumpled into a ball as large as a fist",
+   "setup": "put the three boxes a few steps away, 100 farthest | say: you already have {s} points",
+   "ask": "child throws three times; a hit adds what is on the box, a miss adds nothing | nothing is written; child says the new score after every throw | then you throw and child checks your score | example: with hits on {th} the scores are {p}",
+   "watch": [
+    {
+     "see": "changes the right digit at once",
+     "means": "may see the places",
+     "next": "ask: what must you hit to get past the next hundred?"
+    },
+    {
+     "see": "counts the hundred in tens",
+     "means": "gets there, but slowly",
+     "next": "say: one more hundred; which digit moves?"
+    },
+    {
+     "see": "forgets the score",
+     "means": "throwing and counting at once is much",
+     "next": "say the last score together before each throw"
+    },
+    {
+     "see": "hits nothing",
+     "means": "the throwing is not the point",
+     "next": "move the boxes nearer"
+    }
+   ],
+   "safety": "clear the floor first; stand still to throw; throw only the paper ball, never at a person"
+  }
+ ],
+ "left_out": {
+  "tens in the head": "mental-math-add-subtract-tens",
+  "a row that goes on by hundreds": "skip-counting-by-100s"
+ },
+ "sources": [
+  "https://www2.cde.ca.gov/cacs/id/web/316 (opened 2026-12-25: add or take away 10 or 100 in the head)",
+  "https://www.oise.utoronto.ca/robertson/blog/using-clinical-interviews-uncover-students-place-value-misconceptions-2022-08-29"
+ ]
+}

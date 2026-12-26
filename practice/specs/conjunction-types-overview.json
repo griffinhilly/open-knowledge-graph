@@ -1,0 +1,1028 @@
+{
+ "topic": "conjunction-types-overview",
+ "understand": {
+  "three": "three families: joining equals (and, but, or, so, yet, nor, for); making one part lean (because, although, when, if, until, unless, while); pairs (both and, either or, neither nor, not only but also, whether or)",
+  "equal": "equals: words, groups of words or whole sentences of the same rank",
+  "lean": "because, if, when turn a whole sentence into a part that waits",
+  "pair": "a pair needs both its words, one in front of each thing",
+  "match": "after a pair the two sides are built alike: likes both swimming and rowing",
+  "no": "neither nor says no to both; do not add another not",
+  "choose": "the family changes how it sounds: equals side by side, one in front of the other, or a drumroll for both",
+  "name": "the school names are coordinating, subordinating and correlative"
+ },
+ "can": {
+  "fam": {
+   "claim": "recognize",
+   "does": "tells the three families apart in a sentence"
+  },
+  "pair": {
+   "claim": "recognize",
+   "does": "completes a pair and keeps both sides alike"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "says one idea in three ways, once with each family"
+  },
+  "hunt": {
+   "claim": "transfer",
+   "does": "finds the families in a printed text"
+  }
+ },
+ "errors": {
+  "takes-equal-for-leaning": {
+   "looks": "takes a word that joins equals for one that makes a part lean",
+   "suggests": "it may stand at the beginning",
+   "next": "read the part after it alone: does it wait?"
+  },
+  "takes-leaning-for-equal": {
+   "looks": "takes because, if or when for a word that joins equals",
+   "suggests": "it stands in the middle, as and does",
+   "next": "turn the parts round: a leaning part can come first"
+  },
+  "sees-half-a-pair": {
+   "looks": "sees a pair where only one word is at work",
+   "suggests": "or and and are also halves of pairs",
+   "next": "look for either, both, neither, whether"
+  },
+  "misses-the-partner": {
+   "looks": "sees one word of the pair only",
+   "suggests": "the partner stands farther off",
+   "next": "read the capitals alone, one after the other"
+  },
+  "wrong-partner": {
+   "looks": "takes a word that does not belong to the pair, or a pair with another meaning",
+   "suggests": "some pairs are rare in talk",
+   "next": "say the pairs aloud: both and, either or, neither nor"
+  },
+  "does-not-match": {
+   "looks": "the two sides are built in different ways",
+   "suggests": "many people talk like that",
+   "next": "say each side alone after the same beginning: likes swimming, likes rowing"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-family",
+   "can": "fam",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "fam",
+    "groups": {
+     "c": "joins equals",
+     "s": "makes one part lean",
+     "p": "works as a pair"
+    },
+    "items": [
+     {
+      "t": "The path was steep, BUT the view was fine.",
+      "g": "c",
+      "e": {
+       "s": "takes-equal-for-leaning",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "We packed rope AND a lantern.",
+      "g": "c",
+      "e": {
+       "s": "takes-equal-for-leaning",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "Do you want the red cup OR the green one?",
+      "g": "c",
+      "e": {
+       "s": "takes-equal-for-leaning",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "It got dark, SO we turned on a lamp.",
+      "g": "c",
+      "e": {
+       "s": "takes-equal-for-leaning",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "The stone is small YET heavy.",
+      "g": "c",
+      "e": {
+       "s": "takes-equal-for-leaning",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "She did not wave, NOR did she smile.",
+      "g": "c",
+      "e": {
+       "s": "takes-equal-for-leaning",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "AND then the door creaked.",
+      "g": "c",
+      "e": {
+       "s": "takes-equal-for-leaning",
+       "p": "sees-half-a-pair"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The fox ran left, AND the hen ran right.",
+      "g": "c",
+      "e": {
+       "s": "takes-equal-for-leaning",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "He looked tired, BUT he told one more story.",
+      "g": "c",
+      "e": {
+       "s": "takes-equal-for-leaning",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "We can row OR sail.",
+      "g": "c",
+      "e": {
+       "s": "takes-equal-for-leaning",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "The well was dry, SO they dug deeper.",
+      "g": "c",
+      "e": {
+       "s": "takes-equal-for-leaning",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "The tale was long, YET nobody yawned.",
+      "g": "c",
+      "e": {
+       "s": "takes-equal-for-leaning",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "Bring a hat AND something to drink.",
+      "g": "c",
+      "e": {
+       "s": "takes-equal-for-leaning",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "They went home, FOR it was late.",
+      "g": "c",
+      "e": {
+       "s": "takes-equal-for-leaning",
+       "p": "sees-half-a-pair"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "BUT nobody had seen the key.",
+      "g": "c",
+      "e": {
+       "s": "takes-equal-for-leaning",
+       "p": "sees-half-a-pair"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "We stayed in BECAUSE the wind howled.",
+      "g": "s",
+      "e": {
+       "c": "takes-leaning-for-equal",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "ALTHOUGH the path was steep, we sang.",
+      "g": "s",
+      "e": {
+       "c": "takes-leaning-for-equal",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "IF the well is dry, dig deeper.",
+      "g": "s",
+      "e": {
+       "c": "takes-leaning-for-equal",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "The hen hid WHEN the fox came.",
+      "g": "s",
+      "e": {
+       "c": "takes-leaning-for-equal",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "UNTIL the bridge is mended, we take the boat.",
+      "g": "s",
+      "e": {
+       "c": "takes-leaning-for-equal",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "He told a story WHILE we rowed.",
+      "g": "s",
+      "e": {
+       "c": "takes-leaning-for-equal",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "UNLESS you hurry, the soup will be gone.",
+      "g": "s",
+      "e": {
+       "c": "takes-leaning-for-equal",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "BECAUSE it was late, they went home.",
+      "g": "s",
+      "e": {
+       "c": "takes-leaning-for-equal",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "Nobody spoke AFTER the door creaked.",
+      "g": "s",
+      "e": {
+       "c": "takes-leaning-for-equal",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "BEFORE the sun rose, the baker was up.",
+      "g": "s",
+      "e": {
+       "c": "takes-leaning-for-equal",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "You can borrow it IF you bring it back.",
+      "g": "s",
+      "e": {
+       "c": "takes-leaning-for-equal",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "SINCE you know the way, please go first.",
+      "g": "s",
+      "e": {
+       "c": "takes-leaning-for-equal",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "I will wait here UNTIL you wave.",
+      "g": "s",
+      "e": {
+       "c": "takes-leaning-for-equal",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "The lamp shone THOUGH the wind blew.",
+      "g": "s",
+      "e": {
+       "c": "takes-leaning-for-equal",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "WHENEVER it thunders, the dog hides.",
+      "g": "s",
+      "e": {
+       "c": "takes-leaning-for-equal",
+       "p": "sees-half-a-pair"
+      }
+     },
+     {
+      "t": "We need BOTH a rope AND a lantern.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-partner",
+       "s": "misses-the-partner"
+      }
+     },
+     {
+      "t": "EITHER the fox OR the wind opened the gate.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-partner",
+       "s": "misses-the-partner"
+      }
+     },
+     {
+      "t": "NEITHER the owl NOR the mouse made a sound.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-partner",
+       "s": "misses-the-partner"
+      }
+     },
+     {
+      "t": "The stone is NOT ONLY small BUT ALSO heavy.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-partner",
+       "s": "misses-the-partner"
+      }
+     },
+     {
+      "t": "I wonder WHETHER to row OR to sail.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-partner",
+       "s": "misses-the-partner"
+      }
+     },
+     {
+      "t": "BOTH my aunts AND my uncle can whistle.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-partner",
+       "s": "misses-the-partner"
+      }
+     },
+     {
+      "t": "You may EITHER draw it OR act it out.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-partner",
+       "s": "misses-the-partner"
+      }
+     },
+     {
+      "t": "He is NEITHER tired NOR hungry.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-partner",
+       "s": "misses-the-partner"
+      }
+     },
+     {
+      "t": "NOT ONLY the hen BUT ALSO the goat got out.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-partner",
+       "s": "misses-the-partner"
+      }
+     },
+     {
+      "t": "She asked WHETHER it was real OR made up.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-partner",
+       "s": "misses-the-partner"
+      }
+     },
+     {
+      "t": "The tale is BOTH long AND funny.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-partner",
+       "s": "misses-the-partner"
+      }
+     },
+     {
+      "t": "EITHER we mend the bridge, OR we take the boat.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-partner",
+       "s": "misses-the-partner"
+      }
+     },
+     {
+      "t": "The soup was NEITHER hot NOR cold.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-partner",
+       "s": "misses-the-partner"
+      }
+     },
+     {
+      "t": "He can NOT ONLY juggle BUT ALSO sing.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-partner",
+       "s": "misses-the-partner"
+      }
+     },
+     {
+      "t": "WHETHER it rains OR shines, we go.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-partner",
+       "s": "misses-the-partner"
+      }
+     }
+    ],
+    "silent": true
+   }
+  },
+  {
+   "id": "find-the-partner",
+   "can": "pair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "pair",
+    "items": [
+     {
+      "id": "q1",
+      "show": "Either we walk ___ we take the bus.",
+      "a": "or",
+      "no": {
+       "nor": "wrong-partner",
+       "and": "wrong-partner"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "Neither the cat ___ the dog heard me.",
+      "a": "nor",
+      "no": {
+       "and": "wrong-partner",
+       "but": "wrong-partner"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "Both Mia ___ her cousin play chess.",
+      "a": "and",
+      "no": {
+       "or": "wrong-partner",
+       "nor": "wrong-partner"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "The puppy is not only cute ___ clever.",
+      "a": "but also",
+      "no": {
+       "or else": "wrong-partner",
+       "and so": "wrong-partner"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "I cannot decide whether to laugh ___ cry.",
+      "a": "or",
+      "no": {
+       "nor": "wrong-partner",
+       "so": "wrong-partner"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "We had neither salt ___ pepper.",
+      "a": "nor",
+      "no": {
+       "and": "wrong-partner",
+       "so": "wrong-partner"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "You can have either the top bunk ___ the bottom one.",
+      "a": "or",
+      "no": {
+       "and": "wrong-partner",
+       "nor": "wrong-partner"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "The robot can both roll ___ climb.",
+      "a": "and",
+      "no": {
+       "or": "wrong-partner",
+       "but": "wrong-partner"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "Not only the hens ___ the ducks got out.",
+      "a": "but also",
+      "no": {
+       "and either": "wrong-partner",
+       "nor even": "wrong-partner"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "Nobody knows whether the tale is true ___ made up.",
+      "a": "or",
+      "no": {
+       "and": "wrong-partner",
+       "but": "wrong-partner"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "Neither rain ___ snow stops the mail sled.",
+      "a": "nor",
+      "no": {
+       "and": "wrong-partner",
+       "yet": "wrong-partner"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "Both the lid ___ the jar were blue.",
+      "a": "and",
+      "no": {
+       "or": "wrong-partner",
+       "nor": "wrong-partner"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "You may ___ stay here or come with us.",
+      "a": "either",
+      "no": {
+       "neither": "wrong-partner",
+       "both": "wrong-partner"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "She has ___ a brother nor a sister.",
+      "a": "neither",
+      "no": {
+       "either": "wrong-partner",
+       "both": "wrong-partner"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "This spoon is ___ old and bent.",
+      "a": "both",
+      "no": {
+       "either": "wrong-partner",
+       "neither": "wrong-partner"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "Leo likes both swimming and ___",
+      "a": "rowing.",
+      "no": {
+       "to row.": "does-not-match",
+       "he rows.": "does-not-match"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "Ana wants either to sing or ___",
+      "a": "to dance.",
+      "no": {
+       "dancing.": "does-not-match",
+       "she dances.": "does-not-match"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "The goat is not only loud but also ___",
+      "a": "stubborn.",
+      "no": {
+       "it kicks.": "does-not-match",
+       "kicking us.": "does-not-match"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "The key was neither in the drawer nor ___",
+      "a": "on the hook.",
+      "no": {
+       "the hook.": "does-not-match",
+       "it hung there.": "does-not-match"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "We can go either by boat or ___",
+      "a": "on foot.",
+      "no": {
+       "walking there.": "does-not-match",
+       "we walk.": "does-not-match"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "My uncle not only bakes bread but also ___",
+      "a": "makes jam.",
+      "no": {
+       "jam maker.": "does-not-match",
+       "making jam.": "does-not-match"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "The cave was both dark and ___",
+      "a": "damp.",
+      "no": {
+       "dampness.": "does-not-match",
+       "drips.": "does-not-match"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "Neither the baker nor ___ knew the song.",
+      "a": "the miller",
+      "no": {
+       "he mills": "does-not-match",
+       "milling": "does-not-match"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "Either you hold the kite, or ___",
+      "a": "I hold it.",
+      "no": {
+       "holding it.": "does-not-match",
+       "to hold it.": "does-not-match"
+      }
+     },
+     {
+      "id": "q25",
+      "show": "Whether we win or ___, we will have fun.",
+      "a": "lose",
+      "no": {
+       "losing": "does-not-match",
+       "loss": "does-not-match"
+      }
+     },
+     {
+      "id": "q26",
+      "show": "Tara is both a pilot and ___",
+      "a": "a very good poet.",
+      "no": {
+       "she writes.": "does-not-match",
+       "writing poems.": "does-not-match"
+      }
+     },
+     {
+      "id": "q27",
+      "show": "The path leads not only over the hill but also ___",
+      "a": "through the woods.",
+      "no": {
+       "the woods.": "does-not-match",
+       "we see woods.": "does-not-match"
+      }
+     },
+     {
+      "id": "q28",
+      "show": "He neither called nor ___",
+      "a": "wrote to us.",
+      "no": {
+       "writing.": "does-not-match",
+       "a letter.": "does-not-match"
+      }
+     },
+     {
+      "id": "q29",
+      "show": "You can either paint the box or ___",
+      "a": "leave it plain.",
+      "no": {
+       "leaving it.": "does-not-match",
+       "a plain one.": "does-not-match"
+      }
+     },
+     {
+      "id": "q30",
+      "show": "The film was both funny and ___",
+      "a": "a little sad.",
+      "no": {
+       "sadness.": "does-not-match",
+       "we cried.": "does-not-match"
+      }
+     },
+     {
+      "id": "q31",
+      "show": "The twins are alike in one thing: both sing, and nobody else does.",
+      "a": "Both Ada and Eve sing.",
+      "no": {
+       "Either Ada or Eve sings.": "wrong-partner",
+       "Neither Ada nor Eve sings.": "wrong-partner"
+      }
+     },
+     {
+      "id": "q32",
+      "show": "One of the two broke the cup. We do not know who.",
+      "a": "Either Bo or Cy broke it.",
+      "no": {
+       "Both Bo and Cy broke it.": "wrong-partner",
+       "Neither Bo nor Cy broke it.": "wrong-partner"
+      }
+     },
+     {
+      "id": "q33",
+      "show": "Bo did not break the cup, and Cy did not.",
+      "a": "Neither Bo nor Cy broke it.",
+      "no": {
+       "Either Bo or Cy broke it.": "wrong-partner",
+       "Both Bo and Cy broke it.": "wrong-partner"
+      }
+     },
+     {
+      "id": "q34",
+      "show": "We go. The weather does not matter.",
+      "a": "Whether it rains or not, we go.",
+      "no": {
+       "Either it rains, or we go.": "wrong-partner",
+       "We neither rain nor go.": "wrong-partner"
+      }
+     },
+     {
+      "id": "q35",
+      "show": "Noor plays the drums. What is more, she builds them.",
+      "a": "She not only plays but also builds drums.",
+      "no": {
+       "She either plays or builds drums, never both.": "wrong-partner",
+       "She neither plays nor builds drums.": "wrong-partner"
+      }
+     },
+     {
+      "id": "q36",
+      "show": "The lake is deep. It is not cold.",
+      "a": "The lake is deep, but it is not cold.",
+      "no": {
+       "The lake is both deep and cold.": "wrong-partner",
+       "The lake is neither deep nor cold.": "wrong-partner"
+      }
+     },
+     {
+      "id": "q37",
+      "show": "Lunch is soup or rice. You choose one.",
+      "a": "You can have either soup or rice.",
+      "no": {
+       "You can have both soup and rice.": "wrong-partner",
+       "You can have neither soup nor rice.": "wrong-partner"
+      }
+     },
+     {
+      "id": "q38",
+      "show": "The soup has no salt. It has no pepper.",
+      "a": "It has neither salt nor pepper.",
+      "no": {
+       "It has both salt and pepper.": "wrong-partner",
+       "It has either salt or pepper.": "wrong-partner"
+      }
+     },
+     {
+      "id": "q39",
+      "show": "The tent is light. The tent is strong.",
+      "a": "The tent is both light and strong.",
+      "no": {
+       "The tent is either light or strong, not both.": "wrong-partner",
+       "The tent is neither light nor strong.": "wrong-partner"
+      }
+     },
+     {
+      "id": "q40",
+      "show": "Somebody left a boot. It was Max or it was Lou.",
+      "a": "Either Max or Lou left a single boot.",
+      "no": {
+       "Max and Lou each left a boot.": "wrong-partner",
+       "Max left a boot, and so did Lou.": "wrong-partner"
+      }
+     }
+    ],
+    "silent": true
+   }
+  },
+  {
+   "id": "say-it-three-ways",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "the boat is old",
+      "b": "it is fast",
+      "x1": "The boat is old, but it is fast.",
+      "x2": "Although the boat is old, it is fast.",
+      "x3": "The boat is both old and fast."
+     },
+     {
+      "a": "Grandpa sings",
+      "b": "Grandpa plays the harp",
+      "x1": "Grandpa sings, and he plays the harp.",
+      "x2": "Grandpa sings while he plays the harp.",
+      "x3": "Grandpa not only sings but also plays the harp."
+     },
+     {
+      "a": "we can fix the kite",
+      "b": "we can build a new one",
+      "x1": "We can fix the kite, or we can build a new one.",
+      "x2": "If we cannot fix the kite, we can build a new one.",
+      "x3": "We can either fix the kite or build a new one."
+     }
+    ]
+   },
+   "materials": "paper with three boxes: equals, one leans, pair",
+   "setup": "read the two ideas: {a}; {b}",
+   "ask": "your child joins them in three ways, one for each box | for example: {x1} | {x2} | {x3} | ask: did the meaning change a little? where? | ask: which would you use in a letter, and which to surprise somebody? | then your child gives you two ideas",
+   "watch": [
+    {
+     "see": "changes a word so that both sides match",
+     "means": "hears how pairs are built",
+     "next": "ask: how did you know?"
+    },
+    {
+     "see": "uses while or although and the meaning shifts",
+     "means": "quite right: the words are not the same",
+     "next": "ask: what does the new one claim?"
+    },
+    {
+     "see": "uses and or but in every box",
+     "means": "these come first to everybody",
+     "next": "offer because, although, if, when for the second box"
+    },
+    {
+     "see": "puts not only in front of the wrong thing",
+     "means": "common, also in print",
+     "next": "move it until the two sides match"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "family-hunt",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "text": [
+      "one page of a story book",
+      "the rules of a game",
+      "a recipe or a folding plan",
+      "the words of a song you both know"
+     ]
+    }
+   },
+   "materials": "something to read; three colored pencils or three kinds of dots; a copy or a sheet over the page",
+   "setup": "the text: {text} | guess first: which family will win here?",
+   "ask": "your child marks joining words in three colors for ten minutes at most | reads the part after each leaning word alone: does it wait? | counts the three families | ask: were you right? why does this kind of text use so many of that family? | then change one: put but in place of and, or although in place of because; what happens to the text?",
+   "watch": [
+    {
+     "see": "notes that before or after stands in front of a noun only",
+     "means": "sees that it is no joining word there",
+     "next": "ask: what would have to follow?"
+    },
+    {
+     "see": "finds no pair at all",
+     "means": "likely: pairs are rare",
+     "next": "make one up that would fit the text"
+    },
+    {
+     "see": "marks every and, also between two words",
+     "means": "right: it joins equals there, too",
+     "next": "ask: what are the two equals?"
+    },
+    {
+     "see": "asks about that, who or which",
+     "means": "other words can make a part lean, too",
+     "next": "put a question mark there; sentence-combining has them"
+    }
+   ],
+   "safety": "mark only a page that may be written on"
+  }
+ ],
+ "left_out": {
+  "which small word fits: and, but, or, so": "coordinating-conjunctions",
+  "before as preposition": "prepositions-and-conjunctions",
+  "commas": "coordinating-conjunctions and complex-sentence-construction"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Conjunction_(grammar)"
+ ],
+ "lines": {
+  "fam": "to which family do the words in capitals belong?",
+  "fam.c": "and, but, or, so, yet, nor, for: it stands between two things of the same rank",
+  "fam.s": "the part after it cannot stand alone any more",
+  "fam.p": "two words that belong together, one in front of each of the two things",
+  "fam.r7": "it joins this sentence to the one before; it does not make it lean",
+  "fam.r14": "for means because here, but it stands between two equals and cannot come first",
+  "fam.r15": "a sentence may begin with but; it does not lean",
+  "pair.q1": "which word is the partner?",
+  "pair.q1.why": "either goes with or",
+  "pair.q2": "which word is the partner?",
+  "pair.q2.why": "neither goes with nor",
+  "pair.q3": "which word is the partner?",
+  "pair.q3.why": "both goes with and",
+  "pair.q4": "which words are the partner?",
+  "pair.q4.why": "not only goes with but also",
+  "pair.q5": "which word is the partner?",
+  "pair.q5.why": "whether goes with or",
+  "pair.q6": "which word is the partner?",
+  "pair.q6.why": "neither goes with nor: we had none of the two",
+  "pair.q7": "which word is the partner?",
+  "pair.q7.why": "one of the two: either goes with or",
+  "pair.q8": "which word is the partner?",
+  "pair.q8.why": "it can do the two: both goes with and",
+  "pair.q9": "which words are the partner?",
+  "pair.q9.why": "not only goes with but also",
+  "pair.q10": "which word is the partner?",
+  "pair.q10.why": "whether goes with or",
+  "pair.q11": "which word is the partner?",
+  "pair.q11.why": "neither goes with nor",
+  "pair.q12": "which word is the partner?",
+  "pair.q12.why": "both goes with and",
+  "pair.q13": "which word is the partner of or?",
+  "pair.q13.why": "either goes with or: one of the two",
+  "pair.q14": "which word is the partner of nor?",
+  "pair.q14.why": "neither goes with nor",
+  "pair.q15": "which word is the partner of and?",
+  "pair.q15.why": "both goes with and",
+  "pair.q16": "which end is built like swimming?",
+  "pair.q16.why": "swimming and rowing are built alike",
+  "pair.q17": "which end is built like to sing?",
+  "pair.q17.why": "to sing, to dance",
+  "pair.q18": "which end is built like loud?",
+  "pair.q18.why": "loud and stubborn both tell what it is like",
+  "pair.q19": "which end is built like in the drawer?",
+  "pair.q19.why": "in the drawer, on the hook: both tell a place",
+  "pair.q20": "which end is built like by boat?",
+  "pair.q20.why": "by boat, on foot: both tell how",
+  "pair.q21": "which end is built like bakes bread?",
+  "pair.q21.why": "bakes bread, makes jam",
+  "pair.q22": "which end is built like dark?",
+  "pair.q22.why": "dark and damp are both describing words",
+  "pair.q23": "which words are built like the baker?",
+  "pair.q23.why": "the baker, the miller: two people",
+  "pair.q24": "which end is built like you hold the kite?",
+  "pair.q24.why": "a whole part stands on each side",
+  "pair.q25": "which word is built like win?",
+  "pair.q25.why": "we win, we lose",
+  "pair.q26": "which end is built like a pilot?",
+  "pair.q26.why": "a pilot, a poet",
+  "pair.q27": "which end is built like over the hill?",
+  "pair.q27.why": "over the hill, through the woods",
+  "pair.q28": "which end is built like called?",
+  "pair.q28.why": "he called, he wrote",
+  "pair.q29": "which end is built like paint the box?",
+  "pair.q29.why": "you can paint, you can leave",
+  "pair.q30": "which end is built like funny?",
+  "pair.q30.why": "funny and sad are both describing words",
+  "pair.q31": "which sentence says so?",
+  "pair.q31.why": "both and: the two of them do it",
+  "pair.q32": "which sentence says so?",
+  "pair.q32.why": "either or: one of the two",
+  "pair.q33": "which sentence says so?",
+  "pair.q33.why": "neither nor: none of the two",
+  "pair.q34": "which sentence says so?",
+  "pair.q34.why": "whether or: in both cases",
+  "pair.q35": "which sentence says so?",
+  "pair.q35.why": "not only but also: the second one adds something more",
+  "pair.q36": "which sentence says so?",
+  "pair.q36.why": "only one of the two is true, so no pair with both or neither fits",
+  "pair.q37": "which sentence says so?",
+  "pair.q37.why": "either or: choose one",
+  "pair.q38": "which sentence says so?",
+  "pair.q38.why": "neither nor: none of the two",
+  "pair.q39": "which sentence says so?",
+  "pair.q39.why": "both and: the two are true",
+  "pair.q40": "which sentence says so?",
+  "pair.q40.why": "only one boot, and one of the two left it"
+ }
+}

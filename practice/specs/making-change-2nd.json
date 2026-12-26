@@ -1,0 +1,1187 @@
+{
+ "topic": "making-change-2nd",
+ "understand": {
+  "gap": "change is the gap between the price and what was paid",
+  "up": "count up from the price to what was paid; the coins you lay down are the change",
+  "free": "different coins can make the same change"
+ },
+ "can": {
+  "minus": {
+   "claim": "produce",
+   "does": "works out change from 100 cents"
+  },
+  "listen": {
+   "claim": "recognize",
+   "does": "finds the change when somebody counts up"
+  },
+  "check": {
+   "claim": "recognize",
+   "does": "sees whether the change is right"
+  },
+  "give": {
+   "claim": "produce",
+   "does": "gives change by counting up"
+  },
+  "odd": {
+   "claim": "explain",
+   "does": "says why somebody pays a little more"
+  }
+ },
+ "errors": {
+  "smaller-from-larger": {
+   "looks": "takes the smaller digit from the larger: 53 − 27 is 34",
+   "suggests": "may turn the ones round",
+   "next": "add the answer to the number taken away: do you get the first number back?"
+  },
+  "forgets-the-broken-ten": {
+   "looks": "ten too large: 53 − 27 is 36",
+   "suggests": "may open a ten and still count it",
+   "next": "ask: how many tens are left after one was opened?"
+  },
+  "counts-the-coins": {
+   "looks": "gives the number of coins",
+   "suggests": "may count coins, not cents",
+   "next": "write the cents under each coin, then add"
+  },
+  "gives-the-last-number": {
+   "looks": "gives the amount paid",
+   "suggests": "may take the last number said for the change",
+   "next": "ask: where did the counting begin?"
+  },
+  "gives-the-price": {
+   "looks": "gives the price",
+   "suggests": "may take the first number for the change",
+   "next": "ask: how much was added after the price?"
+  },
+  "leaves-out-the-last-coin": {
+   "looks": "stops before the last coin",
+   "suggests": "may not count the coin that reaches the amount paid",
+   "next": "point to each coin and say what it adds"
+  },
+  "misses-the-slip": {
+   "looks": "says that wrong change is right",
+   "suggests": "may not have added the coins",
+   "next": "start at the price and add coin after coin: where do you end?"
+  },
+  "sees-a-slip-that-is-not-there": {
+   "looks": "finds a slip in right change",
+   "suggests": "may expect one certain set of coins, or have a slip in adding",
+   "next": "count up from the price once more"
+  },
+  "looks-the-wrong-way": {
+   "looks": "sees the slip, but takes too little for too much",
+   "suggests": "may mix up who gets what",
+   "next": "ask: do the coins stop before the amount paid, or go past it?"
+  },
+  "ten-cents-off": {
+   "looks": "ten cents too much or too little",
+   "suggests": "may lose or add a ten while adding up the coins",
+   "next": "write what each coin adds, tens first, then the rest"
+  },
+  "counts-the-price-too": {
+   "looks": "one cent too much: 9 for the way from 17 to 25",
+   "suggests": "may count the price itself as the first cent",
+   "next": "ask: how much is the first coin? where do we stand after it?"
+  }
+ },
+ "lines": {
+  "count.n01": "How much change is that?",
+  "count.n01.why": "from 72 to 100: 1 + 1 + 1 + 25 = 28 cents",
+  "count.n02": "How much change is that?",
+  "count.n02.why": "from 82 to 100: 1 + 1 + 1 + 5 + 10 = 18 cents",
+  "count.n03": "How much change is that?",
+  "count.n03.why": "from 68 to 75: 1 + 1 + 5 = 7 cents",
+  "count.n04": "How much change is that?",
+  "count.n04.why": "from 33 to 100: 1 + 1 + 5 + 10 + 25 + 25 = 67 cents",
+  "count.n05": "How much change is that?",
+  "count.n05.why": "from 81 to 100: 1 + 1 + 1 + 1 + 5 + 10 = 19 cents",
+  "count.n06": "How much change is that?",
+  "count.n06.why": "from 34 to 50: 1 + 5 + 10 = 16 cents",
+  "count.n07": "How much change is that?",
+  "count.n07.why": "from 56 to 75: 1 + 1 + 1 + 1 + 5 + 10 = 19 cents",
+  "count.n08": "How much change is that?",
+  "count.n08.why": "from 88 to 100: 1 + 1 + 10 = 12 cents",
+  "count.n09": "How much change is that?",
+  "count.n09.why": "from 17 to 25: 1 + 1 + 1 + 5 = 8 cents",
+  "count.n10": "How much change is that?",
+  "count.n10.why": "from 11 to 50: 1 + 1 + 1 + 1 + 10 + 25 = 39 cents",
+  "count.n11": "How much change is that?",
+  "count.n11.why": "from 84 to 100: 1 + 5 + 10 = 16 cents",
+  "count.n12": "How much change is that?",
+  "count.n12.why": "from 37 to 75: 1 + 1 + 1 + 10 + 25 = 38 cents",
+  "count.n13": "How much change is that?",
+  "count.n13.why": "from 69 to 100: 1 + 5 + 25 = 31 cents",
+  "count.n14": "How much change is that?",
+  "count.n14.why": "from 66 to 75: 1 + 1 + 1 + 1 + 5 = 9 cents",
+  "count.n15": "How much change is that?",
+  "count.n15.why": "from 14 to 50: 1 + 10 + 25 = 36 cents",
+  "count.n16": "How much change is that?",
+  "count.n16.why": "from 41 to 50: 1 + 1 + 1 + 1 + 5 = 9 cents",
+  "count.n17": "How much change is that?",
+  "count.n17.why": "from 48 to 75: 1 + 1 + 25 = 27 cents",
+  "count.n18": "How much change is that?",
+  "count.n18.why": "from 28 to 50: 1 + 1 + 10 + 10 = 22 cents",
+  "count.n19": "How much change is that?",
+  "count.n19.why": "from 86 to 100: 1 + 1 + 1 + 1 + 10 = 14 cents",
+  "count.n20": "How much change is that?",
+  "count.n20.why": "from 41 to 75: 1 + 1 + 1 + 1 + 5 + 25 = 34 cents",
+  "count.n21": "How much change is that?",
+  "count.n21.why": "from 43 to 50: 1 + 1 + 5 = 7 cents",
+  "count.n22": "How much change is that?",
+  "count.n22.why": "from 23 to 50: 1 + 1 + 25 = 27 cents",
+  "count.n23": "How much change is that?",
+  "count.n23.why": "from 27 to 50: 1 + 1 + 1 + 10 + 10 = 23 cents",
+  "count.n24": "How much change is that?",
+  "count.n24.why": "from 9 to 100: 1 + 5 + 10 + 25 + 25 + 25 = 91 cents",
+  "count.n25": "How much change is that?",
+  "count.n25.why": "from 16 to 25: 1 + 1 + 1 + 1 + 5 = 9 cents",
+  "count.n26": "How much change is that?",
+  "count.n26.why": "from 56 to 100: 1 + 1 + 1 + 1 + 5 + 10 + 25 = 44 cents",
+  "count.n27": "How much change is that?",
+  "count.n27.why": "from 24 to 100: 1 + 25 + 25 + 25 = 76 cents",
+  "count.n28": "How much change is that?",
+  "count.n28.why": "from 91 to 100: 1 + 1 + 1 + 1 + 5 = 9 cents",
+  "count.n29": "How much change is that?",
+  "count.n29.why": "from 53 to 100: 1 + 1 + 10 + 10 + 25 = 47 cents",
+  "count.n30": "How much change is that?",
+  "count.n30.why": "from 55 to 100: 10 + 10 + 25 = 45 cents",
+  "count.n31": "How much change is that?",
+  "count.n31.why": "from 22 to 75: 1 + 1 + 1 + 25 + 25 = 53 cents",
+  "count.n32": "How much change is that?",
+  "count.n32.why": "from 31 to 50: 1 + 1 + 1 + 1 + 5 + 10 = 19 cents",
+  "count.n33": "How much change is that?",
+  "count.n33.why": "from 18 to 50: 1 + 1 + 5 + 25 = 32 cents",
+  "count.n34": "How much change is that?",
+  "count.n34.why": "from 16 to 50: 1 + 1 + 1 + 1 + 5 + 25 = 34 cents",
+  "count.n35": "How much change is that?",
+  "count.n35.why": "from 67 to 75: 1 + 1 + 1 + 5 = 8 cents",
+  "count.n36": "How much change is that?",
+  "count.n36.why": "from 29 to 50: 1 + 10 + 10 = 21 cents",
+  "check": "Is the change right?",
+  "check.n01": "50 − 20 = 30; the coins make 30",
+  "check.n02": "75 − 22 = 53; the coins make 52",
+  "check.n03": "100 − 50 = 50; the coins make 60",
+  "check.n04": "50 − 45 = 5; the coins make 5",
+  "check.n05": "75 − 41 = 34; the coins make 33",
+  "check.n06": "50 − 16 = 34; the coins make 39",
+  "check.n07": "25 − 6 = 19; the coins make 19",
+  "check.n08": "25 − 13 = 12; the coins make 11",
+  "check.n09": "75 − 70 = 5; the coins make 10",
+  "check.n10": "25 − 16 = 9; the coins make 9",
+  "check.n11": "100 − 15 = 85; the coins make 75",
+  "check.n12": "50 − 31 = 19; the coins make 29",
+  "check.n13": "75 − 39 = 36; the coins make 36",
+  "check.n14": "25 − 10 = 15; the coins make 10",
+  "check.n15": "75 − 34 = 41; the coins make 51",
+  "check.n16": "100 − 13 = 87; the coins make 87",
+  "check.n17": "50 − 27 = 23; the coins make 18",
+  "check.n18": "50 − 14 = 36; the coins make 46",
+  "check.n19": "50 − 33 = 17; the coins make 17",
+  "check.n20": "50 − 42 = 8; the coins make 7",
+  "check.n21": "50 − 44 = 6; the coins make 11",
+  "check.n22": "50 − 36 = 14; the coins make 14",
+  "check.n23": "50 − 34 = 16; the coins make 15",
+  "check.n24": "75 − 27 = 48; the coins make 52",
+  "check.n25": "25 − 21 = 4; the coins make 4",
+  "check.n26": "50 − 15 = 35; the coins make 30",
+  "check.n27": "25 − 8 = 17; the coins make 23",
+  "check.n28": "50 − 13 = 37; the coins make 37",
+  "check.n29": "50 − 12 = 38; the coins make 33",
+  "check.n30": "100 − 93 = 7; the coins make 17",
+  "check.n31": "100 − 86 = 14; the coins make 14",
+  "check.n32": "50 − 29 = 21; the coins make 20",
+  "check.n33": "25 − 19 = 6; the coins make 11",
+  "check.n34": "100 − 59 = 41; the coins make 41",
+  "check.n35": "50 − 8 = 42; the coins make 41",
+  "check.n36": "75 − 62 = 13; the coins make 23",
+  "check.n37": "25 − 18 = 7; the coins make 7",
+  "check.n38": "75 − 57 = 18; the coins make 13",
+  "check.n39": "75 − 29 = 46; the coins make 56",
+  "check.n40": "25 − 9 = 16; the coins make 16",
+  "check.n41": "75 − 8 = 67; the coins make 62",
+  "check.n42": "50 − 35 = 15; the coins make 20",
+  "check.n43": "100 − 47 = 53; the coins make 53",
+  "check.n44": "25 − 12 = 13; the coins make 12",
+  "check.n45": "75 − 56 = 19; the coins make 29"
+ },
+ "tasks": [
+  {
+   "id": "listen-to-the-cashier",
+   "can": "listen",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "params": {
+    "ask": "count",
+    "items": [
+     {
+      "id": "n01",
+      "show": "The price is 72¢. The cashier lays down coins and counts: 73, 74, 75, 100.",
+      "a": "28¢",
+      "no": {
+       "29¢": "counts-the-price-too",
+       "38¢": "ten-cents-off",
+       "72¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "n02",
+      "show": "The price is 82¢. The cashier lays down coins and counts: 83, 84, 85, 90, 100.",
+      "a": "18¢",
+      "no": {
+       "5¢": "counts-the-coins",
+       "28¢": "ten-cents-off",
+       "100¢": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n03",
+      "show": "The price is 68¢. The cashier lays down coins and counts: 69, 70, 75.",
+      "a": "7¢",
+      "no": {
+       "2¢": "leaves-out-the-last-coin",
+       "3¢": "counts-the-coins",
+       "68¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "n04",
+      "show": "The price is 33¢. The cashier lays down coins and counts: 34, 35, 40, 50, 75, 100.",
+      "a": "67¢",
+      "no": {
+       "68¢": "counts-the-price-too",
+       "77¢": "ten-cents-off",
+       "100¢": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n05",
+      "show": "The price is 81¢. The cashier lays down coins and counts: 82, 83, 84, 85, 90, 100.",
+      "a": "19¢",
+      "no": {
+       "9¢": "leaves-out-the-last-coin",
+       "29¢": "ten-cents-off",
+       "81¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "n06",
+      "show": "The price is 34¢. The cashier lays down coins and counts: 35, 40, 50.",
+      "a": "16¢",
+      "no": {
+       "3¢": "counts-the-coins",
+       "6¢": "leaves-out-the-last-coin",
+       "50¢": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n07",
+      "show": "The price is 56¢. The cashier lays down coins and counts: 57, 58, 59, 60, 65, 75.",
+      "a": "19¢",
+      "no": {
+       "20¢": "counts-the-price-too",
+       "29¢": "ten-cents-off",
+       "56¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "n08",
+      "show": "The price is 88¢. The cashier lays down coins and counts: 89, 90, 100.",
+      "a": "12¢",
+      "no": {
+       "3¢": "counts-the-coins",
+       "22¢": "ten-cents-off",
+       "100¢": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n09",
+      "show": "The price is 17¢. The cashier lays down coins and counts: 18, 19, 20, 25.",
+      "a": "8¢",
+      "no": {
+       "3¢": "leaves-out-the-last-coin",
+       "4¢": "counts-the-coins",
+       "17¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "n10",
+      "show": "The price is 11¢. The cashier lays down coins and counts: 12, 13, 14, 15, 25, 50.",
+      "a": "39¢",
+      "no": {
+       "40¢": "counts-the-price-too",
+       "49¢": "ten-cents-off",
+       "50¢": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n11",
+      "show": "The price is 84¢. The cashier lays down coins and counts: 85, 90, 100.",
+      "a": "16¢",
+      "no": {
+       "6¢": "leaves-out-the-last-coin",
+       "26¢": "ten-cents-off",
+       "84¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "n12",
+      "show": "The price is 37¢. The cashier lays down coins and counts: 38, 39, 40, 50, 75.",
+      "a": "38¢",
+      "no": {
+       "5¢": "counts-the-coins",
+       "28¢": "ten-cents-off",
+       "75¢": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n13",
+      "show": "The price is 69¢. The cashier lays down coins and counts: 70, 75, 100.",
+      "a": "31¢",
+      "no": {
+       "32¢": "counts-the-price-too",
+       "41¢": "ten-cents-off",
+       "69¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "n14",
+      "show": "The price is 66¢. The cashier lays down coins and counts: 67, 68, 69, 70, 75.",
+      "a": "9¢",
+      "no": {
+       "5¢": "counts-the-coins",
+       "19¢": "ten-cents-off",
+       "75¢": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n15",
+      "show": "The price is 14¢. The cashier lays down coins and counts: 15, 25, 50.",
+      "a": "36¢",
+      "no": {
+       "11¢": "leaves-out-the-last-coin",
+       "26¢": "ten-cents-off",
+       "14¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "n16",
+      "show": "The price is 41¢. The cashier lays down coins and counts: 42, 43, 44, 45, 50.",
+      "a": "9¢",
+      "no": {
+       "10¢": "counts-the-price-too",
+       "19¢": "ten-cents-off",
+       "50¢": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n17",
+      "show": "The price is 48¢. The cashier lays down coins and counts: 49, 50, 75.",
+      "a": "27¢",
+      "no": {
+       "2¢": "leaves-out-the-last-coin",
+       "37¢": "ten-cents-off",
+       "48¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "n18",
+      "show": "The price is 28¢. The cashier lays down coins and counts: 29, 30, 40, 50.",
+      "a": "22¢",
+      "no": {
+       "4¢": "counts-the-coins",
+       "12¢": "leaves-out-the-last-coin",
+       "50¢": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n19",
+      "show": "The price is 86¢. The cashier lays down coins and counts: 87, 88, 89, 90, 100.",
+      "a": "14¢",
+      "no": {
+       "15¢": "counts-the-price-too",
+       "24¢": "ten-cents-off",
+       "86¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "n20",
+      "show": "The price is 41¢. The cashier lays down coins and counts: 42, 43, 44, 45, 50, 75.",
+      "a": "34¢",
+      "no": {
+       "6¢": "counts-the-coins",
+       "44¢": "ten-cents-off",
+       "75¢": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n21",
+      "show": "The price is 43¢. The cashier lays down coins and counts: 44, 45, 50.",
+      "a": "7¢",
+      "no": {
+       "2¢": "leaves-out-the-last-coin",
+       "3¢": "counts-the-coins",
+       "43¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "n22",
+      "show": "The price is 23¢. The cashier lays down coins and counts: 24, 25, 50.",
+      "a": "27¢",
+      "no": {
+       "28¢": "counts-the-price-too",
+       "37¢": "ten-cents-off",
+       "50¢": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n23",
+      "show": "The price is 27¢. The cashier lays down coins and counts: 28, 29, 30, 40, 50.",
+      "a": "23¢",
+      "no": {
+       "13¢": "leaves-out-the-last-coin",
+       "33¢": "ten-cents-off",
+       "27¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "n24",
+      "show": "The price is 9¢. The cashier lays down coins and counts: 10, 15, 25, 50, 75, 100.",
+      "a": "91¢",
+      "no": {
+       "6¢": "counts-the-coins",
+       "81¢": "ten-cents-off",
+       "100¢": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n25",
+      "show": "The price is 16¢. The cashier lays down coins and counts: 17, 18, 19, 20, 25.",
+      "a": "9¢",
+      "no": {
+       "10¢": "counts-the-price-too",
+       "19¢": "ten-cents-off",
+       "16¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "n26",
+      "show": "The price is 56¢. The cashier lays down coins and counts: 57, 58, 59, 60, 65, 75, 100.",
+      "a": "44¢",
+      "no": {
+       "7¢": "counts-the-coins",
+       "54¢": "ten-cents-off",
+       "100¢": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n27",
+      "show": "The price is 24¢. The cashier lays down coins and counts: 25, 50, 75, 100.",
+      "a": "76¢",
+      "no": {
+       "51¢": "leaves-out-the-last-coin",
+       "66¢": "ten-cents-off",
+       "24¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "n28",
+      "show": "The price is 91¢. The cashier lays down coins and counts: 92, 93, 94, 95, 100.",
+      "a": "9¢",
+      "no": {
+       "10¢": "counts-the-price-too",
+       "19¢": "ten-cents-off",
+       "100¢": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n29",
+      "show": "The price is 53¢. The cashier lays down coins and counts: 54, 55, 65, 75, 100.",
+      "a": "47¢",
+      "no": {
+       "22¢": "leaves-out-the-last-coin",
+       "57¢": "ten-cents-off",
+       "53¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "n30",
+      "show": "The price is 55¢. The cashier lays down coins and counts: 65, 75, 100.",
+      "a": "45¢",
+      "no": {
+       "3¢": "counts-the-coins",
+       "35¢": "ten-cents-off",
+       "100¢": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n31",
+      "show": "The price is 22¢. The cashier lays down coins and counts: 23, 24, 25, 50, 75.",
+      "a": "53¢",
+      "no": {
+       "54¢": "counts-the-price-too",
+       "63¢": "ten-cents-off",
+       "22¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "n32",
+      "show": "The price is 31¢. The cashier lays down coins and counts: 32, 33, 34, 35, 40, 50.",
+      "a": "19¢",
+      "no": {
+       "6¢": "counts-the-coins",
+       "29¢": "ten-cents-off",
+       "50¢": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n33",
+      "show": "The price is 18¢. The cashier lays down coins and counts: 19, 20, 25, 50.",
+      "a": "32¢",
+      "no": {
+       "7¢": "leaves-out-the-last-coin",
+       "22¢": "ten-cents-off",
+       "18¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "n34",
+      "show": "The price is 16¢. The cashier lays down coins and counts: 17, 18, 19, 20, 25, 50.",
+      "a": "34¢",
+      "no": {
+       "35¢": "counts-the-price-too",
+       "44¢": "ten-cents-off",
+       "50¢": "gives-the-last-number"
+      }
+     },
+     {
+      "id": "n35",
+      "show": "The price is 67¢. The cashier lays down coins and counts: 68, 69, 70, 75.",
+      "a": "8¢",
+      "no": {
+       "3¢": "leaves-out-the-last-coin",
+       "18¢": "ten-cents-off",
+       "67¢": "gives-the-price"
+      }
+     },
+     {
+      "id": "n36",
+      "show": "The price is 29¢. The cashier lays down coins and counts: 30, 40, 50.",
+      "a": "21¢",
+      "no": {
+       "3¢": "counts-the-coins",
+       "11¢": "leaves-out-the-last-coin",
+       "50¢": "gives-the-last-number"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "is-the-change-right",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "check",
+    "groups": {
+     "right": "it is right",
+     "little": "too little",
+     "much": "too much"
+    },
+    "items": [
+     {
+      "t": "Price 20¢, paid 50¢. Change: 1 quarter, 1 nickel.",
+      "g": "right",
+      "e": {
+       "little": "sees-a-slip-that-is-not-there",
+       "much": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "Price 22¢, paid 75¢. Change: 2 quarters, 2 pennies.",
+      "g": "little",
+      "e": {
+       "right": "misses-the-slip",
+       "much": "looks-the-wrong-way"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "Price 50¢, paid 100¢. Change: 2 quarters, 1 dime.",
+      "g": "much",
+      "e": {
+       "right": "misses-the-slip",
+       "little": "looks-the-wrong-way"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "Price 45¢, paid 50¢. Change: 1 nickel.",
+      "g": "right",
+      "e": {
+       "little": "sees-a-slip-that-is-not-there",
+       "much": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "Price 41¢, paid 75¢. Change: 1 quarter, 1 nickel, 3 pennies.",
+      "g": "little",
+      "e": {
+       "right": "misses-the-slip",
+       "much": "looks-the-wrong-way"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "Price 16¢, paid 50¢. Change: 1 quarter, 1 dime, 4 pennies.",
+      "g": "much",
+      "e": {
+       "right": "misses-the-slip",
+       "little": "looks-the-wrong-way"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "Price 6¢, paid 25¢. Change: 3 nickels, 4 pennies.",
+      "g": "right",
+      "e": {
+       "little": "sees-a-slip-that-is-not-there",
+       "much": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "Price 13¢, paid 25¢. Change: 1 dime, 1 penny.",
+      "g": "little",
+      "e": {
+       "right": "misses-the-slip",
+       "much": "looks-the-wrong-way"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "Price 70¢, paid 75¢. Change: 1 dime.",
+      "g": "much",
+      "e": {
+       "right": "misses-the-slip",
+       "little": "looks-the-wrong-way"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "Price 16¢, paid 25¢. Change: 1 nickel, 4 pennies.",
+      "g": "right",
+      "e": {
+       "little": "sees-a-slip-that-is-not-there",
+       "much": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "Price 15¢, paid 100¢. Change: 3 quarters.",
+      "g": "little",
+      "e": {
+       "right": "misses-the-slip",
+       "much": "looks-the-wrong-way"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "Price 31¢, paid 50¢. Change: 1 quarter, 4 pennies.",
+      "g": "much",
+      "e": {
+       "right": "misses-the-slip",
+       "little": "looks-the-wrong-way"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "Price 39¢, paid 75¢. Change: 1 quarter, 2 nickels, 1 penny.",
+      "g": "right",
+      "e": {
+       "little": "sees-a-slip-that-is-not-there",
+       "much": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "Price 10¢, paid 25¢. Change: 2 nickels.",
+      "g": "little",
+      "e": {
+       "right": "misses-the-slip",
+       "much": "looks-the-wrong-way"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "Price 34¢, paid 75¢. Change: 2 quarters, 1 penny.",
+      "g": "much",
+      "e": {
+       "right": "misses-the-slip",
+       "little": "looks-the-wrong-way"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "Price 13¢, paid 100¢. Change: 3 quarters, 1 dime, 2 pennies.",
+      "g": "right",
+      "e": {
+       "little": "sees-a-slip-that-is-not-there",
+       "much": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "Price 27¢, paid 50¢. Change: 1 dime, 1 nickel, 3 pennies.",
+      "g": "little",
+      "e": {
+       "right": "misses-the-slip",
+       "much": "looks-the-wrong-way"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "Price 14¢, paid 50¢. Change: 1 quarter, 2 dimes, 1 penny.",
+      "g": "much",
+      "e": {
+       "right": "misses-the-slip",
+       "little": "looks-the-wrong-way"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "Price 33¢, paid 50¢. Change: 3 nickels, 2 pennies.",
+      "g": "right",
+      "e": {
+       "little": "sees-a-slip-that-is-not-there",
+       "much": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "Price 42¢, paid 50¢. Change: 1 nickel, 2 pennies.",
+      "g": "little",
+      "e": {
+       "right": "misses-the-slip",
+       "much": "looks-the-wrong-way"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "Price 44¢, paid 50¢. Change: 1 dime, 1 penny.",
+      "g": "much",
+      "e": {
+       "right": "misses-the-slip",
+       "little": "looks-the-wrong-way"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "Price 36¢, paid 50¢. Change: 1 dime, 4 pennies.",
+      "g": "right",
+      "e": {
+       "little": "sees-a-slip-that-is-not-there",
+       "much": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "Price 34¢, paid 50¢. Change: 1 dime, 1 nickel.",
+      "g": "little",
+      "e": {
+       "right": "misses-the-slip",
+       "much": "looks-the-wrong-way"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "Price 27¢, paid 75¢. Change: 2 quarters, 2 pennies.",
+      "g": "much",
+      "e": {
+       "right": "misses-the-slip",
+       "little": "looks-the-wrong-way"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "Price 21¢, paid 25¢. Change: 4 pennies.",
+      "g": "right",
+      "e": {
+       "little": "sees-a-slip-that-is-not-there",
+       "much": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "Price 15¢, paid 50¢. Change: 1 quarter, 1 nickel.",
+      "g": "little",
+      "e": {
+       "right": "misses-the-slip",
+       "much": "looks-the-wrong-way"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "Price 8¢, paid 25¢. Change: 2 dimes, 3 pennies.",
+      "g": "much",
+      "e": {
+       "right": "misses-the-slip",
+       "little": "looks-the-wrong-way"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "Price 13¢, paid 50¢. Change: 1 quarter, 1 dime, 2 pennies.",
+      "g": "right",
+      "e": {
+       "little": "sees-a-slip-that-is-not-there",
+       "much": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "Price 12¢, paid 50¢. Change: 1 quarter, 1 nickel, 3 pennies.",
+      "g": "little",
+      "e": {
+       "right": "misses-the-slip",
+       "much": "looks-the-wrong-way"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "Price 93¢, paid 100¢. Change: 1 dime, 1 nickel, 2 pennies.",
+      "g": "much",
+      "e": {
+       "right": "misses-the-slip",
+       "little": "looks-the-wrong-way"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "Price 86¢, paid 100¢. Change: 2 nickels, 4 pennies.",
+      "g": "right",
+      "e": {
+       "little": "sees-a-slip-that-is-not-there",
+       "much": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "Price 29¢, paid 50¢. Change: 2 dimes.",
+      "g": "little",
+      "e": {
+       "right": "misses-the-slip",
+       "much": "looks-the-wrong-way"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "Price 19¢, paid 25¢. Change: 1 dime, 1 penny.",
+      "g": "much",
+      "e": {
+       "right": "misses-the-slip",
+       "little": "looks-the-wrong-way"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "Price 59¢, paid 100¢. Change: 1 quarter, 1 dime, 1 nickel, 1 penny.",
+      "g": "right",
+      "e": {
+       "little": "sees-a-slip-that-is-not-there",
+       "much": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "Price 8¢, paid 50¢. Change: 1 quarter, 1 dime, 1 nickel, 1 penny.",
+      "g": "little",
+      "e": {
+       "right": "misses-the-slip",
+       "much": "looks-the-wrong-way"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "Price 62¢, paid 75¢. Change: 2 dimes, 3 pennies.",
+      "g": "much",
+      "e": {
+       "right": "misses-the-slip",
+       "little": "looks-the-wrong-way"
+      },
+      "w": "n36"
+     },
+     {
+      "t": "Price 18¢, paid 25¢. Change: 1 nickel, 2 pennies.",
+      "g": "right",
+      "e": {
+       "little": "sees-a-slip-that-is-not-there",
+       "much": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n37"
+     },
+     {
+      "t": "Price 57¢, paid 75¢. Change: 2 nickels, 3 pennies.",
+      "g": "little",
+      "e": {
+       "right": "misses-the-slip",
+       "much": "looks-the-wrong-way"
+      },
+      "w": "n38"
+     },
+     {
+      "t": "Price 29¢, paid 75¢. Change: 2 quarters, 1 nickel, 1 penny.",
+      "g": "much",
+      "e": {
+       "right": "misses-the-slip",
+       "little": "looks-the-wrong-way"
+      },
+      "w": "n39"
+     },
+     {
+      "t": "Price 9¢, paid 25¢. Change: 1 dime, 1 nickel, 1 penny.",
+      "g": "right",
+      "e": {
+       "little": "sees-a-slip-that-is-not-there",
+       "much": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n40"
+     },
+     {
+      "t": "Price 8¢, paid 75¢. Change: 2 quarters, 2 nickels, 2 pennies.",
+      "g": "little",
+      "e": {
+       "right": "misses-the-slip",
+       "much": "looks-the-wrong-way"
+      },
+      "w": "n41"
+     },
+     {
+      "t": "Price 35¢, paid 50¢. Change: 2 dimes.",
+      "g": "much",
+      "e": {
+       "right": "misses-the-slip",
+       "little": "looks-the-wrong-way"
+      },
+      "w": "n42"
+     },
+     {
+      "t": "Price 47¢, paid 100¢. Change: 2 quarters, 3 pennies.",
+      "g": "right",
+      "e": {
+       "little": "sees-a-slip-that-is-not-there",
+       "much": "sees-a-slip-that-is-not-there"
+      },
+      "w": "n43"
+     },
+     {
+      "t": "Price 12¢, paid 25¢. Change: 1 dime, 2 pennies.",
+      "g": "little",
+      "e": {
+       "right": "misses-the-slip",
+       "much": "looks-the-wrong-way"
+      },
+      "w": "n44"
+     },
+     {
+      "t": "Price 56¢, paid 75¢. Change: 1 quarter, 4 pennies.",
+      "g": "much",
+      "e": {
+       "right": "misses-the-slip",
+       "little": "looks-the-wrong-way"
+      },
+      "w": "n45"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "change-from-a-hundred-cents",
+   "can": "minus",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "calc",
+   "params": {
+    "op": "-",
+    "a": [
+     100,
+     100
+    ],
+    "b": [
+     11,
+     94
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-play-shop",
+   "can": "give",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a pencil",
+      "p": 37,
+      "y": "2 quarters",
+      "v": 50,
+      "c": "38, 39, 40, 50",
+      "n": 13,
+      "k": "1 dime, 3 pennies"
+     },
+     {
+      "t": "a sticker sheet",
+      "p": 62,
+      "y": "3 quarters",
+      "v": 75,
+      "c": "63, 64, 65, 75",
+      "n": 13,
+      "k": "1 dime, 3 pennies"
+     },
+     {
+      "t": "a small ball",
+      "p": 83,
+      "y": "4 quarters",
+      "v": 100,
+      "c": "84, 85, 90, 100",
+      "n": 17,
+      "k": "1 dime, 1 nickel, 2 pennies"
+     },
+     {
+      "t": "a paper kite",
+      "p": 41,
+      "y": "4 quarters",
+      "v": 100,
+      "c": "42, 43, 44, 45, 50, 75, 100",
+      "n": 59,
+      "k": "2 quarters, 1 nickel, 4 pennies"
+     }
+    ]
+   },
+   "materials": "coins, or paper rounds with 25¢, 10¢, 5¢ and 1¢ written on them | {t} drawn on paper, with a price tag: {p}¢",
+   "setup": "play shop: you are the buyer, child is the cashier | this is play money; nobody talks about how much money a real family has | you pay with {y}",
+   "ask": "child says the price, then lays down coins and counts up until {v} | ask: how much change is that altogether? | check it with minus | then change places; you make one slip on purpose | answer: {c} | {n} cents: {k}; other coins that make {n} cents are right too",
+   "watch": [
+    {
+     "see": "says each new total aloud",
+     "means": "counts up from the price",
+     "next": "ask: which coin brings you to the next full ten?"
+    },
+    {
+     "see": "counts the coins: 1, 2, 3",
+     "means": "may lose the price",
+     "next": "write {p} on paper and begin there"
+    },
+    {
+     "see": "gives the right change in many pennies",
+     "means": "right too",
+     "next": "ask: can you do it with fewer coins?"
+    },
+    {
+     "see": "works it out first, then takes the coins",
+     "means": "just as good",
+     "next": "ask: does counting up end at {v}?"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things; count them out and back in, wash hands after | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine | it could have been a button battery: emergency room at once | trouble breathing, or cannot cough or talk: call 911 at once"
+  },
+  {
+   "id": "why-give-a-little-more",
+   "can": "odd",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": 32,
+      "o": 52,
+      "q": 50,
+      "e": "2 pennies",
+      "x": "20 cents: 2 dimes",
+      "y": "18 cents: 1 dime, 1 nickel, 3 pennies"
+     },
+     {
+      "p": 27,
+      "o": 52,
+      "q": 50,
+      "e": "2 pennies",
+      "x": "25 cents: 1 quarter",
+      "y": "23 cents: 2 dimes, 3 pennies"
+     },
+     {
+      "p": 66,
+      "o": 76,
+      "q": 75,
+      "e": "1 penny",
+      "x": "10 cents: 1 dime",
+      "y": "9 cents: 1 nickel, 4 pennies"
+     },
+     {
+      "p": 41,
+      "o": 51,
+      "q": 50,
+      "e": "1 penny",
+      "x": "10 cents: 1 dime",
+      "y": "9 cents: 1 nickel, 4 pennies"
+     }
+    ]
+   },
+   "materials": "coins, or paper rounds with 25¢, 10¢, 5¢ and 1¢ written on them",
+   "setup": "tell: in a play shop something costs {p}¢ | the buyer lays down {o}¢, not {q}¢",
+   "ask": "ask: is that a mistake? why would somebody add {e}? | child gives change for {o}¢, then for {q}¢ | ask: which change has fewer coins? | answer: with {o}¢: {x} | with {q}¢: {y} | the buyer gets fewer coins",
+   "watch": [
+    {
+     "see": "sees that the ones now match or make a round gap",
+     "means": "may see why it helps",
+     "next": "ask: what could you pay for something that costs 58¢? (such as 63¢: 1 nickel back; or 83¢: 1 quarter back)"
+    },
+    {
+     "see": "gives the extra coins back",
+     "means": "polite, but then the trick is lost",
+     "next": "say: keep them; how much change is it now?"
+    },
+    {
+     "see": "says that nobody pays too much",
+     "means": "the extra comes back in the change",
+     "next": "work out both and compare what the buyer has at the end"
+    },
+    {
+     "see": "gives the right change in other coins",
+     "means": "right too",
+     "next": "ask: which way has the fewest coins?"
+    }
+   ],
+   "safety": "coins: choking risk for a child under 3 or one who mouths things; count them out and back in, wash hands after | a swallowed coin, or maybe swallowed: call a doctor at once, also when child seems fine | it could have been a button battery: emergency room at once | trouble breathing, or cannot cough or talk: call 911 at once"
+  }
+ ],
+ "left_out": {
+  "counting a heap of coins": "counting-coins-and-bills",
+  "coins and bills, no pennies": "money-coins-paper-bills-2nd"
+ },
+ "sources": [
+  "https://demmelearning.com/blog/teaching-how-to-make-change/",
+  "https://home.treasury.gov/news/featured-stories/penny-production-cessation-faqs",
+  "https://www.poison.org/battery/guideline (opened 2026-12-25)"
+ ]
+}

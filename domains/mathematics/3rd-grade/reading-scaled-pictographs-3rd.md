@@ -20,14 +20,25 @@ status: validated
 # Reading and Creating Scaled Pictographs
 
 ## Core Idea
-A pictograph uses symbols (pictures) to represent data. A scale shows what each symbol represents (e.g., one apple symbol = 2 apples). Partial symbols represent partial amounts (e.g., half an apple = 1 apple).
+In a pictograph small pictures stand for things that were counted. The key tells what one picture is worth, for example 10 books. Half a picture is worth half the key, and a quarter of a picture is worth a quarter of the key. With another key the row looks different, but the number of books stays the same.
 
 ## How It's Best Learned
-Create pictographs with concrete objects or drawings. Explicitly discuss what each symbol represents and how partial symbols work. Compare pictographs and bar graphs for the same data.
+1. Read the key first and say it aloud: one star is 10 books.
+2. Count a row by the key: 10, 20, 30, and half a star more is 35.
+3. Make your own. Count how often the letters a, e, o and t come on half a page.
+4. Try two keys, one letter for each picture and five for each picture. Which graph would you like to draw?
+5. Write the key, the names and a title.
+6. Then draw one row again with a different key. What changes? What stays?
+
+Show your graph to somebody without a word. Can they read it?
+
+Stuck with a part of a picture? Draw a whole one, split it, and share the key among the parts.
 
 ## Common Misconceptions
-- Counting symbols instead of using the scale.
-- Not understanding that a partial symbol represents a partial amount.
+- You count four pictures as four things. With a key of 5 they are 20, so read the key first.
+- You count half a picture as 1. It is half the key: with a key of 10 it is 5.
+- You think a larger key needs more pictures. It needs fewer.
+- You think more pictures always mean more things. They do not when two graphs have different keys.
 
 ## Questions
 
@@ -70,10 +81,10 @@ Create pictographs with concrete objects or drawings. Explicitly discuss what ea
 
 ## Explainer
 
-You've worked with picture graphs before and practiced collecting and organizing data. A **scaled pictograph** takes that experience one step further: instead of each symbol representing exactly one item, the key tells you each symbol stands for a group — 2, 5, 10, or another quantity. This change makes it possible to display much larger data counts without drawing dozens of tiny symbols.
+A pictograph shows numbers with small pictures: stars, books or faces. If you count 60 books, you do not want to draw 60 pictures. So let each picture stand for 10. That goes into the key: one star is 10 books. Without the key nobody can read the graph, so look at it first.
 
-The **key** (sometimes called the legend) is the heart of the graph. Before you read a single row, look at the key: "Each [symbol] = 5 students." Now every symbol is worth 5, not 1. A row with 4 symbols represents 4 × 5 = 20 students. A row with 3½ symbols — because a half-symbol appears — represents 3½ × 5 = 17 or 18 students (depending on context). The most common reading error is counting symbols as if each one equals 1 and ignoring the scale entirely. Make checking the key a non-negotiable first step before any calculation.
+A row of 3 stars is 10, 20, 30 books. Half a star is half of 10, which is 5. So 3 stars and a half are 35 books. A quarter of a picture works the same way. If the key is 8, a quarter of it is 2, so two full pictures and a quarter are 18.
 
-Creating a pictograph requires working in reverse: you start with data and decide what scale to use. If 20 students chose soccer, 15 chose basketball, and 10 chose swimming, a scale of 5 lets you draw 4 whole symbols for soccer, 3 for basketball, and 2 for swimming — clean and easy. A scale of 2 would require a half-symbol for 15, which is trickier. Choosing a scale that keeps values as whole or simple half-symbols makes the graph cleaner and more readable.
+What if you change the key? A row has 10 pictures, each for 2 people. That is 20 people. Now each picture is to stand for 5 people. The 20 people are still there, so you need 4 pictures. A larger key needs fewer pictures.
 
-Pictographs and bar graphs display the same kind of data — categories and their counts — but represent it differently. Pictographs are visually engaging and quick to scan (more symbols means more). Bar graphs allow more precise reading because you can measure bar height against a numerical scale. Neither is strictly "better" — the choice depends on the audience and the data values. Being comfortable with both, and understanding they can represent identical information, is the broader skill this topic is building.
+When you make a graph, try out a key first. Do most numbers come out as whole or half pictures? If a number does not fit, write it beside the row. The same numbers could also be bars. Choose what your reader can read best.

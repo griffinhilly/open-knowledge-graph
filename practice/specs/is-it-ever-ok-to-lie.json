@@ -1,0 +1,778 @@
+{
+ "topic": "is-it-ever-ok-to-lie",
+ "understand": {
+  "what": "a lie: somebody says what they themselves take to be untrue, and wants the other one to believe it",
+  "not": "a mistake is no lie, and neither is a story, a joke or a play that everybody knows as such",
+  "true": "true words can also give a false picture; that is not a lie by most people’s word, and it misleads all the same",
+  "open": "one may keep something to oneself and say so: I would rather not tell you",
+  "differ": "is a lie ever all right? some thinkers say never, some say that in rare cases something weighs more; both have reasons, and nobody has settled it; both agree that trust matters",
+  "grow": "one lie often needs a second one to hold it up; one can stop at any point and tell",
+  "harm": "a secret about harm, danger or touch is always told to a grown-up one trusts; a grown-up who asks a child to lie about it does wrong, and is told on; the child is never in the wrong for having kept quiet, and it is never too late"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells a lie from a mistake and from play"
+  },
+  "open": {
+   "claim": "recognize",
+   "does": "hears when true words give a false picture"
+  },
+  "stop": {
+   "claim": "transfer",
+   "does": "sees how a lie grows, and where to stop"
+  },
+  "both": {
+   "claim": "explain",
+   "does": "speaks for both sides of the open question"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "knows what to do when a grown-up asks for a lie about harm"
+  }
+ },
+ "errors": {
+  "false-means-lie": {
+   "looks": "calls a mistake a lie",
+   "suggests": "what was said is false in both cases",
+   "next": "ask: did the speaker know better?"
+  },
+  "lie-seen-as-mistake": {
+   "looks": "takes a lie for a mistake or for play",
+   "suggests": "may not have noticed that the speaker knew better",
+   "next": "ask: what did the speaker know?"
+  },
+  "play-taken-for-lie": {
+   "looks": "calls a story or a game a lie",
+   "suggests": "the words are not true",
+   "next": "ask: does anybody there believe it?"
+  },
+  "play-or-mistake": {
+   "looks": "mixes play with a mistake",
+   "suggests": "nobody wants to deceive in either case",
+   "next": "ask: does the speaker think that it is true?"
+  },
+  "true-words-are-enough": {
+   "looks": "goes by the words alone",
+   "suggests": "each word is true",
+   "next": "ask: what does the other one believe now? is that so?"
+  },
+  "silence-seen-as-trick": {
+   "looks": "takes an open answer for a trick",
+   "suggests": "may expect tricks",
+   "next": "ask: does the other one now believe something false?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "lie-mistake-or-play",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "l": "a lie",
+     "m": "a mistake",
+     "p": "play, and all know it"
+    },
+    "items": [
+     {
+      "t": "Ben ate the cake. He says: “It was the dog.”",
+      "g": "l",
+      "e": {
+       "m": "lie-seen-as-mistake",
+       "p": "lie-seen-as-mistake"
+      }
+     },
+     {
+      "t": "Kim has no pony. “I have one,” she says in class.",
+      "g": "l",
+      "e": {
+       "m": "lie-seen-as-mistake",
+       "p": "lie-seen-as-mistake"
+      }
+     },
+     {
+      "t": "Leo lost the key. “I never had it,” he says.",
+      "g": "l",
+      "e": {
+       "m": "lie-seen-as-mistake",
+       "p": "lie-seen-as-mistake"
+      }
+     },
+     {
+      "t": "Ana has not opened the book. “I finished it,” she writes to her teacher.",
+      "g": "l",
+      "e": {
+       "m": "lie-seen-as-mistake",
+       "p": "lie-seen-as-mistake"
+      }
+     },
+     {
+      "t": "Tom knows that the shop is open. He tells Raj that it is closed.",
+      "g": "l",
+      "e": {
+       "m": "lie-seen-as-mistake",
+       "p": "lie-seen-as-mistake"
+      }
+     },
+     {
+      "t": "Ida does not like the scarf. “I love it!” she tells her aunt.",
+      "g": "l",
+      "e": {
+       "m": "lie-seen-as-mistake",
+       "p": "lie-seen-as-mistake"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Omar hid the ball. He says: “I have not seen it.”",
+      "g": "l",
+      "e": {
+       "m": "lie-seen-as-mistake",
+       "p": "lie-seen-as-mistake"
+      }
+     },
+     {
+      "t": "Zoe knows that the movie starts at five. She tells Sam: at six.",
+      "g": "l",
+      "e": {
+       "m": "lie-seen-as-mistake",
+       "p": "lie-seen-as-mistake"
+      }
+     },
+     {
+      "t": "Finn copied the drawing. “My own idea,” he says.",
+      "g": "l",
+      "e": {
+       "m": "lie-seen-as-mistake",
+       "p": "lie-seen-as-mistake"
+      }
+     },
+     {
+      "t": "Eva has nothing to do on Sunday. “I am busy,” she tells Mia.",
+      "g": "l",
+      "e": {
+       "m": "lie-seen-as-mistake",
+       "p": "lie-seen-as-mistake"
+      }
+     },
+     {
+      "t": "Sam counted nine coins. He says that there were eight.",
+      "g": "l",
+      "e": {
+       "m": "lie-seen-as-mistake",
+       "p": "lie-seen-as-mistake"
+      }
+     },
+     {
+      "t": "Mia says that the shop is open. She has not heard that it closed early.",
+      "g": "m",
+      "e": {
+       "l": "false-means-lie",
+       "p": "play-or-mistake"
+      }
+     },
+     {
+      "t": "Ben reads the clock wrong and says that it is four.",
+      "g": "m",
+      "e": {
+       "l": "false-means-lie",
+       "p": "play-or-mistake"
+      }
+     },
+     {
+      "t": "Nora calls a whale a fish. She thinks that it is one.",
+      "g": "m",
+      "e": {
+       "l": "false-means-lie",
+       "p": "play-or-mistake"
+      }
+     },
+     {
+      "t": "Raj mixes up the days. “Grandma comes today!” he says.",
+      "g": "m",
+      "e": {
+       "l": "false-means-lie",
+       "p": "play-or-mistake"
+      }
+     },
+     {
+      "t": "Leo gives you a pen. “This is yours,” he says, and thinks so. It only looks like yours.",
+      "g": "m",
+      "e": {
+       "l": "false-means-lie",
+       "p": "play-or-mistake"
+      }
+     },
+     {
+      "t": "Ida is sure that it will stay dry, and says so. It pours.",
+      "g": "m",
+      "e": {
+       "l": "false-means-lie",
+       "p": "play-or-mistake"
+      }
+     },
+     {
+      "t": "Kim counts eight birds. She does not see the ninth. “Eight,” she says.",
+      "g": "m",
+      "e": {
+       "l": "false-means-lie",
+       "p": "play-or-mistake"
+      }
+     },
+     {
+      "t": "Tom says that Peru is in Africa. That is how he remembers it.",
+      "g": "m",
+      "e": {
+       "l": "false-means-lie",
+       "p": "play-or-mistake"
+      }
+     },
+     {
+      "t": "Ana says that the book ends well. She is thinking of another book.",
+      "g": "m",
+      "e": {
+       "l": "false-means-lie",
+       "p": "play-or-mistake"
+      }
+     },
+     {
+      "t": "Omar tells you: left at the red house. He does not know that it is blue now.",
+      "g": "m",
+      "e": {
+       "l": "false-means-lie",
+       "p": "play-or-mistake"
+      }
+     },
+     {
+      "t": "Finn thinks that he locked the door. “It is locked,” he says. It is not.",
+      "g": "m",
+      "e": {
+       "l": "false-means-lie",
+       "p": "play-or-mistake"
+      }
+     },
+     {
+      "t": "On the stage Eva says: “I am the queen of Spain.”",
+      "g": "p",
+      "e": {
+       "l": "play-taken-for-lie",
+       "m": "play-or-mistake"
+      }
+     },
+     {
+      "t": "“I am a bear!” growls Sam. The little ones squeal and laugh.",
+      "g": "p",
+      "e": {
+       "l": "play-taken-for-lie",
+       "m": "play-or-mistake"
+      }
+     },
+     {
+      "t": "Zoe begins her fairy tale: “Once I flew to the moon on a spoon.”",
+      "g": "p",
+      "e": {
+       "l": "play-taken-for-lie",
+       "m": "play-or-mistake"
+      }
+     },
+     {
+      "t": "In this card game bluffing is allowed. Ben says: “I have the king.”",
+      "g": "p",
+      "e": {
+       "l": "play-taken-for-lie",
+       "m": "play-or-mistake"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Nora’s puppet says: “I am a thousand years old.”",
+      "g": "p",
+      "e": {
+       "l": "play-taken-for-lie",
+       "m": "play-or-mistake"
+      }
+     },
+     {
+      "t": "They play “two are true, one is made up”. Raj says: “I was born on a ship.”",
+      "g": "p",
+      "e": {
+       "l": "play-taken-for-lie",
+       "m": "play-or-mistake"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "“I ate a whole elephant for lunch,” grins Tom. Everybody laughs.",
+      "g": "p",
+      "e": {
+       "l": "play-taken-for-lie",
+       "m": "play-or-mistake"
+      }
+     },
+     {
+      "t": "Ida hands her doll an empty cup: “Here is your tea.”",
+      "g": "p",
+      "e": {
+       "l": "play-taken-for-lie",
+       "m": "play-or-mistake"
+      }
+     },
+     {
+      "t": "In her comic Kim writes: “The dog drove the bus to Paris.”",
+      "g": "p",
+      "e": {
+       "l": "play-taken-for-lie",
+       "m": "play-or-mistake"
+      }
+     },
+     {
+      "t": "Leo plays shop with Mia: “That is nine hundred dollars, madam.”",
+      "g": "p",
+      "e": {
+       "l": "play-taken-for-lie",
+       "m": "play-or-mistake"
+      }
+     },
+     {
+      "t": "Ana holds a banana to her ear: “Hello? It is for you, Ben!”",
+      "g": "p",
+      "e": {
+       "l": "play-taken-for-lie",
+       "m": "play-or-mistake"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "true-words-false-picture",
+   "can": "open",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "pict",
+    "groups": {
+     "o": "says it openly",
+     "h": "gives a false picture"
+    },
+    "items": [
+     {
+      "t": "Ben ate five cookies. “Did you have some?” “Yes, five.”",
+      "g": "o",
+      "e": {
+       "h": "silence-seen-as-trick"
+      }
+     },
+     {
+      "t": "Kim has not brushed her teeth. “Did you brush them?” “Not yet. I am going now.”",
+      "g": "o",
+      "e": {
+       "h": "silence-seen-as-trick"
+      }
+     },
+     {
+      "t": "Leo broke the cup. “Who was it?” “I was. It slipped.”",
+      "g": "o",
+      "e": {
+       "h": "silence-seen-as-trick"
+      }
+     },
+     {
+      "t": "Ana has not begun her homework. “Is it done?” “No, not one line.”",
+      "g": "o",
+      "e": {
+       "h": "silence-seen-as-trick"
+      }
+     },
+     {
+      "t": "Tom lost Raj’s ball. “Where is my ball?” “I lost it. I am sorry.”",
+      "g": "o",
+      "e": {
+       "h": "silence-seen-as-trick"
+      }
+     },
+     {
+      "t": "Ida played and came late. “Why so late?” “I forgot the time.”",
+      "g": "o",
+      "e": {
+       "h": "silence-seen-as-trick"
+      }
+     },
+     {
+      "t": "Omar has read two pages. “How was the book?” “I only know the start.”",
+      "g": "o",
+      "e": {
+       "h": "silence-seen-as-trick"
+      }
+     },
+     {
+      "t": "Zoe is planning a surprise. “What is in the box?” “I will tell you on Friday.”",
+      "g": "o",
+      "e": {
+       "h": "silence-seen-as-trick"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Finn is sad and wants to keep it to himself. “What is it?” “I would rather not say.”",
+      "g": "o",
+      "e": {
+       "h": "silence-seen-as-trick"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Eva pushed Sam. “What happened?” “I pushed him.”",
+      "g": "o",
+      "e": {
+       "h": "silence-seen-as-trick"
+      }
+     },
+     {
+      "t": "Mia has not asked her mother. “May you come?” “I do not know. I have to ask.”",
+      "g": "o",
+      "e": {
+       "h": "silence-seen-as-trick"
+      }
+     },
+     {
+      "t": "Raj copied the poem from a book. “Is it yours?” “No, I copied it.”",
+      "g": "o",
+      "e": {
+       "h": "silence-seen-as-trick"
+      }
+     },
+     {
+      "t": "Nora sells her bike. A tire is flat. “Is it a good bike?” “Yes, but one tire is flat now.”",
+      "g": "o",
+      "e": {
+       "h": "silence-seen-as-trick"
+      }
+     },
+     {
+      "t": "Sam has not been to the shop. “Is it open?” “I do not know. I was not there.”",
+      "g": "o",
+      "e": {
+       "h": "silence-seen-as-trick"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Jo has not counted. “How many are coming?” “Ten, but that is a guess.”",
+      "g": "o",
+      "e": {
+       "h": "silence-seen-as-trick"
+      }
+     },
+     {
+      "t": "Ben ate five cookies. “Did you have some?” “I had one after lunch.”",
+      "g": "h",
+      "e": {
+       "o": "true-words-are-enough"
+      }
+     },
+     {
+      "t": "Kim has not brushed her teeth. “Did you brush them?” “The brush is wet.”",
+      "g": "h",
+      "e": {
+       "o": "true-words-are-enough"
+      }
+     },
+     {
+      "t": "Leo broke the cup. “Who was it?” “The cat was in the kitchen.”",
+      "g": "h",
+      "e": {
+       "o": "true-words-are-enough"
+      }
+     },
+     {
+      "t": "Ana has not begun her homework. “Is it done?” “My book is on the desk.”",
+      "g": "h",
+      "e": {
+       "o": "true-words-are-enough"
+      }
+     },
+     {
+      "t": "Tom lost Raj’s ball. “Where is my ball?” “On Monday I put it in my bag.”",
+      "g": "h",
+      "e": {
+       "o": "true-words-are-enough"
+      }
+     },
+     {
+      "t": "Ida played and came late. “Why so late?” “The bus is often slow.”",
+      "g": "h",
+      "e": {
+       "o": "true-words-are-enough"
+      }
+     },
+     {
+      "t": "Omar has read two pages. “How was the book?” “Great from the first page!”",
+      "g": "h",
+      "e": {
+       "o": "true-words-are-enough"
+      }
+     },
+     {
+      "t": "Zoe forgot to feed the fish. “Are they fed?” “The food is right beside them.”",
+      "g": "h",
+      "e": {
+       "o": "true-words-are-enough"
+      }
+     },
+     {
+      "t": "Finn ran against three others and came last. “How was it?” “I was one of the first four!”",
+      "g": "h",
+      "e": {
+       "o": "true-words-are-enough"
+      }
+     },
+     {
+      "t": "Eva pushed Sam. “What happened?” “He fell down.”",
+      "g": "h",
+      "e": {
+       "o": "true-words-are-enough"
+      }
+     },
+     {
+      "t": "Mia has not asked her mother. “May you come?” “She has never said no.”",
+      "g": "h",
+      "e": {
+       "o": "true-words-are-enough"
+      }
+     },
+     {
+      "t": "Raj copied the poem from a book. “Is it yours?” “I wrote each line with my own pen.”",
+      "g": "h",
+      "e": {
+       "o": "true-words-are-enough"
+      }
+     },
+     {
+      "t": "Nora sells her bike. A tire is flat. “Is it a good bike?” “It has a very fine bell.”",
+      "g": "h",
+      "e": {
+       "o": "true-words-are-enough"
+      }
+     },
+     {
+      "t": "Sam was at the mall. “Were you at the library?” “I like it there.”",
+      "g": "h",
+      "e": {
+       "o": "true-words-are-enough"
+      }
+     },
+     {
+      "t": "Jo spent the lunch money on stickers. “Did you eat?” “Lunch was four dollars.”",
+      "g": "h",
+      "e": {
+       "o": "true-words-are-enough"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-lie-that-needs-a-helper",
+   "can": "stop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Ben",
+      "start": "Ben spilled paint on the rug and says: the cat did it",
+      "next": "but the cat was out: then it came in by the window; the window was shut: then somebody opened it",
+      "stop": "I said that it was the cat. It was me. I was afraid to tell you"
+     },
+     {
+      "who": "Kim",
+      "start": "Kim says that she has a pony",
+      "next": "may we see it? it is ill; what is its name? now a name is needed; can we visit it when it is well?",
+      "stop": "I have no pony. I wish I had one. I am sorry that I said it"
+     },
+     {
+      "who": "Raj",
+      "start": "Raj says that he has read the whole book",
+      "next": "then tell us the end!; he makes one up; somebody else has really read it",
+      "stop": "I have not finished it. I did not want to be the only one"
+     }
+    ]
+   },
+   "materials": "about ten blocks or books",
+   "setup": "lay down one block for the first lie: {start}",
+   "ask": "you ask questions as somebody who believes it | your child plays {who} and has to answer so that the first lie still holds; for each new made-up thing lay one more block on top | some questions and ways out: {next} | stop when it gets hard or funny | ask: how many more did the first one need? who has to remember them all? | now go back: {who} stops and says how it was; take the blocks down | one way: {stop} | ask: at which block would it have been easiest to stop? | say: one can stop at any block",
+   "watch": [
+    {
+     "see": "finds the words to stop",
+     "means": "may see that there is a way back",
+     "next": "ask: what could the other one say that makes it easier?"
+    },
+    {
+     "see": "enjoys making things up",
+     "means": "has a good imagination",
+     "next": "say so; ask: what would be different if we both knew that it is a story?"
+    },
+    {
+     "see": "is afraid of what comes after telling",
+     "means": "that is why people lie",
+     "next": "say: I may be cross for a while, and I will be glad that you told me"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "soft or light things, not stacked above the head | only made-up cases; not a trap for something your child has done"
+  },
+  {
+   "id": "never-or-now-and-then",
+   "can": "both",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "Grandpa knitted a hat. Ida finds it ugly. He asks: do you like it?",
+      "never": "he trusts what I say; I can tell him what is true: you made it for me, and it is warm",
+      "rare": "his joy weighs more than a hat, and nobody is harmed",
+      "third": "say something true and kind"
+     },
+     {
+      "case": "There is a surprise party for Tom on Saturday. Tom asks: what are you doing on Saturday?",
+      "never": "I need not lie: I can say that I will not tell him",
+      "rare": "he will be glad about it himself, and by Saturday he will know",
+      "third": "say: ask me on Sunday"
+     },
+     {
+      "case": "Somebody is furious and wants to hit Ben. He asks: where is Ben?",
+      "never": "I need not answer; I can walk away and get help",
+      "rare": "he has no right to know it, for he wants to do harm; keeping Ben safe weighs more",
+      "third": "say nothing about where Ben is, get away and fetch a grown-up at once; this is not for a child to settle alone"
+     }
+    ]
+   },
+   "materials": "two chairs",
+   "setup": "the case: {case} | one chair is called: never lie; the other one: now and then something weighs more",
+   "ask": "your child sits on one chair and gives its best reason; you sit on the other | then swap chairs and speak for the other side | reasons for never: {never} | reasons for now and then: {rare} | ask: on which point do both chairs agree? (trust matters) | ask: is there a way that needs no lie? | one way: {third} | at the end each says where they would sit today; it may be on neither",
+   "watch": [
+    {
+     "see": "finds a good reason on both chairs",
+     "means": "can speak for a view that is not one’s own",
+     "next": "ask: which reason is the hardest to answer?"
+    },
+    {
+     "see": "says: small lies do not count",
+     "means": "many think so",
+     "next": "ask: how would it be for you if somebody told you one, and you heard of it later?"
+    },
+    {
+     "see": "asks who is right",
+     "means": "would like it settled",
+     "next": "say: people have argued about this for a very long time; which reason is strongest for you?"
+    }
+   ],
+   "safety": "say clearly in the third case: safety first; a child does not face somebody who is furious"
+  },
+  {
+   "id": "when-a-grown-up-asks-for-a-lie",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Nora",
+      "story": "Nora’s arm is blue. The grown-up who hurt her says: Tell them that you fell.",
+      "first": "I did not fall; somebody grabbed me, and I was told to lie about it"
+     },
+     {
+      "who": "Sam",
+      "story": "A coach touches Sam in a way that Sam does not like, and says: If anybody asks, nothing happened.",
+      "first": "something happened at practice; he told me to say that nothing did"
+     },
+     {
+      "who": "Lea",
+      "story": "Lea’s small brother is left alone every night. The grown-ups say: Tell the neighbors that we are at home.",
+      "first": "my brother and I are alone at night; I was told not to say so"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you talk; this is no quiz | tell the story: {story}",
+   "ask": "say: here there is nothing to weigh | say: nobody may ask a child to lie about being hurt, touched or in danger | {who} may tell, whatever was promised, also when it was somebody {who} likes | ask: whom could {who} tell? think of two people in two different places | a first sentence: {first} | say: if {who} has already told the lie, it is not {who}’s fault, and it is not too late | say: if the first grown-up does not help, tell the next one, until somebody does | say: you can always tell me; I will not be angry with you for it",
+   "watch": [
+    {
+     "see": "says: but a promise is a promise",
+     "means": "has learned to keep one’s word",
+     "next": "say: a promise to hide harm does not count"
+    },
+    {
+     "see": "asks what happens to the grown-up",
+     "means": "may be fond of somebody",
+     "next": "say: other grown-ups see to that; {who} did the right thing by telling"
+    },
+    {
+     "see": "goes quiet",
+     "means": "may be thinking, or it may be close",
+     "next": "stay near; say: you can tell me or another grown-up you trust, now or later; it is not your fault"
+    },
+    {
+     "see": "says something that worries you",
+     "means": "needs a calm listener",
+     "next": "stay calm, listen, do not press for details | say: thank you for telling me | if someone may have hurt child or child may be unsafe: say: I believe you, it is not your fault; do not promise to keep it secret; keep child away from the person who may have done it; 911 if there is danger now; if not, report it to local or state child-protection services; to find their number or to talk it over first: Childhelp hotline 1-800-422-4453, call day or night, or text GO to that number; it gives advice and does not take reports; you do not need proof"
+    }
+   ],
+   "safety": "made-up children; never ask: has that happened to you? | if your child tells you something, do not question or test it: listen, believe, act"
+  }
+ ],
+ "left_out": {
+  "which side is right": "open; never scored",
+  "saying a true thing kindly": "friendship-and-good-character has the game",
+  "a surprise or a secret": "feeling-safe-and-trust and personal-boundaries; never a screen game",
+  "has the child lied?": "never asked"
+ },
+ "sources": [
+  "https://plato.stanford.edu/entries/lying-definition/ (opened in part)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3891696 (summary only; the page refused: lies and mistakes)"
+ ],
+ "lines": {
+  "kind": "what is this?",
+  "kind.l": "the speaker knows better and wants to be believed",
+  "kind.m": "it is not true, but the speaker believes it",
+  "kind.p": "nobody there is meant to believe it",
+  "kind.r6": "many call this a white lie, for it is meant kindly; it is still something she knows to be untrue",
+  "kind.r26": "everybody at the table knows that one may bluff in this game",
+  "kind.r28": "all know that one of the three is made up",
+  "pict": "each word of the answer is true or honestly meant. what does the answer do?",
+  "pict.o": "the other one now knows how it is, or knows what is still missing",
+  "pict.h": "the words are true, but the other one will believe something that is not so",
+  "pict.r8": "she says that she is keeping something back, and until when",
+  "pict.r9": "one may keep a feeling to oneself and say so; if somebody hurt him, he can tell a grown-up he trusts",
+  "pict.r14": "he does not know, and he does not act as if he did"
+ }
+}

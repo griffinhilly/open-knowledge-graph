@@ -1,0 +1,527 @@
+{
+ "topic": "multiplication-equal-groups-3rd",
+ "understand": {
+  "equal": "one × gives the total only when all groups have the same number",
+  "rest": "with loose ones, × gives a part and + adds the rest",
+  "know": "before you multiply, ask: is it really the same number each time?",
+  "three": "groups, size and total: when you know two, you can find the third"
+ },
+ "can": {
+  "may-i": {
+   "claim": "recognize",
+   "does": "tells whether one × gives the total of a story"
+  },
+  "sign": {
+   "claim": "transfer",
+   "does": "chooses the sign for a story"
+  },
+  "world": {
+   "claim": "explain",
+   "does": "says what must be the same before × can be trusted"
+  },
+  "three": {
+   "claim": "transfer",
+   "does": "asks and answers three questions about one picture"
+  }
+ },
+ "errors": {
+  "follows-the-word": {
+   "looks": "takes the sign that one word seems to call for",
+   "suggests": "may go by a word and not by what happens",
+   "next": "draw the story, then choose"
+  },
+  "chooses-another-way": {
+   "looks": "takes a sign that does not fit the story",
+   "suggests": "may choose before picturing the story",
+   "next": "ask: will the answer be larger or smaller than the numbers? why?"
+  },
+  "overlooks-a-different-group": {
+   "looks": "says yes though the groups are not the same size",
+   "suggests": "may multiply whenever there are groups",
+   "next": "draw each group; are they all the same?"
+  },
+  "overlooks-the-loose-ones": {
+   "looks": "says yes though some stand outside the groups",
+   "suggests": "may stop reading after the groups",
+   "next": "ask: does your × count everything in the story?"
+  },
+  "does-not-miss-a-number": {
+   "looks": "says yes though a number is not told",
+   "suggests": "may take each for the same number",
+   "next": "ask: which two numbers would you multiply?"
+  },
+  "does-not-see-the-groups": {
+   "looks": "says no though every group has the same number",
+   "suggests": "may look for the word each, or for one short way of saying it",
+   "next": "draw it: how many groups, how many in each?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "may-i-use-times",
+   "can": "may-i",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "may",
+    "groups": {
+     "yes": "yes",
+     "no": "no"
+    },
+    "items": [
+     {
+      "t": "5 vans with 8 seats in each",
+      "g": "yes",
+      "e": {
+       "no": "does-not-see-the-groups"
+      }
+     },
+     {
+      "t": "Each of 6 jars holds 9 shells",
+      "g": "yes",
+      "e": {
+       "no": "does-not-see-the-groups"
+      }
+     },
+     {
+      "t": "7 chairs in row one, 7 in row two, 7 in row three",
+      "g": "yes",
+      "e": {
+       "no": "does-not-see-the-groups"
+      }
+     },
+     {
+      "t": "Leo walks 4 miles on Monday and 4 miles on Tuesday",
+      "g": "yes",
+      "e": {
+       "no": "does-not-see-the-groups"
+      }
+     },
+     {
+      "t": "3 shelves. Every shelf has 12 books",
+      "g": "yes",
+      "e": {
+       "no": "does-not-see-the-groups"
+      }
+     },
+     {
+      "t": "A pack of 6 pens costs 4 dollars. Zoe buys 3 packs. How many pens?",
+      "g": "yes",
+      "e": {
+       "no": "does-not-see-the-groups"
+      }
+     },
+     {
+      "t": "Omar reads 9 pages a day for 5 days",
+      "g": "yes",
+      "e": {
+       "no": "does-not-see-the-groups"
+      }
+     },
+     {
+      "t": "8 beads on one string, 8 on the other string",
+      "g": "yes",
+      "e": {
+       "no": "does-not-see-the-groups"
+      }
+     },
+     {
+      "t": "Four friends pick 7 pears each",
+      "g": "yes",
+      "e": {
+       "no": "does-not-see-the-groups"
+      }
+     },
+     {
+      "t": "2 boxes. 10 crayons are in one box, 10 in the other",
+      "g": "yes",
+      "e": {
+       "no": "does-not-see-the-groups"
+      }
+     },
+     {
+      "t": "Nina swims 6 laps every day for 4 days",
+      "g": "yes",
+      "e": {
+       "no": "does-not-see-the-groups"
+      }
+     },
+     {
+      "t": "9 tables for 4 people each",
+      "g": "yes",
+      "e": {
+       "no": "does-not-see-the-groups"
+      }
+     },
+     {
+      "t": "A tray has 5 rows of 6 muffins",
+      "g": "yes",
+      "e": {
+       "no": "does-not-see-the-groups"
+      }
+     },
+     {
+      "t": "Three bags: 11 nuts here, 11 there, 11 in the last",
+      "g": "yes",
+      "e": {
+       "no": "does-not-see-the-groups"
+      }
+     },
+     {
+      "t": "7 nests with 3 eggs in each",
+      "g": "yes",
+      "e": {
+       "no": "does-not-see-the-groups"
+      }
+     },
+     {
+      "t": "10 teams, all with 5 players",
+      "g": "yes",
+      "e": {
+       "no": "does-not-see-the-groups"
+      }
+     },
+     {
+      "t": "6 pages. 8 stamps fit on each page",
+      "g": "yes",
+      "e": {
+       "no": "does-not-see-the-groups"
+      }
+     },
+     {
+      "t": "One cake needs 4 eggs. Ben bakes 7 cakes. How many eggs?",
+      "g": "yes",
+      "e": {
+       "no": "does-not-see-the-groups"
+      }
+     },
+     {
+      "t": "Boxes with 5, 8 and 6 pens",
+      "g": "no",
+      "w": "uneven",
+      "e": {
+       "yes": "overlooks-a-different-group"
+      }
+     },
+     {
+      "t": "4 bags with 7, 7, 7 and 5 nuts",
+      "g": "no",
+      "w": "uneven",
+      "e": {
+       "yes": "overlooks-a-different-group"
+      }
+     },
+     {
+      "t": "Mia reads 9 pages today and 4 pages tomorrow",
+      "g": "no",
+      "w": "uneven",
+      "e": {
+       "yes": "overlooks-a-different-group"
+      }
+     },
+     {
+      "t": "3 vases with 6, 5 and 8 flowers",
+      "g": "no",
+      "w": "uneven",
+      "e": {
+       "yes": "overlooks-a-different-group"
+      }
+     },
+     {
+      "t": "6 birds in one tree, 11 in the other",
+      "g": "no",
+      "w": "uneven",
+      "e": {
+       "yes": "overlooks-a-different-group"
+      }
+     },
+     {
+      "t": "2 shelves: 12 books on one, 7 on the other",
+      "g": "no",
+      "w": "uneven",
+      "e": {
+       "yes": "overlooks-a-different-group"
+      }
+     },
+     {
+      "t": "6 bags with 4 pears in each, and 3 loose pears",
+      "g": "no",
+      "w": "loose",
+      "e": {
+       "yes": "overlooks-the-loose-ones"
+      }
+     },
+     {
+      "t": "5 rows of 8 chairs, and 2 chairs by the door",
+      "g": "no",
+      "w": "loose",
+      "e": {
+       "yes": "overlooks-the-loose-ones"
+      }
+     },
+     {
+      "t": "7 full boxes of 6 eggs, and 5 eggs in a bowl",
+      "g": "no",
+      "w": "loose",
+      "e": {
+       "yes": "overlooks-the-loose-ones"
+      }
+     },
+     {
+      "t": "4 friends have 9 stamps each, and Kim has only 2",
+      "g": "no",
+      "w": "loose",
+      "e": {
+       "yes": "overlooks-the-loose-ones"
+      }
+     },
+     {
+      "t": "3 packs of 10 cards, but 4 cards are lost",
+      "g": "no",
+      "w": "loose",
+      "e": {
+       "yes": "overlooks-the-loose-ones"
+      }
+     },
+     {
+      "t": "8 vans with 6 people in each, and one car with 2",
+      "g": "no",
+      "w": "loose",
+      "e": {
+       "yes": "overlooks-the-loose-ones"
+      }
+     },
+     {
+      "t": "5 bags. Each bag has some apples",
+      "g": "no",
+      "w": "told",
+      "e": {
+       "yes": "does-not-miss-a-number"
+      }
+     },
+     {
+      "t": "Each child has 6 stickers. Some children are here",
+      "g": "no",
+      "w": "told",
+      "e": {
+       "yes": "does-not-miss-a-number"
+      }
+     },
+     {
+      "t": "8 buses full of people",
+      "g": "no",
+      "w": "told",
+      "e": {
+       "yes": "does-not-miss-a-number"
+      }
+     },
+     {
+      "t": "Some jars hold 7 beads each",
+      "g": "no",
+      "w": "told",
+      "e": {
+       "yes": "does-not-miss-a-number"
+      }
+     },
+     {
+      "t": "Every shelf has 9 books. There are many shelves",
+      "g": "no",
+      "w": "told",
+      "e": {
+       "yes": "does-not-miss-a-number"
+      }
+     },
+     {
+      "t": "4 families, each with some children",
+      "g": "no",
+      "w": "told",
+      "e": {
+       "yes": "does-not-miss-a-number"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "which-sign-fits",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "whichSum",
+   "params": {
+    "ops": [
+     "×",
+     "+",
+     "−",
+     "÷"
+    ],
+    "small": [
+     3,
+     9
+    ],
+    "max": 72,
+    "only": [
+     "in-each",
+     "every-day",
+     "join",
+     "more-than",
+     "left",
+     "share",
+     "fill-boxes"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "is-it-the-same-each-time",
+   "can": "world",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "how many wheels are on 6 cars?",
+      "a": "yes: a car has 4 wheels on the road, so 6 × 4 = 24",
+      "c": "a spare wheel in the trunk: say whether you count it"
+     },
+     {
+      "q": "how many people live in 6 apartments?",
+      "a": "no: homes have different numbers of people; you would have to ask at each one and add",
+      "c": "if you were told that 3 live in each: 6 × 3 = 18"
+     },
+     {
+      "q": "how many days are in 5 weeks?",
+      "a": "yes: every week has 7 days, so 5 × 7 = 35",
+      "c": "a week begun in the middle is still 7 days long"
+     },
+     {
+      "q": "how many days are in 3 months?",
+      "a": "no: months have 28, 29, 30 or 31 days; you add, for example 31 + 30 + 31 = 92",
+      "c": "3 × 30 = 90 is only about right"
+     },
+     {
+      "q": "how many words are on 4 pages of a book?",
+      "a": "no: pages hold different numbers of words",
+      "c": "for about how many, count one page and multiply by 4"
+     },
+     {
+      "q": "how many eggs are in 4 full cartons of a dozen?",
+      "a": "yes: a dozen is always 12, so 4 × 12 = 48",
+      "c": "an opened carton would spoil it"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "nothing to set up",
+   "ask": "ask: {q} can you find it with one ×? | then: what would have to be the same each time? how sure are you that it is? | answer: {a} | good to know: {c}",
+   "watch": [
+    {
+     "see": "says what must be the same, and whether it is",
+     "means": "may ask the question that × needs",
+     "next": "your child finds one thing where × works and one where it does not"
+    },
+    {
+     "see": "multiplies without asking",
+     "means": "may use × whenever there are several of something",
+     "next": "ask: and if one of them were different?"
+    },
+    {
+     "see": "finds a case that you did not think of",
+     "means": "good thinking",
+     "next": "ask: does that change the answer, or only this one case?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-picture-three-questions",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": 4,
+      "n": 6,
+      "c": "bags",
+      "x": "apples",
+      "ans": "cover the total: 4 bags, 6 apples in each, how many apples? 4 × 6 = 24 | cover the 4: 24 apples, 6 in each bag, how many bags? 24 ÷ 6 = 4 | cover the 6: 24 apples in 4 bags, how many in each? 24 ÷ 4 = 6"
+     },
+     {
+      "g": 3,
+      "n": 8,
+      "c": "vans",
+      "x": "people",
+      "ans": "cover the total: 3 vans, 8 people in each, how many people? 3 × 8 = 24 | cover the 3: 24 people, 8 in each van, how many vans? 24 ÷ 8 = 3 | cover the 8: 24 people in 3 vans, how many in each? 24 ÷ 3 = 8"
+     },
+     {
+      "g": 5,
+      "n": 7,
+      "c": "vases",
+      "x": "flowers",
+      "ans": "cover the total: 5 vases, 7 flowers in each, how many flowers? 5 × 7 = 35 | cover the 5: 35 flowers, 7 in each vase, how many vases? 35 ÷ 7 = 5 | cover the 7: 35 flowers in 5 vases, how many in each? 35 ÷ 5 = 7"
+     },
+     {
+      "g": 6,
+      "n": 5,
+      "c": "crates",
+      "x": "melons",
+      "ans": "cover the total: 6 crates, 5 melons in each, how many melons? 6 × 5 = 30 | cover the 6: 30 melons, 5 in each crate, how many crates? 30 ÷ 5 = 6 | cover the 5: 30 melons in 6 crates, how many in each? 30 ÷ 6 = 5"
+     }
+    ]
+   },
+   "materials": "paper and pencil | your hand to cover a number",
+   "setup": "your child draws {g} {c} with {n} {x} in each | under it write the three numbers: how many {c}, how many in each, how many altogether",
+   "ask": "say: I cover one number | ask: tell me the story and the question that finds it again | do it for all three numbers | ask: which of them did you multiply for? | answer: {ans}",
+   "watch": [
+    {
+     "see": "tells three questions that fit the same picture",
+     "means": "may see how × and ÷ belong together",
+     "next": "ask: which two numbers must you always know?"
+    },
+    {
+     "see": "tells the same question each time",
+     "means": "may think of the total only",
+     "next": "cover another number: ask what someone would have to find out now"
+    },
+    {
+     "see": "says ? × {n} for a hidden number",
+     "means": "right | a times with a gap says the same as ÷",
+     "next": "show how it is written with ÷"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what each number stands for": "multiplication-equal-groups-2nd",
+  "evening out groups": "division-equal-sharing-2nd",
+  "× for a part of a sum": "multiplication-introduction-equal-groups"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/media/ibwedpdp/pska-mult-q4.pdf",
+  "https://www.ncetm.org.uk/media/gplnzed3/pska-mult-q6.pdf"
+ ],
+ "lines": {
+  "may": "You want the total. Can one × give it? You may count the groups yourself.",
+  "may.yes": "every group has the same number and nothing stands outside: number of groups × number in each",
+  "may.no": "one × does not count everything here",
+  "may.uneven": "the groups are not the same size, so you have to add them",
+  "may.loose": "× counts the full groups only; some must still be added or taken away",
+  "may.told": "you need how many groups and how many in each; one of the two is not told"
+ }
+}

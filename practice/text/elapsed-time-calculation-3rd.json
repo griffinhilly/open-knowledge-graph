@@ -1,0 +1,121 @@
+{
+ "title": "Time over the full hour",
+ "intro": "Your child is learning to find how long something takes when a full hour lies between. The way is to stop at the full hour, because an hour is full at 60 minutes, not at 100.",
+ "errors": {
+  "reads-the-end-time": {
+   "means": "Your child may be taking when it ends for how long it takes.",
+   "next": "Ask, \"How much of that had gone by before the start?\""
+  },
+  "one-step-off": {
+   "means": "Your child may be counting the starting mark, or losing a step.",
+   "next": "Stand on the start and say nothing. Count only when you hop."
+  },
+  "wrong-hour": {
+   "means": "Your child may not notice whether the full hour was passed.",
+   "next": "Ask, \"Did the long hand go past the 12?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may be adding because two numbers are there.",
+   "next": "Ask, \"Was the start before or after this time?\""
+  },
+  "counts-an-hour-as-100": {
+   "means": "Your child may be treating a time like a plain number.",
+   "next": "Go to the full hour first. Ask, \"How many minutes are left to it?\""
+  },
+  "looks-at-minutes-only": {
+   "means": "Your child may be leaving out that the hour has changed.",
+   "next": "Draw a line: start, full hour, end."
+  },
+  "takes-the-smaller-from-the-larger": {
+   "means": "Your child may be working with plain numbers.",
+   "next": "Go to the full hour first, then add the rest."
+  },
+  "does-not-work-out-both": {
+   "means": "Your child may be going by the clock times, or working out only one ride.",
+   "next": "Write the minutes beside each ride, then compare."
+  }
+ },
+ "tasks": {
+  "over-the-full-hour": {
+   "title": "Over the full hour",
+   "about": "This checks whether your child can find the minutes between two times on both sides of a full hour."
+  },
+  "when-must-it-start": {
+   "title": "When must it start?",
+   "about": "This checks whether your child can go back over the full hour to find a start."
+  },
+  "which-ride-takes-longer": {
+   "title": "Which ride takes longer?",
+   "about": "This checks whether your child can compare two rides in a timetable."
+  },
+  "read-the-timetable": {
+   "title": "Read the timetable",
+   "materials": "Paper and a pencil.",
+   "setup": "Write this timetable: {t} All the buses go from the park to the lake.",
+   "say": "Ask, \"Which bus has the shortest ride?\" Then say, \"You must be at the lake by {by}. Which is the last bus you can take?\" Ask, \"How did you find the minutes?\" Answer: {a}. The last one in time is {l}.",
+   "watch": [
+    {
+     "see": "Stops at the full hour for each bus.",
+     "means": "Your child has a way that holds.",
+     "next": "Ask, \"What if bus 2 is ten minutes late?\""
+    },
+    {
+     "see": "Chooses the bus that gets there first as the shortest.",
+     "means": "Your child may be mixing up early and short.",
+     "next": "Ask, \"When did that one leave?\""
+    },
+    {
+     "see": "Chooses the bus with the smaller numbers.",
+     "means": "Your child may be comparing times, not lengths.",
+     "next": "Write the minutes beside each bus."
+    },
+    {
+     "see": "Looks only at when the buses leave for the second question.",
+     "means": "Your child may not see which column is needed.",
+     "next": "Ask, \"Which number tells when it gets there?\""
+    }
+   ],
+   "values": {
+    "bus 1: 9:40 to 10:25 | bus 2: 9:55 to 10:30 | bus 3: 10:20 to 11:10": "bus 1: 9:40 to 10:25; bus 2: 9:55 to 10:30; bus 3: 10:20 to 11:10.",
+    "bus 1: 1:35 to 2:20 | bus 2: 1:50 to 2:25 | bus 3: 2:10 to 2:35": "bus 1: 1:35 to 2:20; bus 2: 1:50 to 2:25; bus 3: 2:10 to 2:35.",
+    "bus 1: 3:45 to 4:30 | bus 2: 4:05 to 4:35 | bus 3: 4:20 to 5:10": "bus 1: 3:45 to 4:30; bus 2: 4:05 to 4:35; bus 3: 4:20 to 5:10."
+   },
+   "safety": "This needs only pencil and paper."
+  },
+  "always-forty-too-many": {
+   "title": "Forty too many",
+   "materials": "Paper, a pencil and a calculator.",
+   "setup": "Write: from {s} to {e}. Say, \"A calculator knows no clocks. It does {p}.\"",
+   "say": "Ask, \"How long is it really? Use a line and stop at the full hour.\" Then ask, \"The last two digits say {r}, the clock says {k}. How much too many?\" Ask, \"Why just that many? Try two rides of your own, each shorter than an hour, with a full hour in between.\" Answer: {a}. It is 40 too many, because the calculator fills an hour with 100, the clock with 60.",
+   "watch": [
+    {
+     "see": "Explains the 40 by 100 and 60.",
+     "means": "Your child may see how an hour is built.",
+     "next": "Ask, \"When does the calculator get it right?\""
+    },
+    {
+     "see": "Finds the 40 but not the reason.",
+     "means": "Your child has seen the pattern; the reason is harder.",
+     "next": "Ask, \"After how many minutes does a new hour begin? And for the calculator?\""
+    },
+    {
+     "see": "Trusts the calculator.",
+     "means": "Your child may be taking a time for a plain number.",
+     "next": "Ask, \"Can a clock ever show that many minutes?\""
+    },
+    {
+     "see": "Picks times that stay in one hour, and it fits.",
+     "means": "That is right: then no full hour is passed.",
+     "next": "Say, \"Now choose an end after the full hour.\""
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  }
+ },
+ "lines": {
+  "ride": "Two rides on the same day: which one takes longer? Tap one. Then tap the check mark.",
+  "ride.a": "Work out both. If a full hour lies between, stop there first. Ride A has more minutes.",
+  "ride.b": "Work out both. If a full hour lies between, stop there first. Ride B has more minutes.",
+  "ride.s": "Work out both. If a full hour lies between, stop there first. They have the same number of minutes."
+ }
+}

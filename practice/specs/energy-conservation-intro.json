@@ -1,0 +1,960 @@
+{
+ "topic": "energy-conservation-intro",
+ "understand": {
+  "rule": "energy is never made and never lost; it changes its form or its place",
+  "count": "add up all that comes out and all that stays: it equals what went in",
+  "less": "a ball, a swing or a marble that is only let go never comes higher than it began; a part has become warmth and sound",
+  "hide": "when energy seems gone, look for a bit of warmth spread over many things",
+  "machine": "no machine runs for ever while giving out energy: nothing would replace what leaves",
+  "words": "saving energy at home is another idea: we save fuel and power that are easy to use, since spread-out warmth is not"
+ },
+ "can": {
+  "check": {
+   "claim": "explain",
+   "does": "checks claims against the rule"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out the part that became warmth"
+  },
+  "find": {
+   "claim": "explain",
+   "does": "finds the energy that seems lost"
+  },
+  "bank": {
+   "claim": "produce",
+   "does": "keeps account of energy in a story"
+  },
+  "swing": {
+   "claim": "transfer",
+   "does": "tests that a swing never rises above its start"
+  }
+ },
+ "errors": {
+  "less-is-lost": {
+   "looks": "thinks a lower bounce breaks the rule",
+   "suggests": "less height looks like less energy",
+   "next": "ask: what else did the bounce make? listen!"
+  },
+  "loses-count": {
+   "looks": "calls a correct sum impossible",
+   "suggests": "a slip in adding",
+   "next": "add the parts once more, with a finger on each"
+  },
+  "more-out-than-in": {
+   "looks": "accepts that more comes out than went in",
+   "suggests": "the numbers were perhaps not added",
+   "next": "ask: where would the extra come from?"
+  },
+  "some-just-vanished": {
+   "looks": "accepts that some energy is missing",
+   "suggests": "used up is what people say",
+   "next": "ask: how much went in, how much came out? where is the rest?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and work it out again, slowly"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "runs-for-ever": {
+   "looks": "believes in a machine that never stops",
+   "suggests": "a clever drawing can look right",
+   "next": "ask: does it rub anywhere? does it make a sound?"
+  },
+  "energy-is-made": {
+   "looks": "thinks power plants or batteries make energy",
+   "suggests": "people talk like that",
+   "next": "ask: what goes into the power plant?"
+  },
+  "two-meanings": {
+   "looks": "takes the rule for the advice to switch lamps off",
+   "suggests": "the same word is used for both",
+   "next": "ask: does the rule tell what is, or what we ought to do?"
+  }
+ },
+ "lines": {
+  "can": "nobody pushes, nothing else goes in, and nothing stays inside a device. can this be true?",
+  "can.y": "nothing is made and nothing is missing",
+  "can.n": "energy cannot come from nothing, and it cannot vanish",
+  "can.down": "it comes back less high: the rest became warmth and a little sound",
+  "can.up": "it cannot come higher than it began: nobody gave it more energy",
+  "can.sum": "the parts add up to just what went in",
+  "can.more": "the parts add up to more than went in",
+  "can.less": "the parts add up to less than went in, and nothing stayed inside",
+  "rst": "all the rest leaves as warmth. how much is that?",
+  "rst.why": "take away what you know from what went in: the parts must add up",
+  "gon.stop": "where is its energy now?",
+  "gon.stop.why": "rubbing turned motion into a little warmth",
+  "gon.ever": "what do you say?",
+  "gon.ever.why": "the lamp takes energy out, and nothing puts any in",
+  "gon.plant": "what would be more exact?",
+  "gon.plant.why": "fuel, wind, falling water or sunlight goes in, electrical energy comes out",
+  "gon.save": "what is the poster about?",
+  "gon.save.why": "the amount stays the same, but spread-out warmth cannot run a lamp again",
+  "gon.hill": "how high may the second hill be?",
+  "gon.hill.why": "rubbing and air take a part, so it cannot get as high again",
+  "gon.top": "where is its energy of motion?",
+  "gon.top.why": "on the way down it turns into motion again",
+  "gon.putty": "where did its energy go?",
+  "gon.putty.why": "the dough was squashed, and that warms it a tiny bit",
+  "gon.batt": "what about the energy it had?",
+  "gon.batt.why": "all of it is somewhere, but too spread out to use",
+  "gon.bounce": "what is true for the low one?",
+  "gon.bounce.why": "each time the parts add up; only the shares differ",
+  "gon.pend": "how far does it come back?",
+  "gon.pend.why": "it cannot come higher than it began"
+ },
+ "tasks": [
+  {
+   "id": "can-that-be-true",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "groups": {
+     "y": "yes, it can",
+     "n": "no, it cannot"
+    },
+    "items": [
+     {
+      "t": "A ball drops from 4 feet and bounces to 3 feet",
+      "g": "y",
+      "e": {
+       "n": "less-is-lost"
+      },
+      "w": "down"
+     },
+     {
+      "t": "A ball drops from 6 feet and bounces to 4 feet",
+      "g": "y",
+      "e": {
+       "n": "less-is-lost"
+      },
+      "w": "down"
+     },
+     {
+      "t": "A ball drops from 5 feet and bounces to 2 feet",
+      "g": "y",
+      "e": {
+       "n": "less-is-lost"
+      },
+      "w": "down"
+     },
+     {
+      "t": "A ball drops from 3 feet and bounces to 2 feet",
+      "g": "y",
+      "e": {
+       "n": "less-is-lost"
+      },
+      "w": "down"
+     },
+     {
+      "t": "A ball drops from 8 feet and bounces to 5 feet",
+      "g": "y",
+      "e": {
+       "n": "less-is-lost"
+      },
+      "w": "down"
+     },
+     {
+      "t": "A swing starts at 5 feet and reaches 4 feet",
+      "g": "y",
+      "e": {
+       "n": "less-is-lost"
+      },
+      "w": "down"
+     },
+     {
+      "t": "A swing starts at 6 feet and reaches 5 feet",
+      "g": "y",
+      "e": {
+       "n": "less-is-lost"
+      },
+      "w": "down"
+     },
+     {
+      "t": "A swing starts at 4 feet and reaches 3 feet",
+      "g": "y",
+      "e": {
+       "n": "less-is-lost"
+      },
+      "w": "down"
+     },
+     {
+      "t": "Marble in a bowl: starts 6 inches up, reaches 5 inches",
+      "g": "y",
+      "e": {
+       "n": "less-is-lost"
+      },
+      "w": "down"
+     },
+     {
+      "t": "Marble in a bowl: starts 8 inches up, reaches 6 inches",
+      "g": "y",
+      "e": {
+       "n": "less-is-lost"
+      },
+      "w": "down"
+     },
+     {
+      "t": "Marble in a bowl: starts 5 inches up, reaches 4 inches",
+      "g": "y",
+      "e": {
+       "n": "less-is-lost"
+      },
+      "w": "down"
+     },
+     {
+      "t": "Lamp: 10 units in; out come 3 as light, 7 as warmth",
+      "g": "y",
+      "e": {
+       "n": "loses-count"
+      },
+      "w": "sum"
+     },
+     {
+      "t": "Lamp: 20 units in; out come 6 as light, 14 as warmth",
+      "g": "y",
+      "e": {
+       "n": "loses-count"
+      },
+      "w": "sum"
+     },
+     {
+      "t": "Lamp: 50 units in; out come 20 as light, 30 as warmth",
+      "g": "y",
+      "e": {
+       "n": "loses-count"
+      },
+      "w": "sum"
+     },
+     {
+      "t": "Motor: 50 units in; out come 40 as motion, 10 as warmth",
+      "g": "y",
+      "e": {
+       "n": "loses-count"
+      },
+      "w": "sum"
+     },
+     {
+      "t": "Motor: 30 units in; out come 24 as motion, 6 as warmth",
+      "g": "y",
+      "e": {
+       "n": "loses-count"
+      },
+      "w": "sum"
+     },
+     {
+      "t": "Motor: 80 units in; out come 60 as motion, 20 as warmth",
+      "g": "y",
+      "e": {
+       "n": "loses-count"
+      },
+      "w": "sum"
+     },
+     {
+      "t": "Radio: 12 units in; out come 2 as sound, 10 as warmth",
+      "g": "y",
+      "e": {
+       "n": "loses-count"
+      },
+      "w": "sum"
+     },
+     {
+      "t": "Radio: 15 units in; out come 3 as sound, 12 as warmth",
+      "g": "y",
+      "e": {
+       "n": "loses-count"
+      },
+      "w": "sum"
+     },
+     {
+      "t": "Radio: 40 units in; out come 5 as sound, 35 as warmth",
+      "g": "y",
+      "e": {
+       "n": "loses-count"
+      },
+      "w": "sum"
+     },
+     {
+      "t": "A ball drops from 3 feet and bounces to 4 feet",
+      "g": "n",
+      "e": {
+       "y": "more-out-than-in"
+      },
+      "w": "up"
+     },
+     {
+      "t": "A ball drops from 4 feet and bounces to 5 feet",
+      "g": "n",
+      "e": {
+       "y": "more-out-than-in"
+      },
+      "w": "up"
+     },
+     {
+      "t": "A ball drops from 6 feet and bounces to 8 feet",
+      "g": "n",
+      "e": {
+       "y": "more-out-than-in"
+      },
+      "w": "up"
+     },
+     {
+      "t": "A ball drops from 2 feet and bounces to 3 feet",
+      "g": "n",
+      "e": {
+       "y": "more-out-than-in"
+      },
+      "w": "up"
+     },
+     {
+      "t": "A ball drops from 5 feet and bounces to 7 feet",
+      "g": "n",
+      "e": {
+       "y": "more-out-than-in"
+      },
+      "w": "up"
+     },
+     {
+      "t": "A swing starts at 4 feet and reaches 5 feet",
+      "g": "n",
+      "e": {
+       "y": "more-out-than-in"
+      },
+      "w": "up"
+     },
+     {
+      "t": "A swing starts at 3 feet and reaches 4 feet",
+      "g": "n",
+      "e": {
+       "y": "more-out-than-in"
+      },
+      "w": "up"
+     },
+     {
+      "t": "A swing starts at 5 feet and reaches 6 feet",
+      "g": "n",
+      "e": {
+       "y": "more-out-than-in"
+      },
+      "w": "up"
+     },
+     {
+      "t": "Marble in a bowl: starts 4 inches up, reaches 6 inches",
+      "g": "n",
+      "e": {
+       "y": "more-out-than-in"
+      },
+      "w": "up"
+     },
+     {
+      "t": "Marble in a bowl: starts 5 inches up, reaches 8 inches",
+      "g": "n",
+      "e": {
+       "y": "more-out-than-in"
+      },
+      "w": "up"
+     },
+     {
+      "t": "Marble in a bowl: starts 3 inches up, reaches 5 inches",
+      "g": "n",
+      "e": {
+       "y": "more-out-than-in"
+      },
+      "w": "up"
+     },
+     {
+      "t": "Lamp: 10 units in; out come 4 as light, 9 as warmth",
+      "g": "n",
+      "e": {
+       "y": "more-out-than-in"
+      },
+      "w": "more"
+     },
+     {
+      "t": "Lamp: 20 units in; out come 12 as light, 15 as warmth",
+      "g": "n",
+      "e": {
+       "y": "more-out-than-in"
+      },
+      "w": "more"
+     },
+     {
+      "t": "Lamp: 10 units in; out come 3 as light, 5 as warmth",
+      "g": "n",
+      "e": {
+       "y": "some-just-vanished"
+      },
+      "w": "less"
+     },
+     {
+      "t": "Lamp: 30 units in; out come 10 as light, 8 as warmth",
+      "g": "n",
+      "e": {
+       "y": "some-just-vanished"
+      },
+      "w": "less"
+     },
+     {
+      "t": "Motor: 40 units in; out come 35 as motion, 15 as warmth",
+      "g": "n",
+      "e": {
+       "y": "more-out-than-in"
+      },
+      "w": "more"
+     },
+     {
+      "t": "Motor: 60 units in; out come 50 as motion, 25 as warmth",
+      "g": "n",
+      "e": {
+       "y": "more-out-than-in"
+      },
+      "w": "more"
+     },
+     {
+      "t": "Motor: 50 units in; out come 30 as motion, 10 as warmth",
+      "g": "n",
+      "e": {
+       "y": "some-just-vanished"
+      },
+      "w": "less"
+     },
+     {
+      "t": "Motor: 90 units in; out come 60 as motion, 20 as warmth",
+      "g": "n",
+      "e": {
+       "y": "some-just-vanished"
+      },
+      "w": "less"
+     },
+     {
+      "t": "Radio: 12 units in; out come 6 as sound, 11 as warmth",
+      "g": "n",
+      "e": {
+       "y": "more-out-than-in"
+      },
+      "w": "more"
+     },
+     {
+      "t": "Radio: 20 units in; out come 8 as sound, 17 as warmth",
+      "g": "n",
+      "e": {
+       "y": "more-out-than-in"
+      },
+      "w": "more"
+     },
+     {
+      "t": "Radio: 12 units in; out come 2 as sound, 6 as warmth",
+      "g": "n",
+      "e": {
+       "y": "some-just-vanished"
+      },
+      "w": "less"
+     },
+     {
+      "t": "Radio: 25 units in; out come 5 as sound, 15 as warmth",
+      "g": "n",
+      "e": {
+       "y": "some-just-vanished"
+      },
+      "w": "less"
+     }
+    ],
+    "ask": "can"
+   },
+   "items": 10
+  },
+  {
+   "id": "where-is-the-rest",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "rst",
+    "pairs": [
+     {
+      "q": "100 units go in. 30 leave as light, 10 as sound.",
+      "a": "60 units",
+      "near": [
+       "40 units",
+       "65 units"
+      ]
+     },
+     {
+      "q": "100 units go in. 20 leave as motion, 15 as sound.",
+      "a": "65 units",
+      "near": [
+       "35 units",
+       "60 units"
+      ]
+     },
+     {
+      "q": "100 units go in. 45 leave as motion, 5 as light.",
+      "a": "50 units",
+      "near": [
+       "55 units",
+       "60 units"
+      ]
+     },
+     {
+      "q": "100 units go in. 25 leave as light, 25 as motion.",
+      "a": "50 units",
+      "near": [
+       "55 units",
+       "60 units"
+      ]
+     },
+     {
+      "q": "80 units go in. 30 leave as motion, 10 as sound.",
+      "a": "40 units",
+      "near": [
+       "50 units",
+       "35 units"
+      ]
+     },
+     {
+      "q": "80 units go in. 20 leave as light, 5 as sound.",
+      "a": "55 units",
+      "near": [
+       "25 units",
+       "50 units"
+      ]
+     },
+     {
+      "q": "80 units go in. 35 leave as motion, 25 as light.",
+      "a": "20 units",
+      "near": [
+       "60 units",
+       "25 units"
+      ]
+     },
+     {
+      "q": "60 units go in. 20 leave as light, 10 as sound.",
+      "a": "30 units",
+      "near": [
+       "40 units",
+       "25 units"
+      ]
+     },
+     {
+      "q": "60 units go in. 25 leave as motion, 5 as sound.",
+      "a": "30 units",
+      "near": [
+       "35 units",
+       "40 units"
+      ]
+     },
+     {
+      "q": "60 units go in. 15 leave as light, 25 as motion.",
+      "a": "20 units",
+      "near": [
+       "40 units",
+       "15 units"
+      ]
+     },
+     {
+      "q": "50 units go in. 15 leave as light, 5 as sound.",
+      "a": "30 units",
+      "near": [
+       "20 units",
+       "25 units"
+      ]
+     },
+     {
+      "q": "50 units go in. 20 leave as motion, 15 as light.",
+      "a": "15 units",
+      "near": [
+       "35 units",
+       "20 units"
+      ]
+     },
+     {
+      "q": "50 units go in. 25 leave as motion, 20 as sound.",
+      "a": "5 units",
+      "near": [
+       "25 units",
+       "10 units"
+      ]
+     },
+     {
+      "q": "90 units go in. 40 leave as motion, 10 as sound.",
+      "a": "40 units",
+      "near": [
+       "50 units",
+       "35 units"
+      ]
+     },
+     {
+      "q": "90 units go in. 35 leave as light, 20 as motion.",
+      "a": "35 units",
+      "near": [
+       "55 units",
+       "30 units"
+      ]
+     },
+     {
+      "q": "90 units go in. 45 leave as motion, 30 as light.",
+      "a": "15 units",
+      "near": [
+       "60 units",
+       "20 units"
+      ]
+     },
+     {
+      "q": "70 units go in. 30 leave as motion, 5 as sound.",
+      "a": "35 units",
+      "near": [
+       "40 units",
+       "30 units"
+      ]
+     },
+     {
+      "q": "70 units go in. 25 leave as light, 15 as motion.",
+      "a": "30 units",
+      "near": [
+       "40 units",
+       "35 units"
+      ]
+     },
+     {
+      "q": "70 units go in. 40 leave as motion, 20 as sound.",
+      "a": "10 units",
+      "near": [
+       "60 units",
+       "5 units"
+      ]
+     },
+     {
+      "q": "40 units go in. 10 leave as light, 5 as sound.",
+      "a": "25 units",
+      "near": [
+       "15 units",
+       "20 units"
+      ]
+     },
+     {
+      "q": "40 units go in. 15 leave as motion, 15 as light.",
+      "a": "10 units",
+      "near": [
+       "30 units",
+       "15 units"
+      ]
+     },
+     {
+      "q": "40 units go in. 20 leave as motion, 10 as sound.",
+      "a": "10 units",
+      "near": [
+       "30 units",
+       "5 units"
+      ]
+     },
+     {
+      "q": "120 units go in. 60 leave as motion, 20 as sound.",
+      "a": "40 units",
+      "near": [
+       "60 units",
+       "50 units"
+      ]
+     },
+     {
+      "q": "120 units go in. 45 leave as light, 25 as motion.",
+      "a": "50 units",
+      "near": [
+       "40 units",
+       "35 units"
+      ]
+     },
+     {
+      "q": "120 units go in. 70 leave as motion, 15 as sound.",
+      "a": "35 units",
+      "near": [
+       "50 units",
+       "30 units"
+      ]
+     },
+     {
+      "q": "200 units go in. 80 leave as motion, 20 as sound.",
+      "a": "100 units",
+      "near": [
+       "65 units",
+       "60 units"
+      ]
+     },
+     {
+      "q": "200 units go in. 90 leave as motion, 60 as light.",
+      "a": "50 units",
+      "near": [
+       "40 units",
+       "35 units"
+      ]
+     },
+     {
+      "q": "200 units go in. 50 leave as light, 25 as sound.",
+      "a": "125 units",
+      "near": [
+       "100 units",
+       "65 units"
+      ]
+     },
+     {
+      "q": "150 units go in. 60 leave as motion, 30 as light.",
+      "a": "60 units",
+      "near": [
+       "55 units",
+       "50 units"
+      ]
+     },
+     {
+      "q": "150 units go in. 75 leave as motion, 20 as sound.",
+      "a": "55 units",
+      "near": [
+       "50 units",
+       "40 units"
+      ]
+     },
+     {
+      "q": "30 units go in. 10 leave as light, 5 as sound.",
+      "a": "15 units",
+      "near": [
+       "20 units",
+       "25 units"
+      ]
+     },
+     {
+      "q": "30 units go in. 8 leave as motion, 2 as sound.",
+      "a": "20 units",
+      "near": [
+       "10 units",
+       "25 units"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "gone-or-changed",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "gon",
+    "items": [
+     {
+      "id": "stop",
+      "show": "A toy car rolls over the floor and stops.",
+      "a": "In slightly warmer wheels and floor",
+      "no": {
+       "It was used up on the way": "some-just-vanished",
+       "Inside the car, waiting for the next push": "some-just-vanished"
+      }
+     },
+     {
+      "id": "ever",
+      "show": "A drawing shows a wheel that turns by itself for ever and lights a lamp as well.",
+      "a": "It cannot work, whoever builds it",
+      "no": {
+       "It works once somebody has pushed it hard": "runs-for-ever",
+       "It works if it is oiled well": "runs-for-ever"
+      }
+     },
+     {
+      "id": "plant",
+      "show": "Ada says: a power plant makes energy.",
+      "a": "It changes energy into another form",
+      "no": {
+       "It makes energy out of machines and wires": "energy-is-made",
+       "It makes energy only at night": "energy-is-made"
+      }
+     },
+     {
+      "id": "save",
+      "show": "A poster says: Save energy, switch off the lamp! Bo says: but energy is never lost.",
+      "a": "Power that is easy to put to use",
+      "no": {
+       "It is wrong, so lamps may stay on": "two-meanings",
+       "The rule that energy never gets lost": "two-meanings"
+      }
+     },
+     {
+      "id": "hill",
+      "show": "The first hill of a coaster is 100 feet high. The cars are only pulled up at the start.",
+      "a": "Only lower than 100 feet",
+      "no": {
+       "Just 100 feet or a bit more": "runs-for-ever",
+       "Any height, since the cars are fast": "more-out-than-in"
+      }
+     },
+     {
+      "id": "top",
+      "show": "A ball is thrown up. At the very top it stands still for a moment.",
+      "a": "It is stored, as the ball is high up",
+      "no": {
+       "It is gone, and gravity makes new energy": "energy-is-made",
+       "It went back into the hand": "some-just-vanished"
+      }
+     },
+     {
+      "id": "putty",
+      "show": "A lump of dough falls on the floor and does not bounce at all.",
+      "a": "Into bending and warming the dough",
+      "no": {
+       "Nowhere, soft things have none": "some-just-vanished",
+       "Into the ground, where it vanishes": "some-just-vanished"
+      }
+     },
+     {
+      "id": "batt",
+      "show": "A battery has run a toy all day. Now it is empty.",
+      "a": "It is spread out as warmth and sound",
+      "no": {
+       "It is all gone from the world": "some-just-vanished",
+       "It is still there but asleep": "some-just-vanished"
+      }
+     },
+     {
+      "id": "bounce",
+      "show": "Two balls drop from the same height. One bounces high, one low.",
+      "a": "More of its energy became warmth",
+      "no": {
+       "It had no energy at the start": "less-is-lost",
+       "It destroyed more of its energy": "some-just-vanished"
+      }
+     },
+     {
+      "id": "pend",
+      "show": "A weight on a string is let go at a line drawn on the wall. Nobody pushes it.",
+      "a": "Not quite to the line",
+      "no": {
+       "A bit past the line": "more-out-than-in",
+       "Each time a little closer to the line": "runs-for-ever"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-bank-of-twenty-slips",
+   "can": "bank",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "a ball is let go, falls, bounces half as high, falls, and in the end lies still",
+      "ans": "20 at height; 20 motion; then about 10 at height and 10 warmth; at last 20 warmth"
+     },
+     {
+      "story": "you eat, run up a hill, sit down there, and roll down on a sled that stops at the bottom",
+      "ans": "20 food; on the hill some at height, most warmth of the body; then motion; at last 20 warmth"
+     },
+     {
+      "story": "a crank lamp is turned for a minute, shines for a while and goes dark",
+      "ans": "20 motion of the hand; some stored in the battery, some warmth; light and warmth; at last 20 warmth"
+     }
+    ]
+   },
+   "materials": "twenty equal paper slips: one slip is one unit of energy | a sheet with six fields: food or battery, height, motion, light, sound, warmth",
+   "setup": "all twenty slips lie in the first field of the story | the story: {story}",
+   "ask": "you tell the story slowly; at each step your child moves slips from field to field | rule: no slip leaves the sheet and none is added | after each step your child counts aloud: is it still twenty? | the shares are a guess; only the total must be right | one way: {ans} | ask: which field only ever gets fuller? warmth | ask: why can the warmth not run the story again?",
+   "watch": [
+    {
+     "see": "moves a few slips to warmth at each step without being told",
+     "means": "sees the hidden part",
+     "next": "ask: at which step was it most?"
+    },
+    {
+     "see": "wants to throw slips away at the end",
+     "means": "used up is what we say",
+     "next": "ask: which things are a tiny bit warmer now?"
+    },
+    {
+     "see": "asks how many slips it really is",
+     "means": "a fair question",
+     "next": "say: we only guess the shares; the total is sure"
+    }
+   ],
+   "safety": "paper only | small slips: keep from a child who puts things in the mouth"
+  },
+  {
+   "id": "back-to-the-mark",
+   "can": "swing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "change": "nothing is changed",
+      "r": "it comes up nearly to the mark, a bit lower each time"
+     },
+     {
+      "change": "you hold a pencil in the way of the string, a little above the level line",
+      "r": "the string bends round the pencil, and the eraser still climbs nearly to the mark, on a shorter curve"
+     },
+     {
+      "change": "a slip of paper as big as a playing card is taped to the eraser like a sail",
+      "r": "it comes back clearly lower: more goes into the air"
+     }
+    ]
+   },
+   "materials": "a thread as long as a forearm | an eraser tied to it | tape | a big sheet of paper with a straight level line | a pencil",
+   "setup": "the thread is taped to the front edge of a table so that the eraser hangs free | the sheet is taped to the same edge and hangs down behind the thread | the eraser swings along the edge, just in front of the sheet | the line marks the height for the start, well below the table top | this time: {change}",
+   "ask": "your child bets: how high will it come on the other side? above, at or below the line? | pull the eraser back to the line with the string tight, let go, do not push | mark how high it comes, three goes | usual result: {r} | ask: can it ever come above the line? why not? | ask: where does the missing bit go?",
+   "watch": [
+    {
+     "see": "says: only if I push it",
+     "means": "has the rule",
+     "next": "ask: and what would the push bring in?"
+    },
+    {
+     "see": "it comes above the line",
+     "means": "a small push or a loose string",
+     "next": "let go more gently, string tight; do it again"
+    },
+    {
+     "see": "looks at how far, not how high",
+     "means": "both are easily mixed",
+     "next": "lay a ruler level with the line"
+    },
+    {
+     "see": "the thread rubs on the sheet",
+     "means": "it hangs too close",
+     "next": "lay a pencil between thread and sheet at the table edge, and tape it there"
+    }
+   ],
+   "safety": "thread never around a neck, wrist or finger; put it away after | sit beside the swing, not in its way; faces back | eraser: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "balls on hard and soft floors": "in what-is-energy",
+  "marbles in a foam tube": "marbles are a choking danger; the bowl and the swing show the same",
+  "the word closed system": "can be named once in the lesson"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Conservation_of_energy"
+ ]
+}

@@ -1,0 +1,584 @@
+{
+ "topic": "elapsed-time-within-hour",
+ "understand": {
+  "three": "start, end and how long belong together: two of them give the third",
+  "kinds": "start and end are moments; how long is an amount of time",
+  "need": "the end alone does not tell how long it took"
+ },
+ "can": {
+  "third": {
+   "claim": "produce",
+   "does": "finds the end or the start inside one hour"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds out what went wrong in somebody’s answer"
+  },
+  "log": {
+   "claim": "produce",
+   "does": "fills the empty place in a log"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tells whether something can be said from what is known"
+  }
+ },
+ "errors": {
+  "wrong-hour": {
+   "looks": "the minutes fit, the hour does not",
+   "suggests": "may not notice whether the full hour was passed",
+   "next": "ask: did the long hand go past the 12?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "goes on where it should go back",
+   "suggests": "may add because two numbers are there",
+   "next": "ask: was the start before or after this time?"
+  },
+  "misses-the-mistake": {
+   "looks": "says Kim is right when that is not so",
+   "suggests": "may not work it out alone first",
+   "next": "find the time yourself, then compare"
+  },
+  "sees-a-mistake-where-none-is": {
+   "looks": "finds a mistake in a right answer",
+   "suggests": "may expect one each time",
+   "next": "count on from the start: does it fit?"
+  },
+  "finds-another-mistake": {
+   "looks": "sees that it is wrong, but not how it came about",
+   "suggests": "may guess the reason",
+   "next": "try each: is it the end number? the sum? five too many?"
+  }
+ },
+ "lines": {
+  "did": "what did Kim do?",
+  "did.right": "count on from the start: you reach the end in just that time",
+  "did.end": "that number is the minutes of the end time; it tells when, not how long",
+  "did.marks": "Kim counted the start as the first five; count hops, not marks",
+  "did.add": "Kim put the two minute numbers together; the time that goes by lies between them"
+ },
+ "tasks": [
+  {
+   "id": "start-or-end-in-one-hour",
+   "can": "third",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "timeWhen",
+   "params": {
+    "ask": "any",
+    "step": 5,
+    "long": [
+     10,
+     45
+    ],
+    "over": 0
+   },
+   "items": 8
+  },
+  {
+   "id": "what-did-kim-do",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "did",
+    "groups": {
+     "right": "Kim is right",
+     "end": "took the end time",
+     "marks": "counted 5 too many",
+     "add": "added the minutes"
+    },
+    "items": [
+     {
+      "t": "From 10:40 to 10:55. Kim says 15 minutes.",
+      "g": "right",
+      "e": {
+       "end": "sees-a-mistake-where-none-is",
+       "marks": "sees-a-mistake-where-none-is",
+       "add": "sees-a-mistake-where-none-is"
+      }
+     },
+     {
+      "t": "From 7:45 to 7:55. Kim says 10 minutes.",
+      "g": "right",
+      "e": {
+       "end": "sees-a-mistake-where-none-is",
+       "marks": "sees-a-mistake-where-none-is",
+       "add": "sees-a-mistake-where-none-is"
+      }
+     },
+     {
+      "t": "From 8:25 to 8:55. Kim says 30 minutes.",
+      "g": "right",
+      "e": {
+       "end": "sees-a-mistake-where-none-is",
+       "marks": "sees-a-mistake-where-none-is",
+       "add": "sees-a-mistake-where-none-is"
+      }
+     },
+     {
+      "t": "From 8:10 to 8:50. Kim says 40 minutes.",
+      "g": "right",
+      "e": {
+       "end": "sees-a-mistake-where-none-is",
+       "marks": "sees-a-mistake-where-none-is",
+       "add": "sees-a-mistake-where-none-is"
+      }
+     },
+     {
+      "t": "From 11:45 to 11:55. Kim says 10 minutes.",
+      "g": "right",
+      "e": {
+       "end": "sees-a-mistake-where-none-is",
+       "marks": "sees-a-mistake-where-none-is",
+       "add": "sees-a-mistake-where-none-is"
+      }
+     },
+     {
+      "t": "From 12:30 to 12:55. Kim says 25 minutes.",
+      "g": "right",
+      "e": {
+       "end": "sees-a-mistake-where-none-is",
+       "marks": "sees-a-mistake-where-none-is",
+       "add": "sees-a-mistake-where-none-is"
+      }
+     },
+     {
+      "t": "From 5:35 to 5:45. Kim says 10 minutes.",
+      "g": "right",
+      "e": {
+       "end": "sees-a-mistake-where-none-is",
+       "marks": "sees-a-mistake-where-none-is",
+       "add": "sees-a-mistake-where-none-is"
+      }
+     },
+     {
+      "t": "From 2:35 to 2:45. Kim says 10 minutes.",
+      "g": "right",
+      "e": {
+       "end": "sees-a-mistake-where-none-is",
+       "marks": "sees-a-mistake-where-none-is",
+       "add": "sees-a-mistake-where-none-is"
+      }
+     },
+     {
+      "t": "From 2:45 to 2:55. Kim says 10 minutes.",
+      "g": "right",
+      "e": {
+       "end": "sees-a-mistake-where-none-is",
+       "marks": "sees-a-mistake-where-none-is",
+       "add": "sees-a-mistake-where-none-is"
+      }
+     },
+     {
+      "t": "From 1:25 to 1:40. Kim says 15 minutes.",
+      "g": "right",
+      "e": {
+       "end": "sees-a-mistake-where-none-is",
+       "marks": "sees-a-mistake-where-none-is",
+       "add": "sees-a-mistake-where-none-is"
+      }
+     },
+     {
+      "t": "From 11:20 to 11:45. Kim says 45 minutes.",
+      "g": "end",
+      "e": {
+       "right": "misses-the-mistake",
+       "marks": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 7:40 to 7:50. Kim says 50 minutes.",
+      "g": "end",
+      "e": {
+       "right": "misses-the-mistake",
+       "marks": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 9:15 to 9:55. Kim says 55 minutes.",
+      "g": "end",
+      "e": {
+       "right": "misses-the-mistake",
+       "marks": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 5:45 to 5:55. Kim says 55 minutes.",
+      "g": "end",
+      "e": {
+       "right": "misses-the-mistake",
+       "marks": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 4:10 to 4:25. Kim says 25 minutes.",
+      "g": "end",
+      "e": {
+       "right": "misses-the-mistake",
+       "marks": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 6:10 to 6:55. Kim says 55 minutes.",
+      "g": "end",
+      "e": {
+       "right": "misses-the-mistake",
+       "marks": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 11:35 to 11:50. Kim says 50 minutes.",
+      "g": "end",
+      "e": {
+       "right": "misses-the-mistake",
+       "marks": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 11:35 to 11:55. Kim says 55 minutes.",
+      "g": "end",
+      "e": {
+       "right": "misses-the-mistake",
+       "marks": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 12:45 to 12:55. Kim says 55 minutes.",
+      "g": "end",
+      "e": {
+       "right": "misses-the-mistake",
+       "marks": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 8:30 to 8:55. Kim says 55 minutes.",
+      "g": "end",
+      "e": {
+       "right": "misses-the-mistake",
+       "marks": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 12:10 to 12:40. Kim says 35 minutes.",
+      "g": "marks",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 9:25 to 9:55. Kim says 35 minutes.",
+      "g": "marks",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 8:35 to 8:55. Kim says 25 minutes.",
+      "g": "marks",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 5:25 to 5:45. Kim says 25 minutes.",
+      "g": "marks",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 6:15 to 6:25. Kim says 15 minutes.",
+      "g": "marks",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 2:35 to 2:45. Kim says 15 minutes.",
+      "g": "marks",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 9:35 to 9:55. Kim says 25 minutes.",
+      "g": "marks",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 6:35 to 6:50. Kim says 20 minutes.",
+      "g": "marks",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 12:30 to 12:55. Kim says 30 minutes.",
+      "g": "marks",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 3:35 to 3:55. Kim says 25 minutes.",
+      "g": "marks",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "add": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 11:20 to 11:55. Kim says 75 minutes.",
+      "g": "add",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "marks": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 7:30 to 7:55. Kim says 85 minutes.",
+      "g": "add",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "marks": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 4:35 to 4:45. Kim says 80 minutes.",
+      "g": "add",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "marks": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 2:45 to 2:55. Kim says 100 minutes.",
+      "g": "add",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "marks": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 5:15 to 5:55. Kim says 70 minutes.",
+      "g": "add",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "marks": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 10:25 to 10:35. Kim says 60 minutes.",
+      "g": "add",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "marks": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 6:25 to 6:45. Kim says 70 minutes.",
+      "g": "add",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "marks": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 6:35 to 6:50. Kim says 85 minutes.",
+      "g": "add",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "marks": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 8:35 to 8:50. Kim says 85 minutes.",
+      "g": "add",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "marks": "finds-another-mistake"
+      }
+     },
+     {
+      "t": "From 9:30 to 9:55. Kim says 85 minutes.",
+      "g": "add",
+      "e": {
+       "right": "misses-the-mistake",
+       "end": "finds-another-mistake",
+       "marks": "finds-another-mistake"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-log-with-a-hole",
+   "can": "log",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "reading",
+      "l": "began 4:05 | ended ? | took 25 minutes",
+      "a": "it ended at 4:30",
+      "c": "4:05 and 25 minutes more is 4:30"
+     },
+     {
+      "x": "a card game",
+      "l": "began ? | ended 3:55 | took 35 minutes",
+      "a": "it began at 3:20",
+      "c": "3:20 and 35 minutes more is 3:55"
+     },
+     {
+      "x": "a puzzle",
+      "l": "began 5:15 | ended 5:45 | took ?",
+      "a": "it took 30 minutes",
+      "c": "5:15 and 30 minutes more is 5:45"
+     },
+     {
+      "x": "piano practice",
+      "l": "began ? | ended 6:55 | took 45 minutes",
+      "a": "it began at 6:10",
+      "c": "6:10 and 45 minutes more is 6:55"
+     }
+    ]
+   },
+   "materials": "paper | pencil | a clock with hands, if you like",
+   "setup": "write this line of a log for {x}: {l}",
+   "ask": "say: one place is empty | ask: what belongs there? how do you know? | then your child writes a line for something real, start and end, and works out how long it took | answer: {a}; check: {c}",
+   "watch": [
+    {
+     "see": "goes on from the start, back from the end, or finds the stretch between, whichever is needed",
+     "means": "sees how the three belong together",
+     "next": "ask: which two did you need?"
+    },
+    {
+     "see": "writes an amount where a time belongs, or the other way round",
+     "means": "may mix up when and how long",
+     "next": "read the line aloud as a sentence"
+    },
+    {
+     "see": "adds when the start is missing",
+     "means": "goes the wrong way",
+     "next": "ask: is the start before or after the end?"
+    },
+    {
+     "see": "forgets to write down the end of the real thing",
+     "means": "happens to everybody",
+     "next": "take the next thing; ask: what could remind us?"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  },
+  {
+   "id": "can-you-say-that",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "The film ended at 1:50, so it lasted 50 minutes.",
+      "a": "you cannot say that; it is true only if it began at 1:00"
+     },
+     {
+      "c": "The walk began at 2:10 and took 25 minutes, so it ended at 2:35.",
+      "a": "yes: 10 and 25 is 35"
+     },
+     {
+      "c": "Recess took 20 minutes, so it ended at 10:20.",
+      "a": "you cannot say that; it is true only if it began at 10:00"
+     },
+     {
+      "c": "The game began at 4:15 and ended at 4:50 the same afternoon, so it lasted 35 minutes.",
+      "a": "yes: from 15 to 50 is 35"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "read aloud: {c}",
+   "ask": "ask: can we say that? what do we know, and what is missing? | then your child makes one up for you, right or wrong | answer: {a}",
+   "watch": [
+    {
+     "see": "names what is missing, or shows that nothing is",
+     "means": "may see that it takes two to find the third",
+     "next": "ask: when would it be true?"
+    },
+    {
+     "see": "says yes because the numbers match",
+     "means": "may take the end time for how long",
+     "next": "ask: what if it had begun ten minutes earlier?"
+    },
+    {
+     "see": "says no each time",
+     "means": "may have learned that there is always a catch",
+     "next": "ask: how would you find out?"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  }
+ ],
+ "left_out": {
+  "single minutes": "elapsed-time-within-hour-3rd",
+  "over the full hour": "elapsed-time-calculation-3rd"
+ },
+ "sources": [
+  "https://www.cambridgemaths.org/Images/espresso_32_developing_concepts_of_time.pdf"
+ ]
+}

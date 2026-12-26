@@ -21,62 +21,78 @@ status: validated
 # Fact Families: Multiplication and Division
 
 ## Core Idea
-A fact family connects multiplication and division facts using three numbers. For example, 3, 4, and 12 form the family: 3 × 4 = 12, 4 × 3 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3. Learning one fact helps recall the others.
+Three numbers are a times family if two of them multiplied give the third, as 3, 4 and 12 do. If the two smaller numbers are different, the family has four facts. If they are the same, as in 7, 7, 49, it has only two facts. One number can stand at the top of several families: 24 goes with 3 and 8, with 4 and 6, and with more.
 
 ## How It's Best Learned
-Build one array of 12 counters in 3 rows of 4. The learner writes all four equations the array shows: 3 × 4 = 12 and 4 × 3 = 12 by reading rows and columns, then 12 ÷ 3 = 4 and 12 ÷ 4 = 3 by splitting the array into rows or into columns. Then give three numbers, such as 6, 7 and 42, and have them write the family without counters.
+1. Test three numbers: 5, 7 and 35. 5 × 7 = 35, so yes, they are a family.
+2. Test 5, 7 and 12. 5 × 7 is not 12. These three belong together by adding.
+3. Write all the facts of 6, 7 and 42.
+4. Write all the facts of 7, 7 and 49, and cross out the twins.
+5. Write 2, 3, 4, 6, 8, 12 and 24 on slips. How many families can you lay? Begin with the smallest slip.
+6. Fill the gaps: ? ÷ 6 = 8 and 48 ÷ ? = 6.
+
+If you are stuck, put the largest number last and multiply the other two.
 
 ## Common Misconceptions
-- 6 ÷ 42 = 7 belongs in the 6, 7, 42 family. (In the division facts, the product 42 comes first: 42 ÷ 6 = 7 and 42 ÷ 7 = 6.)
-- Any three numbers can make a fact family, such as 3, 5 and 12. (Two of the numbers must multiply to make the third. Since 3 × 5 = 15, the numbers 3, 5 and 12 are not a family.)
-- Every fact family has four facts. (A family built on a square fact, such as 7 × 7 = 49, has only two: 7 × 7 = 49 and 49 ÷ 7 = 7.)
+- You may think that any three numbers make a family. 3, 5 and 12 do not, because 3 × 5 = 15.
+- You may think that 6, 7, 13 is a times family. It is a plus family, because 6 + 7 = 13.
+- You may think that every family has four facts. The family of 7, 7, 49 has two: 7 × 7 = 49 and 49 ÷ 7 = 7.
+- You may think that 42 has one family only. 6 and 7 make 42, and so do 3 and 14, 2 and 21, and 1 and 42.
 
 ## Questions
 
 ```yaml
-- question: "A student sees 56 ÷ 7 = ? and doesn't remember this division fact. Their teacher says: 'Think about what you know from multiplication.' Which multiplication fact should the student use?"
+- question: "Which three numbers are a times family?"
   type: multiple-choice
   options:
-    - "7 + ? = 56"
-    - "7 × ? = 56"
-    - "56 × 7 = ?"
-    - "56 − 7 = ?"
+    - "4, 8, 12"
+    - "4, 8, 32"
+    - "4, 8, 36"
+    - "4, 8, 4"
   answer: 1
-  explanation: "Division and multiplication are inverse operations in the same fact family. '56 ÷ 7 = ?' asks the same question as '7 × ? = 56.' If you know that 7 × 8 = 56, then 56 ÷ 7 = 8 immediately. Using multiplication as a lookup table for division is exactly the strategy fact families teach — and why knowing multiplication facts makes division much easier."
+  explanation: "4 × 8 = 32. The numbers 4, 8, 12 belong together by adding: 4 + 8 = 12."
 
-- question: "The numbers 6, 7, and 42 form a fact family. Which of the following is NOT a member of that fact family?"
+- question: "How many facts has the family of 9, 9 and 81?"
   type: multiple-choice
   options:
-    - "6 × 7 = 42"
-    - "42 ÷ 6 = 7"
-    - "7 × 6 = 42"
-    - "6 ÷ 42 = 7"
-  answer: 3
-  explanation: "The four valid equations in the 6, 7, 42 fact family are: 6 × 7 = 42, 7 × 6 = 42, 42 ÷ 6 = 7, and 42 ÷ 7 = 6. '6 ÷ 42 = 7' is false — 6 ÷ 42 is a tiny fraction, not 7. In a valid fact family, the product (the largest number, 42) is always the starting number in the division equations. You never divide a factor by the product."
+    - "1"
+    - "2"
+    - "4"
+    - "6"
+  answer: 1
+  explanation: "9 × 9 = 81 and 81 ÷ 9 = 9. Swapping the two nines gives the same line again."
 
-- question: "Knowing that 8 × 9 = 72 immediately tells you the answers to both 72 ÷ 8 and 72 ÷ 9."
+- question: "If you know 8 × 9 = 72, you also know 72 ÷ 8 and 72 ÷ 9."
   type: true-false
   answer: true
-  explanation: "The three numbers 8, 9, and 72 form a complete fact family. The single multiplication fact 8 × 9 = 72 gives you both division facts: 72 ÷ 8 = 9 and 72 ÷ 9 = 8. This is the payoff of fact families — one known multiplication fact unlocks two division facts simultaneously, without any separate memorization."
+  explanation: "The numbers 8, 9 and 72 are one family. So 72 ÷ 8 = 9 and 72 ÷ 9 = 8."
 
-- question: "In a fact family, you can create a valid division equation by dividing any one of the three numbers by either of the other two."
+- question: "In a family, any of the three numbers can stand first in a ÷ fact."
   type: true-false
   answer: false
-  explanation: "Only the product (the largest number) can serve as the dividend in a fact family's division equations. For the family 3, 4, 12: you can write 12 ÷ 3 = 4 and 12 ÷ 4 = 3, but 3 ÷ 12 and 4 ÷ 3 are not in the family — they would produce fractions, not whole-number answers. Division equations in a fact family always start with the product."
+  explanation: "The largest number stands first, because it is split up. For 3, 4 and 12 the ÷ facts are 12 ÷ 3 = 4 and 12 ÷ 4 = 3."
 
-- question: "Explain why a student who knows all their multiplication facts already knows most of their division facts. How does thinking about fact families make this work?"
+- question: "You know your times facts. How does that help you to divide?"
   type: short-answer
-  answer: "Multiplication and division are inverse operations that undo each other. Every multiplication fact has two corresponding division facts in the same fact family: if 6 × 8 = 48, then 48 ÷ 6 = 8 and 48 ÷ 8 = 6. Fact families make this explicit by grouping all four equations together. So instead of memorizing division facts separately, you can use multiplication as a lookup table: for 48 ÷ 6, ask '6 × ? = 48' and your multiplication knowledge gives the answer."
-  explanation: "This is the practical benefit of understanding fact families: division becomes a form of 'missing factor' multiplication rather than a separate set of facts to memorize. The key is understanding that the product (48) plays a special role — it is always the number being divided, and the two factors (6 and 8) are always the divisor and quotient, in either order."
+  answer: "Every times fact belongs to a family with division facts. 6 × 8 = 48 also tells me 48 ÷ 6 = 8 and 48 ÷ 8 = 6."
+  explanation: "48 ÷ 6 asks: 6 times what is 48? You know 6 × 8 = 48, so the answer is 8."
 ```
 
 ## Explainer
 
-You already know that multiplication and division are inverse operations — they undo each other. A **fact family** makes that inverse relationship concrete by showing all the equations you can write with three numbers. Take 3, 4, and 12. The multiplication facts are 3 × 4 = 12 and 4 × 3 = 12 (using the commutative property you already know). Flip the equal sign and the big number becomes the starting point: 12 ÷ 3 = 4 and 12 ÷ 4 = 3. Four equations, three numbers, one tight family.
+Think of a club with three members: 3, 4 and 12.
 
-Think of the three numbers as playing roles: the **product** (the largest number, 12) is the whole; the two **factors** (3 and 4) are the parts. Multiplication builds the whole from the parts. Division breaks the whole into equal parts. Knowing any one of the four equations means you know all the others, because the relationship between the three numbers is the same in every equation — only the question changes. "What is 3 groups of 4?" and "How many groups of 3 fit in 12?" are the same mathematical situation viewed from different directions.
+The club has an entry rule. Two of the members multiplied must give the third.
 
-This is why fact families are so useful for learning division. Division facts are harder to memorize in isolation, but if you have already mastered multiplication, division comes nearly for free. When you see 12 ÷ 4, ask yourself: "4 times *what* equals 12?" Your multiplication knowledge (4 × 3 = 12) gives you the answer instantly. You are using multiplication as a lookup table for division — exactly the strategy that mathematicians use when they say multiplication and division are inverses.
+So 3, 8, 24 get in. The numbers 3, 8, 11 do not, because that is adding. The numbers 6, 7, 43 do not either. They are near, but 6 × 7 = 42.
 
-The fact family also clarifies a common confusion: 12 ÷ 3 and 12 ÷ 4 give different answers because the *divisor* (the number you divide by) is different, even though the dividend (12) is the same. And 3 ÷ 12 is not in this family at all — it would give a fraction, not a whole number. Recognizing which three numbers form a valid fact family also trains you to see divisibility, a concept that will matter when you study fractions and prime numbers later.
+How many facts does a family have? The family of 3, 8, 24 has four: 3 × 8 = 24, 8 × 3 = 24, 24 ÷ 3 = 8 and 24 ÷ 8 = 3.
+
+The family of 6, 6, 36 has two: 6 × 6 = 36 and 36 ÷ 6 = 6. If you swap the two sixes, you get the same line again.
+
+Now find all the families of 24. Go up from 1. You find 1 and 24, 2 and 12, 3 and 8, and 4 and 6. After 4 comes 6, and you have that pair already, so you can stop.
+
+That makes four families with four facts each, which is 16 facts.
+
+Families help with gaps, too. In ? ÷ 6 = 8, the top number is missing. So multiply: 6 × 8 = 48.
 

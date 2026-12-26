@@ -1,0 +1,137 @@
+{
+ "title": "Screws and threads",
+ "intro": "Your child is learning that a screw thread is a ramp wound round a rod. Each full turn moves it along by the same small step.",
+ "errors": {
+  "only-toolbox-screws": {
+   "means": "The word brings a toolbox to mind, so your child may miss a thread that is on no metal screw.",
+   "next": "Ask, \"What do you feel on the neck of the bottle?\""
+  },
+  "turning-is-enough": {
+   "means": "Turning is what one sees, so your child may call anything that turns a screw.",
+   "next": "Ask, \"Does it move along while it turns? Where is the ridge?\""
+  },
+  "spiral-is-enough": {
+   "means": "The look is alike, so your child may take a spiral for a screw.",
+   "next": "Ask, \"When you turn it, does it climb?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and work it out again, slowly."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "saves-everything": {
+   "means": "The turning feels easy, so your child may think close threads or a screw give something for free.",
+   "next": "Ask, \"How many turns more is that?\""
+  },
+  "nail-is-the-same": {
+   "means": "Both hold wood, so your child may take nails and screws for the same thing.",
+   "next": "Ask, \"Which one can you take out again and use once more?\""
+  },
+  "forgets-rubbing": {
+   "means": "One does not see it, so your child may leave out that threads rub.",
+   "next": "Ask, \"Why does it not slide out by itself?\""
+  },
+  "wrong-way-round": {
+   "means": "It looks different from the other side, so your child may mix up open and shut.",
+   "next": "Say, \"Right is tight, left is loose, seen from the end you turn.\""
+  },
+  "counts-turns-only": {
+   "means": "Turns are easy to count, so your child may leave out how far one turn moves.",
+   "next": "Ask, \"How far does one turn take it?\""
+  }
+ },
+ "tasks": {
+  "is-there-a-thread": {
+   "title": "Is there a thread?",
+   "about": "This checks whether your child can find screw threads in everyday things."
+  },
+  "how-far-in": {
+   "title": "How far in?",
+   "about": "This checks whether your child can work out how far some turns move a screw."
+  },
+  "nail-screw-or-ramp": {
+   "title": "Nail, screw or ramp",
+   "about": "This checks whether your child can explain how a screw works and what it costs."
+  },
+  "one-turn-how-high": {
+   "title": "One turn, how high?",
+   "materials": "You need {thing}. Also a ruler with millimeters and a washable marker.",
+   "setup": "Make a dot on the part that turns and one just above it on the part that stays. Start with it shut.",
+   "say": "Ask, \"How far will one full turn move it?\" Your child turns slowly, one full turn or as far as it goes, until the dots meet again, and measures at {see}. Usual result: {r}. Do it again and ask, \"Was it the same step?\" Ask, \"How far would ten turns go, if the thread were long enough?\" Ask, \"Where is the ramp? Follow the ridge with a finger.\"",
+   "watch": [
+    {
+     "see": "Multiplies one step by ten.",
+     "means": "Your child sees that all steps are alike.",
+     "next": "Ask, \"How many turns for the whole width of your hand?\""
+    },
+    {
+     "see": "Turns it the wrong way.",
+     "means": "That is normal. It depends on the side you look from.",
+     "next": "Ask, \"Which way shuts it? So which way opens it?\""
+    },
+    {
+     "see": "Gets another number each time.",
+     "means": "The dots were not met exactly.",
+     "next": "Measure two turns and halve it, if it turns that far."
+    }
+   ],
+   "safety": "Use plastic only, no glass. A glue stick is not for eating: put the cap on after. Small caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "a-print-of-the-thread": {
+   "title": "A print of the thread",
+   "materials": "Playdough from a shop (a flat piece a finger thick for rolling, a lump three fingers thick for pressing) and an empty plastic bottle with a twist cap. For the second print you may also need a smooth pencil.",
+   "setup": "The dough lies on a tray.",
+   "say": "First print: {a}. Ask your child to look. You may see {r}. Second print: {b}. Look again. You may see {r2}. Your child draws both prints. Ask, \"Which one would hold better if you pulled it straight out? Why?\" Ask, \"How do the slanting lines show that a thread is a ramp?\"",
+   "watch": [
+    {
+     "see": "Traces the slope and says it climbs.",
+     "means": "Your child has the ramp in the screw.",
+     "next": "Ask, \"What would the lines look like if the threads were steeper?\""
+    },
+    {
+     "see": "Says they are just rings.",
+     "means": "The slope is slight.",
+     "next": "Lay a ruler beside one line and ask, \"Does it stay level?\""
+    },
+    {
+     "see": "The dough sticks or tears.",
+     "means": "It is too soft or too warm.",
+     "next": "Let it lie open for a while and press less deep."
+    }
+   ],
+   "safety": "Use playdough from a shop. It is not for eating. Many contain wheat: check for allergy, and keep it from pets. Small caps are a choking risk for a child under 3 or one who mouths things. Wash the bottle neck after."
+  }
+ },
+ "lines": {
+  "thr": "Does it work with a screw thread? Tap one. Then tap the check mark.",
+  "thr.y": "A ridge or groove winds round, and turning moves something along.",
+  "thr.n": "No winding ridge pushes it along as it turns, or it does not turn at all.",
+  "thr.stripe": "The stripe winds round, but it is only color. Nothing climbs along it.",
+  "thr.spring": "It winds round like a screw, but it is squeezed and stretched, not turned to move along.",
+  "scr": "How far does the screw move? Tap one. Then tap the check mark.",
+  "scr.why": "Each full turn is the same step, so take turns times step.",
+  "nsr.close": "What is true for that one? Tap one. Then tap the check mark.",
+  "nsr.close.why": "It is a gentler ramp, with a longer way and less push.",
+  "nsr.hold": "Why does a screw hold better than a smooth nail? Tap one. Then tap the check mark.",
+  "nsr.hold.why": "Wood lies between the threads, so the screw cannot slide straight out.",
+  "nsr.out": "Nails or screws? Tap one. Then tap the check mark.",
+  "nsr.out.why": "Turn a screw the other way and it climbs out.",
+  "nsr.work": "What is the price of the easy turning? Tap one. Then tap the check mark.",
+  "nsr.work.why": "The thread is a long ramp, and it rubs all along.",
+  "nsr.back": "What holds it? Tap one. Then tap the check mark.",
+  "nsr.back.why": "The ramp is so gentle that the load cannot slide down it.",
+  "nsr.open": "Which way opens it? Tap one. Then tap the check mark.",
+  "nsr.open.why": "Most threads close with the clock and open against it.",
+  "nsr.climb": "What is a screw, then? Tap one. Then tap the check mark.",
+  "nsr.climb.why": "Follow the ridge with a finger. It climbs all the way.",
+  "nsr.rings": "What happens when the rod is turned in wood? Tap one. Then tap the check mark.",
+  "nsr.rings.why": "Closed rings have no slope, so turning takes them nowhere.",
+  "nsr.half": "How far does it move? Tap one. Then tap the check mark.",
+  "nsr.half.why": "Half a turn gives half the step.",
+  "nsr.stair": "What does it share with a screw? Tap one. Then tap the check mark.",
+  "nsr.stair.why": "You go up little by little on a long way round."
+ }
+}

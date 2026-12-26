@@ -22,61 +22,84 @@ status: validated
 # Remainders and Quotients in Division
 
 ## Core Idea
-When one number doesn't divide evenly by another, the result includes a quotient (whole number part) and a remainder (what's left over). For example, 17 ÷ 5 = 3 remainder 2. Remainders appear naturally in sharing and grouping contexts.
+Three fives fit into 17, and 2 are left. The 3 is the quotient and the 2 is the remainder, so you write 17 ÷ 5 = 3 R2. The remainder is always smaller than the number you divide by. The story tells you what to do with it: take one more group, count only the full ones, or give the rest itself.
 
 ## How It's Best Learned
-Use concrete objects (beans, blocks) to act out division problems. Divide into groups and identify how many are left over. Record as quotient and remainder. Connect to word problems where remainders have context (e.g., 'How many full groups can we make?').
+1. Lay out 17 small things and make groups of five. How many fives are there? How many are left?
+2. Write 3 R2 and check it: 3 × 5 = 15, and 15 + 2 = 17.
+3. Divide 12, 13, 14, 15 and 16 by 4. Watch the remainder go 0, 1, 2, 3, 0.
+4. Take three stories with the same sum: tents, bunches, and cards left over.
+5. Find out which weekday it will be in 30 days.
+6. Guess a number from its remainders.
+
+If you are stuck, say the times table of the number you divide by. Stop just below your number.
+
+Small things are a choking risk for a child under 3 or one who mouths things. Count them out and back in. Keep them away from little children and pets.
 
 ## Common Misconceptions
-- Treating the remainder as part of a fraction (e.g., saying 17 ÷ 5 = 3.4 instead of 3 R2 at this stage).
-- Forgetting to include the remainder in the answer.
-- Misinterpreting what a remainder means in context (e.g., whether to round up or down in a word problem).
+- You may think that 17 ÷ 5 = 3 is the whole answer. 2 are left, so write 3 R2.
+- You may think that you can look at the last digit only. 14 ÷ 4 leaves 2, and 4 ÷ 4 leaves 0. The ten counts as well.
+- You may think that you always take one more. For tents, yes, because nobody sleeps outside. For whole bunches of roses, no.
+- You may think that 17 ÷ 5 = 2 R7 is finished. From 7 you can make another five.
 
 ## Questions
 
 ```yaml
-- question: "23 students are going on a field trip. Each van holds 5 students. The vans must be full before a new one is used. How many vans are needed so that every student gets a ride?"
+- question: "23 people want to ride. Each van takes 5. How many vans so that nobody stays behind?"
   type: multiple-choice
   options:
-    - "4 vans — because 23 ÷ 5 = 4 R3, and you round down to 4"
-    - "5 vans — because 23 ÷ 5 = 4 R3, and the remaining 3 students still need a ride, requiring a fifth van"
-    - "3 vans — because the remainder is 3, and that tells you the number of vans"
-    - "4.6 vans — the decimal answer from 23 ÷ 5"
-  answer: 1
-  explanation: "23 ÷ 5 = 4 remainder 3. Four full vans carry 20 students, but 3 students are left. Those 3 still need transportation, so a fifth van is needed even though it won't be full. The remainder forces you to round UP. Option A is the common mistake: rounding down works when the remainder can be discarded (leftover material), but fails when the remainder represents people or things that must still be accommodated."
+    - "3"
+    - "4"
+    - "5"
+    - "23"
+  answer: 2
+  explanation: "23 ÷ 5 = 4 R3. Four vans take 20 people. The other 3 need one more van."
 
-- question: "You have 19 feet of ribbon and want to cut it into 4-foot pieces. How many complete pieces can you cut?"
+- question: "A rope is 19 feet long. How many pieces of 4 feet can you cut?"
   type: multiple-choice
   options:
-    - "5 pieces — because there is a remainder, so you add 1"
-    - "4 pieces — because 19 ÷ 4 = 4 R3, and the 3-foot leftover cannot make a complete piece"
-    - "3 pieces — the remainder (3) tells you how many pieces you get"
-    - "4.75 pieces — the decimal answer"
+    - "5, because of the rest"
+    - "4, and 3 feet are left"
+    - "3, because the remainder is 3"
   answer: 1
-  explanation: "19 ÷ 4 = 4 remainder 3. You get 4 complete 4-foot pieces; the 3-foot scrap cannot form another full piece, so it is discarded. Here you round DOWN. Compare this to the van problem: ribbon scraps have no further purpose, so the remainder is just leftover material. Students who always round up would incorrectly claim 5 pieces."
+  explanation: "4 × 4 = 16. The other 3 feet are too short for another piece."
 
-- question: "The remainder in a division problem is always smaller than the divisor."
+- question: "The remainder is always smaller than the number you divide by."
   type: true-false
   answer: true
-  explanation: "By definition, if the remainder were equal to or greater than the divisor, you could form one more complete group. For example, 17 ÷ 5 = 3 R2 — the remainder 2 is less than 5. If you computed a 'remainder' of 5 or more, that means you undercounted the quotient. The remainder must always be in the range 0 to (divisor − 1)."
+  explanation: "17 ÷ 5 = 3 R2, and 2 is less than 5. If 5 or more were left, you could make one more group."
 
-- question: "When a division word problem has a remainder, you should always round up your answer to the next whole number."
+- question: "If something is left over, you always take one more group."
   type: true-false
   answer: false
-  explanation: "Whether to round up or down depends entirely on context. Round UP when the remainder represents something that still needs to be included (people needing transportation, items needing containers). Round DOWN when the remainder represents unusable leftover material (ribbon scraps, partial groups that cannot be used). The same arithmetic can require opposite decisions in different situations."
+  explanation: "Look at the story. If everyone needs a ride, take one more car. If you count only full bunches of roses, leave the rest out."
 
-- question: "Explain why the same division calculation — like 17 ÷ 5 = 3 R2 — can lead to different answers in different word problems. What do you need to think about before deciding what to do with the remainder?"
+- question: "Today is Monday. Which weekday is it in 30 days? How do you know?"
   type: short-answer
-  answer: "The arithmetic is identical, but the remainder's meaning depends on context. You need to ask: 'What does the remainder physically represent, and can it be used?' If the remainder represents people, animals, or objects that must be accommodated, round up (you need another complete group to include them). If the remainder represents unusable scraps or incomplete portions that are simply left over, round down (they do not contribute to your count of complete groups)."
-  explanation: "For example: 17 students need seats in groups of 5 → 4 groups needed (round up, 2 students can't be left out). 17 feet of wood cut into 5-foot planks → 3 complete planks (round down, 2-foot scrap is discarded). The numbers say 3 R2 in both cases; the situation determines which way to interpret it. This context-dependency is what makes remainder problems require genuine reasoning, not just calculation."
+  answer: "Wednesday. 30 ÷ 7 = 4 R2. After 4 full weeks it is Monday again, and 2 days later it is Wednesday."
+  explanation: "Full weeks do not change the weekday. Only the remainder counts."
 ```
 
 ## Explainer
 
-You already know the basic idea of division with remainders — that sometimes things don't split evenly. Now you're developing precise language for what's left over and what that leftover means. The **quotient** is the whole-number answer: how many complete groups you can form. The **remainder** is what's left after all the complete groups are made — it's always smaller than the divisor (the number you're dividing by).
+You have 17 pencils and put 5 in each cup. You get 3 full cups, and 2 pencils are over.
 
-Here's the concrete picture: imagine 17 pencils being shared among 5 students. You deal them out 5 at a time — one full set, two full sets, three full sets — and then you have 2 pencils left that can't complete a fourth full set of 5. So 17 ÷ 5 = 3 remainder 2, written as "3 R2." The quotient (3) counts the complete groups; the remainder (2) counts the leftovers. Notice that the remainder must always be less than 5 — if it were 5 or more, you could form another full group.
+The quotient tells how many full groups there are: 3. The remainder tells what is left: 2.
 
-The hardest skill with remainders is deciding what to do with them in word problems — and this depends entirely on context. Suppose you have 17 students and need to fill vans that hold 5 each. The calculation is still 17 ÷ 5 = 3 R2, but now you need 4 vans, not 3 — because those 2 remaining students still need a ride. The remainder forces you to **round up**. Now suppose you're cutting 17 feet of ribbon into 5-foot pieces. Again, 3 R2 — but now you get only 3 complete pieces, and 2 feet of ribbon is left over (unusable scraps). The remainder is just discarded; you **round down**. Same arithmetic, opposite decisions.
+Why is the remainder smaller than 5? If 5 were left, you could fill another cup.
 
-This context-dependency is what makes division problems genuinely interesting. The numbers don't tell you whether to round up or down — the situation does. Before answering any division word problem, ask: "What does the remainder physically represent here? Can I use it or not?" Developing that habit transforms a mechanical calculation into real mathematical reasoning.
+You can check: 3 × 5 + 2 = 17.
+
+Remainders go round. Divide 8, 9, 10, 11 and 12 by 4. The remainder is 0, then 1, 2, 3, and 0 again.
+
+Now look at three stories with 23 ÷ 5 = 4 R3.
+
+A car takes 5 people, and everyone must come. You need 5 cars.
+
+A bunch takes 5 roses, and only whole bunches count. You make 4 bunches.
+
+Cards are dealt to 5 players. 3 cards stay on the table.
+
+So ask: what happens to the rest?
+
+Weeks work this way, too. 30 days are 4 weeks and 2 days. Full weeks bring you back to the same weekday. So in 30 days it is 2 weekdays further on.

@@ -1,0 +1,695 @@
+{
+ "topic": "subtraction-within-100",
+ "understand": {
+  "gap": "a minus tells how far two numbers are apart",
+  "slide": "if both numbers go up or down by the same amount, the gap stays the same",
+  "order": "the order counts: 62 − 38 and 38 − 62 are not the same",
+  "kinds": "minus fits when something goes away, when two amounts are compared, and when something is still missing"
+ },
+ "can": {
+  "any": {
+   "claim": "produce",
+   "does": "takes away within 100 and finds a missing number"
+  },
+  "same": {
+   "claim": "recognize",
+   "does": "finds an easier minus with the same answer"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "works out stories about left, more and missing"
+  },
+  "slide": {
+   "claim": "explain",
+   "does": "shows why the gap stays"
+  },
+  "three": {
+   "claim": "produce",
+   "does": "makes three kinds of questions for one minus"
+  }
+ },
+ "errors": {
+  "smaller-from-larger": {
+   "looks": "takes the smaller digit from the larger: 53 − 27 is 34",
+   "suggests": "may turn the ones round",
+   "next": "add the answer to the number taken away: do you get the first number back?"
+  },
+  "forgets-the-broken-ten": {
+   "looks": "ten too large: 53 − 27 is 36",
+   "suggests": "may open a ten and still count it",
+   "next": "ask: how many tens are left after one was opened?"
+  },
+  "other-sum": {
+   "looks": "adds where the sign says minus, or takes away where it says plus",
+   "suggests": "may have read past the sign",
+   "next": "point to the sign and say aloud what it asks"
+  },
+  "uses-the-sign-it-sees": {
+   "looks": "does the sign with the two numbers in sight",
+   "suggests": "may not look at which number is missing",
+   "next": "say it as a story: which part do we not know yet?"
+  },
+  "one-off": {
+   "looks": "one too many or one too few",
+   "suggests": "may have a slip in counting",
+   "next": "put your answer into the empty place and work it out"
+  },
+  "moves-the-two-apart-or-together": {
+   "looks": "makes one number larger and the other smaller by the same amount",
+   "suggests": "may use the trick for plus, where the total stays",
+   "next": "mark both numbers on a line: did the gap stay?"
+  },
+  "moves-only-one": {
+   "looks": "changes one number and leaves the other",
+   "suggests": "may think that only one has to be made easy",
+   "next": "ask: what happened to the gap when one end moved?"
+  },
+  "follows-the-word": {
+   "looks": "goes by a word such as more",
+   "suggests": "may not follow what happens in the story",
+   "next": "draw two bars, or act it out: which part is not known?"
+  },
+  "other-way-round": {
+   "looks": "does the other sum",
+   "suggests": "may not have followed the story",
+   "next": "tell it in your own words: are we looking for all, for a part, or for a gap?"
+  },
+  "repeats-a-number": {
+   "looks": "gives a number from the story",
+   "suggests": "may not have caught the question",
+   "next": "read only the question again"
+  }
+ },
+ "lines": {
+  "same.n01": "Which one has the same answer?",
+  "same.n01.why": "both numbers go up by 1, so the gap stays: 15",
+  "same.n02": "Which one has the same answer?",
+  "same.n02.why": "both numbers go down by 2, so the gap stays: 36",
+  "same.n03": "Which one has the same answer?",
+  "same.n03.why": "both numbers go up by 2, so the gap stays: 57",
+  "same.n04": "Which one has the same answer?",
+  "same.n04.why": "both numbers go down by 2, so the gap stays: 43",
+  "same.n05": "Which one has the same answer?",
+  "same.n05.why": "both numbers go up by 2, so the gap stays: 33",
+  "same.n06": "Which one has the same answer?",
+  "same.n06.why": "both numbers go down by 3, so the gap stays: 12",
+  "same.n07": "Which one has the same answer?",
+  "same.n07.why": "both numbers go up by 2, so the gap stays: 26",
+  "same.n08": "Which one has the same answer?",
+  "same.n08.why": "both numbers go down by 1, so the gap stays: 42",
+  "same.n09": "Which one has the same answer?",
+  "same.n09.why": "both numbers go up by 3, so the gap stays: 19",
+  "same.n10": "Which one has the same answer?",
+  "same.n10.why": "both numbers go down by 2, so the gap stays: 14",
+  "same.n11": "Which one has the same answer?",
+  "same.n11.why": "both numbers go up by 2, so the gap stays: 15",
+  "same.n12": "Which one has the same answer?",
+  "same.n12.why": "both numbers go down by 2, so the gap stays: 35",
+  "same.n13": "Which one has the same answer?",
+  "same.n13.why": "both numbers go up by 1, so the gap stays: 23",
+  "same.n14": "Which one has the same answer?",
+  "same.n14.why": "both numbers go down by 3, so the gap stays: 26",
+  "same.n15": "Which one has the same answer?",
+  "same.n15.why": "both numbers go up by 2, so the gap stays: 58",
+  "same.n16": "Which one has the same answer?",
+  "same.n16.why": "both numbers go down by 3, so the gap stays: 44",
+  "same.n17": "Which one has the same answer?",
+  "same.n17.why": "both numbers go up by 2, so the gap stays: 20",
+  "same.n18": "Which one has the same answer?",
+  "same.n18.why": "both numbers go down by 1, so the gap stays: 27",
+  "same.n19": "Which one has the same answer?",
+  "same.n19.why": "both numbers go up by 2, so the gap stays: 53",
+  "same.n20": "Which one has the same answer?",
+  "same.n20.why": "both numbers go down by 2, so the gap stays: 25",
+  "same.n21": "Which one has the same answer?",
+  "same.n21.why": "both numbers go up by 1, so the gap stays: 25",
+  "same.n22": "Which one has the same answer?",
+  "same.n22.why": "both numbers go down by 3, so the gap stays: 38",
+  "same.n23": "Which one has the same answer?",
+  "same.n23.why": "both numbers go up by 3, so the gap stays: 39",
+  "same.n24": "Which one has the same answer?",
+  "same.n24.why": "both numbers go down by 3, so the gap stays: 32",
+  "same.n25": "Which one has the same answer?",
+  "same.n25.why": "both numbers go up by 3, so the gap stays: 36",
+  "same.n26": "Which one has the same answer?",
+  "same.n26.why": "both numbers go down by 1, so the gap stays: 20",
+  "same.n27": "Which one has the same answer?",
+  "same.n27.why": "both numbers go up by 1, so the gap stays: 50",
+  "same.n28": "Which one has the same answer?",
+  "same.n28.why": "both numbers go down by 1, so the gap stays: 37",
+  "same.n29": "Which one has the same answer?",
+  "same.n29.why": "both numbers go up by 2, so the gap stays: 13",
+  "same.n30": "Which one has the same answer?",
+  "same.n30.why": "both numbers go down by 3, so the gap stays: 14",
+  "same.n31": "Which one has the same answer?",
+  "same.n31.why": "both numbers go up by 3, so the gap stays: 64",
+  "same.n32": "Which one has the same answer?",
+  "same.n32.why": "both numbers go down by 2, so the gap stays: 41",
+  "same.n33": "Which one has the same answer?",
+  "same.n33.why": "both numbers go up by 1, so the gap stays: 13",
+  "same.n34": "Which one has the same answer?",
+  "same.n34.why": "both numbers go down by 3, so the gap stays: 45",
+  "same.n35": "Which one has the same answer?",
+  "same.n35.why": "both numbers go up by 1, so the gap stays: 44",
+  "same.n36": "Which one has the same answer?",
+  "same.n36.why": "both numbers go down by 2, so the gap stays: 13"
+ },
+ "tasks": [
+  {
+   "id": "any-minus-within-100",
+   "can": "any",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "-",
+    "a": [
+     31,
+     99
+    ],
+    "b": [
+     12,
+     79
+    ],
+    "trades": [
+     0,
+     1
+    ],
+    "empty": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "slide-to-an-easier-one",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "same",
+    "items": [
+     {
+      "id": "n01",
+      "show": "64 − 49",
+      "a": "65 − 50",
+      "no": {
+       "63 − 50": "moves-the-two-apart-or-together",
+       "64 − 50": "moves-only-one"
+      }
+     },
+     {
+      "id": "n02",
+      "show": "68 − 32",
+      "a": "66 − 30",
+      "no": {
+       "70 − 30": "moves-the-two-apart-or-together",
+       "68 − 30": "moves-only-one"
+      }
+     },
+     {
+      "id": "n03",
+      "show": "85 − 28",
+      "a": "87 − 30",
+      "no": {
+       "83 − 30": "moves-the-two-apart-or-together",
+       "87 − 28": "moves-only-one"
+      }
+     },
+     {
+      "id": "n04",
+      "show": "75 − 32",
+      "a": "73 − 30",
+      "no": {
+       "77 − 30": "moves-the-two-apart-or-together",
+       "73 − 32": "moves-only-one"
+      }
+     },
+     {
+      "id": "n05",
+      "show": "51 − 18",
+      "a": "53 − 20",
+      "no": {
+       "49 − 20": "moves-the-two-apart-or-together",
+       "51 − 20": "moves-only-one"
+      }
+     },
+     {
+      "id": "n06",
+      "show": "75 − 63",
+      "a": "72 − 60",
+      "no": {
+       "78 − 60": "moves-the-two-apart-or-together",
+       "75 − 60": "moves-only-one"
+      }
+     },
+     {
+      "id": "n07",
+      "show": "44 − 18",
+      "a": "46 − 20",
+      "no": {
+       "42 − 20": "moves-the-two-apart-or-together",
+       "46 − 18": "moves-only-one"
+      }
+     },
+     {
+      "id": "n08",
+      "show": "73 − 31",
+      "a": "72 − 30",
+      "no": {
+       "74 − 30": "moves-the-two-apart-or-together",
+       "72 − 31": "moves-only-one"
+      }
+     },
+     {
+      "id": "n09",
+      "show": "86 − 67",
+      "a": "89 − 70",
+      "no": {
+       "83 − 70": "moves-the-two-apart-or-together",
+       "86 − 70": "moves-only-one"
+      }
+     },
+     {
+      "id": "n10",
+      "show": "66 − 52",
+      "a": "64 − 50",
+      "no": {
+       "68 − 50": "moves-the-two-apart-or-together",
+       "66 − 50": "moves-only-one"
+      }
+     },
+     {
+      "id": "n11",
+      "show": "43 − 28",
+      "a": "45 − 30",
+      "no": {
+       "41 − 30": "moves-the-two-apart-or-together",
+       "45 − 28": "moves-only-one"
+      }
+     },
+     {
+      "id": "n12",
+      "show": "57 − 22",
+      "a": "55 − 20",
+      "no": {
+       "59 − 20": "moves-the-two-apart-or-together",
+       "55 − 22": "moves-only-one"
+      }
+     },
+     {
+      "id": "n13",
+      "show": "42 − 19",
+      "a": "43 − 20",
+      "no": {
+       "41 − 20": "moves-the-two-apart-or-together",
+       "42 − 20": "moves-only-one"
+      }
+     },
+     {
+      "id": "n14",
+      "show": "59 − 33",
+      "a": "56 − 30",
+      "no": {
+       "62 − 30": "moves-the-two-apart-or-together",
+       "59 − 30": "moves-only-one"
+      }
+     },
+     {
+      "id": "n15",
+      "show": "86 − 28",
+      "a": "88 − 30",
+      "no": {
+       "84 − 30": "moves-the-two-apart-or-together",
+       "88 − 28": "moves-only-one"
+      }
+     },
+     {
+      "id": "n16",
+      "show": "77 − 33",
+      "a": "74 − 30",
+      "no": {
+       "80 − 30": "moves-the-two-apart-or-together",
+       "74 − 33": "moves-only-one"
+      }
+     },
+     {
+      "id": "n17",
+      "show": "78 − 58",
+      "a": "80 − 60",
+      "no": {
+       "76 − 60": "moves-the-two-apart-or-together",
+       "78 − 60": "moves-only-one"
+      }
+     },
+     {
+      "id": "n18",
+      "show": "78 − 51",
+      "a": "77 − 50",
+      "no": {
+       "79 − 50": "moves-the-two-apart-or-together",
+       "78 − 50": "moves-only-one"
+      }
+     },
+     {
+      "id": "n19",
+      "show": "81 − 28",
+      "a": "83 − 30",
+      "no": {
+       "79 − 30": "moves-the-two-apart-or-together",
+       "83 − 28": "moves-only-one"
+      }
+     },
+     {
+      "id": "n20",
+      "show": "87 − 62",
+      "a": "85 − 60",
+      "no": {
+       "89 − 60": "moves-the-two-apart-or-together",
+       "85 − 62": "moves-only-one"
+      }
+     },
+     {
+      "id": "n21",
+      "show": "64 − 39",
+      "a": "65 − 40",
+      "no": {
+       "63 − 40": "moves-the-two-apart-or-together",
+       "64 − 40": "moves-only-one"
+      }
+     },
+     {
+      "id": "n22",
+      "show": "81 − 43",
+      "a": "78 − 40",
+      "no": {
+       "84 − 40": "moves-the-two-apart-or-together",
+       "81 − 40": "moves-only-one"
+      }
+     },
+     {
+      "id": "n23",
+      "show": "66 − 27",
+      "a": "69 − 30",
+      "no": {
+       "63 − 30": "moves-the-two-apart-or-together",
+       "69 − 27": "moves-only-one"
+      }
+     },
+     {
+      "id": "n24",
+      "show": "65 − 33",
+      "a": "62 − 30",
+      "no": {
+       "68 − 30": "moves-the-two-apart-or-together",
+       "62 − 33": "moves-only-one"
+      }
+     },
+     {
+      "id": "n25",
+      "show": "73 − 37",
+      "a": "76 − 40",
+      "no": {
+       "70 − 40": "moves-the-two-apart-or-together",
+       "73 − 40": "moves-only-one"
+      }
+     },
+     {
+      "id": "n26",
+      "show": "51 − 31",
+      "a": "50 − 30",
+      "no": {
+       "52 − 30": "moves-the-two-apart-or-together",
+       "51 − 30": "moves-only-one"
+      }
+     },
+     {
+      "id": "n27",
+      "show": "89 − 39",
+      "a": "90 − 40",
+      "no": {
+       "88 − 40": "moves-the-two-apart-or-together",
+       "90 − 39": "moves-only-one"
+      }
+     },
+     {
+      "id": "n28",
+      "show": "68 − 31",
+      "a": "67 − 30",
+      "no": {
+       "69 − 30": "moves-the-two-apart-or-together",
+       "67 − 31": "moves-only-one"
+      }
+     },
+     {
+      "id": "n29",
+      "show": "81 − 68",
+      "a": "83 − 70",
+      "no": {
+       "79 − 70": "moves-the-two-apart-or-together",
+       "81 − 70": "moves-only-one"
+      }
+     },
+     {
+      "id": "n30",
+      "show": "57 − 43",
+      "a": "54 − 40",
+      "no": {
+       "60 − 40": "moves-the-two-apart-or-together",
+       "57 − 40": "moves-only-one"
+      }
+     },
+     {
+      "id": "n31",
+      "show": "81 − 17",
+      "a": "84 − 20",
+      "no": {
+       "78 − 20": "moves-the-two-apart-or-together",
+       "84 − 17": "moves-only-one"
+      }
+     },
+     {
+      "id": "n32",
+      "show": "63 − 22",
+      "a": "61 − 20",
+      "no": {
+       "65 − 20": "moves-the-two-apart-or-together",
+       "61 − 22": "moves-only-one"
+      }
+     },
+     {
+      "id": "n33",
+      "show": "52 − 39",
+      "a": "53 − 40",
+      "no": {
+       "51 − 40": "moves-the-two-apart-or-together",
+       "52 − 40": "moves-only-one"
+      }
+     },
+     {
+      "id": "n34",
+      "show": "78 − 33",
+      "a": "75 − 30",
+      "no": {
+       "81 − 30": "moves-the-two-apart-or-together",
+       "78 − 30": "moves-only-one"
+      }
+     },
+     {
+      "id": "n35",
+      "show": "83 − 39",
+      "a": "84 − 40",
+      "no": {
+       "82 − 40": "moves-the-two-apart-or-together",
+       "84 − 39": "moves-only-one"
+      }
+     },
+     {
+      "id": "n36",
+      "show": "75 − 62",
+      "a": "73 − 60",
+      "no": {
+       "77 − 60": "moves-the-two-apart-or-together",
+       "73 − 62": "moves-only-one"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "stories-with-a-gap",
+   "can": "story",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "storySum",
+   "params": {
+    "max": 100,
+    "only": [
+     "compare-more",
+     "compare-fewer",
+     "one-each",
+     "away-middle",
+     "join-middle",
+     "both-part",
+     "gave-start",
+     "compare-bigger-turned",
+     "away-end",
+     "compare-smaller",
+     "join-start",
+     "compare-smaller-turned"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-strip-that-slides",
+   "can": "slide",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": 24,
+      "s": 38,
+      "e": 62,
+      "d": 2,
+      "s2": 40,
+      "e2": 64
+     },
+     {
+      "l": 17,
+      "s": 46,
+      "e": 63,
+      "d": 4,
+      "s2": 50,
+      "e2": 67
+     },
+     {
+      "l": 35,
+      "s": 29,
+      "e": 64,
+      "d": 1,
+      "s2": 30,
+      "e2": 65
+     },
+     {
+      "l": 26,
+      "s": 57,
+      "e": 83,
+      "d": 3,
+      "s2": 60,
+      "e2": 86
+     }
+    ]
+   },
+   "materials": "a tape measure with centimeters, at least 100 long, lying flat on the table | a strip of paper {l} centimeters long",
+   "setup": "lay the strip beside the tape so that it goes from {s} to {e}",
+   "ask": "ask: which minus tells how long the strip is? | say: slide it up by {d} | ask: which minus is it now? did the strip get longer? | ask: which of the two is easier to work out? why? | then child slides it to another easy place | answer: {e} − {s}, then {e2} − {s2}; both {l}",
+   "watch": [
+    {
+     "see": "says that the strip is still the same length, so the answer must be too",
+     "means": "may see why the trick works",
+     "next": "ask: would it work if only one end moved?"
+    },
+    {
+     "see": "works both out to be sure",
+     "means": "a fair check",
+     "next": "ask: could you have known it before?"
+    },
+    {
+     "see": "reads only the upper end",
+     "means": "may take the place for the length",
+     "next": "ask: where does the strip begin?"
+    },
+    {
+     "see": "is off by one",
+     "means": "the strip or the tape may have slipped",
+     "next": "line up the lower end once more"
+    }
+   ],
+   "safety": "blunt scissors, used sitting down | a metal tape can snap back and has sharp edges: a grown-up pulls it out and in, or use a soft one"
+  },
+  {
+   "id": "three-questions-for-one-minus",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 62,
+      "b": 38,
+      "n": 24,
+      "x": "62 birds, 38 fly off: how many are left?",
+      "y": "a rope of 62 feet and one of 38 feet: how much longer is the first?",
+      "z": "you want 62 stickers and have 38: how many more do you need?"
+     },
+     {
+      "a": 81,
+      "b": 45,
+      "n": 36,
+      "x": "81 rolls, 45 are sold: how many are left?",
+      "y": "one tower has 81 blocks, one has 45: how many more has the first?",
+      "z": "81 seats, 45 people sit: how many seats are still free?"
+     },
+     {
+      "a": 74,
+      "b": 29,
+      "n": 45,
+      "x": "74 leaves on a branch, 29 fall: how many are left?",
+      "y": "one path has 74 steps, one has 29: how many steps more has the first?",
+      "z": "a book has 74 pages, you have read 29: how many are still to read?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {a} − {b}",
+   "ask": "say: make a story with a question for this minus, where something goes away | then one where two things are compared | then one where something is still missing | ask: what is the answer to each? | ask: why does one minus fit three stories? | answer: {n} each time | examples: {x} | {y} | {z}",
+   "watch": [
+    {
+     "see": "makes three that truly differ",
+     "means": "may see that minus is more than taking away",
+     "next": "ask: draw each one with bars or on a line"
+    },
+    {
+     "see": "makes three stories where something goes away",
+     "means": "may know only that kind",
+     "next": "say: this time nothing goes away; there are two ropes"
+    },
+    {
+     "see": "turns the numbers round",
+     "means": "the order counts in a minus",
+     "next": "ask: how many do we have at the start? can we take that many away?"
+    },
+    {
+     "see": "ends without a question",
+     "means": "may tell only what happens",
+     "next": "ask: what does somebody want to know?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "opening a ten in columns": "subtraction-two-digit-regrouping-2nd",
+  "rounding one number": "mental-math-two-digit-subtraction-2nd"
+ },
+ "sources": [
+  "https://www.thenational.academy/teachers/programmes/maths-primary-ks2/units/use-equivalence-and-compensation-to-simplify-and-solve-subtraction-problems/lessons/explain-and-represent-constant-difference-for-subtraction",
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/number-and-quantity/add-and-subtract-within-100"
+ ]
+}

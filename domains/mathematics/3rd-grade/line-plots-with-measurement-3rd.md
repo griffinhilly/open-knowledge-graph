@@ -20,10 +20,18 @@ status: validated
 # Creating and Interpreting Line Plots
 
 ## Core Idea
-A line plot displays data on a number line using Xs or dots above each value. It's useful for measurement data (lengths, heights) and shows the distribution of values, with gaps and clusters visible.
+A line plot puts one X above a number line for each thing you measured. The marks can be half inches, and all steps are even, also where there is no X. You see at a glance where many things are close together, where nothing is, and what lies far out. From the first X to the last you see how much longer the longest is than the shortest.
 
 ## How It's Best Learned
-Have the class measure something real, such as each learner's pencil, to the nearest half inch. Draw a number line marked in halves from the shortest length to the longest, and have each learner place their own X. Then ask questions the plot answers: which length is most common, where the gaps are, and how much longer the longest pencil is than the shortest.
+1. Fetch ten things, such as envelopes, spoons or blocks.
+2. Measure each to the nearest half inch and write a list.
+3. Circle the smallest and the largest number. Your line runs from one to the other, with a mark at every half.
+4. Put one X for each thing and cross its number out.
+5. Look for three things: a crowd, a gap, one that lies far out.
+6. If one lies far out, measure it again. It may be a slip, or it may be true.
+7. Hide the list and ask somebody three questions that the plot can answer.
+
+Stuck with the halves? Read all the marks aloud: 3, 3 and a half, 4, 4 and a half.
 
 ## Common Misconceptions
 - The number line only needs the values that appear in the data. (The scale must show every value in the range, evenly spaced, including values with no Xs. Otherwise the gaps disappear.)
@@ -43,15 +51,15 @@ Have the class measure something real, such as each learner's pencil, to the nea
   answer: 2
   explanation: "Count the number of times 7 appears in the data: 7, 7, 7, 7, 7 — five times. Each data value gets one X above its position on the number line, and Xs are stacked when the same value appears more than once. So 5 Xs are stacked above the 7. This is the core mechanic of a line plot: one X per data point, stacked to show how many times each value occurs. The height of the stack IS the count."
 
-- question: "A line plot of student heights shows many Xs clustered between 48 and 52 inches, then a gap with no Xs, then two Xs at 60 and 61 inches. What do the two isolated Xs tell you?"
+- question: "Kim measures pencils in inches: 6, 7, 7, 6 1/2, 7, 18. What should Kim do about the 18?"
   type: multiple-choice
   options:
-    - "Those two students measured incorrectly and should redo their measurements"
-    - "Those values are outliers — isolated data points far from the main cluster that are worth investigating"
-    - "The line plot has a drawing error because values this far apart cannot be in the same data set"
-    - "Those two students are the shortest in the class"
+    - "Leave it out, because it spoils the plot"
+    - "Measure that pencil again and look at the ruler"
+    - "Change it to 7, because most of the others are 7"
+    - "Stop the line at 7 and put the X there at the end"
   answer: 1
-  explanation: "Outliers are data values that sit far away from the rest of the data, with a gap between them and the main cluster. They don't mean the data is wrong — they mean those values are unusually different from most of the group. On a line plot, outliers are easy to spot because of the visible gap. They are worth investigating: are those students older? Did they measure differently? The line plot makes this visible in a way a list of numbers does not."
+  explanation: "A number far out may be true or a slip. 18 centimeters are about 7 inches, so Kim may have read the other side of the ruler. Nobody knows before looking again."
 
 - question: "On a line plot, a taller stack of Xs above a value means that value appears more often in the data set."
   type: true-false
@@ -71,10 +79,14 @@ Have the class measure something real, such as each learner's pencil, to the nea
 
 ## Explainer
 
-You already know what a line plot is: a number line with Xs (or dots) stacked above it to show how many times each value appears in a data set. Now you are combining that display tool with measurement data — lengths, heights, or other quantities that students actually measured. This pairing matters because measurement data often has many different values spread across a range, and a line plot reveals the shape of that spread in a way a list of numbers never could.
+You know line plots with whole inches. Now the marks show halves, too.
 
-To **create a line plot**, start by collecting or being given a set of measurements. Draw a number line that spans from the smallest to the largest value, with marks for each value that might appear. Then go through the data one observation at a time and place an X above the matching position. If three students measured a bean plant at 7 centimeters, there will be three Xs stacked above the 7. When you are done, every data point is represented, and the stack heights show you which values are most common.
+Here are twigs in inches: 4, 4 1/2, 4 1/2, 5, 5, 5, 6 1/2. The shortest is 4 and the longest is 6 1/2. So the line runs from 4 to 6 1/2, with a mark at each half. Write the marks that nobody needs, too: 5 1/2 and 6. Now put an X for each twig. That makes seven X.
 
-To **interpret a line plot**, ask four questions: Where are the values **clustered**? That is where most of the data sits. Are there **gaps** — values with no Xs? Gaps suggest something divides the group into subsets. Are there **outliers** — isolated values far from the rest? Outliers are worth investigating. What is the **range** — the distance from the smallest to the largest value? A wide range means lots of variation; a narrow range means most measurements were similar.
+What do you see? A crowd, or cluster, at 4 1/2 and 5. A gap, with nothing at 5 1/2 and 6. One twig lies apart, at 6 1/2.
 
-Line plots connect data collection to visual reasoning. When a class measures the lengths of different caterpillars and plots the results, the line plot answers questions that looking at the raw numbers cannot easily answer: Are most caterpillars about the same length, or is there a wide spread? Are there any unusually long or short ones? This visual summary of measurement data is a foundation for more advanced data analysis you will encounter in later grades — where the same questions of center, spread, and shape will be answered with more powerful tools.
+How much longer is the longest than the shortest? Go from 4 to 6 1/2: 2 1/2 inches. Take the smallest and the largest for that, not the first and the last in the list.
+
+Sometimes one X lies very far out. It may be true: one very long twig. Or somebody read the ruler wrongly. The plot cannot tell you which. Look again, and do not just rub it out.
+
+A plot shows how many and how long. It does not show which twig it was, or why.

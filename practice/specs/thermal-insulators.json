@@ -1,0 +1,638 @@
+{
+ "topic": "thermal-insulators",
+ "understand": {
+  "slow": "an insulator slows warmth down; it makes no warmth and no cold",
+  "both": "it works both ways: a blanket keeps soup warm and ice cold",
+  "air": "the trick is mostly still air in tiny pockets: wool, foam, feathers, crumpled paper",
+  "wet": "wet, squashed or drafty: it works worse, since water passes warmth on and moving air carries it off",
+  "metal": "solid metal passes warmth on fast; a shiny foil can send back warmth that comes as rays, if there is a gap",
+  "end": "nothing stops warmth for ever; in the end all is as warm as the room",
+  "flask": "an insulated flask has an empty gap between two walls: with hardly any air there, hardly any warmth crosses"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells what slows warmth and what passes it on"
+  },
+  "read": {
+   "claim": "produce",
+   "does": "reads and compares test results"
+  },
+  "both": {
+   "claim": "explain",
+   "does": "explains that insulators work both ways"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "runs a fair test with ice"
+  },
+  "say": {
+   "claim": "explain",
+   "does": "says in better words what an insulator does"
+  }
+ },
+ "errors": {
+  "good-one-missed": {
+   "looks": "overlooks a good insulator",
+   "suggests": "may not see the air in it",
+   "next": "ask: is there still air trapped in it?"
+  },
+  "metal-keeps": {
+   "looks": "thinks metal keeps warmth or cold best",
+   "suggests": "cans and flasks are of metal outside",
+   "next": "ask: does a metal spoon in soup stay cool at the handle?"
+  },
+  "blanket-makes-warm": {
+   "looks": "thinks the blanket itself is warm",
+   "suggests": "one feels warm in it",
+   "next": "ask: is a coat on a hook warm? feel it"
+  },
+  "cold-comes-in": {
+   "looks": "thinks cold creeps in or out",
+   "suggests": "people say: shut the door, the cold comes in",
+   "next": "ask: which way does the warmth go?"
+  },
+  "counts-the-lines": {
+   "looks": "types how many lines the bar reaches",
+   "suggests": "each line stands for more than one",
+   "next": "count along the side: what does one line stand for?"
+  },
+  "adds-instead": {
+   "looks": "adds two bars where the difference is asked",
+   "suggests": "more may sound like add",
+   "next": "ask: how far above the short bar does the tall one reach?"
+  },
+  "reads-one-bar": {
+   "looks": "gives the height of the tall bar only",
+   "suggests": "may stop after the first step",
+   "next": "ask: and how tall is the other one?"
+  },
+  "reads-the-wrong-bar": {
+   "looks": "gives the number of another bar",
+   "suggests": "may have looked one bar too far",
+   "next": "put a finger on the name, then go straight up"
+  },
+  "one-line-off": {
+   "looks": "is one line too high or too low",
+   "suggests": "the eye slips to the next line",
+   "next": "lay the edge of a paper along the top of the bar"
+  },
+  "stops-for-ever": {
+   "looks": "thinks a good insulator stops all warmth",
+   "suggests": "it works so well for an hour",
+   "next": "ask: and tomorrow morning?"
+  },
+  "thick-is-all": {
+   "looks": "thinks only thickness counts",
+   "suggests": "thicker coats are often warmer",
+   "next": "ask: a thick iron plate or a thin fleece?"
+  },
+  "two-changes": {
+   "looks": "does not mind two differences at once",
+   "suggests": "one looks at the winner only",
+   "next": "ask: was it the stuff, or how much there was?"
+  }
+ },
+ "lines": {
+  "ins": "warmth on one side, cold on the other. how does warmth get through?",
+  "ins.s": "still air in tiny pockets, or a stuff that passes warmth on badly",
+  "ins.f": "metal, stone, water or moving air passes warmth on quickly",
+  "ins.gap": "almost nothing is in the gap, so almost nothing can pass the warmth on",
+  "ins.wet": "water has filled the air pockets, and water passes warmth on far better than still air",
+  "ins.wind": "the wind carries off the thin layer of warmed air again and again",
+  "ice.read": "equal ice cubes in equal cups, each cup wrapped in something else. how many minutes did the ice in {a} last?",
+  "ice.more": "equal ice cubes in equal cups, each cup wrapped in something else. how many more minutes did the ice in {a} last than in {b}?",
+  "cot.ice": "which one melts later?",
+  "cot.ice.why": "the sock slows the warmth of the room on its way in",
+  "cot.hook": "what does it show?",
+  "cot.hook.why": "a coat makes no warmth; it only slows yours on the way out",
+  "cot.window": "what really happens?",
+  "cot.window.why": "warmth always goes from the warmer thing to the cooler one",
+  "cot.lunch": "what would you wrap it in?",
+  "cot.lunch.why": "the towel holds still air and slows the warmth of the room",
+  "cot.day": "how cold is the juice then?",
+  "cot.day.why": "an insulator slows warmth, but it cannot stop it",
+  "cot.bird": "what does that do?",
+  "cot.bird.why": "more air between the feathers, slower loss of warmth",
+  "cot.squash": "how well does it work?",
+  "cot.squash.why": "the air is pressed out, and the air did the work",
+  "cot.fair": "what does that prove about paper and wool?",
+  "cot.fair.why": "same number of layers, or the test cannot tell",
+  "cot.spoon": "which one has the lower temperature?",
+  "cot.spoon.why": "metal takes the warmth of your hand away faster",
+  "cot.lid": "where does most of the warmth get away?",
+  "cot.lid.why": "warm air and steam rise off the water, so a lid helps a lot"
+ },
+ "tasks": [
+  {
+   "id": "slow-or-fast",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "groups": {
+     "s": "slowly: a good insulator",
+     "f": "quickly: a poor insulator"
+    },
+    "items": [
+     {
+      "t": "A dry wool blanket",
+      "g": "s",
+      "e": {
+       "f": "good-one-missed"
+      }
+     },
+     {
+      "t": "A foam cooler wall",
+      "g": "s",
+      "e": {
+       "f": "good-one-missed"
+      }
+     },
+     {
+      "t": "A down jacket, fluffed up",
+      "g": "s",
+      "e": {
+       "f": "good-one-missed"
+      }
+     },
+     {
+      "t": "Crumpled newspaper in a box",
+      "g": "s",
+      "e": {
+       "f": "good-one-missed"
+      }
+     },
+     {
+      "t": "Bubble wrap round a cup",
+      "g": "s",
+      "e": {
+       "f": "good-one-missed"
+      }
+     },
+     {
+      "t": "A cork mat",
+      "g": "s",
+      "e": {
+       "f": "good-one-missed"
+      }
+     },
+     {
+      "t": "The thick fur of a sheep",
+      "g": "s",
+      "e": {
+       "f": "good-one-missed"
+      }
+     },
+     {
+      "t": "Loose dry straw",
+      "g": "s",
+      "e": {
+       "f": "good-one-missed"
+      }
+     },
+     {
+      "t": "A fleece hat",
+      "g": "s",
+      "e": {
+       "f": "good-one-missed"
+      }
+     },
+     {
+      "t": "A wooden spoon",
+      "g": "s",
+      "e": {
+       "f": "good-one-missed"
+      }
+     },
+     {
+      "t": "Two window panes with still air between",
+      "g": "s",
+      "e": {
+       "f": "good-one-missed"
+      }
+     },
+     {
+      "t": "A bird’s feathers, puffed up",
+      "g": "s",
+      "e": {
+       "f": "good-one-missed"
+      }
+     },
+     {
+      "t": "A quilt filled with cotton",
+      "g": "s",
+      "e": {
+       "f": "good-one-missed"
+      }
+     },
+     {
+      "t": "A felt slipper sole",
+      "g": "s",
+      "e": {
+       "f": "good-one-missed"
+      }
+     },
+     {
+      "t": "Glass wool in the wall of a house",
+      "g": "s",
+      "e": {
+       "f": "good-one-missed"
+      }
+     },
+     {
+      "t": "The empty gap in the wall of a thermos bottle",
+      "g": "s",
+      "e": {
+       "f": "good-one-missed"
+      },
+      "w": "gap"
+     },
+     {
+      "t": "Thick corrugated cardboard",
+      "g": "s",
+      "e": {
+       "f": "good-one-missed"
+      }
+     },
+     {
+      "t": "A steel spoon",
+      "g": "f",
+      "e": {
+       "s": "metal-keeps"
+      }
+     },
+     {
+      "t": "A copper pot",
+      "g": "f",
+      "e": {
+       "s": "metal-keeps"
+      }
+     },
+     {
+      "t": "Aluminum foil pressed tight on a cup",
+      "g": "f",
+      "e": {
+       "s": "metal-keeps"
+      }
+     },
+     {
+      "t": "An iron railing",
+      "g": "f",
+      "e": {
+       "s": "metal-keeps"
+      }
+     },
+     {
+      "t": "A silver tray",
+      "g": "f",
+      "e": {
+       "s": "metal-keeps"
+      }
+     },
+     {
+      "t": "A brass doorknob",
+      "g": "f",
+      "e": {
+       "s": "metal-keeps"
+      }
+     },
+     {
+      "t": "A stone floor",
+      "g": "f",
+      "e": {
+       "s": "thick-is-all"
+      }
+     },
+     {
+      "t": "A soaking wet sock",
+      "g": "f",
+      "e": {
+       "s": "blanket-makes-warm"
+      },
+      "w": "wet"
+     },
+     {
+      "t": "A steel bench in the park",
+      "g": "f",
+      "e": {
+       "s": "metal-keeps"
+      }
+     },
+     {
+      "t": "A thin aluminum pan",
+      "g": "f",
+      "e": {
+       "s": "metal-keeps"
+      }
+     },
+     {
+      "t": "A gold ring",
+      "g": "f",
+      "e": {
+       "s": "metal-keeps"
+      }
+     },
+     {
+      "t": "A thick iron plate",
+      "g": "f",
+      "e": {
+       "s": "thick-is-all"
+      }
+     },
+     {
+      "t": "A marble tabletop",
+      "g": "f",
+      "e": {
+       "s": "thick-is-all"
+      }
+     },
+     {
+      "t": "A strong wind on bare skin",
+      "g": "f",
+      "e": {
+       "s": "cold-comes-in"
+      },
+      "w": "wind"
+     },
+     {
+      "t": "A steel sink",
+      "g": "f",
+      "e": {
+       "s": "metal-keeps"
+      }
+     },
+     {
+      "t": "A wool sweater soaked with rain",
+      "g": "f",
+      "e": {
+       "s": "blanket-makes-warm"
+      },
+      "w": "wet"
+     }
+    ],
+    "ask": "ins"
+   },
+   "items": 10
+  },
+  {
+   "id": "how-long-did-the-ice-last",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "barGraph",
+   "params": {
+    "labels": [
+     "cup A",
+     "cup B",
+     "cup C",
+     "cup D",
+     "cup E"
+    ],
+    "scale": [
+     5,
+     10,
+     20
+    ],
+    "tall": [
+     2,
+     8
+    ],
+    "asks": [
+     "read",
+     "more"
+    ],
+    "line": "ice"
+   },
+   "items": 8
+  },
+  {
+   "id": "coat-for-ice",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "cot",
+    "items": [
+     {
+      "id": "ice",
+      "show": "Two equal ice cubes lie on two plates. One is wrapped in a thick, dry wool sock.",
+      "a": "The one in the sock, by a good while",
+      "no": {
+       "The bare one, since wool is warm": "blanket-makes-warm",
+       "Both at the same time, a sock does nothing": "good-one-missed"
+      }
+     },
+     {
+      "id": "hook",
+      "show": "A winter coat has hung on a hook all night in a cool hall. A thermometer lies in its pocket.",
+      "a": "As much as the air in the hall",
+      "no": {
+       "More than the air, as coats are warm": "blanket-makes-warm",
+       "Less than the air in the hall": "cold-comes-in"
+      }
+     },
+     {
+      "id": "window",
+      "show": "You sit by a cold window and feel chilly.",
+      "a": "Warmth leaves your body",
+      "no": {
+       "The cold flies into you": "cold-comes-in",
+       "The glass makes cold": "cold-comes-in"
+      }
+     },
+     {
+      "id": "lunch",
+      "show": "A cold yogurt must stay cold until noon.",
+      "a": "A dry towel, folded thick",
+      "no": {
+       "A sheet of foil pressed on tight": "metal-keeps",
+       "Nothing, a towel would warm it up": "blanket-makes-warm"
+      }
+     },
+     {
+      "id": "day",
+      "show": "Cool juice is in the best cooler of the shop. Nobody opens it for a week, and there is no ice.",
+      "a": "Just as warm as the room",
+      "no": {
+       "As cold as on the first day": "stops-for-ever",
+       "Colder than on the first day": "cold-comes-in"
+      }
+     },
+     {
+      "id": "bird",
+      "show": "On an icy day a bird puffs up its feathers and looks like a ball.",
+      "a": "It traps much more still air",
+      "no": {
+       "It makes the feathers warm by rubbing": "blanket-makes-warm",
+       "It lets the cold slide off": "cold-comes-in"
+      }
+     },
+     {
+      "id": "squash",
+      "show": "A down jacket was squashed flat under a heavy box. Someone wears it like that.",
+      "a": "Worse than when it was fluffy",
+      "no": {
+       "Better, as it is denser now": "thick-is-all",
+       "As before, it is the same down": "thick-is-all"
+      }
+     },
+     {
+      "id": "fair",
+      "show": "Kim wraps one cup in 1 layer of wool and one in 6 layers of paper. The paper cup stays warm longer.",
+      "a": "Nothing yet, the layers differed",
+      "no": {
+       "Paper is always better than wool": "two-changes",
+       "Wool is a poor insulator": "two-changes"
+      }
+     },
+     {
+      "id": "spoon",
+      "show": "A metal bench and a wooden bench stand in the same cold park. The metal one feels colder.",
+      "a": "Neither, they are equal",
+      "no": {
+       "The metal one, you can feel it": "cold-comes-in",
+       "The wooden one": "metal-keeps"
+      }
+     },
+     {
+      "id": "lid",
+      "show": "A cup of warm water is wrapped in fleece all round, but it has no lid.",
+      "a": "Straight up from the open top",
+      "no": {
+       "Through the fleece all round": "good-one-missed",
+       "Nowhere, fleece holds it all": "stops-for-ever"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-ice-lasts",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a thick, dry sock round the cup and over its top",
+      "b": "nothing",
+      "r": "the ice in the sock lasts clearly longer"
+     },
+     {
+      "a": "one sheet of newspaper, crumpled loosely round it, in a bigger cup",
+      "b": "one sheet of newspaper, folded flat and wound on tight",
+      "r": "loose paper often wins, as it holds more air; if not, look at gaps and at the top"
+     },
+     {
+      "a": "a sock round the cup, with a saucer as a lid",
+      "b": "the same kind of sock round the cup, without a lid",
+      "r": "with the lid it lasts longer"
+     }
+    ]
+   },
+   "materials": "two equal plastic cups | equal ice cubes, two in each | for the first: {a} | for the second: {b} | a clock, paper",
+   "setup": "put two equal ice cubes into each cup | wrap one cup with {a}; the other gets {b} | both cups stand side by side, out of the sun",
+   "ask": "your child bets first: which ice is gone later, and why? | look quickly every 15 minutes, draw how much is left, and close up again | usual result: {r} | ask: did the wrapping make cold? | ask: would the same wrapping keep warm soup warm too? | ask: what did we keep the same?",
+   "watch": [
+    {
+     "see": "says: the sock keeps the warmth out",
+     "means": "knows that it works both ways",
+     "next": "ask: and in winter, what does it keep in?"
+    },
+    {
+     "see": "bets that the sock melts the ice",
+     "means": "the usual idea: wool is warm",
+     "next": "do not say a word; let the ice show it"
+    },
+    {
+     "see": "looks every minute",
+     "means": "curious; each look lets warm air in",
+     "next": "agree on a time and set a clock"
+    },
+    {
+     "see": "the difference is small",
+     "means": "cubes of unequal size, or a draft",
+     "next": "take more ice and measure the water under it with a spoon"
+    }
+   ],
+   "safety": "take the ice with a dry cloth or a spoon, not with a wet hand; do not hold it for long; if it sticks, do not pull: lukewarm water over it | ice cubes are a choking risk for a child under 3 or one who mouths things | plastic cups, no glass; empty them at once after and wipe the floor"
+  },
+  {
+   "id": "mend-the-warm-words",
+   "can": "say",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "My blanket is warm.",
+      "good": "the blanket slows down the warmth of my own body",
+      "test": "put a thermometer that has no mercury under a blanket with nobody in it"
+     },
+     {
+      "claim": "The cooler makes the drinks cold.",
+      "good": "the cooler slows the warmth that wants to come in; the ice or the refrigerator took the warmth out",
+      "test": "put a drink as warm as the room into a cooler with no ice"
+     },
+     {
+      "claim": "My jacket keeps the cold out.",
+      "good": "my jacket holds my warmth in, and it stops the wind",
+      "test": "ask: does cold ever move? warmth does"
+     },
+     {
+      "claim": "The thermos knows whether the soup is hot or the juice is cold.",
+      "good": "it knows nothing: it slows warmth both ways, out of the soup and into the juice",
+      "test": "draw both bottles with an arrow for the warmth"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say the sentence as if you meant it: {claim}",
+   "ask": "say: everybody talks like that. how would you say it if a scientist listened? | one good answer: {good} | your child draws an arrow for the way the warmth goes | an idea to check it: {test} | ask: when does it matter which words we use?",
+   "watch": [
+    {
+     "see": "draws the arrow from warm to cool",
+     "means": "has the heart of it",
+     "next": "ask: how would the arrow look on a hot summer day?"
+    },
+    {
+     "see": "draws an arrow for the cold",
+     "means": "daily words",
+     "next": "ask: which of the two gets warmer, which cooler?"
+    },
+    {
+     "see": "says: but it feels warm!",
+     "means": "it does feel so",
+     "next": "ask: what is it like in the first second, before you warmed it?"
+    }
+   ],
+   "safety": "talking and drawing | a thermometer only without mercury"
+  }
+ ],
+ "left_out": {
+  "warm water in cups": "ice shows the same and nothing is hot",
+  "which metals pass warmth on": "in heat-conduction-basics"
+ },
+ "sources": [
+  "https://beyondpenguins.ehe.osu.edu/?p=2919",
+  "https://edu.rsc.org/download?ac=14860 (summary only)"
+ ]
+}

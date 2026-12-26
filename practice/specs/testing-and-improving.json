@@ -1,0 +1,686 @@
+{
+ "topic": "testing-and-improving",
+ "understand": {
+  "goal": "say before the test what counts as good: a number or a clear yes or no",
+  "same": "the same test each time, several goes, and write it down",
+  "look": "look where and how it fails, not only that it fails",
+  "one": "change one thing, then test again: so you know what helped",
+  "keep": "keep what works; go back if a change makes it worse",
+  "luck": "single results jump about; a small gain may be luck",
+  "end": "stop when the goal is met, or when a better goal is worth it"
+ },
+ "can": {
+  "plan": {
+   "claim": "recognize",
+   "does": "tells one clear change from many or from a wish"
+  },
+  "read": {
+   "claim": "produce",
+   "does": "reads and compares results of several rounds"
+  },
+  "next": {
+   "claim": "explain",
+   "does": "draws the right step from test notes"
+  },
+  "spin": {
+   "claim": "transfer",
+   "does": "tests a paper spinner and changes one thing"
+  },
+  "notes": {
+   "claim": "explain",
+   "does": "reads made-up notes and gives the next order"
+  }
+ },
+ "errors": {
+  "one-change-missed": {
+   "looks": "takes one clear change for several or for a vague one",
+   "suggests": "one change can touch many parts",
+   "next": "ask: how many things are different after it?"
+  },
+  "changes-too-much": {
+   "looks": "is happy with several changes at once",
+   "suggests": "it is quicker",
+   "next": "ask: which one helped?"
+  },
+  "too-vague": {
+   "looks": "takes a wish for a plan",
+   "suggests": "the wish is clear in the head",
+   "next": "ask: what exactly will your hands do?"
+  },
+  "counts-the-lines": {
+   "looks": "types how many lines the bar reaches",
+   "suggests": "each line stands for more than one",
+   "next": "count along the side: what does one line stand for?"
+  },
+  "adds-instead": {
+   "looks": "adds two bars where the difference is asked",
+   "suggests": "more may sound like add",
+   "next": "ask: how far above the short bar does the tall one reach?"
+  },
+  "reads-one-bar": {
+   "looks": "gives the height of the tall bar only",
+   "suggests": "may stop after the first step",
+   "next": "ask: and how tall is the other one?"
+  },
+  "reads-the-wrong-bar": {
+   "looks": "gives the number of another bar",
+   "suggests": "may have looked one bar too far",
+   "next": "put a finger on the name, then go straight up"
+  },
+  "one-line-off": {
+   "looks": "is one line too high or too low",
+   "suggests": "the eye slips to the next line",
+   "next": "lay the edge of a paper along the top of the bar"
+  },
+  "starts-over": {
+   "looks": "throws all of it away",
+   "suggests": "starting anew feels clean",
+   "next": "ask: which part worked?"
+  },
+  "test-was-changed": {
+   "looks": "does not see that the test was changed too",
+   "suggests": "one looks only at the thing",
+   "next": "ask: was the test just the same?"
+  },
+  "sees-what-was-hoped": {
+   "looks": "reads the notes as hoped",
+   "suggests": "one wants the change to work",
+   "next": "cover the names and compare only the numbers"
+  },
+  "one-go-is-enough": {
+   "looks": "trusts a single try",
+   "suggests": "the first result is exciting",
+   "next": "ask: would it come out the same again?"
+  }
+ },
+ "lines": {
+  "one": "a note for the next round. what kind of note is it?",
+  "one.o": "only one thing is different, and anybody could do it",
+  "one.m": "two or more things are different, so nobody will know which one helped",
+  "one.v": "it does not say what to do",
+  "rnd.read": "a paper bridge was tested with coins in four rounds. how many coins did it hold in {a}?",
+  "rnd.more": "a paper bridge was tested with coins in four rounds. how many more coins did it hold in {a} than in {b}?",
+  "nxt.half": "what now?",
+  "nxt.half.why": "the notes show the place, so change that place",
+  "nxt.three": "what do the notes say?",
+  "nxt.three.why": "every go with the new wing beats every go with the old one",
+  "nxt.luck": "what do you say?",
+  "nxt.luck.why": "the numbers overlap: the difference may be luck",
+  "nxt.once": "is it better than version one?",
+  "nxt.once.why": "one go can be luck; do several with each",
+  "nxt.wind": "what is the trouble?",
+  "nxt.wind.why": "the wind may have done it",
+  "nxt.worse": "what do you do?",
+  "nxt.worse.why": "a change that does harm is news too; the old version still stands in the notes",
+  "nxt.five": "what do you know?",
+  "nxt.five.why": "some may even have done harm",
+  "nxt.before": "what should he do sooner?",
+  "nxt.before.why": "with the goal set before, nobody can bend it to fit the result",
+  "nxt.memo": "what was missing?",
+  "nxt.memo.why": "version, change, results: three short lines do it",
+  "nxt.done": "what now?",
+  "nxt.done.why": "a goal also tells you when it is good enough"
+ },
+ "tasks": [
+  {
+   "id": "one-change-or-a-wish",
+   "can": "plan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "groups": {
+     "o": "one clear change",
+     "m": "several changes at once",
+     "v": "only a wish"
+    },
+    "items": [
+     {
+      "t": "Make the foot two inches wider",
+      "g": "o",
+      "e": {
+       "m": "one-change-missed",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Use tape in place of glue",
+      "g": "o",
+      "e": {
+       "m": "one-change-missed",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Fold the left and right wing tips up",
+      "g": "o",
+      "e": {
+       "m": "one-change-missed",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Take thicker card for the floor and nothing else",
+      "g": "o",
+      "e": {
+       "m": "one-change-missed",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Make front and back edge one inch longer",
+      "g": "o",
+      "e": {
+       "m": "one-change-missed",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Put the clip on the nose, not the tail",
+      "g": "o",
+      "e": {
+       "m": "one-change-missed",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Add one bar from corner to corner",
+      "g": "o",
+      "e": {
+       "m": "one-change-missed",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Turn the roof the other way round",
+      "g": "o",
+      "e": {
+       "m": "one-change-missed",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Fill the bag only half full",
+      "g": "o",
+      "e": {
+       "m": "one-change-missed",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Use four wheels in place of three",
+      "g": "o",
+      "e": {
+       "m": "one-change-missed",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Move the hole to the middle",
+      "g": "o",
+      "e": {
+       "m": "one-change-missed",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Wax the bottom of the sled",
+      "g": "o",
+      "e": {
+       "m": "one-change-missed",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Take thicker card and make it shorter",
+      "g": "m",
+      "e": {
+       "o": "changes-too-much",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Add tape, a wider foot and a new roof",
+      "g": "m",
+      "e": {
+       "o": "changes-too-much",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "New paper, now folded twice, not once",
+      "g": "m",
+      "e": {
+       "o": "changes-too-much",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "New wheels, plus a steeper ramp",
+      "g": "m",
+      "e": {
+       "o": "changes-too-much",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Make it bigger, and paint it with wax too",
+      "g": "m",
+      "e": {
+       "o": "changes-too-much",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Swap the string and move the hole",
+      "g": "m",
+      "e": {
+       "o": "changes-too-much",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Shorter wings with one more clip",
+      "g": "m",
+      "e": {
+       "o": "changes-too-much",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Take a new box and put the lid at the side",
+      "g": "m",
+      "e": {
+       "o": "changes-too-much",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Glue it, tape it, and add two bars",
+      "g": "m",
+      "e": {
+       "o": "changes-too-much",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Foil in place of paper, with higher sides",
+      "g": "m",
+      "e": {
+       "o": "changes-too-much",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Shorten the legs and spread them out",
+      "g": "m",
+      "e": {
+       "o": "changes-too-much",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Fold the tail and choose heavier paper",
+      "g": "m",
+      "e": {
+       "o": "changes-too-much",
+       "v": "one-change-missed"
+      }
+     },
+     {
+      "t": "Make it better",
+      "g": "v",
+      "e": {
+       "o": "too-vague",
+       "m": "too-vague"
+      }
+     },
+     {
+      "t": "Make it strong and beautiful",
+      "g": "v",
+      "e": {
+       "o": "too-vague",
+       "m": "too-vague"
+      }
+     },
+     {
+      "t": "Do it right this time",
+      "g": "v",
+      "e": {
+       "o": "too-vague",
+       "m": "too-vague"
+      }
+     },
+     {
+      "t": "It should fly like a real one",
+      "g": "v",
+      "e": {
+       "o": "too-vague",
+       "m": "too-vague"
+      }
+     },
+     {
+      "t": "Improve the weak spots",
+      "g": "v",
+      "e": {
+       "o": "too-vague",
+       "m": "too-vague"
+      }
+     },
+     {
+      "t": "Make it look less silly",
+      "g": "v",
+      "e": {
+       "o": "too-vague",
+       "m": "too-vague"
+      }
+     },
+     {
+      "t": "Think again and try harder",
+      "g": "v",
+      "e": {
+       "o": "too-vague",
+       "m": "too-vague"
+      }
+     },
+     {
+      "t": "It must not fall over any more",
+      "g": "v",
+      "e": {
+       "o": "too-vague",
+       "m": "too-vague"
+      }
+     },
+     {
+      "t": "Find a nicer way to hold it",
+      "g": "v",
+      "e": {
+       "o": "too-vague",
+       "m": "too-vague"
+      }
+     },
+     {
+      "t": "Think about the wheels again",
+      "g": "v",
+      "e": {
+       "o": "too-vague",
+       "m": "too-vague"
+      }
+     },
+     {
+      "t": "Make sure that it works",
+      "g": "v",
+      "e": {
+       "o": "too-vague",
+       "m": "too-vague"
+      }
+     },
+     {
+      "t": "Work on speed and power",
+      "g": "v",
+      "e": {
+       "o": "too-vague",
+       "m": "too-vague"
+      }
+     }
+    ],
+    "ask": "one"
+   },
+   "items": 10
+  },
+  {
+   "id": "what-do-the-rounds-say",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "barGraph",
+   "params": {
+    "labels": [
+     "round 1",
+     "round 2",
+     "round 3",
+     "round 4"
+    ],
+    "scale": [
+     2,
+     5,
+     10
+    ],
+    "tall": [
+     2,
+     8
+    ],
+    "asks": [
+     "read",
+     "more"
+    ],
+    "line": "rnd",
+    "keep": true
+   },
+   "items": 8
+  },
+  {
+   "id": "what-do-you-do-now",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "nxt",
+    "items": [
+     {
+      "id": "half",
+      "show": "A paper bridge holds 15 coins. The goal is 30. It folds in the middle each time.",
+      "a": "Stiffen the middle, test again",
+      "no": {
+       "Throw it away and build another kind": "starts-over",
+       "Lay on 30 coins quickly": "test-was-changed"
+      }
+     },
+     {
+      "id": "three",
+      "show": "Goes with the old wing: 4, 5 and 4 seconds. With the new wing: 7, 6 and 7.",
+      "a": "The new wing stays up longer",
+      "no": {
+       "Nothing, one needs a hundred goes": "sees-what-was-hoped",
+       "The old wing is better": "sees-what-was-hoped"
+      }
+     },
+     {
+      "id": "luck",
+      "show": "Old spinner: 5, 8 and 6 seconds. New spinner: 7, 5 and 7.",
+      "a": "Too close, more goes are needed",
+      "no": {
+       "The new one has won by a clear lead": "sees-what-was-hoped",
+       "The old one has won": "sees-what-was-hoped"
+      }
+     },
+     {
+      "id": "once",
+      "show": "Version two flew far in its only go.",
+      "a": "We cannot tell after one go",
+      "no": {
+       "Yes, it has just shown that": "one-go-is-enough",
+       "No, one go means it is bad": "one-go-is-enough"
+      }
+     },
+     {
+      "id": "wind",
+      "show": "Version one was tested in the morning, version two in the afternoon with wind from behind. Version two flew farther.",
+      "a": "The test was not the same",
+      "no": {
+       "Version two is too light": "sees-what-was-hoped",
+       "None, farther is farther": "test-was-changed"
+      }
+     },
+     {
+      "id": "worse",
+      "show": "A change makes the boat hold fewer coins.",
+      "a": "Undo it, note it, try another",
+      "no": {
+       "Keep it, since a change is progress": "sees-what-was-hoped",
+       "Say nothing and hope for better luck": "sees-what-was-hoped"
+      }
+     },
+     {
+      "id": "five",
+      "show": "Five changes at once, and the tower stands twice as long.",
+      "a": "That something in it helped",
+      "no": {
+       "That all five helped": "changes-too-much",
+       "That the last one helped": "changes-too-much"
+      }
+     },
+     {
+      "id": "before",
+      "show": "Mo tests first and then decides what would have been a good result.",
+      "a": "Set the goal first",
+      "no": {
+       "Decorate the model": "too-vague",
+       "Ask who wants to win": "too-vague"
+      }
+     },
+     {
+      "id": "memo",
+      "show": "After round 4 nobody remembers how round 1 went.",
+      "a": "A few written lines",
+      "no": {
+       "A larger model for each of the rounds": "starts-over",
+       "A longer test": "test-was-changed"
+      }
+     },
+     {
+      "id": "done",
+      "show": "The goal was: the stand holds the card for a minute. It did so in five goes out of five.",
+      "a": "Goal met: stop, or set a new goal",
+      "no": {
+       "Go on changing it, since one never stops": "changes-too-much",
+       "Build it all over again to be sure": "starts-over"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-paper-spinner",
+   "can": "spin",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "goal": "it takes as long as it can to reach the floor",
+      "measure": "count the seconds, or drop it side by side with the old one: which lands later?",
+      "hint": "longer wings, or a smaller clip"
+     },
+     {
+      "goal": "it lands on a sheet of paper that lies on the floor",
+      "measure": "five drops: how many land on the sheet or touch it?",
+      "hint": "fold both wings at the same height, or drop it with the clip straight down"
+     },
+     {
+      "goal": "it turns as often as it can on the way down",
+      "measure": "tape a paper ribbon as long as the fall to its foot and hold the other end down: count the twists in it",
+      "hint": "narrower or stiffer wings"
+     }
+    ]
+   },
+   "materials": "paper strips, two fingers wide and as long as a hand | a paper clip | tape, blunt scissors, pencil",
+   "setup": "to build: cut the strip down the middle from the top to half its length, fold one half to the front and one to the back as wings, put the clip on the lower end | the goal: {goal}",
+   "ask": "your child stands on the floor, arm stretched up, and lets it go; no throwing | three to five goes, each one written down: {measure} | then look: what does it do? | one change only, a sentence first: I change ..., because ... | the same test again | three rounds | if stuck: {hint} | ask: which change helped? are you sure, or could it be luck?",
+   "watch": [
+    {
+     "see": "keeps the old version to compare",
+     "means": "a very good habit",
+     "next": "ask: how many goes until you trust the result?"
+    },
+    {
+     "see": "changes wings and clip at once",
+     "means": "impatient",
+     "next": "ask: which one was it? make one of each"
+    },
+    {
+     "see": "forgets to write",
+     "means": "the next go is more fun",
+     "next": "you be the clerk for one round, then swap"
+    },
+    {
+     "see": "the change made it worse",
+     "means": "that is a result too",
+     "next": "ask: what does it tell you about the other direction?"
+    }
+   ],
+   "safety": "feet stay on the floor: no chair, no stairs, no window | paper clip: choking risk for a child under 3 or one who mouths things | blunt scissors, sitting down"
+  },
+  {
+   "id": "the-clerk-and-the-boss",
+   "can": "notes",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "notes": "paper cup tower: round 1: 6 cups, tipped to the left; round 2: wider foot: 9 cups, tipped to the left; round 3: tape on the left side: 5 cups",
+      "ans": "keep the wide foot, take off the tape; look why it always goes left: is the floor level?"
+     },
+     {
+      "notes": "lunch box label: round 1: fell off after a day; round 2: more tape: after two days; round 3: more tape and new paper: still on after a week",
+      "ans": "better, but two changes in round 3: try more tape alone, or new paper alone"
+     },
+     {
+      "notes": "pencil holder: round 1: tipped over 4 times out of 5; round 2: a stone in the foot: 0 out of 5",
+      "ans": "goal met, if the goal was that it stands; stop, or set a new goal such as: easy to carry"
+     },
+     {
+      "notes": "paper bag: round 1: held 3 books once; round 2: new handles: held 4 books once",
+      "ans": "one go each is too little: repeat both, then decide"
+     }
+    ]
+   },
+   "materials": "the notes on a sheet of paper, one line for each round",
+   "setup": "you are the clerk and read out the notes, dry and without comment: {notes}",
+   "ask": "your child is the boss and asks what they need to know | then gives one order for the next round, in one sentence, so clear that you could do it at once | you say: yes, boss, and what do we expect? your child makes a bet | for you: {ans} | then your child writes notes with a mistake in the testing, and you must find it",
+   "watch": [
+    {
+     "see": "asks: how many goes? what was the goal?",
+     "means": "reads like a tester",
+     "next": "ask: which question matters most here?"
+    },
+    {
+     "see": "orders: make it better",
+     "means": "a wish",
+     "next": "say: yes, boss; what do I take in my hand first?"
+    },
+    {
+     "see": "orders something else than you expected, with a reason",
+     "means": "there is more than one good next step",
+     "next": "ask: how will we see whether you were right?"
+    }
+   ],
+   "safety": "talking and paper only"
+  }
+ ],
+ "left_out": {
+  "fair or unfair, in general": "in materials-and-strength-testing",
+  "the whole design circle, foil boats": "in engineering-design-process",
+  "egg drops": "left out: throwing from a height, raw egg"
+ },
+ "sources": [
+  "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/1901-wind-tunnel-tests/"
+ ]
+}

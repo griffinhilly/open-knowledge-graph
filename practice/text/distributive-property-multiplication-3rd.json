@@ -1,0 +1,106 @@
+{
+ "title": "Joining two times facts",
+ "intro": "Your child is learning that 5 sevens and 3 sevens are 8 sevens. Two facts can be joined when they have a number in common, and that number does not change.",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "Your child picked one that has little to do with the question. It may be a guess.",
+   "next": "Draw it with dots, then look again."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child had the wrong number of groups, such as 2 sevens for 5 sevens and 3 sevens. They may miscount the groups.",
+   "next": "Say it in words: \"5 sevens and 3 sevens.\" Ask, \"How many sevens?\""
+  },
+  "joins-without-a-common-number": {
+   "means": "Your child said yes, though the facts have no number in common. They may add the numbers in front and stop.",
+   "next": "Ask, \"Sevens and sixes: what would you call them together?\""
+  },
+  "misses-the-common-number": {
+   "means": "Your child said no, though a number is in both parts. They may look only at the last number, or not see a single 7 as 1 × 7.",
+   "next": "Ring the number that stands in both parts."
+  }
+ },
+ "tasks": {
+  "can-they-be-joined": {
+   "title": "Can they be joined",
+   "about": "This checks whether your child can tell if two facts can be joined into one."
+  },
+  "make-one-fact-of-two": {
+   "title": "One fact of two",
+   "about": "This checks whether your child can join two facts into one."
+  },
+  "two-rows-make-a-third": {
+   "title": "Two rows make one",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {ra}. Write {rb} right under it.",
+   "say": "\"These are the {a}s and the {b}s of the times table.\" \"Now {do}, place by place. Write a third row.\" Ask, \"Which times table is that? Why? Look at the fourth place.\" Then, \"Which two rows would give you the 8s?\" Answer: {ans}. {why}. For the 8s, one way is 5s and 3s, or 10s less 2s.",
+   "watch": [
+    {
+     "see": "Says why, with groups.",
+     "means": "Your child may see that the number of groups is added in each place.",
+     "next": "Ask, \"Can you make the 12s?\""
+    },
+    {
+     "see": "Sees which row it is but cannot say why.",
+     "means": "The pattern is there, and the reason comes next.",
+     "next": "Draw the fourth place as rows of 4 dots."
+    },
+    {
+     "see": "Makes a slip in one place.",
+     "means": "Then the row does not fit a table.",
+     "next": "Look together: are all the steps in the new row the same?"
+    }
+   ],
+   "values": {
+    "2, 4, 6, 8, 10": "2, 4, 6, 8, 10",
+    "add": "add the two",
+    "take the lower one from the  upper one": "take the lower one from the upper one"
+   }
+  },
+  "one-story-counted-two-ways": {
+   "title": "One story, two ways",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {l} and under it {r}.",
+   "say": "\"Make up one story where both lines count the same things.\" Ask, \"What does the first line count? What does the second?\" \"Draw it if you like.\" Ask, \"Which line would you rather work out?\" Many stories are right. For example: {ex}",
+   "watch": [
+    {
+     "see": "Has two kinds of things in every group.",
+     "means": "Your child may see what the common number means.",
+     "next": "Change it: one bag gets no second kind. Ask, \"Do the lines still fit?\""
+    },
+    {
+     "see": "Tells two stories that have nothing to do with each other.",
+     "means": "The first line fits, and the second does not.",
+     "next": "Ask, \"Could both kinds go into the same bags?\""
+    },
+    {
+     "see": "Works out both lines but has no story.",
+     "means": "The numbers are clear and the picture is missing.",
+     "next": "Start with \"There are some bags, and in each ...\""
+    },
+    {
+     "see": "Adds the two numbers in front as well, so 6 × 4 + 6 × 3 becomes 12 × 7.",
+     "means": "Your child may count the same groups twice.",
+     "next": "Draw the groups with both kinds in them and count the groups."
+    }
+   ],
+   "values": {
+    "6 bags with 4 plums and 3 pears in each | all plums and all pears: 24 + 18 = 42 | one of the bags holds 7: 6 × 7 = 42": "6 bags with 4 plums and 3 pears in each. All plums and all pears: 24 + 18 = 42. One of the bags holds 7: 6 × 7 = 42.",
+    "5 teams with 2 girls and 7 boys in each | all girls and all boys: 10 + 35 = 45 | one of the teams holds 9: 5 × 9 = 45": "5 teams with 2 girls and 7 boys in each. All girls and all boys: 10 + 35 = 45. One of the teams holds 9: 5 × 9 = 45.",
+    "8 vases with 3 roses and 5 lilies in each | all roses and all lilies: 24 + 40 = 64 | one of the vases holds 8: 8 × 8 = 64": "8 vases with 3 roses and 5 lilies in each. All roses and all lilies: 24 + 40 = 64. One of the vases holds 8: 8 × 8 = 64.",
+    "4 boxes with 6 red pens and 2 blue pens in each | all red pens and all blue pens: 24 + 8 = 32 | one of the boxes holds 8: 4 × 8 = 32": "4 boxes with 6 red pens and 2 blue pens in each. All red pens and all blue pens: 24 + 8 = 32. One of the boxes holds 8: 4 × 8 = 32."
+   }
+  }
+ },
+ "lines": {
+  "may": "Does the same number stand in both parts, so that they can be written as one × fact? Tap one. Then tap the check mark.",
+  "may.yes": "The same number stands in both parts. Count how many of it there are altogether.",
+  "may.turned": "A number stands in both parts, once in front and once behind. × lets you turn a part round.",
+  "may.single": "A number alone is one group of it, so there is one group more.",
+  "may.no": "No number stands in both parts. Work out each part, then add.",
+  "may.rest": "The number at the end is not a group of either size. Work out the ×, then add it.",
+  "join": "Which one fact says the same? Tap one. Then tap the check mark.",
+  "join.why": "The number behind × is the size of the groups and stays the same. Add or take away only how many groups there are.",
+  "may.less": "The same number stands in both parts. From how many of it you have, take away how many go.",
+  "may.noless": "No number stands in both parts. Work out each part, then take the second from the first."
+ }
+}

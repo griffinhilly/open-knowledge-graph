@@ -1,0 +1,1003 @@
+{
+ "topic": "remainders-and-quotients-3rd",
+ "understand": {
+  "words": "23 ÷ 5: the quotient 4 counts full groups, the remainder 3 is what is left",
+  "cycle": "going up by one, the remainder goes 0, 1, 2, 3, 0 when you divide by 4; so numbers fall into four kinds",
+  "story": "the story decides: one more (everybody needs a seat), only the full ones (whole bunches), or the rest itself",
+  "days": "days of the week use it: 30 days are 4 weeks and 2 days, so two weekdays further on"
+ },
+ "can": {
+  "work": {
+   "claim": "produce",
+   "does": "finds quotient and remainder with larger numbers"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "says what a number leaves after fours"
+  },
+  "sense": {
+   "claim": "transfer",
+   "does": "decides what the story does with the rest"
+  },
+  "day": {
+   "claim": "transfer",
+   "does": "finds a weekday with a remainder"
+  },
+  "secret": {
+   "claim": "transfer",
+   "does": "finds a number from its remainders"
+  }
+ },
+ "errors": {
+  "gives-the-share": {
+   "looks": "tells how many each one gets, not what is left",
+   "suggests": "may answer the other question",
+   "next": "ask: which ones did nobody get?"
+  },
+  "counts-what-is-missing": {
+   "looks": "tells how many more would be needed",
+   "suggests": "may look at the next full round",
+   "next": "ask: what lies there now?"
+  },
+  "stops-too-early": {
+   "looks": "leaves too many over, or gives one too few each",
+   "suggests": "may stop while one more round is possible",
+   "next": "ask: is there enough left for everyone to get one more?"
+  },
+  "rounds-up": {
+   "looks": "gives each one more than there is",
+   "suggests": "may hand out leftovers that do not go round",
+   "next": "multiply back: is it more than there was?"
+  },
+  "gives-the-rest": {
+   "looks": "tells what is left, not the share",
+   "suggests": "may answer the other question",
+   "next": "ask: how many does one friend hold?"
+  },
+  "goes-by-the-last-digit": {
+   "looks": "looks only at the last digit",
+   "suggests": "may think of tens as if they left nothing",
+   "next": "ask: 10 ÷ 4 leaves 2; so do the tens matter?"
+  },
+  "loses-count-of-fours": {
+   "looks": "is off by a little",
+   "suggests": "may not have the nearest four times number",
+   "next": "ask: which number of the 4 times table is just below?"
+  },
+  "forgets-the-last-few": {
+   "looks": "counts the full ones only, though somebody or something stays behind",
+   "suggests": "may stop when the division is done",
+   "next": "ask: what happens to the ones that are left over?"
+  },
+  "counts-a-part-as-full": {
+   "looks": "counts one that is not full",
+   "suggests": "may think you always take one more",
+   "next": "ask: can it be used if it is not full?"
+  },
+  "answers-with-the-rest": {
+   "looks": "gives what is left, though the groups are asked",
+   "suggests": "may read the question too fast",
+   "next": "ask: what does the story want to know?"
+  },
+  "answers-with-the-groups": {
+   "looks": "gives the groups, though the rest is asked",
+   "suggests": "may stop when the division is done",
+   "next": "ask: what does the story want to know?"
+  }
+ },
+ "lines": {
+  "four": "you divide by 4; what is left?",
+  "four.r0": "it is in the 4 times table",
+  "four.n16": "4 × 4 = 16, nothing is left",
+  "four.n28": "7 × 4 = 28, nothing is left",
+  "four.n32": "8 × 4 = 32, nothing is left",
+  "four.n36": "9 × 4 = 36, nothing is left",
+  "four.n40": "10 × 4 = 40, nothing is left",
+  "four.n52": "13 × 4 = 52, nothing is left",
+  "four.n56": "14 × 4 = 56, nothing is left",
+  "four.n60": "15 × 4 = 60, nothing is left",
+  "four.n72": "18 × 4 = 72, nothing is left",
+  "four.n76": "19 × 4 = 76, nothing is left",
+  "four.r1": "it is 1 more than a number of the 4 times table",
+  "four.n13": "3 × 4 = 12, and 1 more is 13",
+  "four.n17": "4 × 4 = 16, and 1 more is 17",
+  "four.n25": "6 × 4 = 24, and 1 more is 25",
+  "four.n33": "8 × 4 = 32, and 1 more is 33",
+  "four.n37": "9 × 4 = 36, and 1 more is 37",
+  "four.n57": "14 × 4 = 56, and 1 more is 57",
+  "four.n61": "15 × 4 = 60, and 1 more is 61",
+  "four.n69": "17 × 4 = 68, and 1 more is 69",
+  "four.n73": "18 × 4 = 72, and 1 more is 73",
+  "four.n77": "19 × 4 = 76, and 1 more is 77",
+  "four.r2": "it is 2 more than a number of the 4 times table",
+  "four.n10": "2 × 4 = 8, and 2 more is 10",
+  "four.n14": "3 × 4 = 12, and 2 more is 14",
+  "four.n22": "5 × 4 = 20, and 2 more is 22",
+  "four.n26": "6 × 4 = 24, and 2 more is 26",
+  "four.n30": "7 × 4 = 28, and 2 more is 30",
+  "four.n46": "11 × 4 = 44, and 2 more is 46",
+  "four.n50": "12 × 4 = 48, and 2 more is 50",
+  "four.n54": "13 × 4 = 52, and 2 more is 54",
+  "four.n58": "14 × 4 = 56, and 2 more is 58",
+  "four.n70": "17 × 4 = 68, and 2 more is 70",
+  "four.r3": "it is 3 more than a number of the 4 times table",
+  "four.n11": "2 × 4 = 8, and 3 more is 11",
+  "four.n15": "3 × 4 = 12, and 3 more is 15",
+  "four.n19": "4 × 4 = 16, and 3 more is 19",
+  "four.n23": "5 × 4 = 20, and 3 more is 23",
+  "four.n27": "6 × 4 = 24, and 3 more is 27",
+  "four.n35": "8 × 4 = 32, and 3 more is 35",
+  "four.n47": "11 × 4 = 44, and 3 more is 47",
+  "four.n59": "14 × 4 = 56, and 3 more is 59",
+  "four.n71": "17 × 4 = 68, and 3 more is 71",
+  "four.n79": "19 × 4 = 76, and 3 more is 79",
+  "rest": "you divide, and something is left over; what does the story want?",
+  "rest.up": "nobody and nothing may stay behind, so one more is needed for the last few",
+  "rest.down": "only full ones count; what is left is too little for another",
+  "rest.left": "the story asks for what did not go into the equal groups"
+ },
+ "tasks": [
+  {
+   "id": "share-larger-numbers",
+   "can": "work",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "leftOver",
+   "params": {
+    "size": [
+     6,
+     9
+    ],
+    "each": [
+     5,
+     12
+    ],
+    "asks": [
+     "each",
+     "left"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-do-fours-leave",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "four",
+    "groups": {
+     "r0": "0",
+     "r1": "1",
+     "r2": "2",
+     "r3": "3"
+    },
+    "items": [
+     {
+      "t": "16",
+      "g": "r0",
+      "w": "n16",
+      "e": {
+       "r1": "loses-count-of-fours",
+       "r2": "goes-by-the-last-digit",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "28",
+      "g": "r0",
+      "w": "n28",
+      "e": {
+       "r1": "loses-count-of-fours",
+       "r2": "loses-count-of-fours",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "32",
+      "g": "r0",
+      "w": "n32",
+      "e": {
+       "r1": "loses-count-of-fours",
+       "r2": "goes-by-the-last-digit",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "36",
+      "g": "r0",
+      "w": "n36",
+      "e": {
+       "r1": "loses-count-of-fours",
+       "r2": "goes-by-the-last-digit",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "40",
+      "g": "r0",
+      "w": "n40",
+      "e": {
+       "r1": "loses-count-of-fours",
+       "r2": "loses-count-of-fours",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "52",
+      "g": "r0",
+      "w": "n52",
+      "e": {
+       "r1": "loses-count-of-fours",
+       "r2": "goes-by-the-last-digit",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "56",
+      "g": "r0",
+      "w": "n56",
+      "e": {
+       "r1": "loses-count-of-fours",
+       "r2": "goes-by-the-last-digit",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "60",
+      "g": "r0",
+      "w": "n60",
+      "e": {
+       "r1": "loses-count-of-fours",
+       "r2": "loses-count-of-fours",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "72",
+      "g": "r0",
+      "w": "n72",
+      "e": {
+       "r1": "loses-count-of-fours",
+       "r2": "goes-by-the-last-digit",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "76",
+      "g": "r0",
+      "w": "n76",
+      "e": {
+       "r1": "loses-count-of-fours",
+       "r2": "goes-by-the-last-digit",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "13",
+      "g": "r1",
+      "w": "n13",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r2": "loses-count-of-fours",
+       "r3": "goes-by-the-last-digit"
+      }
+     },
+     {
+      "t": "17",
+      "g": "r1",
+      "w": "n17",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r2": "loses-count-of-fours",
+       "r3": "goes-by-the-last-digit"
+      }
+     },
+     {
+      "t": "25",
+      "g": "r1",
+      "w": "n25",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r2": "loses-count-of-fours",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "33",
+      "g": "r1",
+      "w": "n33",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r2": "loses-count-of-fours",
+       "r3": "goes-by-the-last-digit"
+      }
+     },
+     {
+      "t": "37",
+      "g": "r1",
+      "w": "n37",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r2": "loses-count-of-fours",
+       "r3": "goes-by-the-last-digit"
+      }
+     },
+     {
+      "t": "57",
+      "g": "r1",
+      "w": "n57",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r2": "loses-count-of-fours",
+       "r3": "goes-by-the-last-digit"
+      }
+     },
+     {
+      "t": "61",
+      "g": "r1",
+      "w": "n61",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r2": "loses-count-of-fours",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "69",
+      "g": "r1",
+      "w": "n69",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r2": "loses-count-of-fours",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "73",
+      "g": "r1",
+      "w": "n73",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r2": "loses-count-of-fours",
+       "r3": "goes-by-the-last-digit"
+      }
+     },
+     {
+      "t": "77",
+      "g": "r1",
+      "w": "n77",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r2": "loses-count-of-fours",
+       "r3": "goes-by-the-last-digit"
+      }
+     },
+     {
+      "t": "10",
+      "g": "r2",
+      "w": "n10",
+      "e": {
+       "r0": "goes-by-the-last-digit",
+       "r1": "loses-count-of-fours",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "14",
+      "g": "r2",
+      "w": "n14",
+      "e": {
+       "r0": "goes-by-the-last-digit",
+       "r1": "loses-count-of-fours",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "22",
+      "g": "r2",
+      "w": "n22",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r1": "loses-count-of-fours",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "26",
+      "g": "r2",
+      "w": "n26",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r1": "loses-count-of-fours",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "30",
+      "g": "r2",
+      "w": "n30",
+      "e": {
+       "r0": "goes-by-the-last-digit",
+       "r1": "loses-count-of-fours",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "46",
+      "g": "r2",
+      "w": "n46",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r1": "loses-count-of-fours",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "50",
+      "g": "r2",
+      "w": "n50",
+      "e": {
+       "r0": "goes-by-the-last-digit",
+       "r1": "loses-count-of-fours",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "54",
+      "g": "r2",
+      "w": "n54",
+      "e": {
+       "r0": "goes-by-the-last-digit",
+       "r1": "loses-count-of-fours",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "58",
+      "g": "r2",
+      "w": "n58",
+      "e": {
+       "r0": "goes-by-the-last-digit",
+       "r1": "loses-count-of-fours",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "70",
+      "g": "r2",
+      "w": "n70",
+      "e": {
+       "r0": "goes-by-the-last-digit",
+       "r1": "loses-count-of-fours",
+       "r3": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "11",
+      "g": "r3",
+      "w": "n11",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r1": "goes-by-the-last-digit",
+       "r2": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "15",
+      "g": "r3",
+      "w": "n15",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r1": "goes-by-the-last-digit",
+       "r2": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "19",
+      "g": "r3",
+      "w": "n19",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r1": "goes-by-the-last-digit",
+       "r2": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "23",
+      "g": "r3",
+      "w": "n23",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r1": "loses-count-of-fours",
+       "r2": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "27",
+      "g": "r3",
+      "w": "n27",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r1": "loses-count-of-fours",
+       "r2": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "35",
+      "g": "r3",
+      "w": "n35",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r1": "goes-by-the-last-digit",
+       "r2": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "47",
+      "g": "r3",
+      "w": "n47",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r1": "loses-count-of-fours",
+       "r2": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "59",
+      "g": "r3",
+      "w": "n59",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r1": "goes-by-the-last-digit",
+       "r2": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "71",
+      "g": "r3",
+      "w": "n71",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r1": "goes-by-the-last-digit",
+       "r2": "loses-count-of-fours"
+      }
+     },
+     {
+      "t": "79",
+      "g": "r3",
+      "w": "n79",
+      "e": {
+       "r0": "loses-count-of-fours",
+       "r1": "goes-by-the-last-digit",
+       "r2": "loses-count-of-fours"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-happens-to-the-rest",
+   "can": "sense",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "rest",
+    "groups": {
+     "up": "the full groups and one more",
+     "down": "only the full groups",
+     "left": "only what is left over"
+    },
+    "items": [
+     {
+      "t": "Campers sleep 4 to a tent. How many tents so that all can sleep?",
+      "g": "up",
+      "e": {
+       "down": "forgets-the-last-few",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "Cars take 5 people. How many cars does the whole class need for a trip?",
+      "g": "up",
+      "e": {
+       "down": "forgets-the-last-few",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "A page holds 6 photos. How many pages to put all of them in?",
+      "g": "up",
+      "e": {
+       "down": "forgets-the-last-few",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "A full box holds 8 cups. How many boxes so that no cup stays out?",
+      "g": "up",
+      "e": {
+       "down": "forgets-the-last-few",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "An elevator takes 9 people. How many rides until all are up?",
+      "g": "up",
+      "e": {
+       "down": "forgets-the-last-few",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "You can read 7 pages a day. How many days to finish the book?",
+      "g": "up",
+      "e": {
+       "down": "forgets-the-last-few",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "A tray holds 6 plates. How many walks to carry them all?",
+      "g": "up",
+      "e": {
+       "down": "forgets-the-last-few",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "Boats take 3 people. How many boats so that nobody waits?",
+      "g": "up",
+      "e": {
+       "down": "forgets-the-last-few",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "A bench seats 4. How many benches so that everyone sits?",
+      "g": "up",
+      "e": {
+       "down": "forgets-the-last-few",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "A full shelf holds 9 books. How many shelves so that no book lies on the floor?",
+      "g": "up",
+      "e": {
+       "down": "forgets-the-last-few",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "A cart can take 5 crates. How many trips to move them all?",
+      "g": "up",
+      "e": {
+       "down": "forgets-the-last-few",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "A bunch needs 5 roses. How many bunches so that each one is whole?",
+      "g": "down",
+      "e": {
+       "up": "counts-a-part-as-full",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "A necklace takes 9 beads. How many necklaces get finished?",
+      "g": "down",
+      "e": {
+       "up": "counts-a-part-as-full",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "A team needs 6 players. How many teams so that each one is full?",
+      "g": "down",
+      "e": {
+       "up": "counts-a-part-as-full",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "A pie needs 7 apples. How many pies can be made?",
+      "g": "down",
+      "e": {
+       "up": "counts-a-part-as-full",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "Every bow takes 4 feet of ribbon. How many bows can you make?",
+      "g": "down",
+      "e": {
+       "up": "counts-a-part-as-full",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "A toy car needs all 4 wheels. How many cars can you finish?",
+      "g": "down",
+      "e": {
+       "up": "counts-a-part-as-full",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "A set has 8 cards. How many complete sets are there?",
+      "g": "down",
+      "e": {
+       "up": "counts-a-part-as-full",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "Every kite takes 3 sticks. How many kites can you build?",
+      "g": "down",
+      "e": {
+       "up": "counts-a-part-as-full",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "A pack is sold only full, with 6 rolls. How many packs can be sold?",
+      "g": "down",
+      "e": {
+       "up": "counts-a-part-as-full",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "A picture takes 5 stickers. How many pictures get finished?",
+      "g": "down",
+      "e": {
+       "up": "counts-a-part-as-full",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "A quilt row takes 9 squares. How many full rows can you sew?",
+      "g": "down",
+      "e": {
+       "up": "counts-a-part-as-full",
+       "left": "answers-with-the-rest"
+      }
+     },
+     {
+      "t": "Cards are dealt evenly to 4 players. How many stay on the table?",
+      "g": "left",
+      "e": {
+       "up": "answers-with-the-groups",
+       "down": "answers-with-the-groups"
+      }
+     },
+     {
+      "t": "6 friends share stickers fairly. How many does nobody get?",
+      "g": "left",
+      "e": {
+       "up": "answers-with-the-groups",
+       "down": "answers-with-the-groups"
+      }
+     },
+     {
+      "t": "Eggs go 6 to a full box. How many eggs stay outside?",
+      "g": "left",
+      "e": {
+       "up": "answers-with-the-groups",
+       "down": "answers-with-the-groups"
+      }
+     },
+     {
+      "t": "Chairs stand in rows of 8. How many do not fit into a full row?",
+      "g": "left",
+      "e": {
+       "up": "answers-with-the-groups",
+       "down": "answers-with-the-groups"
+      }
+     },
+     {
+      "t": "Beads are shared by 5 people. How many are over?",
+      "g": "left",
+      "e": {
+       "up": "answers-with-the-groups",
+       "down": "answers-with-the-groups"
+      }
+     },
+     {
+      "t": "Pencils are bundled in tens. How many are not in a bundle?",
+      "g": "left",
+      "e": {
+       "up": "answers-with-the-groups",
+       "down": "answers-with-the-groups"
+      }
+     },
+     {
+      "t": "Every full team has 7 children. How many children are not in a team?",
+      "g": "left",
+      "e": {
+       "up": "answers-with-the-groups",
+       "down": "answers-with-the-groups"
+      }
+     },
+     {
+      "t": "You cut 4-foot pieces off a rope. How many feet remain?",
+      "g": "left",
+      "e": {
+       "up": "answers-with-the-groups",
+       "down": "answers-with-the-groups"
+      }
+     },
+     {
+      "t": "Marbles go evenly into 3 bags. How many do you still hold?",
+      "g": "left",
+      "e": {
+       "up": "answers-with-the-groups",
+       "down": "answers-with-the-groups"
+      }
+     },
+     {
+      "t": "Weeks are taken out of 30 days. How many days are over?",
+      "g": "left",
+      "e": {
+       "up": "answers-with-the-groups",
+       "down": "answers-with-the-groups"
+      }
+     },
+     {
+      "t": "9 shelves get the same number of books. How many books are over?",
+      "g": "left",
+      "e": {
+       "up": "answers-with-the-groups",
+       "down": "answers-with-the-groups"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-weekday-will-it-be",
+   "can": "day",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 30,
+      "w": 4,
+      "r": 2
+     },
+     {
+      "n": 45,
+      "w": 6,
+      "r": 3
+     },
+     {
+      "n": 60,
+      "w": 8,
+      "r": 4
+     },
+     {
+      "n": 100,
+      "w": 14,
+      "r": 2
+     }
+    ]
+   },
+   "materials": "paper and pencil | a calendar for checking, if you have one",
+   "setup": "ask: which weekday is it today?",
+   "ask": "say: which weekday will it be in {n} days? find it without counting all the days | ask: how many full weeks are in it? what do they change? how many days are left? | check on a calendar, or count the last days on your fingers | answer: {n} ÷ 7 is {w} weeks and {r} days, so {r} weekdays after today",
+   "watch": [
+    {
+     "see": "counts all the days",
+     "means": "sure, but slow",
+     "next": "ask: which weekday is it in 7 days? in 14?"
+    },
+    {
+     "see": "goes on by {w} days",
+     "means": "may take the weeks for the days",
+     "next": "ask: what do full weeks do to the weekday?"
+    },
+    {
+     "see": "uses only what is left",
+     "means": "may see what the remainder is good for",
+     "next": "ask: and which day was it {r} days ago?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-secret-number",
+   "can": "secret",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 5,
+      "x": 2,
+      "b": 3,
+      "y": 1,
+      "s": "7, 22, 37",
+      "l": "2, 7, 12, 17, 22, 27, 32, 37",
+      "k": 15
+     },
+     {
+      "a": 4,
+      "x": 3,
+      "b": 5,
+      "y": 1,
+      "s": "11, 31",
+      "l": "3, 7, 11, 15, 19, 23, 27, 31, 35, 39",
+      "k": 20
+     },
+     {
+      "a": 5,
+      "x": 4,
+      "b": 3,
+      "y": 2,
+      "s": "14, 29",
+      "l": "4, 9, 14, 19, 24, 29, 34, 39",
+      "k": 15
+     },
+     {
+      "a": 4,
+      "x": 1,
+      "b": 3,
+      "y": 2,
+      "s": "5, 17, 29",
+      "l": "1, 5, 9, 13, 17, 21, 25, 29, 33, 37",
+      "k": 12
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: divided by {a} it leaves {x} | divided by {b} it leaves {y}",
+   "ask": "say: I am thinking of a number below 40; here are two clues | ask: which numbers fit the first clue? which of them fit the second one too? | then: is there only one? how far apart are they? | then your child makes such a riddle for you | answer: first clue: {l} | both clues: {s} | always {k} apart",
+   "watch": [
+    {
+     "see": "tries any numbers",
+     "means": "may not use the clue to make a list",
+     "next": "ask: name one that leaves {x}; how do you get the next one?"
+    },
+    {
+     "see": "lists the numbers for the first clue and tests them",
+     "means": "may work in an order",
+     "next": "ask: could you have begun with the other clue?"
+    },
+    {
+     "see": "stops at the first that fits",
+     "means": "one answer of several",
+     "next": "ask: is there another one below 40?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "remainder too large, one sum with three answers": "division-with-remainders-3rd",
+  "cutting what is left into fractions": "fractions-as-division"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-4/unit-6/lesson-20/lesson.html"
+ ]
+}

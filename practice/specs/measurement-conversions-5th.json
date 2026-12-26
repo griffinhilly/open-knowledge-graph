@@ -1,0 +1,1036 @@
+{
+ "topic": "measurement-conversions-5th",
+ "understand": {
+  "first": "before you add or take away, bring everything to one unit",
+  "last": "when all numbers have the same unit already, work first and change at the end",
+  "name": "write the unit beside each number; at the end look whether it is the unit that was asked for",
+  "break": "one foot gives 12 inches and one pound 16 ounces, not 10"
+ },
+ "can": {
+  "mix": {
+   "claim": "produce",
+   "does": "adds and takes away feet with inches, pounds with ounces"
+  },
+  "batch": {
+   "claim": "produce",
+   "does": "multiplies, then changes the unit"
+  },
+  "when": {
+   "claim": "explain",
+   "does": "decides when to change the unit"
+  },
+  "cancel": {
+   "claim": "transfer",
+   "does": "checks a change of units by crossing out unit names"
+  }
+ },
+ "errors": {
+  "takes-the-smaller-from-the-larger": {
+   "looks": "takes the smaller number of inches or ounces from the larger",
+   "suggests": "may work on each unit alone",
+   "next": "write both in the small unit first"
+  },
+  "takes-ten-for-the-unit": {
+   "looks": "breaks or fills a foot or a pound with ten",
+   "suggests": "may work as with plain numbers",
+   "next": "ask: how many inches make a foot? how many ounces a pound?"
+  },
+  "forgets-the-one-it-broke": {
+   "looks": "breaks a foot or a pound but keeps it too",
+   "suggests": "may forget to take it away from the large unit",
+   "next": "cross out the large number and write one less"
+  },
+  "loses-the-full-one": {
+   "looks": "leaves out the full foot or pound that came together",
+   "suggests": "may forget to carry it over",
+   "next": "ask: where did the 12 inches or 16 ounces go?"
+  },
+  "one-large-unit-off": {
+   "looks": "one or two feet or pounds too many or too few",
+   "suggests": "may slip while carrying or breaking",
+   "next": "check in the small unit"
+  },
+  "forgets-to-change-the-unit": {
+   "looks": "works it out and only writes the other name",
+   "suggests": "may forget the last step",
+   "next": "ask: in which unit is this number?"
+  },
+  "gives-how-many-times": {
+   "looks": "gives how many there are to make",
+   "suggests": "may take a number from the text",
+   "next": "ask: what does each number stand for?"
+  },
+  "takes-another-number": {
+   "looks": "changes with another number",
+   "suggests": "may mix up what links the units",
+   "next": "say the link before you divide"
+  },
+  "one-step-too-few": {
+   "looks": "a little too small",
+   "suggests": "may slip in the dividing",
+   "next": "multiply back: do you get the total?"
+  },
+  "one-step-too-many": {
+   "looks": "a little too large",
+   "suggests": "may slip in the dividing",
+   "next": "multiply back: do you get the total?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "multiplies where sharing out is needed",
+   "suggests": "may not picture which unit is larger",
+   "next": "ask: more or fewer of the large ones?"
+  }
+ },
+ "lines": {
+  "mix.ftp53x83": "what comes out?",
+  "mix.ftp53x83.why": "all in inches: 53 + 83 = 136, and that is 11 feet 4 inches",
+  "mix.ftm114x34": "what comes out?",
+  "mix.ftm114x34.why": "all in inches: 114 − 34 = 80, and that is 6 feet 8 inches",
+  "mix.lbp88x61": "what comes out?",
+  "mix.lbp88x61.why": "all in ounces: 88 + 61 = 149, and that is 9 pounds 5 ounces",
+  "mix.ftp58x78": "what comes out?",
+  "mix.ftp58x78.why": "all in inches: 58 + 78 = 136, and that is 11 feet 4 inches",
+  "mix.ftm110x82": "what comes out?",
+  "mix.ftm110x82.why": "all in inches: 110 − 82 = 28, and that is 2 feet 4 inches",
+  "mix.ftm110x54": "what comes out?",
+  "mix.ftm110x54.why": "all in inches: 110 − 54 = 56, and that is 4 feet 8 inches",
+  "mix.lbp83x95": "what comes out?",
+  "mix.lbp83x95.why": "all in ounces: 83 + 95 = 178, and that is 11 pounds 2 ounces",
+  "mix.ftm109x54": "what comes out?",
+  "mix.ftm109x54.why": "all in inches: 109 − 54 = 55, and that is 4 feet 7 inches",
+  "mix.ftp113x22": "what comes out?",
+  "mix.ftp113x22.why": "all in inches: 113 + 22 = 135, and that is 11 feet 3 inches",
+  "mix.lbm153x58": "what comes out?",
+  "mix.lbm153x58.why": "all in ounces: 153 − 58 = 95, and that is 5 pounds 15 ounces",
+  "mix.lbp134x75": "what comes out?",
+  "mix.lbp134x75.why": "all in ounces: 134 + 75 = 209, and that is 13 pounds 1 ounce",
+  "mix.ftp69x28": "what comes out?",
+  "mix.ftp69x28.why": "all in inches: 69 + 28 = 97, and that is 8 feet 1 inch",
+  "mix.ftp59x70": "what comes out?",
+  "mix.ftp59x70.why": "all in inches: 59 + 70 = 129, and that is 10 feet 9 inches",
+  "mix.ftp43x20": "what comes out?",
+  "mix.ftp43x20.why": "all in inches: 43 + 20 = 63, and that is 5 feet 3 inches",
+  "mix.ftp82x31": "what comes out?",
+  "mix.ftp82x31.why": "all in inches: 82 + 31 = 113, and that is 9 feet 5 inches",
+  "mix.ftm64x18": "what comes out?",
+  "mix.ftm64x18.why": "all in inches: 64 − 18 = 46, and that is 3 feet 10 inches",
+  "mix.ftp113x69": "what comes out?",
+  "mix.ftp113x69.why": "all in inches: 113 + 69 = 182, and that is 15 feet 2 inches",
+  "mix.ftp111x70": "what comes out?",
+  "mix.ftp111x70.why": "all in inches: 111 + 70 = 181, and that is 15 feet 1 inch",
+  "mix.ftm64x32": "what comes out?",
+  "mix.ftm64x32.why": "all in inches: 64 − 32 = 32, and that is 2 feet 8 inches",
+  "mix.lbp109x39": "what comes out?",
+  "mix.lbp109x39.why": "all in ounces: 109 + 39 = 148, and that is 9 pounds 4 ounces",
+  "mix.ftm73x53": "what comes out?",
+  "mix.ftm73x53.why": "all in inches: 73 − 53 = 20, and that is 1 foot 8 inches",
+  "mix.lbm129x46": "what comes out?",
+  "mix.lbm129x46.why": "all in ounces: 129 − 46 = 83, and that is 5 pounds 3 ounces",
+  "mix.ftp117x71": "what comes out?",
+  "mix.ftp117x71.why": "all in inches: 117 + 71 = 188, and that is 15 feet 8 inches",
+  "mix.ftp92x53": "what comes out?",
+  "mix.ftp92x53.why": "all in inches: 92 + 53 = 145, and that is 12 feet 1 inch",
+  "mix.ftm77x45": "what comes out?",
+  "mix.ftm77x45.why": "all in inches: 77 − 45 = 32, and that is 2 feet 8 inches",
+  "mix.ftp106x68": "what comes out?",
+  "mix.ftp106x68.why": "all in inches: 106 + 68 = 174, and that is 14 feet 6 inches",
+  "mix.ftm89x66": "what comes out?",
+  "mix.ftm89x66.why": "all in inches: 89 − 66 = 23, and that is 1 foot 11 inches",
+  "mix.ftp101x47": "what comes out?",
+  "mix.ftp101x47.why": "all in inches: 101 + 47 = 148, and that is 12 feet 4 inches",
+  "mix.ftm73x16": "what comes out?",
+  "mix.ftm73x16.why": "all in inches: 73 − 16 = 57, and that is 4 feet 9 inches",
+  "mix.lbp62x111": "what comes out?",
+  "mix.lbp62x111.why": "all in ounces: 62 + 111 = 173, and that is 10 pounds 13 ounces",
+  "mix.lbm92x46": "what comes out?",
+  "mix.lbm92x46.why": "all in ounces: 92 − 46 = 46, and that is 2 pounds 14 ounces",
+  "mix.ftm78x55": "what comes out?",
+  "mix.ftm78x55.why": "all in inches: 78 − 55 = 23, and that is 1 foot 11 inches",
+  "mix.ftm52x32": "what comes out?",
+  "mix.ftm52x32.why": "all in inches: 52 − 32 = 20, and that is 1 foot 8 inches",
+  "mix.lbp88x78": "what comes out?",
+  "mix.lbp88x78.why": "all in ounces: 88 + 78 = 166, and that is 10 pounds 6 ounces",
+  "mix.ftm89x69": "what comes out?",
+  "mix.ftm89x69.why": "all in inches: 89 − 69 = 20, and that is 1 foot 8 inches",
+  "mix.lbp122x73": "what comes out?",
+  "mix.lbp122x73.why": "all in ounces: 122 + 73 = 195, and that is 12 pounds 3 ounces",
+  "batch.poundsq8n6": "how many pounds is that in all?",
+  "batch.poundsq8n6.why": "6 × 8 = 48 ounces; 48 ÷ 16 = 3",
+  "batch.hoursq30n7": "how many hours is that in all?",
+  "batch.hoursq30n7.why": "7 × 30 = 210 minutes; 210 ÷ 60 = 3 1/2",
+  "batch.quartsq11n12": "how many quarts is that in all?",
+  "batch.quartsq11n12.why": "12 × 11 = 132 cups; 132 ÷ 4 = 33",
+  "batch.quartsq6n12": "how many quarts is that in all?",
+  "batch.quartsq6n12.why": "12 × 6 = 72 cups; 72 ÷ 4 = 18",
+  "batch.hoursq30n12": "how many hours is that in all?",
+  "batch.hoursq30n12.why": "12 × 30 = 360 minutes; 360 ÷ 60 = 6",
+  "batch.quartsq10n4": "how many quarts is that in all?",
+  "batch.quartsq10n4.why": "4 × 10 = 40 cups; 40 ÷ 4 = 10",
+  "batch.feetq6n9": "how many feet is that in all?",
+  "batch.feetq6n9.why": "9 × 6 = 54 inches; 54 ÷ 12 = 4 1/2",
+  "batch.kilogramsq500n7": "how many kilograms is that in all?",
+  "batch.kilogramsq500n7.why": "7 × 500 = 3,500 grams; 3,500 ÷ 1,000 = 3 1/2",
+  "batch.quartsq11n6": "how many quarts is that in all?",
+  "batch.quartsq11n6.why": "6 × 11 = 66 cups; 66 ÷ 4 = 16 1/2",
+  "batch.poundsq11n8": "how many pounds is that in all?",
+  "batch.poundsq11n8.why": "8 × 11 = 88 ounces; 88 ÷ 16 = 5 1/2",
+  "batch.feetq6n2": "how many feet is that in all?",
+  "batch.feetq6n2.why": "2 × 6 = 12 inches; 12 ÷ 12 = 1",
+  "batch.quartsq9n8": "how many quarts is that in all?",
+  "batch.quartsq9n8.why": "8 × 9 = 72 cups; 72 ÷ 4 = 18",
+  "batch.litersq750n12": "how many liters is that in all?",
+  "batch.litersq750n12.why": "12 × 750 = 9,000 milliliters; 9,000 ÷ 1,000 = 9",
+  "batch.hoursq10n6": "how many hours is that in all?",
+  "batch.hoursq10n6.why": "6 × 10 = 60 minutes; 60 ÷ 60 = 1",
+  "batch.quartsq10n11": "how many quarts is that in all?",
+  "batch.quartsq10n11.why": "11 × 10 = 110 cups; 110 ÷ 4 = 27 1/2",
+  "batch.litersq250n12": "how many liters is that in all?",
+  "batch.litersq250n12.why": "12 × 250 = 3,000 milliliters; 3,000 ÷ 1,000 = 3",
+  "batch.hoursq35n12": "how many hours is that in all?",
+  "batch.hoursq35n12.why": "12 × 35 = 420 minutes; 420 ÷ 60 = 7",
+  "batch.hoursq10n9": "how many hours is that in all?",
+  "batch.hoursq10n9.why": "9 × 10 = 90 minutes; 90 ÷ 60 = 1 1/2",
+  "batch.quartsq10n3": "how many quarts is that in all?",
+  "batch.quartsq10n3.why": "3 × 10 = 30 cups; 30 ÷ 4 = 7 1/2",
+  "batch.poundsq4n10": "how many pounds is that in all?",
+  "batch.poundsq4n10.why": "10 × 4 = 40 ounces; 40 ÷ 16 = 2 1/2",
+  "batch.litersq250n10": "how many liters is that in all?",
+  "batch.litersq250n10.why": "10 × 250 = 2,500 milliliters; 2,500 ÷ 1,000 = 2 1/2",
+  "batch.quartsq2n12": "how many quarts is that in all?",
+  "batch.quartsq2n12.why": "12 × 2 = 24 cups; 24 ÷ 4 = 6",
+  "batch.feetq6n7": "how many feet is that in all?",
+  "batch.feetq6n7.why": "7 × 6 = 42 inches; 42 ÷ 12 = 3 1/2",
+  "batch.quartsq9n2": "how many quarts is that in all?",
+  "batch.quartsq9n2.why": "2 × 9 = 18 cups; 18 ÷ 4 = 4 1/2",
+  "batch.poundsq5n8": "how many pounds is that in all?",
+  "batch.poundsq5n8.why": "8 × 5 = 40 ounces; 40 ÷ 16 = 2 1/2",
+  "batch.litersq200n5": "how many liters is that in all?",
+  "batch.litersq200n5.why": "5 × 200 = 1,000 milliliters; 1,000 ÷ 1,000 = 1",
+  "batch.quartsq10n12": "how many quarts is that in all?",
+  "batch.quartsq10n12.why": "12 × 10 = 120 cups; 120 ÷ 4 = 30",
+  "batch.kilogramsq600n5": "how many kilograms is that in all?",
+  "batch.kilogramsq600n5.why": "5 × 600 = 3,000 grams; 3,000 ÷ 1,000 = 3",
+  "batch.hoursq20n6": "how many hours is that in all?",
+  "batch.hoursq20n6.why": "6 × 20 = 120 minutes; 120 ÷ 60 = 2",
+  "batch.litersq200n10": "how many liters is that in all?",
+  "batch.litersq200n10.why": "10 × 200 = 2,000 milliliters; 2,000 ÷ 1,000 = 2",
+  "batch.quartsq2n5": "how many quarts is that in all?",
+  "batch.quartsq2n5.why": "5 × 2 = 10 cups; 10 ÷ 4 = 2 1/2",
+  "batch.feetq2n12": "how many feet is that in all?",
+  "batch.feetq2n12.why": "12 × 2 = 24 inches; 24 ÷ 12 = 2",
+  "batch.litersq250n6": "how many liters is that in all?",
+  "batch.litersq250n6.why": "6 × 250 = 1,500 milliliters; 1,500 ÷ 1,000 = 1 1/2",
+  "batch.hoursq20n3": "how many hours is that in all?",
+  "batch.hoursq20n3.why": "3 × 20 = 60 minutes; 60 ÷ 60 = 1",
+  "batch.hoursq30n2": "how many hours is that in all?",
+  "batch.hoursq30n2.why": "2 × 30 = 60 minutes; 60 ÷ 60 = 1",
+  "batch.hoursq40n3": "how many hours is that in all?",
+  "batch.hoursq40n3.why": "3 × 40 = 120 minutes; 120 ÷ 60 = 2"
+ },
+ "tasks": [
+  {
+   "id": "feet-with-inches-pounds-with-ounces",
+   "can": "mix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mix",
+    "items": [
+     {
+      "id": "ftp53x83",
+      "show": "4 feet 5 inches + 6 feet 11 inches",
+      "a": "11 feet 4 inches",
+      "no": {
+       "11 feet 6 inches": "takes-ten-for-the-unit",
+       "12 feet 4 inches": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "ftm114x34",
+      "show": "9 feet 6 inches − 2 feet 10 inches",
+      "a": "6 feet 8 inches",
+      "no": {
+       "7 feet 4 inches": "takes-the-smaller-from-the-larger",
+       "6 feet 6 inches": "takes-ten-for-the-unit"
+      }
+     },
+     {
+      "id": "lbp88x61",
+      "show": "5 pounds 8 ounces + 3 pounds 13 ounces",
+      "a": "9 pounds 5 ounces",
+      "no": {
+       "8 pounds 5 ounces": "loses-the-full-one",
+       "7 pounds 5 ounces": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "ftp58x78",
+      "show": "4 feet 10 inches + 6 feet 6 inches",
+      "a": "11 feet 4 inches",
+      "no": {
+       "11 feet 6 inches": "takes-ten-for-the-unit",
+       "12 feet 4 inches": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "ftm110x82",
+      "show": "9 feet 2 inches − 6 feet 10 inches",
+      "a": "2 feet 4 inches",
+      "no": {
+       "2 feet 2 inches": "takes-ten-for-the-unit",
+       "3 feet 4 inches": "forgets-the-one-it-broke"
+      }
+     },
+     {
+      "id": "ftm110x54",
+      "show": "9 feet 2 inches − 4 feet 6 inches",
+      "a": "4 feet 8 inches",
+      "no": {
+       "4 feet 6 inches": "takes-ten-for-the-unit",
+       "3 feet 8 inches": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "lbp83x95",
+      "show": "5 pounds 3 ounces + 5 pounds 15 ounces",
+      "a": "11 pounds 2 ounces",
+      "no": {
+       "11 pounds 8 ounces": "takes-ten-for-the-unit",
+       "12 pounds 2 ounces": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "ftm109x54",
+      "show": "9 feet 1 inch − 4 feet 6 inches",
+      "a": "4 feet 7 inches",
+      "no": {
+       "5 feet 5 inches": "takes-the-smaller-from-the-larger",
+       "4 feet 5 inches": "takes-ten-for-the-unit"
+      }
+     },
+     {
+      "id": "ftp113x22",
+      "show": "9 feet 5 inches + 1 foot 10 inches",
+      "a": "11 feet 3 inches",
+      "no": {
+       "10 feet 3 inches": "loses-the-full-one",
+       "9 feet 3 inches": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "lbm153x58",
+      "show": "9 pounds 9 ounces − 3 pounds 10 ounces",
+      "a": "5 pounds 15 ounces",
+      "no": {
+       "6 pounds 1 ounce": "takes-the-smaller-from-the-larger",
+       "6 pounds 15 ounces": "forgets-the-one-it-broke"
+      }
+     },
+     {
+      "id": "lbp134x75",
+      "show": "8 pounds 6 ounces + 4 pounds 11 ounces",
+      "a": "13 pounds 1 ounce",
+      "no": {
+       "13 pounds 7 ounces": "takes-ten-for-the-unit",
+       "12 pounds 1 ounce": "loses-the-full-one"
+      }
+     },
+     {
+      "id": "ftp69x28",
+      "show": "5 feet 9 inches + 2 feet 4 inches",
+      "a": "8 feet 1 inch",
+      "no": {
+       "7 feet 1 inch": "loses-the-full-one",
+       "6 feet 1 inch": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "ftp59x70",
+      "show": "4 feet 11 inches + 5 feet 10 inches",
+      "a": "10 feet 9 inches",
+      "no": {
+       "10 feet 11 inches": "takes-ten-for-the-unit",
+       "11 feet 9 inches": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "ftp43x20",
+      "show": "3 feet 7 inches + 1 foot 8 inches",
+      "a": "5 feet 3 inches",
+      "no": {
+       "4 feet 3 inches": "loses-the-full-one",
+       "6 feet 3 inches": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "ftp82x31",
+      "show": "6 feet 10 inches + 2 feet 7 inches",
+      "a": "9 feet 5 inches",
+      "no": {
+       "8 feet 5 inches": "loses-the-full-one",
+       "7 feet 5 inches": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "ftm64x18",
+      "show": "5 feet 4 inches − 1 foot 6 inches",
+      "a": "3 feet 10 inches",
+      "no": {
+       "4 feet 2 inches": "takes-the-smaller-from-the-larger",
+       "4 feet 10 inches": "forgets-the-one-it-broke"
+      }
+     },
+     {
+      "id": "ftp113x69",
+      "show": "9 feet 5 inches + 5 feet 9 inches",
+      "a": "15 feet 2 inches",
+      "no": {
+       "15 feet 4 inches": "takes-ten-for-the-unit",
+       "13 feet 2 inches": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "ftp111x70",
+      "show": "9 feet 3 inches + 5 feet 10 inches",
+      "a": "15 feet 1 inch",
+      "no": {
+       "14 feet 1 inch": "loses-the-full-one",
+       "13 feet 1 inch": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "ftm64x32",
+      "show": "5 feet 4 inches − 2 feet 8 inches",
+      "a": "2 feet 8 inches",
+      "no": {
+       "3 feet 4 inches": "takes-the-smaller-from-the-larger",
+       "3 feet 8 inches": "forgets-the-one-it-broke"
+      }
+     },
+     {
+      "id": "lbp109x39",
+      "show": "6 pounds 13 ounces + 2 pounds 7 ounces",
+      "a": "9 pounds 4 ounces",
+      "no": {
+       "9 pounds 10 ounces": "takes-ten-for-the-unit",
+       "7 pounds 4 ounces": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "ftm73x53",
+      "show": "6 feet 1 inch − 4 feet 5 inches",
+      "a": "1 foot 8 inches",
+      "no": {
+       "1 foot 6 inches": "takes-ten-for-the-unit",
+       "8 inches": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "lbm129x46",
+      "show": "8 pounds 1 ounce − 2 pounds 14 ounces",
+      "a": "5 pounds 3 ounces",
+      "no": {
+       "6 pounds 13 ounces": "takes-the-smaller-from-the-larger",
+       "6 pounds 3 ounces": "forgets-the-one-it-broke"
+      }
+     },
+     {
+      "id": "ftp117x71",
+      "show": "9 feet 9 inches + 5 feet 11 inches",
+      "a": "15 feet 8 inches",
+      "no": {
+       "15 feet 10 inches": "takes-ten-for-the-unit",
+       "13 feet 8 inches": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "ftp92x53",
+      "show": "7 feet 8 inches + 4 feet 5 inches",
+      "a": "12 feet 1 inch",
+      "no": {
+       "11 feet 1 inch": "loses-the-full-one",
+       "10 feet 1 inch": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "ftm77x45",
+      "show": "6 feet 5 inches − 3 feet 9 inches",
+      "a": "2 feet 8 inches",
+      "no": {
+       "3 feet 4 inches": "takes-the-smaller-from-the-larger",
+       "3 feet 8 inches": "forgets-the-one-it-broke"
+      }
+     },
+     {
+      "id": "ftp106x68",
+      "show": "8 feet 10 inches + 5 feet 8 inches",
+      "a": "14 feet 6 inches",
+      "no": {
+       "13 feet 6 inches": "loses-the-full-one",
+       "15 feet 6 inches": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "ftm89x66",
+      "show": "7 feet 5 inches − 5 feet 6 inches",
+      "a": "1 foot 11 inches",
+      "no": {
+       "1 foot 9 inches": "takes-ten-for-the-unit",
+       "11 inches": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "ftp101x47",
+      "show": "8 feet 5 inches + 3 feet 11 inches",
+      "a": "12 feet 4 inches",
+      "no": {
+       "12 feet 6 inches": "takes-ten-for-the-unit",
+       "13 feet 4 inches": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "ftm73x16",
+      "show": "6 feet 1 inch − 1 foot 4 inches",
+      "a": "4 feet 9 inches",
+      "no": {
+       "5 feet 9 inches": "forgets-the-one-it-broke",
+       "3 feet 9 inches": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "lbp62x111",
+      "show": "3 pounds 14 ounces + 6 pounds 15 ounces",
+      "a": "10 pounds 13 ounces",
+      "no": {
+       "9 pounds 13 ounces": "loses-the-full-one",
+       "8 pounds 13 ounces": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "lbm92x46",
+      "show": "5 pounds 12 ounces − 2 pounds 14 ounces",
+      "a": "2 pounds 14 ounces",
+      "no": {
+       "3 pounds 2 ounces": "takes-the-smaller-from-the-larger",
+       "3 pounds 14 ounces": "forgets-the-one-it-broke"
+      }
+     },
+     {
+      "id": "ftm78x55",
+      "show": "6 feet 6 inches − 4 feet 7 inches",
+      "a": "1 foot 11 inches",
+      "no": {
+       "2 feet 1 inch": "takes-the-smaller-from-the-larger",
+       "1 foot 9 inches": "takes-ten-for-the-unit"
+      }
+     },
+     {
+      "id": "ftm52x32",
+      "show": "4 feet 4 inches − 2 feet 8 inches",
+      "a": "1 foot 8 inches",
+      "no": {
+       "1 foot 6 inches": "takes-ten-for-the-unit",
+       "8 inches": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "lbp88x78",
+      "show": "5 pounds 8 ounces + 4 pounds 14 ounces",
+      "a": "10 pounds 6 ounces",
+      "no": {
+       "10 pounds 12 ounces": "takes-ten-for-the-unit",
+       "11 pounds 6 ounces": "one-large-unit-off"
+      }
+     },
+     {
+      "id": "ftm89x69",
+      "show": "7 feet 5 inches − 5 feet 9 inches",
+      "a": "1 foot 8 inches",
+      "no": {
+       "1 foot 6 inches": "takes-ten-for-the-unit",
+       "2 feet 8 inches": "forgets-the-one-it-broke"
+      }
+     },
+     {
+      "id": "lbp122x73",
+      "show": "7 pounds 10 ounces + 4 pounds 9 ounces",
+      "a": "12 pounds 3 ounces",
+      "no": {
+       "11 pounds 3 ounces": "loses-the-full-one",
+       "10 pounds 3 ounces": "one-large-unit-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "work-it-out-then-change",
+   "can": "batch",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "batch",
+    "items": [
+     {
+      "id": "poundsq8n6",
+      "show": "8 ounces of flour for one loaf. 6 loaves.",
+      "a": "3 pounds",
+      "no": {
+       "48 pounds": "forgets-to-change-the-unit",
+       "768 pounds": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "hoursq30n7",
+      "show": "30 minutes of work for one kite. 7 kites.",
+      "a": "3 1/2 hours",
+      "no": {
+       "3 hours": "one-step-too-few",
+       "4 1/2 hours": "one-step-too-many"
+      }
+     },
+     {
+      "id": "quartsq11n12",
+      "show": "11 cups of milk for one batch. 12 batches.",
+      "a": "33 quarts",
+      "no": {
+       "12 quarts": "gives-how-many-times",
+       "32 quarts": "one-step-too-few"
+      }
+     },
+     {
+      "id": "quartsq6n12",
+      "show": "6 cups of milk for one batch. 12 batches.",
+      "a": "18 quarts",
+      "no": {
+       "72 quarts": "forgets-to-change-the-unit",
+       "36 quarts": "takes-another-number"
+      }
+     },
+     {
+      "id": "hoursq30n12",
+      "show": "30 minutes of work for one kite. 12 kites.",
+      "a": "6 hours",
+      "no": {
+       "12 hours": "gives-how-many-times",
+       "5 hours": "one-step-too-few"
+      }
+     },
+     {
+      "id": "quartsq10n4",
+      "show": "10 cups of milk for one batch. 4 batches.",
+      "a": "10 quarts",
+      "no": {
+       "4 quarts": "gives-how-many-times",
+       "9 1/2 quarts": "one-step-too-few"
+      }
+     },
+     {
+      "id": "feetq6n9",
+      "show": "6 inches of ribbon for one bow. 9 bows.",
+      "a": "4 1/2 feet",
+      "no": {
+       "54 feet": "forgets-to-change-the-unit",
+       "5 1/2 feet": "one-step-too-many"
+      }
+     },
+     {
+      "id": "kilogramsq500n7",
+      "show": "500 grams of rice for one bag. 7 bags.",
+      "a": "3 1/2 kilograms",
+      "no": {
+       "35 kilograms": "takes-another-number",
+       "3 kilograms": "one-step-too-few"
+      }
+     },
+     {
+      "id": "quartsq11n6",
+      "show": "11 cups of milk for one batch. 6 batches.",
+      "a": "16 1/2 quarts",
+      "no": {
+       "6 quarts": "gives-how-many-times",
+       "16 quarts": "one-step-too-few"
+      }
+     },
+     {
+      "id": "poundsq11n8",
+      "show": "11 ounces of flour for one loaf. 8 loaves.",
+      "a": "5 1/2 pounds",
+      "no": {
+       "11 pounds": "takes-another-number",
+       "1,408 pounds": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "feetq6n2",
+      "show": "6 inches of ribbon for one bow. 2 bows.",
+      "a": "1 foot",
+      "no": {
+       "12 feet": "forgets-to-change-the-unit",
+       "1/2 foot": "one-step-too-few"
+      }
+     },
+     {
+      "id": "quartsq9n8",
+      "show": "9 cups of milk for one batch. 8 batches.",
+      "a": "18 quarts",
+      "no": {
+       "8 quarts": "gives-how-many-times",
+       "17 quarts": "one-step-too-few"
+      }
+     },
+     {
+      "id": "litersq750n12",
+      "show": "750 milliliters of juice for one jug. 12 jugs.",
+      "a": "9 liters",
+      "no": {
+       "9,000 liters": "forgets-to-change-the-unit",
+       "10 liters": "one-step-too-many"
+      }
+     },
+     {
+      "id": "hoursq10n6",
+      "show": "10 minutes of work for one kite. 6 kites.",
+      "a": "1 hour",
+      "no": {
+       "60 hours": "forgets-to-change-the-unit",
+       "1/2 hour": "one-step-too-few"
+      }
+     },
+     {
+      "id": "quartsq10n11",
+      "show": "10 cups of milk for one batch. 11 batches.",
+      "a": "27 1/2 quarts",
+      "no": {
+       "11 quarts": "gives-how-many-times",
+       "27 quarts": "one-step-too-few"
+      }
+     },
+     {
+      "id": "litersq250n12",
+      "show": "250 milliliters of juice for one jug. 12 jugs.",
+      "a": "3 liters",
+      "no": {
+       "30 liters": "takes-another-number",
+       "4 liters": "one-step-too-many"
+      }
+     },
+     {
+      "id": "hoursq35n12",
+      "show": "35 minutes of work for one kite. 12 kites.",
+      "a": "7 hours",
+      "no": {
+       "12 hours": "gives-how-many-times",
+       "6 hours": "one-step-too-few"
+      }
+     },
+     {
+      "id": "hoursq10n9",
+      "show": "10 minutes of work for one kite. 9 kites.",
+      "a": "1 1/2 hours",
+      "no": {
+       "1 hour": "one-step-too-few",
+       "1/2 hour": "one-step-too-few"
+      }
+     },
+     {
+      "id": "quartsq10n3",
+      "show": "10 cups of milk for one batch. 3 batches.",
+      "a": "7 1/2 quarts",
+      "no": {
+       "15 quarts": "takes-another-number",
+       "120 quarts": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "poundsq4n10",
+      "show": "4 ounces of flour for one loaf. 10 loaves.",
+      "a": "2 1/2 pounds",
+      "no": {
+       "1 1/2 pounds": "one-step-too-few",
+       "640 pounds": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "litersq250n10",
+      "show": "250 milliliters of juice for one jug. 10 jugs.",
+      "a": "2 1/2 liters",
+      "no": {
+       "2 liters": "one-step-too-few",
+       "1 1/2 liters": "one-step-too-few"
+      }
+     },
+     {
+      "id": "quartsq2n12",
+      "show": "2 cups of milk for one batch. 12 batches.",
+      "a": "6 quarts",
+      "no": {
+       "12 quarts": "gives-how-many-times",
+       "96 quarts": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "feetq6n7",
+      "show": "6 inches of ribbon for one bow. 7 bows.",
+      "a": "3 1/2 feet",
+      "no": {
+       "42 feet": "forgets-to-change-the-unit",
+       "2 1/2 feet": "one-step-too-few"
+      }
+     },
+     {
+      "id": "quartsq9n2",
+      "show": "9 cups of milk for one batch. 2 batches.",
+      "a": "4 1/2 quarts",
+      "no": {
+       "2 quarts": "gives-how-many-times",
+       "3 1/2 quarts": "one-step-too-few"
+      }
+     },
+     {
+      "id": "poundsq5n8",
+      "show": "5 ounces of flour for one loaf. 8 loaves.",
+      "a": "2 1/2 pounds",
+      "no": {
+       "8 pounds": "gives-how-many-times",
+       "5 pounds": "takes-another-number"
+      }
+     },
+     {
+      "id": "litersq200n5",
+      "show": "200 milliliters of juice for one jug. 5 jugs.",
+      "a": "1 liter",
+      "no": {
+       "10 liters": "takes-another-number",
+       "1/2 liter": "one-step-too-few"
+      }
+     },
+     {
+      "id": "quartsq10n12",
+      "show": "10 cups of milk for one batch. 12 batches.",
+      "a": "30 quarts",
+      "no": {
+       "12 quarts": "gives-how-many-times",
+       "29 quarts": "one-step-too-few"
+      }
+     },
+     {
+      "id": "kilogramsq600n5",
+      "show": "600 grams of rice for one bag. 5 bags.",
+      "a": "3 kilograms",
+      "no": {
+       "5 kilograms": "gives-how-many-times",
+       "30 kilograms": "takes-another-number"
+      }
+     },
+     {
+      "id": "hoursq20n6",
+      "show": "20 minutes of work for one kite. 6 kites.",
+      "a": "2 hours",
+      "no": {
+       "1 hour": "one-step-too-few",
+       "7,200 hours": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "litersq200n10",
+      "show": "200 milliliters of juice for one jug. 10 jugs.",
+      "a": "2 liters",
+      "no": {
+       "1 1/2 liters": "one-step-too-few",
+       "1 liter": "one-step-too-few"
+      }
+     },
+     {
+      "id": "quartsq2n5",
+      "show": "2 cups of milk for one batch. 5 batches.",
+      "a": "2 1/2 quarts",
+      "no": {
+       "5 quarts": "gives-how-many-times",
+       "40 quarts": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "feetq2n12",
+      "show": "2 inches of ribbon for one bow. 12 bows.",
+      "a": "2 feet",
+      "no": {
+       "1 1/2 feet": "one-step-too-few",
+       "288 feet": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "litersq250n6",
+      "show": "250 milliliters of juice for one jug. 6 jugs.",
+      "a": "1 1/2 liters",
+      "no": {
+       "1 liter": "one-step-too-few",
+       "1/2 liter": "one-step-too-few"
+      }
+     },
+     {
+      "id": "hoursq20n3",
+      "show": "20 minutes of work for one kite. 3 kites.",
+      "a": "1 hour",
+      "no": {
+       "2 hours": "one-step-too-many",
+       "3,600 hours": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "hoursq30n2",
+      "show": "30 minutes of work for one kite. 2 kites.",
+      "a": "1 hour",
+      "no": {
+       "1/2 hour": "one-step-too-few",
+       "3,600 hours": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "hoursq40n3",
+      "show": "40 minutes of work for one kite. 3 kites.",
+      "a": "2 hours",
+      "no": {
+       "1 1/2 hours": "one-step-too-few",
+       "1 hour": "one-step-too-few"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "change-before-or-after",
+   "can": "when",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a ribbon is 6 feet long; 2 feet 7 inches are used up; how long is the rest?",
+      "a": "before: 72 inches less 31 inches is 41 inches, or 3 feet 5 inches",
+      "w": "the units do not match"
+     },
+     {
+      "p": "one cake takes 6 ounces of nuts; how many pounds for 8 cakes?",
+      "a": "after: 8 times 6 is 48 ounces, and that is 3 pounds",
+      "w": "all numbers are ounces already"
+     },
+     {
+      "p": "a jug holds 2 liters; 350 milliliters are poured out four times; how much is left?",
+      "a": "before: 2,000 milliliters less 1,400 is 600 milliliters",
+      "w": "the units do not match"
+     },
+     {
+      "p": "a ribbon of 9 inches for each of 8 kites; how many yards?",
+      "a": "after: 8 times 9 is 72 inches, and that is 2 yards",
+      "w": "all numbers are inches already"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "read aloud and let your child write the numbers with their units: {p}",
+   "ask": "ask before any sum: must you change a unit first, or only at the end? how can you tell? | then your child works it out and writes the unit beside every number | ask: is that a sensible answer? | answer: {a}; {w}",
+   "watch": [
+    {
+     "see": "looks at the units before the numbers",
+     "means": "has a plan",
+     "next": "ask: could you do it the other way too?"
+    },
+    {
+     "see": "changes the unit first where it was not needed",
+     "means": "right too, often with harder numbers",
+     "next": "compare both ways: which was easier?"
+    },
+    {
+     "see": "ends with the right number and the wrong unit",
+     "means": "may forget what was asked",
+     "next": "read the question again: which unit does it want?"
+    },
+    {
+     "see": "works with bare numbers",
+     "means": "may leave the units out",
+     "next": "say each number aloud with its unit"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  },
+  {
+   "id": "cross-out-the-units",
+   "can": "cancel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "6 cups × (1 quart / 4 cups)",
+      "b": "6 cups × (4 cups / 1 quart)",
+      "a": "1 1/2 quarts"
+     },
+     {
+      "s": "30 inches × (1 foot / 12 inches)",
+      "b": "30 inches × (12 inches / 1 foot)",
+      "a": "2 1/2 feet"
+     },
+     {
+      "s": "40 ounces × (1 pound / 16 ounces)",
+      "b": "40 ounces × (16 ounces / 1 pound)",
+      "a": "2 1/2 pounds"
+     },
+     {
+      "s": "3 kilometers × (1,000 meters / 1 kilometer)",
+      "b": "3 kilometers × (1 kilometer / 1,000 meters)",
+      "a": "3,000 meters"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write both: {s} | {b} | tell first: the part in parentheses is worth 1, because top and bottom are the same amount; a unit that stands on top and below can be crossed out",
+   "ask": "ask: in which one does only one unit stay? cross out and see | then work that one out | ask: how does crossing out tell you that you chose the right way round? | answer: {s} is {a}; in the other one no unit goes away | crossing out does not show that the numbers are right: look those up",
+   "watch": [
+    {
+     "see": "crosses out and names the unit that stays",
+     "means": "uses the units as a check",
+     "next": "ask: write one for 5 yards into feet"
+    },
+    {
+     "see": "works out both and compares",
+     "means": "fine; the wrong one gives a unit nobody knows",
+     "next": "ask: which number makes sense?"
+    },
+    {
+     "see": "does not see why the part is worth 1",
+     "means": "that is the hard idea",
+     "next": "ask: is 1 foot more than, less than or as much as 12 inches?"
+    },
+    {
+     "see": "finds the drawing with boxes easier",
+     "means": "both lead there",
+     "next": "let your child stay with the drawing and use this as a check"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  }
+ ],
+ "left_out": {
+  "one step only": "measurement-conversions-customary and measurement-conversions-metric"
+ },
+ "sources": [
+  "https://www.nist.gov/document/2026-nist-handbook-44-appendix-c"
+ ]
+}

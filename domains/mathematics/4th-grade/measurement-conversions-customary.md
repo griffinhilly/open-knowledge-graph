@@ -45,15 +45,26 @@ status: validated
 # Measurement Conversions (Customary)
 
 ## Core Idea
-The U.S. customary system uses units like inches, feet, yards, miles (length); ounces, pounds, tons (weight); and cups, pints, quarts, gallons (capacity). Converting between units requires knowing the conversion factors (12 inches = 1 foot, 3 feet = 1 yard, etc.) and multiplying or dividing accordingly. Converting to a smaller unit means multiplying (3 feet = 36 inches), while converting to a larger unit means dividing (36 inches = 3 feet). This is an application of multiplicative reasoning: "how many of the small unit fit in the large unit?"
+In length, 12 inches make a foot, 3 feet make a yard and 5,280 feet make a mile. In weight, 16 ounces make a pound and 2,000 pounds a ton. For liquids, 2 cups make a pint, 2 pints a quart and 4 quarts a gallon. To a smaller unit you multiply, because it takes more of them, and to a larger unit you divide. The thing itself stays the same; only the number and the unit change.
 
 ## How It's Best Learned
-Use physical references: a ruler for inches/feet, a yardstick for yards, measuring cups for capacity. Build conversion tables and look for multiplicative patterns. Practice in context: recipes (cups to quarts), sports (yards to feet), and science experiments. Use "T-charts" that show equivalent measures side by side.
+1. Draw a gallon: one large box, 4 quarts in it, 2 pints in each quart, 2 cups in each pint.
+2. Count the cups: 16 in a gallon, 4 in a quart.
+3. Make a table for length and one for weight. Write the numbers yourself.
+4. Before each change ask: is the new unit smaller or larger? Will the number go up or down?
+5. Then multiply or divide, and look. Did it go the way you said?
+6. Write three changes for somebody else, one of them wrong. Can they tell what went wrong?
+
+An ounce for weight is not a fluid ounce for liquids. Keep them apart.
+
+Stuck? Draw one of the large unit and fill it with the small ones.
 
 ## Common Misconceptions
-- Multiplying when you should divide (or vice versa) -- not keeping track of whether you are going to a larger or smaller unit.
-- Confusing conversion factors (mixing up how many cups in a quart vs. quarts in a gallon).
-- Thinking that converting units changes the actual quantity rather than just the way it is expressed.
+- You keep the number when the unit changes. A smaller unit needs a larger number: 5 feet are 60 inches.
+- You mix up the pairs. Keep them apart: 4 quarts in a gallon, 4 cups in a quart, but only 2 pints in a quart.
+- You say 48 ounces are more than 3 pounds. They are the same, so bring both to one unit.
+- You think a thing grows or shrinks when you change the unit. It stays as it is.
+- You take an ounce of weight for a fluid ounce. 16 ounces make a pound, and 8 fluid ounces make a cup.
 
 ## Questions
 
@@ -77,12 +88,12 @@ Use physical references: a ruler for inches/feet, a yardstick for yards, measuri
 
 ## Explainer
 
-You already know how to multiply multi-digit numbers — now you are applying that skill to a real-world problem: making sense of measurement. The U.S. customary system uses different units for length (inches, feet, yards, miles), weight (ounces, pounds, tons), and capacity (cups, pints, quarts, gallons). Converting between them is really a multiplication or division problem in disguise.
+How many cups are in 3 quarts? You need two things: which way, and which number. Which way: cups are smaller than quarts, so it takes more of them. The number goes up, and you multiply. Which number: 4 cups fit into a quart. 3 times 4 is 12, so there are 12 cups.
 
-The central idea is straightforward: conversion factors tell you how many of a small unit fit inside one of the large unit. 12 inches fit in 1 foot. 3 feet fit in 1 yard. 4 cups fit in 1 quart. 4 quarts fit in 1 gallon. Once you know the conversion factor, the only question is whether to multiply or divide — and there is a reliable rule for that. If you are converting to a *smaller* unit (feet → inches), you multiply, because you need more of the smaller pieces to cover the same distance. If you are converting to a *larger* unit (inches → feet), you divide, because the larger unit contains several of the smaller ones.
+The other way: 48 ounces, how many pounds? A pound is larger, so the number goes down and you divide. 16 ounces make a pound, and 48 divided by 16 is 3 pounds.
 
-A good way to remember this: imagine a dollar changing into coins. One dollar equals 100 pennies — to go from dollars to pennies you multiply by 100 (more pieces), and to go from pennies to dollars you divide by 100 (fewer pieces). Measurement works the same way.
+The numbers to know: 12 inches a foot, 3 feet a yard, 36 inches a yard. 16 ounces a pound, 2,000 pounds a ton. 2 cups a pint, 2 pints a quart, 4 quarts a gallon. A mile is 5,280 feet; look that one up if you need it. You can work out the rest: a gallon is 4 quarts of 4 cups, so 16 cups.
 
-The most common mistakes happen when students lose track of which direction they are converting. Before computing, ask yourself: "Am I going to a bigger unit or a smaller unit?" Then ask: "Which operation goes with that direction?" For example, converting 5 yards to feet — feet are *smaller* than yards, so multiply: 5 × 3 = 15 feet. Converting 48 ounces to pounds — pounds are *larger*, so divide: 48 ÷ 16 = 3 pounds. If you get an answer that is larger when you expected smaller (or vice versa), that is a signal you multiplied or divided in the wrong direction.
+Two slips happen: going the wrong way, and taking the number of another pair. Are 16 pints 4 gallons? The way is right, but 8 pints make a gallon, so it is 2.
 
-Finally, remember an important truth: converting units does not change the actual amount. 36 inches and 3 feet are the exact same length. You have only changed the label, not the thing being measured. This matters when checking your work — if you convert 3 feet to 36 inches and then back, you should arrive exactly where you started.
+At the end ask: does it make sense? You have changed the name, not the thing.

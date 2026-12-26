@@ -1,0 +1,235 @@
+{
+ "title": "Estimating sums and differences",
+ "intro": "Your child is learning to round to the nearest ten and get an estimate, which is near the answer. An answer far from it is wrong; an answer near it may still be wrong.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child rounds one of the numbers, or both, the wrong way. Your child may look at the tens digit only, or always round down.",
+   "next": "Mark the number between its two tens and ask, \"Which one is nearer?\""
+  },
+  "does-not-look-at-the-size": {
+   "means": "Your child calls an answer near that is 30 or more away. Your child may look at the last digit only.",
+   "next": "Write the estimate first, then compare."
+  },
+  "wants-the-estimate-itself": {
+   "means": "Your child calls an answer far because it is not the same as the estimate. Your child may think that both must be equal.",
+   "next": "Mark both on a line and ask, \"How far apart are they?\""
+  },
+  "mixes-up-more-and-less": {
+   "means": "With plus, your child has more and less the wrong way round. Your child may not have looked which way each number was rounded.",
+   "next": "Draw an arrow up or down over each number."
+  },
+  "forgets-what-minus-does": {
+   "means": "With minus, your child has more and less the wrong way round. Your child may think that taking away more leaves more.",
+   "next": "Ask, \"If I take away more, is more left or less?\""
+  }
+ },
+ "tasks": {
+  "which-rounded-sum": {
+   "title": "Which rounded sum?",
+   "about": "This checks whether your child can find the rounded sum that belongs to a sum."
+  },
+  "near-or-far": {
+   "title": "Near or far?",
+   "about": "This checks whether your child can see whether an answer is near the estimate."
+  },
+  "too-much-or-too-little": {
+   "title": "More or less?",
+   "about": "This checks whether your child can say whether the estimate is more or less than the exact answer."
+  },
+  "near-is-no-proof": {
+   "title": "Near is no proof",
+   "materials": "Paper and pencil.",
+   "setup": "Write these as if somebody had done them: {p}, {q}, {r} and {s}.",
+   "say": "Say, \"Do not work them out yet. Write an estimate beside each.\" Ask, \"Which answer cannot be right?\" Then ask, \"Are the others surely right?\" Now work them out. Answer: {p} is far from {e}, and the right answer is {n}. {q} is near {f} and still wrong: it is {m}. The other two are right.",
+   "watch": [
+    {
+     "see": "Finds the far one at once.",
+     "means": "Your child uses the estimate as a check.",
+     "next": "Ask, \"What may have gone wrong there?\""
+    },
+    {
+     "see": "Says that all near ones are right.",
+     "means": "Your child may take near for right.",
+     "next": "Work out {q} together and ask, \"Is it {w}?\""
+    },
+    {
+     "see": "Says that an answer is wrong because it is not the same as the estimate.",
+     "means": "Your child may expect both to be equal.",
+     "next": "Ask, \"What happened to the number when you rounded it?\""
+    },
+    {
+     "see": "Works them out first and rounds after.",
+     "means": "Then the estimate checks nothing.",
+     "next": "Cover the answers and estimate first."
+    }
+   ]
+  },
+  "about-or-exact": {
+   "title": "About or exact?",
+   "materials": "Paper and pencil.",
+   "setup": "Tell your child, \"{s}\"",
+   "say": "Ask, \"Is about enough here, or do we need the exact number? Why?\" Your child estimates, then works it out. Ask, \"Did the estimate tell the truth?\" Answer: {k}. Here are the sums: {a}. The reason: {w}.",
+   "watch": [
+    {
+     "see": "Asks what happens if the estimate is wrong.",
+     "means": "Your child is thinking of the use.",
+     "next": "Ask, \"When would a little too much be better than a little too little?\""
+    },
+    {
+     "see": "Always works it out exactly.",
+     "means": "That is sure, but estimating is what is practiced here.",
+     "next": "Ask, \"Could you answer before you know the exact number?\""
+    },
+    {
+     "see": "Rounds and stops.",
+     "means": "That is enough when the estimate is far from the mark.",
+     "next": "Ask, \"How far is the estimate from the number that counts?\""
+    },
+    {
+     "see": "Rounds in another way, such as 47 to 45.",
+     "means": "That is an estimate too.",
+     "next": "Ask, \"Is it easier? Is it nearer?\""
+    }
+   ],
+   "values": {
+    "about, then exact, because the estimate lies at 70 itself": "first about, then exact, because the estimate lies at 70 itself",
+    "exact, because it is close": "exact is needed, because it is close",
+    "40 + 30 = 70, but it is 75: five people would stand": "40 + 30 = 70, but it is 75, so five people would stand",
+    "50 + 40 = 90 looks like yes, but it is 85: no": "50 + 40 = 90 looks like yes, but it is 85, so the answer is no"
+   }
+  }
+ },
+ "lines": {
+  "near.n01": "23 is nearest to 20. 41 is nearest to 40. That makes about 60.",
+  "near.n02": "23 is nearest to 20. 48 is nearest to 50. That makes about 70.",
+  "near.n03": "27 is nearest to 30. 41 is nearest to 40. That makes about 70.",
+  "near.n04": "27 is nearest to 30. 48 is nearest to 50. That makes about 80.",
+  "near.n05": "34 is nearest to 30. 22 is nearest to 20. That makes about 50.",
+  "near.n06": "34 is nearest to 30. 29 is nearest to 30. That makes about 60.",
+  "near.n07": "38 is nearest to 40. 22 is nearest to 20. That makes about 60.",
+  "near.n08": "38 is nearest to 40. 29 is nearest to 30. That makes about 70.",
+  "near.n09": "52 is nearest to 50. 31 is nearest to 30. That makes about 80.",
+  "near.n10": "52 is nearest to 50. 36 is nearest to 40. That makes about 90.",
+  "near.n11": "57 is nearest to 60. 31 is nearest to 30. That makes about 90.",
+  "near.n12": "57 is nearest to 60. 36 is nearest to 40. That makes about 100.",
+  "near.n13": "12 is nearest to 10. 63 is nearest to 60. That makes about 70.",
+  "near.n14": "12 is nearest to 10. 69 is nearest to 70. That makes about 80.",
+  "near.n15": "18 is nearest to 20. 63 is nearest to 60. That makes about 80.",
+  "near.n16": "18 is nearest to 20. 69 is nearest to 70. That makes about 90.",
+  "near.n17": "43 is nearest to 40. 13 is nearest to 10. That makes about 50.",
+  "near.n18": "43 is nearest to 40. 19 is nearest to 20. That makes about 60.",
+  "near.n19": "46 is nearest to 50. 13 is nearest to 10. That makes about 60.",
+  "near.n20": "46 is nearest to 50. 19 is nearest to 20. That makes about 70.",
+  "near.n21": "61 is nearest to 60. 12 is nearest to 10. That makes about 70.",
+  "near.n22": "61 is nearest to 60. 17 is nearest to 20. That makes about 80.",
+  "near.n23": "68 is nearest to 70. 12 is nearest to 10. That makes about 80.",
+  "near.n24": "68 is nearest to 70. 17 is nearest to 20. That makes about 90.",
+  "near.n25": "63 is nearest to 60. 21 is nearest to 20. That makes about 40.",
+  "near.n26": "63 is nearest to 60. 29 is nearest to 30. That makes about 30.",
+  "near.n27": "67 is nearest to 70. 21 is nearest to 20. That makes about 50.",
+  "near.n28": "67 is nearest to 70. 29 is nearest to 30. That makes about 40.",
+  "near.n29": "82 is nearest to 80. 33 is nearest to 30. That makes about 50.",
+  "near.n30": "82 is nearest to 80. 36 is nearest to 40. That makes about 40.",
+  "near.n31": "88 is nearest to 90. 33 is nearest to 30. That makes about 60.",
+  "near.n32": "88 is nearest to 90. 36 is nearest to 40. That makes about 50.",
+  "near.n33": "71 is nearest to 70. 42 is nearest to 40. That makes about 30.",
+  "near.n34": "71 is nearest to 70. 47 is nearest to 50. That makes about 20.",
+  "near.n35": "79 is nearest to 80. 42 is nearest to 40. That makes about 40.",
+  "near.n36": "79 is nearest to 80. 47 is nearest to 50. That makes about 30.",
+  "near.n37": "54 is nearest to 50. 13 is nearest to 10. That makes about 40.",
+  "near.n38": "54 is nearest to 50. 18 is nearest to 20. That makes about 30.",
+  "near.n39": "58 is nearest to 60. 13 is nearest to 10. That makes about 50.",
+  "near.n40": "58 is nearest to 60. 18 is nearest to 20. That makes about 40.",
+  "near": "Round both numbers to the nearest ten. Which one is it? Tap one. Then tap the check mark.",
+  "size": "Round and estimate. How does this answer look? Tap one. Then tap the check mark.",
+  "size.n01": "60 − 40 = 20, and 21 is 1 away.",
+  "size.n02": "50 − 30 = 20, and 55 is 35 away.",
+  "size.n03": "70 − 20 = 50, and 91 is 41 away.",
+  "size.n04": "50 − 30 = 20, and 58 is 38 away.",
+  "size.n05": "60 + 50 = 110, and 150 is 40 away.",
+  "size.n06": "60 − 20 = 40, and 87 is 47 away.",
+  "size.n07": "40 − 20 = 20, and 16 is 4 away. That is near, but the exact answer is 14.",
+  "size.n08": "20 + 20 = 40, and 142 is 102 away.",
+  "size.n09": "40 + 30 = 70, and 118 is 48 away.",
+  "size.n10": "20 + 20 = 40, and 42 is 2 away.",
+  "size.n11": "50 − 30 = 20, and 19 is 1 away.",
+  "size.n12": "40 + 40 = 80, and 1 is 79 away.",
+  "size.n13": "50 + 70 = 120, and 153 is 33 away.",
+  "size.n14": "40 + 50 = 90, and 191 is 101 away.",
+  "size.n15": "60 + 40 = 100, and 99 is 1 away.",
+  "size.n16": "40 − 10 = 30, and 29 is 1 away.",
+  "size.n17": "50 + 60 = 110, and 12 is 98 away.",
+  "size.n18": "80 − 50 = 30, and 124 is 94 away.",
+  "size.n19": "60 − 30 = 30, and 70 is 40 away.",
+  "size.n20": "70 + 30 = 100, and 41 is 59 away.",
+  "size.n21": "70 − 20 = 50, and 47 is 3 away. That is near, but the exact answer is 48.",
+  "size.n22": "50 − 30 = 20, and 25 is 5 away. That is near, but the exact answer is 27.",
+  "size.n23": "70 − 30 = 40, and 37 is 3 away. That is near, but the exact answer is 35.",
+  "size.n24": "80 + 30 = 110, and 207 is 97 away.",
+  "size.n25": "50 + 50 = 100, and 103 is 3 away.",
+  "size.n26": "60 − 30 = 30, and 92 is 62 away.",
+  "size.n27": "40 − 20 = 20, and 15 is 5 away.",
+  "size.n28": "50 + 40 = 90, and 93 is 3 away.",
+  "size.n29": "60 + 40 = 100, and 98 is 2 away. That is near, but the exact answer is 100.",
+  "size.n30": "40 − 30 = 10, and 56 is 46 away.",
+  "size.n31": "70 + 30 = 100, and 99 is 1 away.",
+  "size.n32": "30 + 60 = 90, and 94 is 4 away. That is near, but the exact answer is 96.",
+  "size.n33": "70 − 40 = 30, and 62 is 32 away.",
+  "size.n34": "50 + 60 = 110, and 106 is 4 away. That is near, but the exact answer is 104.",
+  "size.n35": "50 − 20 = 30, and 66 is 36 away.",
+  "size.n36": "20 + 30 = 50, and 152 is 102 away.",
+  "size.n37": "70 − 20 = 50, and 81 is 31 away.",
+  "size.n38": "80 − 10 = 70, and 64 is 6 away.",
+  "size.n39": "70 − 60 = 10, and 17 is 7 away. That is near, but the exact answer is 15.",
+  "size.n40": "50 + 50 = 100, and 104 is 4 away. That is near, but the exact answer is 106.",
+  "size.n41": "60 + 50 = 110, and 915 is 805 away.",
+  "size.n42": "80 + 10 = 90, and 88 is 2 away. That is near, but the exact answer is 89.",
+  "size.n43": "60 + 30 = 90, and 86 is 4 away.",
+  "size.n44": "70 − 30 = 40, and 45 is 5 away.",
+  "side": "Round both to the nearest ten. How is the estimate, next to the exact answer? Tap one. Then tap the check mark.",
+  "side.n01": "50 − 40 = 10, but 54 − 38 = 16. More was taken away and the first number got smaller.",
+  "side.n02": "60 − 20 = 40, but 57 − 22 = 35. Less was taken away and the first number got larger.",
+  "side.n03": "Both numbers were rounded up. 70 + 20 = 90, but 67 + 16 = 83.",
+  "side.n04": "50 − 30 = 20, but 46 − 32 = 14. Less was taken away and the first number got larger.",
+  "side.n05": "80 − 10 = 70, but 78 − 13 = 65. Less was taken away and the first number got larger.",
+  "side.n06": "Both numbers were rounded down. 60 + 40 = 100, but 62 + 43 = 105.",
+  "side.n07": "Both numbers were rounded up. 60 + 40 = 100, but 59 + 38 = 97.",
+  "side.n08": "Both numbers were rounded up. 70 + 30 = 100, but 68 + 26 = 94.",
+  "side.n09": "Both numbers were rounded down. 70 + 20 = 90, but 72 + 22 = 94.",
+  "side.n10": "80 − 30 = 50, but 82 − 26 = 56. More was taken away and the first number got smaller.",
+  "side.n11": "60 − 10 = 50, but 56 − 14 = 42. Less was taken away and the first number got larger.",
+  "side.n12": "50 − 30 = 20, but 53 − 27 = 26. More was taken away and the first number got smaller.",
+  "side.n13": "90 − 10 = 80, but 88 − 13 = 75. Less was taken away and the first number got larger.",
+  "side.n14": "Both numbers were rounded down. 50 + 10 = 60, but 52 + 13 = 65.",
+  "side.n15": "Both numbers were rounded down. 70 + 20 = 90, but 71 + 22 = 93.",
+  "side.n16": "Both numbers were rounded up. 70 + 20 = 90, but 68 + 17 = 85.",
+  "side.n17": "Both numbers were rounded down. 40 + 30 = 70, but 43 + 34 = 77.",
+  "side.n18": "Both numbers were rounded down. 50 + 40 = 90, but 54 + 43 = 97.",
+  "side.n19": "Both numbers were rounded down. 70 + 20 = 90, but 74 + 24 = 98.",
+  "side.n20": "70 − 10 = 60, but 66 − 12 = 54. Less was taken away and the first number got larger.",
+  "side.n21": "80 − 20 = 60, but 82 − 18 = 64. More was taken away and the first number got smaller.",
+  "side.n22": "Both numbers were rounded up. 60 + 40 = 100, but 58 + 36 = 94.",
+  "side.n23": "60 − 30 = 30, but 57 − 33 = 24. Less was taken away and the first number got larger.",
+  "side.n24": "50 − 10 = 40, but 46 − 13 = 33. Less was taken away and the first number got larger.",
+  "side.n25": "60 − 30 = 30, but 63 − 28 = 35. More was taken away and the first number got smaller.",
+  "side.n26": "Both numbers were rounded up. 60 + 50 = 110, but 57 + 48 = 105.",
+  "side.n27": "50 − 30 = 20, but 54 − 29 = 25. More was taken away and the first number got smaller.",
+  "side.n28": "Both numbers were rounded down. 60 + 20 = 80, but 62 + 22 = 84.",
+  "side.n29": "Both numbers were rounded up. 60 + 50 = 110, but 58 + 48 = 106.",
+  "side.n30": "Both numbers were rounded up. 70 + 40 = 110, but 67 + 36 = 103.",
+  "side.n31": "Both numbers were rounded up. 60 + 50 = 110, but 57 + 46 = 103.",
+  "side.n32": "70 − 40 = 30, but 71 − 38 = 33. More was taken away and the first number got smaller.",
+  "side.n33": "60 − 10 = 50, but 59 − 14 = 45. Less was taken away and the first number got larger.",
+  "side.n34": "60 − 40 = 20, but 61 − 37 = 24. More was taken away and the first number got smaller.",
+  "side.n35": "40 − 30 = 10, but 43 − 28 = 15. More was taken away and the first number got smaller.",
+  "side.n36": "Both numbers were rounded down. 40 + 10 = 50, but 42 + 12 = 54.",
+  "side.n37": "50 − 20 = 30, but 51 − 19 = 32. More was taken away and the first number got smaller.",
+  "side.n38": "Both numbers were rounded down. 40 + 10 = 50, but 42 + 14 = 56.",
+  "side.n39": "70 − 20 = 50, but 69 − 21 = 48. Less was taken away and the first number got larger.",
+  "side.n40": "50 − 40 = 10, but 53 − 37 = 16. More was taken away and the first number got smaller.",
+  "side.n41": "70 − 10 = 60, but 66 − 13 = 53. Less was taken away and the first number got larger.",
+  "side.n42": "Both numbers were rounded up. 90 + 20 = 110, but 87 + 19 = 106.",
+  "side.n43": "Both numbers were rounded down. 40 + 30 = 70, but 42 + 31 = 73.",
+  "side.n44": "Both numbers were rounded up. 70 + 20 = 90, but 68 + 16 = 84."
+ }
+}

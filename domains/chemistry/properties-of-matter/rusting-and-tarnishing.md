@@ -18,34 +18,44 @@ status: validated
 # Rusting and Tarnishing
 
 ## Core Idea
-Rusting happens when iron reacts with oxygen and water to form a new reddish-brown substance called rust. Tarnishing is a similar process where metals like silver or copper react with substances in the air and develop a dull, discolored coating. Both are chemical changes because new substances with different properties are created. Rust is weaker and flakier than iron, and tarnish on silver is dark and dull instead of shiny. You can slow these changes by keeping metals dry or coating them with paint or oil.
+Rust forms when iron joins with oxygen and water. Silver and copper get another coat, called tarnish. Rust and tarnish are new substances, and a substance is one kind of stuff. Metal that is kept dry, painted or oiled lasts longer.
 
 ## How It's Best Learned
-Place steel wool pads in three conditions: dry air, wet air (damp paper towel), and submerged in water with a little vinegar. Observe daily for a week and compare rusting rates. Examine real examples of rusty nails, tarnished silver, and green-coated copper (like the Statue of Liberty) in photos or in person.
+Rusty things can be sharp, so do not touch, climb on or pick up anything rusty. Work with pictures, notes and looking only, and test no real metal. If a nail or a can lies on the ground, leave it, and a grown-up clears it away. If you get a cut or a stab, tell a grown-up at once, who washes it and calls the doctor about tetanus shots. Outdoors, keep away from the street.
+
+1. Look, without touching, at metal things outdoors or in pictures. Which are brown, which green, which black?
+2. Ask of each one: is there iron in it?
+3. Count what rust needs on three fingers: iron, oxygen, water. Hide one finger and say what happens.
+4. Read made-up notes from a lab. Find two results that differ in one thing only.
+5. Give advice to the owner of a bike or a gate.
+
+Stuck? Ask which of the three was missing.
 
 ## Common Misconceptions
-- Thinking rust is just dirt on the metal that can be wiped away to reveal the original iron underneath.
-- Believing only water causes rust (oxygen is also required).
-- Assuming all metals rust (only iron and steel rust; other metals tarnish differently).
-- Thinking rusting happens suddenly rather than gradually over time.
+- The wrong idea: rust is dirt. Right: it is a new substance made from the iron itself.
+- The wrong idea: water alone makes rust. Right: oxygen is needed too. In dry air or without air, iron hardly rusts.
+- The wrong idea: rust eats the nail, so it gets lighter. Right: with all its rust it is heavier, since oxygen and water joined in.
+- The wrong idea: rust was inside the nail. Right: it forms where iron meets air and water.
+- The wrong idea: all metals rust. Right: only iron and steel do. Copper turns green, silver turns black, and gold stays bright.
+- The wrong idea: every coat is bad. Right: the green coat shields the copper. Rust flakes off and shields nothing.
 
 ## Questions
 
 ```yaml
-- question: "A nail left outside in the rain develops a flaky, reddish-brown coating. What happened?"
+- question: "A nail was left in the rain. It has a flaky, reddish-brown coat. What is the coat?"
   type: multiple-choice
   options:
-    - "Dirt from the rain stained the nail"
-    - "The iron in the nail reacted with oxygen and water to form rust — a new substance"
-    - "The nail melted slightly in the rain and changed color"
-    - "The paint on the nail wore off, revealing the red metal underneath"
+    - "Dirt that the rain washed onto the nail"
+    - "A new substance made from iron, oxygen and water"
+    - "Iron that melted a little and then set again on the nail"
+    - "The red metal that hides under the gray outside of each nail"
   answer: 1
-  explanation: "The nail rusted. Iron reacted chemically with oxygen from the air and water from the rain to create iron oxide, commonly called rust. Rust is a completely different substance from iron — it is flaky, reddish-brown, and weaker. This is a chemical change, not just a surface stain."
+  explanation: "Iron joined with oxygen from the air and with water. Rust is weak and flaky, unlike iron."
 
 - question: "Rust can be turned back into iron by simply washing it off with water."
   type: true-false
   answer: false
-  explanation: "False. Rust is a new chemical substance (iron oxide) formed by a chemical change. You cannot reverse a chemical change by washing it. The iron atoms have combined with oxygen atoms to form something entirely different. Once iron has rusted, that portion of the iron is gone — it has become rust."
+  explanation: "False. Rust is a new chemical substance (iron oxide) formed by a chemical change. Washing cannot undo a chemical change. The iron has joined with oxygen and is now part of the rust. Only another chemical change, as in a very hot furnace, can part them again."
 
 - question: "Why does painting a metal fence help prevent rusting?"
   type: short-answer
@@ -55,12 +65,12 @@ Place steel wool pads in three conditions: dry air, wet air (damp paper towel), 
 
 ## Explainer
 
-You have already learned to spot signs of chemical change — color change, new substances forming, and changes that cannot be reversed. **Rusting** is one of the best everyday examples of a chemical change, and you have probably seen it on old nails, bicycle chains, or metal fences. That reddish-brown, flaky coating is not dirt or stain. It is a brand-new substance called **rust**, and it forms when iron reacts with oxygen and water.
+You have already learned to look for clues to a chemical change, such as a new color, a new smell or a gas. The test is one question: is a new substance there? **Rusting** is one of the best everyday examples of a chemical change, and you have probably seen it on old nails, bicycle chains, or metal fences. That reddish-brown, flaky coating is not dirt or stain. It is a brand-new substance called **rust**, and it forms when iron reacts with oxygen and water.
 
-Here is what happens: iron atoms on the surface of a nail or a steel beam come into contact with oxygen from the air and moisture from rain or humidity. These three ingredients — iron, oxygen, and water — undergo a chemical reaction that produces **iron oxide**, the scientific name for rust. Iron oxide looks completely different from iron: it is reddish-brown, rough, and crumbly instead of gray, smooth, and strong. That is your proof that a new substance was created.
+Here is what happens: iron atoms on the surface of a nail or a steel beam come into contact with oxygen from the air and moisture from rain or humidity. These three ingredients — iron, oxygen, and water — undergo a chemical reaction that produces **iron oxide**, the scientific name for rust. Iron oxide looks completely different from iron: it is reddish-brown, rough, and crumbly instead of gray, smooth, and strong. These are strong clues that a new substance is there.
 
-Rusting is slow and sneaky. It does not happen all at once like mixing baking soda and vinegar. Instead, rust creeps across the surface over days, weeks, or months. This is why a brand-new nail looks fine, but the same nail left outside for a year looks eaten away. Rust also weakens the metal — rusty bridges and buildings are dangerous because the rust has replaced strong iron with fragile, crumbly material.
+Rusting is slow and sneaky. It does not happen all at once like a firework. Instead, rust creeps across the surface over days, weeks, or months. This is why a brand-new nail looks fine, but the same nail left outside for a year looks eaten away. Rust also weakens the metal — much rust can make a bridge weak, since crumbly rust takes the place of strong iron. So workers check bridges and paint them again and again.
 
-**Tarnishing** is a similar idea, but it happens to other metals. Silver reacts with sulfur compounds in the air and develops a dark, dull coating called tarnish. Copper reacts with oxygen and carbon dioxide and turns green — the Statue of Liberty is made of copper and has that famous green color because of tarnish that built up over more than a century. Each metal reacts with different substances in the air, producing different-colored coatings.
+**Tarnish** is a coat on other metals, but it is not rust. Silver joins with sulfur from the air and turns dark. Copper turns brown and later green, from oxygen, water and other substances in the air. The Statue of Liberty is copper: it was brown when new and green after about twenty years. The green coat is tight and shields the copper under it, while rust flakes off and shields nothing. Gold hardly reacts, so it stays bright.
 
 People fight rusting and tarnishing by creating **barriers** between the metal and the air. Painting a metal fence keeps oxygen and water away from the iron. Coating steel with a thin layer of zinc (called galvanizing) works too. Oiling a chain keeps moisture off the metal. Polishing silver removes the tarnish layer. All of these strategies work by the same principle: if you keep the reactive substances apart, the chemical change cannot happen.

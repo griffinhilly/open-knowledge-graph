@@ -23,43 +23,55 @@ status: validated
 # Telling Time to the Nearest Minute
 
 ## Core Idea
-Reading a clock to the nearest minute requires understanding that the minute hand points to each of the 60 minute marks on a clock face. Students count by fives to the nearest five-minute mark, then count individual minutes. They write times using a.m. and p.m. and connect analog and digital displays.
+Around the clock there are 60 small marks, one for each minute. To read the long hand, count by fives to the last big number it has passed, then count the single marks. The short hand tells the hour it has passed, not the one it is going to. a.m. runs from midnight to noon, and p.m. from noon to midnight; they are also written AM and PM. The clock face does not tell you which.
 
 ## How It's Best Learned
-Use a demonstration clock with a moveable minute hand. Practice reading times between five-minute intervals, like 4:23 or 7:47. Emphasize that the hour hand is between two numbers when minutes have passed beyond the hour.
+1. Look at the short hand first. Which number has it passed? Write that down.
+2. Now the long hand. Which big number has it passed? Count by fives up to there.
+3. Count on with the small marks: 20, 21, 22, 23.
+4. Write the time with two dots, and compare it with a digital clock.
+5. Say whether it is a.m. or p.m. How do you know?
+
+Look at a clock at odd moments, not only at the full hour. Set times for somebody else and let them read. Then change places.
+
+Before you read, ask: is the short hand just after a number, or close to the next one? That must fit the long hand.
+
+Stuck? Cover the long hand and read only the hour.
 
 ## Common Misconceptions
-- Misreading the hour hand — when it is between 7 and 8, students sometimes call it 8.
-- Forgetting to use a.m. vs. p.m.
-- Counting minute marks past a 5-minute mark incorrectly.
+- The short hand is close to the 5, so you say 5. It is still 4 something: it is 5 only when the hand has got there.
+- You read the number at the long hand as minutes. For the short hand the numbers are hours. For the long hand each one means five minutes, so the 9 means 45.
+- You count the big number again as a single mark. Start counting single marks after the big number, not on it.
+- You change a.m. or p.m. at a new hour. The letters change at noon and at midnight: 20 minutes after noon is p.m.
+- You write 12:00 with a.m. or p.m., and people mix them up. Say 12 noon or 12 midnight.
 
 ## Questions
 
 ```yaml
-- question: "A clock shows the minute hand pointing exactly at the 9, and the hour hand is positioned between the 4 and the 5, closer to the 5. What time does the clock show?"
+- question: "The long hand points at the 9. The short hand is between 4 and 5, close to the 5. What time is it?"
   type: multiple-choice
   options:
-    - "5:45 — the hour hand is close to the 5, so the hour must be 5"
-    - "4:45 — the hour hand has passed the 4 but not yet reached the 5, so the hour is still 4"
-    - "9:20 — read the minute hand number as the hour"
-    - "4:09 — the minute hand is on the 9, so add 9 minutes to the hour"
-  answer: 1
-  explanation: "The hour hand moves continuously as minutes pass. At 4:45, it has crept three-quarters of the way from the 4 to the 5 — it looks close to the 5, but has not yet crossed it. The rule is: read the hour as the most recent number the hand has passed (or is pointing directly at), not the one it is approaching. The minute hand at the 9 means 9 × 5 = 45 minutes. So the time is 4:45. Option A is the classic error — misreading a 'nearly 5' hour hand as already being 5."
+    - "5:45"
+    - "9:23"
+    - "4:45"
+    - "4:09"
+  answer: 2
+  explanation: "The 9 means 45 minutes. The short hand has passed the 4 and has not got to the 5 yet, so it is 4:45."
 
-- question: "To read a time like 7:23 on an analog clock, what is the most reliable method?"
+- question: "The long hand is 3 small marks past the 4. How many minutes past the hour is that?"
   type: multiple-choice
   options:
-    - "Count 23 individual tick marks from the 12, going clockwise"
-    - "Count by fives to the nearest five-minute mark (at the 4, which is 20 minutes), then count 3 more individual ticks to reach 23 minutes"
-    - "Read whatever number the minute hand is closest to and add 3"
-    - "Multiply the number the minute hand is near by 5, then guess the remainder"
+    - "7 minutes"
+    - "23 minutes"
+    - "43 minutes"
+    - "20 minutes"
   answer: 1
-  explanation: "The strategy uses existing knowledge efficiently: count by fives to the nearest labeled five-minute mark (minute hand near the 4 = 20 minutes), then count individual ticks beyond that mark (3 more ticks = 3 more minutes), giving 20 + 3 = 23. This avoids counting all 23 ticks individually from scratch and builds on the count-by-fives skill already mastered. Option A, while technically possible, is slow and error-prone."
+  explanation: "Go by fives to the 4: 5, 10, 15, 20. Then count three single marks: 21, 22, 23."
 
-- question: "When the hour hand on an analog clock appears to be almost touching the 8, the time is 8-something (i.e., the hour is 8)."
+- question: "The short hand is a little before the 8, and the long hand points at the 11. It is 8:55."
   type: true-false
   answer: false
-  explanation: "The hour hand moves continuously all hour long. At 7:55, for example, the hour hand is very close to the 8 — but the time is still 7:55. The hour only becomes 8 when the hand actually crosses the 8 at 8:00. The rule is: read the hour from the most recent number the hand has passed. Until the hand crosses the 8, the hour is 7, regardless of how close the hand looks."
+  explanation: "The short hand has not got to the 8 yet, so the hour is still 7. It is 7:55."
 
 - question: "The minute hand on an analog clock passes through exactly 60 equally spaced tick marks during one full rotation."
   type: true-false
@@ -68,16 +80,20 @@ Use a demonstration clock with a moveable minute hand. Practice reading times be
 
 - question: "A classmate reads a clock and says 'The hour hand is close to the 6, so it must be about 6 o'clock.' Explain the mistake and describe the correct way to determine the hour from an analog clock."
   type: short-answer
-  answer: "The mistake is reading the hour by which number the hand is approaching, rather than which number it has most recently passed. As minutes accumulate within an hour, the hour hand creeps steadily toward the next number — at 5:55 it is almost touching the 6, but the time is still 5:55. The correct rule is to use the smaller of the two surrounding numbers (the most recent marker the hand has passed). The hand points directly at a number only at the exact hour, such as 6:00."
+  answer: "The mistake is reading the hour by which number the hand is approaching, rather than which number it has most recently passed. As minutes accumulate within an hour, the hour hand creeps steadily toward the next number — at 5:55 it is almost touching the 6, but the time is still 5:55. The correct rule is to use the number the hand has passed last. Between 12 and 1 that is 12. The hand points directly at a number only at the exact hour, such as 6:00."
   explanation: "The hour hand's continuous movement is the trickiest aspect of analog clock reading. Students who haven't internalized this rule often read the hour as the number the hand is nearest to, which is correct at the top of the hour but increasingly wrong as the minutes advance. Emphasizing 'which number has the hand passed most recently' corrects this systematically."
 ```
 
 ## Explainer
 
-You already know how to read a clock to the nearest five minutes — you know that the minute hand pointing at the 3 means 15 minutes, at the 6 means 30, and so on. Reading to the **nearest minute** is the same skill made finer: instead of landing on one of the 12 big numbers, the minute hand can land on any of the 60 small tick marks around the clock face.
+You can read the clock in fives. Now you read every minute. Look closely: between two big numbers there are four small marks. That makes 60 steps around.
 
-Here's the strategy: first, use what you already know to get to the nearest five-minute mark. If the minute hand is near the 4 (which marks 20 minutes), count by fives to reach 20. Then count the individual tick marks from the 4 to where the minute hand actually points. Each tiny mark is one minute. So if the hand is 3 ticks past the 4, the time is 20 + 3 = **23 minutes** past the hour. Combined with the hour, you read it as, for example, 4:23.
+Start with the short hand. Which number has it passed? That is the hour. Then take the long hand. Go by fives to the last big number, then count single marks.
 
-The trickiest part is the **hour hand**. At exactly 4:00, the hour hand points straight at the 4. But by 4:30, it has crept halfway between the 4 and 5. By 4:50, it is almost touching the 5 — but the time is still 4:50, not 5-something. The rule: read the hour hand by which number it has most recently passed (or is pointing at), never the one it is approaching. When it's between two numbers, use the smaller one.
+Say the long hand is 3 marks past the 4: 5, 10, 15, 20, then 21, 22, 23. The short hand is between 4 and 5. It is 4:23.
 
-The final layer is **a.m. vs. p.m.** — a label that tells you which half of the 24-hour day the time falls in. A.m. runs from midnight to noon; p.m. runs from noon to midnight. A clock face alone can't tell you which it is — you have to use context (is it morning or evening?) and attach the correct label. Reading time to the minute is the most precise clock skill you'll need for everyday life, and it feeds directly into the next challenge: calculating elapsed time, where you compute how long something took by subtracting a start time from an end time.
+The short hand creeps. At 4:30 it is halfway to the 5, and at 4:50 it almost touches it. The hour is still 4.
+
+A clock shows 4:23 two times a day. a.m. is from midnight to noon, and p.m. is from noon to midnight. So 7:15 a.m. is in the morning and 7:15 p.m. is in the evening. The letters change when you go past noon or midnight: 11:50 a.m. and 20 minutes more is 12:10 p.m. For 12:00 itself, say noon or midnight. That is clear to everybody.
+
+In a mirror the clock runs the other way. Can you still read it?

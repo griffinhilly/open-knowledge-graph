@@ -21,10 +21,17 @@ status: validated
 # Making Change and Money Word Problems
 
 ## Core Idea
-Making change requires understanding coin values and computing the difference between a price and amount paid. For example, if an item costs 37¢ and you pay 50¢, the change is 50 − 37 = 13¢. Real and modeled shopping contexts apply arithmetic skills.
+If you pay more than something costs, the rest comes back. That is the change. First find what the coins are worth: 2 quarters are 50 cents. Then take the price away, or count up from the price to what was paid. If it costs 37¢ and 50¢ is paid, 13¢ comes back.
 
 ## How It's Best Learned
-Set up a pretend store with price tags under $1 and real or play coins. One learner pays more than the price, such as 2 quarters for a 37¢ item. The "clerk" counts up out loud from the price, handing over 3 pennies to reach 40¢ and then 1 dime to reach 50¢. Both then write the matching subtraction, 50 − 37 = 13, to check the change.
+1. Make a play shop with made-up prices under a dollar. Use paper circles as large as your palm, marked 1, 5, 10 and 25.
+2. One of you buys something for 37¢ and pays with 2 quarters.
+3. The seller counts up from the price: 38, 39, 40 with three pennies, then 50 with a dime.
+4. Look at the coins that you gave: 13¢. Check: 50 less 37 is 13.
+5. Give wrong change now and then. Does the buyer notice?
+6. Pay 37¢ with 2 quarters and 2 pennies. What comes back now? Why might somebody do that?
+
+Stuck? Write the price and the next ten beside it, and go there first.
 
 ## Common Misconceptions
 - A bigger coin is worth more, so a nickel is worth more than a dime. (A dime is smaller than a nickel but is worth 10¢, twice the nickel's 5¢.)
@@ -34,15 +41,15 @@ Set up a pretend store with price tags under $1 and real or play coins. One lear
 ## Questions
 
 ```yaml
-- question: "Marcus buys a pencil for 45¢ and pays with 2 quarters. How much change does he get?"
+- question: "A pencil costs 45¢. Marcus pays with 2 quarters. How much comes back?"
   type: multiple-choice
   options:
-    - "5¢ — 50¢ minus 45¢"
-    - "45¢ — the price of the pencil"
-    - "95¢ — the price plus the amount paid"
-    - "10¢ — subtracting the quarters from the price"
-  answer: 0
-  explanation: "Change = amount paid − price = 50¢ − 45¢ = 5¢. Two quarters = 50¢ (each quarter = 25¢). The price is 45¢. The subtraction is straightforward once you correctly identify both amounts. Option B confuses the price with the change; option C adds instead of subtracts; option D performs the subtraction backwards."
+    - "95¢"
+    - "45¢"
+    - "5¢"
+    - "15¢"
+  answer: 2
+  explanation: "2 quarters are 50¢, and from 45 up to 50 it is 5. 95 comes from adding, 45 is the price, and 15 is ten too many."
 
 - question: "In the problem 'Lily buys stickers for 63¢ and pays with 3 quarters. How much change does she get?' — what is the unknown quantity?"
   type: multiple-choice
@@ -72,10 +79,14 @@ Set up a pretend store with price tags under $1 and real or play coins. One lear
 
 ## Explainer
 
-You know the value of each coin and how to count a collection of money. Now you're applying those skills in a real transaction. When you buy something, two amounts meet: the **price** of the item and the **amount you pay**. If they match exactly, no change is needed. When you pay more than the price, the difference comes back to you as **change** — and computing that difference is the core skill here.
+You buy an apple for 37¢ and pay with 2 quarters. First: what did you pay? A quarter is 25¢, so 2 quarters are 50¢. That is too much, so you get something back: the change.
 
-The calculation is subtraction: amount paid − price = change. If you pay 50¢ for something that costs 37¢, the change is 50 − 37 = 13¢. But there's a second strategy called **counting up** that many people find more natural at a register: start from the price (37¢) and count up to the amount paid (50¢). Add 3¢ to reach 40¢, then add 10¢ to reach 50¢. Total added: 13¢. Counting up is mathematically identical to subtraction — you're measuring the gap between two numbers — but the mental motion mirrors how change actually moves between hands.
+One way is to take away: 50 less 37 is 13, so 13¢ comes back. Another way is to count up, as many people do in shops. Start at 37. One penny, 38. One penny, 39. One penny, 40. One dime, 50. You gave 3 pennies and a dime, which is 13¢. Both ways give the same, so one can check the other.
 
-Deciding *which coins* to return is its own mini-problem. To make 13¢ in change, the fewest coins is 1 dime + 3 pennies. You could also use 2 nickels + 3 pennies, but that's more coins for the same amount. The practical strategy: use the largest denominations that fit, working down to smaller ones for the remainder. This is the same left-to-right strategy you used for counting money, now run in reverse.
+13¢ can also be 2 nickels and 3 pennies. Both are right, and the first way takes fewer coins.
 
-Word problems add a reading layer on top of the arithmetic. "Mia buys a notebook for 65¢ and pays with 3 quarters. How much change does she get?" You must first interpret "3 quarters" as 75¢, then compute 75 − 65 = 10¢. The arithmetic is simple; the real skill is **translating a situation into a calculation** — identifying what is known, what is unknown, and which operation connects them. This translation skill is the foundation of all applied math, and every money word problem is practice at it.
+To check your change, count it up from the price. Do you get to what you paid? Less than that means too little came back, and more than that means too much.
+
+Here is a trick. Pay 50¢ and 2 pennies more, 52¢. Now 15¢ comes back, one dime and one nickel, and no pennies.
+
+In a story, find three things: the price, what was paid, and what is asked.

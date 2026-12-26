@@ -17,35 +17,44 @@ status: validated
 # Screws
 
 ## Core Idea
-A screw is a simple machine that is really an inclined plane wrapped around a rod. The spiral ridges on a screw are called threads. As you turn a screw, the threads pull it into the material, converting a turning motion into a straight push. Screws are great for holding things together tightly and for lifting heavy loads slowly, like in a car jack.
+A screw is a ramp wound round a rod, and the winding ridge is called the **thread**. Turn it, and the thread climbs along: turning becomes a slow, strong move straight on. Each full turn moves it one small step. The price is many turns for a short way. Lids, bottle caps and car jacks work like that too.
 
 ## How It's Best Learned
-Wrap a triangle-shaped piece of paper around a pencil to show how an inclined plane becomes a screw thread. Let students twist real screws into soft wood or foam and compare the effort to pounding a nail. Examine a jar lid to see how the threads work.
+1. Cut a triangle with one square corner from paper. Color its slanted edge and wind it round a pencil. The colored edge climbs like a thread.
+2. Take an empty plastic bottle with a twist cap. Follow the ridge on its neck with a finger.
+3. Mark cap and neck with a dot and turn one full round. How many millimeters did it rise?
+4. Roll the neck over playdough from a shop. The print shows slanting lines.
+5. Try sums. One turn is 2 millimeters. How far in 5 turns? 2 times 5.
+6. Real screws and nails are for a grown-up. You may watch a video or look at a screw that is already in.
+
+Stuck? Ask: when it turns, does it climb?
+
+Use blunt scissors, sitting down. Small caps are a choking risk for a child under 3 or one who mouths things. Playdough is not for eating. Many contain wheat: check for allergy, and keep it from pets.
 
 ## Common Misconceptions
 - A screw is completely different from a ramp. (A screw is an inclined plane wrapped in a spiral around a rod.)
 - Screws and nails do the same job the same way. (Nails are wedges pushed straight in; screws use threads to pull themselves in and hold much more tightly.)
-- The only screws are the kind in a toolbox. (Jar lids, light bulbs, spiral staircases, and car jacks all use the screw principle.)
-- Turning a screw takes less total effort than pushing a nail. (You use less force, but you turn over a longer distance — the total work is similar.)
+- The wrong idea: screws are only found in a toolbox. Right: jar lids, bottle caps, bulb feet, glue sticks and car jacks use threads.
+- The wrong idea: a screw saves work. Right: you push less hard, but over a much longer way, and the threads rub. All in all it is not less work.
 
 ## Questions
 
 ```yaml
-- question: "A screw is really which other simple machine wrapped around a rod?"
+- question: "Which simple machine is wound round the rod of a screw?"
   type: multiple-choice
-  options: ["A lever", "A pulley", "An inclined plane", "A wheel and axle"]
-  answer: 2
-  explanation: "A screw's threads are an inclined plane (ramp) that spirals around a central rod."
+  options: ["A lever with two arms", "A ramp with a slope", "A wheel with an axle", "A pulley with a rope"]
+  answer: 1
+  explanation: "The thread climbs round the rod like a ramp round a tower. Another word for ramp is inclined plane."
 
 - question: "The spiral ridges on a screw are called threads."
   type: true-false
   answer: true
   explanation: "The raised spiral around a screw is called the thread. It is the part that grips material and pulls the screw forward."
 
-- question: "Name one object besides a metal screw that uses the screw principle."
+- question: "Name one thing besides a metal screw that uses a thread."
   type: short-answer
-  answer: "A jar lid (also acceptable: light bulb, spiral staircase, car jack, bolt, corkscrew)."
-  explanation: "A jar lid has threads that grip the jar's rim, using the same spiral principle as a screw to tighten or loosen."
+  answer: "A twist lid or bottle cap (also right: hose end, glue stick, vise, car jack, bolt, the foot of a light bulb; nobody but a grown-up turns bulbs)."
+  explanation: "Each has a winding ridge or groove, and turning moves it along."
 ```
 
 ## Explainer
@@ -53,6 +62,6 @@ Take a close look at a screw and you will see tiny ridges spiraling all the way 
 
 When you turn a screw, the threads bite into the material and pull the screw forward in a straight line. Each full turn moves the screw in by a small amount equal to the distance between threads. This means you are trading a lot of turning motion for a small but powerful push. That is why screws hold things together so tightly — once they are in, the threads grip the material and resist being pulled back out.
 
-**Nails** and screws might look like they do the same job, but they work in very different ways. A nail is a **wedge** — you hammer it straight in and it pushes the wood apart. A screw uses its spiral threads to pull itself in gradually. Because the threads grip so well, screws are much harder to pull out than nails. This is why builders use screws for projects where parts need to stay put, like decks and furniture.
+Nails and screws both join wood, in two ways. A **nail** is a wedge: it is driven straight in, and the squeezed wood holds it by rubbing. A **screw** winds itself in. Wood lies between its threads, so it holds very well against a straight pull. A screw can also be turned out again. So it is chosen for things that are taken apart or that must hold tight.
 
-The screw principle appears in many places beyond the toolbox. When you twist a lid onto a jar, the threads on the lid match the threads on the jar, pulling the lid tightly closed. A **spiral staircase** is a giant inclined plane wrapped around a central pole — it lets you climb to a great height with a gentle slope. A car jack uses a screw to lift a car slowly but with enormous force. Anywhere you need to change a turning motion into a powerful straight push, you will find the screw at work.
+Threads are in many places. A lid and a jar have threads that fit each other, and turning pulls the lid tight. A **spiral staircase** is not a screw, but it has the same shape: a slope wound round a pole. It is a gentle way up in a small space. A car jack turns many easy turns into a small, very strong lift. Only grown-ups use one. Rubbing between the threads keeps the load from sliding back down.

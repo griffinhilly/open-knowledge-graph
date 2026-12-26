@@ -1,0 +1,188 @@
+{
+ "title": "Picture graphs with a key",
+ "intro": "Your child is learning to read graphs made of small pictures, where the key tells what one picture is worth.",
+ "errors": {
+  "counts-the-pictures": {
+   "means": "Your child may not be looking at the key.",
+   "next": "Ask, \"What does the key say?\""
+  },
+  "counts-a-half-as-whole": {
+   "means": "Your child may be counting pieces.",
+   "next": "Cover half of a full star. Ask, \"How much is left?\""
+  },
+  "leaves-the-half-out": {
+   "means": "Your child may be counting only full stars.",
+   "next": "Ask, \"Does the half star mean nothing?\""
+  },
+  "adds-instead": {
+   "means": "Your child may not have noticed the words how many more.",
+   "next": "Match the stars one by one. Ask, \"Which are left?\""
+  },
+  "reads-one-row": {
+   "means": "Your child may be stopping halfway.",
+   "next": "Ask, \"And the other row?\""
+  },
+  "leaves-a-row-out": {
+   "means": "Your child may be losing track while adding.",
+   "next": "Write the number beside each row."
+  },
+  "one-picture-off": {
+   "means": "Your child may be losing one while counting by the key.",
+   "next": "Write a number under each picture."
+  },
+  "keeps-the-pictures": {
+   "means": "Your child may think that the pictures count, not the people.",
+   "next": "Ask, \"How many people were there? Are they all still there?\""
+  },
+  "gives-the-people": {
+   "means": "Your child may be stopping after the first step.",
+   "next": "Ask, \"How many people does one picture take now?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may link a larger key with more pictures.",
+   "next": "Ask, \"If each picture shows more people, do we need more pictures?\""
+  }
+ },
+ "tasks": {
+  "tens-twelves-and-twenties": {
+   "title": "Read the star graph",
+   "about": "This checks whether your child can compare and add rows with a large key and half pictures."
+  },
+  "new-key-same-people": {
+   "title": "New key, same people",
+   "about": "This checks whether your child can find how a row changes with a new key."
+  },
+  "a-quarter-of-a-picture": {
+   "title": "A quarter of a picture",
+   "materials": "Paper and a pencil.",
+   "setup": "Write the key: one circle is {k}. Draw a row: {r}.",
+   "say": "Ask, \"How many pizzas does the row show? What is the small piece worth here?\" Then your child draws a row with one quarter circle more. Ask, \"What is it now?\" Answer: {a}. One quarter of a circle is worth {h}, and with one more quarter it is {m}.",
+   "watch": [
+    {
+     "see": "Shares the key into four parts.",
+     "means": "Your child sees that the piece depends on the key.",
+     "next": "Ask, \"And if the circle were worth twice as much?\""
+    },
+    {
+     "see": "Says {w}.",
+     "means": "Your child may be counting the piece as one.",
+     "next": "Draw a full circle and cut it into quarters with a pencil. Ask, \"How many pizzas go into each part?\""
+    },
+    {
+     "see": "Counts the piece as a full circle, or leaves it out.",
+     "means": "Your child may be counting pieces.",
+     "next": "Ask, \"Is it as large as the others?\""
+    },
+    {
+     "see": "Draws quarters that are not alike.",
+     "means": "The drawing need not be perfect.",
+     "next": "Say, \"Fold a paper circle twice to see a quarter.\""
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  },
+  "letters-on-a-page": {
+   "title": "Count the letters",
+   "materials": "Something printed, paper and a pencil.",
+   "setup": "Choose {x}. Your child counts how often each of these letters comes, with tally marks: {l}.",
+   "say": "Ask before counting, \"Which will come most often?\" Then ask, \"Which key keeps every row under ten pictures?\" Your child draws the graph with key, names and title, with half pictures where they fit. Ask, \"Which numbers could you not show exactly? What did you do?\" The numbers are your own. Check that pictures times key comes near each count.",
+   "watch": [
+    {
+     "see": "Tries a key out before drawing.",
+     "means": "Your child plans ahead.",
+     "next": "Ask, \"Which key would have been too large?\""
+    },
+    {
+     "see": "Chooses a key that hides the small rows.",
+     "means": "The key may be too large for the small numbers.",
+     "next": "Ask, \"Can one see the smallest letter at all?\""
+    },
+    {
+     "see": "Forgets the key.",
+     "means": "Nobody else can read the graph then.",
+     "next": "Say, \"I see six pictures, so six letters. Is that right?\""
+    },
+    {
+     "see": "Gets numbers that do not come out even.",
+     "means": "That is normal with real counts.",
+     "next": "Say, \"Write about beside the row, or the number itself.\""
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  }
+ },
+ "lines": {
+  "new.n24k8k4": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n24k8k4.why": "3 × 8 = 24 people, and 6 × 4 = 24. So the row needs 6 pictures.",
+  "new.n60k6k10": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n60k6k10.why": "10 × 6 = 60 people, and 6 × 10 = 60. So the row needs 6 pictures.",
+  "new.n36k6k3": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n36k6k3.why": "6 × 6 = 36 people, and 12 × 3 = 36. So the row needs 12 pictures.",
+  "new.n60k10k5": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n60k10k5.why": "6 × 10 = 60 people, and 12 × 5 = 60. So the row needs 12 pictures.",
+  "new.n12k3k2": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n12k3k2.why": "4 × 3 = 12 people, and 6 × 2 = 12. So the row needs 6 pictures.",
+  "new.n24k6k4": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n24k6k4.why": "4 × 6 = 24 people, and 6 × 4 = 24. So the row needs 6 pictures.",
+  "new.n20k2k10": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n20k2k10.why": "10 × 2 = 20 people, and 2 × 10 = 20. So the row needs 2 pictures.",
+  "new.n40k4k10": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n40k4k10.why": "10 × 4 = 40 people, and 4 × 10 = 40. So the row needs 4 pictures.",
+  "new.n10k5k2": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n10k5k2.why": "2 × 5 = 10 people, and 5 × 2 = 10. So the row needs 5 pictures.",
+  "new.n48k6k12": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n48k6k12.why": "8 × 6 = 48 people, and 4 × 12 = 48. So the row needs 4 pictures.",
+  "new.n40k8k4": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n40k8k4.why": "5 × 8 = 40 people, and 10 × 4 = 40. So the row needs 10 pictures.",
+  "new.n12k6k3": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n12k6k3.why": "2 × 6 = 12 people, and 4 × 3 = 12. So the row needs 4 pictures.",
+  "new.n18k6k3": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n18k6k3.why": "3 × 6 = 18 people, and 6 × 3 = 18. So the row needs 6 pictures.",
+  "new.n40k10k8": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n40k10k8.why": "4 × 10 = 40 people, and 5 × 8 = 40. So the row needs 5 pictures.",
+  "new.n50k10k5": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n50k10k5.why": "5 × 10 = 50 people, and 10 × 5 = 50. So the row needs 10 pictures.",
+  "new.n40k8k10": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n40k8k10.why": "5 × 8 = 40 people, and 4 × 10 = 40. So the row needs 4 pictures.",
+  "new.n40k8k5": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n40k8k5.why": "5 × 8 = 40 people, and 8 × 5 = 40. So the row needs 8 pictures.",
+  "new.n30k10k6": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n30k10k6.why": "3 × 10 = 30 people, and 5 × 6 = 30. So the row needs 5 pictures.",
+  "new.n30k6k5": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n30k6k5.why": "5 × 6 = 30 people, and 6 × 5 = 30. So the row needs 6 pictures.",
+  "new.n8k4k2": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n8k4k2.why": "2 × 4 = 8 people, and 4 × 2 = 8. So the row needs 4 pictures.",
+  "new.n48k6k4": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n48k6k4.why": "8 × 6 = 48 people, and 12 × 4 = 48. So the row needs 12 pictures.",
+  "new.n24k6k2": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n24k6k2.why": "4 × 6 = 24 people, and 12 × 2 = 24. So the row needs 12 pictures.",
+  "new.n18k6k2": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n18k6k2.why": "3 × 6 = 18 people, and 9 × 2 = 18. So the row needs 9 pictures.",
+  "new.n30k10k3": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n30k10k3.why": "3 × 10 = 30 people, and 10 × 3 = 30. So the row needs 10 pictures.",
+  "new.n48k8k4": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n48k8k4.why": "6 × 8 = 48 people, and 12 × 4 = 48. So the row needs 12 pictures.",
+  "new.n16k8k4": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n16k8k4.why": "2 × 8 = 16 people, and 4 × 4 = 16. So the row needs 4 pictures.",
+  "new.n12k4k2": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n12k4k2.why": "3 × 4 = 12 people, and 6 × 2 = 12. So the row needs 6 pictures.",
+  "new.n18k3k2": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n18k3k2.why": "6 × 3 = 18 people, and 9 × 2 = 18. So the row needs 9 pictures.",
+  "new.n24k3k8": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n24k3k8.why": "8 × 3 = 24 people, and 3 × 8 = 24. So the row needs 3 pictures.",
+  "new.n24k4k2": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n24k4k2.why": "6 × 4 = 24 people, and 12 × 2 = 24. So the row needs 12 pictures.",
+  "new.n6k2k3": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n6k2k3.why": "3 × 2 = 6 people, and 2 × 3 = 6. So the row needs 2 pictures.",
+  "new.n36k4k12": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n36k4k12.why": "9 × 4 = 36 people, and 3 × 12 = 36. So the row needs 3 pictures.",
+  "new.n16k4k2": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n16k4k2.why": "4 × 4 = 16 people, and 8 × 2 = 16. So the row needs 8 pictures.",
+  "new.n12k6k2": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n12k6k2.why": "2 × 6 = 12 people, and 6 × 2 = 12. So the row needs 6 pictures.",
+  "new.n24k3k6": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n24k3k6.why": "8 × 3 = 24 people, and 4 × 6 = 24. So the row needs 4 pictures.",
+  "new.n15k5k3": "How many pictures does the row need now? Tap one. Then tap the check mark.",
+  "new.n15k5k3.why": "3 × 5 = 15 people, and 5 × 3 = 15. So the row needs 5 pictures."
+ }
+}

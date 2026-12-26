@@ -1,0 +1,104 @@
+{
+ "title": "Area: counting squares",
+ "intro": "Your child is learning that the area of a shape is how many equal squares cover it, with no hole, no square on top of another and none sticking out.",
+ "errors": {
+  "goes-around-instead": {
+   "means": "Your child may be counting the edge and not the inside.",
+   "next": "Color the inside with a finger, then follow the edge. Ask, \"Which one was asked?\""
+  },
+  "adds-two-sides": {
+   "means": "Your child may be putting the numbers together without a picture.",
+   "next": "Draw the first row. Ask, \"How many rows like this?\""
+  },
+  "one-row-off": {
+   "means": "Your child may be losing a row while counting.",
+   "next": "Touch each row and say how many so far."
+  },
+  "misses-the-misfit": {
+   "means": "Your child may not be counting all the rows.",
+   "next": "Draw the rows, then count."
+  },
+  "mixes-hole-and-overlap": {
+   "means": "Your child may not have thought about what too many tiles would do.",
+   "next": "Ask, \"With a tile too few, what do you see on the table?\""
+  },
+  "miscounts-the-rows": {
+   "means": "Your child may have slipped in the count.",
+   "next": "Count row by row and write how many so far."
+  }
+ },
+ "tasks": {
+  "count-what-is-inside": {
+   "title": "Count what is inside",
+   "about": "This checks whether your child can count the squares inside a rectangle."
+  },
+  "hole-or-overlap": {
+   "title": "Hole or overlap?",
+   "about": "This checks whether your child can tell from the number if tiles can cover a rectangle just right."
+  },
+  "big-squares-small-squares": {
+   "title": "Big squares, small squares",
+   "materials": "Squared paper, plain paper, a pencil and blunt scissors.",
+   "setup": "Draw a rectangle on squared paper, {r}. Your child cuts a few big squares out of plain paper, each as large as 2 by 2 small ones.",
+   "say": "Say, \"Count the small squares first.\" Ask, \"How many big ones would cover it? More, or fewer? Guess.\" Then your child lays or draws the big ones. Ask, \"Why is it not half as many?\" Answer: {s}, and {b}. One big square covers 4 small ones.",
+   "watch": [
+    {
+     "see": "Says fewer, and finds the 4.",
+     "means": "Your child may see that the size of the square matters.",
+     "next": "Ask, \"If 10 big ones cover a shape, how many small ones?\" It is 40."
+    },
+    {
+     "see": "Says half as many: {h}.",
+     "means": "Your child is looking at one side only. The big one is twice as wide and twice as high.",
+     "next": "Lay one big square down and count what is under it."
+    },
+    {
+     "see": "Says more, because it is bigger.",
+     "means": "Your child may link bigger with more.",
+     "next": "Ask, \"Does it take more big steps or more small steps to cross the room?\""
+    },
+    {
+     "see": "Tells the number but not which square.",
+     "means": "The number alone does not tell enough.",
+     "next": "Ask, \"8 of what?\""
+    }
+   ],
+   "safety": "Your child cuts sitting down, with blunt scissors. Scissors go away after."
+  },
+  "how-many-shapes-can-you-find": {
+   "title": "How many shapes?",
+   "materials": "Squared paper and a pencil.",
+   "setup": "Say, \"We make shapes out of {n}. Each square must share a whole side with another one.\"",
+   "say": "Say, \"Draw as many different shapes as you can.\" A shape that is only turned or flipped over is still the same one. Ask, \"Which one covers the most paper? Which one has the longest way around?\" There are {k}. All cover the same. The ways around: {p}.",
+   "watch": [
+    {
+     "see": "Finds many and looks for a plan.",
+     "means": "Your child works in an orderly way.",
+     "next": "Ask, \"How do you know that you have them all?\""
+    },
+    {
+     "see": "Counts a turned one as new.",
+     "means": "Your child may be going by the look.",
+     "next": "Turn the paper and look again."
+    },
+    {
+     "see": "Says that the long one is the largest.",
+     "means": "Your child may be taking long for large.",
+     "next": "Count the squares in both."
+    },
+    {
+     "see": "Draws squares that touch only at a corner.",
+     "means": "Your child has not used the rule yet.",
+     "next": "Say, \"A whole side has to touch.\""
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  }
+ },
+ "lines": {
+  "tiles": "Every tile is as large as one square, and none sticks out over the edge. What can you tell? Tap one. Then tap the check mark.",
+  "tiles.fits": "There are as many tiles as squares. It can come out just right.",
+  "tiles.hole": "There are fewer tiles than squares. Some square stays empty.",
+  "tiles.over": "There are more tiles than squares. Some tiles must lie on top of others."
+ }
+}

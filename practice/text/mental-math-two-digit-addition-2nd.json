@@ -1,0 +1,155 @@
+{
+ "title": "Adding two-digit numbers in your head",
+ "intro": "Your child is learning to add in jumps that are easy to keep in the head. Rounding one number changes the total, so it is put right at the end.",
+ "errors": {
+  "forgets-the-new-ten": {
+   "means": "Your child's total is ten too few, such as 72 for 47 + 35. Your child may write the ones and leave the new ten out.",
+   "next": "Add only the ones. Ask, \"Is there a full ten in them? Where did it go?\""
+  },
+  "writes-both-digits": {
+   "means": "Your child writes both digits of the ones, so 47 + 35 comes out as 712. Your child may put all 12 ones in the ones place.",
+   "next": "Ask, \"How many tens are in those 12 ones?\""
+  },
+  "other-sum": {
+   "means": "Your child adds where the sign says minus, or takes away where it says plus. Your child may have read past the sign.",
+   "next": "Point to the sign and say aloud what it asks."
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child changes the total in the wrong direction, or goes back where the row goes on. Your child may not be sure whether too much or too little was added.",
+   "next": "Ask, \"Did you add too much or too little so far?\""
+  },
+  "by-the-wrong-amount": {
+   "means": "Your child goes the right way by 1 where it is 2, or by 2 where it is 1. Your child may not have counted how far the round number is.",
+   "next": "Count from the number to the round one."
+  },
+  "counts-on-by-one": {
+   "means": "Your child goes on by one. Your child may not be looking at how far it is from one number to the next.",
+   "next": "Take the first two numbers and ask, \"How far apart are they?\""
+  },
+  "gives-the-step": {
+   "means": "Your child types the step, not the missing number. Your child may have answered how much is added.",
+   "next": "Say, \"Good, that is the step. Now use it.\""
+  }
+ },
+ "tasks": {
+  "nineteen-twenty-twenty-one": {
+   "title": "Add 19, 20 or 21",
+   "about": "This checks whether your child can add 19, 20 or 21 in the head."
+  },
+  "put-it-right": {
+   "title": "Put it right",
+   "about": "This checks whether your child can put the total right after adding a round number."
+  },
+  "keep-jumping": {
+   "title": "Keep jumping",
+   "about": "This checks whether your child can keep adding the same number."
+  },
+  "say-only-the-stops": {
+   "title": "Say only the stops",
+   "materials": "You need nothing.",
+   "setup": "Say, \"I start at {a} and add something in my head. I tell you only where I stop: {st}.\"",
+   "say": "Say it slowly, twice if needed. Ask, \"How much did I add altogether? How do you know?\" Then your child adds in the head and says only the stops, and you find out. Answer: {j} = {b}, and {a} + {b} = {s}.",
+   "watch": [
+    {
+     "see": "Adds up the jumps.",
+     "means": "Your child follows every step.",
+     "next": "Ask, \"Is there a quicker way to find it?\""
+    },
+    {
+     "see": "Goes from the first number straight to the last.",
+     "means": "That is a short way.",
+     "next": "Ask, \"Does it matter where I stopped on the way?\""
+    },
+    {
+     "see": "Loses the first number.",
+     "means": "That is much to keep in the head.",
+     "next": "Write down only {a} and say the stops again."
+    },
+    {
+     "see": "Would have jumped in another way.",
+     "means": "That is just as good.",
+     "next": "Say, \"Show me yours. Do we land in the same place?\""
+    }
+   ]
+  },
+  "is-it-a-rule": {
+   "title": "Is it a rule?",
+   "materials": "Paper and pencil.",
+   "setup": "Read this out: \"{r}\"",
+   "say": "Ask, \"Is that always true, sometimes or never?\" Your child tries it with numbers of two digits, at least three times. Ask, \"Why does it work, or why not?\" Answer: {a}. Where it works: {y}. Where it does not: {n}. Something like it: {x}.",
+   "watch": [
+    {
+     "see": "Gives a reason that holds for all numbers.",
+     "means": "That is more than trying out.",
+     "next": "Ask, \"Can you make another rule like that?\""
+    },
+    {
+     "see": "Tries one sum and is sure.",
+     "means": "One example does not prove a rule.",
+     "next": "Say, \"Try numbers that might break it.\""
+    },
+    {
+     "see": "Has a slip in a try.",
+     "means": "The rule is not to blame.",
+     "next": "Work out that one sum again in another way."
+    },
+    {
+     "see": "Says that it is not allowed to change a number.",
+     "means": "Your child may think that there is one way only.",
+     "next": "Show the change with two piles of paper squares."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "mend": "You added a round number first. What is still to do? Tap one. Then tap the check mark.",
+  "mend.n01": "40 is 2 less than 42, so add 2. You get 95.",
+  "mend.n02": "50 is 2 more than 48, so take 2 away. You get 62.",
+  "mend.n03": "40 is 2 more than 38, so take 2 away. You get 73.",
+  "mend.n04": "20 is 2 less than 22, so add 2. You get 79.",
+  "mend.n05": "50 is 2 less than 52, so add 2. You get 88.",
+  "mend.n06": "50 is 2 more than 48, so take 2 away. You get 93.",
+  "mend.n07": "30 is 1 less than 31, so add 1. You get 77.",
+  "mend.n08": "30 is 1 less than 31, so add 1. You get 96.",
+  "mend.n09": "40 is 2 less than 42, so add 2. You get 98.",
+  "mend.n10": "60 is 2 less than 62, so add 2. You get 78.",
+  "mend.n11": "30 is 1 more than 29, so take 1 away. You get 45.",
+  "mend.n12": "40 is 2 more than 38, so take 2 away. You get 93.",
+  "mend.n13": "30 is 2 more than 28, so take 2 away. You get 74.",
+  "mend.n14": "20 is 2 less than 22, so add 2. You get 46.",
+  "mend.n15": "20 is 2 less than 22, so add 2. You get 75.",
+  "mend.n16": "30 is 1 more than 29, so take 1 away. You get 72.",
+  "mend.n17": "30 is 1 more than 29, so take 1 away. You get 85.",
+  "mend.n18": "40 is 2 less than 42, so add 2. You get 55.",
+  "mend.n19": "30 is 1 more than 29, so take 1 away. You get 54.",
+  "mend.n20": "20 is 1 less than 21, so add 1. You get 84.",
+  "mend.n21": "60 is 1 less than 61, so add 1. You get 84.",
+  "mend.n22": "40 is 1 more than 39, so take 1 away. You get 54.",
+  "mend.n23": "20 is 1 more than 19, so take 1 away. You get 53.",
+  "mend.n24": "20 is 1 less than 21, so add 1. You get 65.",
+  "mend.n25": "30 is 2 less than 32, so add 2. You get 66.",
+  "mend.n26": "60 is 2 more than 58, so take 2 away. You get 83.",
+  "mend.n27": "60 is 1 more than 59, so take 1 away. You get 94.",
+  "mend.n28": "50 is 2 less than 52, so add 2. You get 95.",
+  "mend.n29": "20 is 1 less than 21, so add 1. You get 38.",
+  "mend.n30": "20 is 1 more than 19, so take 1 away. You get 74.",
+  "mend.n31": "30 is 1 less than 31, so add 1. You get 88.",
+  "mend.n32": "50 is 2 less than 52, so add 2. You get 85.",
+  "mend.n33": "20 is 1 more than 19, so take 1 away. You get 65.",
+  "mend.n34": "60 is 1 less than 61, so add 1. You get 75.",
+  "mend.n35": "20 is 2 more than 18, so take 2 away. You get 83.",
+  "mend.n36": "50 is 1 more than 49, so take 1 away. You get 76.",
+  "mend.n37": "40 is 2 more than 38, so take 2 away. You get 72.",
+  "mend.n38": "30 is 2 less than 32, so add 2. You get 69.",
+  "mend.n39": "20 is 2 more than 18, so take 2 away. You get 62.",
+  "mend.n40": "50 is 1 more than 49, so take 1 away. You get 74.",
+  "mend.n41": "30 is 1 less than 31, so add 1. You get 78.",
+  "mend.n42": "30 is 1 less than 31, so add 1. You get 48.",
+  "mend.n43": "20 is 1 less than 21, so add 1. You get 45.",
+  "mend.n44": "50 is 2 more than 48, so take 2 away. You get 91.",
+  "mend.n45": "20 is 2 more than 18, so take 2 away. You get 43.",
+  "mend.n46": "60 is 1 more than 59, so take 1 away. You get 82.",
+  "mend.n47": "20 is 2 more than 18, so take 2 away. You get 54.",
+  "mend.n48": "50 is 1 less than 51, so add 1. You get 64."
+ }
+}

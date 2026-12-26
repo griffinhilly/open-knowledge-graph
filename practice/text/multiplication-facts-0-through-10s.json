@@ -1,0 +1,88 @@
+{
+ "title": "Times facts up to ten",
+ "intro": "Your child is learning to get from a fact they know to the next one by one group more or less, and to see that few facts are left to learn.",
+ "errors": {
+  "adds-instead": {
+   "means": "Your child gave the sum of the two numbers, such as 9 for 3 × 6. They may add the numbers in sight.",
+   "next": "Draw 3 rows with 6 dots in each. Ask, \"Is that 9 dots?\""
+  },
+  "one-group-off": {
+   "means": "Your child had one group too many or too few, such as 32 or 16 for 3 × 8. They may lose track of the groups while counting on.",
+   "next": "Write the total so far after each group. Then count the groups."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child picked one that has little to do with the question. It may be a guess.",
+   "next": "Draw it with dots, then look again."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child changed the other number, went the wrong way, or ended with the wrong number of groups. They may lose what one group is.",
+   "next": "Draw the rows, then add or cross out one whole row."
+  }
+ },
+ "tasks": {
+  "one-group-more-or-less": {
+   "title": "One group more, less",
+   "about": "This checks whether your child can say which fact one group more or less makes."
+  },
+  "facts-you-can-reach": {
+   "title": "Facts you can reach",
+   "about": "This checks whether your child can work out products up to 10 × 6."
+  },
+  "show-it-two-ways": {
+   "title": "Show it two ways",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {f} = ? on the paper.",
+   "say": "\"Find the answer and show me one way that it is right. Draw, jump, or use a fact you know.\" Then, \"Now show it in a quite different way.\" Ask, \"Did both give the same? Which is quicker for you?\" Answer: {t}. Ways: {w}.",
+   "watch": [
+    {
+     "see": "Shows two ways that are really different.",
+     "means": "Your child may have a way back to the fact when it slips the mind.",
+     "next": "Ask, \"Which way would you use for 6 × 7?\""
+    },
+    {
+     "see": "Shows the same way twice, such as dots and then sticks.",
+     "means": "Your child may count both times.",
+     "next": "Ask, \"Could you start from a fact you know?\""
+    },
+    {
+     "see": "The two ways give different answers.",
+     "means": "That is useful: now there is something to find out.",
+     "next": "Go through the slower way together."
+    },
+    {
+     "see": "Knows it by heart and sees no need to show it.",
+     "means": "That is fine.",
+     "next": "Say, \"Show it to someone who does not believe you.\""
+    }
+   ]
+  },
+  "what-is-left-to-learn": {
+   "title": "What is left",
+   "materials": "Squared paper, a pencil and a crayon.",
+   "setup": "Your child draws a square of 10 by 10 boxes and writes 1 to 10 along the top and down the side. The boxes stay empty.",
+   "say": "\"Say the facts with {name} are easy for you. Color their rows and columns.\" Ask, \"How many of the 100 boxes are still white? 3 × 4 and 4 × 3 are twins. How many white facts are left?\" Answer: {left} white boxes, {sq} with no twin, such as 3 × 3, so {tw} facts to learn.",
+   "watch": [
+    {
+     "see": "Multiplies the white rows and columns.",
+     "means": "Your child may use × to count the white boxes too.",
+     "next": "Ask, \"Which white facts do you know already?\""
+    },
+    {
+     "see": "Forgets to color the columns.",
+     "means": "Your child may see 4 × 10 as new though 10 × 4 is colored.",
+     "next": "Ask, \"Is 4 × 10 hard?\""
+    },
+    {
+     "see": "Halves the white boxes.",
+     "means": "That is close. Facts with two equal numbers have no twin.",
+     "next": "Look for 3 × 3. Ask, \"Where is its twin?\""
+    }
+   ],
+   "safety": "Crayon bits are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "step": "Which fact does this make? Tap one. Then tap the check mark.",
+  "step.why": "The number behind × is the size of a group, and it stays. One group more or less changes only the number in front."
+ }
+}

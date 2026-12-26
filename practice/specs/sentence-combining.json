@@ -1,0 +1,1014 @@
+{
+ "topic": "sentence-combining",
+ "understand": {
+  "what": "combining: making one good sentence out of short ones",
+  "keep": "keep each fact, add none, and keep how they belong together",
+  "tools": "tools: move a describing word (the old dog); one doer with several verbs (sings and dances); a joining word (because, although, when, but); who, that, which; a name with a comma phrase (Ms. Reyes, our coach)",
+  "word": "the joining word claims something: because claims a reason, so do not use it when nobody said so",
+  "near": "a describing word belongs next to what it describes",
+  "mix": "a text with long and short sentences reads well; a short one can stand out",
+  "not": "longer is not better; sometimes cutting one sentence in two is the best change"
+ },
+ "can": {
+  "one": {
+   "claim": "recognize",
+   "does": "picks the sentence that keeps all facts and their link"
+  },
+  "kept": {
+   "claim": "recognize",
+   "does": "checks whether combining changed the facts"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "combines short sentences in two or three ways"
+  },
+  "ear": {
+   "claim": "explain",
+   "does": "reads a text aloud and decides where to join, cut or leave"
+  }
+ },
+ "errors": {
+  "loses-a-fact": {
+   "looks": "picks a sentence in which a fact is missing",
+   "suggests": "the short one sounds smooth",
+   "next": "tick off each fact with a finger"
+  },
+  "adds-something": {
+   "looks": "picks a sentence that says more than was told",
+   "suggests": "the mind fills in a story",
+   "next": "ask: where does it say that?"
+  },
+  "changes-the-link": {
+   "looks": "turns round the order, the reason or who did it",
+   "suggests": "the words are the same, so it looks right",
+   "next": "ask: which came first? who did it? is it a reason?"
+  },
+  "hangs-on-the-wrong-word": {
+   "looks": "puts a describing word on the wrong thing",
+   "suggests": "it slipped to a neighbor",
+   "next": "ask: what is green, the frog or the thumb?"
+  },
+  "overlooks-a-change": {
+   "looks": "says that nothing changed although something did",
+   "suggests": "may read fast",
+   "next": "read the short ones again and look for each fact"
+  },
+  "finds-a-change-too-many": {
+   "looks": "says that something changed although all is there",
+   "suggests": "the order of the words is new",
+   "next": "ask: which fact is missing or new?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "keep-every-fact",
+   "can": "one",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "one",
+    "items": [
+     {
+      "id": "q1",
+      "show": "The dog is old. The dog sleeps all day.",
+      "a": "The old dog sleeps all day.",
+      "no": {
+       "The dog sleeps all day because it is old.": "adds-something",
+       "The old dog sleeps all day in its bed.": "adds-something"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "Mia found a shell. The shell was pink.",
+      "a": "Mia found a pink shell.",
+      "no": {
+       "The pink Mia found a shell.": "hangs-on-the-wrong-word",
+       "Mia found a pink shell at the lake.": "adds-something"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "My uncle has a boat. My uncle lives in Peru.",
+      "a": "My uncle, who lives in Peru, has a boat.",
+      "no": {
+       "My uncle sails to Peru in his boat.": "adds-something",
+       "My uncle builds boats in Peru.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "The bell rang. After that, we ran out.",
+      "a": "We ran out after the bell rang.",
+      "no": {
+       "We ran out before the bell rang.": "changes-the-link",
+       "We ran out so that we could ring the bell.": "adds-something"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "Tom was sick. For that reason he stayed home.",
+      "a": "Tom stayed home because he was sick.",
+      "no": {
+       "Tom was sick because he stayed home.": "changes-the-link",
+       "Tom stayed home, although he was sick.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "The box was heavy. To our surprise, Ana lifted it.",
+      "a": "Although the box was heavy, Ana lifted it.",
+      "no": {
+       "Because the box was heavy, Ana lifted it.": "changes-the-link",
+       "Ana lifted the box, which was not heavy.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "Kai sings. Kai dances. Kai juggles.",
+      "a": "Kai sings, dances and juggles.",
+      "no": {
+       "Kai sings, but he neither dances nor juggles.": "changes-the-link",
+       "Kai sings, dances and juggles five balls.": "adds-something"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "The cat jumped. It landed on the shelf. The shelf was high.",
+      "a": "The cat jumped onto the high shelf.",
+      "no": {
+       "The high cat jumped and landed on the shelf.": "hangs-on-the-wrong-word",
+       "The cat jumped onto the shelf over the bed.": "adds-something"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "Ms. Reyes is our coach. Ms. Reyes rides a red bike.",
+      "a": "Ms. Reyes, our coach, rides a red bike.",
+      "no": {
+       "Ms. Reyes rides a red bike to our coach.": "changes-the-link",
+       "Our coach rides a red bike that is quite old.": "adds-something"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "The soup was hot. The soup was good. We ate it all.",
+      "a": "We ate all of the good, hot soup.",
+      "no": {
+       "The soup was good because it was hot, and we ate it all.": "adds-something",
+       "We ate all of the hot soup.": "loses-a-fact"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "The lamp broke. The room was dark after that.",
+      "a": "When the lamp broke, the room got dark.",
+      "no": {
+       "When the room got dark, the lamp broke.": "changes-the-link",
+       "The lamp broke after the room was dark.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "A fox crossed the road. It was limping.",
+      "a": "A limping fox crossed the road.",
+      "no": {
+       "A fox crossed the limping road.": "hangs-on-the-wrong-word",
+       "A fox was limping because it crossed the road.": "adds-something"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "Lou ate a plum. The plum was in the blue bowl.",
+      "a": "Lou ate the plum that was in the blue bowl.",
+      "no": {
+       "Lou ate a blue plum that was in the bowl.": "hangs-on-the-wrong-word",
+       "Lou put a plum into the blue bowl.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "We could take the bus. We could walk. We will do only one.",
+      "a": "We could either take the bus or walk.",
+      "no": {
+       "We could take the bus and then walk.": "changes-the-link",
+       "We could not take the bus.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "The wind was strong. The tent stood. Nobody had thought so.",
+      "a": "The wind was strong, yet the tent stood.",
+      "no": {
+       "The wind was strong, so the tent stood.": "changes-the-link",
+       "The tent stood because of the wind.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "Rosa waved. She was standing on the bridge.",
+      "a": "Standing on the bridge, Rosa waved.",
+      "no": {
+       "Rosa waved at the bridge.": "changes-the-link",
+       "Rosa was standing on the bridge and waved to a boat.": "adds-something"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "The gate was open. The goats got out through it.",
+      "a": "The goats got out through the open gate.",
+      "no": {
+       "The goats opened the gate and got out through it.": "changes-the-link",
+       "The goats got out, and then the gate was open.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "Noor has a brother. He is a baker. His name is Sami.",
+      "a": "Noor's brother Sami is a baker.",
+      "no": {
+       "Noor is a baker, and Sami is a brother.": "changes-the-link",
+       "Noor has a brother named Sami.": "loses-a-fact"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "It might rain. In that case we will play indoors.",
+      "a": "If it rains, we will play indoors.",
+      "no": {
+       "It has rained, so we have played indoors.": "changes-the-link",
+       "We will play indoors, since it is raining.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "Omar read a book. At the same time the rice cooked.",
+      "a": "Omar read a book while the rice cooked.",
+      "no": {
+       "Omar read, and then the rice cooked.": "changes-the-link",
+       "Omar cooked the rice after his book.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "The frog was tiny. The frog was green. It sat on my thumb.",
+      "a": "A tiny green frog sat on my thumb.",
+      "no": {
+       "A tiny frog sat on my green thumb.": "hangs-on-the-wrong-word",
+       "A green frog sat on my thumb.": "loses-a-fact"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "Grandma told a story. The story was about a whale.",
+      "a": "Grandma told a story about a whale.",
+      "no": {
+       "Grandma told a story while she saw a whale.": "changes-the-link",
+       "Grandma told a long story about a whale.": "adds-something"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "The door was locked. We had no key. For that reason we went home.",
+      "a": "We had no key to the locked door, so we went home.",
+      "no": {
+       "The door was locked, so we went home to get the key.": "adds-something",
+       "We went home and locked the door with the key.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "Jin has a drum. He got it from his aunt.",
+      "a": "Jin has a drum from his aunt.",
+      "no": {
+       "Jin gave his aunt a drum.": "changes-the-link",
+       "Jin got a drum for his aunt.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q25",
+      "show": "The bus was full. For that reason we waited for the next one.",
+      "a": "The bus was full, so we waited for the next one.",
+      "no": {
+       "The bus was full because we waited for the next one.": "changes-the-link",
+       "We waited for a full bus.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q26",
+      "show": "Pia is my cousin. Pia is seven. Pia can whistle.",
+      "a": "My cousin Pia, who is seven, can whistle.",
+      "no": {
+       "My cousin Pia can whistle seven songs.": "changes-the-link",
+       "My cousin Pia whistles very well.": "adds-something"
+      }
+     },
+     {
+      "id": "q27",
+      "show": "The snow melted. The brook got loud. That was the snow's doing.",
+      "a": "The brook got loud because the snow melted.",
+      "no": {
+       "The snow melted because the brook got loud.": "changes-the-link",
+       "The brook got loud before the snow melted.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q28",
+      "show": "We heard a noise. It came from the attic. It was strange.",
+      "a": "We heard a strange noise from the attic.",
+      "no": {
+       "We heard a noise from the strange attic.": "hangs-on-the-wrong-word",
+       "We heard a strange noise from the attic at night.": "adds-something"
+      }
+     },
+     {
+      "id": "q29",
+      "show": "Ben has a parrot. The parrot can count to six.",
+      "a": "Ben has a parrot that can count to six.",
+      "no": {
+       "Ben has a parrot that is six.": "hangs-on-the-wrong-word",
+       "Ben, who has a parrot, can count to six.": "hangs-on-the-wrong-word"
+      }
+     },
+     {
+      "id": "q30",
+      "show": "She did not call. She did not write.",
+      "a": "She neither called nor wrote.",
+      "no": {
+       "She did not call, but she wrote.": "changes-the-link",
+       "She either called or wrote a letter.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q31",
+      "show": "The chair is small. The chair is red. The chair is mine.",
+      "a": "The small red chair is mine.",
+      "no": {
+       "My small chair was red once.": "changes-the-link",
+       "The small chair is mine.": "loses-a-fact"
+      }
+     },
+     {
+      "id": "q32",
+      "show": "The kite rose. It rose slowly. It rose over the roofs.",
+      "a": "The kite rose slowly over the roofs.",
+      "no": {
+       "The kite rose over the slow roofs.": "hangs-on-the-wrong-word",
+       "The kite rose over the roofs.": "loses-a-fact"
+      }
+     },
+     {
+      "id": "q33",
+      "show": "Dad was humming. He was washing the pot.",
+      "a": "Humming, Dad washed the pot.",
+      "no": {
+       "Dad washed the pot that was humming.": "hangs-on-the-wrong-word",
+       "Dad washed the pot to make it hum.": "adds-something"
+      }
+     },
+     {
+      "id": "q34",
+      "show": "Wash your hands. Do it before you eat.",
+      "a": "Wash your hands before you eat.",
+      "no": {
+       "Wash your hands after you eat.": "changes-the-link",
+       "Eat before you wash your hands.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q35",
+      "show": "Our school has a garden. The third grade planted it.",
+      "a": "The third grade planted our school's garden.",
+      "no": {
+       "Our school planted a garden for the third grade.": "changes-the-link",
+       "The third grade planted a garden.": "loses-a-fact"
+      }
+     },
+     {
+      "id": "q36",
+      "show": "The hero was brave. The hero was not wise.",
+      "a": "The hero was brave but not wise.",
+      "no": {
+       "The hero was brave because he was not wise.": "changes-the-link",
+       "The hero was neither brave nor wise.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q37",
+      "show": "A letter came. It was for Ivy. It had no stamp.",
+      "a": "A letter with no stamp came for Ivy.",
+      "no": {
+       "Ivy sent a letter with no stamp.": "changes-the-link",
+       "A letter came for Ivy.": "loses-a-fact"
+      }
+     },
+     {
+      "id": "q38",
+      "show": "The path is short. The path is steep. We take it every day.",
+      "a": "Every day we take the short, steep path.",
+      "no": {
+       "Every day we take the short path, since it is not steep.": "changes-the-link",
+       "One day we took the short, steep path.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q39",
+      "show": "Ella opened the tin. In it was a button. The button was gold.",
+      "a": "In the tin that Ella opened was a gold button.",
+      "no": {
+       "Ella put a gold button into the tin.": "changes-the-link",
+       "In the gold tin was a button.": "hangs-on-the-wrong-word"
+      }
+     },
+     {
+      "id": "q40",
+      "show": "The baby laughed. The dog had sneezed. That was why.",
+      "a": "The baby laughed because the dog had sneezed.",
+      "no": {
+       "The dog sneezed because the baby laughed.": "changes-the-link",
+       "The baby laughed, and that was why the dog had sneezed.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q41",
+      "show": "The tower is old. It leans a little. Still it is safe.",
+      "a": "The old tower leans a little, but it is safe.",
+      "no": {
+       "The old tower leans, so it is not safe.": "changes-the-link",
+       "The old tower is safe because it leans a little.": "changes-the-link"
+      }
+     },
+     {
+      "id": "q42",
+      "show": "Ravi drew a map. He used blue ink. The map was of an island.",
+      "a": "In blue ink, Ravi drew a map of an island.",
+      "no": {
+       "Ravi drew a map of a blue island.": "hangs-on-the-wrong-word",
+       "Ravi drew a map of an island.": "loses-a-fact"
+      }
+     }
+    ],
+    "silent": true
+   }
+  },
+  {
+   "id": "same-or-changed",
+   "can": "kept",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "kept",
+    "groups": {
+     "y": "yes, the same facts",
+     "n": "no, something changed"
+    },
+    "items": [
+     {
+      "t": "It is late. Still we are awake. → We are awake although it is late.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "The car is new. It is green. → The new car is green.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "Sam ran. He fell. That is why he limps. → Sam limps because he fell when he ran.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "The hen is brown. It lays eggs. → The brown hen lays eggs.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "I have a sister. She skates. → I have a sister who skates.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "We ate. Then we sang. → We sang after we ate.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The jar is empty. The lid is gone. → The empty jar has no lid.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "Mr. Ito is our neighbor. He fixes clocks. → Mr. Ito, our neighbor, fixes clocks.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "The pond froze. The cold did it. → The pond froze because it was cold.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "Lea reads. Lea writes. → Lea reads and writes.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "The film was long. Still I liked it. → I liked the film, though it was long.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "First the sun set. Then the bats came. → The bats came when the sun had set.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "The boy laughed. He was wearing a hat. → The boy in the hat laughed.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "You may sing. You may hum. Choose one. → You may either sing or hum.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "The bag was torn. The nuts fell out. → The nuts fell out of the torn bag.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "It did not rain. It did not snow. → It neither rained nor snowed.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "The owl called. It called softly. → The owl called softly.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "My cup is chipped. It is blue. → My blue cup is chipped.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "The team trained hard. Still it lost. → The team trained hard but lost.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "We waited. At last the boat came. → We waited until the boat came.",
+      "g": "y",
+      "e": {
+       "n": "finds-a-change-too-many"
+      }
+     },
+     {
+      "t": "The bird sang. Then it rained. → The bird sang because it rained.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The dog is small. It is brave. → The dog is small and shy.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "We ate. Then we sang. → We sang before we ate.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "My aunt is a cook. She has a van. → My aunt cooks in her van.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The old man had a hat. → The man had an old hat.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Kim is nine. Kim plays the flute. → Kim has played the flute for nine years.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The cake was small. It was good. → The cake was good because it was small.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The gate is shut. The goat is in. → The goat shut the gate.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Jo has a cat. The cat is white. → Jo has a cat.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Maybe it will snow. Then we will sled. → It snowed, and we went sledding.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Lou won. Lou was surprised. → Lou won, but he was not surprised.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The red ball hit the box. → The ball hit the red box.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "He was tired. He walked on. → He was tired, so he sat down.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "Ana called Ben. → Ben called Ana.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "Tea is ready. Rice is ready. → Either the tea or the rice is ready.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "The lamp is on. Somebody is home. → The lamp is on, but nobody is home.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r36"
+     },
+     {
+      "t": "The boat leaked. We bailed. We got home. → The boat leaked, so we never got home.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r37"
+     },
+     {
+      "t": "Ivy saw a fox. She was on the hill. → Ivy saw a fox and a hill.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r38"
+     },
+     {
+      "t": "All the bread was gone. → Some of the bread was gone.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r39"
+     },
+     {
+      "t": "The cook sang. The guests left. → The guests left because the cook sang.",
+      "g": "n",
+      "e": {
+       "y": "overlooks-a-change"
+      },
+      "w": "r40"
+     }
+    ],
+    "silent": true
+   }
+  },
+  {
+   "id": "two-ways-to-join",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "The bear was hungry. It was brown. It found a jar. The jar was empty.",
+      "x": "The hungry brown bear found an empty jar.",
+      "y": "The brown bear was hungry, but the jar that it found was empty."
+     },
+     {
+      "k": "My neighbor is Mrs. Oduya. She is eighty. She swims every day.",
+      "x": "My neighbor, Mrs. Oduya, swims every day, although she is eighty.",
+      "y": "Mrs. Oduya, my neighbor, is eighty and swims every day."
+     },
+     {
+      "k": "The robot was new. It could dance. It could not stop.",
+      "x": "The new robot could dance but could not stop.",
+      "y": "Although the new robot could dance, it could not stop."
+     },
+     {
+      "k": "The rain began. We were on the lake. We rowed to a hut. The hut was dry.",
+      "x": "We were on the lake when the rain began, so we rowed to a dry hut.",
+      "y": "When the rain began on the lake, we rowed to a hut that was dry."
+     }
+    ]
+   },
+   "materials": "paper strips, a pencil",
+   "setup": "write each short sentence on a strip: {k}",
+   "ask": "your child makes one sentence, then another one in a different way | read both aloud and tick off each fact | two ways: {x} | {y} | ask: did we claim something new, such as a reason or a surprise? | ask: which one do you like better, and for which story? | then your child cuts a long sentence of yours into short ones",
+   "watch": [
+    {
+     "see": "moves describing words in front of the noun",
+     "means": "a neat tool",
+     "next": "offer who, that or although as the next tool"
+    },
+    {
+     "see": "joins all with and",
+     "means": "keeps the facts; it is a start",
+     "next": "ask: which two belong together most? how?"
+    },
+    {
+     "see": "claims a reason that was not told",
+     "means": "the mind makes stories",
+     "next": "ask: do we know that? say it with and or but"
+    },
+    {
+     "see": "leaves a strip over",
+     "means": "easy to lose",
+     "next": "lay the strips under the new sentence and tick them off"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "listen-to-the-beat",
+   "can": "ear",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "We went out. It was dark. We had a lamp. The lamp was small. We heard steps. We stopped.",
+      "one": "We went out in the dark with a small lamp. We heard steps. We stopped.",
+      "h": "all short: it sounds chopped; the last two may stay short, since they make you hold your breath"
+     },
+     {
+      "t": "Because we had no key and because the bell was broken and since nobody was awake, we sat down on the step, which was cold, and waited until it got light, although we were tired.",
+      "one": "We had no key, the bell was broken, and nobody was awake. So we sat down on the cold step. We were tired. We waited until it got light.",
+      "h": "all in one: nobody finds the main point"
+     },
+     {
+      "t": "The market is big. You can buy plums there, and you can buy pots. It is loud. I love it.",
+      "one": "The big, loud market sells plums and pots. I love it.",
+      "h": "a mix; the last one is short and strong"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read it aloud in a normal voice: {t}",
+   "ask": "ask: where did you run out of breath? where did it hop? | your child joins what belongs together, cuts what is too long and leaves one short one on purpose | one way: {one} | a thought: {h} | read both aloud | ask: what changed for the listener? | then do the same with a few lines that your child wrote, if your child wants to",
+   "watch": [
+    {
+     "see": "leaves a short sentence on purpose",
+     "means": "knows that short can be strong",
+     "next": "ask: what does it do to the listener?"
+    },
+    {
+     "see": "makes all of it long",
+     "means": "long is often praised at school",
+     "next": "read it in one breath and laugh together"
+    },
+    {
+     "see": "likes the first version better",
+     "means": "taste counts here",
+     "next": "ask: for what kind of story would it be right?"
+    },
+    {
+     "see": "does not want the own text changed",
+     "means": "it belongs to your child",
+     "next": "use a made-up text"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "commas around extra parts": "appositives",
+  "joining word by meaning": "prepositions-and-conjunctions",
+  "better marks for essays": "studies agree that the skill of combining grows; whether whole texts get better is less clear"
+ },
+ "sources": [
+  "https://writing4pleasure.com/does-sentence-combining-improve-childrens-writing-what-the-studies-actually-show/",
+  "https://eric.ed.gov/?id=EJ800765 (summary only)",
+  "https://en.wikipedia.org/wiki/Complex_sentence"
+ ],
+ "lines": {
+  "one.q1": "which sentence keeps both facts and nothing new?",
+  "one.q1.why": "old moved in front of dog; both facts are there",
+  "one.q2": "which sentence keeps both facts and nothing new?",
+  "one.q2.why": "pink moved to the shell",
+  "one.q3": "which sentence keeps both facts and nothing new?",
+  "one.q3.why": "who lives in Peru tells about the uncle; nobody said that he sails there",
+  "one.q4": "which sentence keeps both facts and nothing new?",
+  "one.q4.why": "the bell comes first",
+  "one.q5": "which sentence keeps both facts and nothing new?",
+  "one.q5.why": "being sick is the reason, so it follows because",
+  "one.q6": "which sentence keeps the facts and the surprise?",
+  "one.q6.why": "although shows the surprise",
+  "one.q7": "which sentence keeps all three facts and nothing new?",
+  "one.q7.why": "one Kai is enough for three verbs",
+  "one.q8": "which sentence keeps all the facts and nothing new?",
+  "one.q8.why": "high goes to the shelf, and onto tells where it landed",
+  "one.q9": "which sentence keeps both facts and nothing new?",
+  "one.q9.why": "our coach, between commas, tells who Ms. Reyes is; nobody said that she rides to a coach or that the bike is old",
+  "one.q10": "which sentence keeps all three facts and nothing new?",
+  "one.q10.why": "hot and good both moved to the soup",
+  "one.q11": "which sentence keeps the facts and their order?",
+  "one.q11.why": "the lamp breaks first",
+  "one.q12": "which sentence keeps both facts and nothing new?",
+  "one.q12.why": "the fox limps, not the road",
+  "one.q13": "which sentence keeps both facts and nothing new?",
+  "one.q13.why": "that was in the blue bowl tells which plum",
+  "one.q14": "which sentence keeps all of it?",
+  "one.q14.why": "either or keeps the choice",
+  "one.q15": "which sentence keeps the facts and the surprise?",
+  "one.q15.why": "yet shows that nobody had thought so; so and because would make the wind the reason that the tent stood",
+  "one.q16": "which sentence keeps both facts and nothing new?",
+  "one.q16.why": "standing on the bridge tells what Rosa was doing",
+  "one.q17": "which sentence keeps both facts and nothing new?",
+  "one.q17.why": "nobody said that the goats opened it, and the gate was open before they got out",
+  "one.q18": "which sentence keeps all three facts and nothing new?",
+  "one.q18.why": "brother, name and work are all there",
+  "one.q19": "which sentence keeps the maybe?",
+  "one.q19.why": "if keeps the maybe",
+  "one.q20": "which sentence keeps both facts and the time?",
+  "one.q20.why": "while: both at one time",
+  "one.q21": "which sentence keeps all three facts and nothing new?",
+  "one.q21.why": "tiny and green both belong to the frog",
+  "one.q22": "which sentence keeps both facts and nothing new?",
+  "one.q22.why": "about a whale tells what story",
+  "one.q23": "which sentence keeps all of it?",
+  "one.q23.why": "no key and a locked door are the reason; nobody told of getting a key",
+  "one.q24": "which sentence keeps both facts and nothing new?",
+  "one.q24.why": "from his aunt tells who gave it",
+  "one.q25": "which sentence keeps both facts and how they belong together?",
+  "one.q25.why": "the full bus is the reason",
+  "one.q26": "which sentence keeps all three facts and nothing new?",
+  "one.q26.why": "seven is her age, not the number of songs",
+  "one.q27": "which sentence keeps the reason?",
+  "one.q27.why": "the melted snow made the brook loud",
+  "one.q28": "which sentence keeps all three facts and nothing new?",
+  "one.q28.why": "strange belongs to the noise",
+  "one.q29": "which sentence keeps both facts and nothing new?",
+  "one.q29.why": "that can count tells about the parrot",
+  "one.q30": "which sentence keeps both facts?",
+  "one.q30.why": "neither nor says no to both",
+  "one.q31": "which sentence keeps all three facts and nothing new?",
+  "one.q31.why": "small and red moved to the chair",
+  "one.q32": "which sentence keeps all of it?",
+  "one.q32.why": "slowly tells how it rose",
+  "one.q33": "which sentence keeps both facts and nothing new?",
+  "one.q33.why": "Dad hums, not the pot",
+  "one.q34": "which sentence keeps the order?",
+  "one.q34.why": "washing comes first in both",
+  "one.q35": "which sentence keeps both facts and nothing new?",
+  "one.q35.why": "who planted it, and whose it is, are both there",
+  "one.q36": "which sentence keeps both facts?",
+  "one.q36.why": "but shows the turn",
+  "one.q37": "which sentence keeps all three facts and nothing new?",
+  "one.q37.why": "with no stamp tells about the letter",
+  "one.q38": "which sentence keeps all three facts?",
+  "one.q38.why": "every day, short and steep are all there",
+  "one.q39": "which sentence keeps all of it and nothing new?",
+  "one.q39.why": "gold belongs to the button, and Ella only opened the tin",
+  "one.q40": "which sentence keeps the reason?",
+  "one.q40.why": "the sneeze came first and made the baby laugh",
+  "one.q41": "which sentence keeps all three facts?",
+  "one.q41.why": "old, leaning and safe are all there",
+  "one.q42": "which sentence keeps all three facts?",
+  "one.q42.why": "the ink is blue, not the island",
+  "kept": "short sentences, then one long one: does the long one tell the same?",
+  "kept.y": "each fact is there, how they belong together is the same, and nothing was added",
+  "kept.n": "a fact was lost, added or turned round",
+  "kept.r6": "after we ate says that eating came first",
+  "kept.r21": "because makes the rain the reason; the rain only came later",
+  "kept.r22": "brave became shy",
+  "kept.r23": "before turns the order round",
+  "kept.r24": "nobody said that she cooks there",
+  "kept.r25": "old moved from the man to the hat",
+  "kept.r26": "nine is her age, not the time",
+  "kept.r27": "small was not the reason",
+  "kept.r28": "nobody said who shut it",
+  "kept.r29": "white is lost",
+  "kept.r30": "maybe became a fact",
+  "kept.r31": "a not came in",
+  "kept.r32": "red moved to the box",
+  "kept.r33": "walking on became sitting down",
+  "kept.r34": "the two traded places",
+  "kept.r35": "both are ready, not just one",
+  "kept.r36": "somebody became nobody",
+  "kept.r37": "they did get home",
+  "kept.r38": "on the hill told where she was",
+  "kept.r39": "all became some",
+  "kept.r40": "nobody said that the singing was the reason"
+ }
+}

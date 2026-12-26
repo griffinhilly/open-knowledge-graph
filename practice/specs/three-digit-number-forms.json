@@ -1,0 +1,1155 @@
+{
+ "topic": "three-digit-number-forms",
+ "understand": {
+  "three ways": "digits, words and parts are three ways to write one number",
+  "zero": "words have no zero: four hundred five needs a 0 in the digits",
+  "teen": "fifteen and fifty sound alike and are far apart",
+  "and": "three hundred five and three hundred and five are both used; many US schools teach it without and"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "matches words and digits"
+  },
+  "join": {
+   "claim": "produce",
+   "does": "writes the number that the parts make"
+  },
+  "same": {
+   "claim": "recognize",
+   "does": "compares parts and words"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says what words are good for beside digits"
+  },
+  "tell": {
+   "claim": "transfer",
+   "does": "passes on a number so that it arrives right"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "picks a number that sounds or looks alike, such as 580 or 518 for five hundred eight",
+   "suggests": "may mix up -teen and -ty, or put the last digit in the tens place",
+   "next": "write the hundreds first; ask: what comes after hundred?"
+  },
+  "drops-the-empty-place": {
+   "looks": "leaves the 0 out: 45 for 400 + 5",
+   "suggests": "may not see that an empty place needs a 0",
+   "next": "draw three boxes: hundreds, tens, ones; what goes in the empty one?"
+  },
+  "writes-the-parts-in-a-row": {
+   "looks": "writes 400805 for 400 + 80 + 5",
+   "suggests": "may write each part in full, one after the other",
+   "next": "lay the 80 on the last two zeros of 400"
+  },
+  "keeps-the-order-it-sees": {
+   "looks": "writes the digits in the order shown",
+   "suggests": "may not look at how large each part is",
+   "next": "ask: which part is the largest? it goes first"
+  },
+  "takes-the-same-for-different": {
+   "looks": "says that they differ when both are the same",
+   "suggests": "may expect a word for the zero",
+   "next": "write both in digits, one under the other"
+  },
+  "mixes-up-the-places": {
+   "looks": "says that they are the same when the digits stand in other places",
+   "suggests": "may look only at which digits there are",
+   "next": "write both in digits, one under the other"
+  }
+ },
+ "lines": {
+  "say.n01": "five hundred is 500, eight is 8: 508",
+  "say.n02": "five hundred is 500, eighty is 80: 580",
+  "say.n03": "five hundred is 500, eighteen is 18: 518",
+  "say.n04": "five hundred is 500, fifty-eight is 58: 558",
+  "say.n05": "four hundred is 400, sixteen is 16: 416",
+  "say.n06": "four hundred is 400, sixty is 60: 460",
+  "say.n07": "four hundred is 400, six is 6: 406",
+  "say.n08": "four hundred is 400, sixty-six is 66: 466",
+  "say.n09": "seven hundred is 700, thirty is 30: 730",
+  "say.n10": "seven hundred is 700, thirteen is 13: 713",
+  "say.n11": "seven hundred is 700, three is 3: 703",
+  "say.n12": "seven hundred is 700, thirty-three is 33: 733",
+  "say.n13": "two hundred is 200, nineteen is 19: 219",
+  "say.n14": "two hundred is 200, ninety is 90: 290",
+  "say.n15": "two hundred is 200, nine is 9: 209",
+  "say.n16": "two hundred is 200, ninety-one is 91: 291",
+  "say.n17": "six hundred is 600, forty is 40: 640",
+  "say.n18": "six hundred is 600, fourteen is 14: 614",
+  "say.n19": "six hundred is 600, four is 4: 604",
+  "say.n20": "six hundred is 600, forty-four is 44: 644",
+  "say.n21": "eight hundred is 800, fifteen is 15: 815",
+  "say.n22": "eight hundred is 800, fifty is 50: 850",
+  "say.n23": "eight hundred is 800, five is 5: 805",
+  "say.n24": "eight hundred is 800, fifty-five is 55: 855",
+  "say.n25": "three hundred is 300, seventeen is 17: 317",
+  "say.n26": "three hundred is 300, seventy is 70: 370",
+  "say.n27": "three hundred is 300, seven is 7: 307",
+  "say.n28": "three hundred is 300, seventy-one is 71: 371",
+  "say.n29": "nine hundred is 900, twelve is 12: 912",
+  "say.n30": "nine hundred is 900, twenty is 20: 920",
+  "say.n31": "nine hundred is 900, two is 2: 902",
+  "say.n32": "nine hundred is 900, twenty-two is 22: 922",
+  "say.n33": "one hundred is 100, eighty is 80: 180",
+  "say.n34": "one hundred is 100, eighteen is 18: 118",
+  "say.n35": "one hundred is 100, eight is 8: 108",
+  "say.n36": "one hundred is 100, eighty-eight is 88: 188",
+  "say.n37": "three hundred is 300, fifty is 50: 350",
+  "say.n38": "three hundred is 300, fifteen is 15: 315",
+  "say.n39": "three hundred is 300, five is 5: 305",
+  "say.n40": "three hundred is 300, fifty-five is 55: 355",
+  "say.n41": "two hundred is 200, sixty is 60: 260",
+  "say.n42": "two hundred is 200, sixteen is 16: 216",
+  "say.n43": "two hundred is 200, six is 6: 206",
+  "say.n44": "two hundred is 200, sixty-six is 66: 266",
+  "say": "Which number is this?",
+  "say.flip": "How is this number said?",
+  "forms": "Is it the same number both times?",
+  "forms.n01": "200 + 4 is 204; two hundred forty is 240",
+  "forms.n02": "100 + 20 is 120; one hundred twenty is 120",
+  "forms.n03": "200 + 5 is 205; two hundred five is 205",
+  "forms.n04": "800 + 30 + 5 is 835; eight hundred thirty-five is 835",
+  "forms.n05": "600 + 8 is 608; six hundred eight is 608",
+  "forms.n06": "300 + 20 is 320; three hundred two is 302",
+  "forms.n07": "100 + 20 + 6 is 126; one hundred twenty-six is 126",
+  "forms.n08": "400 + 50 + 2 is 452; four hundred fifty-two is 452",
+  "forms.n09": "200 + 70 is 270; two hundred seventy is 270",
+  "forms.n10": "200 + 30 + 8 is 238; two hundred eighty-three is 283",
+  "forms.n11": "700 + 40 is 740; seven hundred four is 704",
+  "forms.n12": "300 + 3 is 303; three hundred thirty is 330",
+  "forms.n13": "200 + 7 is 207; two hundred seven is 207",
+  "forms.n14": "100 + 8 is 108; one hundred eighty is 180",
+  "forms.n15": "500 + 10 + 5 is 515; five hundred fifty is 550",
+  "forms.n16": "300 + 4 is 304; three hundred forty is 340",
+  "forms.n17": "200 + 90 is 290; two hundred nine is 209",
+  "forms.n18": "400 + 40 is 440; four hundred forty is 440",
+  "forms.n19": "600 + 2 is 602; six hundred twenty is 620",
+  "forms.n20": "200 + 20 is 220; two hundred two is 202",
+  "forms.n21": "400 + 8 is 408; four hundred eight is 408",
+  "forms.n22": "800 + 60 is 860; eight hundred six is 806",
+  "forms.n23": "800 + 90 + 8 is 898; eight hundred eighty-nine is 889",
+  "forms.n24": "600 + 50 is 650; six hundred five is 605",
+  "forms.n25": "500 + 5 is 505; five hundred five is 505",
+  "forms.n26": "700 + 60 is 760; seven hundred sixteen is 716",
+  "forms.n27": "300 + 10 + 5 is 315; three hundred fifteen is 315",
+  "forms.n28": "300 + 40 is 340; three hundred forty is 340",
+  "forms.n29": "100 + 70 + 4 is 174; one hundred forty-seven is 147",
+  "forms.n30": "400 + 60 is 460; four hundred sixty is 460",
+  "forms.n31": "700 + 10 + 7 is 717; seven hundred seventy is 770",
+  "forms.n32": "800 + 50 is 850; eight hundred five is 805",
+  "forms.n33": "700 + 80 + 9 is 789; seven hundred eighty-nine is 789",
+  "forms.n34": "100 + 10 + 7 is 117; one hundred seventy is 170",
+  "forms.n35": "500 + 70 is 570; five hundred seventy is 570",
+  "forms.n36": "600 + 10 + 7 is 617; six hundred seventy is 670",
+  "forms.n37": "500 + 10 + 4 is 514; five hundred fourteen is 514",
+  "forms.n38": "500 + 10 + 3 is 513; five hundred thirteen is 513",
+  "forms.n39": "700 + 30 + 9 is 739; seven hundred ninety-three is 793",
+  "forms.n40": "600 + 20 is 620; six hundred twenty is 620",
+  "forms.n41": "800 + 30 is 830; eight hundred thirteen is 813",
+  "forms.n42": "800 + 10 + 4 is 814; eight hundred fourteen is 814",
+  "forms.n43": "700 + 70 is 770; seven hundred seventy is 770",
+  "forms.n44": "300 + 50 is 350; three hundred fifty is 350"
+ },
+ "tasks": [
+  {
+   "id": "words-and-digits",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "params": {
+    "ask": "say",
+    "pairs": [
+     {
+      "q": "five hundred eight",
+      "a": "508",
+      "near": [
+       "580",
+       "518",
+       "558"
+      ],
+      "w": "n01"
+     },
+     {
+      "q": "five hundred eighty",
+      "a": "580",
+      "near": [
+       "508",
+       "518",
+       "558"
+      ],
+      "w": "n02"
+     },
+     {
+      "q": "five hundred eighteen",
+      "a": "518",
+      "near": [
+       "508",
+       "580",
+       "558"
+      ],
+      "w": "n03"
+     },
+     {
+      "q": "five hundred fifty-eight",
+      "a": "558",
+      "near": [
+       "508",
+       "580",
+       "518"
+      ],
+      "w": "n04"
+     },
+     {
+      "q": "four hundred sixteen",
+      "a": "416",
+      "near": [
+       "460",
+       "406",
+       "466"
+      ],
+      "w": "n05"
+     },
+     {
+      "q": "four hundred sixty",
+      "a": "460",
+      "near": [
+       "416",
+       "406",
+       "466"
+      ],
+      "w": "n06"
+     },
+     {
+      "q": "four hundred six",
+      "a": "406",
+      "near": [
+       "416",
+       "460",
+       "466"
+      ],
+      "w": "n07"
+     },
+     {
+      "q": "four hundred sixty-six",
+      "a": "466",
+      "near": [
+       "416",
+       "460",
+       "406"
+      ],
+      "w": "n08"
+     },
+     {
+      "q": "seven hundred thirty",
+      "a": "730",
+      "near": [
+       "713",
+       "703",
+       "733"
+      ],
+      "w": "n09"
+     },
+     {
+      "q": "seven hundred thirteen",
+      "a": "713",
+      "near": [
+       "730",
+       "703",
+       "733"
+      ],
+      "w": "n10"
+     },
+     {
+      "q": "seven hundred three",
+      "a": "703",
+      "near": [
+       "730",
+       "713",
+       "733"
+      ],
+      "w": "n11"
+     },
+     {
+      "q": "seven hundred thirty-three",
+      "a": "733",
+      "near": [
+       "730",
+       "713",
+       "703"
+      ],
+      "w": "n12"
+     },
+     {
+      "q": "two hundred nineteen",
+      "a": "219",
+      "near": [
+       "290",
+       "209",
+       "291"
+      ],
+      "w": "n13"
+     },
+     {
+      "q": "two hundred ninety",
+      "a": "290",
+      "near": [
+       "219",
+       "209",
+       "291"
+      ],
+      "w": "n14"
+     },
+     {
+      "q": "two hundred nine",
+      "a": "209",
+      "near": [
+       "219",
+       "290",
+       "291"
+      ],
+      "w": "n15"
+     },
+     {
+      "q": "two hundred ninety-one",
+      "a": "291",
+      "near": [
+       "219",
+       "290",
+       "209"
+      ],
+      "w": "n16"
+     },
+     {
+      "q": "six hundred forty",
+      "a": "640",
+      "near": [
+       "614",
+       "604",
+       "644"
+      ],
+      "w": "n17"
+     },
+     {
+      "q": "six hundred fourteen",
+      "a": "614",
+      "near": [
+       "640",
+       "604",
+       "644"
+      ],
+      "w": "n18"
+     },
+     {
+      "q": "six hundred four",
+      "a": "604",
+      "near": [
+       "640",
+       "614",
+       "644"
+      ],
+      "w": "n19"
+     },
+     {
+      "q": "six hundred forty-four",
+      "a": "644",
+      "near": [
+       "640",
+       "614",
+       "604"
+      ],
+      "w": "n20"
+     },
+     {
+      "q": "eight hundred fifteen",
+      "a": "815",
+      "near": [
+       "850",
+       "805",
+       "855"
+      ],
+      "w": "n21"
+     },
+     {
+      "q": "eight hundred fifty",
+      "a": "850",
+      "near": [
+       "815",
+       "805",
+       "855"
+      ],
+      "w": "n22"
+     },
+     {
+      "q": "eight hundred five",
+      "a": "805",
+      "near": [
+       "815",
+       "850",
+       "855"
+      ],
+      "w": "n23"
+     },
+     {
+      "q": "eight hundred fifty-five",
+      "a": "855",
+      "near": [
+       "815",
+       "850",
+       "805"
+      ],
+      "w": "n24"
+     },
+     {
+      "q": "three hundred seventeen",
+      "a": "317",
+      "near": [
+       "370",
+       "307",
+       "371"
+      ],
+      "w": "n25"
+     },
+     {
+      "q": "three hundred seventy",
+      "a": "370",
+      "near": [
+       "317",
+       "307",
+       "371"
+      ],
+      "w": "n26"
+     },
+     {
+      "q": "three hundred seven",
+      "a": "307",
+      "near": [
+       "317",
+       "370",
+       "371"
+      ],
+      "w": "n27"
+     },
+     {
+      "q": "three hundred seventy-one",
+      "a": "371",
+      "near": [
+       "317",
+       "370",
+       "307"
+      ],
+      "w": "n28"
+     },
+     {
+      "q": "nine hundred twelve",
+      "a": "912",
+      "near": [
+       "920",
+       "902",
+       "922"
+      ],
+      "w": "n29"
+     },
+     {
+      "q": "nine hundred twenty",
+      "a": "920",
+      "near": [
+       "912",
+       "902",
+       "922"
+      ],
+      "w": "n30"
+     },
+     {
+      "q": "nine hundred two",
+      "a": "902",
+      "near": [
+       "912",
+       "920",
+       "922"
+      ],
+      "w": "n31"
+     },
+     {
+      "q": "nine hundred twenty-two",
+      "a": "922",
+      "near": [
+       "912",
+       "920",
+       "902"
+      ],
+      "w": "n32"
+     },
+     {
+      "q": "one hundred eighty",
+      "a": "180",
+      "near": [
+       "118",
+       "108",
+       "188"
+      ],
+      "w": "n33"
+     },
+     {
+      "q": "one hundred eighteen",
+      "a": "118",
+      "near": [
+       "180",
+       "108",
+       "188"
+      ],
+      "w": "n34"
+     },
+     {
+      "q": "one hundred eight",
+      "a": "108",
+      "near": [
+       "180",
+       "118",
+       "188"
+      ],
+      "w": "n35"
+     },
+     {
+      "q": "one hundred eighty-eight",
+      "a": "188",
+      "near": [
+       "180",
+       "118",
+       "108"
+      ],
+      "w": "n36"
+     },
+     {
+      "q": "three hundred fifty",
+      "a": "350",
+      "near": [
+       "315",
+       "305",
+       "355"
+      ],
+      "w": "n37"
+     },
+     {
+      "q": "three hundred fifteen",
+      "a": "315",
+      "near": [
+       "350",
+       "305",
+       "355"
+      ],
+      "w": "n38"
+     },
+     {
+      "q": "three hundred five",
+      "a": "305",
+      "near": [
+       "350",
+       "315",
+       "355"
+      ],
+      "w": "n39"
+     },
+     {
+      "q": "three hundred fifty-five",
+      "a": "355",
+      "near": [
+       "350",
+       "315",
+       "305"
+      ],
+      "w": "n40"
+     },
+     {
+      "q": "two hundred sixty",
+      "a": "260",
+      "near": [
+       "216",
+       "206",
+       "266"
+      ],
+      "w": "n41"
+     },
+     {
+      "q": "two hundred sixteen",
+      "a": "216",
+      "near": [
+       "260",
+       "206",
+       "266"
+      ],
+      "w": "n42"
+     },
+     {
+      "q": "two hundred six",
+      "a": "206",
+      "near": [
+       "260",
+       "216",
+       "266"
+      ],
+      "w": "n43"
+     },
+     {
+      "q": "two hundred sixty-six",
+      "a": "266",
+      "near": [
+       "260",
+       "216",
+       "206"
+      ],
+      "w": "n44"
+     }
+    ],
+    "flip": true,
+    "silent": true
+   },
+   "items": 8
+  },
+  {
+   "id": "put-the-parts-together",
+   "can": "join",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "buildNumber",
+   "params": {
+    "size": [
+     3,
+     3
+    ],
+    "mixed": true,
+    "zero": 0.6
+   },
+   "items": 8
+  },
+  {
+   "id": "same-number-or-not",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "forms",
+    "groups": {
+     "yes": "the same number",
+     "no": "two different numbers"
+    },
+    "items": [
+     {
+      "t": "200 + 4 and two hundred forty",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "100 + 20 and one hundred twenty",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "200 + 5 and two hundred five",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "800 + 30 + 5 and eight hundred thirty-five",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "600 + 8 and six hundred eight",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "300 + 20 and three hundred two",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "100 + 20 + 6 and one hundred twenty-six",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "400 + 50 + 2 and four hundred fifty-two",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "200 + 70 and two hundred seventy",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "200 + 30 + 8 and two hundred eighty-three",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "700 + 40 and seven hundred four",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "300 + 3 and three hundred thirty",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "200 + 7 and two hundred seven",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "100 + 8 and one hundred eighty",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "500 + 10 + 5 and five hundred fifty",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "300 + 4 and three hundred forty",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "200 + 90 and two hundred nine",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "400 + 40 and four hundred forty",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "600 + 2 and six hundred twenty",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "200 + 20 and two hundred two",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "400 + 8 and four hundred eight",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "800 + 60 and eight hundred six",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "800 + 90 + 8 and eight hundred eighty-nine",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "600 + 50 and six hundred five",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "500 + 5 and five hundred five",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "700 + 60 and seven hundred sixteen",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "300 + 10 + 5 and three hundred fifteen",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "300 + 40 and three hundred forty",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "100 + 70 + 4 and one hundred forty-seven",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "400 + 60 and four hundred sixty",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "700 + 10 + 7 and seven hundred seventy",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "800 + 50 and eight hundred five",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "700 + 80 + 9 and seven hundred eighty-nine",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "100 + 10 + 7 and one hundred seventy",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "500 + 70 and five hundred seventy",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "600 + 10 + 7 and six hundred seventy",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n36"
+     },
+     {
+      "t": "500 + 10 + 4 and five hundred fourteen",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n37"
+     },
+     {
+      "t": "500 + 10 + 3 and five hundred thirteen",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n38"
+     },
+     {
+      "t": "700 + 30 + 9 and seven hundred ninety-three",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n39"
+     },
+     {
+      "t": "600 + 20 and six hundred twenty",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n40"
+     },
+     {
+      "t": "800 + 30 and eight hundred thirteen",
+      "g": "no",
+      "e": {
+       "yes": "mixes-up-the-places"
+      },
+      "w": "n41"
+     },
+     {
+      "t": "800 + 10 + 4 and eight hundred fourteen",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n42"
+     },
+     {
+      "t": "700 + 70 and seven hundred seventy",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n43"
+     },
+     {
+      "t": "300 + 50 and three hundred fifty",
+      "g": "yes",
+      "e": {
+       "no": "takes-the-same-for-different"
+      },
+      "w": "n44"
+     }
+    ],
+    "silent": true
+   },
+   "items": 8
+  },
+  {
+   "id": "why-write-it-in-words",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 140,
+      "m": 740,
+      "c": "the 1 into a 7",
+      "x": "one hundred forty",
+      "y": "seven hundred forty",
+      "d": 600
+     },
+     {
+      "n": 305,
+      "m": 805,
+      "c": "the 3 into an 8",
+      "x": "three hundred five",
+      "y": "eight hundred five",
+      "d": 500
+     },
+     {
+      "n": 201,
+      "m": 261,
+      "c": "the 0 into a 6",
+      "x": "two hundred one",
+      "y": "two hundred sixty-one",
+      "d": 60
+     },
+     {
+      "n": 613,
+      "m": 618,
+      "c": "the 3 into an 8",
+      "x": "six hundred thirteen",
+      "y": "six hundred eighteen",
+      "d": 5
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write on a made-up prize slip: {n} points",
+   "ask": "say: somebody with a pencil wants more points; what could they do to this number with a stroke or two? | try it: {c} | ask: how many points more is that? | ask: what could we write on the slip so that nobody can do that? | child writes the number in words as well | answer: {n} turns into {m}, that is {d} more | in words: {x}; that does not turn into {y} so easily",
+   "watch": [
+    {
+     "see": "writes the words beside the digits",
+     "means": "may see what words are good for",
+     "next": "ask: what should people do if digits and words do not match? (on a US bank check the words count)"
+    },
+    {
+     "see": "finds another trick, such as one more 0 at the end",
+     "means": "a good find",
+     "next": "ask: what helps against that?"
+    },
+    {
+     "see": "spells a word in another way",
+     "means": "the number is what counts here",
+     "next": "read it aloud: is it clear? then show the usual spelling"
+    },
+    {
+     "see": "writes: hundred and",
+     "means": "many people do; a US school may ask for it without and",
+     "next": "say: both mean the same number"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "over-the-phone",
+   "can": "tell",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 618,
+      "w": "six hundred eighteen",
+      "e": "600 + 10 + 8",
+      "m": 680,
+      "v": "six hundred eighty"
+     },
+     {
+      "n": 407,
+      "w": "four hundred seven",
+      "e": "400 + 7",
+      "m": 470,
+      "v": "four hundred seventy"
+     },
+     {
+      "n": 350,
+      "w": "three hundred fifty",
+      "e": "300 + 50",
+      "m": 315,
+      "v": "three hundred fifteen"
+     },
+     {
+      "n": 999,
+      "w": "nine hundred ninety-nine",
+      "e": "900 + 90 + 9",
+      "m": 990,
+      "v": "nine hundred ninety"
+     }
+    ]
+   },
+   "materials": "two sheets of paper and pencils",
+   "setup": "sit back to back | whisper or show {n} to child, on a slip",
+   "ask": "child tells the number in words, only once; you write it with plus, such as 200 + 30 + 4 | then turn round and compare | then change places with a new number | ask: which numbers are easy to mishear? how can you say them more clearly? | answer: {w}; {e} | easy to mix up with {v}, {m}",
+   "watch": [
+    {
+     "see": "says it in hundreds, tens and ones as well",
+     "means": "finds a second way to make it clear",
+     "next": "ask: when would people do that in real life?"
+    },
+    {
+     "see": "reads the digits one by one",
+     "means": "clear too, and often used on the phone",
+     "next": "ask: and how is the whole number said?"
+    },
+    {
+     "see": "mixes up -teen and -ty",
+     "means": "they sound alike",
+     "next": "say both slowly and write both"
+    },
+    {
+     "see": "writes the parts in a row",
+     "means": "may write each part as it is heard",
+     "next": "ask: how many digits does the number have?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "writing a number you hear": "place-value-hundreds",
+  "parts in other ways": "three-digit-number-decomposition"
+ },
+ "sources": [
+  "https://separatedbyacommonlanguage.blogspot.com/2007/07/numbers-numbers-and-more-numbers.html",
+  "https://www.oise.utoronto.ca/robertson/blog/using-clinical-interviews-uncover-students-place-value-misconceptions-2022-08-29",
+  "https://www.thecorestandards.org/Math/Content/2/NBT/ (opened 2026-12-25)",
+  "https://www.law.cornell.edu/ucc/3/3-114 (opened 2026-12-25)"
+ ]
+}

@@ -1,0 +1,1251 @@
+{
+ "topic": "comparing-three-digit-numbers",
+ "understand": {
+  "left": "look from the left; the first place that differs decides",
+  "why": "9 tens and 9 ones are 99, less than one more hundred",
+  "length": "a number with three digits is more than any with two",
+  "sign": "the wide end of the sign opens toward the larger number"
+ },
+ "can": {
+  "sign": {
+   "claim": "recognize",
+   "does": "puts the right sign"
+  },
+  "place": {
+   "claim": "recognize",
+   "does": "names the place that decides"
+  },
+  "hidden": {
+   "claim": "transfer",
+   "does": "decides with digits missing, or sees that it cannot be decided"
+  },
+  "game": {
+   "claim": "transfer",
+   "does": "uses the places to win a game"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "answers a claim with a reason"
+  }
+ },
+ "errors": {
+  "misses-equal": {
+   "looks": "puts < or > between equal numbers",
+   "suggests": "may expect a larger one every time",
+   "next": "compare place by place: does any differ?"
+  },
+  "calls-them-equal": {
+   "looks": "says that different numbers are equal",
+   "suggests": "may see the same digits or the same hundreds and stop",
+   "next": "compare every place from the left"
+  },
+  "sign-the-other-way": {
+   "looks": "has the sign the wrong way round",
+   "suggests": "may mix up the sign or the numbers",
+   "next": "ask: which number is larger? then: where is the wide end?"
+  },
+  "looks-too-far-left": {
+   "looks": "names a place where both are the same",
+   "suggests": "may stop at the first place without comparing",
+   "next": "read both digits in that place aloud: do they differ?"
+  },
+  "looks-too-far-right": {
+   "looks": "names a later place, though an earlier one differs already",
+   "suggests": "may think that every digit has to be compared",
+   "next": "start at the left: which is the first place that differs?"
+  },
+  "sees-a-difference-that-is-not-there": {
+   "looks": "names a place although both numbers are equal",
+   "suggests": "may not expect equal numbers",
+   "next": "write them one under the other"
+  },
+  "decides-too-soon": {
+   "looks": "picks one although either could be larger",
+   "suggests": "may fill the hidden place with a digit in mind",
+   "next": "put the smallest digit and then the largest into each hidden place: does the answer change?"
+  },
+  "picks-the-smaller-one": {
+   "looks": "picks the smaller number",
+   "suggests": "may go by a digit further right, or by the largest digit in sight",
+   "next": "write both one under the other and begin at the hundreds"
+  },
+  "thinks-every-digit-is-needed": {
+   "looks": "says that one cannot tell, though one can",
+   "suggests": "may think that hidden digits always matter",
+   "next": "put the smallest digit and then the largest into each hidden place: does the answer change?"
+  }
+ },
+ "lines": {
+  "place": "What tells you which one is larger?",
+  "place.n01": "the hundreds differ, 8 and 9, so 930 is more",
+  "place.n02": "the hundreds differ, 4 and 3, so 446 is more",
+  "place.n03": "the hundreds are the same; the tens differ, 4 and 3, so 542 is more",
+  "place.n04": "every place is the same: 471 = 471",
+  "place.n05": "the hundreds are the same and the tens are the same; the ones differ, 5 and 8, so 728 is more",
+  "place.n06": "the hundreds differ, 5 and 4, so 515 is more",
+  "place.n07": "the hundreds are the same; the tens differ, 4 and 2, so 441 is more",
+  "place.n08": "the hundreds are the same; the tens differ, 3 and 0, so 931 is more",
+  "place.n09": "the hundreds are the same and the tens are the same; the ones differ, 4 and 7, so 797 is more",
+  "place.n10": "every place is the same: 828 = 828",
+  "place.n11": "the hundreds are the same and the tens are the same; the ones differ, 0 and 1, so 131 is more",
+  "place.n12": "the hundreds differ, 4 and 1, so 408 is more",
+  "place.n13": "the hundreds differ, 6 and 5, so 607 is more",
+  "place.n14": "the hundreds differ, 9 and 7, so 940 is more",
+  "place.n15": "every place is the same: 456 = 456",
+  "place.n16": "the hundreds differ, 7 and 9, so 949 is more",
+  "place.n17": "the hundreds are the same; the tens differ, 6 and 4, so 661 is more",
+  "place.n18": "the hundreds are the same and the tens are the same; the ones differ, 1 and 5, so 865 is more",
+  "place.n19": "the hundreds are the same; the tens differ, 8 and 4, so 888 is more",
+  "place.n20": "every place is the same: 498 = 498",
+  "place.n21": "the hundreds are the same and the tens are the same; the ones differ, 8 and 4, so 668 is more",
+  "place.n22": "the hundreds are the same; the tens differ, 6 and 3, so 460 is more",
+  "place.n23": "every place is the same: 385 = 385",
+  "place.n24": "the hundreds are the same; the tens differ, 8 and 7, so 887 is more",
+  "place.n25": "every place is the same: 319 = 319",
+  "place.n26": "every place is the same: 251 = 251",
+  "place.n27": "the hundreds are the same and the tens are the same; the ones differ, 8 and 4, so 308 is more",
+  "place.n28": "every place is the same: 322 = 322",
+  "place.n29": "the hundreds are the same; the tens differ, 8 and 5, so 184 is more",
+  "place.n30": "the hundreds are the same and the tens are the same; the ones differ, 0 and 2, so 772 is more",
+  "place.n31": "the hundreds are the same and the tens are the same; the ones differ, 7 and 8, so 428 is more",
+  "place.n32": "the hundreds are the same; the tens differ, 1 and 5, so 358 is more",
+  "place.n33": "the hundreds are the same; the tens differ, 2 and 0, so 620 is more",
+  "place.n34": "the hundreds are the same and the tens are the same; the ones differ, 7 and 8, so 168 is more",
+  "place.n35": "the hundreds differ, 2 and 3, so 329 is more",
+  "place.n36": "the hundreds are the same; the tens differ, 1 and 3, so 434 is more",
+  "place.n37": "the hundreds are the same and the tens are the same; the ones differ, 3 and 5, so 545 is more",
+  "place.n38": "the hundreds differ, 1 and 5, so 541 is more",
+  "place.n39": "every place is the same: 358 = 358",
+  "place.n40": "every place is the same: 582 = 582",
+  "place.n41": "the hundreds are the same and the tens are the same; the ones differ, 9 and 5, so 789 is more",
+  "place.n42": "the hundreds are the same and the tens are the same; the ones differ, 9 and 7, so 459 is more",
+  "place.n43": "the hundreds are the same; the tens differ, 3 and 7, so 275 is more",
+  "place.n44": "the hundreds differ, 1 and 3, so 306 is more",
+  "place.n45": "every place is the same: 329 = 329",
+  "place.n46": "every place is the same: 487 = 487",
+  "place.n47": "the hundreds differ, 1 and 5, so 553 is more",
+  "place.n48": "the hundreds differ, 6 and 2, so 642 is more",
+  "hidden": "Each box hides one digit. Can you tell which is larger?",
+  "hidden.n01": "49▢ is from 490 to 499: all of these are more than 355",
+  "hidden.n02": "75▢ is from 750 to 759: all of these are less than 796",
+  "hidden.n03": "67▢ is from 670 to 679, 64▢ is from 640 to 649: the first is larger every time",
+  "hidden.n04": "50▢ is from 500 to 509: all of these are less than 559",
+  "hidden.n05": "62▢ is from 620 to 629: all of these are more than 606",
+  "hidden.n06": "7▢▢ is from 700 to 799, 7▢8 is from 708 to 798: either one can be larger",
+  "hidden.n07": "28▢ is from 280 to 289: all of these are more than 212",
+  "hidden.n08": "75▢ is from 750 to 759: all of these are less than 790",
+  "hidden.n09": "67▢ is from 670 to 679: all of these are less than 686",
+  "hidden.n10": "3▢1 is from 301 to 391: all of these are more than 262",
+  "hidden.n11": "49▢ is from 490 to 499: all of these are less than 583",
+  "hidden.n12": "Both are from 190 to 199: either one can be larger",
+  "hidden.n13": "69▢ is from 690 to 699, 6▢▢ is from 600 to 699: either one can be larger",
+  "hidden.n14": "1▢6 is from 106 to 196: all of these are less than 554",
+  "hidden.n15": "52▢ is from 520 to 529: all of these are less than 533",
+  "hidden.n16": "1▢▢ is from 100 to 199: some of these are less than 162, some are more",
+  "hidden.n17": "3▢5 is from 305 to 395: all of these are more than 298",
+  "hidden.n18": "8▢▢ is from 800 to 899, 39▢ is from 390 to 399: the first is larger every time",
+  "hidden.n19": "6▢3 is from 603 to 693: all of these are more than 408",
+  "hidden.n20": "65▢ is from 650 to 659: all of these are more than 581",
+  "hidden.n21": "5▢▢ is from 500 to 599: some of these are less than 561, some are more",
+  "hidden.n22": "1▢6 is from 106 to 196: all of these are less than 599",
+  "hidden.n23": "33▢ is from 330 to 339: all of these are less than 364",
+  "hidden.n24": "37▢ is from 370 to 379: all of these are less than 388",
+  "hidden.n25": "▢0▢ is from 100 to 909, 9▢7 is from 907 to 997: either one can be larger",
+  "hidden.n26": "Both are from 700 to 799: either one can be larger",
+  "hidden.n27": "▢7▢ is from 170 to 979, 6▢4 is from 604 to 694: either one can be larger",
+  "hidden.n28": "44▢ is from 440 to 449: all of these are more than 406",
+  "hidden.n29": "37▢ is from 370 to 379: all of these are less than 642",
+  "hidden.n30": "42▢ is from 420 to 429: all of these are less than 499",
+  "hidden.n31": "98▢ is from 980 to 989: all of these are more than 957",
+  "hidden.n32": "8▢▢ is from 800 to 899: some of these are less than 891, some are more",
+  "hidden.n33": "8▢8 is from 808 to 898: some of these are less than 836, some are more",
+  "hidden.n34": "7▢▢ is from 700 to 799: some of these are less than 719, some are more",
+  "hidden.n35": "Both are from 720 to 729: either one can be larger",
+  "hidden.n36": "4▢9 is from 409 to 499, ▢65 is from 165 to 965: either one can be larger",
+  "hidden.n37": "69▢ is from 690 to 699, 8▢▢ is from 800 to 899: the second is larger every time",
+  "hidden.n38": "31▢ is from 310 to 319: all of these are less than 335",
+  "hidden.n39": "5▢▢ is from 500 to 599: all of these are more than 406",
+  "hidden.n40": "52▢ is from 520 to 529: all of these are more than 117",
+  "hidden.n41": "69▢ is from 690 to 699: all of these are less than 899",
+  "hidden.n42": "46▢ is from 460 to 469: all of these are less than 493",
+  "hidden.n43": "3▢9 is from 309 to 399: all of these are more than 304",
+  "hidden.n44": "Both are from 300 to 399: either one can be larger",
+  "hidden.n45": "8▢▢ is from 800 to 899, ▢5▢ is from 150 to 959: either one can be larger"
+ },
+ "tasks": [
+  {
+   "id": "which-sign",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "compareSign",
+   "params": {
+    "size": [
+     2,
+     3
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-place-decides",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "place",
+    "groups": {
+     "h": "the hundreds",
+     "t": "the tens",
+     "o": "the ones",
+     "n": "nothing: they are equal"
+    },
+    "items": [
+     {
+      "t": "881 and 930",
+      "g": "h",
+      "e": {
+       "t": "looks-too-far-right",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "446 and 342",
+      "g": "h",
+      "e": {
+       "t": "looks-too-far-right",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "542 and 531",
+      "g": "t",
+      "e": {
+       "h": "looks-too-far-left",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "471 and 471",
+      "g": "n",
+      "e": {
+       "h": "sees-a-difference-that-is-not-there",
+       "t": "sees-a-difference-that-is-not-there",
+       "o": "sees-a-difference-that-is-not-there"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "725 and 728",
+      "g": "o",
+      "e": {
+       "h": "looks-too-far-left",
+       "t": "looks-too-far-left",
+       "n": "calls-them-equal"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "515 and 493",
+      "g": "h",
+      "e": {
+       "t": "looks-too-far-right",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "441 and 426",
+      "g": "t",
+      "e": {
+       "h": "looks-too-far-left",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "931 and 902",
+      "g": "t",
+      "e": {
+       "h": "looks-too-far-left",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "794 and 797",
+      "g": "o",
+      "e": {
+       "h": "looks-too-far-left",
+       "t": "looks-too-far-left",
+       "n": "calls-them-equal"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "828 and 828",
+      "g": "n",
+      "e": {
+       "h": "sees-a-difference-that-is-not-there",
+       "t": "sees-a-difference-that-is-not-there",
+       "o": "sees-a-difference-that-is-not-there"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "130 and 131",
+      "g": "o",
+      "e": {
+       "h": "looks-too-far-left",
+       "t": "looks-too-far-left",
+       "n": "calls-them-equal"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "408 and 108",
+      "g": "h",
+      "e": {
+       "t": "looks-too-far-right",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "607 and 512",
+      "g": "h",
+      "e": {
+       "t": "looks-too-far-right",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "940 and 752",
+      "g": "h",
+      "e": {
+       "t": "looks-too-far-right",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "456 and 456",
+      "g": "n",
+      "e": {
+       "h": "sees-a-difference-that-is-not-there",
+       "t": "sees-a-difference-that-is-not-there",
+       "o": "sees-a-difference-that-is-not-there"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "767 and 949",
+      "g": "h",
+      "e": {
+       "t": "looks-too-far-right",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "661 and 640",
+      "g": "t",
+      "e": {
+       "h": "looks-too-far-left",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "861 and 865",
+      "g": "o",
+      "e": {
+       "h": "looks-too-far-left",
+       "t": "looks-too-far-left",
+       "n": "calls-them-equal"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "888 and 849",
+      "g": "t",
+      "e": {
+       "h": "looks-too-far-left",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "498 and 498",
+      "g": "n",
+      "e": {
+       "h": "sees-a-difference-that-is-not-there",
+       "t": "sees-a-difference-that-is-not-there",
+       "o": "sees-a-difference-that-is-not-there"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "668 and 664",
+      "g": "o",
+      "e": {
+       "h": "looks-too-far-left",
+       "t": "looks-too-far-left",
+       "n": "calls-them-equal"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "460 and 436",
+      "g": "t",
+      "e": {
+       "h": "looks-too-far-left",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "385 and 385",
+      "g": "n",
+      "e": {
+       "h": "sees-a-difference-that-is-not-there",
+       "t": "sees-a-difference-that-is-not-there",
+       "o": "sees-a-difference-that-is-not-there"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "887 and 875",
+      "g": "t",
+      "e": {
+       "h": "looks-too-far-left",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "319 and 319",
+      "g": "n",
+      "e": {
+       "h": "sees-a-difference-that-is-not-there",
+       "t": "sees-a-difference-that-is-not-there",
+       "o": "sees-a-difference-that-is-not-there"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "251 and 251",
+      "g": "n",
+      "e": {
+       "h": "sees-a-difference-that-is-not-there",
+       "t": "sees-a-difference-that-is-not-there",
+       "o": "sees-a-difference-that-is-not-there"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "308 and 304",
+      "g": "o",
+      "e": {
+       "h": "looks-too-far-left",
+       "t": "looks-too-far-left",
+       "n": "calls-them-equal"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "322 and 322",
+      "g": "n",
+      "e": {
+       "h": "sees-a-difference-that-is-not-there",
+       "t": "sees-a-difference-that-is-not-there",
+       "o": "sees-a-difference-that-is-not-there"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "184 and 158",
+      "g": "t",
+      "e": {
+       "h": "looks-too-far-left",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "770 and 772",
+      "g": "o",
+      "e": {
+       "h": "looks-too-far-left",
+       "t": "looks-too-far-left",
+       "n": "calls-them-equal"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "427 and 428",
+      "g": "o",
+      "e": {
+       "h": "looks-too-far-left",
+       "t": "looks-too-far-left",
+       "n": "calls-them-equal"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "310 and 358",
+      "g": "t",
+      "e": {
+       "h": "looks-too-far-left",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "620 and 601",
+      "g": "t",
+      "e": {
+       "h": "looks-too-far-left",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "167 and 168",
+      "g": "o",
+      "e": {
+       "h": "looks-too-far-left",
+       "t": "looks-too-far-left",
+       "n": "calls-them-equal"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "247 and 329",
+      "g": "h",
+      "e": {
+       "t": "looks-too-far-right",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "415 and 434",
+      "g": "t",
+      "e": {
+       "h": "looks-too-far-left",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n36"
+     },
+     {
+      "t": "543 and 545",
+      "g": "o",
+      "e": {
+       "h": "looks-too-far-left",
+       "t": "looks-too-far-left",
+       "n": "calls-them-equal"
+      },
+      "w": "n37"
+     },
+     {
+      "t": "182 and 541",
+      "g": "h",
+      "e": {
+       "t": "looks-too-far-right",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n38"
+     },
+     {
+      "t": "358 and 358",
+      "g": "n",
+      "e": {
+       "h": "sees-a-difference-that-is-not-there",
+       "t": "sees-a-difference-that-is-not-there",
+       "o": "sees-a-difference-that-is-not-there"
+      },
+      "w": "n39"
+     },
+     {
+      "t": "582 and 582",
+      "g": "n",
+      "e": {
+       "h": "sees-a-difference-that-is-not-there",
+       "t": "sees-a-difference-that-is-not-there",
+       "o": "sees-a-difference-that-is-not-there"
+      },
+      "w": "n40"
+     },
+     {
+      "t": "789 and 785",
+      "g": "o",
+      "e": {
+       "h": "looks-too-far-left",
+       "t": "looks-too-far-left",
+       "n": "calls-them-equal"
+      },
+      "w": "n41"
+     },
+     {
+      "t": "459 and 457",
+      "g": "o",
+      "e": {
+       "h": "looks-too-far-left",
+       "t": "looks-too-far-left",
+       "n": "calls-them-equal"
+      },
+      "w": "n42"
+     },
+     {
+      "t": "239 and 275",
+      "g": "t",
+      "e": {
+       "h": "looks-too-far-left",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n43"
+     },
+     {
+      "t": "179 and 306",
+      "g": "h",
+      "e": {
+       "t": "looks-too-far-right",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n44"
+     },
+     {
+      "t": "329 and 329",
+      "g": "n",
+      "e": {
+       "h": "sees-a-difference-that-is-not-there",
+       "t": "sees-a-difference-that-is-not-there",
+       "o": "sees-a-difference-that-is-not-there"
+      },
+      "w": "n45"
+     },
+     {
+      "t": "487 and 487",
+      "g": "n",
+      "e": {
+       "h": "sees-a-difference-that-is-not-there",
+       "t": "sees-a-difference-that-is-not-there",
+       "o": "sees-a-difference-that-is-not-there"
+      },
+      "w": "n46"
+     },
+     {
+      "t": "194 and 553",
+      "g": "h",
+      "e": {
+       "t": "looks-too-far-right",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n47"
+     },
+     {
+      "t": "642 and 206",
+      "g": "h",
+      "e": {
+       "t": "looks-too-far-right",
+       "o": "looks-too-far-right",
+       "n": "calls-them-equal"
+      },
+      "w": "n48"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "some-digits-are-hidden",
+   "can": "hidden",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "hidden",
+    "groups": {
+     "first": "the first is larger",
+     "second": "the second is larger",
+     "open": "you cannot tell yet"
+    },
+    "items": [
+     {
+      "t": "First: 49▢. Second: 355.",
+      "g": "first",
+      "e": {
+       "second": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "First: 796. Second: 75▢.",
+      "g": "first",
+      "e": {
+       "second": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "First: 67▢. Second: 64▢.",
+      "g": "first",
+      "e": {
+       "second": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "First: 559. Second: 50▢.",
+      "g": "first",
+      "e": {
+       "second": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "First: 606. Second: 62▢.",
+      "g": "second",
+      "e": {
+       "first": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "First: 7▢▢. Second: 7▢8.",
+      "g": "open",
+      "e": {
+       "first": "decides-too-soon",
+       "second": "decides-too-soon"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "First: 212. Second: 28▢.",
+      "g": "second",
+      "e": {
+       "first": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "First: 790. Second: 75▢.",
+      "g": "first",
+      "e": {
+       "second": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "First: 686. Second: 67▢.",
+      "g": "first",
+      "e": {
+       "second": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "First: 262. Second: 3▢1.",
+      "g": "second",
+      "e": {
+       "first": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "First: 49▢. Second: 583.",
+      "g": "second",
+      "e": {
+       "first": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "First: 19▢. Second: 19▢.",
+      "g": "open",
+      "e": {
+       "first": "decides-too-soon",
+       "second": "decides-too-soon"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "First: 69▢. Second: 6▢▢.",
+      "g": "open",
+      "e": {
+       "first": "decides-too-soon",
+       "second": "decides-too-soon"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "First: 554. Second: 1▢6.",
+      "g": "first",
+      "e": {
+       "second": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "First: 52▢. Second: 533.",
+      "g": "second",
+      "e": {
+       "first": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "First: 1▢▢. Second: 162.",
+      "g": "open",
+      "e": {
+       "first": "decides-too-soon",
+       "second": "decides-too-soon"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "First: 3▢5. Second: 298.",
+      "g": "first",
+      "e": {
+       "second": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "First: 8▢▢. Second: 39▢.",
+      "g": "first",
+      "e": {
+       "second": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "First: 6▢3. Second: 408.",
+      "g": "first",
+      "e": {
+       "second": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "First: 581. Second: 65▢.",
+      "g": "second",
+      "e": {
+       "first": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "First: 561. Second: 5▢▢.",
+      "g": "open",
+      "e": {
+       "first": "decides-too-soon",
+       "second": "decides-too-soon"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "First: 599. Second: 1▢6.",
+      "g": "first",
+      "e": {
+       "second": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "First: 33▢. Second: 364.",
+      "g": "second",
+      "e": {
+       "first": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "First: 37▢. Second: 388.",
+      "g": "second",
+      "e": {
+       "first": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "First: ▢0▢. Second: 9▢7.",
+      "g": "open",
+      "e": {
+       "first": "decides-too-soon",
+       "second": "decides-too-soon"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "First: 7▢▢. Second: 7▢▢.",
+      "g": "open",
+      "e": {
+       "first": "decides-too-soon",
+       "second": "decides-too-soon"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "First: ▢7▢. Second: 6▢4.",
+      "g": "open",
+      "e": {
+       "first": "decides-too-soon",
+       "second": "decides-too-soon"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "First: 406. Second: 44▢.",
+      "g": "second",
+      "e": {
+       "first": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "First: 37▢. Second: 642.",
+      "g": "second",
+      "e": {
+       "first": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "First: 499. Second: 42▢.",
+      "g": "first",
+      "e": {
+       "second": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "First: 957. Second: 98▢.",
+      "g": "second",
+      "e": {
+       "first": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "First: 891. Second: 8▢▢.",
+      "g": "open",
+      "e": {
+       "first": "decides-too-soon",
+       "second": "decides-too-soon"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "First: 836. Second: 8▢8.",
+      "g": "open",
+      "e": {
+       "first": "decides-too-soon",
+       "second": "decides-too-soon"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "First: 719. Second: 7▢▢.",
+      "g": "open",
+      "e": {
+       "first": "decides-too-soon",
+       "second": "decides-too-soon"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "First: 72▢. Second: 72▢.",
+      "g": "open",
+      "e": {
+       "first": "decides-too-soon",
+       "second": "decides-too-soon"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "First: 4▢9. Second: ▢65.",
+      "g": "open",
+      "e": {
+       "first": "decides-too-soon",
+       "second": "decides-too-soon"
+      },
+      "w": "n36"
+     },
+     {
+      "t": "First: 69▢. Second: 8▢▢.",
+      "g": "second",
+      "e": {
+       "first": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n37"
+     },
+     {
+      "t": "First: 31▢. Second: 335.",
+      "g": "second",
+      "e": {
+       "first": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n38"
+     },
+     {
+      "t": "First: 5▢▢. Second: 406.",
+      "g": "first",
+      "e": {
+       "second": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n39"
+     },
+     {
+      "t": "First: 117. Second: 52▢.",
+      "g": "second",
+      "e": {
+       "first": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n40"
+     },
+     {
+      "t": "First: 69▢. Second: 899.",
+      "g": "second",
+      "e": {
+       "first": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n41"
+     },
+     {
+      "t": "First: 493. Second: 46▢.",
+      "g": "first",
+      "e": {
+       "second": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n42"
+     },
+     {
+      "t": "First: 3▢9. Second: 304.",
+      "g": "first",
+      "e": {
+       "second": "picks-the-smaller-one",
+       "open": "thinks-every-digit-is-needed"
+      },
+      "w": "n43"
+     },
+     {
+      "t": "First: 3▢▢. Second: 3▢▢.",
+      "g": "open",
+      "e": {
+       "first": "decides-too-soon",
+       "second": "decides-too-soon"
+      },
+      "w": "n44"
+     },
+     {
+      "t": "First: 8▢▢. Second: ▢5▢.",
+      "g": "open",
+      "e": {
+       "first": "decides-too-soon",
+       "second": "decides-too-soon"
+      },
+      "w": "n45"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "three-boxes-each",
+   "can": "game",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "the largest number wins",
+      "b": "a large digit goes into the hundreds, a small one into the ones, a middle one such as 5 into the tens",
+      "q": "you draw a 5 first: where does it go?"
+     },
+     {
+      "r": "the smallest number wins; 0 may not stand in front; if only the front box is free and the 0 comes, turn over another card",
+      "b": "a small digit goes into the hundreds, a large one into the ones, the 0 into the tens",
+      "q": "you draw a 0 first: where does it go?"
+     },
+     {
+      "r": "the number nearest to 500 wins",
+      "b": "4 or 5 goes into the hundreds; after a 4 you want a 9 in the tens, after a 5 a 0; 489 is nearer, 11 away, 520 is 20 away",
+      "q": "which is nearer to 500: 489 or 520?"
+     }
+    ]
+   },
+   "materials": "ten small paper cards with the digits 0 to 9, a line under each to show which way up | paper and pencil",
+   "setup": "each of you draws three boxes in a row for hundreds, tens and ones | cards face down | the rule: {r}",
+   "ask": "turn over one card; each writes the digit into one of the own boxes, before the next card is turned; no changing later | after three cards read both numbers aloud and compare | play three rounds | ask: where did you put a large digit, where a small one? why? | ask: {q} | a good plan: {b}",
+   "watch": [
+    {
+     "see": "thinks about which digits may still come",
+     "means": "plans with places and chances",
+     "next": "ask: would you do the same with the last card?"
+    },
+    {
+     "see": "fills the boxes from left to right",
+     "means": "may not see that the hundreds count most",
+     "next": "ask: which box would you give away last?"
+    },
+    {
+     "see": "gets the same number as you",
+     "means": "both wrote the same digits in the same places: a tie",
+     "next": "write the equals sign between them"
+    },
+    {
+     "see": "is sad about bad luck",
+     "means": "the cards decide part of it",
+     "next": "say: the plan is what counts; which choice was a good one?"
+    }
+   ],
+   "safety": "paper cards: small pieces: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  },
+  {
+   "id": "answer-the-claim",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "299 is more than 301, because 9 is more than 0 and more than 1",
+      "a": "301 is more: 299 is the largest number with 2 hundreds, and 301 has 3",
+      "g": "9 tens and 9 ones are 99, not yet a hundred",
+      "q": "what is one more than 299?",
+      "z": "300"
+     },
+     {
+      "c": "98 is more than 120, because 9 is more than 1",
+      "a": "120 is more: 98 has no hundred at all",
+      "g": "the 9 counts tens, the 1 counts a hundred",
+      "q": "how many tens are in 120?",
+      "z": "12: ten in the hundred and 2 more"
+     },
+     {
+      "c": "406 and 460 are equal, because they have the same digits",
+      "a": "460 is more: it has 6 tens, 406 has none",
+      "g": "the same digits in other places make another number",
+      "q": "how much more is 460?",
+      "z": "54"
+     },
+     {
+      "c": "572 is more than 568, because 7 is more than 6; and I did not look at the ones",
+      "a": "right, and the ones are not needed",
+      "g": "the hundreds are the same, the tens decide",
+      "q": "when would you need the ones?",
+      "z": "when the hundreds and the tens are the same"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read out: somebody says: {c}",
+   "ask": "ask: is that right? what do you say to this person? | child explains it with a drawing, blocks or a number line | answer: {a} | the reason: {g} | then ask: {q} | answer: {z}",
+   "watch": [
+    {
+     "see": "gives a reason with hundreds and tens",
+     "means": "may know why the left place decides",
+     "next": "ask: does it work the same way with four digits?"
+    },
+    {
+     "see": "gives the rule only: start at the left",
+     "means": "knows what to do, perhaps not why",
+     "next": "ask: why not at the right?"
+    },
+    {
+     "see": "agrees with every claim",
+     "means": "may trust what sounds sure",
+     "next": "say: draw both numbers with squares and strips"
+    },
+    {
+     "see": "says no to every claim",
+     "means": "may expect a slip each time",
+     "next": "ask: what is right in it?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "three or more numbers": "comparing-ordering-three-digit-numbers-2nd",
+  "two-digit rules": "comparing-two-digit-numbers-2nd-grade"
+ },
+ "sources": [
+  "https://www.oise.utoronto.ca/robertson/blog/using-clinical-interviews-uncover-students-place-value-misconceptions-2022-08-29",
+  "https://www.thecorestandards.org/Math/Content/2/NBT/ (opened 2026-12-25)",
+  "https://im.kendallhunt.com/K5/teachers/grade-2/unit-5/lesson-12/lesson.html"
+ ]
+}

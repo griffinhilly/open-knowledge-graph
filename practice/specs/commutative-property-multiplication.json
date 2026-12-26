@@ -1,0 +1,540 @@
+{
+ "topic": "commutative-property-multiplication",
+ "understand": {
+  "swap": "in × the two numbers may change places; the product stays",
+  "balance": "= means that both sides are the same amount, not that an answer comes next",
+  "use": "turn a fact round when the other way is easier for you",
+  "see": "the same dots, seen from another side"
+ },
+ "can": {
+  "gap": {
+   "claim": "recognize",
+   "does": "finds the missing number in a swapped equation"
+  },
+  "use": {
+   "claim": "produce",
+   "does": "works out products in whichever order is easier"
+  },
+  "see": {
+   "claim": "explain",
+   "does": "shows from two seats why the product stays"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses the easier way round"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "gives the sum of the two numbers, so 3 × 6 is 9",
+   "suggests": "may add the numbers in sight",
+   "next": "draw 3 rows with 6 dots in each; is that 9 dots?"
+  },
+  "multiplies-one-part-only": {
+   "looks": "multiplies only the tens or only the ones, so 12 × 3 is 32 or 16",
+   "suggests": "may lose a part of the larger number",
+   "next": "draw 3 rows: ten dots and 2 dots in each; which dots were left out?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few, so 3 × 8 is 32 or 16",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the total so far after each group, then count the groups"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses one that has little to do with the question",
+   "suggests": "may guess",
+   "next": "draw it with dots, then look again"
+  },
+  "mixes-up-near-ones": {
+   "looks": "writes the number that stands there already, or the product",
+   "suggests": "may read = as here comes the answer",
+   "next": "cover the right side; what must it be worth?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "both-sides-the-same",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "gap",
+    "pairs": [
+     {
+      "q": "6 × 9 = 9 × ?",
+      "a": "6",
+      "near": [
+       "9",
+       "54"
+      ]
+     },
+     {
+      "q": "? × 6 = 6 × 9",
+      "a": "9",
+      "near": [
+       "6",
+       "54"
+      ]
+     },
+     {
+      "q": "6 × 9 = ? × 1",
+      "a": "54",
+      "near": [
+       "6",
+       "9"
+      ],
+      "w": "one"
+     },
+     {
+      "q": "17 × 4 = 4 × ?",
+      "a": "17",
+      "near": [
+       "4",
+       "68"
+      ]
+     },
+     {
+      "q": "? × 17 = 17 × 4",
+      "a": "4",
+      "near": [
+       "17",
+       "68"
+      ]
+     },
+     {
+      "q": "17 × 4 = ? × 1",
+      "a": "68",
+      "near": [
+       "17",
+       "4"
+      ],
+      "w": "one"
+     },
+     {
+      "q": "3 × 8 = 8 × ?",
+      "a": "3",
+      "near": [
+       "8",
+       "24"
+      ]
+     },
+     {
+      "q": "? × 3 = 3 × 8",
+      "a": "8",
+      "near": [
+       "3",
+       "24"
+      ]
+     },
+     {
+      "q": "3 × 8 = ? × 1",
+      "a": "24",
+      "near": [
+       "3",
+       "8"
+      ],
+      "w": "one"
+     },
+     {
+      "q": "25 × 6 = 6 × ?",
+      "a": "25",
+      "near": [
+       "6",
+       "150"
+      ]
+     },
+     {
+      "q": "? × 25 = 25 × 6",
+      "a": "6",
+      "near": [
+       "25",
+       "150"
+      ]
+     },
+     {
+      "q": "25 × 6 = ? × 1",
+      "a": "150",
+      "near": [
+       "25",
+       "6"
+      ],
+      "w": "one"
+     },
+     {
+      "q": "7 × 12 = 12 × ?",
+      "a": "7",
+      "near": [
+       "12",
+       "84"
+      ]
+     },
+     {
+      "q": "? × 7 = 7 × 12",
+      "a": "12",
+      "near": [
+       "7",
+       "84"
+      ]
+     },
+     {
+      "q": "7 × 12 = ? × 1",
+      "a": "84",
+      "near": [
+       "7",
+       "12"
+      ],
+      "w": "one"
+     },
+     {
+      "q": "5 × 14 = 14 × ?",
+      "a": "5",
+      "near": [
+       "14",
+       "70"
+      ]
+     },
+     {
+      "q": "? × 5 = 5 × 14",
+      "a": "14",
+      "near": [
+       "5",
+       "70"
+      ]
+     },
+     {
+      "q": "5 × 14 = ? × 1",
+      "a": "70",
+      "near": [
+       "5",
+       "14"
+      ],
+      "w": "one"
+     },
+     {
+      "q": "9 × 13 = 13 × ?",
+      "a": "9",
+      "near": [
+       "13",
+       "117"
+      ]
+     },
+     {
+      "q": "? × 9 = 9 × 13",
+      "a": "13",
+      "near": [
+       "9",
+       "117"
+      ]
+     },
+     {
+      "q": "9 × 13 = ? × 1",
+      "a": "117",
+      "near": [
+       "9",
+       "13"
+      ],
+      "w": "one"
+     },
+     {
+      "q": "8 × 11 = 11 × ?",
+      "a": "8",
+      "near": [
+       "11",
+       "88"
+      ]
+     },
+     {
+      "q": "? × 8 = 8 × 11",
+      "a": "11",
+      "near": [
+       "8",
+       "88"
+      ]
+     },
+     {
+      "q": "8 × 11 = ? × 1",
+      "a": "88",
+      "near": [
+       "8",
+       "11"
+      ],
+      "w": "one"
+     },
+     {
+      "q": "2 × 35 = 35 × ?",
+      "a": "2",
+      "near": [
+       "35",
+       "70"
+      ]
+     },
+     {
+      "q": "? × 2 = 2 × 35",
+      "a": "35",
+      "near": [
+       "2",
+       "70"
+      ]
+     },
+     {
+      "q": "2 × 35 = ? × 1",
+      "a": "70",
+      "near": [
+       "2",
+       "35"
+      ],
+      "w": "one"
+     },
+     {
+      "q": "7 × 15 = 15 × ?",
+      "a": "7",
+      "near": [
+       "15",
+       "105"
+      ]
+     },
+     {
+      "q": "? × 7 = 7 × 15",
+      "a": "15",
+      "near": [
+       "7",
+       "105"
+      ]
+     },
+     {
+      "q": "7 × 15 = ? × 1",
+      "a": "105",
+      "near": [
+       "7",
+       "15"
+      ],
+      "w": "one"
+     },
+     {
+      "q": "4 × 23 = 23 × ?",
+      "a": "4",
+      "near": [
+       "23",
+       "92"
+      ]
+     },
+     {
+      "q": "? × 4 = 4 × 23",
+      "a": "23",
+      "near": [
+       "4",
+       "92"
+      ]
+     },
+     {
+      "q": "4 × 23 = ? × 1",
+      "a": "92",
+      "near": [
+       "4",
+       "23"
+      ],
+      "w": "one"
+     },
+     {
+      "q": "3 × 16 = 16 × ?",
+      "a": "3",
+      "near": [
+       "16",
+       "48"
+      ]
+     },
+     {
+      "q": "? × 3 = 3 × 16",
+      "a": "16",
+      "near": [
+       "3",
+       "48"
+      ]
+     },
+     {
+      "q": "3 × 16 = ? × 1",
+      "a": "48",
+      "near": [
+       "3",
+       "16"
+      ],
+      "w": "one"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "turn-it-if-it-helps",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     11,
+     16
+    ],
+    "b": [
+     2,
+     5
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-seats-at-one-corner",
+   "can": "see",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": 2,
+      "c": 6,
+      "ans": "one sees 2 rows of 6, the other 6 rows of 2; 12 dots for both"
+     },
+     {
+      "r": 3,
+      "c": 5,
+      "ans": "one sees 3 rows of 5, the other 5 rows of 3; 15 dots for both"
+     },
+     {
+      "r": 4,
+      "c": 7,
+      "ans": "one sees 4 rows of 7, the other 7 rows of 4; 28 dots for both"
+     },
+     {
+      "r": 3,
+      "c": 8,
+      "ans": "one sees 3 rows of 8, the other 8 rows of 3; 24 dots for both"
+     },
+     {
+      "r": 2,
+      "c": 9,
+      "ans": "one sees 2 rows of 9, the other 9 rows of 2; 18 dots for both"
+     }
+    ]
+   },
+   "materials": "paper | pencil | a table with a corner",
+   "setup": "you sit on one side of the table, your child on the next side, around the corner | between you lies a sheet with {r} rows of {c} dots, straight for you",
+   "ask": "say: write down with × what you see from your seat, rows first; I do it too | show both | ask: who is right? how can both be right? | then change seats and look again | answer: {ans} | nobody touched a dot",
+   "watch": [
+    {
+     "see": "says that both are right and why",
+     "means": "may see that the order depends on where you look from",
+     "next": "ask: is there a sheet where both write the same? for example 4 rows of 4"
+    },
+    {
+     "see": "says that one of you is wrong",
+     "means": "may think that there is one right way to look",
+     "next": "change seats and read again"
+    },
+    {
+     "see": "writes both facts at once",
+     "means": "may see rows and columns together",
+     "next": "ask: which one belongs to your seat?"
+    },
+    {
+     "see": "writes the number in a row first",
+     "means": "fine | another way of writing",
+     "next": "agree on rows first, then compare"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-easier-way-round",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "9 × 2",
+      "a": 9,
+      "b": 2,
+      "t": 18,
+      "w": "nine 2s: 2, 4, 6 and so on, or two 9s: 9 + 9"
+     },
+     {
+      "f": "3 × 12",
+      "a": 3,
+      "b": 12,
+      "t": 36,
+      "w": "three 12s: 12 + 12 + 12, or twelve 3s"
+     },
+     {
+      "f": "20 × 4",
+      "a": 20,
+      "b": 4,
+      "t": 80,
+      "w": "twenty 4s, or four 20s: 20 + 20 + 20 + 20"
+     },
+     {
+      "f": "8 × 5",
+      "a": 8,
+      "b": 5,
+      "t": 40,
+      "w": "eight 5s: 5, 10, 15 and so on, or five 8s"
+     },
+     {
+      "f": "50 × 3",
+      "a": 50,
+      "b": 3,
+      "t": 150,
+      "w": "fifty 3s, or three 50s: 50 + 50 + 50"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {f}",
+   "ask": "say: you can add up {b} again and again, or you can add up {a} again and again | ask before working it out: which one would you rather do? why? | do it | ask: why may you choose? | answer: {t} | {w}",
+   "watch": [
+    {
+     "see": "chooses with a reason: fewer steps, or friendlier numbers",
+     "means": "may use the swap as a tool",
+     "next": "ask: when does it make no difference?"
+    },
+    {
+     "see": "always starts with the first number",
+     "means": "may not trust the swap yet",
+     "next": "do both and compare the last number"
+    },
+    {
+     "see": "likes the way with more steps because those jumps are easy",
+     "means": "a good reason too",
+     "next": "ask: how do you keep count of the jumps?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "−, ÷ and swapping; stories turned round; how many facts are left": "commutative-property-multiplication-3rd",
+  "three numbers": "associative-property-multiplication"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/media/ibwedpdp/pska-mult-q4.pdf",
+  "https://files.eric.ed.gov/fulltext/EJ776257.pdf"
+ ],
+ "lines": {
+  "gap": "Both sides must be worth the same. Which number is missing?",
+  "gap.why": "the same two numbers stand on both sides, only in another order; so you need not work out anything",
+  "gap.one": "times 1 changes nothing, so here you do need the product of the other side"
+ }
+}

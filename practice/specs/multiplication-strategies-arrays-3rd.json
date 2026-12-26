@@ -1,0 +1,880 @@
+{
+ "topic": "multiplication-strategies-arrays-3rd",
+ "understand": {
+  "cut": "cut an array along a line: the two pieces hold all the squares",
+  "one-side": "only one number is split; the other stays whole in both pieces",
+  "add": "add the two pieces, do not multiply them",
+  "choose": "choose a cut that gives facts you know, often after 5"
+ },
+ "can": {
+  "pieces": {
+   "claim": "recognize",
+   "does": "names the two pieces after a cut"
+  },
+  "whole": {
+   "claim": "explain",
+   "does": "tells whether the pieces make the whole array"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses a cut that makes a hard fact easy"
+  },
+  "four": {
+   "claim": "explain",
+   "does": "finds pieces that were forgotten after two cuts"
+  }
+ },
+ "errors": {
+  "does-not-know-it-yet": {
+   "looks": "chooses one that has little to do with the question",
+   "suggests": "may guess",
+   "next": "draw it with dots, then look again"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes the pieces of another cut",
+   "suggests": "may split the wrong number, or cut one line too early or too late",
+   "next": "draw it, put a pencil on the cut and count both sides"
+  },
+  "overlooks-a-gap": {
+   "looks": "says all of it though squares are missing",
+   "suggests": "may see two pieces and stop",
+   "next": "draw the whole block and color the two pieces"
+  },
+  "overlooks-too-many": {
+   "looks": "says all of it though the pieces hold more than the block",
+   "suggests": "may not add the parts",
+   "next": "add the two split numbers: do they make the whole one?"
+  },
+  "doubts-a-good-cut": {
+   "looks": "says that something is missing or too much though the pieces fit",
+   "suggests": "may think that only one cut is right, or that halves are needed",
+   "next": "color both pieces in a drawing"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may guess or tap in a hurry",
+   "next": "read it again and draw it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-two-pieces",
+   "can": "pieces",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "cut",
+    "pairs": [
+     {
+      "q": "6 rows of 7, cut after column 5",
+      "a": "6 × 5 and 6 × 2",
+      "near": [
+       "5 × 7 and 1 × 7",
+       "2 × 7 and 4 × 7"
+      ]
+     },
+     {
+      "q": "6 rows of 7, cut after column 2",
+      "a": "6 × 2 and 6 × 5",
+      "near": [
+       "5 × 7 and 1 × 7",
+       "2 × 7 and 4 × 7"
+      ]
+     },
+     {
+      "q": "6 rows of 7, cut below row 5",
+      "a": "5 × 7 and 1 × 7",
+      "near": [
+       "6 × 5 and 6 × 2",
+       "6 × 2 and 6 × 5",
+       "2 × 7 and 4 × 7"
+      ]
+     },
+     {
+      "q": "6 rows of 7, cut below row 2",
+      "a": "2 × 7 and 4 × 7",
+      "near": [
+       "6 × 5 and 6 × 2",
+       "6 × 2 and 6 × 5",
+       "5 × 7 and 1 × 7"
+      ]
+     },
+     {
+      "q": "7 rows of 8, cut after column 5",
+      "a": "7 × 5 and 7 × 3",
+      "near": [
+       "7 × 2 and 7 × 6",
+       "5 × 8 and 2 × 8",
+       "2 × 8 and 5 × 8"
+      ]
+     },
+     {
+      "q": "7 rows of 8, cut after column 2",
+      "a": "7 × 2 and 7 × 6",
+      "near": [
+       "7 × 5 and 7 × 3",
+       "5 × 8 and 2 × 8",
+       "2 × 8 and 5 × 8"
+      ]
+     },
+     {
+      "q": "7 rows of 8, cut below row 5",
+      "a": "5 × 8 and 2 × 8",
+      "near": [
+       "7 × 5 and 7 × 3",
+       "7 × 2 and 7 × 6"
+      ]
+     },
+     {
+      "q": "7 rows of 8, cut below row 2",
+      "a": "2 × 8 and 5 × 8",
+      "near": [
+       "7 × 5 and 7 × 3",
+       "7 × 2 and 7 × 6"
+      ]
+     },
+     {
+      "q": "4 rows of 9, cut after column 5",
+      "a": "4 × 5 and 4 × 4",
+      "near": [
+       "4 × 2 and 4 × 7",
+       "3 × 9 and 1 × 9",
+       "2 × 9 and 2 × 9"
+      ]
+     },
+     {
+      "q": "4 rows of 9, cut after column 2",
+      "a": "4 × 2 and 4 × 7",
+      "near": [
+       "4 × 5 and 4 × 4",
+       "3 × 9 and 1 × 9",
+       "2 × 9 and 2 × 9"
+      ]
+     },
+     {
+      "q": "4 rows of 9, cut below row 3",
+      "a": "3 × 9 and 1 × 9",
+      "near": [
+       "4 × 5 and 4 × 4",
+       "4 × 2 and 4 × 7",
+       "2 × 9 and 2 × 9"
+      ]
+     },
+     {
+      "q": "4 rows of 9, cut below row 2",
+      "a": "2 × 9 and 2 × 9",
+      "near": [
+       "4 × 5 and 4 × 4",
+       "4 × 2 and 4 × 7",
+       "3 × 9 and 1 × 9"
+      ]
+     },
+     {
+      "q": "8 rows of 6, cut after column 5",
+      "a": "8 × 5 and 8 × 1",
+      "near": [
+       "8 × 2 and 8 × 4",
+       "5 × 6 and 3 × 6",
+       "2 × 6 and 6 × 6"
+      ]
+     },
+     {
+      "q": "8 rows of 6, cut after column 2",
+      "a": "8 × 2 and 8 × 4",
+      "near": [
+       "8 × 5 and 8 × 1",
+       "5 × 6 and 3 × 6",
+       "2 × 6 and 6 × 6"
+      ]
+     },
+     {
+      "q": "8 rows of 6, cut below row 5",
+      "a": "5 × 6 and 3 × 6",
+      "near": [
+       "8 × 5 and 8 × 1",
+       "8 × 2 and 8 × 4",
+       "2 × 6 and 6 × 6"
+      ]
+     },
+     {
+      "q": "8 rows of 6, cut below row 2",
+      "a": "2 × 6 and 6 × 6",
+      "near": [
+       "8 × 5 and 8 × 1",
+       "8 × 2 and 8 × 4",
+       "5 × 6 and 3 × 6"
+      ]
+     },
+     {
+      "q": "6 rows of 8, cut after column 5",
+      "a": "6 × 5 and 6 × 3",
+      "near": [
+       "6 × 2 and 6 × 6",
+       "5 × 8 and 1 × 8",
+       "2 × 8 and 4 × 8"
+      ]
+     },
+     {
+      "q": "6 rows of 8, cut after column 2",
+      "a": "6 × 2 and 6 × 6",
+      "near": [
+       "6 × 5 and 6 × 3",
+       "5 × 8 and 1 × 8",
+       "2 × 8 and 4 × 8"
+      ]
+     },
+     {
+      "q": "6 rows of 8, cut below row 5",
+      "a": "5 × 8 and 1 × 8",
+      "near": [
+       "6 × 5 and 6 × 3",
+       "6 × 2 and 6 × 6",
+       "2 × 8 and 4 × 8"
+      ]
+     },
+     {
+      "q": "6 rows of 8, cut below row 2",
+      "a": "2 × 8 and 4 × 8",
+      "near": [
+       "6 × 5 and 6 × 3",
+       "6 × 2 and 6 × 6",
+       "5 × 8 and 1 × 8"
+      ]
+     },
+     {
+      "q": "7 rows of 6, cut after column 5",
+      "a": "7 × 5 and 7 × 1",
+      "near": [
+       "7 × 2 and 7 × 4",
+       "5 × 6 and 2 × 6",
+       "2 × 6 and 5 × 6"
+      ]
+     },
+     {
+      "q": "7 rows of 6, cut after column 2",
+      "a": "7 × 2 and 7 × 4",
+      "near": [
+       "7 × 5 and 7 × 1",
+       "5 × 6 and 2 × 6",
+       "2 × 6 and 5 × 6"
+      ]
+     },
+     {
+      "q": "7 rows of 6, cut below row 5",
+      "a": "5 × 6 and 2 × 6",
+      "near": [
+       "7 × 5 and 7 × 1",
+       "7 × 2 and 7 × 4"
+      ]
+     },
+     {
+      "q": "7 rows of 6, cut below row 2",
+      "a": "2 × 6 and 5 × 6",
+      "near": [
+       "7 × 5 and 7 × 1",
+       "7 × 2 and 7 × 4"
+      ]
+     },
+     {
+      "q": "9 rows of 7, cut after column 5",
+      "a": "9 × 5 and 9 × 2",
+      "near": [
+       "5 × 7 and 4 × 7",
+       "2 × 7 and 7 × 7"
+      ]
+     },
+     {
+      "q": "9 rows of 7, cut after column 2",
+      "a": "9 × 2 and 9 × 5",
+      "near": [
+       "5 × 7 and 4 × 7",
+       "2 × 7 and 7 × 7"
+      ]
+     },
+     {
+      "q": "9 rows of 7, cut below row 5",
+      "a": "5 × 7 and 4 × 7",
+      "near": [
+       "9 × 5 and 9 × 2",
+       "9 × 2 and 9 × 5",
+       "2 × 7 and 7 × 7"
+      ]
+     },
+     {
+      "q": "9 rows of 7, cut below row 2",
+      "a": "2 × 7 and 7 × 7",
+      "near": [
+       "9 × 5 and 9 × 2",
+       "9 × 2 and 9 × 5",
+       "5 × 7 and 4 × 7"
+      ]
+     },
+     {
+      "q": "4 rows of 7, cut after column 5",
+      "a": "4 × 5 and 4 × 2",
+      "near": [
+       "3 × 7 and 1 × 7",
+       "2 × 7 and 2 × 7"
+      ]
+     },
+     {
+      "q": "4 rows of 7, cut after column 2",
+      "a": "4 × 2 and 4 × 5",
+      "near": [
+       "3 × 7 and 1 × 7",
+       "2 × 7 and 2 × 7"
+      ]
+     },
+     {
+      "q": "4 rows of 7, cut below row 3",
+      "a": "3 × 7 and 1 × 7",
+      "near": [
+       "4 × 5 and 4 × 2",
+       "4 × 2 and 4 × 5",
+       "2 × 7 and 2 × 7"
+      ]
+     },
+     {
+      "q": "4 rows of 7, cut below row 2",
+      "a": "2 × 7 and 2 × 7",
+      "near": [
+       "4 × 5 and 4 × 2",
+       "4 × 2 and 4 × 5",
+       "3 × 7 and 1 × 7"
+      ]
+     },
+     {
+      "q": "8 rows of 9, cut after column 5",
+      "a": "8 × 5 and 8 × 4",
+      "near": [
+       "8 × 2 and 8 × 7",
+       "5 × 9 and 3 × 9",
+       "2 × 9 and 6 × 9"
+      ]
+     },
+     {
+      "q": "8 rows of 9, cut after column 2",
+      "a": "8 × 2 and 8 × 7",
+      "near": [
+       "8 × 5 and 8 × 4",
+       "5 × 9 and 3 × 9",
+       "2 × 9 and 6 × 9"
+      ]
+     },
+     {
+      "q": "8 rows of 9, cut below row 5",
+      "a": "5 × 9 and 3 × 9",
+      "near": [
+       "8 × 5 and 8 × 4",
+       "8 × 2 and 8 × 7",
+       "2 × 9 and 6 × 9"
+      ]
+     },
+     {
+      "q": "8 rows of 9, cut below row 2",
+      "a": "2 × 9 and 6 × 9",
+      "near": [
+       "8 × 5 and 8 × 4",
+       "8 × 2 and 8 × 7",
+       "5 × 9 and 3 × 9"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "is-it-all-there",
+   "can": "whole",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "all",
+    "groups": {
+     "all": "the whole block",
+     "less": "a piece is missing",
+     "more": "too much"
+    },
+    "items": [
+     {
+      "t": "6 × 8, cut into 6 × 5 and 6 × 3",
+      "g": "all",
+      "e": {
+       "less": "doubts-a-good-cut",
+       "more": "doubts-a-good-cut"
+      }
+     },
+     {
+      "t": "6 × 8, cut into 2 × 8 and 4 × 8",
+      "g": "all",
+      "e": {
+       "less": "doubts-a-good-cut",
+       "more": "doubts-a-good-cut"
+      }
+     },
+     {
+      "t": "6 × 8, cut into 6 × 5 and 6 × 2",
+      "g": "less",
+      "e": {
+       "all": "overlooks-a-gap"
+      }
+     },
+     {
+      "t": "6 × 8, cut into 6 × 5 and 6 × 4",
+      "g": "more",
+      "e": {
+       "all": "overlooks-too-many"
+      }
+     },
+     {
+      "t": "6 × 8, cut into 2 × 8 and 5 × 8",
+      "g": "more",
+      "e": {
+       "all": "overlooks-too-many"
+      }
+     },
+     {
+      "t": "7 × 9, cut into 7 × 5 and 7 × 4",
+      "g": "all",
+      "e": {
+       "less": "doubts-a-good-cut",
+       "more": "doubts-a-good-cut"
+      }
+     },
+     {
+      "t": "7 × 9, cut into 2 × 9 and 5 × 9",
+      "g": "all",
+      "e": {
+       "less": "doubts-a-good-cut",
+       "more": "doubts-a-good-cut"
+      }
+     },
+     {
+      "t": "7 × 9, cut into 7 × 5 and 7 × 3",
+      "g": "less",
+      "e": {
+       "all": "overlooks-a-gap"
+      }
+     },
+     {
+      "t": "7 × 9, cut into 7 × 5 and 7 × 5",
+      "g": "more",
+      "e": {
+       "all": "overlooks-too-many"
+      }
+     },
+     {
+      "t": "7 × 9, cut into 2 × 9 and 6 × 9",
+      "g": "more",
+      "e": {
+       "all": "overlooks-too-many"
+      }
+     },
+     {
+      "t": "4 × 7, cut into 4 × 5 and 4 × 2",
+      "g": "all",
+      "e": {
+       "less": "doubts-a-good-cut",
+       "more": "doubts-a-good-cut"
+      }
+     },
+     {
+      "t": "4 × 7, cut into 2 × 7 and 2 × 7",
+      "g": "all",
+      "e": {
+       "less": "doubts-a-good-cut",
+       "more": "doubts-a-good-cut"
+      }
+     },
+     {
+      "t": "4 × 7, cut into 4 × 5 and 4 × 1",
+      "g": "less",
+      "e": {
+       "all": "overlooks-a-gap"
+      }
+     },
+     {
+      "t": "4 × 7, cut into 4 × 5 and 4 × 3",
+      "g": "more",
+      "e": {
+       "all": "overlooks-too-many"
+      }
+     },
+     {
+      "t": "4 × 7, cut into 2 × 7 and 3 × 7",
+      "g": "more",
+      "e": {
+       "all": "overlooks-too-many"
+      }
+     },
+     {
+      "t": "8 × 7, cut into 8 × 5 and 8 × 2",
+      "g": "all",
+      "e": {
+       "less": "doubts-a-good-cut",
+       "more": "doubts-a-good-cut"
+      }
+     },
+     {
+      "t": "8 × 7, cut into 2 × 7 and 6 × 7",
+      "g": "all",
+      "e": {
+       "less": "doubts-a-good-cut",
+       "more": "doubts-a-good-cut"
+      }
+     },
+     {
+      "t": "8 × 7, cut into 8 × 5 and 8 × 1",
+      "g": "less",
+      "e": {
+       "all": "overlooks-a-gap"
+      }
+     },
+     {
+      "t": "8 × 7, cut into 8 × 5 and 8 × 3",
+      "g": "more",
+      "e": {
+       "all": "overlooks-too-many"
+      }
+     },
+     {
+      "t": "8 × 7, cut into 2 × 7 and 7 × 7",
+      "g": "more",
+      "e": {
+       "all": "overlooks-too-many"
+      }
+     },
+     {
+      "t": "9 × 6, cut into 9 × 5 and 9 × 1",
+      "g": "all",
+      "e": {
+       "less": "doubts-a-good-cut",
+       "more": "doubts-a-good-cut"
+      }
+     },
+     {
+      "t": "9 × 6, cut into 2 × 6 and 7 × 6",
+      "g": "all",
+      "e": {
+       "less": "doubts-a-good-cut",
+       "more": "doubts-a-good-cut"
+      }
+     },
+     {
+      "t": "9 × 6, cut into 9 × 3 and 9 × 2",
+      "g": "less",
+      "e": {
+       "all": "overlooks-a-gap"
+      }
+     },
+     {
+      "t": "9 × 6, cut into 9 × 5 and 9 × 2",
+      "g": "more",
+      "e": {
+       "all": "overlooks-too-many"
+      }
+     },
+     {
+      "t": "9 × 6, cut into 2 × 6 and 8 × 6",
+      "g": "more",
+      "e": {
+       "all": "overlooks-too-many"
+      }
+     },
+     {
+      "t": "3 × 8, cut into 3 × 5 and 3 × 3",
+      "g": "all",
+      "e": {
+       "less": "doubts-a-good-cut",
+       "more": "doubts-a-good-cut"
+      }
+     },
+     {
+      "t": "3 × 8, cut into 2 × 8 and 1 × 8",
+      "g": "all",
+      "e": {
+       "less": "doubts-a-good-cut",
+       "more": "doubts-a-good-cut"
+      }
+     },
+     {
+      "t": "3 × 8, cut into 3 × 5 and 3 × 2",
+      "g": "less",
+      "e": {
+       "all": "overlooks-a-gap"
+      }
+     },
+     {
+      "t": "3 × 8, cut into 3 × 5 and 3 × 4",
+      "g": "more",
+      "e": {
+       "all": "overlooks-too-many"
+      }
+     },
+     {
+      "t": "3 × 8, cut into 2 × 8 and 2 × 8",
+      "g": "more",
+      "e": {
+       "all": "overlooks-too-many"
+      }
+     },
+     {
+      "t": "6 × 9, cut into 6 × 5 and 6 × 4",
+      "g": "all",
+      "e": {
+       "less": "doubts-a-good-cut",
+       "more": "doubts-a-good-cut"
+      }
+     },
+     {
+      "t": "6 × 9, cut into 2 × 9 and 4 × 9",
+      "g": "all",
+      "e": {
+       "less": "doubts-a-good-cut",
+       "more": "doubts-a-good-cut"
+      }
+     },
+     {
+      "t": "6 × 9, cut into 6 × 5 and 6 × 3",
+      "g": "less",
+      "e": {
+       "all": "overlooks-a-gap"
+      }
+     },
+     {
+      "t": "6 × 9, cut into 6 × 5 and 6 × 5",
+      "g": "more",
+      "e": {
+       "all": "overlooks-too-many"
+      }
+     },
+     {
+      "t": "6 × 9, cut into 2 × 9 and 5 × 9",
+      "g": "more",
+      "e": {
+       "all": "overlooks-too-many"
+      }
+     },
+     {
+      "t": "6 × 8, cut into 3 × 4 and 3 × 4",
+      "g": "less",
+      "e": {
+       "all": "overlooks-a-gap"
+      },
+      "w": "both"
+     },
+     {
+      "t": "4 × 6, cut into 2 × 3 and 2 × 3",
+      "g": "less",
+      "e": {
+       "all": "overlooks-a-gap"
+      },
+      "w": "both"
+     },
+     {
+      "t": "8 × 6, cut into 4 × 3 and 4 × 3",
+      "g": "less",
+      "e": {
+       "all": "overlooks-a-gap"
+      },
+      "w": "both"
+     },
+     {
+      "t": "6 × 4, cut into 3 × 2 and 3 × 2",
+      "g": "less",
+      "e": {
+       "all": "overlooks-a-gap"
+      },
+      "w": "both"
+     },
+     {
+      "t": "8 × 7, cut into 4 × 5 and 4 × 2",
+      "g": "less",
+      "e": {
+       "all": "overlooks-a-gap"
+      },
+      "w": "both"
+     },
+     {
+      "t": "6 × 9, cut into 3 × 5 and 3 × 4",
+      "g": "less",
+      "e": {
+       "all": "overlooks-a-gap"
+      },
+      "w": "both"
+     },
+     {
+      "t": "4 × 9, cut into 2 × 5 and 2 × 4",
+      "g": "less",
+      "e": {
+       "all": "overlooks-a-gap"
+      },
+      "w": "both"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "find-the-best-cut",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": 6,
+      "c": 7,
+      "ans": "after column 5: 30 + 12 = 42 | after column 4: 24 + 18 = 42",
+      "t": 42
+     },
+     {
+      "r": 8,
+      "c": 6,
+      "ans": "after column 5: 40 + 8 = 48 | after column 3: 24 + 24 = 48",
+      "t": 48
+     },
+     {
+      "r": 7,
+      "c": 8,
+      "ans": "after column 5: 35 + 21 = 56 | after column 4: 28 + 28 = 56",
+      "t": 56
+     },
+     {
+      "r": 9,
+      "c": 7,
+      "ans": "after column 5: 45 + 18 = 63 | after column 6: 54 + 9 = 63",
+      "t": 63
+     },
+     {
+      "r": 4,
+      "c": 8,
+      "ans": "after column 5: 20 + 12 = 32 | after column 4: 16 + 16 = 32",
+      "t": 32
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "your child draws the outline of a block, {r} rows and {c} columns, without counting the squares inside",
+   "ask": "say: draw one line from top to bottom so that both pieces are easy for you | write in each piece how many squares it holds | ask: how many altogether? | then: draw the same block again, another line | ask: which line was better for you? why? | answer: {t} | for example {ans}",
+   "watch": [
+    {
+     "see": "chooses a line because of facts they know",
+     "means": "may use the cut as a tool",
+     "next": "ask: where would you cut a block of 7 columns if you only knew twos and fives?"
+    },
+    {
+     "see": "cuts exactly in the middle or not at all",
+     "means": "may think that both pieces must be the same",
+     "next": "say: they may be different; try after the fifth column"
+    },
+    {
+     "see": "multiplies the two pieces",
+     "means": "may mix up putting together and multiplying",
+     "next": "ask: is there more than the whole block here?"
+    },
+    {
+     "see": "counts the squares one by one",
+     "means": "safe",
+     "next": "ask: how many in one row of this piece?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "four-pieces-two-forgotten",
+   "can": "four",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": 6,
+      "c": 7,
+      "a": 3,
+      "b": 5,
+      "w": "3 × 5 + 3 × 2 = 21",
+      "ans": "6 × 7 is 42, not 21; the pieces 3 × 2 = 6 and 3 × 5 = 15 were forgotten; 21 + 6 + 15 = 42"
+     },
+     {
+      "r": 8,
+      "c": 6,
+      "a": 5,
+      "b": 4,
+      "w": "5 × 4 + 3 × 2 = 26",
+      "ans": "8 × 6 is 48, not 26; the pieces 5 × 2 = 10 and 3 × 4 = 12 were forgotten; 26 + 10 + 12 = 48"
+     },
+     {
+      "r": 7,
+      "c": 8,
+      "a": 5,
+      "b": 5,
+      "w": "5 × 5 + 2 × 3 = 31",
+      "ans": "7 × 8 is 56, not 31; the pieces 5 × 3 = 15 and 2 × 5 = 10 were forgotten; 31 + 15 + 10 = 56"
+     },
+     {
+      "r": 9,
+      "c": 6,
+      "a": 5,
+      "b": 5,
+      "w": "5 × 5 + 4 × 1 = 29",
+      "ans": "9 × 6 is 54, not 29; the pieces 5 × 1 = 5 and 4 × 5 = 20 were forgotten; 29 + 5 + 20 = 54"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "write: {r} × {c} | {w}",
+   "ask": "say: someone split both numbers | ask: draw the block {r} by {c}, a line after row {a} and a line after column {b}. How many pieces are there? | which two did they count? which did they forget? | then: how would you do it with one line only? | answer: {ans}",
+   "watch": [
+    {
+     "see": "points to the forgotten pieces in the drawing",
+     "means": "may see why splitting both numbers makes four pieces",
+     "next": "ask: add all four; does it fit?"
+    },
+    {
+     "see": "only says that the answer is wrong",
+     "means": "knows the fact | the reason is a second step",
+     "next": "color the two pieces that were counted"
+    },
+    {
+     "see": "says that you may never split both",
+     "means": "a safe habit, but it works with all four pieces",
+     "next": "fill in all four and add"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the same in numbers only": "distributive-property-3rd",
+  "joining two facts": "distributive-property-multiplication-3rd",
+  "two-digit numbers": "distributive-property-intro"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/K5/teachers/grade-3/unit-4/lesson-11/lesson.html",
+  "https://files.eric.ed.gov/fulltext/EJ1281074.pdf"
+ ],
+ "lines": {
+  "cut": "A block of squares is cut along one line. Which two pieces do you get?",
+  "cut.why": "a cut from top to bottom splits the columns and leaves all the rows in both pieces; a cut across splits the rows and leaves all the columns",
+  "all": "Do these pieces make the whole block, with nothing missing and nothing extra?",
+  "all.all": "one number stays whole in both pieces, and the parts of the other add up to it",
+  "all.less": "one number stays whole, but the parts of the other add up to too little",
+  "all.more": "one number stays whole, but the parts of the other add up to too much",
+  "all.both": "both numbers were made smaller; that makes four pieces, and only two are named"
+ }
+}

@@ -34,24 +34,41 @@ status: validated
 # Area of Rectangles
 
 ## Core Idea
-Area measures the amount of surface a shape covers, expressed in square units (square inches, square centimeters, etc.). For rectangles, area = length x width, because you can tile the rectangle with rows of unit squares: the number of rows times the number of squares per row gives the total count. Area is fundamentally a multiplication concept -- it is arguably the most important real-world model for what multiplication means. Understanding area prepares students for volume (which adds a third dimension) and for the area of more complex shapes in later grades.
+Area is how much a flat shape covers, counted in squares. In a rectangle every row has the same number of squares, so area is length times width. The answer is in square units, such as square feet, because you count squares. If you know the area and one side, you can find the other side by dividing.
 
 ## How It's Best Learned
-Start with physical tiling: cover a rectangle with square tiles and count them. Then organize the count as rows-times-columns. Move from counting to the formula, but keep returning to the tiling interpretation to maintain meaning. Practice finding areas of composite shapes by decomposing them into rectangles. Always include units in answers.
+1. Draw a rectangle, 6 centimeters by 4, and fill it with squares of 1 centimeter.
+2. How many are in a row? How many rows? Multiply, then count to check.
+3. Draw the next one without squares and only write the sides. Find the area.
+4. Go backward: the area is 48 square centimeters, one side is 6 centimeters. How long is the other?
+5. Write the unit each time: square centimeters for the area, centimeters for the sides.
+6. Cut a rectangle of 4 by 6 centimeters into two long thin halves. Lay them end to end by their short sides, so that it is 2 by 12. What stays the same? What changes? The way around grows from 20 to 28 centimeters.
+
+Cut sitting down, with blunt scissors. Put them away after.
+
+Look around you. What do you cover, and what do you go along?
+
+Stuck? Draw just the first row and ask how many rows like it there are.
 
 ## Common Misconceptions
-- Confusing area with perimeter (adding side lengths instead of multiplying).
-- Forgetting that area is measured in square units, not linear units.
-- When finding the area of an L-shaped figure, double-counting or omitting the overlapping region when decomposing.
+- You add two sides. That does not give the area: 8 by 5 is 40 squares, not 13. Draw the rows and count.
+- You go once around. That does not give it either: it is 26 steps along the edge. Color the inside to see what is asked.
+- You mix up feet and square feet. Feet measure a line, and square feet measure what is covered: 40 feet is a rope, 40 square feet is a floor.
+- You think the same area means the same way around. 4 by 6 and 3 by 8 both cover 24 squares, but around them it is 20 and 22.
+- You cut a shape into two rectangles and count a part twice. Count each part once.
 
 ## Questions
 
 ```yaml
-- question: "A rectangle is 8 cm long and 5 cm wide. Which of the following correctly states its area?"
+- question: "A rectangle is 8 centimeters long and 5 centimeters wide. What is its area?"
   type: multiple-choice
-  options: ["13 cm", "26 cm", "40 cm", "40 cm²"]
+  options:
+    - "13 square centimeters"
+    - "26 square centimeters"
+    - "40 centimeters"
+    - "40 square centimeters"
   answer: 3
-  explanation: "Area = length × width = 8 × 5 = 40. The result must be in square centimeters (cm²), not centimeters — area measures surface, not length, so its unit is always a square unit. Option A (13 cm) adds the dimensions instead of multiplying, which finds neither area nor perimeter correctly. Option B (26 cm) finds the perimeter (2 × 8 + 2 × 5), a different measurement entirely. Option C (40 cm) gets the number right but uses the wrong unit."
+  explanation: "5 rows of 8 squares are 40 squares, each 1 centimeter on every side. 40 centimeters would be a length. 13 comes from adding, and 26 is the way around."
 
 - question: "Area and perimeter both measure the same property of a rectangle — they just use different formulas."
   type: true-false
@@ -60,18 +77,22 @@ Start with physical tiling: cover a rectangle with square tiles and count them. 
 
 - question: "Explain in your own words why the area formula for a rectangle is length × width and not length + width."
   type: short-answer
-  answer: "If you tile a rectangle with unit squares, the number of squares in each row equals the width, and the number of rows equals the length. The total count of squares is the number of rows times the number per row — length times width. Addition would only give the number of squares along two sides, not the full interior."
+  answer: "If you tile a rectangle with unit squares, the length tells how many squares are in a row, and the width tells how many rows there are. The number of squares is rows times squares in a row, and that is length times width. You may turn the drawing, and the product stays. Addition would only give the number of squares along two sides, not the full interior."
   explanation: "Multiplication counts the total entries in a rectangular array — this is the core model for what multiplication means. Area is arguably the most important physical application of this idea. Addition (length + width) is the wrong operation because it combines two measurements of different rows/columns rather than counting all squares across the entire grid."
 ```
 
 ## Explainer
 
-When you want to know how much carpet covers a floor, how much paint covers a wall, or how much grass fits in a yard, you are asking about area — the amount of flat surface a shape takes up. Area is measured in square units: square centimeters (cm²), square feet (ft²), and so on, because you are counting how many unit squares fit inside the shape.
+How much carpet does a floor need? How much paint does a wall need? You want to know the area. You count squares, and in a rectangle there is a quick way.
 
-For a rectangle, the formula is area = length × width. The reason this works comes directly from the idea of tiling. Imagine filling the inside of a rectangle with 1-centimeter square tiles. They line up in neat rows: if the rectangle is 6 cm long and 4 cm wide, you get 4 tiles in each row and 6 rows total. The grand total is 6 × 4 = 24 tiles — 24 cm² of area. The formula packages this row-counting into a single multiplication, which is exactly why multiplication and area are so closely linked as concepts. Arrays — the rectangular arrangements of objects you may have seen in earlier grades — are the same idea in a different setting.
+Take one that is 6 centimeters long and 4 centimeters wide. Along the length 6 squares fit into a row, and there are 4 rows. 4 times 6 is 24, so the area is 24 square centimeters.
 
-A mistake that catches many students is confusing area with perimeter. Perimeter is the distance all the way around the outside edge of the shape — you add up all the side lengths. For the same 6 × 4 rectangle, the perimeter is 6 + 4 + 6 + 4 = 20 cm (linear units, no squaring). Area fills the inside; perimeter traces the outside. They are measuring completely different things. A quick check: area answers "how much surface?", perimeter answers "how long is the border?"
+Area is length times width. It does not matter which one you say first. Why square? Because you count squares. 24 centimeters would be a piece of string.
 
-The unit matters as much as the number. Area is always expressed in square units because you are counting squares. If you measure a room in feet and get 120, you must write 120 ft², not 120 ft. Writing 120 ft would mean a length of 120 feet — a very different claim. Making the unit explicit in every answer is part of doing the mathematics correctly, not just a bookkeeping habit.
+The way around is different: 6 and 4 and 6 and 4 is 20 centimeters. Its name is perimeter.
 
-Once you are comfortable with rectangles, you can find the area of more complex shapes — like L-shapes or staircases — by breaking them into smaller rectangles, finding each piece's area, and adding the pieces together. This decomposition strategy will appear again when you study volume (adding a third dimension to area) and when you work with irregular shapes in later geometry.
+You can go backward. The area is 48 square centimeters and one side is 6 centimeters. 6 times what is 48? The other side is 8 centimeters.
+
+Cut a rectangle of 4 by 6 into two long thin halves and lay them end to end by their short sides. It covers as much as before, but the way around has grown from 20 to 28 centimeters. So two shapes can have the same area and not the same way around.
+
+Before you start, ask: do I cover something, or go along it?

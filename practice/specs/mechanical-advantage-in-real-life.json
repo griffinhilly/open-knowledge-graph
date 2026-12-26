@@ -1,0 +1,949 @@
+{
+ "topic": "mechanical-advantage-in-real-life",
+ "understand": {
+  "fit": "first the job, then the number: a hard job over a tiny way asks for a high number; a light, quick or careful job for a low one",
+  "shape": "you can read the number from the shape: ramp length ÷ height; hand side ÷ load side of a lever; rope parts that hold the load; wheel width ÷ axle width",
+  "low": "less than 1 is useful: chopsticks, tweezers, tongs, brooms",
+  "high": "too high is bad too: endless cranking for a small lift",
+  "rub": "the shape gives the best case; rubbing takes some off",
+  "work": "the work is never less"
+ },
+ "can": {
+  "shape": {
+   "claim": "produce",
+   "does": "finds the mechanical advantage from sizes"
+  },
+  "need": {
+   "claim": "explain",
+   "does": "says what a job asks of a tool"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "weighs force against way, time and touch"
+  },
+  "feel": {
+   "claim": "transfer",
+   "does": "feels how the place of the push changes force and way"
+  },
+  "shop": {
+   "claim": "transfer",
+   "does": "matches a tool to a job and gives reasons"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and work it out again, slowly"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "forgets-force": {
+   "looks": "picks a quick tool for a hard job",
+   "suggests": "quick looks handy",
+   "next": "ask: would your fingers be strong enough?"
+  },
+  "force-where-none-is-needed": {
+   "looks": "picks force where a light, exact touch is needed",
+   "suggests": "strong tools look better",
+   "next": "ask: would you pick up an egg with it?"
+  },
+  "direction-is-force": {
+   "looks": "takes a turned pull for a stronger one",
+   "suggests": "it feels easier to pull down",
+   "next": "ask: is the pull smaller, or only pointed another way?"
+  },
+  "more-is-better": {
+   "looks": "wants the highest number for each job",
+   "suggests": "big numbers sound good",
+   "next": "ask: how long would you have to crank?"
+  },
+  "sum-is-all": {
+   "looks": "expects just what the sum gives",
+   "suggests": "sums are clean",
+   "next": "ask: where does it rub? does anything bend?"
+  },
+  "less-work": {
+   "looks": "thinks the work gets less",
+   "suggests": "it feels easier",
+   "next": "ask: less force, but how much farther?"
+  }
+ },
+ "lines": {
+  "shp": "leave out rubbing. how many times does it multiply the push?",
+  "shp.why": "compare the way of the hand with the way of the load",
+  "shp.ramp": "a ramp: its length divided by its height",
+  "shp.lever": "a lever: the side of the hand divided by the side of the load",
+  "shp.rope": "a hoist: count the rope parts that hold the load",
+  "shp.wheel": "a wheel on an axle: the wide part divided by the thin part",
+  "job": "a builder must choose a tool. what does the job ask for most?",
+  "job.f": "it hardly has to move, but it resists hard: a high number helps",
+  "job.q": "the load is light: reach and touch count, a low number is right",
+  "job.d": "the pull may stay as it is; it just has to point another way",
+  "tml.nut": "why does nobody pick up salad with a nutcracker?",
+  "tml.nut.why": "salad is light and wide, so it needs reach and a soft touch",
+  "tml.slow": "why?",
+  "tml.slow.why": "200 times the force, 200 times the way",
+  "tml.beam": "which number is the least that will do, without rubbing?",
+  "tml.beam.why": "500 ÷ 50 = 10; with rubbing the builder takes a bit more",
+  "tml.real": "what is right?",
+  "tml.real.why": "shape gives the best case, the test the real one",
+  "tml.work": "what part of the work do you save?",
+  "tml.work.why": "a fifth of the force, five times the way",
+  "tml.chop": "what is the price?",
+  "tml.chop.why": "way gained, force paid",
+  "tml.two": "which ramp?",
+  "tml.two.why": "light boxes do not need the high number; the short way saves time",
+  "tml.flag": "what is its number?",
+  "tml.flag.why": "the pull stays as large and only points down",
+  "tml.grip": "what should it have?",
+  "tml.grip.why": "the wider the grip, the farther the hand goes round and the stronger the turn",
+  "tml.door": "what if it sat close to the hinges?",
+  "tml.door.why": "a short side for the hand: a small move, a hard push"
+ },
+ "tasks": [
+  {
+   "id": "read-it-from-the-shape",
+   "can": "shape",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "matchUp",
+   "params": {
+    "ask": "shp",
+    "pairs": [
+     {
+      "q": "A ramp is 12 feet long and goes up 3 feet.",
+      "a": "4 times",
+      "near": [
+       "9 times",
+       "3 times"
+      ],
+      "w": "ramp"
+     },
+     {
+      "q": "A ramp is 20 feet long and goes up 4 feet.",
+      "a": "5 times",
+      "near": [
+       "6 times",
+       "7 times"
+      ],
+      "w": "ramp"
+     },
+     {
+      "q": "A ramp is 24 feet long and goes up 4 feet.",
+      "a": "6 times",
+      "near": [
+       "5 times",
+       "4 times"
+      ],
+      "w": "ramp"
+     },
+     {
+      "q": "A ramp is 10 feet long and goes up 5 feet.",
+      "a": "2 times",
+      "near": [
+       "5 times",
+       "3 times"
+      ],
+      "w": "ramp"
+     },
+     {
+      "q": "A ramp is 18 feet long and goes up 6 feet.",
+      "a": "3 times",
+      "near": [
+       "12 times",
+       "4 times"
+      ],
+      "w": "ramp"
+     },
+     {
+      "q": "A ramp is 30 feet long and goes up 5 feet.",
+      "a": "6 times",
+      "near": [
+       "5 times",
+       "4 times"
+      ],
+      "w": "ramp"
+     },
+     {
+      "q": "A ramp is 16 feet long and goes up 2 feet.",
+      "a": "8 times",
+      "near": [
+       "7 times",
+       "9 times"
+      ],
+      "w": "ramp"
+     },
+     {
+      "q": "A ramp is 27 feet long and goes up 3 feet.",
+      "a": "9 times",
+      "near": [
+       "10 times",
+       "12 times"
+      ],
+      "w": "ramp"
+     },
+     {
+      "q": "A ramp is 14 feet long and goes up 2 feet.",
+      "a": "7 times",
+      "near": [
+       "12 times",
+       "6 times"
+      ],
+      "w": "ramp"
+     },
+     {
+      "q": "A ramp is 20 feet long and goes up 2 feet.",
+      "a": "10 times",
+      "near": [
+       "9 times",
+       "12 times"
+      ],
+      "w": "ramp"
+     },
+     {
+      "q": "A ramp is 36 feet long and goes up 4 feet.",
+      "a": "9 times",
+      "near": [
+       "10 times",
+       "12 times"
+      ],
+      "w": "ramp"
+     },
+     {
+      "q": "A ramp is 21 feet long and goes up 3 feet.",
+      "a": "7 times",
+      "near": [
+       "6 times",
+       "5 times"
+      ],
+      "w": "ramp"
+     },
+     {
+      "q": "A lever: the hand is 12 inches from the turning point, the load 4 inches.",
+      "a": "3 times",
+      "near": [
+       "8 times",
+       "2 times"
+      ],
+      "w": "lever"
+     },
+     {
+      "q": "A lever: the hand is 10 inches from the turning point, the load 2 inches.",
+      "a": "5 times",
+      "near": [
+       "8 times",
+       "6 times"
+      ],
+      "w": "lever"
+     },
+     {
+      "q": "A lever: the hand is 24 inches from the turning point, the load 3 inches.",
+      "a": "8 times",
+      "near": [
+       "7 times",
+       "6 times"
+      ],
+      "w": "lever"
+     },
+     {
+      "q": "A lever: the hand is 15 inches from the turning point, the load 5 inches.",
+      "a": "3 times",
+      "near": [
+       "10 times",
+       "2 times"
+      ],
+      "w": "lever"
+     },
+     {
+      "q": "A lever: the hand is 20 inches from the turning point, the load 5 inches.",
+      "a": "4 times",
+      "near": [
+       "5 times",
+       "6 times"
+      ],
+      "w": "lever"
+     },
+     {
+      "q": "A lever: the hand is 18 inches from the turning point, the load 3 inches.",
+      "a": "6 times",
+      "near": [
+       "5 times",
+       "4 times"
+      ],
+      "w": "lever"
+     },
+     {
+      "q": "A lever: the hand is 12 inches from the turning point, the load 2 inches.",
+      "a": "6 times",
+      "near": [
+       "10 times",
+       "5 times"
+      ],
+      "w": "lever"
+     },
+     {
+      "q": "A lever: the hand is 14 inches from the turning point, the load 7 inches.",
+      "a": "2 times",
+      "near": [
+       "7 times",
+       "3 times"
+      ],
+      "w": "lever"
+     },
+     {
+      "q": "A lever: the hand is 18 inches from the turning point, the load 2 inches.",
+      "a": "9 times",
+      "near": [
+       "8 times",
+       "7 times"
+      ],
+      "w": "lever"
+     },
+     {
+      "q": "A lever: the hand is 28 inches from the turning point, the load 4 inches.",
+      "a": "7 times",
+      "near": [
+       "6 times",
+       "8 times"
+      ],
+      "w": "lever"
+     },
+     {
+      "q": "A lever: the hand is 30 inches from the turning point, the load 3 inches.",
+      "a": "10 times",
+      "near": [
+       "9 times",
+       "8 times"
+      ],
+      "w": "lever"
+     },
+     {
+      "q": "A lever: the hand is 16 inches from the turning point, the load 4 inches.",
+      "a": "4 times",
+      "near": [
+       "12 times",
+       "3 times"
+      ],
+      "w": "lever"
+     },
+     {
+      "q": "A hoist: 2 parts of the rope hold the load.",
+      "a": "2 times",
+      "near": [
+       "3 times",
+       "4 times"
+      ],
+      "w": "rope"
+     },
+     {
+      "q": "A hoist: 3 parts of the rope hold the load.",
+      "a": "3 times",
+      "near": [
+       "4 times",
+       "5 times"
+      ],
+      "w": "rope"
+     },
+     {
+      "q": "A hoist: 4 parts of the rope hold the load.",
+      "a": "4 times",
+      "near": [
+       "3 times",
+       "2 times"
+      ],
+      "w": "rope"
+     },
+     {
+      "q": "A hoist: 5 parts of the rope hold the load.",
+      "a": "5 times",
+      "near": [
+       "4 times",
+       "6 times"
+      ],
+      "w": "rope"
+     },
+     {
+      "q": "A hoist: 6 parts of the rope hold the load.",
+      "a": "6 times",
+      "near": [
+       "7 times",
+       "8 times"
+      ],
+      "w": "rope"
+     },
+     {
+      "q": "A hoist: 8 parts of the rope hold the load.",
+      "a": "8 times",
+      "near": [
+       "7 times",
+       "6 times"
+      ],
+      "w": "rope"
+     },
+     {
+      "q": "A handle is 10 inches wide, the axle it turns 1 inch.",
+      "a": "10 times",
+      "near": [
+       "9 times",
+       "12 times"
+      ],
+      "w": "wheel"
+     },
+     {
+      "q": "A handle is 12 inches wide, the axle it turns 1 inch.",
+      "a": "12 times",
+      "near": [
+       "10 times",
+       "9 times"
+      ],
+      "w": "wheel"
+     },
+     {
+      "q": "A handle is 6 inches wide, the axle it turns 2 inches.",
+      "a": "3 times",
+      "near": [
+       "4 times",
+       "2 times"
+      ],
+      "w": "wheel"
+     },
+     {
+      "q": "A handle is 8 inches wide, the axle it turns 2 inches.",
+      "a": "4 times",
+      "near": [
+       "6 times",
+       "3 times"
+      ],
+      "w": "wheel"
+     },
+     {
+      "q": "A handle is 15 inches wide, the axle it turns 3 inches.",
+      "a": "5 times",
+      "near": [
+       "12 times",
+       "6 times"
+      ],
+      "w": "wheel"
+     },
+     {
+      "q": "A handle is 21 inches wide, the axle it turns 7 inches.",
+      "a": "3 times",
+      "near": [
+       "2 times",
+       "4 times"
+      ],
+      "w": "wheel"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-does-the-job-need",
+   "can": "need",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "groups": {
+     "f": "a lot of force over a short way",
+     "q": "a quick, long or careful move",
+     "d": "only a pull in another direction"
+    },
+    "items": [
+     {
+      "t": "Crack a walnut",
+      "g": "f",
+      "e": {
+       "q": "forgets-force",
+       "d": "forgets-force"
+      }
+     },
+     {
+      "t": "Loosen a rusty nut on a bolt",
+      "g": "f",
+      "e": {
+       "q": "forgets-force",
+       "d": "forgets-force"
+      }
+     },
+     {
+      "t": "Pull a long nail out of a board",
+      "g": "f",
+      "e": {
+       "q": "forgets-force",
+       "d": "forgets-force"
+      }
+     },
+     {
+      "t": "Pry the lid off a paint can",
+      "g": "f",
+      "e": {
+       "q": "forgets-force",
+       "d": "forgets-force"
+      }
+     },
+     {
+      "t": "Press the last juice from a lemon",
+      "g": "f",
+      "e": {
+       "q": "forgets-force",
+       "d": "forgets-force"
+      }
+     },
+     {
+      "t": "Squeeze a staple through ten sheets",
+      "g": "f",
+      "e": {
+       "q": "forgets-force",
+       "d": "forgets-force"
+      }
+     },
+     {
+      "t": "Cut through a thick branch",
+      "g": "f",
+      "e": {
+       "q": "forgets-force",
+       "d": "forgets-force"
+      }
+     },
+     {
+      "t": "Lift one side of a car a little",
+      "g": "f",
+      "e": {
+       "q": "forgets-force",
+       "d": "forgets-force"
+      }
+     },
+     {
+      "t": "Shut a vise very tight",
+      "g": "f",
+      "e": {
+       "q": "forgets-force",
+       "d": "forgets-force"
+      }
+     },
+     {
+      "t": "Push a tent peg out of hard ground",
+      "g": "f",
+      "e": {
+       "q": "forgets-force",
+       "d": "forgets-force"
+      }
+     },
+     {
+      "t": "Tilt a heavy crate just an inch",
+      "g": "f",
+      "e": {
+       "q": "forgets-force",
+       "d": "forgets-force"
+      }
+     },
+     {
+      "t": "Press a dent out of a metal pot",
+      "g": "f",
+      "e": {
+       "q": "forgets-force",
+       "d": "forgets-force"
+      }
+     },
+     {
+      "t": "Pick one grain of rice from a bowl",
+      "g": "q",
+      "e": {
+       "f": "force-where-none-is-needed",
+       "d": "direction-is-force"
+      }
+     },
+     {
+      "t": "Sweep a wide floor with a light brush",
+      "g": "q",
+      "e": {
+       "f": "force-where-none-is-needed",
+       "d": "direction-is-force"
+      }
+     },
+     {
+      "t": "Lay a stamp on an envelope",
+      "g": "q",
+      "e": {
+       "f": "force-where-none-is-needed",
+       "d": "direction-is-force"
+      }
+     },
+     {
+      "t": "Toss a salad",
+      "g": "q",
+      "e": {
+       "f": "force-where-none-is-needed",
+       "d": "direction-is-force"
+      }
+     },
+     {
+      "t": "Take a splinter of paper out of glue",
+      "g": "q",
+      "e": {
+       "f": "force-where-none-is-needed",
+       "d": "direction-is-force"
+      }
+     },
+     {
+      "t": "Swing a fly swatter",
+      "g": "q",
+      "e": {
+       "f": "force-where-none-is-needed",
+       "d": "direction-is-force"
+      }
+     },
+     {
+      "t": "Lift a noodle to your mouth",
+      "g": "q",
+      "e": {
+       "f": "force-where-none-is-needed",
+       "d": "direction-is-force"
+      }
+     },
+     {
+      "t": "Move a fishing line far out over a pond",
+      "g": "q",
+      "e": {
+       "f": "force-where-none-is-needed",
+       "d": "direction-is-force"
+      }
+     },
+     {
+      "t": "Turn a page with a pointer",
+      "g": "q",
+      "e": {
+       "f": "force-where-none-is-needed",
+       "d": "direction-is-force"
+      }
+     },
+     {
+      "t": "Dust the top of a high shelf",
+      "g": "q",
+      "e": {
+       "f": "force-where-none-is-needed",
+       "d": "direction-is-force"
+      }
+     },
+     {
+      "t": "Hold a butterfly picture by its corner",
+      "g": "q",
+      "e": {
+       "f": "force-where-none-is-needed",
+       "d": "direction-is-force"
+      }
+     },
+     {
+      "t": "Wave a flag on a long pole",
+      "g": "q",
+      "e": {
+       "f": "force-where-none-is-needed",
+       "d": "direction-is-force"
+      }
+     },
+     {
+      "t": "Raise a light flag while you stand on the ground",
+      "g": "d",
+      "e": {
+       "f": "direction-is-force",
+       "q": "direction-is-force"
+      }
+     },
+     {
+      "t": "Pull a curtain open from the side",
+      "g": "d",
+      "e": {
+       "f": "direction-is-force",
+       "q": "direction-is-force"
+      }
+     },
+     {
+      "t": "Send a paper note along a line and back",
+      "g": "d",
+      "e": {
+       "f": "direction-is-force",
+       "q": "direction-is-force"
+      }
+     },
+     {
+      "t": "Haul a light bird feeder up over a branch",
+      "g": "d",
+      "e": {
+       "f": "direction-is-force",
+       "q": "direction-is-force"
+      }
+     },
+     {
+      "t": "Pull down to lift a small lamp",
+      "g": "d",
+      "e": {
+       "f": "direction-is-force",
+       "q": "direction-is-force"
+      }
+     },
+     {
+      "t": "Open a high window flap from below",
+      "g": "d",
+      "e": {
+       "f": "direction-is-force",
+       "q": "direction-is-force"
+      }
+     },
+     {
+      "t": "Hoist a small sail while you stay on deck",
+      "g": "d",
+      "e": {
+       "f": "direction-is-force",
+       "q": "direction-is-force"
+      }
+     },
+     {
+      "t": "Pull sideways to lower a stage picture",
+      "g": "d",
+      "e": {
+       "f": "direction-is-force",
+       "q": "direction-is-force"
+      }
+     },
+     {
+      "t": "Raise a paper star to the ceiling from the floor",
+      "g": "d",
+      "e": {
+       "f": "direction-is-force",
+       "q": "direction-is-force"
+      }
+     },
+     {
+      "t": "Lead a light cord round a corner of the room",
+      "g": "d",
+      "e": {
+       "f": "direction-is-force",
+       "q": "direction-is-force"
+      }
+     }
+    ],
+    "ask": "job"
+   },
+   "items": 10
+  },
+  {
+   "id": "too-much-too-little",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "tml",
+    "items": [
+     {
+      "id": "nut",
+      "show": "A nutcracker multiplies the push 5 times. Tongs give less force than you put in.",
+      "a": "It hardly opens, and it crushes",
+      "no": {
+       "It is too weak for salad": "more-is-better",
+       "Salad needs even more force": "force-where-none-is-needed"
+      }
+     },
+     {
+      "id": "slow",
+      "show": "A crank with the number 200 lifts a small box very easily. The workers hate it.",
+      "a": "They must turn it for ages",
+      "no": {
+       "It takes too much force": "more-is-better",
+       "It lifts the box too fast": "more-is-better"
+      }
+     },
+     {
+      "id": "beam",
+      "show": "A load of 500 pounds must go up. A worker can pull with 50 for a while.",
+      "a": "10",
+      "no": {
+       "5": "forgets-force",
+       "550": "more-is-better"
+      }
+     },
+     {
+      "id": "real",
+      "show": "The shape of a hoist says 4 times. A test shows 3 and a half.",
+      "a": "Both: the test includes rubbing",
+      "no": {
+       "The test must be wrong": "sum-is-all",
+       "The shape must be wrong, so rope parts do not count": "sum-is-all"
+      }
+     },
+     {
+      "id": "work",
+      "show": "A ramp has the number 5.",
+      "a": "None of it at all",
+      "no": {
+       "A fifth of it": "less-work",
+       "Four fifths of it": "less-work"
+      }
+     },
+     {
+      "id": "chop",
+      "show": "With chopsticks the tips move farther than your fingers.",
+      "a": "Less force out at the tips",
+      "no": {
+       "The noodles get heavier": "less-work",
+       "There is none, they are better than any lever": "more-is-better"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Ramp A is 10 feet long, ramp B 20 feet. Both go up 2 feet. A strong helper has many light boxes and little time.",
+      "a": "A, since the short way saves time",
+      "no": {
+       "B, since its number is higher": "more-is-better",
+       "Neither, since ramps always slow you down": "forgets-force"
+      }
+     },
+     {
+      "id": "flag",
+      "show": "A flagpole has one fixed wheel on top.",
+      "a": "1",
+      "no": {
+       "2, since a pulley always helps": "direction-is-force",
+       "0, since it does nothing": "direction-is-force"
+      }
+     },
+     {
+      "id": "grip",
+      "show": "An old man cannot open jars any more. You design a helper.",
+      "a": "A wide part for the hand",
+      "no": {
+       "A thin rod for the hand": "forgets-force",
+       "A long string on the lid that he can wave": "force-where-none-is-needed"
+      }
+     },
+     {
+      "id": "door",
+      "show": "The handle of a heavy door sits far from the hinges.",
+      "a": "You would have to push harder",
+      "no": {
+       "You would push less": "forgets-force",
+       "Nothing would change, it is the same door": "sum-is-all"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "near-the-spine-or-far",
+   "can": "feel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a big, heavy book lying shut on the table; its spine is the hinge",
+      "far": "the outer edge of the cover",
+      "near": "the cover, one finger wide from the spine"
+     },
+     {
+      "thing": "a large cardboard box, on its side, whose lid flap swings on its fold",
+      "far": "the outer edge of the flap",
+      "near": "the flap, one finger wide from the fold"
+     }
+    ]
+   },
+   "materials": "{thing} | a ruler | a small strip of paper tape to mark two places",
+   "setup": "mark two places: far = {far}; near = {near}",
+   "ask": "your child lifts the moving part with one finger pushed under or against it at the far mark, then at the near mark; slowly | ask before: which is easier? at which place does the finger move farther? | usual result: far out it is easy and the finger goes a long way; near the hinge it is hard and the finger moves a little | measure both distances from the hinge and divide: far ÷ near: about that many times easier | ask: where does a real door have its handle, and why?",
+   "watch": [
+    {
+     "see": "joins easy with a longer way",
+     "means": "has the trade",
+     "next": "ask: when would you want the hard place, near the hinge?"
+    },
+    {
+     "see": "pushes at a slant",
+     "means": "then one cannot compare",
+     "next": "say: push straight against the cover both times"
+    },
+    {
+     "see": "expects just the number of the sum",
+     "means": "the cover bends and is heavy itself",
+     "next": "good enough if near is clearly harder"
+    }
+   ],
+   "safety": "use the book or the box, no real door: fingers get crushed at hinges | let the cover down slowly, fingers out"
+  },
+  {
+   "id": "the-tool-shop",
+   "can": "shop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "pull a thumb-thick weed with a deep root out of hard ground",
+      "ans": "much force, short way: a long bar with its turning point close to the root"
+     },
+     {
+      "job": "take a letter out of a gap behind a radiator that is cold",
+      "ans": "reach and touch: long thin tongs, less force and more way"
+     },
+     {
+      "job": "get a wheelbarrow of earth up a step 1 foot high, with a push of a quarter of its weight",
+      "ans": "a ramp at least 4 feet long; a bit longer, since it rubs"
+     },
+     {
+      "job": "hang light paper lamps high up in a hall, from the floor",
+      "ans": "one fixed wheel and a cord: only the direction has to change"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you are the customer in a tool shop; you want: {job}",
+   "ask": "your child is the seller and must ask first: how heavy? how far? how quick? how careful? | then draws the tool and marks hand side and load side | you ask: could I have a stronger one? is that better? | for you: {ans} | ask: what does the customer pay in way or time? | then swap",
+   "watch": [
+    {
+     "see": "asks before offering",
+     "means": "starts with the job",
+     "next": "ask: which question helped you most?"
+    },
+    {
+     "see": "sells the strongest tool each time",
+     "means": "strong sounds like good",
+     "next": "as the customer say: I turned the crank for an hour"
+    },
+    {
+     "see": "draws a tool that nobody has seen",
+     "means": "good: that is how tools begin",
+     "next": "ask: how would you test it with cardboard?"
+    }
+   ],
+   "safety": "talking and drawing only | cords in play: none; nobody goes near a hot radiator"
+  }
+ ],
+ "left_out": {
+  "output divided by input, way as price": "in mechanical-advantage-intro",
+  "telling tools apart as force or reach": "in levers",
+  "weighing loads with a rubber band": "left out: bands snap toward faces; the shape gives the number"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mechanical_advantage"
+ ]
+}

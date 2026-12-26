@@ -23,20 +23,27 @@ status: validated
 # Place Value: Hundreds, Tens, and Ones to 1000
 
 ## Core Idea
-Numbers to 1000 are built from hundreds, tens, and ones. 347 means 3 hundreds, 4 tens, and 7 ones. Understanding how digits represent different values is the foundation for larger calculations.
+Ten ones make a ten, ten tens make a hundred, and ten hundreds make a thousand. The number 347 is 3 hundreds, 4 tens and 7 ones. The place of a digit tells what it is worth. You can also unpack a hundred: 250 is 2 hundreds and 5 tens, and it is also 25 tens.
 
 ## How It's Best Learned
-Use base-ten blocks or drawings to represent three-digit numbers. Start with numbers like 100, 200, 300, then add tens and ones. Show how changing a digit in different positions changes the number's value.
+1. Draw a box on squared paper, 24 squares wide and 16 high. You both guess how many squares are in it.
+2. Your child rings blocks of ten by ten, then strips of ten, then counts the rest: 2 hundreds, 16 tens and 24 ones. Trade until you have 384.
+3. Write 250 and ask, "How many tens?" One may say 5, the digit in the tens place. Another may say 25, all the tens together. Both are right, so ask which is meant.
+4. Count aloud past a full hundred, on and back: 398, 399, 400, 401.
+5. Change one digit, so 347 becomes 367. Ask, "By how much did it change?" The answer is 20.
+
+If your child is stuck, draw a square for a hundred, a stroke for a ten and a dot for a one.
 
 ## Common Misconceptions
-- Thinking 250 has 25 tens (it has 2 hundreds and 5 tens)
-- Confusing the place of each digit
-- Not understanding that 100 = 10 tens
+- Your child sees only 5 tens in 250. Draw the 2 hundreds as ten strokes each, and there are 25 tens in all. The 5 is only the digit in the tens place.
+- After 399 your child writes 3100 or 390. Write 399 again and point out that the tens and ones columns are full, with 9 tens and 9 ones. Then add one.
+- Your child reads a digit without its place and takes 367 for 2 more than 347. Ask, "Two what?"
+- Your child takes 28 tens for less than 2 hundreds, because the word hundreds sounds larger. Pack ten tens into a hundred together.
 
 ## Questions
 
 ```yaml
-- question: "What is the value of the digit 4 in the number 347?"
+- question: "What is the 4 worth in the number 347?"
   type: multiple-choice
   options:
     - "4, because it is the digit 4"
@@ -44,41 +51,49 @@ Use base-ten blocks or drawings to represent three-digit numbers. Start with num
     - "400, because it is in the hundreds place"
     - "47, because it comes before the 7"
   answer: 1
-  explanation: "In 347, the digit 4 is in the tens place, so its value is 4 × 10 = 40. The digit alone does not determine the value — its position does. The 3 is in the hundreds place (value 300), the 4 is in the tens place (value 40), and the 7 is in the ones place (value 7). This is the definition of place value: the same digit means something completely different depending on where it sits."
+  explanation: "The 4 stands in the tens place, so it is worth 4 tens, and that is 40. The 3 is worth 300, and the 7 is worth 7."
 
-- question: "How many tens are in the number 250?"
+- question: "How many tens can you make out of 250 altogether, if you unpack the hundreds too?"
   type: multiple-choice
   options:
-    - "25 tens, because you can read '25' from the first two digits"
-    - "5 tens, because the tens digit is 5"
-    - "2 tens, because the hundreds digit is 2"
-    - "0 tens, because 250 ends in 0"
-  answer: 1
-  explanation: "The tens digit in 250 is 5, so there are 5 tens (worth 50), in addition to 2 hundreds (worth 200) and 0 ones. The classic mistake is reading '25' from the first two digits and concluding '25 tens' — but that conflates the hundreds and tens digits into a single number. Each digit is read independently in its own place. 250 = 2 hundreds + 5 tens + 0 ones."
+    - "5"
+    - "250"
+    - "2"
+    - "25"
+  answer: 3
+  explanation: "Each hundred gives 10 tens, so 2 hundreds give 20, and 5 more are there already: 25 tens. The 5 in the tens place counts only the tens that are not packed into hundreds."
 
-- question: "The digit 3 always represents the value 3, regardless of where it appears in a number."
+- question: "A 3 is always worth 3, wherever it stands in a number."
   type: true-false
   answer: false
-  explanation: "False. This is precisely what place value means. The digit 3 in 300 represents 3 × 100 = 300. The same digit 3 in 30 represents 3 × 10 = 30. In 3, it represents 3 × 1 = 3. The digit alone is not the value — the digit combined with its position is the value. This is the fundamental principle of our number system."
+  explanation: "It depends on the place. In 347 the 3 is worth 300. In 134 it is worth 30. In 403 it is worth just 3."
 
-- question: "In the number 400, there are 4 hundreds but also 40 tens — both statements describe the same quantity."
+- question: "400 is 4 hundreds, and it is also 40 tens."
   type: true-false
   answer: true
-  explanation: "True. 400 = 4 hundreds = 40 tens, because 1 hundred = 10 tens. Both descriptions are correct representations of the same number. This flexibility — understanding that hundreds can be unpacked into tens — is important for addition and subtraction requiring regrouping. The bundling pattern (10 ones = 1 ten, 10 tens = 1 hundred) applies at every level."
+  explanation: "Each hundred is 10 tens, so 4 hundreds are 40 tens. It is the same number, packed in another way."
 
-- question: "Why is our number system called a 'place value' system? What does 'place' mean, and how does it change the value of a digit?"
+- question: "What does 'place value' mean?"
   type: short-answer
-  answer: "In a place value system, the value of a digit depends entirely on its position in the number, not just on the digit itself. Each position represents a different power of ten: the ones place, the tens place, the hundreds place. A digit is multiplied by the value of its place: 3 in the hundreds place equals 300; the same digit 3 in the ones place equals 3. 'Place' is the location; 'value' is what the digit is worth at that location."
-  explanation: "This is why the zero in 307 matters: it holds the tens place empty (zero tens), ensuring the 3 stays in the hundreds place rather than sliding down. Without the placeholder zero, 307 would look like 37 — a completely different number. Place is meaning in our number system."
+  answer: "What a digit is worth depends on the place where it stands. A 3 in the hundreds place is worth 300. In the tens place it is worth 30, and in the ones place it is worth 3."
+  explanation: "That is why the 0 in 307 matters. It says that there are no tens left over, and it keeps the 3 in the hundreds place. Without the 0 you would read 37."
 ```
 
 ## Explainer
 
-You already understand that a two-digit number like 47 means 4 tens and 7 ones. Now we extend exactly that logic one step further: we add a **hundreds place** to the left. Just as 10 ones bundle into 1 ten, 10 tens bundle into 1 hundred. That bundling pattern is the core rule of our number system.
+You know that 47 has 4 tens and 7 ones. Now one more place comes at the left. It is the hundreds place.
 
-So 347 means 3 hundreds, 4 tens, and 7 ones. You can picture this with base-ten blocks: three flat hundred-squares, four ten-rods, and seven individual cubes. The digit in each position tells you how many of that size block you have. Change the digit and you change the value — moving from 347 to 547 adds 2 more hundred-flats, making the number 200 larger.
+Ten ones make a ten. Ten tens make a hundred. Ten hundreds make a thousand.
 
-The key insight is that **position carries meaning**. The same digit, 3, means something completely different depending on where it sits. In 300, the 3 means 300. In 30, the same 3 means only 30. In 3, it means 3. The digit alone is not the value — the digit combined with its place is the value. This is why the system is called **place value**.
+Look at 347. Draw 3 squares, 4 strokes and 7 dots. Each square is a hundred, each stroke is a ten and each dot is a one. So 347 is 300 and 40 and 7.
 
-The tricky case is numbers like 250 or 400. In 250, the 2 is in the hundreds place (worth 200), the 5 is in the tens place (worth 50), and the 0 in the ones place means zero ones. There are 2 hundreds and 5 tens — not 25 tens. When you see 100, remember it is just 10 tens compacted into a new level: 100 = 10 × 10. This understanding directly prepares you for adding and subtracting three-digit numbers, where you will regroup across all three place-value positions.
+The place tells what a digit is worth. In 347, the 3 is worth 300. In 134, the 3 is worth 30. In 403, the 3 is worth just 3.
+
+The 0 in 403 says that there are no tens left over. Without the 0 you would read 43.
+
+You can also unpack. Take 250. It is 2 hundreds and 5 tens. Now open the hundreds, and you have 25 tens. Both are true. The digit in the tens place is 5. All the tens together are 25.
+
+Now count on. After 399, the ones are full and the tens are full. So 400 comes next. After 999 comes 1,000.
+
+You will need unpacking later. It helps when you take away and there are too few tens.
 

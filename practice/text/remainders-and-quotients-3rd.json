@@ -1,0 +1,161 @@
+{
+ "title": "What is left over",
+ "intro": "Your child is learning to find how many full groups there are and what is left, and to let the story decide what to do with the rest.",
+ "errors": {
+  "gives-the-share": {
+   "means": "Your child may be answering the other question.",
+   "next": "Ask, \"Which ones did nobody get?\""
+  },
+  "counts-what-is-missing": {
+   "means": "Your child may be looking at the next full round.",
+   "next": "Ask, \"What lies there now?\""
+  },
+  "stops-too-early": {
+   "means": "Your child may be stopping while one more round is possible.",
+   "next": "Ask, \"Is there enough left for everyone to get one more?\""
+  },
+  "rounds-up": {
+   "means": "Your child may be handing out leftovers that do not go round.",
+   "next": "Multiply back and ask, \"Is it more than there was?\""
+  },
+  "gives-the-rest": {
+   "means": "Your child may be answering the other question.",
+   "next": "Ask, \"How many does one friend hold?\""
+  },
+  "goes-by-the-last-digit": {
+   "means": "Your child may be thinking of tens as if they left nothing.",
+   "next": "10 ÷ 4 leaves 2. Ask, \"So do the tens matter?\""
+  },
+  "loses-count-of-fours": {
+   "means": "Your child may not have the nearest number of the 4 times table.",
+   "next": "Ask, \"Which number of the 4 times table is just below?\""
+  },
+  "forgets-the-last-few": {
+   "means": "Your child may be stopping when the division is done.",
+   "next": "Ask, \"What happens to the ones that are left over?\""
+  },
+  "counts-a-part-as-full": {
+   "means": "Your child may think you always take one more.",
+   "next": "Ask, \"Can it be used if it is not full?\""
+  },
+  "answers-with-the-rest": {
+   "means": "Your child may be reading the question too fast.",
+   "next": "Ask, \"What does the story want to know?\""
+  },
+  "answers-with-the-groups": {
+   "means": "Your child may be stopping when the division is done.",
+   "next": "Ask, \"What does the story want to know?\""
+  }
+ },
+ "tasks": {
+  "share-larger-numbers": {
+   "title": "Share and see what is left",
+   "about": "This checks whether your child can find the answer and what is left with larger numbers."
+  },
+  "what-do-fours-leave": {
+   "title": "What do fours leave?",
+   "about": "This checks whether your child can say what a number leaves after fours."
+  },
+  "what-happens-to-the-rest": {
+   "title": "What about the rest?",
+   "about": "This checks whether your child can decide what the story does with the rest."
+  },
+  "which-weekday-will-it-be": {
+   "title": "Which weekday will it be?",
+   "materials": "You need paper and a pencil, and a calendar for checking if you have one.",
+   "setup": "Ask, \"Which weekday is it today?\"",
+   "say": "Say, \"Which weekday will it be in {n} days? Find it without counting all the days.\" Ask, \"How many full weeks are in it? What do they change? How many days are left?\" Check on a calendar, or count the last days on your fingers. Answer: {n} ÷ 7 is {w} weeks and {r} days, so it is {r} weekdays after today.",
+   "watch": [
+    {
+     "see": "Counts all the days.",
+     "means": "That is sure, but slow.",
+     "next": "Ask, \"Which weekday is it in 7 days? In 14?\""
+    },
+    {
+     "see": "Goes on by {w} days.",
+     "means": "Your child may be taking the weeks for the days.",
+     "next": "Ask, \"What do full weeks do to the weekday?\""
+    },
+    {
+     "see": "Uses only what is left.",
+     "means": "Your child may see what the remainder is good for.",
+     "next": "Ask, \"And which day was it {r} days ago?\""
+    }
+   ]
+  },
+  "the-secret-number": {
+   "title": "The secret number",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write this: divided by {a} it leaves {x}. Divided by {b} it leaves {y}.",
+   "say": "Say, \"I am thinking of a number below 40. Here are two clues.\" Ask, \"Which numbers fit the first clue? Which of them fit the second one too?\" Then ask, \"Is there only one? How far apart are they?\" Then your child makes such a riddle for you. Answer: the first clue gives {l}. Both clues give {s}, always {k} apart.",
+   "watch": [
+    {
+     "see": "Tries any numbers.",
+     "means": "Your child may not be using the clue to make a list.",
+     "next": "Ask, \"Can you name one that leaves {x}? How do you get the next one?\""
+    },
+    {
+     "see": "Lists the numbers for the first clue and tests them.",
+     "means": "Your child may be working in an order.",
+     "next": "Ask, \"Could you have begun with the other clue?\""
+    },
+    {
+     "see": "Stops at the first that fits.",
+     "means": "That is one answer of several.",
+     "next": "Ask, \"Is there another one below 40?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "four": "You divide by 4. What is left? Tap one. Then tap the check mark.",
+  "four.r0": "It is in the 4 times table.",
+  "four.n16": "4 × 4 = 16, nothing is left.",
+  "four.n28": "7 × 4 = 28, nothing is left.",
+  "four.n32": "8 × 4 = 32, nothing is left.",
+  "four.n36": "9 × 4 = 36, nothing is left.",
+  "four.n40": "10 × 4 = 40, nothing is left.",
+  "four.n52": "13 × 4 = 52, nothing is left.",
+  "four.n56": "14 × 4 = 56, nothing is left.",
+  "four.n60": "15 × 4 = 60, nothing is left.",
+  "four.n72": "18 × 4 = 72, nothing is left.",
+  "four.n76": "19 × 4 = 76, nothing is left.",
+  "four.r1": "It is 1 more than a number of the 4 times table.",
+  "four.n13": "3 × 4 = 12, and 1 more is 13.",
+  "four.n17": "4 × 4 = 16, and 1 more is 17.",
+  "four.n25": "6 × 4 = 24, and 1 more is 25.",
+  "four.n33": "8 × 4 = 32, and 1 more is 33.",
+  "four.n37": "9 × 4 = 36, and 1 more is 37.",
+  "four.n57": "14 × 4 = 56, and 1 more is 57.",
+  "four.n61": "15 × 4 = 60, and 1 more is 61.",
+  "four.n69": "17 × 4 = 68, and 1 more is 69.",
+  "four.n73": "18 × 4 = 72, and 1 more is 73.",
+  "four.n77": "19 × 4 = 76, and 1 more is 77.",
+  "four.r2": "It is 2 more than a number of the 4 times table.",
+  "four.n10": "2 × 4 = 8, and 2 more is 10.",
+  "four.n14": "3 × 4 = 12, and 2 more is 14.",
+  "four.n22": "5 × 4 = 20, and 2 more is 22.",
+  "four.n26": "6 × 4 = 24, and 2 more is 26.",
+  "four.n30": "7 × 4 = 28, and 2 more is 30.",
+  "four.n46": "11 × 4 = 44, and 2 more is 46.",
+  "four.n50": "12 × 4 = 48, and 2 more is 50.",
+  "four.n54": "13 × 4 = 52, and 2 more is 54.",
+  "four.n58": "14 × 4 = 56, and 2 more is 58.",
+  "four.n70": "17 × 4 = 68, and 2 more is 70.",
+  "four.r3": "It is 3 more than a number of the 4 times table.",
+  "four.n11": "2 × 4 = 8, and 3 more is 11.",
+  "four.n15": "3 × 4 = 12, and 3 more is 15.",
+  "four.n19": "4 × 4 = 16, and 3 more is 19.",
+  "four.n23": "5 × 4 = 20, and 3 more is 23.",
+  "four.n27": "6 × 4 = 24, and 3 more is 27.",
+  "four.n35": "8 × 4 = 32, and 3 more is 35.",
+  "four.n47": "11 × 4 = 44, and 3 more is 47.",
+  "four.n59": "14 × 4 = 56, and 3 more is 59.",
+  "four.n71": "17 × 4 = 68, and 3 more is 71.",
+  "four.n79": "19 × 4 = 76, and 3 more is 79.",
+  "rest": "You divide, and something is left over. What does the story want? Tap one. Then tap the check mark.",
+  "rest.up": "Nobody and nothing may stay behind, so one more is needed for the last few.",
+  "rest.down": "Only full ones count. What is left is too little for another.",
+  "rest.left": "The story asks for what did not go into the equal groups."
+ }
+}

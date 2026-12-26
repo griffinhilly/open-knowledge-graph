@@ -28,61 +28,76 @@ status: validated
 # Number Line to 1000
 
 ## Core Idea
-A number line from 0 to 1000 allows students to locate, order, and reason about three-digit numbers. Benchmark numbers — 100, 200, 300, … 1000 — divide the line into equal intervals. A number like 450 sits halfway between 400 and 500. Using a number line to place and compare numbers builds a mental model of the number system that supports estimation and rounding.
+On a number line every number has its place, and equal steps are equally long. 500 is in the middle between 0 and 1000, and 450 is in the middle between 400 and 500. To find a number, look between which hundreds it lies, then how far to go on. Read both ends first and find out how much one part is worth.
 
 ## How It's Best Learned
-Provide open number lines (endpoints only) and ask students to place specific numbers, justifying their placement. Work with scaled number lines where major marks represent 100 and minor marks represent 10. Connect to comparing: numbers farther right are greater.
+1. Take a strip of paper as long as your arm. Write 0 at the left end and 1000 at the right end.
+2. Say a number, such as 150. Your child puts a dot there by eye.
+3. Fold the strip in half and in half again. Write 250, 500 and 750 at the folds. Ask, "Does the dot still fit?"
+4. Draw three lines of the same length: 0 to 1000, 400 to 500 and 430 to 440. Your child finds 437 on each.
+5. Ask, "Which is nearer to 500, 460 or 550?" It is 460, which is 40 away.
+
+Many children put small numbers too far to the right on such a long line. It is common in second grade and much rarer by fourth grade. Finding the middle first helps.
+
+If your child is stuck, do the same with a line from 0 to 100.
 
 ## Common Misconceptions
-- Placing numbers without regard to scale (treating all intervals as equal regardless of the range shown).
-- Confusing which endpoint is larger when the scale is unusual.
-- Not using benchmark numbers to estimate placement.
+- Your child puts small numbers too far to the right, such as 150 near the middle. Ask, "What is in the middle?"
+- Your child counts each part as 1 or as 10, whatever the ends are. Count along together with that number and ask, "Do you come out at the end?"
+- Your child takes 550 for nearer to 500 than 460, because it begins with 5. Work out both gaps together: 40 and 50.
+- Your child counts the marks and not the steps, and lands one part off. Put a finger on the start and jump.
 
 ## Questions
 
 ```yaml
-- question: "A student is placing 730 on a number line from 0 to 1000 with benchmarks marked at every hundred. Where should 730 go?"
+- question: "A line goes from 0 to 1000 and has a mark at every hundred. Where does 730 go?"
   type: multiple-choice
   options:
-    - "Halfway between 700 and 800"
-    - "Three-tenths of the way from 700 toward 800"
-    - "Three-tenths of the way from 800 toward 900"
-    - "Closer to 800 than to 700, since 730 is high in the 700s"
+    - "In the middle between 700 and 800"
+    - "Between 700 and 800, nearer to 700"
+    - "Between 800 and 900, nearer to 800"
+    - "Between 700 and 800, nearer to 800"
   answer: 1
-  explanation: "The hundreds digit (7) tells you which section: between 700 and 800. The tens digit (3) tells you how far: 30 out of 100 steps, which is 3/10 of the way from 700 toward 800. This places 730 much closer to 700 than to 800 — 730 is only 30 from 700 but 70 from 800. The halfway point would be 750. Place value turns directly into spatial position on the number line."
+  explanation: "730 is 30 past 700, and from there it is still 70 to 800. So it is nearer to 700. The middle between them is 750."
 
-- question: "A student marks a number line from 0 to 1000. She places 500 near the three-quarter mark of the line rather than at the center. What went wrong?"
+- question: "A line goes from 0 to 1000. Somebody puts 500 three quarters of the way along. What do you say?"
   type: multiple-choice
   options:
-    - "She correctly identified 500 as more than halfway because 5 is more than 4"
-    - "She ignored the equal-interval requirement — 500 must go exactly halfway since it is equidistant from 0 and 1000"
-    - "She should have placed 500 closer to 1000 because thousands are larger units"
-    - "She was right — 500 is three-quarters of the way to 1000"
+    - "That is right, 500 is a large number"
+    - "Move it back to the middle"
+    - "Move it to the end, next to 1000"
+    - "Any place is fine"
   answer: 1
-  explanation: "On any number line, equal spacing between marks is required. 500 is exactly 500 units from both 0 and 1000, so it belongs precisely at the center. Placing it at the three-quarter mark violates the equal-interval principle and reflects a failure to maintain proportional scale. The number line's meaning depends entirely on consistent spacing."
+  explanation: "From 0 to 500 it is just as far as from 500 to 1000, so 500 is in the middle. Three quarters of the way along is 750."
 
-- question: "On a number line from 0 to 1000, the hundreds digit of a three-digit number tells you which 100-unit section it falls in, and the tens digit tells you how far into that section it sits."
+- question: "On a line from 0 to 1000, the 6 of 643 tells you that it lies between 600 and 700. The 4 tells you to go on about 40."
   type: true-false
   answer: true
-  explanation: "This is exactly how place value maps onto the number line. For 643: the '6' places it between 600 and 700; the '4' shows it is 40 out of 100 units into that section — about 40% of the way from 600 to 700. Understanding this turns place value from abstract digits into a spatial location, making the number line a powerful mental model."
+  explanation: "The 6 stands for 6 hundreds, so 643 lies between 600 and 700. The 4 stands for 4 tens, so go on 40 past 600 and then a tiny bit more. That is a little before the middle, which is 650."
 
-- question: "Using benchmark numbers (100, 200, 300...) to place numbers on a number line is only an approximation — for precision, you must count every unit from 0."
+- question: "A line goes from 400 to 500 and is cut into 10 equal parts. The end of the third part is 430."
   type: true-false
-  answer: false
-  explanation: "Benchmark numbers give exact, not approximate, placement when used correctly with proportional reasoning. Locating 650 by finding the 600–700 section and placing it halfway is precise. Counting every unit from 0 would be impractical for large number lines. The purpose of benchmarks is to give accurate placement efficiently — by using the scale built into the number line itself."
+  answer: true
+  explanation: "From 400 to 500 it is 100, so in ten equal parts each part is 10. Three parts on from 400 is 430. You would get 403 if you counted each part as 1."
 
-- question: "How does understanding place value help you place a number like 480 on a number line from 0 to 1000?"
+- question: "Where do you put 480 on a line from 0 to 1000?"
   type: short-answer
-  answer: "The hundreds digit (4) tells you the number falls between 400 and 500. The tens digit (8) tells you it is 80 out of 100 units into that section — 80% of the way from 400 to 500, so very close to 500. Place the point about 4/5 of the way between 400 and 500."
-  explanation: "Place value encodes spatial position directly: the hundreds digit selects the 100-unit section, the tens digit shows the percentage across that section. A number is not just a count — it is a position, and place value tells you exactly where to look on the number line without counting from 0."
+  answer: "Between 400 and 500, close to 500: it is 80 past 400 and only 20 before 500. That is also just before the middle of the whole line"
+  explanation: "The hundreds digit tells between which hundreds. The tens digit tells how far to go on."
 ```
 
 ## Explainer
 
-You have already used a number line that goes from 0 to 20 — you know that numbers to the right are greater, numbers to the left are smaller, and the spaces between marks are equal. The number line to 1000 works in exactly the same way. The difference is scale: instead of moving one tick at a time, you move by hundreds. Your knowledge of place value (hundreds, tens, ones) becomes the key for navigating this much larger number line.
+A line to 1000 works like the short line you know. Small numbers are at the left. Large numbers are at the right. The steps are equal, so the same jump in numbers is the same length on the line.
 
-**Benchmark numbers** — 0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000 — act as anchors. They divide the number line into ten equal sections, just like 0, 2, 4, 6, 8, 10 divide a 0–10 line into five sections. Your prior work with skip-counting by 100s means you already know these landmarks by heart. When you want to place 650, you first locate 600 and 700, then find the halfway point (650), and place the number there. When you want to place 720, you know it is closer to 700 than to 800 — 20 out of 100 of the way from 700 toward 800.
+First, look at both ends. Cut a line from 0 to 1000 into ten parts, and each part is 100. Cut a line from 400 to 500 into ten parts, and each part is only 10.
 
-The reason place value matters so much here is that the digits tell you exactly where to look. The hundreds digit tells you which section of the number line you are in (6__ means between 600 and 700). The tens digit tells you how far into that section (65_ means 50% of the way from 600 to 700). The ones digit makes fine adjustments. This is place value turned into a spatial location — a number is not just a count, it is a position.
+Some marks are a big help. 500 is in the middle of the line. 250 is in the middle of the first half. 750 is in the middle of the second half.
 
-Placing numbers on this number line is preparation for **rounding**, which you will use soon. Rounding asks: is this number closer to the lower hundred or the upper hundred? If you can picture 650 sitting exactly in the middle between 600 and 700, you already understand the hardest part of rounding to the nearest hundred. The number line makes "closer to" a visual, intuitive question before it becomes a rule.
+Where is 720? It is between 700 and 800. It is 20 past 700, so it is much nearer to 700. Where is 650? It is just in the middle of 600 and 700.
+
+Now zoom in on 437. On the long line it is only a dot somewhere past 400. On a line from 400 to 500, you can see it is past 430. On a line from 430 to 440, it is just at the seventh mark.
+
+Which is nearer to 500, 460 or 550? It is 460. Do not go by the first digit. Go by how far the way is.
+
+A jug or a thermometer has a line like this too. It just stands up.

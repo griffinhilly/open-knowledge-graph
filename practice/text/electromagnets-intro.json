@@ -1,0 +1,135 @@
+{
+ "title": "Electromagnets",
+ "intro": "Your child is learning that a coil of coated wire with current in it acts like a magnet. It pulls while the current flows and lets go when it stops, apart from a weak rest that may stay.",
+ "errors": {
+  "thinks-it-gets-weaker": {
+   "means": "Your child may not see what turns, current and iron do, and may call a change for the better a loss.",
+   "next": "Ask, \"More loops, more current, or iron in the middle: which of the three is it?\""
+  },
+  "misses-a-change": {
+   "means": "The change may look small, so your child may say that nothing changes.",
+   "next": "Ask, \"Do turns, current or the iron core change?\""
+  },
+  "thinks-it-gets-stronger": {
+   "means": "Your child may read only that something was changed, and call a change for the worse a gain.",
+   "next": "Ask, \"What does the magnet have less of now?\""
+  },
+  "outside-things-count": {
+   "means": "Outside things catch the eye, so your child may think color, place or side matters.",
+   "next": "Ask, \"Does that change the turns, the current or the iron?\""
+  },
+  "always-on": {
+   "means": "Magnets on the fridge never stop, so your child may think an electromagnet stays magnetic.",
+   "next": "Ask, \"What makes the pull here, and what happens when that stops?\""
+  },
+  "stuff-in-the-wire": {
+   "means": "It helps to picture something, so your child may think of the pull as a stuff that is stored or stuck.",
+   "next": "Ask, \"What flows, and what happens when it stops?\""
+  },
+  "all-metals": {
+   "means": "Most metal things at home are steel, so your child may think a magnet pulls every metal.",
+   "next": "Ask, \"What is a drink can made of?\""
+  },
+  "electro-is-best": {
+   "means": "An electromagnet sounds modern and strong, so your child may pick it for every job.",
+   "next": "Ask, \"What happens in a power cut?\""
+  },
+  "two-changes": {
+   "means": "The result looks good, so your child may not mind two changes at once.",
+   "next": "Ask, \"Which change helped? How do you know?\""
+  }
+ },
+ "tasks": {
+  "stronger-or-weaker": {
+   "title": "Stronger or weaker?",
+   "about": "This checks whether your child can say whether a change makes an electromagnet stronger or weaker."
+  },
+  "why-does-it-let-go": {
+   "title": "Why does it let go?",
+   "about": "This checks whether your child can explain what an electromagnet does when the current or the coil changes."
+  },
+  "the-crane-game": {
+   "title": "The crane game",
+   "materials": "A paper disc as the crane magnet, small paper slips, a pencil, and two sheets of paper for the scrap yard and the truck. Use no battery, no wire and no magnet.",
+   "setup": "Write one word on each slip: {load}. Lay the slips on the sheet that is the yard. You are the crane and do only what you are told.",
+   "say": "Your child gives orders: go left, go down, current on, up, stop, current off. You do just that. With the current on, only iron and steel come up. With it off, everything drops. No order for current means nothing sticks. Answer: {ans}. Then swap, and your child is the crane. Ask, \"How would you make this crane stronger, two ways?\" More turns and more current. The price of more current is heat.",
+   "watch": [
+    {
+     "see": "Says \"current off\" when the load is over the truck.",
+     "means": "Your child has the point of an electromagnet.",
+     "next": "Ask, \"What would happen with a permanent magnet here?\""
+    },
+    {
+     "see": "Forgets to switch on.",
+     "means": "Magnets at home need no switch.",
+     "next": "Do just as told: go down and come up empty. Then wait."
+    },
+    {
+     "see": "Wants the can to come up as well.",
+     "means": "Many people think all metal is pulled.",
+     "next": "Ask, \"Does a drink can stick to a fridge magnet?\" Most do not: they are aluminum."
+    },
+    {
+     "see": "Switches off on the way.",
+     "means": "This is a good chance to talk about safety.",
+     "next": "Ask, \"Who may stand under a load?\" Nobody, ever."
+    }
+   ],
+   "safety": "Use paper only, with no battery and no wire on the table. A bare coil straight across a battery is a short circuit, gets hot fast and can burn. Small slips are a choking risk for a child under 3 or one who mouths things."
+  },
+  "which-magnet-for-it": {
+   "title": "Which magnet for it?",
+   "materials": "Paper and a pencil.",
+   "setup": "The job: {job}.",
+   "say": "Your child picks a permanent magnet or an electromagnet and gives a reason. You say the opposite and give a reason too, as well as you can. Your child answers you. For you: {ans}. Ask, \"What happens to it in a power cut?\" Then your child invents a job for the other kind.",
+   "watch": [
+    {
+     "see": "Asks whether it must let go.",
+     "means": "Your child asks the right question first.",
+     "next": "Ask, \"And what if it must be stronger only now and then?\""
+    },
+    {
+     "see": "Says electromagnets are always stronger.",
+     "means": "Some are very strong, and small ones are weak.",
+     "next": "Ask, \"What does the pull depend on?\""
+    },
+    {
+     "see": "Changes sides because of your reason.",
+     "means": "Listening is fine. The reason counts.",
+     "next": "Ask, \"What convinced you?\""
+    }
+   ],
+   "safety": "This is talking and drawing only."
+  }
+ },
+ "lines": {
+  "pul": "A coil round an iron nail carries current and pulls paper clips. Only this one thing changes. What happens to the pull? Tap one. Then tap the check mark.",
+  "pul.s": "More turns, more current, or iron in the middle each make the pull stronger.",
+  "pul.w": "Fewer turns, less current, or no iron in the middle each take pull away.",
+  "pul.e": "Turns, current and iron core are just as before.",
+  "pul.gap": "Without a flowing current the pull is gone, or nearly gone.",
+  "pul.swap": "North and south swap ends, but plain iron is pulled by both ends.",
+  "emg.crane": "How does the car come off again? Tap one. Then tap the check mark.",
+  "emg.crane.why": "No current means no pull. The other side of the magnet pulls iron too.",
+  "emg.rest": "Why may that happen? Tap one. Then tap the check mark.",
+  "emg.rest.why": "Iron can keep a small rest of magnetism after the current stops.",
+  "emg.hot": "What must the engineer watch? Tap one. Then tap the check mark.",
+  "emg.hot.why": "More current gives more pull, but also more heat in the wire.",
+  "emg.coat": "What is the coat good for? Tap one. Then tap the check mark.",
+  "emg.coat.why": "If bare turns touched, the current would take a short cut across the coil.",
+  "emg.line": "Why does the coil pull more? Tap one. Then tap the check mark.",
+  "emg.line.why": "Each turn has a weak field. Many turns close together make a strong one.",
+  "emg.note": "Which magnet fits? Tap one. Then tap the check mark.",
+  "emg.note.why": "An electromagnet needs current all the time.",
+  "emg.cans": "What stays on the belt? Tap one. Then tap the check mark.",
+  "emg.cans.why": "A magnet pulls steel, which is mostly iron, but not aluminum.",
+  "emg.two": "What does the team know now? Tap one. Then tap the check mark.",
+  "emg.two.why": "Two things changed at once.",
+  "emg.door": "What does the door do? Tap one. Then tap the check mark.",
+  "emg.door.why": "No current means no pull. So the door shuts by itself and keeps smoke back.",
+  "emg.pole": "What changes at the coil? Tap one. Then tap the check mark.",
+  "emg.pole.why": "The poles swap. Plain iron is pulled by either pole.",
+  "emg.half": "How many would you expect from 30 turns? Tap one. Then tap the check mark.",
+  "emg.half.why": "30 lies halfway between 20 and 40, and 6 halfway between 4 and 8."
+ }
+}

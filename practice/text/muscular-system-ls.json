@@ -1,0 +1,220 @@
+{
+ "title": "Muscles",
+ "intro": "Your child is learning about three kinds of muscle, and that a muscle can only pull and let go. Every body has all three kinds.",
+ "errors": {
+  "mixes-up-the-kinds": {
+   "means": "Skeletal and heart muscle both have stripes, so your child may mix them up.",
+   "next": "Ask, \"Where is it, and does it wait for you?\""
+  },
+  "forgets-hidden-muscle": {
+   "means": "The word muscle is mostly used for arms, so your child may skip the ones inside.",
+   "next": "Ask, \"What moves the food along?\""
+  },
+  "one-kind-inside": {
+   "means": "Heart and smooth muscle both work by themselves, which may confuse your child.",
+   "next": "Ask, \"Is it in the heart? Only then is it heart muscle.\""
+  },
+  "muscle-pushes": {
+   "means": "We do push things, so your child may think muscles push.",
+   "next": "Ask, \"Which joint gets straight, and where is the muscle that pulls it?\""
+  },
+  "bone-moves-itself": {
+   "means": "The pull cannot be seen, so it may look as if the part moves by itself.",
+   "next": "Ask your child to feel their own upper arm while they bend it softly."
+  },
+  "forgets-the-tendon": {
+   "means": "Tendon may be a new word for your child.",
+   "next": "Feel the cord above your heel."
+  },
+  "still-means-idle": {
+   "means": "No movement can be seen, so your child may think the muscles rest.",
+   "next": "Hold an empty hand out for a few breaths and ask, \"What do you feel?\""
+  },
+  "heart-obeys": {
+   "means": "The heart and the dark dot in the eye do change, so your child may think one can order them.",
+   "next": "Try it: tell the heart to stop. It goes on."
+  },
+  "bodies-must-match": {
+   "means": "Pictures of muscles mostly show big ones.",
+   "next": "Say, \"Every body has all three kinds.\""
+  },
+  "does-not-use-the-text": {
+   "means": "Your child may be guessing.",
+   "next": "Read it again and ask, \"What pulls on what?\""
+  }
+ },
+ "tasks": {
+  "which-of-the-three": {
+   "title": "Which of the three?",
+   "about": "This checks whether your child can tell the three kinds of muscle apart."
+  },
+  "what-pulls-here": {
+   "title": "What pulls here?",
+   "about": "This checks whether your child can explain movement and stillness by pull, partner, tendon and signal."
+  },
+  "who-works-when": {
+   "title": "Who works when?",
+   "materials": "Paper and three colors.",
+   "setup": "The event today is {ev}. Your child draws a figure, with any kind of body and any way of moving.",
+   "say": "\"Tell it step by step and mark each place where a muscle works. Use one color for each kind: skeletal, smooth and heart.\" Some that belong there: {st}. Ask, \"Which of them waited for an order? Which would still work if you fell asleep now?\" Your child finds one more.",
+   "watch": [
+    {
+     "see": "Marks muscles inside too.",
+     "means": "Your child sees more than arms and legs.",
+     "next": "Ask, \"Which hollow part is it in the wall of?\""
+    },
+    {
+     "see": "Marks breathing as smooth.",
+     "means": "It is a fair guess, since it runs by itself.",
+     "next": "Say, \"It is striped, and you can take it over.\" Ask how one could test that."
+    },
+    {
+     "see": "Colors only big muscles.",
+     "means": "Your child may be thinking of sport.",
+     "next": "Ask, \"How does the bite get from mouth to stomach?\""
+    },
+    {
+     "see": "Asks about a part of their own body that is weak or hurts.",
+     "means": "Your child wants to know.",
+     "next": "Answer calmly. A doctor or a therapist can say more."
+    }
+   ],
+   "safety": "Drawing and talking. Nobody eats while lying down, running or laughing."
+  },
+  "which-side-pulls": {
+   "title": "Which side pulls?",
+   "materials": "A picture or a quick drawing, and a pencil.",
+   "setup": "The picture shows {pic}.",
+   "say": "\"Draw the bones as sticks and one joint as a dot. Then draw the muscle that got shorter, as a thick line on the side of the joint where it sits.\" Answer: {side}. Ask, \"How does it get back?\" Answer: {back}. Ask, \"Where would the tendon be?\" It is at the ends of the thick line. Last, your child or you pose softly, and the other one says who pulls.",
+   "watch": [
+    {
+     "see": "Draws the muscle across the joint.",
+     "means": "Your child knows that it must reach the next bone.",
+     "next": "Ask, \"What would happen if both its ends were on one bone?\""
+    },
+    {
+     "see": "Draws it on the wrong side.",
+     "means": "The two sides of a joint can be hard to see.",
+     "next": "Bend a strip of paper and ask, \"Which side gets shorter?\""
+    },
+    {
+     "see": "Says that the same muscle pushes it back.",
+     "means": "This is the most common mistake.",
+     "next": "Pull a string, then push it, and ask, \"What does it do?\""
+    },
+    {
+     "see": "Cannot or does not want to pose.",
+     "means": "That is fine, because the drawing is the task.",
+     "next": "Pick a picture of a person or an animal your child likes."
+    }
+   ],
+   "safety": "Easy, slow moves only. No lifting, no holding as long as one can, nobody is compared. Stop if anything hurts. String goes near no neck and is put away after."
+  },
+  "answer-the-letter": {
+   "title": "Answer the letter",
+   "materials": "Paper and pencil.",
+   "setup": "Read this made-up letter to a science page: \"{l}\"",
+   "say": "\"Write or say an answer that is kind, short and true.\" Some facts for it: {a}. Ask, \"Which one sentence helps the writer most? What could the writer look at or feel to see it?\" Then your child makes up a letter with a mistake for you.",
+   "watch": [
+    {
+     "see": "Answers the mistake and stays friendly.",
+     "means": "Your child can explain, not only know.",
+     "next": "Ask, \"What would the writer ask next?\""
+    },
+    {
+     "see": "Writes only yes or no.",
+     "means": "Your child knows it, but not how to show it.",
+     "next": "Ask, \"How do you know?\""
+    },
+    {
+     "see": "Uses the word tendon or smooth muscle.",
+     "means": "Your child has the words.",
+     "next": "Ask, \"How would you say it to a child of five?\""
+    },
+    {
+     "see": "Laughs at the writer.",
+     "means": "The mistakes can sound funny.",
+     "next": "Say, \"Many grown-ups believe this one. How did they get the idea?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "type": "Which kind of muscle? Tap one. Then tap the check mark.",
+  "type.k": "It pulls on a bone or on skin, and you can use it when you want to.",
+  "type.s": "It sits in the wall of a hollow part inside you. It works by itself.",
+  "type.h": "This kind is found only in the wall of the heart.",
+  "type.r5": "The jaw is a bone.",
+  "type.r6": "It pulls on skin, and it is of the same striped kind.",
+  "type.r8": "Six small striped muscles turn each eye.",
+  "type.r9": "It works for hours without your thinking of it. You can still nod when you want.",
+  "type.r12": "The lower part of the food pipe works by itself.",
+  "type.r17": "The ring in the colored part of the eye is smooth muscle.",
+  "type.r18": "It squeezes by itself. The gate below it has a striped part that you can hold.",
+  "type.r20": "A tiny smooth muscle sits at each hair.",
+  "type.r21": "The wall of the womb is smooth muscle.",
+  "type.r22": "It lets go, and the vessel gets wider.",
+  "type.r31": "The valves shut with a thump when it squeezes.",
+  "type.r33": "The lower rooms wring the blood upward.",
+  "move.q1": "What pulls? Tap one. Then tap the check mark.",
+  "move.q1.why": "A muscle can only pull. Its partner on the other side pulls the arm straight.",
+  "move.q2": "What happens in his arms? Tap one. Then tap the check mark.",
+  "move.q2.why": "The hands push the cart, but inside the arm a muscle pulls on a bone.",
+  "move.q3": "What does the arm do? Tap one. Then tap the check mark.",
+  "move.q3.why": "The pull does not reach the bone. A tendon ties muscle to bone.",
+  "move.q4": "Does the bite still reach the stomach? Tap one. Then tap the check mark.",
+  "move.q4.why": "Rings of muscle pull tight behind the bite. That squeezes it along, also where nothing falls.",
+  "move.q5": "Which muscles are at work? Tap one. Then tap the check mark.",
+  "move.q5.why": "The inside never stops, day or night.",
+  "move.q6": "What do the arm muscles do? Tap one. Then tap the check mark.",
+  "move.q6.why": "To hold is work too: without the pull the cup would sink.",
+  "move.q7": "What happens? Tap one. Then tap the check mark.",
+  "move.q7.why": "Heart muscle has a beat of its own and does not wait for orders.",
+  "move.q8": "Who told it to? Tap one. Then tap the check mark.",
+  "move.q8.why": "The body does it by itself. One cannot simply order it.",
+  "move.q9": "Which is true? Tap one. Then tap the check mark.",
+  "move.q9.why": "Every body has muscles of all three kinds. How strong they are differs.",
+  "move.q10": "Which muscles do the most work? Tap one. Then tap the check mark.",
+  "move.q10.why": "They pull and straighten the arms again and again.",
+  "move.q11": "What does the joint do? Tap one. Then tap the check mark.",
+  "move.q11.why": "This is how you hold a hand steady.",
+  "move.q12": "What else happens to it? Tap one. Then tap the check mark.",
+  "move.q12.why": "The same muscle stuff is in a shorter space.",
+  "move.q13": "What do they move? Tap one. Then tap the check mark.",
+  "move.q13.why": "Not each muscle needs a bone at both ends.",
+  "move.q14": "What is the shivering good for? Tap one. Then tap the check mark.",
+  "move.q14.why": "Working muscle gives off warmth.",
+  "move.q15": "Which kind of muscle does that? Tap one. Then tap the check mark.",
+  "move.q15.why": "Smooth muscle sits in the walls of hollow parts and needs no orders.",
+  "move.q16": "Which is from the stomach? Tap one. Then tap the check mark.",
+  "move.q16.why": "Smooth muscle has no stripes, and so it has its name.",
+  "move.q17": "Where are they from? Tap one. Then tap the check mark.",
+  "move.q17.why": "Only heart muscle has both stripes and branches.",
+  "move.q18": "What does that show? Tap one. Then tap the check mark.",
+  "move.q18.why": "Practice and the signals from the nerves count too. Bodies differ.",
+  "move.q19": "What moves the bones? Tap one. Then tap the check mark.",
+  "move.q19.why": "Animals with bones move them in the same way.",
+  "move.q20": "What does the foot do, though its muscles are healthy? Tap one. Then tap the check mark.",
+  "move.q20.why": "A skeletal muscle waits for a signal along a nerve.",
+  "move.q21": "What helps it to come back? Tap one. Then tap the check mark.",
+  "move.q21.why": "A muscle that is used builds up. A doctor or a therapist says how much.",
+  "move.q22": "Did you decide that? Tap one. Then tap the check mark.",
+  "move.q22.why": "It shields the eye by itself.",
+  "move.q23": "Which kind is the breathing muscle? Tap one. Then tap the check mark.",
+  "move.q23.why": "The diaphragm is striped. It runs by itself and also takes orders.",
+  "move.q24": "What does that save? Tap one. Then tap the check mark.",
+  "move.q24.why": "Less warm blood flows to the cold skin.",
+  "move.q25": "Which one does a muscle pull on? Tap one. Then tap the check mark.",
+  "move.q25.why": "The tendon passes the pull on to the bone.",
+  "move.q26": "How does the pull get to the fingers? Tap one. Then tap the check mark.",
+  "move.q26.why": "Look at the back of a hand: the cords under the skin are tendons.",
+  "move.q27": "What is the front muscle doing? Tap one. Then tap the check mark.",
+  "move.q27.why": "While one pulls, its partner lets go.",
+  "move.q28": "What happens in the pause? Tap one. Then tap the check mark.",
+  "move.q28.why": "The muscle lets go, and blood flows in.",
+  "move.q29": "Who has a smooth muscle in the gut? Tap one. Then tap the check mark.",
+  "move.q29.why": "Each body has all three kinds.",
+  "move.q30": "What does the brace do? Tap one. Then tap the check mark.",
+  "move.q30.why": "A brace, a chair or a hand can do a part of the work."
+ }
+}

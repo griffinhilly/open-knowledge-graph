@@ -1,0 +1,143 @@
+{
+ "title": "Big questions",
+ "intro": "Your child is learning that some questions are settled by looking, some by working them out, and some by weighing reasons. Philosophy is at home with the third kind, and anybody may ask at any age.",
+ "errors": {
+  "looks-for-a-fact": {
+   "means": "Most school questions can be looked up, so this one may seem to be the same.",
+   "next": "Ask, \"Where would the answer stand? Would everybody have to accept it?\""
+  },
+  "opens-a-closed-one": {
+   "means": "Not knowing a settled answer can feel like an open question.",
+   "next": "Ask, \"Could one count, measure or work it out?\""
+  },
+  "looks-or-works-out": {
+   "means": "Looking and working out both end with one answer.",
+   "next": "Ask, \"Do you need your eyes for it, or could you do it with them shut?\""
+  },
+  "real-or-known": {
+   "means": "What there is and how we know it are close.",
+   "next": "Ask, \"Is it about the thing, or about being sure?\""
+  },
+  "should-or-good-life": {
+   "means": "What one ought to do and what makes life good are close.",
+   "next": "Ask, \"Is it about what I owe to others, or about how I would like to live?\""
+  },
+  "another-field": {
+   "means": "Your child may not yet know what each of the four asks.",
+   "next": "Say the four questions aloud once more and try each one on it."
+  }
+ },
+ "lines": {
+  "way": "How does one get on with this question? Tap one. Then tap the check mark.",
+  "way.l": "It is about how something is in the world. One looks, or asks who has looked.",
+  "way.c": "One can work it out in one’s head. The rules settle it.",
+  "way.w": "No ruler and no sum settles it. One looks for the better reasons.",
+  "way.r14": "People agreed on the rules of chess, and the rules say yes.",
+  "big": "Which big question hides in this small one? Tap one. Then tap the check mark.",
+  "big.r": "It asks what there is, and in what way it is there.",
+  "big.k": "It asks how sure we can be, and how we find out.",
+  "big.d": "It asks what is right, or what we owe to somebody.",
+  "big.g": "It asks what makes living good."
+ },
+ "tasks": {
+  "how-does-one-get-on-with-it": {
+   "title": "Look, work out, weigh",
+   "about": "This checks whether your child can tell how one gets on with a question."
+  },
+  "which-big-one-hides-here": {
+   "title": "The hidden big question",
+   "about": "This checks whether your child can find the big question behind a small one."
+  },
+  "a-ladder-of-questions": {
+   "title": "A question ladder",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a ladder with four rungs. On the ground, write this: {event}.",
+   "say": "Your child writes a small question on the lowest rung, then a bigger one on each rung. Each comes out of the one below. If your child is stuck, ask, \"Why does that matter? Is it always so? How do we know?\" Some rungs: {rungs} At the top ask, \"Could one look it up? If not, how could one get on with it?\" Your child circles the rung that is most fun to think about, and you talk about that one.",
+   "watch": [
+    {
+     "see": "Gets from the event to a question about everything of that kind.",
+     "means": "Your child may see how big questions grow.",
+     "next": "Ask, \"Which of the four is it: real, know, should or good life?\""
+    },
+    {
+     "see": "Stays with facts.",
+     "means": "Facts are a good beginning.",
+     "next": "Ask, \"And what if we knew all that? What would still be open?\""
+    },
+    {
+     "see": "Jumps to the top at once.",
+     "means": "Your child has a question ready.",
+     "next": "That is fine. Fill in the rungs between, from the top down."
+    }
+   ],
+   "values": {
+    "who was it? how could we find out? should the one who did it say so? why is honesty good at all?": "Who was it? How could we find out? Should the one who did it say so? Why is honesty good at all?",
+    "why is it gone? is it still anywhere? was it worth building? does something have to last to be worth it?": "Why is it gone? Is it still anywhere? Was it worth building? Does something have to last to be worth it?",
+    "who is right? does it taste the same to both? can I know how something is for you?": "Who is right? Does it taste the same to both? Can I know how something is for you?",
+    "what has changed? is it still the same street? is the past still there in some way?": "What has changed? Is it still the same street? Is the past still there in some way?"
+   }
+  },
+  "an-answer-a-doubt-a-better-answer": {
+   "title": "Doubt and mend",
+   "materials": "Paper and a pencil.",
+   "setup": "The question: {q} Somebody answers, \"{a}.\"",
+   "say": "Ask, \"What is good about this answer?\" Your child looks for a case that does not fit. One doubt: {doubt}. Then your child makes the answer better, only as much as needed. One try: {better}. Now you doubt the new answer. After two rounds, stop. Ask, \"Is the last answer better than the first? What made it better?\" Say, \"Nobody has the last word here.\"",
+   "watch": [
+    {
+     "see": "Finds a case that does not fit.",
+     "means": "Your child can test an answer.",
+     "next": "Ask, \"Does it sink the answer, or does it need only one more word?\""
+    },
+    {
+     "see": "Says, \"Everybody has their own opinion.\"",
+     "means": "Your child has seen that people differ.",
+     "next": "Ask, \"Was the first answer as good as the last one?\""
+    },
+    {
+     "see": "Minds the doubt.",
+     "means": "It can feel like being wrong.",
+     "next": "Say, \"The doubt hits the answer, not you. Now doubt mine.\""
+    }
+   ],
+   "values": {
+    "somebody who is always nice to me": "Somebody who is always nice to me",
+    "when I am quite sure": "When I am quite sure",
+    "what one can touch": "What one can touch",
+    "getting everything one wants": "Getting everything one wants"
+   }
+  },
+  "a-map-of-my-questions": {
+   "title": "My question map",
+   "materials": "A large sheet of paper and pencils.",
+   "setup": "Write in the four corners: What is real? What can we know? What should we do? What is a good life?",
+   "say": "Your child begins with {start} and puts it where it belongs, or between two corners. Both of you add questions for a few days. Draw a line where one question leads to another. Now and then choose one and talk about it on a walk. Say, \"You do not have to show a question that is private. No question is silly.\"",
+   "watch": [
+    {
+     "see": "Puts a question between two corners.",
+     "means": "Many questions belong to two.",
+     "next": "Ask, \"What does it have from each side?\""
+    },
+    {
+     "see": "Asks about dying, or about something that frightens them.",
+     "means": "Big questions touch such things.",
+     "next": "Say what your family believes, and that people see it differently. Stay close. It need not be answered today."
+    },
+    {
+     "see": "Has no question.",
+     "means": "On demand it is hard.",
+     "next": "Leave the sheet on the wall. Questions come at odd times."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    },
+    {
+     "see": "Says they want to die, or want to hurt themselves.",
+     "means": "Some young children do say this. It does not always mean what an adult would mean. Always take it seriously, also when it seems a joke.",
+     "next": "If your child has hurt themselves or is in danger now, call 911 or go to the emergency room now. If your child may have swallowed medicine or a cleaning product, call Poison Help at 1-800-222-1222 now. Call 911 if your child is hard to wake, has a seizure or struggles to breathe. Then stay calm and keep your child with you. Do not leave your child alone. Say, \"I am glad you told me. I will help you.\" Ask once, calmly, in plain words: \"What do you mean? What made you feel like that?\" Do not say, \"You do not mean that.\" In the US, call or text 988, day or night, for advice as a parent or carer. Call your child's doctor today. With your child beside you, or with another grown-up's help, put out of reach all medicines, cleaning products, sharp things, cords, ropes and belts. Guns: keep them out of the home if possible. If not, keep them unloaded and locked, with the bullets locked apart."
+    }
+   ]
+  }
+ }
+}

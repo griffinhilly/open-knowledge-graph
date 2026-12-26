@@ -1,0 +1,149 @@
+{
+ "title": "Testing and improving",
+ "intro": "Your child is learning to say before a test what counts as good, to change one thing and to test again in the same way.",
+ "errors": {
+  "one-change-missed": {
+   "means": "One change can touch many parts, so your child may take one clear change for several or for a vague one.",
+   "next": "Ask, \"How many things are different after it?\""
+  },
+  "changes-too-much": {
+   "means": "It is quicker, so your child may be happy with several changes at once.",
+   "next": "Ask, \"Which one helped?\""
+  },
+  "too-vague": {
+   "means": "The wish is clear in your child’s head, so it may pass for a plan.",
+   "next": "Ask, \"What exactly will your hands do?\""
+  },
+  "counts-the-lines": {
+   "means": "Each line stands for more than one, and your child may type how many lines the bar reaches.",
+   "next": "Count along the side and ask, \"What does one line stand for?\""
+  },
+  "adds-instead": {
+   "means": "\"More\" may sound like add, so your child may add two bars where the difference is asked.",
+   "next": "Ask, \"How far above the short bar does the tall one reach?\""
+  },
+  "reads-one-bar": {
+   "means": "Your child may stop after the first step and give the height of the tall bar only.",
+   "next": "Ask, \"And how tall is the other one?\""
+  },
+  "reads-the-wrong-bar": {
+   "means": "Your child may have looked one bar too far.",
+   "next": "Put a finger on the name, then go straight up."
+  },
+  "one-line-off": {
+   "means": "The eye can slip to the next line, too high or too low.",
+   "next": "Lay the edge of a paper along the top of the bar."
+  },
+  "starts-over": {
+   "means": "Starting anew feels clean, so your child may throw all of it away.",
+   "next": "Ask, \"Which part worked?\""
+  },
+  "test-was-changed": {
+   "means": "One looks only at the thing, so your child may not see that the test was changed too.",
+   "next": "Ask, \"Was the test just the same?\""
+  },
+  "sees-what-was-hoped": {
+   "means": "One wants the change to work, so your child may read the notes as hoped.",
+   "next": "Cover the names and compare only the numbers."
+  },
+  "one-go-is-enough": {
+   "means": "The first result is exciting, so your child may trust a single try.",
+   "next": "Ask, \"Would it come out the same again?\""
+  }
+ },
+ "tasks": {
+  "one-change-or-a-wish": {
+   "title": "One change or a wish?",
+   "about": "This checks whether your child can tell one clear change from several changes and from a wish."
+  },
+  "what-do-the-rounds-say": {
+   "title": "What do the rounds say?",
+   "about": "This checks whether your child can read test results on a bar graph."
+  },
+  "what-do-you-do-now": {
+   "title": "What do you do now?",
+   "about": "This checks whether your child can decide what to do after a test."
+  },
+  "the-paper-spinner": {
+   "title": "The paper spinner",
+   "materials": "Paper strips two fingers wide and as long as a hand, a paper clip, tape, blunt scissors and a pencil.",
+   "setup": "Cut the strip down the middle from the top to half its length. Fold one half to the front and one to the back as wings, and put the clip on the lower end. The goal: {goal}.",
+   "say": "Your child stands on the floor, arm stretched up, and lets it go without throwing. Do three to five goes and write each one down: {measure} Ask, \"What does it do?\" Then one change only, said first: \"I change ..., because ...\" Use the same test again, for three rounds. If stuck, say, \"Try this: {hint}.\" Ask, \"Which change helped? Are you sure, or could it be luck?\"",
+   "watch": [
+    {
+     "see": "Keeps the old version to compare.",
+     "means": "That is a very good habit.",
+     "next": "Ask, \"How many goes until you trust the result?\""
+    },
+    {
+     "see": "Changes wings and clip at once.",
+     "means": "Your child is impatient.",
+     "next": "Ask, \"Which one was it?\" Make one of each."
+    },
+    {
+     "see": "Forgets to write.",
+     "means": "The next go is more fun.",
+     "next": "Be the clerk for one round, then swap."
+    },
+    {
+     "see": "The change made it worse.",
+     "means": "That is a result too.",
+     "next": "Ask, \"What does it tell you about the other direction?\""
+    }
+   ],
+   "safety": "Feet stay on the floor: no chair, no stairs, no window. The paper clip is a choking risk for a child under 3 or one who mouths things. Use blunt scissors, sitting down."
+  },
+  "the-clerk-and-the-boss": {
+   "title": "The clerk and the boss",
+   "materials": "The test notes on a sheet of paper, one line for each round.",
+   "setup": "You are the clerk and read out the notes, dry and without comment: {notes}.",
+   "say": "Your child is the boss and asks what they need to know. Then they give one order for the next round, in one sentence, so clear that you could do it at once. Say, \"Yes, boss. And what do we expect?\" Your child makes a bet. For you: {ans}. Then your child writes notes with a mistake in the testing, and you must find it.",
+   "watch": [
+    {
+     "see": "Asks how many goes there were and what the goal was.",
+     "means": "Your child reads like a tester.",
+     "next": "Ask, \"Which question matters most here?\""
+    },
+    {
+     "see": "Orders, \"Make it better.\"",
+     "means": "That is a wish.",
+     "next": "Say, \"Yes, boss. What do I take in my hand first?\""
+    },
+    {
+     "see": "Orders something else than you expected, with a reason.",
+     "means": "There is more than one good next step.",
+     "next": "Ask, \"How will we see whether you were right?\""
+    }
+   ],
+   "safety": "This is talking and paper only."
+  }
+ },
+ "lines": {
+  "one": "This is a note for the next round. What kind of note is it? Tap one. Then tap the check mark.",
+  "one.o": "Only one thing is different, and anybody could do it.",
+  "one.m": "Two or more things are different, so nobody will know which one helped.",
+  "one.v": "It does not say what to do.",
+  "rnd.read": "A paper bridge was tested with coins in four rounds. How many coins did it hold in {a}?",
+  "rnd.more": "A paper bridge was tested with coins in four rounds. How many more coins did it hold in {a} than in {b}?",
+  "nxt.half": "What now? Tap one. Then tap the check mark.",
+  "nxt.half.why": "The notes show the place, so change that place.",
+  "nxt.three": "What do the notes say? Tap one. Then tap the check mark.",
+  "nxt.three.why": "Every go with the new wing beats every go with the old one.",
+  "nxt.luck": "What do you say? Tap one. Then tap the check mark.",
+  "nxt.luck.why": "The numbers overlap, so the difference may be luck.",
+  "nxt.once": "Is it better than version one? Tap one. Then tap the check mark.",
+  "nxt.once.why": "One go can be luck. Do several with each.",
+  "nxt.wind": "What is the trouble? Tap one. Then tap the check mark.",
+  "nxt.wind.why": "The wind may have done it.",
+  "nxt.worse": "What do you do? Tap one. Then tap the check mark.",
+  "nxt.worse.why": "A change that does harm is news too. The old version still stands in the notes.",
+  "nxt.five": "What do you know? Tap one. Then tap the check mark.",
+  "nxt.five.why": "Some of the changes may even have done harm.",
+  "nxt.before": "What should he do sooner? Tap one. Then tap the check mark.",
+  "nxt.before.why": "With the goal set before, nobody can bend it to fit the result.",
+  "nxt.memo": "What was missing? Tap one. Then tap the check mark.",
+  "nxt.memo.why": "Version, change and results in three short lines do it.",
+  "nxt.done": "What now? Tap one. Then tap the check mark.",
+  "nxt.done.why": "A goal also tells you when it is good enough."
+ }
+}

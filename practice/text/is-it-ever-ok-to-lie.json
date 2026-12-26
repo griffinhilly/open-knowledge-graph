@@ -1,0 +1,149 @@
+{
+ "title": "Is it ever all right to lie?",
+ "intro": "Your child is learning what makes something a lie, and how true words can still give a false picture. Whether a lie is ever all right is open, but a secret about harm is always told to a trusted grown-up.",
+ "errors": {
+  "false-means-lie": {
+   "means": "What was said is false in a mistake and in a lie.",
+   "next": "Ask, \"Did the speaker know better?\""
+  },
+  "lie-seen-as-mistake": {
+   "means": "Your child may not have noticed that the speaker knew better.",
+   "next": "Ask, \"What did the speaker know?\""
+  },
+  "play-taken-for-lie": {
+   "means": "The words in a story or game are not true, so it may look like lying.",
+   "next": "Ask, \"Does anybody there believe it?\""
+  },
+  "play-or-mistake": {
+   "means": "Nobody wants to deceive in play or in a mistake.",
+   "next": "Ask, \"Does the speaker think that it is true?\""
+  },
+  "true-words-are-enough": {
+   "means": "Each word is true, so the answer may seem fine.",
+   "next": "Ask, \"What does the other one believe now? Is that so?\""
+  },
+  "silence-seen-as-trick": {
+   "means": "Your child may expect tricks.",
+   "next": "Ask, \"Does the other one now believe something false?\""
+  }
+ },
+ "lines": {
+  "kind": "What is this? Tap one. Then tap the check mark.",
+  "kind.l": "The speaker knows better and wants to be believed.",
+  "kind.m": "It is not true, but the speaker believes it.",
+  "kind.p": "Nobody there is meant to believe it.",
+  "kind.r6": "Many call this a white lie, meant kindly. She still knows that it is untrue.",
+  "kind.r26": "Everybody at the table knows that one may bluff in this game.",
+  "kind.r28": "All of them know that one of the three is made up.",
+  "pict": "Each word is true or honestly meant. What does the answer do? Tap one. Then tap the check mark.",
+  "pict.o": "The other one now knows how it is, or knows what is still missing.",
+  "pict.h": "The words are true, but the other one will believe something that is not so.",
+  "pict.r8": "She says that she is keeping something back, and until when.",
+  "pict.r9": "One may keep a feeling private and say so. If somebody hurt him, he can tell a grown-up he trusts.",
+  "pict.r14": "He does not know, and he does not act as if he did."
+ },
+ "tasks": {
+  "lie-mistake-or-play": {
+   "title": "Lie, mistake or play?",
+   "about": "This checks whether your child can tell a lie from a mistake and from play."
+  },
+  "true-words-false-picture": {
+   "title": "True words, false picture",
+   "about": "This checks whether your child can hear when true words mislead."
+  },
+  "the-lie-that-needs-a-helper": {
+   "title": "Lies need helpers",
+   "materials": "About ten blocks or books.",
+   "setup": "Lay down one block for the first lie: {start}.",
+   "say": "Ask questions as somebody who believes it. Your child plays {who} and answers so that the first lie still holds. Add a block for each new made-up thing. Some questions and ways out: {next} Stop when it gets hard or funny. Ask, \"How many more did the first one need? Who has to remember them all?\" Then {who} stops and says how it was, and you take the blocks down. One way: \"{stop}.\" Ask, \"At which block would stopping have been easiest?\" Say, \"One can stop at any block.\"",
+   "watch": [
+    {
+     "see": "Finds the words to stop.",
+     "means": "Your child may see that there is a way back.",
+     "next": "Ask, \"What could the other one say that makes it easier?\""
+    },
+    {
+     "see": "Enjoys making things up.",
+     "means": "Your child has a good imagination.",
+     "next": "Say so. Ask, \"What would be different if we both knew that it is a story?\""
+    },
+    {
+     "see": "Is afraid of what comes after telling.",
+     "means": "That is why people lie.",
+     "next": "Say, \"I may be cross for a while, and I will be glad that you told me.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use soft or light things, and do not stack them above the head. Use only made-up cases. This is no trap for something your child has done.",
+   "values": {
+    "but the cat was out: then it came in by the window; the window was shut: then somebody opened it": "\"But the cat was out.\" \"Then it came in by the window.\" \"The window was shut.\" \"Then somebody opened it.\"",
+    "may we see it? it is ill; what is its name? now a name is needed; can we visit it when it is well?": "\"May we see it?\" \"It is ill.\" \"What is its name?\" Now a name is needed. \"Can we visit it when it is well?\"",
+    "then tell us the end!; he makes one up; somebody else has really read it": "\"Then tell us the end!\" Raj makes one up. Somebody else has really read it."
+   }
+  },
+  "never-or-now-and-then": {
+   "title": "Two chairs",
+   "materials": "Two chairs.",
+   "setup": "The case: {case} One chair is called \"Never lie.\" The other is called \"Now and then something weighs more.\"",
+   "say": "Your child sits on one chair and gives its best reason. You sit on the other. Then swap and speak for the other side. Reasons for never: {never}. Reasons for now and then: {rare}. Ask, \"On which point do both chairs agree?\" Both agree that trust matters. Ask, \"Is there a way that needs no lie?\" One way: {third}. At the end each says where they would sit today. It may be on neither.",
+   "watch": [
+    {
+     "see": "Finds a good reason on both chairs.",
+     "means": "Your child can speak for a view that is not their own.",
+     "next": "Ask, \"Which reason is the hardest to answer?\""
+    },
+    {
+     "see": "Says, \"Small lies do not count.\"",
+     "means": "Many think so.",
+     "next": "Ask, \"How would it be for you if somebody told you one, and you heard of it later?\""
+    },
+    {
+     "see": "Asks who is right.",
+     "means": "Your child would like it settled.",
+     "next": "Say, \"People have argued about this for a very long time.\" Ask, \"Which reason is strongest for you?\""
+    }
+   ],
+   "safety": "In the case of the furious person, say clearly that safety comes first. A child does not face somebody who is furious.",
+   "values": {
+    "say: ask me on Sunday": "say, \"Ask me on Sunday\""
+   }
+  },
+  "when-a-grown-up-asks-for-a-lie": {
+   "title": "Asked to lie",
+   "materials": "Nothing needed.",
+   "setup": "You talk together. This is no quiz. Tell the story: {story}",
+   "say": "Say, \"Here there is nothing to weigh. Nobody may ask a child to lie about being hurt, touched or in danger. {who} may tell, whatever was promised, even about somebody {who} likes.\" Ask, \"Whom could {who} tell? Think of two people in two different places.\" A first sentence: \"{first}.\" Say, \"If {who} has already told the lie, it is not {who}’s fault, and it is not too late. If the first grown-up does not help, tell the next one, until somebody does. You can always tell me. I will not be angry with you for it.\"",
+   "watch": [
+    {
+     "see": "Says, \"But a promise is a promise.\"",
+     "means": "Your child has learned to keep their word.",
+     "next": "Say, \"A promise to hide harm does not count.\""
+    },
+    {
+     "see": "Asks what happens to the grown-up.",
+     "means": "Your child may be fond of somebody.",
+     "next": "Say, \"Other grown-ups see to that. {who} did the right thing by telling.\""
+    },
+    {
+     "see": "Goes quiet.",
+     "means": "Your child may be thinking, or it may be close.",
+     "next": "Stay near. Say, \"You can tell me or another grown-up you trust, now or later. It is not your fault.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use made-up children. Never ask, \"Has that happened to you?\" If your child tells you something, do not question or test it. Listen, believe, act.",
+   "values": {
+    "something happened at practice; he told me to say that nothing did": "Something happened at practice; he told me to say that nothing did",
+    "my brother and I are alone at night; I was told not to say so": "My brother and I are alone at night; I was told not to say so"
+   }
+  }
+ }
+}

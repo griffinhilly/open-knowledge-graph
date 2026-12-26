@@ -1,0 +1,590 @@
+{
+ "topic": "multiplication-fluency-facts-6-through-9",
+ "understand": {
+  "ten": "only ten facts have both numbers from 6 to 9, because 6 × 8 and 8 × 6 are one",
+  "roads": "the facts with two equal numbers are good places to start",
+  "near": "wrong answers are often right answers to a neighbor: 54 for 7 × 8",
+  "calm": "sure first; quick comes with coming back to it"
+ },
+ "can": {
+  "facts": {
+   "claim": "produce",
+   "does": "types products of 6 to 9"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "tells a right product from that of a neighbor"
+  },
+  "roads": {
+   "claim": "explain",
+   "does": "finds one fact from two sides"
+  },
+  "sort": {
+   "claim": "transfer",
+   "does": "gives products that get mixed up back to their facts"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "gives the sum of the two numbers, so 3 × 6 is 9",
+   "suggests": "may add the numbers in sight",
+   "next": "draw 3 rows with 6 dots in each; is that 9 dots?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few, so 3 × 8 is 32 or 16",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the total so far after each group, then count the groups"
+  },
+  "takes-a-neighbor": {
+   "looks": "says right to a product that belongs to another fact, such as 54 for 7 × 8",
+   "suggests": "may know the number from the table, but not whose it is",
+   "next": "start from a fact you are sure of and go one step"
+  },
+  "doubts-a-right-one": {
+   "looks": "says wrong to a right product",
+   "suggests": "may guess, or remember a neighbor",
+   "next": "work it out from a near fact"
+  }
+ },
+ "tasks": [
+  {
+   "id": "ten-hard-facts",
+   "can": "facts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     6,
+     9
+    ],
+    "b": [
+     6,
+     9
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "right-or-a-neighbor",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "right",
+    "groups": {
+     "yes": "right",
+     "no": "not right"
+    },
+    "items": [
+     {
+      "t": "6 × 6 = 36",
+      "g": "yes",
+      "w": "f66",
+      "e": {
+       "no": "doubts-a-right-one"
+      }
+     },
+     {
+      "t": "6 × 6 = 42",
+      "g": "no",
+      "w": "f66",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "6 × 6 = 35",
+      "g": "no",
+      "w": "f66",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "6 × 7 = 42",
+      "g": "yes",
+      "w": "f67",
+      "e": {
+       "no": "doubts-a-right-one"
+      }
+     },
+     {
+      "t": "6 × 7 = 36",
+      "g": "no",
+      "w": "f67",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "6 × 7 = 40",
+      "g": "no",
+      "w": "f67",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "6 × 8 = 48",
+      "g": "yes",
+      "w": "f68",
+      "e": {
+       "no": "doubts-a-right-one"
+      }
+     },
+     {
+      "t": "6 × 8 = 56",
+      "g": "no",
+      "w": "f68",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "6 × 8 = 45",
+      "g": "no",
+      "w": "f68",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "6 × 9 = 54",
+      "g": "yes",
+      "w": "f69",
+      "e": {
+       "no": "doubts-a-right-one"
+      }
+     },
+     {
+      "t": "6 × 9 = 45",
+      "g": "no",
+      "w": "f69",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "6 × 9 = 56",
+      "g": "no",
+      "w": "f69",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "7 × 6 = 42",
+      "g": "yes",
+      "w": "f67",
+      "e": {
+       "no": "doubts-a-right-one"
+      }
+     },
+     {
+      "t": "7 × 6 = 49",
+      "g": "no",
+      "w": "f67",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "7 × 7 = 49",
+      "g": "yes",
+      "w": "f77",
+      "e": {
+       "no": "doubts-a-right-one"
+      }
+     },
+     {
+      "t": "7 × 7 = 42",
+      "g": "no",
+      "w": "f77",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "7 × 7 = 48",
+      "g": "no",
+      "w": "f77",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "7 × 8 = 56",
+      "g": "yes",
+      "w": "f78",
+      "e": {
+       "no": "doubts-a-right-one"
+      }
+     },
+     {
+      "t": "7 × 8 = 64",
+      "g": "no",
+      "w": "f78",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "7 × 8 = 54",
+      "g": "no",
+      "w": "f78",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "7 × 9 = 63",
+      "g": "yes",
+      "w": "f79",
+      "e": {
+       "no": "doubts-a-right-one"
+      }
+     },
+     {
+      "t": "7 × 9 = 54",
+      "g": "no",
+      "w": "f79",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "7 × 9 = 60",
+      "g": "no",
+      "w": "f79",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "8 × 6 = 48",
+      "g": "yes",
+      "w": "f68",
+      "e": {
+       "no": "doubts-a-right-one"
+      }
+     },
+     {
+      "t": "8 × 6 = 56",
+      "g": "no",
+      "w": "f68",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "8 × 7 = 56",
+      "g": "yes",
+      "w": "f78",
+      "e": {
+       "no": "doubts-a-right-one"
+      }
+     },
+     {
+      "t": "8 × 7 = 48",
+      "g": "no",
+      "w": "f78",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "8 × 8 = 64",
+      "g": "yes",
+      "w": "f88",
+      "e": {
+       "no": "doubts-a-right-one"
+      }
+     },
+     {
+      "t": "8 × 8 = 72",
+      "g": "no",
+      "w": "f88",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "8 × 8 = 63",
+      "g": "no",
+      "w": "f88",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "8 × 9 = 72",
+      "g": "yes",
+      "w": "f89",
+      "e": {
+       "no": "doubts-a-right-one"
+      }
+     },
+     {
+      "t": "8 × 9 = 63",
+      "g": "no",
+      "w": "f89",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "8 × 9 = 70",
+      "g": "no",
+      "w": "f89",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "9 × 6 = 54",
+      "g": "yes",
+      "w": "f69",
+      "e": {
+       "no": "doubts-a-right-one"
+      }
+     },
+     {
+      "t": "9 × 6 = 63",
+      "g": "no",
+      "w": "f69",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "9 × 7 = 63",
+      "g": "yes",
+      "w": "f79",
+      "e": {
+       "no": "doubts-a-right-one"
+      }
+     },
+     {
+      "t": "9 × 7 = 54",
+      "g": "no",
+      "w": "f79",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "9 × 8 = 72",
+      "g": "yes",
+      "w": "f89",
+      "e": {
+       "no": "doubts-a-right-one"
+      }
+     },
+     {
+      "t": "9 × 8 = 80",
+      "g": "no",
+      "w": "f89",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "9 × 9 = 81",
+      "g": "yes",
+      "w": "f99",
+      "e": {
+       "no": "doubts-a-right-one"
+      }
+     },
+     {
+      "t": "9 × 9 = 72",
+      "g": "no",
+      "w": "f99",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     },
+     {
+      "t": "9 × 9 = 80",
+      "g": "no",
+      "w": "f99",
+      "e": {
+       "yes": "takes-a-neighbor"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "two-roads-to-one-fact",
+   "can": "roads",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "7 × 8",
+      "t": 56,
+      "lo": "7 × 7 = 49, and one more 7",
+      "hi": "8 × 8 = 64, take away one 8",
+      "n": "8 × 7"
+     },
+     {
+      "f": "6 × 7",
+      "t": 42,
+      "lo": "6 × 6 = 36, and one more 6",
+      "hi": "7 × 7 = 49, take away one 7",
+      "n": "7 × 6"
+     },
+     {
+      "f": "8 × 9",
+      "t": 72,
+      "lo": "8 × 8 = 64, and one more 8",
+      "hi": "9 × 9 = 81, take away one 9",
+      "n": "9 × 8"
+     },
+     {
+      "f": "6 × 8",
+      "t": 48,
+      "lo": "6 × 6 = 36, and two more 6s",
+      "hi": "8 × 8 = 64, take away two 8s",
+      "n": "8 × 6"
+     },
+     {
+      "f": "7 × 9",
+      "t": 63,
+      "lo": "7 × 7 = 49, and two more 7s",
+      "hi": "9 × 9 = 81, take away two 9s",
+      "n": "9 × 7"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "write {f} = ?",
+   "ask": "say: pretend that you do not know it | ask: find it from a fact with two equal numbers that is smaller | then: find it from one that is larger | draw both on squared paper: what do you add? what do you cut off? | ask: do both roads end at the same number? | answer: {t} | from below: {lo} | from above: {hi} | {n} is the same fact",
+   "watch": [
+    {
+     "see": "adds or cuts off whole rows of the right size",
+     "means": "may see how neighbors hang together",
+     "next": "ask: which road is easier for you? why?"
+    },
+    {
+     "see": "adds the other number on the way up, or takes away the other one on the way down",
+     "means": "the usual slip on this road",
+     "next": "draw the square and add one row; how long is that row?"
+    },
+    {
+     "see": "does not know the equal-number facts yet",
+     "means": "then start there",
+     "next": "work out 6 × 6 from 5 × 6, then go on"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "whose-number-is-it",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 54,
+      "b": 56,
+      "x": "6 × 9 = 54",
+      "y": "7 × 8 = 56"
+     },
+     {
+      "a": 48,
+      "b": 49,
+      "x": "6 × 8 = 48",
+      "y": "7 × 7 = 49"
+     },
+     {
+      "a": 63,
+      "b": 64,
+      "x": "7 × 9 = 63",
+      "y": "8 × 8 = 64"
+     },
+     {
+      "a": 42,
+      "b": 48,
+      "x": "6 × 7 = 42",
+      "y": "6 × 8 = 48"
+     },
+     {
+      "a": 72,
+      "b": 63,
+      "x": "8 × 9 = 72",
+      "y": "7 × 9 = 63"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {a} and {b} side by side, large",
+   "ask": "say: people often mix up these two | ask: which fact with 6, 7, 8 or 9 makes {a}? which makes {b}? how can you be sure? | then: find something that helps you to keep them apart: a way there, a drawing, a line you make up | answer: {x} | {y} | try it again tomorrow",
+   "watch": [
+    {
+     "see": "proves each one from a near fact",
+     "means": "may not have to rely on memory alone",
+     "next": "ask: can you turn the fact round? is there another fact with the same product?"
+    },
+    {
+     "see": "swaps the two",
+     "means": "very common: they stand close together",
+     "next": "work out one of them from a fact you are sure of; the other follows"
+    },
+    {
+     "see": "makes up a rhyme or a story",
+     "means": "fine if it leads to the right one",
+     "next": "your child tells it to you again tomorrow"
+    },
+    {
+     "see": "names another true fact, such as 3 × 21 for 63",
+     "means": "right, though not asked for",
+     "next": "say: true; now with numbers from 6 to 9"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "doubling and tens as helpers": "multiplication-facts-threes-through-nines",
+  "the digits in the 9s": "patterns-in-addition-and-multiplication-3rd",
+  "a clock": "practice helps as much without hurry; hurry hurts worried learners"
+ },
+ "sources": [
+  "https://acs.ist.psu.edu/iccm2016/proceedings/buwalda2016iccm.pdf",
+  "https://www.miragenews.com/research-highlights-multiplication-learning-1476080/",
+  "https://im.kendallhunt.com/K5/teachers/grade-3/unit-4/lesson-9/lesson.html"
+ ],
+ "lines": {
+  "right": "Is this right? Find a way to be sure.",
+  "right.f66": "6 × 6 is 36: 5 × 6 = 30, and one more 6",
+  "right.f67": "6 × 7 is 42, and so is 7 × 6: 6 × 6 = 36, and one more 6",
+  "right.f68": "6 × 8 is 48, and so is 8 × 6: 3 × 8 = 24, and double that",
+  "right.f69": "6 × 9 is 54, and so is 9 × 6: 6 × 10 = 60, take away one 6",
+  "right.f77": "7 × 7 is 49: 5 × 7 = 35, and 2 × 7 = 14 more",
+  "right.f78": "7 × 8 is 56, and so is 8 × 7: 7 × 7 = 49, and one more 7",
+  "right.f79": "7 × 9 is 63, and so is 9 × 7: 7 × 10 = 70, take away one 7",
+  "right.f88": "8 × 8 is 64: 4 × 8 = 32, and double that",
+  "right.f89": "8 × 9 is 72, and so is 9 × 8: 8 × 10 = 80, take away one 8",
+  "right.f99": "9 × 9 is 81: 9 × 10 = 90, take away one 9"
+ }
+}

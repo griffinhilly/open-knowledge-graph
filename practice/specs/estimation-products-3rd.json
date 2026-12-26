@@ -1,0 +1,1064 @@
+{
+ "topic": "estimation-products-3rd",
+ "understand": {
+  "check": "an estimate catches answers of the wrong size: 47 × 8 cannot be 3,256, since 50 × 8 is 400",
+  "limit": "it does not catch small slips: 298 and 288 are both near 300",
+  "mend": "an estimate can be mended to the exact answer: 6 × 50 = 300, but 48 is 2 less, so 6 × 2 = 12 comes off",
+  "order": "round first, multiply afterward; that is what makes it quick"
+ },
+ "can": {
+  "size": {
+   "claim": "recognize",
+   "does": "sees that an answer has the wrong size"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "gets from the easy product to the exact one"
+  },
+  "catch": {
+   "claim": "explain",
+   "does": "finds the wrong one of three answers without working them out"
+  },
+  "minute": {
+   "claim": "transfer",
+   "does": "estimates from a small sample and tests it"
+  }
+ },
+ "errors": {
+  "does-not-trust-it": {
+   "looks": "doubts an answer of the right size",
+   "suggests": "may not have made an estimate",
+   "next": "round, multiply, compare"
+  },
+  "does-not-compare": {
+   "looks": "takes an answer of the wrong size for right",
+   "suggests": "may look at the digits only",
+   "next": "ask: about how much is it? then look again"
+  },
+  "mixes-too-small-and-too-large": {
+   "looks": "sees that it is wrong, but not which way",
+   "suggests": "may be a slip in reading the size",
+   "next": "write the estimate beside it: which one is larger?"
+  },
+  "takes-it-off-once": {
+   "looks": "changes the easy answer by the gap once, not once for each group",
+   "suggests": "may forget that every group was changed",
+   "next": "ask: how many groups were too long? each by how much?"
+  },
+  "mends-the-wrong-way": {
+   "looks": "adds where something must come off, or the other way",
+   "suggests": "may forget which way it was rounded",
+   "next": "ask: was the easy one too much or too little?"
+  },
+  "counts-the-gap-wrongly": {
+   "looks": "mends by one step too many or too few",
+   "suggests": "may be a slip in the gap",
+   "next": "ask: how far is it from the full ten?"
+  }
+ },
+ "lines": {
+  "size": "do not work it out; is the size right?",
+  "size.ok": "it is close to the estimate",
+  "size.lo": "it is far below the estimate",
+  "size.hi": "it is far above the estimate",
+  "size.33x3": "the estimate is 30 × 3 = 90; 99 is close to that",
+  "size.18x9": "the estimate is 20 × 9 = 180; 972 is far too large; the right answer is 162",
+  "size.77x7": "the estimate is 80 × 7 = 560; 84 is far too small; the right answer is 539",
+  "size.48x5": "the estimate is 50 × 5 = 250; 240 is close to that",
+  "size.18x8": "the estimate is 20 × 8 = 160; 864 is far too large; the right answer is 144",
+  "size.94x8": "the estimate is 90 × 8 = 720; 104 is far too small; the right answer is 752",
+  "size.44x5": "the estimate is 40 × 5 = 200; 220 is close to that",
+  "size.12x9": "the estimate is 10 × 9 = 90; 1,080 is far too large; the right answer is 108",
+  "size.89x7": "the estimate is 90 × 7 = 630; 119 is far too small; the right answer is 623",
+  "size.19x3": "the estimate is 20 × 3 = 60; 57 is close to that",
+  "size.26x4": "the estimate is 30 × 4 = 120; 824 is far too large; the right answer is 104",
+  "size.21x7": "the estimate is 20 × 7 = 140; 28 is far too small; the right answer is 147",
+  "size.77x3": "the estimate is 80 × 3 = 240; 231 is close to that",
+  "size.26x3": "the estimate is 30 × 3 = 90; 618 is far too large; the right answer is 78",
+  "size.76x9": "the estimate is 80 × 9 = 720; 117 is far too small; the right answer is 684",
+  "size.58x7": "the estimate is 60 × 7 = 420; 406 is close to that",
+  "size.27x4": "the estimate is 30 × 4 = 120; 1,080 is far too large; the right answer is 108",
+  "size.59x8": "the estimate is 60 × 8 = 480; 112 is far too small; the right answer is 472",
+  "size.28x3": "the estimate is 30 × 3 = 90; 84 is close to that",
+  "size.17x4": "the estimate is 20 × 4 = 80; 428 is far too large; the right answer is 68",
+  "size.37x7": "the estimate is 40 × 7 = 280; 44 is far too small; the right answer is 259",
+  "size.42x5": "the estimate is 40 × 5 = 200; 210 is close to that",
+  "size.17x6": "the estimate is 20 × 6 = 120; 642 is far too large; the right answer is 102",
+  "size.76x8": "the estimate is 80 × 8 = 640; 104 is far too small; the right answer is 608",
+  "size.69x7": "the estimate is 70 × 7 = 490; 483 is close to that",
+  "size.94x4": "the estimate is 90 × 4 = 360; 3,760 is far too large; the right answer is 376",
+  "size.49x9": "the estimate is 50 × 9 = 450; 117 is far too small; the right answer is 441",
+  "size.18x4": "the estimate is 20 × 4 = 80; 72 is close to that",
+  "size.16x8": "the estimate is 20 × 8 = 160; 848 is far too large; the right answer is 128",
+  "size.87x4": "the estimate is 90 × 4 = 360; 91 is far too small; the right answer is 348",
+  "size.52x9": "the estimate is 50 × 9 = 450; 468 is close to that",
+  "size.14x8": "the estimate is 10 × 8 = 80; 832 is far too large; the right answer is 112",
+  "size.69x8": "the estimate is 70 × 8 = 560; 120 is far too small; the right answer is 552",
+  "size.93x8": "the estimate is 90 × 8 = 720; 744 is close to that",
+  "size.63x8": "the estimate is 60 × 8 = 480; 5,040 is far too large; the right answer is 504",
+  "size.68x8": "the estimate is 70 × 8 = 560; 112 is far too small; the right answer is 544",
+  "size.19x4": "the estimate is 20 × 4 = 80; 76 is close to that",
+  "size.28x4": "the estimate is 30 × 4 = 120; 832 is far too large; the right answer is 112",
+  "size.43x7": "the estimate is 40 × 7 = 280; 50 is far too small; the right answer is 301",
+  "size.89x4": "the estimate is 90 × 4 = 360; 356 is close to that",
+  "size.17x7": "the estimate is 20 × 7 = 140; 749 is far too large; the right answer is 119",
+  "size.84x9": "the estimate is 80 × 9 = 720; 108 is far too small; the right answer is 756",
+  "mend.m7x87": "the easy one is done; what is 7 × 87 exactly?",
+  "mend.m7x87.why": "87 is 3 less than 90; that happens 7 times: 7 × 3 = 21; 630 − 21 = 609",
+  "mend.m7x42": "the easy one is done; what is 7 × 42 exactly?",
+  "mend.m7x42.why": "42 is 2 more than 40; that happens 7 times: 7 × 2 = 14; 280 + 14 = 294",
+  "mend.m4x78": "the easy one is done; what is 4 × 78 exactly?",
+  "mend.m4x78.why": "78 is 2 less than 80; that happens 4 times: 4 × 2 = 8; 320 − 8 = 312",
+  "mend.m9x53": "the easy one is done; what is 9 × 53 exactly?",
+  "mend.m9x53.why": "53 is 3 more than 50; that happens 9 times: 9 × 3 = 27; 450 + 27 = 477",
+  "mend.m6x48": "the easy one is done; what is 6 × 48 exactly?",
+  "mend.m6x48.why": "48 is 2 less than 50; that happens 6 times: 6 × 2 = 12; 300 − 12 = 288",
+  "mend.m4x63": "the easy one is done; what is 4 × 63 exactly?",
+  "mend.m4x63.why": "63 is 3 more than 60; that happens 4 times: 4 × 3 = 12; 240 + 12 = 252",
+  "mend.m7x37": "the easy one is done; what is 7 × 37 exactly?",
+  "mend.m7x37.why": "37 is 3 less than 40; that happens 7 times: 7 × 3 = 21; 280 − 21 = 259",
+  "mend.m5x43": "the easy one is done; what is 5 × 43 exactly?",
+  "mend.m5x43.why": "43 is 3 more than 40; that happens 5 times: 5 × 3 = 15; 200 + 15 = 215",
+  "mend.m6x38": "the easy one is done; what is 6 × 38 exactly?",
+  "mend.m6x38.why": "38 is 2 less than 40; that happens 6 times: 6 × 2 = 12; 240 − 12 = 228",
+  "mend.m7x82": "the easy one is done; what is 7 × 82 exactly?",
+  "mend.m7x82.why": "82 is 2 more than 80; that happens 7 times: 7 × 2 = 14; 560 + 14 = 574",
+  "mend.m8x37": "the easy one is done; what is 8 × 37 exactly?",
+  "mend.m8x37.why": "37 is 3 less than 40; that happens 8 times: 8 × 3 = 24; 320 − 24 = 296",
+  "mend.m9x63": "the easy one is done; what is 9 × 63 exactly?",
+  "mend.m9x63.why": "63 is 3 more than 60; that happens 9 times: 9 × 3 = 27; 540 + 27 = 567",
+  "mend.m9x38": "the easy one is done; what is 9 × 38 exactly?",
+  "mend.m9x38.why": "38 is 2 less than 40; that happens 9 times: 9 × 2 = 18; 360 − 18 = 342",
+  "mend.m8x53": "the easy one is done; what is 8 × 53 exactly?",
+  "mend.m8x53.why": "53 is 3 more than 50; that happens 8 times: 8 × 3 = 24; 400 + 24 = 424",
+  "mend.m5x77": "the easy one is done; what is 5 × 77 exactly?",
+  "mend.m5x77.why": "77 is 3 less than 80; that happens 5 times: 5 × 3 = 15; 400 − 15 = 385",
+  "mend.m5x63": "the easy one is done; what is 5 × 63 exactly?",
+  "mend.m5x63.why": "63 is 3 more than 60; that happens 5 times: 5 × 3 = 15; 300 + 15 = 315",
+  "mend.m6x78": "the easy one is done; what is 6 × 78 exactly?",
+  "mend.m6x78.why": "78 is 2 less than 80; that happens 6 times: 6 × 2 = 12; 480 − 12 = 468",
+  "mend.m6x63": "the easy one is done; what is 6 × 63 exactly?",
+  "mend.m6x63.why": "63 is 3 more than 60; that happens 6 times: 6 × 3 = 18; 360 + 18 = 378",
+  "mend.m9x27": "the easy one is done; what is 9 × 27 exactly?",
+  "mend.m9x27.why": "27 is 3 less than 30; that happens 9 times: 9 × 3 = 27; 270 − 27 = 243",
+  "mend.m5x23": "the easy one is done; what is 5 × 23 exactly?",
+  "mend.m5x23.why": "23 is 3 more than 20; that happens 5 times: 5 × 3 = 15; 100 + 15 = 115",
+  "mend.m4x57": "the easy one is done; what is 4 × 57 exactly?",
+  "mend.m4x57.why": "57 is 3 less than 60; that happens 4 times: 4 × 3 = 12; 240 − 12 = 228",
+  "mend.m4x62": "the easy one is done; what is 4 × 62 exactly?",
+  "mend.m4x62.why": "62 is 2 more than 60; that happens 4 times: 4 × 2 = 8; 240 + 8 = 248",
+  "mend.m6x17": "the easy one is done; what is 6 × 17 exactly?",
+  "mend.m6x17.why": "17 is 3 less than 20; that happens 6 times: 6 × 3 = 18; 120 − 18 = 102",
+  "mend.m4x83": "the easy one is done; what is 4 × 83 exactly?",
+  "mend.m4x83.why": "83 is 3 more than 80; that happens 4 times: 4 × 3 = 12; 320 + 12 = 332",
+  "mend.m9x68": "the easy one is done; what is 9 × 68 exactly?",
+  "mend.m9x68.why": "68 is 2 less than 70; that happens 9 times: 9 × 2 = 18; 630 − 18 = 612",
+  "mend.m6x82": "the easy one is done; what is 6 × 82 exactly?",
+  "mend.m6x82.why": "82 is 2 more than 80; that happens 6 times: 6 × 2 = 12; 480 + 12 = 492",
+  "mend.m9x58": "the easy one is done; what is 9 × 58 exactly?",
+  "mend.m9x58.why": "58 is 2 less than 60; that happens 9 times: 9 × 2 = 18; 540 − 18 = 522",
+  "mend.m5x83": "the easy one is done; what is 5 × 83 exactly?",
+  "mend.m5x83.why": "83 is 3 more than 80; that happens 5 times: 5 × 3 = 15; 400 + 15 = 415",
+  "mend.m9x77": "the easy one is done; what is 9 × 77 exactly?",
+  "mend.m9x77.why": "77 is 3 less than 80; that happens 9 times: 9 × 3 = 27; 720 − 27 = 693",
+  "mend.m7x73": "the easy one is done; what is 7 × 73 exactly?",
+  "mend.m7x73.why": "73 is 3 more than 70; that happens 7 times: 7 × 3 = 21; 490 + 21 = 511",
+  "mend.m7x27": "the easy one is done; what is 7 × 27 exactly?",
+  "mend.m7x27.why": "27 is 3 less than 30; that happens 7 times: 7 × 3 = 21; 210 − 21 = 189",
+  "mend.m6x83": "the easy one is done; what is 6 × 83 exactly?",
+  "mend.m6x83.why": "83 is 3 more than 80; that happens 6 times: 6 × 3 = 18; 480 + 18 = 498",
+  "mend.m9x78": "the easy one is done; what is 9 × 78 exactly?",
+  "mend.m9x78.why": "78 is 2 less than 80; that happens 9 times: 9 × 2 = 18; 720 − 18 = 702",
+  "mend.m5x62": "the easy one is done; what is 5 × 62 exactly?",
+  "mend.m5x62.why": "62 is 2 more than 60; that happens 5 times: 5 × 2 = 10; 300 + 10 = 310",
+  "mend.m7x58": "the easy one is done; what is 7 × 58 exactly?",
+  "mend.m7x58.why": "58 is 2 less than 60; that happens 7 times: 7 × 2 = 14; 420 − 14 = 406",
+  "mend.m6x22": "the easy one is done; what is 6 × 22 exactly?",
+  "mend.m6x22.why": "22 is 2 more than 20; that happens 6 times: 6 × 2 = 12; 120 + 12 = 132"
+ },
+ "tasks": [
+  {
+   "id": "can-the-size-be-right",
+   "can": "size",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "size",
+    "groups": {
+     "lo": "far too small",
+     "ok": "the size is right",
+     "hi": "far too large"
+    },
+    "items": [
+     {
+      "t": "33 × 3 = 99",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "33x3"
+     },
+     {
+      "t": "18 × 9 = 972",
+      "g": "hi",
+      "e": {
+       "ok": "does-not-compare",
+       "lo": "mixes-too-small-and-too-large"
+      },
+      "w": "18x9"
+     },
+     {
+      "t": "77 × 7 = 84",
+      "g": "lo",
+      "e": {
+       "ok": "does-not-compare",
+       "hi": "mixes-too-small-and-too-large"
+      },
+      "w": "77x7"
+     },
+     {
+      "t": "48 × 5 = 240",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "48x5"
+     },
+     {
+      "t": "18 × 8 = 864",
+      "g": "hi",
+      "e": {
+       "ok": "does-not-compare",
+       "lo": "mixes-too-small-and-too-large"
+      },
+      "w": "18x8"
+     },
+     {
+      "t": "94 × 8 = 104",
+      "g": "lo",
+      "e": {
+       "ok": "does-not-compare",
+       "hi": "mixes-too-small-and-too-large"
+      },
+      "w": "94x8"
+     },
+     {
+      "t": "44 × 5 = 220",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "44x5"
+     },
+     {
+      "t": "12 × 9 = 1,080",
+      "g": "hi",
+      "e": {
+       "ok": "does-not-compare",
+       "lo": "mixes-too-small-and-too-large"
+      },
+      "w": "12x9"
+     },
+     {
+      "t": "89 × 7 = 119",
+      "g": "lo",
+      "e": {
+       "ok": "does-not-compare",
+       "hi": "mixes-too-small-and-too-large"
+      },
+      "w": "89x7"
+     },
+     {
+      "t": "19 × 3 = 57",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "19x3"
+     },
+     {
+      "t": "26 × 4 = 824",
+      "g": "hi",
+      "e": {
+       "ok": "does-not-compare",
+       "lo": "mixes-too-small-and-too-large"
+      },
+      "w": "26x4"
+     },
+     {
+      "t": "21 × 7 = 28",
+      "g": "lo",
+      "e": {
+       "ok": "does-not-compare",
+       "hi": "mixes-too-small-and-too-large"
+      },
+      "w": "21x7"
+     },
+     {
+      "t": "77 × 3 = 231",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "77x3"
+     },
+     {
+      "t": "26 × 3 = 618",
+      "g": "hi",
+      "e": {
+       "ok": "does-not-compare",
+       "lo": "mixes-too-small-and-too-large"
+      },
+      "w": "26x3"
+     },
+     {
+      "t": "76 × 9 = 117",
+      "g": "lo",
+      "e": {
+       "ok": "does-not-compare",
+       "hi": "mixes-too-small-and-too-large"
+      },
+      "w": "76x9"
+     },
+     {
+      "t": "58 × 7 = 406",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "58x7"
+     },
+     {
+      "t": "27 × 4 = 1,080",
+      "g": "hi",
+      "e": {
+       "ok": "does-not-compare",
+       "lo": "mixes-too-small-and-too-large"
+      },
+      "w": "27x4"
+     },
+     {
+      "t": "59 × 8 = 112",
+      "g": "lo",
+      "e": {
+       "ok": "does-not-compare",
+       "hi": "mixes-too-small-and-too-large"
+      },
+      "w": "59x8"
+     },
+     {
+      "t": "28 × 3 = 84",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "28x3"
+     },
+     {
+      "t": "17 × 4 = 428",
+      "g": "hi",
+      "e": {
+       "ok": "does-not-compare",
+       "lo": "mixes-too-small-and-too-large"
+      },
+      "w": "17x4"
+     },
+     {
+      "t": "37 × 7 = 44",
+      "g": "lo",
+      "e": {
+       "ok": "does-not-compare",
+       "hi": "mixes-too-small-and-too-large"
+      },
+      "w": "37x7"
+     },
+     {
+      "t": "42 × 5 = 210",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "42x5"
+     },
+     {
+      "t": "17 × 6 = 642",
+      "g": "hi",
+      "e": {
+       "ok": "does-not-compare",
+       "lo": "mixes-too-small-and-too-large"
+      },
+      "w": "17x6"
+     },
+     {
+      "t": "76 × 8 = 104",
+      "g": "lo",
+      "e": {
+       "ok": "does-not-compare",
+       "hi": "mixes-too-small-and-too-large"
+      },
+      "w": "76x8"
+     },
+     {
+      "t": "69 × 7 = 483",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "69x7"
+     },
+     {
+      "t": "94 × 4 = 3,760",
+      "g": "hi",
+      "e": {
+       "ok": "does-not-compare",
+       "lo": "mixes-too-small-and-too-large"
+      },
+      "w": "94x4"
+     },
+     {
+      "t": "49 × 9 = 117",
+      "g": "lo",
+      "e": {
+       "ok": "does-not-compare",
+       "hi": "mixes-too-small-and-too-large"
+      },
+      "w": "49x9"
+     },
+     {
+      "t": "18 × 4 = 72",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "18x4"
+     },
+     {
+      "t": "16 × 8 = 848",
+      "g": "hi",
+      "e": {
+       "ok": "does-not-compare",
+       "lo": "mixes-too-small-and-too-large"
+      },
+      "w": "16x8"
+     },
+     {
+      "t": "87 × 4 = 91",
+      "g": "lo",
+      "e": {
+       "ok": "does-not-compare",
+       "hi": "mixes-too-small-and-too-large"
+      },
+      "w": "87x4"
+     },
+     {
+      "t": "52 × 9 = 468",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "52x9"
+     },
+     {
+      "t": "14 × 8 = 832",
+      "g": "hi",
+      "e": {
+       "ok": "does-not-compare",
+       "lo": "mixes-too-small-and-too-large"
+      },
+      "w": "14x8"
+     },
+     {
+      "t": "69 × 8 = 120",
+      "g": "lo",
+      "e": {
+       "ok": "does-not-compare",
+       "hi": "mixes-too-small-and-too-large"
+      },
+      "w": "69x8"
+     },
+     {
+      "t": "93 × 8 = 744",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "93x8"
+     },
+     {
+      "t": "63 × 8 = 5,040",
+      "g": "hi",
+      "e": {
+       "ok": "does-not-compare",
+       "lo": "mixes-too-small-and-too-large"
+      },
+      "w": "63x8"
+     },
+     {
+      "t": "68 × 8 = 112",
+      "g": "lo",
+      "e": {
+       "ok": "does-not-compare",
+       "hi": "mixes-too-small-and-too-large"
+      },
+      "w": "68x8"
+     },
+     {
+      "t": "19 × 4 = 76",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "19x4"
+     },
+     {
+      "t": "28 × 4 = 832",
+      "g": "hi",
+      "e": {
+       "ok": "does-not-compare",
+       "lo": "mixes-too-small-and-too-large"
+      },
+      "w": "28x4"
+     },
+     {
+      "t": "43 × 7 = 50",
+      "g": "lo",
+      "e": {
+       "ok": "does-not-compare",
+       "hi": "mixes-too-small-and-too-large"
+      },
+      "w": "43x7"
+     },
+     {
+      "t": "89 × 4 = 356",
+      "g": "ok",
+      "e": {
+       "lo": "does-not-trust-it",
+       "hi": "does-not-trust-it"
+      },
+      "w": "89x4"
+     },
+     {
+      "t": "17 × 7 = 749",
+      "g": "hi",
+      "e": {
+       "ok": "does-not-compare",
+       "lo": "mixes-too-small-and-too-large"
+      },
+      "w": "17x7"
+     },
+     {
+      "t": "84 × 9 = 108",
+      "g": "lo",
+      "e": {
+       "ok": "does-not-compare",
+       "hi": "mixes-too-small-and-too-large"
+      },
+      "w": "84x9"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "mend-the-estimate",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mend",
+    "items": [
+     {
+      "id": "m7x87",
+      "show": "7 × 90 = 630",
+      "a": "609",
+      "no": {
+       "627": "takes-it-off-once",
+       "602": "counts-the-gap-wrongly",
+       "616": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m7x42",
+      "show": "7 × 40 = 280",
+      "a": "294",
+      "no": {
+       "282": "takes-it-off-once",
+       "301": "counts-the-gap-wrongly",
+       "287": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m4x78",
+      "show": "4 × 80 = 320",
+      "a": "312",
+      "no": {
+       "318": "takes-it-off-once",
+       "328": "mends-the-wrong-way",
+       "316": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m9x53",
+      "show": "9 × 50 = 450",
+      "a": "477",
+      "no": {
+       "453": "takes-it-off-once",
+       "423": "mends-the-wrong-way",
+       "468": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m6x48",
+      "show": "6 × 50 = 300",
+      "a": "288",
+      "no": {
+       "298": "takes-it-off-once",
+       "312": "mends-the-wrong-way",
+       "282": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m4x63",
+      "show": "4 × 60 = 240",
+      "a": "252",
+      "no": {
+       "243": "takes-it-off-once",
+       "228": "mends-the-wrong-way",
+       "256": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m7x37",
+      "show": "7 × 40 = 280",
+      "a": "259",
+      "no": {
+       "277": "takes-it-off-once",
+       "252": "counts-the-gap-wrongly",
+       "266": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m5x43",
+      "show": "5 × 40 = 200",
+      "a": "215",
+      "no": {
+       "203": "takes-it-off-once",
+       "220": "counts-the-gap-wrongly",
+       "210": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m6x38",
+      "show": "6 × 40 = 240",
+      "a": "228",
+      "no": {
+       "238": "takes-it-off-once",
+       "252": "mends-the-wrong-way",
+       "234": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m7x82",
+      "show": "7 × 80 = 560",
+      "a": "574",
+      "no": {
+       "562": "takes-it-off-once",
+       "546": "mends-the-wrong-way",
+       "567": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m8x37",
+      "show": "8 × 40 = 320",
+      "a": "296",
+      "no": {
+       "317": "takes-it-off-once",
+       "344": "mends-the-wrong-way",
+       "288": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m9x63",
+      "show": "9 × 60 = 540",
+      "a": "567",
+      "no": {
+       "543": "takes-it-off-once",
+       "513": "mends-the-wrong-way",
+       "576": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m9x38",
+      "show": "9 × 40 = 360",
+      "a": "342",
+      "no": {
+       "358": "takes-it-off-once",
+       "333": "counts-the-gap-wrongly",
+       "351": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m8x53",
+      "show": "8 × 50 = 400",
+      "a": "424",
+      "no": {
+       "403": "takes-it-off-once",
+       "432": "counts-the-gap-wrongly",
+       "416": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m5x77",
+      "show": "5 × 80 = 400",
+      "a": "385",
+      "no": {
+       "397": "takes-it-off-once",
+       "415": "mends-the-wrong-way",
+       "390": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m5x63",
+      "show": "5 × 60 = 300",
+      "a": "315",
+      "no": {
+       "303": "takes-it-off-once",
+       "285": "mends-the-wrong-way",
+       "310": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m6x78",
+      "show": "6 × 80 = 480",
+      "a": "468",
+      "no": {
+       "478": "takes-it-off-once",
+       "492": "mends-the-wrong-way",
+       "462": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m6x63",
+      "show": "6 × 60 = 360",
+      "a": "378",
+      "no": {
+       "363": "takes-it-off-once",
+       "342": "mends-the-wrong-way",
+       "384": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m9x27",
+      "show": "9 × 30 = 270",
+      "a": "243",
+      "no": {
+       "267": "takes-it-off-once",
+       "234": "counts-the-gap-wrongly",
+       "252": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m5x23",
+      "show": "5 × 20 = 100",
+      "a": "115",
+      "no": {
+       "103": "takes-it-off-once",
+       "120": "counts-the-gap-wrongly",
+       "110": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m4x57",
+      "show": "4 × 60 = 240",
+      "a": "228",
+      "no": {
+       "237": "takes-it-off-once",
+       "252": "mends-the-wrong-way",
+       "232": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m4x62",
+      "show": "4 × 60 = 240",
+      "a": "248",
+      "no": {
+       "242": "takes-it-off-once",
+       "232": "mends-the-wrong-way",
+       "244": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m6x17",
+      "show": "6 × 20 = 120",
+      "a": "102",
+      "no": {
+       "117": "takes-it-off-once",
+       "138": "mends-the-wrong-way",
+       "96": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m4x83",
+      "show": "4 × 80 = 320",
+      "a": "332",
+      "no": {
+       "323": "takes-it-off-once",
+       "308": "mends-the-wrong-way",
+       "336": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m9x68",
+      "show": "9 × 70 = 630",
+      "a": "612",
+      "no": {
+       "628": "takes-it-off-once",
+       "603": "counts-the-gap-wrongly",
+       "621": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m6x82",
+      "show": "6 × 80 = 480",
+      "a": "492",
+      "no": {
+       "482": "takes-it-off-once",
+       "498": "counts-the-gap-wrongly",
+       "486": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m9x58",
+      "show": "9 × 60 = 540",
+      "a": "522",
+      "no": {
+       "538": "takes-it-off-once",
+       "558": "mends-the-wrong-way",
+       "531": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m5x83",
+      "show": "5 × 80 = 400",
+      "a": "415",
+      "no": {
+       "403": "takes-it-off-once",
+       "385": "mends-the-wrong-way",
+       "410": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m9x77",
+      "show": "9 × 80 = 720",
+      "a": "693",
+      "no": {
+       "717": "takes-it-off-once",
+       "747": "mends-the-wrong-way",
+       "684": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m7x73",
+      "show": "7 × 70 = 490",
+      "a": "511",
+      "no": {
+       "493": "takes-it-off-once",
+       "469": "mends-the-wrong-way",
+       "518": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m7x27",
+      "show": "7 × 30 = 210",
+      "a": "189",
+      "no": {
+       "207": "takes-it-off-once",
+       "182": "counts-the-gap-wrongly",
+       "196": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m6x83",
+      "show": "6 × 80 = 480",
+      "a": "498",
+      "no": {
+       "483": "takes-it-off-once",
+       "504": "counts-the-gap-wrongly",
+       "492": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m9x78",
+      "show": "9 × 80 = 720",
+      "a": "702",
+      "no": {
+       "718": "takes-it-off-once",
+       "738": "mends-the-wrong-way",
+       "711": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m5x62",
+      "show": "5 × 60 = 300",
+      "a": "310",
+      "no": {
+       "302": "takes-it-off-once",
+       "290": "mends-the-wrong-way",
+       "305": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m7x58",
+      "show": "7 × 60 = 420",
+      "a": "406",
+      "no": {
+       "418": "takes-it-off-once",
+       "434": "mends-the-wrong-way",
+       "399": "counts-the-gap-wrongly"
+      }
+     },
+     {
+      "id": "m6x22",
+      "show": "6 × 20 = 120",
+      "a": "132",
+      "no": {
+       "122": "takes-it-off-once",
+       "108": "mends-the-wrong-way",
+       "138": "counts-the-gap-wrongly"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-one-cannot-be",
+   "can": "catch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "63 × 4 = 252, 48 × 6 = 288, 72 × 5 = 3,510",
+      "w": "72 × 5: about 70 × 5 = 350, so 3,510 is far too large",
+      "r": "360",
+      "s": "48 × 6 = 298",
+      "x": "288"
+     },
+     {
+      "l": "39 × 7 = 273, 58 × 3 = 39, 81 × 6 = 486",
+      "w": "58 × 3: about 60 × 3 = 180, so 39 is far too small",
+      "r": "174",
+      "s": "39 × 7 = 283",
+      "x": "273"
+     },
+     {
+      "l": "36 × 9 = 2,754, 27 × 8 = 216, 94 × 5 = 470",
+      "w": "36 × 9: about 40 × 9 = 360, so 2,754 is far too large",
+      "r": "324",
+      "s": "27 × 8 = 226",
+      "x": "216"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write three answers: {l}",
+   "ask": "say: one of these cannot be right; find it without working them out | ask: how did you see it? | then write {s} and ask: is this one right? does the estimate tell you? | answer: {w}; exactly it is {r} | the last one is wrong too, it is {x}, but the size is right, so an estimate does not catch it",
+   "watch": [
+    {
+     "see": "works out all three",
+     "means": "sure, but slow",
+     "next": "say: you have ten seconds for each; what can you do in that time?"
+    },
+    {
+     "see": "finds it by the number of digits",
+     "means": "a good first look",
+     "next": "ask: how many digits must it have? how do you know?"
+    },
+    {
+     "see": "trusts the last one because it is near",
+     "means": "may think that near means right",
+     "next": "ask: what does an estimate tell you, and what not?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "ten-seconds-and-a-minute",
+   "can": "minute",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "clap at an easy, even beat",
+      "n": "claps"
+     },
+     {
+      "d": "draw small circles, one after another",
+      "n": "circles"
+     },
+     {
+      "d": "say one apple, two apples, three apples, and so on",
+      "n": "apples"
+     }
+    ]
+   },
+   "materials": "a clock or watch that shows seconds | paper and pencil",
+   "setup": "your child will {d}; you watch the clock",
+   "ask": "stop after 10 seconds and count the {n} | ask: how many would it be in a whole minute? round first, then multiply | ask: will the real number be more or less? why? | then try a whole minute, counting, and compare | a minute has six times ten seconds",
+   "watch": [
+    {
+     "see": "multiplies by 10",
+     "means": "may take the 10 seconds for the times number",
+     "next": "count tens together: 10, 20, 30, 40, 50, 60 seconds; how many tens?"
+    },
+    {
+     "see": "is surprised that they do not match",
+     "means": "may expect the estimate to be exact",
+     "next": "ask: what changed? did you get tired or faster?"
+    },
+    {
+     "see": "says beforehand why it will be more or less",
+     "means": "may see what an estimate leaves out",
+     "next": "ask: how could you make a better estimate?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "making the estimate, over or under": "estimation-in-multiplication"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-3/lesson-20/lesson.html",
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-3/lesson-19/lesson.html"
+ ]
+}

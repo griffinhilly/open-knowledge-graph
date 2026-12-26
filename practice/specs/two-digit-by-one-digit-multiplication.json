@@ -1,0 +1,753 @@
+{
+ "topic": "two-digit-by-one-digit-multiplication",
+ "understand": {
+  "column": "the written way does the same as the rectangle, in short: ones first, write the ones, keep the new tens, multiply the tens, then add the new tens",
+  "little": "the small 1 in 24 × 3 is the ten inside 12",
+  "slips": "three slips give away what was thought: 612 (parts side by side), 64 (only the tens multiplied), 92 (new ten added too early)",
+  "size": "24 × 3 is near 20 × 3 = 60, so 612 cannot be"
+ },
+ "can": {
+  "calc": {
+   "claim": "produce",
+   "does": "multiplies a large two-digit number by 4 to 9"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "tells which slip made a wrong answer"
+  },
+  "column": {
+   "claim": "explain",
+   "does": "shows where each number of the column lives in the rectangle"
+  },
+  "digits": {
+   "claim": "transfer",
+   "does": "places three digits for the largest product"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "adds the two numbers",
+   "suggests": "may be a quick slip, or may read × as +",
+   "next": "ask: how many groups, and how many in each one?"
+  },
+  "multiplies-one-part-only": {
+   "looks": "multiplies the tens or the ones, not both",
+   "suggests": "may forget one part",
+   "next": "draw a rectangle in two parts and write a number into each"
+  },
+  "one-group-off": {
+   "looks": "is one group too many or too few",
+   "suggests": "may have lost count of the groups",
+   "next": "ask: which fact next to it do you know for sure? go one group on or back"
+  },
+  "does-not-trust-it": {
+   "looks": "says a right answer is wrong",
+   "suggests": "may be a slip in checking",
+   "next": "work out both parts and add them"
+  },
+  "does-not-check": {
+   "looks": "takes a wrong answer for right",
+   "suggests": "may look at the last digit only",
+   "next": "make an estimate, then work out both parts"
+  },
+  "sees-another-slip": {
+   "looks": "sees that it is wrong, but names another slip",
+   "suggests": "may guess what went wrong",
+   "next": "do the slip yourself on paper: does it give this number?"
+  }
+ },
+ "lines": {
+  "slip": "is it right? if not, what happened?",
+  "slip.ok": "both parts were multiplied and added",
+  "slip.side": "the tens part and the ones part were written side by side instead of added",
+  "slip.ones": "the tens were multiplied; the ones were only added",
+  "slip.early": "the new tens were added before the tens were multiplied",
+  "slip.55x3": "50 × 3 = 150, 5 × 3 = 15, together 165",
+  "slip.15x5": "5 and 25 stand side by side; right is: 10 × 5 = 50, 5 × 5 = 25, together 75",
+  "slip.77x8": "560 + 7: the 7 was not multiplied; right is: 70 × 8 = 560, 7 × 8 = 56, together 616",
+  "slip.35x4": "(3 + 2) × 4 = 20 tens; new tens: 2, added only after multiplying; right is: 30 × 4 = 120, 5 × 4 = 20, together 140",
+  "slip.47x8": "40 × 8 = 320, 7 × 8 = 56, together 376",
+  "slip.68x5": "30 and 40 stand side by side; right is: 60 × 5 = 300, 8 × 5 = 40, together 340",
+  "slip.84x5": "400 + 4: the 4 was not multiplied; right is: 80 × 5 = 400, 4 × 5 = 20, together 420",
+  "slip.86x6": "(8 + 3) × 6 = 66 tens; new tens: 3, added only after multiplying; right is: 80 × 6 = 480, 6 × 6 = 36, together 516",
+  "slip.75x6": "70 × 6 = 420, 5 × 6 = 30, together 450",
+  "slip.57x6": "30 and 42 stand side by side; right is: 50 × 6 = 300, 7 × 6 = 42, together 342",
+  "slip.44x6": "240 + 4: the 4 was not multiplied; right is: 40 × 6 = 240, 4 × 6 = 24, together 264",
+  "slip.34x3": "(3 + 1) × 3 = 12 tens; new tens: 1, added only after multiplying; right is: 30 × 3 = 90, 4 × 3 = 12, together 102",
+  "slip.78x6": "70 × 6 = 420, 8 × 6 = 48, together 468",
+  "slip.39x7": "21 and 63 stand side by side; right is: 30 × 7 = 210, 9 × 7 = 63, together 273",
+  "slip.75x8": "560 + 5: the 5 was not multiplied; right is: 70 × 8 = 560, 5 × 8 = 40, together 600",
+  "slip.88x5": "(8 + 4) × 5 = 60 tens; new tens: 4, added only after multiplying; right is: 80 × 5 = 400, 8 × 5 = 40, together 440",
+  "slip.83x4": "80 × 4 = 320, 3 × 4 = 12, together 332",
+  "slip.13x7": "7 and 21 stand side by side; right is: 10 × 7 = 70, 3 × 7 = 21, together 91",
+  "slip.62x6": "360 + 2: the 2 was not multiplied; right is: 60 × 6 = 360, 2 × 6 = 12, together 372",
+  "slip.66x5": "(6 + 3) × 5 = 45 tens; new tens: 3, added only after multiplying; right is: 60 × 5 = 300, 6 × 5 = 30, together 330",
+  "slip.39x6": "30 × 6 = 180, 9 × 6 = 54, together 234",
+  "slip.45x7": "28 and 35 stand side by side; right is: 40 × 7 = 280, 5 × 7 = 35, together 315",
+  "slip.17x4": "40 + 7: the 7 was not multiplied; right is: 10 × 4 = 40, 7 × 4 = 28, together 68",
+  "slip.77x6": "(7 + 4) × 6 = 66 tens; new tens: 4, added only after multiplying; right is: 70 × 6 = 420, 7 × 6 = 42, together 462",
+  "slip.77x5": "70 × 5 = 350, 7 × 5 = 35, together 385",
+  "slip.23x4": "8 and 12 stand side by side; right is: 20 × 4 = 80, 3 × 4 = 12, together 92",
+  "slip.85x4": "320 + 5: the 5 was not multiplied; right is: 80 × 4 = 320, 5 × 4 = 20, together 340",
+  "slip.35x3": "(3 + 1) × 3 = 12 tens; new tens: 1, added only after multiplying; right is: 30 × 3 = 90, 5 × 3 = 15, together 105",
+  "slip.43x5": "40 × 5 = 200, 3 × 5 = 15, together 215",
+  "slip.68x8": "48 and 64 stand side by side; right is: 60 × 8 = 480, 8 × 8 = 64, together 544",
+  "slip.75x4": "280 + 5: the 5 was not multiplied; right is: 70 × 4 = 280, 5 × 4 = 20, together 300",
+  "slip.45x3": "(4 + 1) × 3 = 15 tens; new tens: 1, added only after multiplying; right is: 40 × 3 = 120, 5 × 3 = 15, together 135",
+  "slip.25x8": "20 × 8 = 160, 5 × 8 = 40, together 200",
+  "slip.58x4": "20 and 32 stand side by side; right is: 50 × 4 = 200, 8 × 4 = 32, together 232",
+  "slip.82x8": "640 + 2: the 2 was not multiplied; right is: 80 × 8 = 640, 2 × 8 = 16, together 656",
+  "slip.23x6": "(2 + 1) × 6 = 18 tens; new tens: 1, added only after multiplying; right is: 20 × 6 = 120, 3 × 6 = 18, together 138",
+  "slip.48x5": "40 × 5 = 200, 8 × 5 = 40, together 240",
+  "slip.82x5": "40 and 10 stand side by side; right is: 80 × 5 = 400, 2 × 5 = 10, together 410",
+  "slip.84x3": "240 + 4: the 4 was not multiplied; right is: 80 × 3 = 240, 4 × 3 = 12, together 252",
+  "slip.76x8": "(7 + 4) × 8 = 88 tens; new tens: 4, added only after multiplying; right is: 70 × 8 = 560, 6 × 8 = 48, together 608",
+  "slip.28x5": "20 × 5 = 100, 8 × 5 = 40, together 140",
+  "slip.65x6": "36 and 30 stand side by side; right is: 60 × 6 = 360, 5 × 6 = 30, together 390",
+  "slip.36x5": "150 + 6: the 6 was not multiplied; right is: 30 × 5 = 150, 6 × 5 = 30, together 180",
+  "slip.54x4": "(5 + 1) × 4 = 24 tens; new tens: 1, added only after multiplying; right is: 50 × 4 = 200, 4 × 4 = 16, together 216"
+ },
+ "tasks": [
+  {
+   "id": "large-two-digit-numbers",
+   "can": "calc",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     34,
+     98
+    ],
+    "b": [
+     4,
+     9
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-went-wrong",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "slip",
+    "groups": {
+     "ok": "it is right",
+     "side": "the parts stand side by side",
+     "ones": "the ones were not multiplied",
+     "early": "new tens added too early"
+    },
+    "items": [
+     {
+      "t": "55 × 3 = 165",
+      "g": "ok",
+      "w": "55x3",
+      "e": {
+       "side": "does-not-trust-it",
+       "ones": "does-not-trust-it",
+       "early": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "15 × 5 = 525",
+      "g": "side",
+      "w": "15x5",
+      "e": {
+       "ok": "does-not-check",
+       "ones": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "77 × 8 = 567",
+      "g": "ones",
+      "w": "77x8",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "35 × 4 = 200",
+      "g": "early",
+      "w": "35x4",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "ones": "sees-another-slip"
+      }
+     },
+     {
+      "t": "47 × 8 = 376",
+      "g": "ok",
+      "w": "47x8",
+      "e": {
+       "side": "does-not-trust-it",
+       "ones": "does-not-trust-it",
+       "early": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "68 × 5 = 3,040",
+      "g": "side",
+      "w": "68x5",
+      "e": {
+       "ok": "does-not-check",
+       "ones": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "84 × 5 = 404",
+      "g": "ones",
+      "w": "84x5",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "86 × 6 = 666",
+      "g": "early",
+      "w": "86x6",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "ones": "sees-another-slip"
+      }
+     },
+     {
+      "t": "75 × 6 = 450",
+      "g": "ok",
+      "w": "75x6",
+      "e": {
+       "side": "does-not-trust-it",
+       "ones": "does-not-trust-it",
+       "early": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "57 × 6 = 3,042",
+      "g": "side",
+      "w": "57x6",
+      "e": {
+       "ok": "does-not-check",
+       "ones": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "44 × 6 = 244",
+      "g": "ones",
+      "w": "44x6",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "34 × 3 = 122",
+      "g": "early",
+      "w": "34x3",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "ones": "sees-another-slip"
+      }
+     },
+     {
+      "t": "78 × 6 = 468",
+      "g": "ok",
+      "w": "78x6",
+      "e": {
+       "side": "does-not-trust-it",
+       "ones": "does-not-trust-it",
+       "early": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "39 × 7 = 2,163",
+      "g": "side",
+      "w": "39x7",
+      "e": {
+       "ok": "does-not-check",
+       "ones": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "75 × 8 = 565",
+      "g": "ones",
+      "w": "75x8",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "88 × 5 = 600",
+      "g": "early",
+      "w": "88x5",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "ones": "sees-another-slip"
+      }
+     },
+     {
+      "t": "83 × 4 = 332",
+      "g": "ok",
+      "w": "83x4",
+      "e": {
+       "side": "does-not-trust-it",
+       "ones": "does-not-trust-it",
+       "early": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "13 × 7 = 721",
+      "g": "side",
+      "w": "13x7",
+      "e": {
+       "ok": "does-not-check",
+       "ones": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "62 × 6 = 362",
+      "g": "ones",
+      "w": "62x6",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "66 × 5 = 450",
+      "g": "early",
+      "w": "66x5",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "ones": "sees-another-slip"
+      }
+     },
+     {
+      "t": "39 × 6 = 234",
+      "g": "ok",
+      "w": "39x6",
+      "e": {
+       "side": "does-not-trust-it",
+       "ones": "does-not-trust-it",
+       "early": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "45 × 7 = 2,835",
+      "g": "side",
+      "w": "45x7",
+      "e": {
+       "ok": "does-not-check",
+       "ones": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "17 × 4 = 47",
+      "g": "ones",
+      "w": "17x4",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "77 × 6 = 662",
+      "g": "early",
+      "w": "77x6",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "ones": "sees-another-slip"
+      }
+     },
+     {
+      "t": "77 × 5 = 385",
+      "g": "ok",
+      "w": "77x5",
+      "e": {
+       "side": "does-not-trust-it",
+       "ones": "does-not-trust-it",
+       "early": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "23 × 4 = 812",
+      "g": "side",
+      "w": "23x4",
+      "e": {
+       "ok": "does-not-check",
+       "ones": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "85 × 4 = 325",
+      "g": "ones",
+      "w": "85x4",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "35 × 3 = 125",
+      "g": "early",
+      "w": "35x3",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "ones": "sees-another-slip"
+      }
+     },
+     {
+      "t": "43 × 5 = 215",
+      "g": "ok",
+      "w": "43x5",
+      "e": {
+       "side": "does-not-trust-it",
+       "ones": "does-not-trust-it",
+       "early": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "68 × 8 = 4,864",
+      "g": "side",
+      "w": "68x8",
+      "e": {
+       "ok": "does-not-check",
+       "ones": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "75 × 4 = 285",
+      "g": "ones",
+      "w": "75x4",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "45 × 3 = 155",
+      "g": "early",
+      "w": "45x3",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "ones": "sees-another-slip"
+      }
+     },
+     {
+      "t": "25 × 8 = 200",
+      "g": "ok",
+      "w": "25x8",
+      "e": {
+       "side": "does-not-trust-it",
+       "ones": "does-not-trust-it",
+       "early": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "58 × 4 = 2,032",
+      "g": "side",
+      "w": "58x4",
+      "e": {
+       "ok": "does-not-check",
+       "ones": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "82 × 8 = 642",
+      "g": "ones",
+      "w": "82x8",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "23 × 6 = 188",
+      "g": "early",
+      "w": "23x6",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "ones": "sees-another-slip"
+      }
+     },
+     {
+      "t": "48 × 5 = 240",
+      "g": "ok",
+      "w": "48x5",
+      "e": {
+       "side": "does-not-trust-it",
+       "ones": "does-not-trust-it",
+       "early": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "82 × 5 = 4,010",
+      "g": "side",
+      "w": "82x5",
+      "e": {
+       "ok": "does-not-check",
+       "ones": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "84 × 3 = 244",
+      "g": "ones",
+      "w": "84x3",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "76 × 8 = 888",
+      "g": "early",
+      "w": "76x8",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "ones": "sees-another-slip"
+      }
+     },
+     {
+      "t": "28 × 5 = 140",
+      "g": "ok",
+      "w": "28x5",
+      "e": {
+       "side": "does-not-trust-it",
+       "ones": "does-not-trust-it",
+       "early": "does-not-trust-it"
+      }
+     },
+     {
+      "t": "65 × 6 = 3,630",
+      "g": "side",
+      "w": "65x6",
+      "e": {
+       "ok": "does-not-check",
+       "ones": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "36 × 5 = 156",
+      "g": "ones",
+      "w": "36x5",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "early": "sees-another-slip"
+      }
+     },
+     {
+      "t": "54 × 4 = 246",
+      "g": "early",
+      "w": "54x4",
+      "e": {
+       "ok": "does-not-check",
+       "side": "sees-another-slip",
+       "ones": "sees-another-slip"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "column-beside-rectangle",
+   "can": "column",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 24,
+      "b": 3,
+      "te": 20,
+      "o": 4,
+      "x": 60,
+      "y": 12,
+      "r": 2,
+      "c": 1,
+      "m": 6,
+      "s": 7,
+      "p": 72
+     },
+     {
+      "a": 47,
+      "b": 3,
+      "te": 40,
+      "o": 7,
+      "x": 120,
+      "y": 21,
+      "r": 1,
+      "c": 2,
+      "m": 12,
+      "s": 14,
+      "p": 141
+     },
+     {
+      "a": 73,
+      "b": 6,
+      "te": 70,
+      "o": 3,
+      "x": 420,
+      "y": 18,
+      "r": 8,
+      "c": 1,
+      "m": 42,
+      "s": 43,
+      "p": 438
+     },
+     {
+      "a": 58,
+      "b": 4,
+      "te": 50,
+      "o": 8,
+      "x": 200,
+      "y": 32,
+      "r": 2,
+      "c": 3,
+      "m": 20,
+      "s": 23,
+      "p": 232
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a long rectangle, {b} high; cut it into a part {te} wide and a part {o} wide; beside it write {a} × {b} in a column",
+   "ask": "your child writes how much each part holds, then works out the column | point to numbers in the column, one by one: where is this in the rectangle? | ask: what does the small {c} above the tens stand for? why is it added only after multiplying? | answer: parts {x} and {y}, together {p} | column: {o} × {b} = {y}, write {r}, keep {c} for the tens; {te} × {b} is {m} tens; with the {c} that was kept, {s} tens",
+   "watch": [
+    {
+     "see": "works the column out and cannot say what the small {c} is",
+     "means": "may follow steps without the picture",
+     "next": "ask: {y} is how many tens and how many ones?"
+    },
+    {
+     "see": "adds the {c} before multiplying",
+     "means": "may think it belongs to the tens digit",
+     "next": "ask: were these tens already multiplied by {b}?"
+    },
+    {
+     "see": "works from the tens to the ones and mends the tens at the end",
+     "means": "fine, that works too",
+     "next": "ask: which way needs less mending?"
+    },
+    {
+     "see": "shows each number in the rectangle",
+     "means": "may see that both tell the same",
+     "next": "let your child teach you the column"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "three-digits-largest-product",
+   "can": "digits",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "3, 4, 6",
+      "hi": "43 × 6 = 258",
+      "nx": "63 × 4 = 252",
+      "lo": "46 × 3 = 138"
+     },
+     {
+      "d": "2, 5, 8",
+      "hi": "52 × 8 = 416",
+      "nx": "82 × 5 = 410",
+      "lo": "58 × 2 = 116"
+     },
+     {
+      "d": "4, 7, 9",
+      "hi": "74 × 9 = 666",
+      "nx": "94 × 7 = 658",
+      "lo": "79 × 4 = 316"
+     },
+     {
+      "d": "3, 5, 7",
+      "hi": "53 × 7 = 371",
+      "nx": "73 × 5 = 365",
+      "lo": "57 × 3 = 171"
+     }
+    ]
+   },
+   "materials": "three paper slips and a pencil",
+   "setup": "write one digit on each slip: {d}; draw three places: two side by side, a × sign, and one more",
+   "ask": "say: put the digits in the places so that the result is as large as possible | bet first, then work it out | ask: which digit belongs beside the × sign? why? | then: and the smallest result? | answer: largest {hi}; close behind {nx} | smallest {lo}",
+   "watch": [
+    {
+     "see": "puts the largest digit into the tens place",
+     "means": "close: beside the × sign it would multiply both other digits",
+     "next": "try it both ways and compare"
+    },
+    {
+     "see": "tries all six ways",
+     "means": "a sure way",
+     "next": "ask: could you leave some out? which ones?"
+    },
+    {
+     "see": "says that the digit beside the × sign counts for both parts",
+     "means": "may see how the two parts work",
+     "next": "ask: does that hold for three other digits too?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "splitting in many ways": "two-digit-multiplication-one-digit-3rd",
+  "two digits by two digits": "multi-digit-multiplication"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-4/unit-6/lesson-6/lesson.html",
+  "https://im.kendallhunt.com/k5/teachers/grade-4/unit-6/lesson-9/preparation.html"
+ ]
+}

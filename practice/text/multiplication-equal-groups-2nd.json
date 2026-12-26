@@ -1,0 +1,108 @@
+{
+ "title": "What each number counts",
+ "intro": "Your child is learning that × needs two things: how many groups, and how many in each. Here 3 × 4 is read as 3 groups of 4, though some people read it the other way round.",
+ "errors": {
+  "counts-one-group": {
+   "means": "Your child gave the number in one group only. They may stop after the first group.",
+   "next": "Ask, \"Is that all the dots, or one group?\""
+  },
+  "counts-the-groups": {
+   "means": "Your child gave the number of groups. They may count the groups, not the dots.",
+   "next": "Ask, \"What did you count, groups or dots?\""
+  },
+  "one-off": {
+   "means": "Your child was one too many or too few. It may be a slip in the count.",
+   "next": "Put the number in and work it out again."
+  },
+  "adds-instead": {
+   "means": "Your child gave the sum of the two numbers, such as 9 for 3 × 6. They may add the numbers in sight.",
+   "next": "Draw 3 rows with 6 dots in each. Ask, \"Is that 9 dots?\""
+  },
+  "one-group-off": {
+   "means": "Your child had one group too many or too few, such as 32 or 16 for 3 × 8. They may lose track of the groups while counting on.",
+   "next": "Write the total so far after each group. Then count the groups."
+  },
+  "groups-and-size": {
+   "means": "Your child took the number of groups for the number in each, or the other way round. They may go by which number comes first.",
+   "next": "Draw the story. Ask your child to point to the groups, then into one group."
+  }
+ },
+ "tasks": {
+  "dots-on-all-the-plates": {
+   "title": "Dots on the plates",
+   "about": "This checks whether your child can find the total in a drawing of equal groups."
+  },
+  "what-does-the-number-tell": {
+   "title": "What the number tells",
+   "about": "This checks whether your child can tell the number of groups from the number in each."
+  },
+  "the-story-has-a-hole": {
+   "title": "The missing number",
+   "materials": "Paper and a pencil.",
+   "setup": "Read aloud: {st}",
+   "say": "Ask, \"Can you work it out? What do you still need to know?\" Then, \"Put in a number that makes sense and solve it.\" Ask, \"Which × did you use? Where is each number in your story?\" The story does not tell {miss}. {ex}",
+   "watch": [
+    {
+     "see": "Says what is missing before counting anything.",
+     "means": "Your child may know that × needs two numbers.",
+     "next": "Ask your child to tell you a story with a missing number."
+    },
+    {
+     "see": "Gives a number at once.",
+     "means": "Your child may take the one number for the answer, or fill in a guess without saying so.",
+     "next": "Ask, \"How do you know? Where does the story say that?\""
+    },
+    {
+     "see": "Fills in a different number for each group.",
+     "means": "That is a true kind of story, but then it is a sum, not one ×.",
+     "next": "Say, \"This time each group has the same.\""
+    },
+    {
+     "see": "Writes the two numbers in the other order.",
+     "means": "That is fine. The total is the same.",
+     "next": "Ask, \"What does each number count?\""
+    }
+   ],
+   "values": {
+    "for example, with 4 groups and 6 in each: 4 × 6 = 24 pencils": "For example, with 4 groups and 6 in each: 4 × 6 = 24 pencils.",
+    "for example, with 5 groups and 3 in each: 5 × 3 = 15 eggs": "For example, with 5 groups and 3 in each: 5 × 3 = 15 eggs.",
+    "for example, with 7 groups and 5 in each: 7 × 5 = 35 pages": "For example, with 7 groups and 5 in each: 7 × 5 = 35 pages.",
+    "for example, with 3 groups and 6 in each: 3 × 6 = 18 apples": "For example, with 3 groups and 6 in each: 3 × 6 = 18 apples.",
+    "for example, with 8 groups and 3 in each: 8 × 3 = 24 people": "For example, with 8 groups and 3 in each: 8 × 3 = 24 people."
+   }
+  },
+  "always-the-same-number": {
+   "title": "Always the same number",
+   "materials": "Paper and a pencil.",
+   "setup": "There is nothing to set up.",
+   "say": "Ask, \"How many {one}? Is that always so?\" Then, \"How many for {g} {th} together? Draw it or work it out, and write it with ×.\" Then, \"Now there are {g2} {th}. Do you have to start again?\" Answer: {ans}. For {g2}: {a2}.",
+   "watch": [
+    {
+     "see": "Goes on from the first total for the two extra ones.",
+     "means": "Your child may see each new one as one more group.",
+     "next": "Ask, \"And for ten?\""
+    },
+    {
+     "see": "Begins again from the start.",
+     "means": "That is right and safe.",
+     "next": "Ask, \"What did you know already?\""
+    },
+    {
+     "see": "Is not sure how many {one}.",
+     "means": "This is a fact about the world, not about ×.",
+     "next": "Tell your child, then go on."
+    },
+    {
+     "see": "Adds {g} and the other number.",
+     "means": "Your child may add what is in sight.",
+     "next": "Draw the first two and count."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "tells": "Read the story. What does the number in the question tell? Tap one. Then tap the check mark.",
+  "tells.groups": "The vans, vases, boxes and so on are the groups. This number counts them.",
+  "tells.size": "This number tells what is in one van, one vase, one box and so on. It is the same in each."
+ }
+}

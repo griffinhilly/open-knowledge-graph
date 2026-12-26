@@ -1,0 +1,808 @@
+{
+ "topic": "mental-math-two-digit-addition-2nd",
+ "understand": {
+  "steps": "you can add in jumps that are easy to keep in the head",
+  "round": "rounding one number changes the total, so put it right at the end",
+  "free": "any way that keeps the total is good; the numbers show which one is short"
+ },
+ "can": {
+  "near20": {
+   "claim": "produce",
+   "does": "adds 19, 20 or 21 in the head"
+  },
+  "right": {
+   "claim": "explain",
+   "does": "puts the total right after adding a round number"
+  },
+  "jump": {
+   "claim": "produce",
+   "does": "keeps adding the same number"
+  },
+  "stops": {
+   "claim": "transfer",
+   "does": "follows what somebody else did in the head"
+  },
+  "rule": {
+   "claim": "explain",
+   "does": "tests whether a short cut always works"
+  }
+ },
+ "errors": {
+  "forgets-the-new-ten": {
+   "looks": "ten too few: 47 + 35 is 72",
+   "suggests": "may write the ones and leave the new ten out",
+   "next": "add only the ones: is there a full ten in them? where did it go?"
+  },
+  "writes-both-digits": {
+   "looks": "writes both digits of the ones: 47 + 35 is 712",
+   "suggests": "may put all 12 ones in the ones place",
+   "next": "ask: how many tens are in those 12 ones?"
+  },
+  "other-sum": {
+   "looks": "adds where the sign says minus, or takes away where it says plus",
+   "suggests": "may have read past the sign",
+   "next": "point to the sign and say aloud what it asks"
+  },
+  "goes-the-wrong-way": {
+   "looks": "changes the total in the wrong direction, or goes back where the row goes on",
+   "suggests": "may not be sure whether too much or too little was added",
+   "next": "ask: did you add too much or too little so far?"
+  },
+  "by-the-wrong-amount": {
+   "looks": "goes the right way by 1 where it is 2, or by 2 where it is 1",
+   "suggests": "may not have counted how far the round number is",
+   "next": "count from the number to the round one"
+  },
+  "counts-on-by-one": {
+   "looks": "goes on by one",
+   "suggests": "may not look at how far it is from one number to the next",
+   "next": "take the first two numbers: how far apart are they?"
+  },
+  "gives-the-step": {
+   "looks": "types the step, not the missing number",
+   "suggests": "may have answered: how much is added?",
+   "next": "say: good, that is the step; now use it"
+  }
+ },
+ "lines": {
+  "mend": "You added a round number first. What is still to do?",
+  "mend.n01": "40 is 2 less than 42, so add 2: 95",
+  "mend.n02": "50 is 2 more than 48, so take 2 away: 62",
+  "mend.n03": "40 is 2 more than 38, so take 2 away: 73",
+  "mend.n04": "20 is 2 less than 22, so add 2: 79",
+  "mend.n05": "50 is 2 less than 52, so add 2: 88",
+  "mend.n06": "50 is 2 more than 48, so take 2 away: 93",
+  "mend.n07": "30 is 1 less than 31, so add 1: 77",
+  "mend.n08": "30 is 1 less than 31, so add 1: 96",
+  "mend.n09": "40 is 2 less than 42, so add 2: 98",
+  "mend.n10": "60 is 2 less than 62, so add 2: 78",
+  "mend.n11": "30 is 1 more than 29, so take 1 away: 45",
+  "mend.n12": "40 is 2 more than 38, so take 2 away: 93",
+  "mend.n13": "30 is 2 more than 28, so take 2 away: 74",
+  "mend.n14": "20 is 2 less than 22, so add 2: 46",
+  "mend.n15": "20 is 2 less than 22, so add 2: 75",
+  "mend.n16": "30 is 1 more than 29, so take 1 away: 72",
+  "mend.n17": "30 is 1 more than 29, so take 1 away: 85",
+  "mend.n18": "40 is 2 less than 42, so add 2: 55",
+  "mend.n19": "30 is 1 more than 29, so take 1 away: 54",
+  "mend.n20": "20 is 1 less than 21, so add 1: 84",
+  "mend.n21": "60 is 1 less than 61, so add 1: 84",
+  "mend.n22": "40 is 1 more than 39, so take 1 away: 54",
+  "mend.n23": "20 is 1 more than 19, so take 1 away: 53",
+  "mend.n24": "20 is 1 less than 21, so add 1: 65",
+  "mend.n25": "30 is 2 less than 32, so add 2: 66",
+  "mend.n26": "60 is 2 more than 58, so take 2 away: 83",
+  "mend.n27": "60 is 1 more than 59, so take 1 away: 94",
+  "mend.n28": "50 is 2 less than 52, so add 2: 95",
+  "mend.n29": "20 is 1 less than 21, so add 1: 38",
+  "mend.n30": "20 is 1 more than 19, so take 1 away: 74",
+  "mend.n31": "30 is 1 less than 31, so add 1: 88",
+  "mend.n32": "50 is 2 less than 52, so add 2: 85",
+  "mend.n33": "20 is 1 more than 19, so take 1 away: 65",
+  "mend.n34": "60 is 1 less than 61, so add 1: 75",
+  "mend.n35": "20 is 2 more than 18, so take 2 away: 83",
+  "mend.n36": "50 is 1 more than 49, so take 1 away: 76",
+  "mend.n37": "40 is 2 more than 38, so take 2 away: 72",
+  "mend.n38": "30 is 2 less than 32, so add 2: 69",
+  "mend.n39": "20 is 2 more than 18, so take 2 away: 62",
+  "mend.n40": "50 is 1 more than 49, so take 1 away: 74",
+  "mend.n41": "30 is 1 less than 31, so add 1: 78",
+  "mend.n42": "30 is 1 less than 31, so add 1: 48",
+  "mend.n43": "20 is 1 less than 21, so add 1: 45",
+  "mend.n44": "50 is 2 more than 48, so take 2 away: 91",
+  "mend.n45": "20 is 2 more than 18, so take 2 away: 43",
+  "mend.n46": "60 is 1 more than 59, so take 1 away: 82",
+  "mend.n47": "20 is 2 more than 18, so take 2 away: 54",
+  "mend.n48": "50 is 1 less than 51, so add 1: 64"
+ },
+ "tasks": [
+  {
+   "id": "nineteen-twenty-twenty-one",
+   "can": "near20",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "+",
+    "a": [
+     23,
+     78
+    ],
+    "b": [
+     19,
+     21
+    ],
+    "max": 99
+   },
+   "items": 8
+  },
+  {
+   "id": "put-it-right",
+   "can": "right",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "mend",
+    "groups": {
+     "p1": "add 1 more",
+     "p2": "add 2 more",
+     "m1": "take 1 away",
+     "m2": "take 2 away"
+    },
+    "items": [
+     {
+      "t": "53 + 42. So far: 53 + 40 = 93.",
+      "g": "p2",
+      "e": {
+       "p1": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n01"
+     },
+     {
+      "t": "14 + 48. So far: 14 + 50 = 64.",
+      "g": "m2",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m1": "by-the-wrong-amount"
+      },
+      "w": "n02"
+     },
+     {
+      "t": "35 + 38. So far: 35 + 40 = 75.",
+      "g": "m2",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m1": "by-the-wrong-amount"
+      },
+      "w": "n03"
+     },
+     {
+      "t": "57 + 22. So far: 57 + 20 = 77.",
+      "g": "p2",
+      "e": {
+       "p1": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n04"
+     },
+     {
+      "t": "36 + 52. So far: 36 + 50 = 86.",
+      "g": "p2",
+      "e": {
+       "p1": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n05"
+     },
+     {
+      "t": "45 + 48. So far: 45 + 50 = 95.",
+      "g": "m2",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m1": "by-the-wrong-amount"
+      },
+      "w": "n06"
+     },
+     {
+      "t": "46 + 31. So far: 46 + 30 = 76.",
+      "g": "p1",
+      "e": {
+       "p2": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n07"
+     },
+     {
+      "t": "65 + 31. So far: 65 + 30 = 95.",
+      "g": "p1",
+      "e": {
+       "p2": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n08"
+     },
+     {
+      "t": "56 + 42. So far: 56 + 40 = 96.",
+      "g": "p2",
+      "e": {
+       "p1": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n09"
+     },
+     {
+      "t": "16 + 62. So far: 16 + 60 = 76.",
+      "g": "p2",
+      "e": {
+       "p1": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n10"
+     },
+     {
+      "t": "16 + 29. So far: 16 + 30 = 46.",
+      "g": "m1",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m2": "by-the-wrong-amount"
+      },
+      "w": "n11"
+     },
+     {
+      "t": "55 + 38. So far: 55 + 40 = 95.",
+      "g": "m2",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m1": "by-the-wrong-amount"
+      },
+      "w": "n12"
+     },
+     {
+      "t": "46 + 28. So far: 46 + 30 = 76.",
+      "g": "m2",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m1": "by-the-wrong-amount"
+      },
+      "w": "n13"
+     },
+     {
+      "t": "24 + 22. So far: 24 + 20 = 44.",
+      "g": "p2",
+      "e": {
+       "p1": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n14"
+     },
+     {
+      "t": "53 + 22. So far: 53 + 20 = 73.",
+      "g": "p2",
+      "e": {
+       "p1": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n15"
+     },
+     {
+      "t": "43 + 29. So far: 43 + 30 = 73.",
+      "g": "m1",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m2": "by-the-wrong-amount"
+      },
+      "w": "n16"
+     },
+     {
+      "t": "56 + 29. So far: 56 + 30 = 86.",
+      "g": "m1",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m2": "by-the-wrong-amount"
+      },
+      "w": "n17"
+     },
+     {
+      "t": "13 + 42. So far: 13 + 40 = 53.",
+      "g": "p2",
+      "e": {
+       "p1": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n18"
+     },
+     {
+      "t": "25 + 29. So far: 25 + 30 = 55.",
+      "g": "m1",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m2": "by-the-wrong-amount"
+      },
+      "w": "n19"
+     },
+     {
+      "t": "63 + 21. So far: 63 + 20 = 83.",
+      "g": "p1",
+      "e": {
+       "p2": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n20"
+     },
+     {
+      "t": "23 + 61. So far: 23 + 60 = 83.",
+      "g": "p1",
+      "e": {
+       "p2": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n21"
+     },
+     {
+      "t": "15 + 39. So far: 15 + 40 = 55.",
+      "g": "m1",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m2": "by-the-wrong-amount"
+      },
+      "w": "n22"
+     },
+     {
+      "t": "34 + 19. So far: 34 + 20 = 54.",
+      "g": "m1",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m2": "by-the-wrong-amount"
+      },
+      "w": "n23"
+     },
+     {
+      "t": "44 + 21. So far: 44 + 20 = 64.",
+      "g": "p1",
+      "e": {
+       "p2": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n24"
+     },
+     {
+      "t": "34 + 32. So far: 34 + 30 = 64.",
+      "g": "p2",
+      "e": {
+       "p1": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n25"
+     },
+     {
+      "t": "25 + 58. So far: 25 + 60 = 85.",
+      "g": "m2",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m1": "by-the-wrong-amount"
+      },
+      "w": "n26"
+     },
+     {
+      "t": "35 + 59. So far: 35 + 60 = 95.",
+      "g": "m1",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m2": "by-the-wrong-amount"
+      },
+      "w": "n27"
+     },
+     {
+      "t": "43 + 52. So far: 43 + 50 = 93.",
+      "g": "p2",
+      "e": {
+       "p1": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n28"
+     },
+     {
+      "t": "17 + 21. So far: 17 + 20 = 37.",
+      "g": "p1",
+      "e": {
+       "p2": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n29"
+     },
+     {
+      "t": "55 + 19. So far: 55 + 20 = 75.",
+      "g": "m1",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m2": "by-the-wrong-amount"
+      },
+      "w": "n30"
+     },
+     {
+      "t": "57 + 31. So far: 57 + 30 = 87.",
+      "g": "p1",
+      "e": {
+       "p2": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n31"
+     },
+     {
+      "t": "33 + 52. So far: 33 + 50 = 83.",
+      "g": "p2",
+      "e": {
+       "p1": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n32"
+     },
+     {
+      "t": "46 + 19. So far: 46 + 20 = 66.",
+      "g": "m1",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m2": "by-the-wrong-amount"
+      },
+      "w": "n33"
+     },
+     {
+      "t": "14 + 61. So far: 14 + 60 = 74.",
+      "g": "p1",
+      "e": {
+       "p2": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n34"
+     },
+     {
+      "t": "65 + 18. So far: 65 + 20 = 85.",
+      "g": "m2",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m1": "by-the-wrong-amount"
+      },
+      "w": "n35"
+     },
+     {
+      "t": "27 + 49. So far: 27 + 50 = 77.",
+      "g": "m1",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m2": "by-the-wrong-amount"
+      },
+      "w": "n36"
+     },
+     {
+      "t": "34 + 38. So far: 34 + 40 = 74.",
+      "g": "m2",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m1": "by-the-wrong-amount"
+      },
+      "w": "n37"
+     },
+     {
+      "t": "37 + 32. So far: 37 + 30 = 67.",
+      "g": "p2",
+      "e": {
+       "p1": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n38"
+     },
+     {
+      "t": "44 + 18. So far: 44 + 20 = 64.",
+      "g": "m2",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m1": "by-the-wrong-amount"
+      },
+      "w": "n39"
+     },
+     {
+      "t": "25 + 49. So far: 25 + 50 = 75.",
+      "g": "m1",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m2": "by-the-wrong-amount"
+      },
+      "w": "n40"
+     },
+     {
+      "t": "47 + 31. So far: 47 + 30 = 77.",
+      "g": "p1",
+      "e": {
+       "p2": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n41"
+     },
+     {
+      "t": "17 + 31. So far: 17 + 30 = 47.",
+      "g": "p1",
+      "e": {
+       "p2": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n42"
+     },
+     {
+      "t": "24 + 21. So far: 24 + 20 = 44.",
+      "g": "p1",
+      "e": {
+       "p2": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n43"
+     },
+     {
+      "t": "43 + 48. So far: 43 + 50 = 93.",
+      "g": "m2",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m1": "by-the-wrong-amount"
+      },
+      "w": "n44"
+     },
+     {
+      "t": "25 + 18. So far: 25 + 20 = 45.",
+      "g": "m2",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m1": "by-the-wrong-amount"
+      },
+      "w": "n45"
+     },
+     {
+      "t": "23 + 59. So far: 23 + 60 = 83.",
+      "g": "m1",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m2": "by-the-wrong-amount"
+      },
+      "w": "n46"
+     },
+     {
+      "t": "36 + 18. So far: 36 + 20 = 56.",
+      "g": "m2",
+      "e": {
+       "p1": "goes-the-wrong-way",
+       "p2": "goes-the-wrong-way",
+       "m1": "by-the-wrong-amount"
+      },
+      "w": "n47"
+     },
+     {
+      "t": "13 + 51. So far: 13 + 50 = 63.",
+      "g": "p1",
+      "e": {
+       "p2": "by-the-wrong-amount",
+       "m1": "goes-the-wrong-way",
+       "m2": "goes-the-wrong-way"
+      },
+      "w": "n48"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "keep-jumping",
+   "can": "jump",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "numberRule",
+   "params": {
+    "kinds": [
+     "add"
+    ],
+    "step": [
+     11,
+     29
+    ],
+    "max": 160,
+    "missing": true
+   },
+   "items": 8
+  },
+  {
+   "id": "say-only-the-stops",
+   "can": "stops",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 36,
+      "st": "66, 70, 74",
+      "j": "30 + 4 + 4",
+      "b": 38,
+      "s": 74
+     },
+     {
+      "a": 47,
+      "st": "67, 70, 75",
+      "j": "20 + 3 + 5",
+      "b": 28,
+      "s": 75
+     },
+     {
+      "a": 28,
+      "st": "30, 70, 76",
+      "j": "2 + 40 + 6",
+      "b": 48,
+      "s": 76
+     },
+     {
+      "a": 59,
+      "st": "60, 80, 87",
+      "j": "1 + 20 + 7",
+      "b": 28,
+      "s": 87
+     }
+    ]
+   },
+   "materials": "nothing",
+   "setup": "say: I start at {a} and add something in my head; I tell you only where I stop: {st}",
+   "ask": "say it slowly, twice if needed | ask: how much did I add altogether? how do you know? | then child adds in the head and says only the stops, and you find out | answer: {j} = {b}; {a} + {b} = {s}",
+   "watch": [
+    {
+     "see": "adds up the jumps",
+     "means": "follows every step",
+     "next": "ask: is there a quicker way to find it?"
+    },
+    {
+     "see": "goes from the first number straight to the last",
+     "means": "a short way",
+     "next": "ask: does it matter where I stopped on the way?"
+    },
+    {
+     "see": "loses the first number",
+     "means": "much to keep in the head",
+     "next": "write down only {a} and say the stops again"
+    },
+    {
+     "see": "would have jumped in another way",
+     "means": "just as good",
+     "next": "say: show me yours; do we land in the same place?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-it-a-rule",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "To add 19, you can add 20 and take 1 away.",
+      "a": "always",
+      "y": "34 + 19: 34 + 20 = 54, then 53",
+      "n": "there is none: 20 is 1 more than 19",
+      "x": "to add 18, add 20 and take 2 away"
+     },
+     {
+      "r": "If you swap the two ones digits, the total stays the same.",
+      "a": "always",
+      "y": "46 + 38 and 48 + 36: both 84",
+      "n": "there is none: the tens and the ones are still the same",
+      "x": "swap the two tens digits"
+     },
+     {
+      "r": "If both numbers go up by 1, the total goes up by 1.",
+      "a": "never",
+      "y": "there is none",
+      "n": "23 + 45 = 68, but 24 + 46 = 70: it goes up by 2",
+      "x": "one up by 1, the other down by 1: the total stays"
+     },
+     {
+      "r": "If the ones digits make 10, the total ends in 0.",
+      "a": "always",
+      "y": "36 + 24 = 60",
+      "n": "there is none: ten ones are a full ten and no ones",
+      "x": "if they make 11, it ends in 1"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read out: {r}",
+   "ask": "ask: is that always true, sometimes or never? | child tries it with numbers of two digits, at least three times | ask: why does it work, or why not? | answer: {a} | an example where it works: {y} | where it does not: {n} | something like it: {x}",
+   "watch": [
+    {
+     "see": "gives a reason that holds for all numbers",
+     "means": "more than trying out",
+     "next": "ask: can you make another rule like that?"
+    },
+    {
+     "see": "tries one sum and is sure",
+     "means": "one example does not prove a rule",
+     "next": "say: try numbers that might break it"
+    },
+    {
+     "see": "has a slip in a try",
+     "means": "the rule is not to blame",
+     "next": "work out that one sum again in another way"
+    },
+    {
+     "see": "says that it is not allowed to change a number",
+     "means": "may think that there is one way only",
+     "next": "show the change with two piles of paper squares"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "moving some over to the other number": "addition-mental-math-strategies-2nd",
+  "minus in the head": "mental-math-two-digit-subtraction-2nd"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/number-and-quantity/add-and-subtract-within-100",
+  "https://www.thecorestandards.org/Math/Content/2/NBT/ (opened 2026-12-25)"
+ ]
+}

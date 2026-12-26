@@ -1,0 +1,569 @@
+{
+ "topic": "multiplication-facts-3s-4s",
+ "understand": {
+  "three": "3 times is double and one more",
+  "four": "4 times is double, then double again",
+  "not-plus": "doubling is not adding 2"
+ },
+ "can": {
+  "path": {
+   "claim": "recognize",
+   "does": "tells whether a way leads to 3 times or to 4 times"
+  },
+  "missing": {
+   "claim": "produce",
+   "does": "finds the missing number in facts with 3 and 4"
+  },
+  "fold": {
+   "claim": "explain",
+   "does": "shows with folded paper why 4 times is double and double again"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the slip in worked doubling"
+  }
+ },
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "looks": "multiplies the two numbers in sight, so ? × 6 = 24 gives 144",
+   "suggests": "may do the sign without asking what is missing",
+   "next": "read it aloud: how many sixes make 24?"
+  },
+  "one-off": {
+   "looks": "one too many or too few",
+   "suggests": "may be a slip in the count",
+   "next": "put the number in and work it out again"
+  },
+  "adds-instead": {
+   "looks": "gives the sum of the two numbers, so 3 × 6 is 9",
+   "suggests": "may add the numbers in sight",
+   "next": "draw 3 rows with 6 dots in each; is that 9 dots?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few, so 3 × 8 is 32 or 16",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the total so far after each group, then count the groups"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses one that has little to do with the question",
+   "suggests": "may guess",
+   "next": "draw it with dots, then look again"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes one group too many or too few, or changes the size of the group",
+   "suggests": "may mix up double again and one more",
+   "next": "draw the rows that you have, then the ones that come"
+  }
+ },
+ "tasks": [
+  {
+   "id": "three-times-or-four-times",
+   "can": "path",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "path",
+    "pairs": [
+     {
+      "q": "2 × 4, then double it",
+      "a": "4 × 4",
+      "near": [
+       "3 × 4",
+       "4 × 5"
+      ]
+     },
+     {
+      "q": "2 × 4, and one more 4",
+      "a": "3 × 4",
+      "near": [
+       "4 × 4",
+       "3 × 5"
+      ]
+     },
+     {
+      "q": "3 × 4, and one more 4",
+      "a": "4 × 4",
+      "near": [
+       "4 × 5",
+       "3 × 6"
+      ]
+     },
+     {
+      "q": "4 × 4, take away one 4",
+      "a": "3 × 4",
+      "near": [
+       "4 × 4",
+       "3 × 5"
+      ]
+     },
+     {
+      "q": "double 4, then add 4",
+      "a": "3 × 4",
+      "near": [
+       "4 × 4",
+       "3 × 5"
+      ]
+     },
+     {
+      "q": "5 × 4, take away one 4",
+      "a": "4 × 4",
+      "near": [
+       "4 × 5",
+       "3 × 6"
+      ]
+     },
+     {
+      "q": "2 × 5, then double it",
+      "a": "4 × 5",
+      "near": [
+       "3 × 5",
+       "4 × 4"
+      ]
+     },
+     {
+      "q": "2 × 5, and one more 5",
+      "a": "3 × 5",
+      "near": [
+       "4 × 5",
+       "3 × 6"
+      ]
+     },
+     {
+      "q": "3 × 5, and one more 5",
+      "a": "4 × 5",
+      "near": [
+       "3 × 5",
+       "4 × 6"
+      ]
+     },
+     {
+      "q": "4 × 5, take away one 5",
+      "a": "3 × 5",
+      "near": [
+       "4 × 5",
+       "3 × 6"
+      ]
+     },
+     {
+      "q": "double 5, then add 5",
+      "a": "3 × 5",
+      "near": [
+       "4 × 5",
+       "3 × 6"
+      ]
+     },
+     {
+      "q": "5 × 5, take away one 5",
+      "a": "4 × 5",
+      "near": [
+       "3 × 5",
+       "4 × 6"
+      ]
+     },
+     {
+      "q": "2 × 6, then double it",
+      "a": "4 × 6",
+      "near": [
+       "3 × 6",
+       "4 × 7"
+      ]
+     },
+     {
+      "q": "2 × 6, and one more 6",
+      "a": "3 × 6",
+      "near": [
+       "3 × 5",
+       "4 × 6"
+      ]
+     },
+     {
+      "q": "3 × 6, and one more 6",
+      "a": "4 × 6",
+      "near": [
+       "3 × 6",
+       "4 × 5"
+      ]
+     },
+     {
+      "q": "4 × 6, take away one 6",
+      "a": "3 × 6",
+      "near": [
+       "4 × 6",
+       "3 × 7"
+      ]
+     },
+     {
+      "q": "double 6, then add 6",
+      "a": "3 × 6",
+      "near": [
+       "3 × 5",
+       "4 × 6"
+      ]
+     },
+     {
+      "q": "5 × 6, take away one 6",
+      "a": "4 × 6",
+      "near": [
+       "3 × 6",
+       "4 × 5"
+      ]
+     },
+     {
+      "q": "2 × 7, then double it",
+      "a": "4 × 7",
+      "near": [
+       "3 × 7",
+       "4 × 8"
+      ]
+     },
+     {
+      "q": "2 × 7, and one more 7",
+      "a": "3 × 7",
+      "near": [
+       "3 × 6",
+       "4 × 5"
+      ]
+     },
+     {
+      "q": "3 × 7, and one more 7",
+      "a": "4 × 7",
+      "near": [
+       "3 × 7",
+       "4 × 8"
+      ]
+     },
+     {
+      "q": "4 × 7, take away one 7",
+      "a": "3 × 7",
+      "near": [
+       "3 × 6",
+       "4 × 7"
+      ]
+     },
+     {
+      "q": "double 7, then add 7",
+      "a": "3 × 7",
+      "near": [
+       "3 × 6",
+       "4 × 5"
+      ]
+     },
+     {
+      "q": "5 × 7, take away one 7",
+      "a": "4 × 7",
+      "near": [
+       "3 × 7",
+       "4 × 8"
+      ]
+     },
+     {
+      "q": "2 × 8, then double it",
+      "a": "4 × 8",
+      "near": [
+       "3 × 8",
+       "4 × 7"
+      ]
+     },
+     {
+      "q": "2 × 8, and one more 8",
+      "a": "3 × 8",
+      "near": [
+       "4 × 8",
+       "3 × 9"
+      ]
+     },
+     {
+      "q": "3 × 8, and one more 8",
+      "a": "4 × 8",
+      "near": [
+       "3 × 8",
+       "4 × 9"
+      ]
+     },
+     {
+      "q": "4 × 8, take away one 8",
+      "a": "3 × 8",
+      "near": [
+       "4 × 8",
+       "3 × 9"
+      ]
+     },
+     {
+      "q": "double 8, then add 8",
+      "a": "3 × 8",
+      "near": [
+       "4 × 8",
+       "3 × 9"
+      ]
+     },
+     {
+      "q": "5 × 8, take away one 8",
+      "a": "4 × 8",
+      "near": [
+       "3 × 8",
+       "4 × 9"
+      ]
+     },
+     {
+      "q": "2 × 9, then double it",
+      "a": "4 × 9",
+      "near": [
+       "3 × 9",
+       "4 × 10"
+      ]
+     },
+     {
+      "q": "2 × 9, and one more 9",
+      "a": "3 × 9",
+      "near": [
+       "3 × 8",
+       "4 × 9"
+      ]
+     },
+     {
+      "q": "3 × 9, and one more 9",
+      "a": "4 × 9",
+      "near": [
+       "3 × 9",
+       "4 × 8"
+      ]
+     },
+     {
+      "q": "4 × 9, take away one 9",
+      "a": "3 × 9",
+      "near": [
+       "4 × 9",
+       "3 × 10"
+      ]
+     },
+     {
+      "q": "double 9, then add 9",
+      "a": "3 × 9",
+      "near": [
+       "3 × 8",
+       "4 × 9"
+      ]
+     },
+     {
+      "q": "5 × 9, take away one 9",
+      "a": "4 × 9",
+      "near": [
+       "3 × 9",
+       "4 × 8"
+      ]
+     },
+     {
+      "q": "2 × 10, then double it",
+      "a": "4 × 10",
+      "near": [
+       "3 × 10",
+       "4 × 9"
+      ]
+     },
+     {
+      "q": "2 × 10, and one more 10",
+      "a": "3 × 10",
+      "near": [
+       "4 × 10",
+       "4 × 9"
+      ]
+     },
+     {
+      "q": "3 × 10, and one more 10",
+      "a": "4 × 10",
+      "near": [
+       "3 × 10",
+       "4 × 9"
+      ]
+     },
+     {
+      "q": "4 × 10, take away one 10",
+      "a": "3 × 10",
+      "near": [
+       "3 × 9",
+       "4 × 10"
+      ]
+     },
+     {
+      "q": "double 10, then add 10",
+      "a": "3 × 10",
+      "near": [
+       "4 × 10",
+       "4 × 9"
+      ]
+     },
+     {
+      "q": "5 × 10, take away one 10",
+      "a": "4 × 10",
+      "near": [
+       "3 × 10",
+       "4 × 9"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "threes-and-fours-with-a-gap",
+   "can": "missing",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     5,
+     10
+    ],
+    "b": [
+     3,
+     4
+    ],
+    "empty": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "fold-it-twice",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 6,
+      "ans": "2 parts: 12 | 4 parts: 24",
+      "x": "4 × 6 = 24: double 6 is 12, double 12 is 24",
+      "e": "8 × 6 = 48"
+     },
+     {
+      "n": 7,
+      "ans": "2 parts: 14 | 4 parts: 28",
+      "x": "4 × 7 = 28: double 7 is 14, double 14 is 28",
+      "e": "8 × 7 = 56"
+     },
+     {
+      "n": 8,
+      "ans": "2 parts: 16 | 4 parts: 32",
+      "x": "4 × 8 = 32: double 8 is 16, double 16 is 32",
+      "e": "8 × 8 = 64"
+     },
+     {
+      "n": 9,
+      "ans": "2 parts: 18 | 4 parts: 36",
+      "x": "4 × 9 = 36: double 9 is 18, double 18 is 36",
+      "e": "8 × 9 = 72"
+     }
+    ]
+   },
+   "materials": "a sheet of paper | pencil",
+   "setup": "your child folds the sheet in half and in half again, then opens it: 4 parts | draws {n} dots in one part",
+   "ask": "ask: with the same dots in the part beside it, how many dots are in those 2 parts? draw them | ask before drawing the rest: how many dots will be in all 4 parts? how do you know without counting? | write it with × | then: if you fold once more, how many parts, how many dots? | answer: {ans} | {x} | one more fold: 8 parts, {e}",
+   "watch": [
+    {
+     "see": "doubles the double and says why",
+     "means": "may see 4 as two twos",
+     "next": "ask: how do you find 4 × 25 in this way?"
+    },
+    {
+     "see": "adds 2 or one more {n} instead of doubling",
+     "means": "may mix up two more and twice as many",
+     "next": "look at the fold: how many parts lie on the other side?"
+    },
+    {
+     "see": "counts all the dots",
+     "means": "right",
+     "next": "ask: how many are in the top half? and the bottom half?"
+    },
+    {
+     "see": "gets 6 parts or uneven parts when folding",
+     "means": "a matter of folding, not of ×",
+     "next": "fold it together, edge on edge"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "was-it-doubled-right",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "4 × 7: 2 × 7 = 14, 14 + 2 = 16",
+      "ans": "not right: 14 has to be doubled, not made 2 larger; 14 + 14 = 28"
+     },
+     {
+      "w": "4 × 6: 2 × 6 = 12, 12 + 12 = 24",
+      "ans": "right: double 6 is 12, double 12 is 24"
+     },
+     {
+      "w": "3 × 8: 2 × 8 = 16, 16 + 8 = 24",
+      "ans": "right: two 8s are 16, one more 8 is 24"
+     },
+     {
+      "w": "3 × 9: 2 × 9 = 18, 18 + 18 = 36",
+      "ans": "not right for 3 × 9: that is 4 × 9; one more 9 makes 27"
+     },
+     {
+      "w": "4 × 8: 16, 32, 64",
+      "ans": "not right: doubled once too often; 32 is 4 × 8, and 64 is 8 × 8"
+     },
+     {
+      "w": "3 × 7: 2 × 7 = 14, 14 + 3 = 17",
+      "ans": "not right: one more 7 is needed, not 3; 14 + 7 = 21"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {w}",
+   "ask": "say: someone worked it out like this | ask: is it right? how can you check? | then: if not, at which step did it go wrong? what would you write there? | answer: {ans}",
+   "watch": [
+    {
+     "see": "points to the step and mends it",
+     "means": "may see what each step adds",
+     "next": "your child writes one for you, right or wrong"
+    },
+    {
+     "see": "works out the fact and compares only the answer",
+     "means": "a sure check | the step is the second half",
+     "next": "draw the rows for each step"
+    },
+    {
+     "see": "says wrong each time",
+     "means": "may expect a trick",
+     "next": "say: some are right"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "counting by 3s and 4s": "skip-counting-patterns-3rd",
+  "6s and 8s by doubling": "multiplication-facts-threes-through-nines",
+  "products with 2 to 5": "multiplication-fluency-facts-2-through-5"
+ },
+ "sources": [
+  "https://files.eric.ed.gov/fulltext/EJ776257.pdf",
+  "https://im.kendallhunt.com/K5/teachers/grade-3/unit-4/lesson-9/lesson.html"
+ ],
+ "lines": {
+  "path": "Where does this way lead?",
+  "path.why": "think of rows: doubling gives as many rows again, one more gives one row; count the rows that you have at the end"
+ }
+}

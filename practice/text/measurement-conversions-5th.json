@@ -1,0 +1,264 @@
+{
+ "title": "Unit problems with more than one step",
+ "intro": "Your child is learning to calculate and change units in one problem. Numbers in different units are brought to one unit before adding or taking away.",
+ "errors": {
+  "takes-the-smaller-from-the-larger": {
+   "means": "Your child may be working on each unit alone.",
+   "next": "Write both in the small unit first."
+  },
+  "takes-ten-for-the-unit": {
+   "means": "Your child may be working as with plain numbers.",
+   "next": "Ask, \"How many inches make a foot? How many ounces make a pound?\""
+  },
+  "forgets-the-one-it-broke": {
+   "means": "Your child may be forgetting to take it away from the large unit.",
+   "next": "Cross out the large number and write one less."
+  },
+  "loses-the-full-one": {
+   "means": "Your child may be forgetting to carry it over.",
+   "next": "Ask, \"Where did the 12 inches or 16 ounces go?\""
+  },
+  "one-large-unit-off": {
+   "means": "Your child may have slipped while carrying or breaking.",
+   "next": "Check in the small unit."
+  },
+  "forgets-to-change-the-unit": {
+   "means": "Your child may be forgetting the last step.",
+   "next": "Ask, \"In which unit is this number?\""
+  },
+  "gives-how-many-times": {
+   "means": "Your child may be taking a number from the text.",
+   "next": "Ask, \"What does each number stand for?\""
+  },
+  "takes-another-number": {
+   "means": "Your child may be mixing up what links the units.",
+   "next": "Say the link before you divide."
+  },
+  "one-step-too-few": {
+   "means": "Your child may have slipped in the dividing.",
+   "next": "Multiply back. Ask, \"Do you get the total?\""
+  },
+  "one-step-too-many": {
+   "means": "Your child may have slipped in the dividing.",
+   "next": "Multiply back. Ask, \"Do you get the total?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may not picture which unit is larger.",
+   "next": "Ask, \"More or fewer of the large ones?\""
+  }
+ },
+ "tasks": {
+  "feet-with-inches-pounds-with-ounces": {
+   "title": "Two units at once",
+   "about": "This checks whether your child can add and take away feet with inches, and pounds with ounces."
+  },
+  "work-it-out-then-change": {
+   "title": "Work it out, then change",
+   "about": "This checks whether your child can multiply and then change the unit."
+  },
+  "change-before-or-after": {
+   "title": "Change first or last?",
+   "materials": "Paper and a pencil.",
+   "setup": "This is a story on paper. Read this aloud and let your child write the numbers with their units: {p}",
+   "say": "Ask before any sum, \"Must you change a unit first, or only at the end? How can you tell?\" Then your child works it out and writes the unit beside every number. Ask, \"Is that a sensible answer?\" Answer: {a}. You change then because {w}.",
+   "watch": [
+    {
+     "see": "Looks at the units before the numbers.",
+     "means": "Your child has a plan.",
+     "next": "Ask, \"Could you do it the other way too?\""
+    },
+    {
+     "see": "Changes the unit first where it was not needed.",
+     "means": "That is right too, often with harder numbers.",
+     "next": "Compare both ways and ask, \"Which was easier?\""
+    },
+    {
+     "see": "Ends with the right number and the wrong unit.",
+     "means": "Your child may be forgetting what was asked.",
+     "next": "Read the question again and ask, \"Which unit does it want?\""
+    },
+    {
+     "see": "Works with bare numbers.",
+     "means": "Your child may be leaving the units out.",
+     "next": "Say each number aloud with its unit."
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  },
+  "cross-out-the-units": {
+   "title": "Cross out the units",
+   "materials": "Paper and a pencil.",
+   "setup": "Write both: {s}, and {b}. Say first that the part in parentheses is worth 1, because top and bottom are the same amount. A unit that stands on top and below can be crossed out.",
+   "say": "Ask, \"In which one does only one unit stay? Cross out and see.\" Then work that one out. Ask, \"How does crossing out tell you that you chose the right way round?\" Answer: {s} is {a}. In the other one no unit goes away. Crossing out does not show that the numbers are right. Look those up.",
+   "watch": [
+    {
+     "see": "Crosses out and names the unit that stays.",
+     "means": "Your child uses the units as a check.",
+     "next": "Say, \"Write one to change 5 yards into feet.\""
+    },
+    {
+     "see": "Works out both and compares.",
+     "means": "That is fine. The wrong one gives a unit nobody knows.",
+     "next": "Ask, \"Which number makes sense?\""
+    },
+    {
+     "see": "Does not see why the part is worth 1.",
+     "means": "That is the hard idea.",
+     "next": "Ask, \"Is 1 foot more than, less than or as much as 12 inches?\""
+    },
+    {
+     "see": "Finds the drawing with boxes easier.",
+     "means": "Both lead there.",
+     "next": "Let your child stay with the drawing and use this as a check."
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  }
+ },
+ "lines": {
+  "mix.ftp53x83": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftp53x83.why": "All in inches: 53 + 83 = 136, and that is 11 feet 4 inches.",
+  "mix.ftm114x34": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftm114x34.why": "All in inches: 114 − 34 = 80, and that is 6 feet 8 inches.",
+  "mix.lbp88x61": "What comes out? Tap one. Then tap the check mark.",
+  "mix.lbp88x61.why": "All in ounces: 88 + 61 = 149, and that is 9 pounds 5 ounces.",
+  "mix.ftp58x78": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftp58x78.why": "All in inches: 58 + 78 = 136, and that is 11 feet 4 inches.",
+  "mix.ftm110x82": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftm110x82.why": "All in inches: 110 − 82 = 28, and that is 2 feet 4 inches.",
+  "mix.ftm110x54": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftm110x54.why": "All in inches: 110 − 54 = 56, and that is 4 feet 8 inches.",
+  "mix.lbp83x95": "What comes out? Tap one. Then tap the check mark.",
+  "mix.lbp83x95.why": "All in ounces: 83 + 95 = 178, and that is 11 pounds 2 ounces.",
+  "mix.ftm109x54": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftm109x54.why": "All in inches: 109 − 54 = 55, and that is 4 feet 7 inches.",
+  "mix.ftp113x22": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftp113x22.why": "All in inches: 113 + 22 = 135, and that is 11 feet 3 inches.",
+  "mix.lbm153x58": "What comes out? Tap one. Then tap the check mark.",
+  "mix.lbm153x58.why": "All in ounces: 153 − 58 = 95, and that is 5 pounds 15 ounces.",
+  "mix.lbp134x75": "What comes out? Tap one. Then tap the check mark.",
+  "mix.lbp134x75.why": "All in ounces: 134 + 75 = 209, and that is 13 pounds 1 ounce.",
+  "mix.ftp69x28": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftp69x28.why": "All in inches: 69 + 28 = 97, and that is 8 feet 1 inch.",
+  "mix.ftp59x70": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftp59x70.why": "All in inches: 59 + 70 = 129, and that is 10 feet 9 inches.",
+  "mix.ftp43x20": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftp43x20.why": "All in inches: 43 + 20 = 63, and that is 5 feet 3 inches.",
+  "mix.ftp82x31": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftp82x31.why": "All in inches: 82 + 31 = 113, and that is 9 feet 5 inches.",
+  "mix.ftm64x18": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftm64x18.why": "All in inches: 64 − 18 = 46, and that is 3 feet 10 inches.",
+  "mix.ftp113x69": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftp113x69.why": "All in inches: 113 + 69 = 182, and that is 15 feet 2 inches.",
+  "mix.ftp111x70": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftp111x70.why": "All in inches: 111 + 70 = 181, and that is 15 feet 1 inch.",
+  "mix.ftm64x32": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftm64x32.why": "All in inches: 64 − 32 = 32, and that is 2 feet 8 inches.",
+  "mix.lbp109x39": "What comes out? Tap one. Then tap the check mark.",
+  "mix.lbp109x39.why": "All in ounces: 109 + 39 = 148, and that is 9 pounds 4 ounces.",
+  "mix.ftm73x53": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftm73x53.why": "All in inches: 73 − 53 = 20, and that is 1 foot 8 inches.",
+  "mix.lbm129x46": "What comes out? Tap one. Then tap the check mark.",
+  "mix.lbm129x46.why": "All in ounces: 129 − 46 = 83, and that is 5 pounds 3 ounces.",
+  "mix.ftp117x71": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftp117x71.why": "All in inches: 117 + 71 = 188, and that is 15 feet 8 inches.",
+  "mix.ftp92x53": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftp92x53.why": "All in inches: 92 + 53 = 145, and that is 12 feet 1 inch.",
+  "mix.ftm77x45": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftm77x45.why": "All in inches: 77 − 45 = 32, and that is 2 feet 8 inches.",
+  "mix.ftp106x68": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftp106x68.why": "All in inches: 106 + 68 = 174, and that is 14 feet 6 inches.",
+  "mix.ftm89x66": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftm89x66.why": "All in inches: 89 − 66 = 23, and that is 1 foot 11 inches.",
+  "mix.ftp101x47": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftp101x47.why": "All in inches: 101 + 47 = 148, and that is 12 feet 4 inches.",
+  "mix.ftm73x16": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftm73x16.why": "All in inches: 73 − 16 = 57, and that is 4 feet 9 inches.",
+  "mix.lbp62x111": "What comes out? Tap one. Then tap the check mark.",
+  "mix.lbp62x111.why": "All in ounces: 62 + 111 = 173, and that is 10 pounds 13 ounces.",
+  "mix.lbm92x46": "What comes out? Tap one. Then tap the check mark.",
+  "mix.lbm92x46.why": "All in ounces: 92 − 46 = 46, and that is 2 pounds 14 ounces.",
+  "mix.ftm78x55": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftm78x55.why": "All in inches: 78 − 55 = 23, and that is 1 foot 11 inches.",
+  "mix.ftm52x32": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftm52x32.why": "All in inches: 52 − 32 = 20, and that is 1 foot 8 inches.",
+  "mix.lbp88x78": "What comes out? Tap one. Then tap the check mark.",
+  "mix.lbp88x78.why": "All in ounces: 88 + 78 = 166, and that is 10 pounds 6 ounces.",
+  "mix.ftm89x69": "What comes out? Tap one. Then tap the check mark.",
+  "mix.ftm89x69.why": "All in inches: 89 − 69 = 20, and that is 1 foot 8 inches.",
+  "mix.lbp122x73": "What comes out? Tap one. Then tap the check mark.",
+  "mix.lbp122x73.why": "All in ounces: 122 + 73 = 195, and that is 12 pounds 3 ounces.",
+  "batch.poundsq8n6": "How many pounds is that in all? Tap one. Then tap the check mark.",
+  "batch.poundsq8n6.why": "6 × 8 = 48 ounces, and 48 ÷ 16 = 3. That makes 3 pounds.",
+  "batch.hoursq30n7": "How many hours is that in all? Tap one. Then tap the check mark.",
+  "batch.hoursq30n7.why": "7 × 30 = 210 minutes, and 210 ÷ 60 = 3 1/2. That makes 3 1/2 hours.",
+  "batch.quartsq11n12": "How many quarts is that in all? Tap one. Then tap the check mark.",
+  "batch.quartsq11n12.why": "12 × 11 = 132 cups, and 132 ÷ 4 = 33. That makes 33 quarts.",
+  "batch.quartsq6n12": "How many quarts is that in all? Tap one. Then tap the check mark.",
+  "batch.quartsq6n12.why": "12 × 6 = 72 cups, and 72 ÷ 4 = 18. That makes 18 quarts.",
+  "batch.hoursq30n12": "How many hours is that in all? Tap one. Then tap the check mark.",
+  "batch.hoursq30n12.why": "12 × 30 = 360 minutes, and 360 ÷ 60 = 6. That makes 6 hours.",
+  "batch.quartsq10n4": "How many quarts is that in all? Tap one. Then tap the check mark.",
+  "batch.quartsq10n4.why": "4 × 10 = 40 cups, and 40 ÷ 4 = 10. That makes 10 quarts.",
+  "batch.feetq6n9": "How many feet is that in all? Tap one. Then tap the check mark.",
+  "batch.feetq6n9.why": "9 × 6 = 54 inches, and 54 ÷ 12 = 4 1/2. That makes 4 1/2 feet.",
+  "batch.kilogramsq500n7": "How many kilograms is that in all? Tap one. Then tap the check mark.",
+  "batch.kilogramsq500n7.why": "7 × 500 = 3,500 grams, and 3,500 ÷ 1,000 = 3 1/2. That makes 3 1/2 kilograms.",
+  "batch.quartsq11n6": "How many quarts is that in all? Tap one. Then tap the check mark.",
+  "batch.quartsq11n6.why": "6 × 11 = 66 cups, and 66 ÷ 4 = 16 1/2. That makes 16 1/2 quarts.",
+  "batch.poundsq11n8": "How many pounds is that in all? Tap one. Then tap the check mark.",
+  "batch.poundsq11n8.why": "8 × 11 = 88 ounces, and 88 ÷ 16 = 5 1/2. That makes 5 1/2 pounds.",
+  "batch.feetq6n2": "How many feet is that in all? Tap one. Then tap the check mark.",
+  "batch.feetq6n2.why": "2 × 6 = 12 inches, and 12 ÷ 12 = 1. That makes 1 foot.",
+  "batch.quartsq9n8": "How many quarts is that in all? Tap one. Then tap the check mark.",
+  "batch.quartsq9n8.why": "8 × 9 = 72 cups, and 72 ÷ 4 = 18. That makes 18 quarts.",
+  "batch.litersq750n12": "How many liters is that in all? Tap one. Then tap the check mark.",
+  "batch.litersq750n12.why": "12 × 750 = 9,000 milliliters, and 9,000 ÷ 1,000 = 9. That makes 9 liters.",
+  "batch.hoursq10n6": "How many hours is that in all? Tap one. Then tap the check mark.",
+  "batch.hoursq10n6.why": "6 × 10 = 60 minutes, and 60 ÷ 60 = 1. That makes 1 hour.",
+  "batch.quartsq10n11": "How many quarts is that in all? Tap one. Then tap the check mark.",
+  "batch.quartsq10n11.why": "11 × 10 = 110 cups, and 110 ÷ 4 = 27 1/2. That makes 27 1/2 quarts.",
+  "batch.litersq250n12": "How many liters is that in all? Tap one. Then tap the check mark.",
+  "batch.litersq250n12.why": "12 × 250 = 3,000 milliliters, and 3,000 ÷ 1,000 = 3. That makes 3 liters.",
+  "batch.hoursq35n12": "How many hours is that in all? Tap one. Then tap the check mark.",
+  "batch.hoursq35n12.why": "12 × 35 = 420 minutes, and 420 ÷ 60 = 7. That makes 7 hours.",
+  "batch.hoursq10n9": "How many hours is that in all? Tap one. Then tap the check mark.",
+  "batch.hoursq10n9.why": "9 × 10 = 90 minutes, and 90 ÷ 60 = 1 1/2. That makes 1 1/2 hours.",
+  "batch.quartsq10n3": "How many quarts is that in all? Tap one. Then tap the check mark.",
+  "batch.quartsq10n3.why": "3 × 10 = 30 cups, and 30 ÷ 4 = 7 1/2. That makes 7 1/2 quarts.",
+  "batch.poundsq4n10": "How many pounds is that in all? Tap one. Then tap the check mark.",
+  "batch.poundsq4n10.why": "10 × 4 = 40 ounces, and 40 ÷ 16 = 2 1/2. That makes 2 1/2 pounds.",
+  "batch.litersq250n10": "How many liters is that in all? Tap one. Then tap the check mark.",
+  "batch.litersq250n10.why": "10 × 250 = 2,500 milliliters, and 2,500 ÷ 1,000 = 2 1/2. That makes 2 1/2 liters.",
+  "batch.quartsq2n12": "How many quarts is that in all? Tap one. Then tap the check mark.",
+  "batch.quartsq2n12.why": "12 × 2 = 24 cups, and 24 ÷ 4 = 6. That makes 6 quarts.",
+  "batch.feetq6n7": "How many feet is that in all? Tap one. Then tap the check mark.",
+  "batch.feetq6n7.why": "7 × 6 = 42 inches, and 42 ÷ 12 = 3 1/2. That makes 3 1/2 feet.",
+  "batch.quartsq9n2": "How many quarts is that in all? Tap one. Then tap the check mark.",
+  "batch.quartsq9n2.why": "2 × 9 = 18 cups, and 18 ÷ 4 = 4 1/2. That makes 4 1/2 quarts.",
+  "batch.poundsq5n8": "How many pounds is that in all? Tap one. Then tap the check mark.",
+  "batch.poundsq5n8.why": "8 × 5 = 40 ounces, and 40 ÷ 16 = 2 1/2. That makes 2 1/2 pounds.",
+  "batch.litersq200n5": "How many liters is that in all? Tap one. Then tap the check mark.",
+  "batch.litersq200n5.why": "5 × 200 = 1,000 milliliters, and 1,000 ÷ 1,000 = 1. That makes 1 liter.",
+  "batch.quartsq10n12": "How many quarts is that in all? Tap one. Then tap the check mark.",
+  "batch.quartsq10n12.why": "12 × 10 = 120 cups, and 120 ÷ 4 = 30. That makes 30 quarts.",
+  "batch.kilogramsq600n5": "How many kilograms is that in all? Tap one. Then tap the check mark.",
+  "batch.kilogramsq600n5.why": "5 × 600 = 3,000 grams, and 3,000 ÷ 1,000 = 3. That makes 3 kilograms.",
+  "batch.hoursq20n6": "How many hours is that in all? Tap one. Then tap the check mark.",
+  "batch.hoursq20n6.why": "6 × 20 = 120 minutes, and 120 ÷ 60 = 2. That makes 2 hours.",
+  "batch.litersq200n10": "How many liters is that in all? Tap one. Then tap the check mark.",
+  "batch.litersq200n10.why": "10 × 200 = 2,000 milliliters, and 2,000 ÷ 1,000 = 2. That makes 2 liters.",
+  "batch.quartsq2n5": "How many quarts is that in all? Tap one. Then tap the check mark.",
+  "batch.quartsq2n5.why": "5 × 2 = 10 cups, and 10 ÷ 4 = 2 1/2. That makes 2 1/2 quarts.",
+  "batch.feetq2n12": "How many feet is that in all? Tap one. Then tap the check mark.",
+  "batch.feetq2n12.why": "12 × 2 = 24 inches, and 24 ÷ 12 = 2. That makes 2 feet.",
+  "batch.litersq250n6": "How many liters is that in all? Tap one. Then tap the check mark.",
+  "batch.litersq250n6.why": "6 × 250 = 1,500 milliliters, and 1,500 ÷ 1,000 = 1 1/2. That makes 1 1/2 liters.",
+  "batch.hoursq20n3": "How many hours is that in all? Tap one. Then tap the check mark.",
+  "batch.hoursq20n3.why": "3 × 20 = 60 minutes, and 60 ÷ 60 = 1. That makes 1 hour.",
+  "batch.hoursq30n2": "How many hours is that in all? Tap one. Then tap the check mark.",
+  "batch.hoursq30n2.why": "2 × 30 = 60 minutes, and 60 ÷ 60 = 1. That makes 1 hour.",
+  "batch.hoursq40n3": "How many hours is that in all? Tap one. Then tap the check mark.",
+  "batch.hoursq40n3.why": "3 × 40 = 120 minutes, and 120 ÷ 60 = 2. That makes 2 hours."
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "title": "Simple machines working together",
+ "intro": "Your child is learning that a compound machine is two or more simple machines that work together. What comes out of one goes into the next.",
+ "errors": {
+  "mixes-the-parts": {
+   "means": "One part can look like several, so your child may take one simple machine for another.",
+   "next": "Ask, \"What does it do: turn at a point, turn together, split, or wind along?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and work it out again, slowly."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "parts-work-alone": {
+   "means": "One looks at each part by itself, so your child may not see that one part drives the next.",
+   "next": "Ask, \"What pushes this part?\""
+  },
+  "wrong-spot": {
+   "means": "The end is where one looks, so your child may mend a part that works.",
+   "next": "Ask, \"Which was the last thing that still moved?\""
+  },
+  "only-big-ones": {
+   "means": "The name sounds large, so your child may think such a machine must be big or have a motor.",
+   "next": "Ask, \"How many parts does a pair of scissors have?\""
+  },
+  "free-gift": {
+   "means": "More machines seem like more help, so your child may think two machines cheat the trade.",
+   "next": "Ask, \"How far does your hand go now?\""
+  }
+ },
+ "tasks": {
+  "which-machine-is-this-part": {
+   "title": "Which machine is this part?",
+   "about": "This checks whether your child can name the simple machine inside a part of a bigger one."
+  },
+  "gains-that-multiply": {
+   "title": "Gains that multiply",
+   "about": "This checks whether your child can multiply the gains of two machines in a row."
+  },
+  "what-drives-what": {
+   "title": "What drives what?",
+   "about": "This checks whether your child can say what one part of a machine does to the next."
+  },
+  "three-things-in-a-row": {
+   "title": "Three things in a row",
+   "materials": "A toy car, a stiff piece of cardboard as a ramp with one book under it, a strip of stiff cardboard as long as a ruler with a loose paper loop taped under its middle, a fat marker that you hold upright through the loop, paper, tape, a plastic cup and a spoon.",
+   "setup": "Build on the floor. The goal: {end}.",
+   "say": "Your child starts with the goal and draws backward: what makes that happen, and what sets that off? Use at least two simple machines. The ramp may be one, and the strip that swings flat round the marker may be another. Build from the end, test each join alone, then all of it. If it stops, ask, \"What was the last thing that moved?\" If stuck, say, \"Try this: {hint}.\" Ask, \"Which simple machines are in it? What goes out of one and into the next?\"",
+   "watch": [
+    {
+     "see": "Tests each join alone.",
+     "means": "Your child is working like a builder.",
+     "next": "Ask, \"Which join fails most often?\""
+    },
+    {
+     "see": "Builds from the start and gets stuck.",
+     "means": "That is the natural order.",
+     "next": "Ask, \"What does the last thing need?\""
+    },
+    {
+     "see": "Wants ten steps at once.",
+     "means": "It is exciting.",
+     "next": "Say, \"Two that work, then add one.\""
+    },
+    {
+     "see": "Helps with a finger.",
+     "means": "Everybody does.",
+     "next": "Ask, \"What could do the job of your finger?\""
+    },
+    {
+     "see": "The car hits the strip and the strip only slides.",
+     "means": "The loop is too tight, or the car hits too near the marker.",
+     "next": "Widen the loop and let the car hit the far end of the strip."
+    }
+   ],
+   "safety": "Work on the floor, one book high, with light things only. Nothing heavy hangs or falls, and nothing is shot. Small wheels are a choking risk for a child under 3 or one who mouths things. Clear the floor after."
+  },
+  "take-it-apart-on-paper": {
+   "title": "Take it apart on paper",
+   "materials": "Paper, two crayons and {tool}.",
+   "setup": "Look at {tool}, with hands behind your backs.",
+   "say": "Your child draws it big and puts a ring round each simple machine. Ask, \"Where does your hand push?\" Follow the push with a crayon to the place where the work is done. Ask, \"What goes out of the first machine and into the second?\" For you: {ans}. Ask, \"Which part could you leave out, and what would be harder then?\"",
+   "watch": [
+    {
+     "see": "Follows the push all the way.",
+     "means": "Your child sees the chain and not only parts.",
+     "next": "Ask, \"Where is force gained, and where is way gained?\""
+    },
+    {
+     "see": "Names one machine and stops.",
+     "means": "The big part hides the others.",
+     "next": "Ask, \"What does the work at the very end?\""
+    },
+    {
+     "see": "Finds more than you did.",
+     "means": "That often happens: screws are everywhere.",
+     "next": "Say, \"Good,\" and ask what that one does."
+    }
+   ],
+   "safety": "Look, draw and point. Keep hands off blades, points and chains. Nothing is taken apart. With a bicycle, nobody turns pedals or wheels while fingers are near the chain."
+  }
+ },
+ "lines": {
+  "prt": "Which simple machine is this part? Tap one. Then tap the check mark.",
+  "prt.l": "A stiff bar turns at one point.",
+  "prt.w": "A wide round part and a thin one turn together, or a wheel rolls on its axle.",
+  "prt.d": "A thick end that thins to an edge or point pushes things apart.",
+  "prt.s": "A winding ridge turns and moves along.",
+  "mul": "Leave out rubbing. How many times stronger is the push in the end? Tap one. Then tap the check mark.",
+  "mul.why": "The second machine makes the whole result of the first one stronger, so you multiply.",
+  "drv.bike": "What does the pedal arm turn first? Tap one. Then tap the check mark.",
+  "drv.bike.why": "The order is pedal, front gear, chain, back gear, back wheel.",
+  "drv.stuck": "Where do you look? Tap one. Then tap the check mark.",
+  "drv.stuck.why": "The last thing that moved was the lever.",
+  "drv.small": "What would you say? Tap one. Then tap the check mark.",
+  "drv.small.why": "Two or more simple machines working together is all it takes.",
+  "drv.gift": "How far does the hand have to go? Tap one. Then tap the check mark.",
+  "drv.gift.why": "You gain force and pay with a longer way, also in a chain.",
+  "drv.barrow": "Which part makes the lifting easier? Tap one. Then tap the check mark.",
+  "drv.barrow.why": "The lever is for lifting and the wheel is for rolling. Each has its own job.",
+  "drv.nowheel": "What still works? Tap one. Then tap the check mark.",
+  "drv.nowheel.why": "The lever works. Now you must drag.",
+  "drv.rub": "What eats up the push? Tap one. Then tap the check mark.",
+  "drv.rub.why": "Each join takes its share.",
+  "drv.back": "What do you think about first? Tap one. Then tap the check mark.",
+  "drv.back.why": "Plan from the job backward.",
+  "drv.open": "What is the wide key for? Tap one. Then tap the check mark.",
+  "drv.open.why": "The key is a wheel. Your hand goes a long way round, and the axle turns with force.",
+  "drv.order": "Why does the flag stay down? Tap one. Then tap the check mark.",
+  "drv.order.why": "What comes out of one part must fit into the next."
+ }
+}

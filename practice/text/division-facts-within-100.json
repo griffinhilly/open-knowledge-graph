@@ -1,0 +1,106 @@
+{
+ "title": "Division facts up to 100",
+ "intro": "Your child is learning division facts as times facts read the other way, using a known fact to reach a new one, and what 0 and 1 do in a division.",
+ "errors": {
+  "repeats-a-number": {
+   "means": "It may be a guess.",
+   "next": "Ask, \"What do we want to find out?\""
+  },
+  "takes-away-instead": {
+   "means": "Your child may be reading ÷ as −.",
+   "next": "Ask, \"How many groups of that size fit in?\""
+  },
+  "one-group-off": {
+   "means": "Your child may have lost count of the groups.",
+   "next": "Ask which fact next to it your child knows for sure. Then go one group on or back."
+  },
+  "gives-zero-for-itself": {
+   "means": "Your child may be thinking of 9 − 9.",
+   "next": "Ask, \"How many nines are in 9?\""
+  },
+  "gives-one-for-by-one": {
+   "means": "Your child may be mixing up ÷ 1 with a number divided by itself.",
+   "next": "Share 9 with one person and ask, \"How many does that person get?\""
+  },
+  "mixes-the-odd-cases": {
+   "means": "Your child may remember a rule without its reason.",
+   "next": "Turn it round. Ask, \"What times the second number gives the first?\""
+  },
+  "gives-a-number-for-by-zero": {
+   "means": "Your child may be treating 0 like any number.",
+   "next": "Ask, \"0 times what is 9?\""
+  },
+  "thinks-zero-cannot-be-shared": {
+   "means": "Your child may be mixing it up with 9 ÷ 0.",
+   "next": "Ask, \"Nothing is on the table and 9 people share it. How much does each get?\""
+  }
+ },
+ "tasks": {
+  "answers-up-to-twelve": {
+   "title": "Divide by 6 to 9",
+   "about": "This checks whether your child can divide by 6, 7, 8 and 9."
+  },
+  "zero-one-or-none": {
+   "title": "Zero, one or none",
+   "about": "This checks whether your child knows what 0 and 1 do in a division."
+  },
+  "from-one-you-know": {
+   "title": "From one you know",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write {k}, and under it {q} = ?",
+   "say": "Say, \"You know the first line. Let it lead you to the second.\" Ask, \"How far is it from one number to the other? How many groups is that?\" Then ask, \"Which other fact could you have started from?\" Answer: {a}. One way: {h}.",
+   "watch": [
+    {
+     "see": "Knows {q} at once.",
+     "means": "That is fine, and the fact is there.",
+     "next": "Ask, \"How would you help somebody who forgot it?\""
+    },
+    {
+     "see": "Takes one away or adds one, though it is more groups.",
+     "means": "Your child may count the step and not the groups in it.",
+     "next": "Ask, \"How many groups fit into that step?\""
+    },
+    {
+     "see": "Adds or takes away the whole step from the answer.",
+     "means": "Your child may be mixing up things and groups.",
+     "next": "Say, \"The answer counts groups. How many groups went away or came?\""
+    },
+    {
+     "see": "Begins with another fact that works.",
+     "means": "That is just as good.",
+     "next": "Let your child explain it."
+    }
+   ]
+  },
+  "twice-the-divider": {
+   "title": "Twice as many groups",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write {n} ÷ {a} and {n} ÷ {b}.",
+   "say": "Before any work, ask, \"Which answer is bigger? How many times as big? Why?\" Then your child works out both. Next, draw {n} dots in {a} rows, and cut every row into two. Answer: {n} ÷ {a} = {x} and {n} ÷ {b} = {y}. There are twice as many groups for the same {n}, so each has half as much.",
+   "watch": [
+    {
+     "see": "Says that dividing by the bigger number gives more.",
+     "means": "Your child may be going by the size of the number.",
+     "next": "Tell a story: \"{n} grapes for {a} people, or for {b}. Where do you want to sit?\""
+    },
+    {
+     "see": "Says less, but not how much less.",
+     "means": "Your child is half the way there.",
+     "next": "Ask, \"How many groups are there now for each group before?\""
+    },
+    {
+     "see": "Says half, and why.",
+     "means": "Your child may see how the two hang together.",
+     "next": "Ask, \"And if the {n} were twice as big, and you divide by {b} again?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "odd": "How large is the answer? Tap one. Then tap the check mark.",
+  "odd.one": "The number fits into itself exactly once.",
+  "odd.more": "Dividing by 1 is one group that holds everything, so the number stays as it is.",
+  "odd.zero": "There is nothing to share, so each share is 0.",
+  "odd.none": "No number times 0 gives the first number, so there is no answer."
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "title": "Maps and directions",
+ "intro": "Your child is learning to follow and give directions: which way, where to stop, and how to get back. North, south, east and west stay fixed, while left and right turn with you.",
+ "errors": {
+  "forgets-the-way-back": {
+   "means": "Your child may not see yet that north and south cancel out.",
+   "next": "Draw it on squared paper."
+  },
+  "swaps-two-sides": {
+   "means": "Your child may mix up left and right, or east and west.",
+   "next": "With north at the top, W and E stand as in the word WE."
+  },
+  "stops-after-one-turn": {
+   "means": "Two turns may be a lot to hold in mind.",
+   "next": "Turn a small paper arrow at each step."
+  },
+  "turns-the-other-way": {
+   "means": "Left and right change when one faces south, which may trip your child.",
+   "next": "Lay the arrow the way it is going, then turn it."
+  },
+  "forgets-to-turn": {
+   "means": "Your child may think that left and right are fixed places.",
+   "next": "Stand up and turn round, and ask, \"Where is the window now?\""
+  },
+  "way-there-not-back": {
+   "means": "Your child may have the parts, but not the turning round.",
+   "next": "Trace the way backward with a finger."
+  },
+  "keeps-the-old-order": {
+   "means": "Your child may turn the parts round but not their order.",
+   "next": "Ask, \"Where are you standing now? Which street are you on?\""
+  },
+  "counts-one-side": {
+   "means": "Your child may forget the second part of the way.",
+   "next": "Tap each block."
+  },
+  "counts-one-off": {
+   "means": "Your child may be counting corners in place of blocks.",
+   "next": "Count the lines between the corners."
+  },
+  "goes-a-longer-way": {
+   "means": "Your child may not have looked for the shortest way.",
+   "next": "Ask, \"Did you ever go back?\""
+  },
+  "does-not-use-the-scale": {
+   "means": "The key may be new to your child.",
+   "next": "Lay a one-inch strip along the path again and again."
+  },
+  "adds-instead": {
+   "means": "Your child may be grabbing the two numbers.",
+   "next": "Ask, \"How long is 1 inch, really? And 2 inches?\""
+  },
+  "finds-a-gap-too-many": {
+   "means": "Your child may be reading with much care.",
+   "next": "Try it on the drawing and ask, \"Could you do it?\""
+  },
+  "overlooks-the-gap": {
+   "means": "Your child may be filling the gap without noticing.",
+   "next": "Play a robot that does nothing on its own."
+  },
+  "names-another-gap": {
+   "means": "Your child sees a gap and is on the way.",
+   "next": "Ask, \"Do I know which way? Do I know when to stop?\""
+  }
+ },
+ "tasks": {
+  "follow-it-in-your-head": {
+   "title": "Follow it in your head",
+   "about": "This checks whether your child can follow a route, the way back and its length."
+  },
+  "what-is-missing": {
+   "title": "What is missing?",
+   "about": "This checks whether your child can find what is missing in a direction."
+  },
+  "stubborn-robot": {
+   "title": "The stubborn robot",
+   "materials": "Squared paper, a pencil and a paper arrow as the robot.",
+   "setup": "Your child draws a made-up town on the squares: a well, a castle, a harbor, a mill, some streets and an arrow for north.",
+   "say": "\"Bring the robot from {from} to {to}. Use {rule}.\" You move the arrow and do just what is said: no number, no move, and no turn unless it is told. Your child mends the directions until the robot arrives. Ask, \"What is good and what is hard about these words?\" One answer: {why}. Then ask for the way back.",
+   "watch": [
+    {
+     "see": "Says which way and how far.",
+     "means": "Your child gives a full direction.",
+     "next": "Ask, \"Could you do it in fewer steps?\""
+    },
+    {
+     "see": "Points with a finger or says \"there.\"",
+     "means": "Your child knows the way, and the words are still missing.",
+     "next": "Turn your back to the paper, so that only words count."
+    },
+    {
+     "see": "Mixes up left and right when the robot comes toward them.",
+     "means": "This is very common.",
+     "next": "Let your child turn the sheet, so that the robot points away from them."
+    },
+    {
+     "see": "Gives the way back in the old order.",
+     "means": "Half of it is right.",
+     "next": "Ask, \"Which street is the robot on now?\""
+    }
+   ],
+   "safety": "The town is made up: no real address, school or way home, and nobody puts such a map online or shows it to strangers.",
+   "values": {
+    "only north, south, east and west": "only north, south, east and west",
+    "only left, right and ahead": "only left, right and ahead",
+    "only landmarks, such as: go to the mill": "only landmarks, such as \"go to the mill\""
+   }
+  },
+  "the-best-way-for-whom": {
+   "title": "The best way for whom?",
+   "materials": "Squared paper and colored pencils.",
+   "setup": "Draw a made-up park together: gate, lake, hill with stairs, bumpy path, smooth path and café. The walker is {who}.",
+   "say": "\"Draw two ways from the gate to the café in two colors.\" Your child counts the squares of each, chooses the better one for this walker and says why. Ask, \"What would the walker need to know that the map does not show?\" Then your child writes the way in numbered steps. Ask, \"Would a map or the words be better here?\"",
+   "watch": [
+    {
+     "see": "Thinks of the walker, not only of the length.",
+     "means": "Your child knows that the best way depends on who walks it.",
+     "next": "Change the walker and ask, \"Does the choice change?\""
+    },
+    {
+     "see": "Always takes the shortest way.",
+     "means": "That is the usual meaning of best.",
+     "next": "Ask, \"What does the walker need?\""
+    },
+    {
+     "see": "Adds a sign to the key.",
+     "means": "Your child understands what maps leave out.",
+     "next": "Ask, \"For whom else would that sign help?\""
+    },
+    {
+     "see": "Draws the real park or the way to school.",
+     "means": "Real places are more fun.",
+     "next": "Say, \"For this game we make one up. A real way is only for us at home.\""
+    }
+   ],
+   "safety": "On paper only: a child walks no route alone, and a grown-up goes along on every real walk. No real address on the paper."
+  }
+ },
+ "lines": {
+  "route.q1": "Where are you now, seen from the well? Tap one. Then tap the check mark.",
+  "route.q1.why": "2 blocks south take back 2 of the 5 north. 5 minus 2 leaves 3. The 3 east stay.",
+  "route.q2": "Where are you now, seen from the mill? Tap one. Then tap the check mark.",
+  "route.q2.why": "1 block north takes back 1 of the 4 south. 4 minus 1 leaves 3. The 2 west stay.",
+  "route.q3": "Where are you now, seen from the tower? Tap one. Then tap the check mark.",
+  "route.q3.why": "4 blocks west take back 4 of the 6 east. 6 minus 4 leaves 2. The 1 north stays.",
+  "route.q4": "Where are you now, seen from the pond? Tap one. Then tap the check mark.",
+  "route.q4.why": "3 blocks east take back 3 of the 7 west. 7 minus 3 leaves 4. The 4 south stay.",
+  "route.q5": "Where are you now, seen from the barn? Tap one. Then tap the check mark.",
+  "route.q5.why": "1 block south takes back 1 of the 3 north. 3 minus 1 leaves 2. The 5 west stay.",
+  "route.q6": "Where are you now, seen from the gate? Tap one. Then tap the check mark.",
+  "route.q6.why": "5 blocks north take back 5 of the 8 south. 8 minus 5 leaves 3. The 2 east stay.",
+  "route.q7": "Where are you now, seen from the oak? Tap one. Then tap the check mark.",
+  "route.q7.why": "4 blocks west take back 4 of the 5 east. 5 minus 4 leaves 1. The 3 south stay.",
+  "route.q8": "Where are you now, seen from the fountain? Tap one. Then tap the check mark.",
+  "route.q8.why": "2 blocks east take back 2 of the 6 west. 6 minus 2 leaves 4. The 2 north stay.",
+  "route.q9": "Where are you now, seen from the bakery? Tap one. Then tap the check mark.",
+  "route.q9.why": "3 blocks south take back 3 of the 4 north. 4 minus 3 leaves 1. The 6 east stay.",
+  "route.q10": "Where are you now, seen from the statue? Tap one. Then tap the check mark.",
+  "route.q10.why": "6 blocks north take back 6 of the 9 south. 9 minus 6 leaves 3. The 1 west stays.",
+  "route.q11": "Which way is the robot rolling now? Tap one. Then tap the check mark.",
+  "route.q11.why": "Rolling east, left is north. Rolling north, right is east.",
+  "route.q12": "Which way is the robot rolling now? Tap one. Then tap the check mark.",
+  "route.q12.why": "Rolling south, right is west. Rolling west, right is north.",
+  "route.q13": "Which way is the robot rolling now? Tap one. Then tap the check mark.",
+  "route.q13.why": "Rolling west, right is north. Rolling north, left is west.",
+  "route.q14": "Which way is the robot rolling now? Tap one. Then tap the check mark.",
+  "route.q14.why": "Rolling north, left is west. Rolling west, left is south.",
+  "route.q15": "Which way is the robot rolling now? Tap one. Then tap the check mark.",
+  "route.q15.why": "Rolling east, right is south. Rolling south, right is west.",
+  "route.q16": "Which way is the robot rolling now? Tap one. Then tap the check mark.",
+  "route.q16.why": "Rolling south, left is east. Rolling east, right is south.",
+  "route.q17": "Which way is the robot rolling now? Tap one. Then tap the check mark.",
+  "route.q17.why": "Rolling west, left is south. Rolling south, left is east.",
+  "route.q18": "Which way is the robot rolling now? Tap one. Then tap the check mark.",
+  "route.q18.why": "Rolling north, right is east. Rolling east, right is south.",
+  "route.q19": "Which way is the robot rolling now? Tap one. Then tap the check mark.",
+  "route.q19.why": "Rolling south, left is east. Rolling east, left is north.",
+  "route.q20": "Which way is the robot rolling now? Tap one. Then tap the check mark.",
+  "route.q20.why": "Rolling west, right is north. Rolling north, right is east.",
+  "route.q21": "Which way leads back along the same streets? Tap one. Then tap the check mark.",
+  "route.q21.why": "The last part comes first, and each part is turned round: west, then south.",
+  "route.q22": "Which way leads back along the same streets? Tap one. Then tap the check mark.",
+  "route.q22.why": "The last part comes first, and each part is turned round: north, then east.",
+  "route.q23": "Which way leads back along the same streets? Tap one. Then tap the check mark.",
+  "route.q23.why": "The last part comes first, and each part is turned round: east, then north.",
+  "route.q24": "Which way leads back along the same streets? Tap one. Then tap the check mark.",
+  "route.q24.why": "The last part comes first, and each part is turned round: south, then west.",
+  "route.q25": "Which way leads back along the same streets? Tap one. Then tap the check mark.",
+  "route.q25.why": "The last part comes first, and each part is turned round: east, then south.",
+  "route.q26": "Which way leads back along the same streets? Tap one. Then tap the check mark.",
+  "route.q26.why": "The last part comes first, and each part is turned round: west, then north.",
+  "route.q27": "Which way leads back along the same streets? Tap one. Then tap the check mark.",
+  "route.q27.why": "The last part comes first, and each part is turned round: north, then west.",
+  "route.q28": "Which way leads back along the same streets? Tap one. Then tap the check mark.",
+  "route.q28.why": "The last part comes first, and each part is turned round: south, then east.",
+  "route.q29": "How many blocks is the shortest way? Tap one. Then tap the check mark.",
+  "route.q29.why": "4 plus 3 makes 7. Each way that never turns back is just as long.",
+  "route.q30": "How many blocks is the shortest way? Tap one. Then tap the check mark.",
+  "route.q30.why": "2 plus 6 makes 8. Each way that never turns back is just as long.",
+  "route.q31": "How many blocks is the shortest way? Tap one. Then tap the check mark.",
+  "route.q31.why": "5 plus 5 makes 10. Each way that never turns back is just as long.",
+  "route.q32": "How many blocks is the shortest way? Tap one. Then tap the check mark.",
+  "route.q32.why": "7 plus 1 makes 8. Each way that never turns back is just as long.",
+  "route.q33": "How many blocks is the shortest way? Tap one. Then tap the check mark.",
+  "route.q33.why": "3 plus 5 makes 8. Each way that never turns back is just as long.",
+  "route.q34": "How many blocks is the shortest way? Tap one. Then tap the check mark.",
+  "route.q34.why": "6 plus 2 makes 8. Each way that never turns back is just as long.",
+  "route.q35": "How long is the real path? Tap one. Then tap the check mark.",
+  "route.q35.why": "3 times 2 is 6.",
+  "route.q36": "How long is the real path? Tap one. Then tap the check mark.",
+  "route.q36.why": "4 times 5 is 20.",
+  "route.q37": "How long is the real path? Tap one. Then tap the check mark.",
+  "route.q37.why": "2 inches go into 6 inches 3 times. 3 times 10 is 30.",
+  "route.q38": "How long is the real path? Tap one. Then tap the check mark.",
+  "route.q38.why": "7 times 100 is 700.",
+  "route.q39": "How long is the real path? Tap one. Then tap the check mark.",
+  "route.q39.why": "2 inches go into 8 inches 4 times. 4 times 3 is 12.",
+  "route.q40": "How long is the real path? Tap one. Then tap the check mark.",
+  "route.q40.why": "3 inches go into 9 inches 3 times. 3 times 30 is 90.",
+  "route.q41": "On which side is the mill now? Tap one. Then tap the check mark.",
+  "route.q41.why": "The mill stayed west of the road. You turned, and so did your left and right.",
+  "route.q42": "To which side of you does she point? Tap one. Then tap the check mark.",
+  "route.q42.why": "She faces the other way, so her left is on your right side.",
+  "route.q43": "On which side of you is the lake? Tap one. Then tap the check mark.",
+  "route.q43.why": "Riding south, east is at your left hand.",
+  "route.q44": "What is the best thing to say? Tap one. Then tap the check mark.",
+  "route.q44.why": "Left depends on where you come from. A compass word or a landmark would not.",
+  "route.q45": "Where do they end? Tap one. Then tap the check mark.",
+  "route.q45.why": "The ways differ, and the end is the same.",
+  "route.q46": "Where are you? Tap one. Then tap the check mark.",
+  "route.q46.why": "North and south cancel out, and so do east and west.",
+  "dir": "Can somebody follow this in a drawn town, or is something missing? Tap one. Then tap the check mark.",
+  "dir.o": "It says which way, and also where to stop.",
+  "dir.f": "It says which way, but not how far or where to stop.",
+  "dir.s": "It does not say which way to go or to turn.",
+  "dir.r8": "With the tower at your back there is only one way ahead.",
+  "dir.r12": "Up is a way, and the third door is the end.",
+  "dir.r15": "Toward the hill is a way, but nobody knows when to stop.",
+  "dir.r18": "A few can be two or five.",
+  "dir.r20": "A river is long.",
+  "dir.r21": "Past it, and then how far?",
+  "dir.r23": "It does not say where to leave the road.",
+  "dir.r26": "Left or right?",
+  "dir.r27": "10 steps, but toward what?",
+  "dir.r29": "A river has two ways to go: up and down.",
+  "dir.r30": "Which one is the other?",
+  "dir.r32": "A square has many ways out.",
+  "dir.r34": "Each house has more than one corner.",
+  "dir.r35": "Along a wall one can go two ways."
+ }
+}

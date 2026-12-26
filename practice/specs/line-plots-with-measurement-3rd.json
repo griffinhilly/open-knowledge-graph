@@ -1,0 +1,628 @@
+{
+ "topic": "line-plots-with-measurement-3rd",
+ "understand": {
+  "line": "the line shows every step from the shortest to the longest, also where there is no X",
+  "shape": "a plot shows at a glance where things crowd, where nothing is and what lies far out",
+  "far": "a value far out may be true or a slip: look again before you leave it out"
+ },
+ "can": {
+  "half": {
+   "claim": "produce",
+   "does": "reads a plot in half inches"
+  },
+  "look": {
+   "claim": "explain",
+   "does": "finds the gap and the distance from shortest to longest"
+  },
+  "far": {
+   "claim": "explain",
+   "does": "thinks about a value that lies far out"
+  },
+  "ask": {
+   "claim": "transfer",
+   "does": "makes a plot and asks questions about it"
+  }
+ },
+ "errors": {
+  "counts-the-mark-itself": {
+   "looks": "counts the X at the mark too",
+   "suggests": "may take longer than for at least",
+   "next": "ask: is this one longer, or just as long?"
+  },
+  "counts-the-places": {
+   "looks": "counts the stacks, not the X",
+   "suggests": "may take a stack for one thing",
+   "next": "ask: how many are in this stack?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "counts the shorter ones",
+   "suggests": "may mix up left and right",
+   "next": "ask: on which side are the longer ones?"
+  },
+  "one-off": {
+   "looks": "one too many or too few",
+   "suggests": "may lose one while counting",
+   "next": "write the number above each stack, then add"
+  },
+  "counts-the-marks-on-the-line": {
+   "looks": "counts the marks on the line",
+   "suggests": "may count empty places too",
+   "next": "ask: is there an X above it?"
+  },
+  "goes-past-the-ends": {
+   "looks": "takes a number outside the list",
+   "suggests": "may not see where the line begins and ends",
+   "next": "circle the smallest and the largest number first"
+  },
+  "overlooks-one-in-the-list": {
+   "looks": "takes a number that is in the list",
+   "suggests": "may miss one that comes only once",
+   "next": "cross out each number when you have marked it"
+  },
+  "gives-the-longest": {
+   "looks": "gives the longest one",
+   "suggests": "may answer how long, not how much longer",
+   "next": "show both ends on a ruler: what lies between?"
+  },
+  "gives-the-shortest": {
+   "looks": "gives the shortest one",
+   "suggests": "may stop halfway",
+   "next": "ask: and from there to the longest?"
+  },
+  "takes-the-first-and-the-last": {
+   "looks": "uses the first and the last number in the list",
+   "suggests": "may think that the list is in order",
+   "next": "circle the smallest and the largest"
+  },
+  "one-half-off": {
+   "looks": "half an inch too much or too little",
+   "suggests": "may slip at the halves",
+   "next": "go in steps of a half from one to the other"
+  }
+ },
+ "lines": {
+  "look.g6-3-7-6-4-3-8-8": "between the shortest and the longest, which whole number gets no X?",
+  "look.g6-3-7-6-4-3-8-8.why": "the line goes from 3 to 8; only 5 is not in the list, and it still gets its place",
+  "look.g11-10-11-14-13-8-14-12": "between the shortest and the longest, which whole number gets no X?",
+  "look.g11-10-11-14-13-8-14-12.why": "the line goes from 8 to 14; only 9 is not in the list, and it still gets its place",
+  "look.g5-7-6-5-5-9-4-7": "between the shortest and the longest, which whole number gets no X?",
+  "look.g5-7-6-5-5-9-4-7.why": "the line goes from 4 to 9; only 8 is not in the list, and it still gets its place",
+  "look.g11-9-10-7-9": "between the shortest and the longest, which whole number gets no X?",
+  "look.g11-9-10-7-9.why": "the line goes from 7 to 11; only 8 is not in the list, and it still gets its place",
+  "look.g7-4-5-2-2-5-6": "between the shortest and the longest, which whole number gets no X?",
+  "look.g7-4-5-2-2-5-6.why": "the line goes from 2 to 7; only 3 is not in the list, and it still gets its place",
+  "look.g8-8-7-4-5-4": "between the shortest and the longest, which whole number gets no X?",
+  "look.g8-8-7-4-5-4.why": "the line goes from 4 to 8; only 6 is not in the list, and it still gets its place",
+  "look.g11-11-10-12-9-6-8": "between the shortest and the longest, which whole number gets no X?",
+  "look.g11-11-10-12-9-6-8.why": "the line goes from 6 to 12; only 7 is not in the list, and it still gets its place",
+  "look.g7-5-6-3-6-7": "between the shortest and the longest, which whole number gets no X?",
+  "look.g7-5-6-3-6-7.why": "the line goes from 3 to 7; only 4 is not in the list, and it still gets its place",
+  "look.g9-11-7-11-9-7-8": "between the shortest and the longest, which whole number gets no X?",
+  "look.g9-11-7-11-9-7-8.why": "the line goes from 7 to 11; only 10 is not in the list, and it still gets its place",
+  "look.g13-13-11-12-9-12-8-9": "between the shortest and the longest, which whole number gets no X?",
+  "look.g13-13-11-12-9-12-8-9.why": "the line goes from 8 to 13; only 10 is not in the list, and it still gets its place",
+  "look.g3-5-5-7-3-4": "between the shortest and the longest, which whole number gets no X?",
+  "look.g3-5-5-7-3-4.why": "the line goes from 3 to 7; only 6 is not in the list, and it still gets its place",
+  "look.g12-10-8-7-10-11": "between the shortest and the longest, which whole number gets no X?",
+  "look.g12-10-8-7-10-11.why": "the line goes from 7 to 12; only 9 is not in the list, and it still gets its place",
+  "look.g10-8-11-13-8-12-12-10": "between the shortest and the longest, which whole number gets no X?",
+  "look.g10-8-11-13-8-12-12-10.why": "the line goes from 8 to 13; only 9 is not in the list, and it still gets its place",
+  "look.g7-9-10-4-9-8-9-5": "between the shortest and the longest, which whole number gets no X?",
+  "look.g7-9-10-4-9-8-9-5.why": "the line goes from 4 to 10; only 6 is not in the list, and it still gets its place",
+  "look.g6-5-5-7-9-9-4-6": "between the shortest and the longest, which whole number gets no X?",
+  "look.g6-5-5-7-9-9-4-6.why": "the line goes from 4 to 9; only 8 is not in the list, and it still gets its place",
+  "look.g9-6-6-11-11-10-8-6": "between the shortest and the longest, which whole number gets no X?",
+  "look.g9-6-6-11-11-10-8-6.why": "the line goes from 6 to 11; only 7 is not in the list, and it still gets its place",
+  "look.g7-11-11-9-10": "between the shortest and the longest, which whole number gets no X?",
+  "look.g7-11-11-9-10.why": "the line goes from 7 to 11; only 8 is not in the list, and it still gets its place",
+  "look.g11-13-9-10-7-7-8-11": "between the shortest and the longest, which whole number gets no X?",
+  "look.g11-13-9-10-7-7-8-11.why": "the line goes from 7 to 13; only 12 is not in the list, and it still gets its place",
+  "look.s14-15-6-8": "how much longer is the longest than the shortest?",
+  "look.s14-15-6-8.why": "the longest is 7 1/2, the shortest 3; from one to the other it is 4 1/2",
+  "look.s4-17-10-14-6": "how much longer is the longest than the shortest?",
+  "look.s4-17-10-14-6.why": "the longest is 8 1/2, the shortest 2; from one to the other it is 6 1/2",
+  "look.s9-11-17-4-8": "how much longer is the longest than the shortest?",
+  "look.s9-11-17-4-8.why": "the longest is 8 1/2, the shortest 2; from one to the other it is 6 1/2",
+  "look.s4-5-17-6": "how much longer is the longest than the shortest?",
+  "look.s4-5-17-6.why": "the longest is 8 1/2, the shortest 2; from one to the other it is 6 1/2",
+  "look.s8-16-6-12-9": "how much longer is the longest than the shortest?",
+  "look.s8-16-6-12-9.why": "the longest is 8, the shortest 3; from one to the other it is 5",
+  "look.s17-9-15-12-4-16": "how much longer is the longest than the shortest?",
+  "look.s17-9-15-12-4-16.why": "the longest is 8 1/2, the shortest 2; from one to the other it is 6 1/2",
+  "look.s5-15-16-9": "how much longer is the longest than the shortest?",
+  "look.s5-15-16-9.why": "the longest is 8, the shortest 2 1/2; from one to the other it is 5 1/2",
+  "look.s14-15-13-16": "how much longer is the longest than the shortest?",
+  "look.s14-15-13-16.why": "the longest is 8, the shortest 6 1/2; from one to the other it is 1 1/2",
+  "look.s7-4-5-15": "how much longer is the longest than the shortest?",
+  "look.s7-4-5-15.why": "the longest is 7 1/2, the shortest 2; from one to the other it is 5 1/2",
+  "look.s11-12-6-14": "how much longer is the longest than the shortest?",
+  "look.s11-12-6-14.why": "the longest is 7, the shortest 3; from one to the other it is 4",
+  "look.s16-10-13-5-12": "how much longer is the longest than the shortest?",
+  "look.s16-10-13-5-12.why": "the longest is 8, the shortest 2 1/2; from one to the other it is 5 1/2",
+  "look.s16-7-10-8-12": "how much longer is the longest than the shortest?",
+  "look.s16-7-10-8-12.why": "the longest is 8, the shortest 3 1/2; from one to the other it is 4 1/2",
+  "look.s14-8-11-17": "how much longer is the longest than the shortest?",
+  "look.s14-8-11-17.why": "the longest is 8 1/2, the shortest 4; from one to the other it is 4 1/2",
+  "look.s5-11-10-16": "how much longer is the longest than the shortest?",
+  "look.s5-11-10-16.why": "the longest is 8, the shortest 2 1/2; from one to the other it is 5 1/2",
+  "look.s12-8-13-17": "how much longer is the longest than the shortest?",
+  "look.s12-8-13-17.why": "the longest is 8 1/2, the shortest 4; from one to the other it is 4 1/2",
+  "look.s17-7-15-16": "how much longer is the longest than the shortest?",
+  "look.s17-7-15-16.why": "the longest is 8 1/2, the shortest 3 1/2; from one to the other it is 5",
+  "look.s6-16-12-15": "how much longer is the longest than the shortest?",
+  "look.s6-16-12-15.why": "the longest is 8, the shortest 3; from one to the other it is 5",
+  "look.s15-4-12-14-17-10": "how much longer is the longest than the shortest?",
+  "look.s15-4-12-14-17-10.why": "the longest is 8 1/2, the shortest 2; from one to the other it is 6 1/2"
+ },
+ "tasks": [
+  {
+   "id": "twigs-in-half-inches",
+   "can": "half",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "linePlot",
+   "params": {
+    "per": 2,
+    "from": [
+     2,
+     9
+    ],
+    "wholes": 5,
+    "asks": [
+     "longer",
+     "all"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "gaps-and-ends",
+   "can": "look",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "look",
+    "items": [
+     {
+      "id": "g6-3-7-6-4-3-8-8",
+      "show": "Twigs, in inches: 6, 3, 7, 6, 4, 3, 8, 8.",
+      "a": "5 inches",
+      "no": {
+       "9 inches": "goes-past-the-ends",
+       "7 inches": "overlooks-one-in-the-list"
+      }
+     },
+     {
+      "id": "g11-10-11-14-13-8-14-12",
+      "show": "Twigs, in inches: 11, 10, 11, 14, 13, 8, 14, 12.",
+      "a": "9 inches",
+      "no": {
+       "7 inches": "goes-past-the-ends",
+       "10 inches": "overlooks-one-in-the-list"
+      }
+     },
+     {
+      "id": "g5-7-6-5-5-9-4-7",
+      "show": "Twigs, in inches: 5, 7, 6, 5, 5, 9, 4, 7.",
+      "a": "8 inches",
+      "no": {
+       "3 inches": "goes-past-the-ends",
+       "6 inches": "overlooks-one-in-the-list"
+      }
+     },
+     {
+      "id": "g11-9-10-7-9",
+      "show": "Twigs, in inches: 11, 9, 10, 7, 9.",
+      "a": "8 inches",
+      "no": {
+       "12 inches": "goes-past-the-ends",
+       "10 inches": "overlooks-one-in-the-list"
+      }
+     },
+     {
+      "id": "g7-4-5-2-2-5-6",
+      "show": "Twigs, in inches: 7, 4, 5, 2, 2, 5, 6.",
+      "a": "3 inches",
+      "no": {
+       "1 inch": "goes-past-the-ends",
+       "6 inches": "overlooks-one-in-the-list"
+      }
+     },
+     {
+      "id": "g8-8-7-4-5-4",
+      "show": "Twigs, in inches: 8, 8, 7, 4, 5, 4.",
+      "a": "6 inches",
+      "no": {
+       "3 inches": "goes-past-the-ends",
+       "5 inches": "overlooks-one-in-the-list"
+      }
+     },
+     {
+      "id": "g11-11-10-12-9-6-8",
+      "show": "Twigs, in inches: 11, 11, 10, 12, 9, 6, 8.",
+      "a": "7 inches",
+      "no": {
+       "13 inches": "goes-past-the-ends",
+       "9 inches": "overlooks-one-in-the-list"
+      }
+     },
+     {
+      "id": "g7-5-6-3-6-7",
+      "show": "Twigs, in inches: 7, 5, 6, 3, 6, 7.",
+      "a": "4 inches",
+      "no": {
+       "2 inches": "goes-past-the-ends",
+       "5 inches": "overlooks-one-in-the-list"
+      }
+     },
+     {
+      "id": "g9-11-7-11-9-7-8",
+      "show": "Twigs, in inches: 9, 11, 7, 11, 9, 7, 8.",
+      "a": "10 inches",
+      "no": {
+       "6 inches": "goes-past-the-ends",
+       "8 inches": "overlooks-one-in-the-list"
+      }
+     },
+     {
+      "id": "g13-13-11-12-9-12-8-9",
+      "show": "Twigs, in inches: 13, 13, 11, 12, 9, 12, 8, 9.",
+      "a": "10 inches",
+      "no": {
+       "14 inches": "goes-past-the-ends",
+       "11 inches": "overlooks-one-in-the-list"
+      }
+     },
+     {
+      "id": "g3-5-5-7-3-4",
+      "show": "Twigs, in inches: 3, 5, 5, 7, 3, 4.",
+      "a": "6 inches",
+      "no": {
+       "8 inches": "goes-past-the-ends",
+       "4 inches": "overlooks-one-in-the-list"
+      }
+     },
+     {
+      "id": "g12-10-8-7-10-11",
+      "show": "Twigs, in inches: 12, 10, 8, 7, 10, 11.",
+      "a": "9 inches",
+      "no": {
+       "6 inches": "goes-past-the-ends",
+       "8 inches": "overlooks-one-in-the-list"
+      }
+     },
+     {
+      "id": "g10-8-11-13-8-12-12-10",
+      "show": "Twigs, in inches: 10, 8, 11, 13, 8, 12, 12, 10.",
+      "a": "9 inches",
+      "no": {
+       "14 inches": "goes-past-the-ends",
+       "11 inches": "overlooks-one-in-the-list"
+      }
+     },
+     {
+      "id": "g7-9-10-4-9-8-9-5",
+      "show": "Twigs, in inches: 7, 9, 10, 4, 9, 8, 9, 5.",
+      "a": "6 inches",
+      "no": {
+       "11 inches": "goes-past-the-ends",
+       "5 inches": "overlooks-one-in-the-list"
+      }
+     },
+     {
+      "id": "g6-5-5-7-9-9-4-6",
+      "show": "Twigs, in inches: 6, 5, 5, 7, 9, 9, 4, 6.",
+      "a": "8 inches",
+      "no": {
+       "3 inches": "goes-past-the-ends",
+       "7 inches": "overlooks-one-in-the-list"
+      }
+     },
+     {
+      "id": "g9-6-6-11-11-10-8-6",
+      "show": "Twigs, in inches: 9, 6, 6, 11, 11, 10, 8, 6.",
+      "a": "7 inches",
+      "no": {
+       "12 inches": "goes-past-the-ends",
+       "10 inches": "overlooks-one-in-the-list"
+      }
+     },
+     {
+      "id": "g7-11-11-9-10",
+      "show": "Twigs, in inches: 7, 11, 11, 9, 10.",
+      "a": "8 inches",
+      "no": {
+       "6 inches": "goes-past-the-ends",
+       "9 inches": "overlooks-one-in-the-list"
+      }
+     },
+     {
+      "id": "g11-13-9-10-7-7-8-11",
+      "show": "Twigs, in inches: 11, 13, 9, 10, 7, 7, 8, 11.",
+      "a": "12 inches",
+      "no": {
+       "6 inches": "goes-past-the-ends",
+       "8 inches": "overlooks-one-in-the-list"
+      }
+     },
+     {
+      "id": "s14-15-6-8",
+      "show": "Twigs, in inches: 7, 7 1/2, 3, 4.",
+      "a": "4 1/2 inches",
+      "no": {
+       "7 1/2 inches": "gives-the-longest",
+       "5 inches": "one-half-off"
+      }
+     },
+     {
+      "id": "s4-17-10-14-6",
+      "show": "Twigs, in inches: 2, 8 1/2, 5, 7, 3.",
+      "a": "6 1/2 inches",
+      "no": {
+       "2 inches": "gives-the-shortest",
+       "7 inches": "one-half-off"
+      }
+     },
+     {
+      "id": "s9-11-17-4-8",
+      "show": "Twigs, in inches: 4 1/2, 5 1/2, 8 1/2, 2, 4.",
+      "a": "6 1/2 inches",
+      "no": {
+       "1/2 inch": "takes-the-first-and-the-last",
+       "6 inches": "one-half-off"
+      }
+     },
+     {
+      "id": "s4-5-17-6",
+      "show": "Twigs, in inches: 2, 2 1/2, 8 1/2, 3.",
+      "a": "6 1/2 inches",
+      "no": {
+       "8 1/2 inches": "gives-the-longest",
+       "7 inches": "one-half-off"
+      }
+     },
+     {
+      "id": "s8-16-6-12-9",
+      "show": "Twigs, in inches: 4, 8, 3, 6, 4 1/2.",
+      "a": "5 inches",
+      "no": {
+       "1/2 inch": "takes-the-first-and-the-last",
+       "5 1/2 inches": "one-half-off"
+      }
+     },
+     {
+      "id": "s17-9-15-12-4-16",
+      "show": "Twigs, in inches: 8 1/2, 4 1/2, 7 1/2, 6, 2, 8.",
+      "a": "6 1/2 inches",
+      "no": {
+       "2 inches": "gives-the-shortest",
+       "1/2 inch": "takes-the-first-and-the-last"
+      }
+     },
+     {
+      "id": "s5-15-16-9",
+      "show": "Twigs, in inches: 2 1/2, 7 1/2, 8, 4 1/2.",
+      "a": "5 1/2 inches",
+      "no": {
+       "8 inches": "gives-the-longest",
+       "6 inches": "one-half-off"
+      }
+     },
+     {
+      "id": "s14-15-13-16",
+      "show": "Twigs, in inches: 7, 7 1/2, 6 1/2, 8.",
+      "a": "1 1/2 inches",
+      "no": {
+       "8 inches": "gives-the-longest",
+       "1 inch": "takes-the-first-and-the-last"
+      }
+     },
+     {
+      "id": "s7-4-5-15",
+      "show": "Twigs, in inches: 3 1/2, 2, 2 1/2, 7 1/2.",
+      "a": "5 1/2 inches",
+      "no": {
+       "2 inches": "gives-the-shortest",
+       "5 inches": "one-half-off"
+      }
+     },
+     {
+      "id": "s11-12-6-14",
+      "show": "Twigs, in inches: 5 1/2, 6, 3, 7.",
+      "a": "4 inches",
+      "no": {
+       "7 inches": "gives-the-longest",
+       "4 1/2 inches": "one-half-off"
+      }
+     },
+     {
+      "id": "s16-10-13-5-12",
+      "show": "Twigs, in inches: 8, 5, 6 1/2, 2 1/2, 6.",
+      "a": "5 1/2 inches",
+      "no": {
+       "2 1/2 inches": "gives-the-shortest",
+       "6 inches": "one-half-off"
+      }
+     },
+     {
+      "id": "s16-7-10-8-12",
+      "show": "Twigs, in inches: 8, 3 1/2, 5, 4, 6.",
+      "a": "4 1/2 inches",
+      "no": {
+       "2 inches": "takes-the-first-and-the-last",
+       "4 inches": "one-half-off"
+      }
+     },
+     {
+      "id": "s14-8-11-17",
+      "show": "Twigs, in inches: 7, 4, 5 1/2, 8 1/2.",
+      "a": "4 1/2 inches",
+      "no": {
+       "8 1/2 inches": "gives-the-longest",
+       "5 inches": "one-half-off"
+      }
+     },
+     {
+      "id": "s5-11-10-16",
+      "show": "Twigs, in inches: 2 1/2, 5 1/2, 5, 8.",
+      "a": "5 1/2 inches",
+      "no": {
+       "8 inches": "gives-the-longest",
+       "2 1/2 inches": "gives-the-shortest"
+      }
+     },
+     {
+      "id": "s12-8-13-17",
+      "show": "Twigs, in inches: 6, 4, 6 1/2, 8 1/2.",
+      "a": "4 1/2 inches",
+      "no": {
+       "4 inches": "gives-the-shortest",
+       "2 1/2 inches": "takes-the-first-and-the-last"
+      }
+     },
+     {
+      "id": "s17-7-15-16",
+      "show": "Twigs, in inches: 8 1/2, 3 1/2, 7 1/2, 8.",
+      "a": "5 inches",
+      "no": {
+       "8 1/2 inches": "gives-the-longest",
+       "5 1/2 inches": "one-half-off"
+      }
+     },
+     {
+      "id": "s6-16-12-15",
+      "show": "Twigs, in inches: 3, 8, 6, 7 1/2.",
+      "a": "5 inches",
+      "no": {
+       "8 inches": "gives-the-longest",
+       "3 inches": "gives-the-shortest"
+      }
+     },
+     {
+      "id": "s15-4-12-14-17-10",
+      "show": "Twigs, in inches: 7 1/2, 2, 6, 7, 8 1/2, 5.",
+      "a": "6 1/2 inches",
+      "no": {
+       "2 inches": "gives-the-shortest",
+       "6 inches": "one-half-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-lies-far-out",
+   "can": "far",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "pencils, in inches: 6, 7, 7, 6 1/2, 7, 18",
+      "m": "somebody may have read the centimeter side: 18 centimeters are about 7 inches; or it was a very long pencil"
+     },
+     {
+      "d": "bean plants after two weeks, in inches: 5, 5 1/2, 6, 5, 6, 1",
+      "m": "the bean may have come up late or had less light; or somebody read the wrong end"
+     },
+     {
+      "d": "jumps of a toy frog, in inches: 9, 10, 9 1/2, 10, 9, 2",
+      "m": "the frog may have slipped or hit something; or it was a real short jump"
+     }
+    ]
+   },
+   "materials": "paper | pencil",
+   "setup": "write: {d}",
+   "ask": "your child draws the line and the X | ask: what do you notice? | then: what may have happened? how could we find out? may we leave it out? | answer: nobody can tell from the plot alone; {m}; look again or measure again, and say so if you leave it out",
+   "watch": [
+    {
+     "see": "thinks of more than one reason",
+     "means": "knows that a plot shows what, not why",
+     "next": "ask: which reason could we check?"
+    },
+    {
+     "see": "wants to rub it out",
+     "means": "may think that it spoils the plot",
+     "next": "ask: what if it is true?"
+    },
+    {
+     "see": "says that it must be a mistake",
+     "means": "it may be, but we do not know",
+     "next": "ask: how could we find out?"
+    },
+    {
+     "see": "lets the line end before it",
+     "means": "the line has to reach the farthest one",
+     "next": "ask: where does this X go?"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  },
+  {
+   "id": "three-questions-for-me",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "ten envelopes, cards and slips of paper, by their longer side"
+     },
+     {
+      "x": "ten socks and gloves, laid flat, by their longest side"
+     },
+     {
+      "x": "ten words that your child writes in the best hand, by their length on the paper"
+     }
+    ]
+   },
+   "materials": "a ruler with inches | paper | pencil",
+   "setup": "this time you measure {x}",
+   "ask": "your child measures to the nearest half inch, draws a line with a mark at each half and puts the X | then hides the list and asks you three questions that the plot can answer | you answer; your child says if you are right | ask: what can the plot not tell?",
+   "watch": [
+    {
+     "see": "asks about crowds, gaps or how much longer",
+     "means": "reads the plot as a whole",
+     "next": "ask: which question was the hardest to make?"
+    },
+    {
+     "see": "asks only: how many are that long?",
+     "means": "a good first question",
+     "next": "say: ask me one with the word longer in it"
+    },
+    {
+     "see": "asks which thing it was",
+     "means": "the plot does not show that",
+     "next": "ask: what would you have to write on it?"
+    },
+    {
+     "see": "puts halves between the wrong marks",
+     "means": "may still count marks, not steps",
+     "next": "read the marks aloud: 3, 3 and a half, 4"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  }
+ ],
+ "left_out": {
+  "the most common length": "line-plots-measurement-data",
+  "quarter inches": "line-plots-3rd and line-plots"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-6/lesson-4/lesson.html"
+ ]
+}

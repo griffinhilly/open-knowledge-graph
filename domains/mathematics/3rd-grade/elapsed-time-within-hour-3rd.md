@@ -21,10 +21,21 @@ status: validated
 # Calculating Elapsed Time Within an Hour
 
 ## Core Idea
-Elapsed time is the amount of time that passes between a start time and end time. Within an hour, students can count up by fives and ones, or subtract minute values, to find elapsed time.
+Elapsed time is how long something takes, from start to end. Inside one hour you can go in jumps: single minutes to the next five, then fives, then single minutes. You can also take the start minutes away from the end minutes, as long as both times are in the same hour. Both ways give the same number, so one checks the other.
 
 ## How It's Best Learned
-Use a geared practice clock or a number line from :00 to :60 marked in fives. For 2:14 to 2:47, the learner hops 1 minute to 2:15, counts by fives to 2:45 (30 minutes), then adds 2 ones to reach 2:47, for 1 + 30 + 2 = 33 minutes. Then they check the answer with subtraction: 47 − 14 = 33.
+1. Draw a line. Write the start on the left and the end on the right, for example 2:14 and 2:47.
+2. Jump to the next number that ends in 5 or 0: 1 minute to 2:15.
+3. Jump on by fives, or in one big jump: 30 minutes to 2:45.
+4. Jump the last minutes: 2 minutes to 2:47.
+5. Add your jumps: 1 and 30 and 2 are 33 minutes.
+6. Check: 47 take away 14 is 33.
+
+Write each jump above its arc, so that you do not lose one.
+
+Try it with something real. When did you start to read, and when did you stop?
+
+Stuck? Make smaller jumps. Five small jumps are as good as one big one.
 
 ## Common Misconceptions
 - To find elapsed time, you add the two minute numbers. (14 + 47 = 61 is not the gap between 2:14 and 2:47. Counting up or subtracting gives 47 − 14 = 33 minutes.)
@@ -34,25 +45,25 @@ Use a geared practice clock or a number line from :00 to :60 marked in fives. Fo
 ## Questions
 
 ```yaml
-- question: "A movie clip starts at 2:14 and ends at 2:47. A student counts up: 2:14 → 2:15 (1 min), then by fives to 2:45 (30 more min), then adds 2 ones to reach 2:47. What is the elapsed time?"
+- question: "A film clip runs from 2:14 to 2:47. You jump 1 minute, then 30 minutes, then 2 minutes. How long is it?"
   type: multiple-choice
   options:
-    - "61 minutes, by adding 14 + 47"
-    - "33 minutes, by counting the total minutes added"
-    - "27 minutes, by subtracting 47 - 14 incorrectly"
-    - "The elapsed time cannot be found without knowing the hour"
-  answer: 1
-  explanation: "Counting up: 1 + 30 + 2 = 33 minutes. The student hops from the start time forward in chunks — 1 minute to reach the nearest 5, then by fives, then individual ones — keeping a running total. This mirrors making change: count forward from the price until you reach the amount paid. Since both times are in the same hour (2:__), subtracting 47 - 14 = 33 also works as a shortcut."
+    - "30 minutes"
+    - "61 minutes"
+    - "33 minutes"
+    - "32 minutes"
+  answer: 2
+  explanation: "Add all the jumps: 1 and 30 and 2 are 33. You get 61 by adding 14 and 47, and 30 or 32 leave out small jumps."
 
-- question: "A class activity begins at 2:08 and ends at 2:44. Which approach is the most direct way to find the elapsed time?"
+- question: "A game runs from 5:18 to 5:42. Which jumps take you from the start to the end?"
   type: multiple-choice
   options:
-    - "44 + 8 = 52 minutes"
-    - "Subtracting the minute values: 44 - 8 = 36 minutes"
-    - "Count backward from 2:44 to 2:08, which gives 36 minutes"
-    - "Elapsed time cannot be found because the hour digit is the same in both times"
-  answer: 1
-  explanation: "Since both times are within the same hour, you can directly subtract the minute values: 44 - 8 = 36 minutes. This arithmetic shortcut gives the same answer as counting up. Option A adds instead of subtracts. Counting backward (C) works but is harder than counting forward. Option D has it backwards — same-hour times are the easy case, not a barrier."
+    - "2 minutes, then 20 minutes, then 2 minutes"
+    - "2 minutes, then 25 minutes, then 2 minutes"
+    - "3 minutes, then 20 minutes, then 2 minutes"
+    - "18 minutes, then 42 minutes, and that is all"
+  answer: 0
+  explanation: "5:18 to 5:20 is 2, to 5:40 is 20, and to 5:42 is 2: together 24 minutes. The jumps of 2, 25 and 2 land at 5:47. The jumps of 3, 20 and 2 land at 5:43."
 
 - question: "Elapsed time is the amount of time between a start time and an end time — it answers the question 'how long did that take?'"
   type: true-false
@@ -72,8 +83,12 @@ Use a geared practice clock or a number line from :00 to :60 marked in fives. Fo
 
 ## Explainer
 
-**Elapsed time** is the gap between a start time and an end time — the answer to "how long did that take?" You already know how to read a clock to the nearest minute, which means you can identify both the start time and the end time precisely. The new skill is calculating the difference between them.
+How long did it take? That is elapsed time. You can read a clock to the minute, so you know the start and the end. Now you find what lies between.
 
-The most reliable strategy within a single hour is **counting up**: start at the start time, and hop forward in convenient chunks until you reach the end time, keeping a running total of the minutes you have added. Because a clock face is divided into groups of 5 minutes, counting up by fives is natural. For example, if a movie clip starts at 2:14 and ends at 2:47, you can count up from 2:14 — hop to 2:15 (1 minute), then count by fives: 2:20, 2:25, 2:30, 2:35, 2:40, 2:45 (that is 31 minutes so far), then add 2 more ones to reach 2:47. Total: 33 minutes. The counting-up approach mirrors what you do naturally when making change — you count forward from the price to the amount paid rather than subtracting directly.
+One way is to jump along a line. A film clip runs from 2:14 to 2:47. Jump 1 minute. Now it is 2:15, a number that is easy to go on from. Jump by fives to 2:45: that is 30 minutes. Jump 2 more to 2:47. Add the jumps: 33 minutes.
 
-Once you are comfortable counting up, you can also **subtract the minute values** directly: 47 − 14 = 33. This arithmetic shortcut gives the same answer and can be faster when the numbers work out cleanly. The key condition for this shortcut is that both times are within the same hour — start and end times have the same hour digit. When you cross from one hour into the next, the subtraction gets more complicated, and the counting-up strategy remains the safest option. For now, staying within one hour keeps the focus on understanding what elapsed time means and building fluency with minute arithmetic before tackling the harder cross-hour problems you will encounter next.
+Your jumps may look different. If they start at 2:14 and stop right at 2:47, they are good. If they stop short, a jump is missing. If they go too far, one is too long.
+
+Another way is to take the minutes away: 47 less 14 is 33. That works when both times are in the same hour. From 1:48 to 2:15 it does not, because you cannot take 48 from 15. There you jump to 2:00 first.
+
+Do it both ways and compare. When the two numbers differ, look for the slip.

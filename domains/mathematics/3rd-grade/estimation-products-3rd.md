@@ -21,59 +21,74 @@ status: validated
 # Estimating Products
 
 ## Core Idea
-Estimate products by rounding factors first, then multiplying. For example, 23 × 4 ≈ 20 × 4 = 80. Estimating helps check if exact answers make sense.
+An estimate is a good watchman, because it tells you when an answer cannot be right. 23 × 4 is about 20 × 4 = 80, so 812 cannot be right. An answer near the estimate may be right or a little wrong, and the estimate cannot tell which. You can also turn an estimate into the exact answer by mending it.
 
 ## How It's Best Learned
-Estimate and then compute to verify. Compare estimates to exact answers.
+1. Round the larger number and multiply. 63 × 4 is about 60 × 4 = 240.
+2. Look at an answer somebody gives, 252 or 2,412. Which one can be right?
+3. Say whether it is far too large, far too small, or near.
+4. Mend an easy one. 9 × 70 = 630. For 9 × 68, each group is 2 less, and there are 9 groups. So take 630 − 18 = 612.
+5. Estimate your claps in a minute. Count your claps for 10 seconds, round the number, and multiply by 6.
+
+If you are stuck, ask which full ten is nearest. Then multiply with that one.
 
 ## Common Misconceptions
-Not rounding correctly; multiplying before rounding; thinking estimates must be exact.
+- You may think that an answer near the estimate is right. 48 × 6 is about 300. 298 is near, but the answer is 288.
+- You may think that you work it out first and then round. Then you have not saved any work. Round first.
+- You may think that 9 × 68 is 9 × 70 minus 2. Each of the 9 groups is 2 less, so take away 18.
+- You may think that an estimate must hit the answer. It only shows the size.
 
 ## Questions
 
 ```yaml
-- question: "A student wants to estimate 47 × 8. What is the correct procedure?"
+- question: "Which answer cannot be right?"
   type: multiple-choice
   options:
-    - "Multiply 47 × 8 = 376, then round 376 to the nearest hundred: 400"
-    - "Round 47 to 50, then multiply: 50 × 8 = 400"
-    - "Round 47 to 40, then round 8 to 10, then multiply: 40 × 10 = 400"
-    - "Add 47 + 8 = 55, then double it: 110"
+    - "63 × 4 = 252"
+    - "48 × 6 = 288"
+    - "72 × 5 = 710"
+  answer: 2
+  explanation: "70 × 5 is 350, so 710 is far too large. Exactly it is 360. The other two are near their estimates, 240 and 300."
+
+- question: "9 × 70 = 630. How do you get 9 × 68 from it?"
+  type: multiple-choice
+  options:
+    - "Take away 2, since 68 is 2 less than 70"
+    - "Take away 18, since 9 × 2 = 18"
+    - "Add 18, since 9 × 2 = 18"
   answer: 1
-  explanation: "The correct procedure is: round first, then multiply. Round 47 up to the nearest ten (50), then multiply 50 × 8 = 400. Option A reverses the order — it computes exactly first and then rounds, which produces the exact answer with rounding applied afterward; that's not estimation, it's just rounding an exact answer. Option C rounds both numbers, which can introduce more error than necessary. Round the factor that is not a single digit, leaving simpler multiplication."
+  explanation: "Each of the 9 groups is 2 smaller. That is 18 less: 612."
 
-- question: "After computing 63 × 4 = 252 with the standard algorithm, a student wants to check if the answer is reasonable. Which estimate is most useful?"
-  type: multiple-choice
-  options:
-    - "63 × 4 ≈ 60 × 4 = 240 — the exact answer of 252 is close, so it seems correct"
-    - "63 × 4 ≈ 70 × 4 = 280 — the exact answer is too far from 280, so it must be wrong"
-    - "63 × 4 ≈ 60 × 4 = 240 — the answer 252 is too far from 240, so it must be wrong"
-    - "Estimation cannot be used to check exact answers"
-  answer: 0
-  explanation: "Rounding 63 down to 60 gives 60 × 4 = 240. The exact answer of 252 is 12 away from the estimate of 240 — very close, so 252 is reasonable. Estimation is a range check, not a precision check. An estimate of 240 doesn't mean the exact answer IS 240; it means the exact answer should be in that neighborhood. 252 qualifies as 'in the neighborhood.' Option B would also give a reasonable estimate (280), and 252 is close to that too — it would not indicate an error."
-
-- question: "The correct way to estimate a product is to multiply the numbers first, then round the result."
+- question: "To estimate 48 × 6, you work it out exactly first and then round the answer."
   type: true-false
   answer: false
-  explanation: "This reverses the order. The correct procedure is: round first, then multiply. If you multiply first and then round, you've done the full computation — the rounding is just reformatting the exact answer, not estimating. The value of estimation comes from doing it without the full computation, which is only possible if you round the inputs to friendly numbers before multiplying. Round, then multiply — always in that order."
+  explanation: "Then you have done all the work already. Round first and multiply afterward: 50 × 6 = 300. That is quick."
 
-- question: "An estimate of 80 for the product 23 × 4 suggests that an exact answer of 92 is likely correct."
+- question: "An answer that is near the estimate must be right."
   type: true-false
-  answer: true
-  explanation: "92 is reasonably close to 80 (about 15% off), which is well within the expected range for an estimate obtained by rounding 23 to 20. Estimation creates a 'ballpark' — answers within the ballpark are plausible; answers far outside it are suspicious. 92 is in the ballpark. Compare: an exact answer of 192 would be far from 80 and worth rechecking. Estimation is not about getting the exact answer; it's about establishing a reasonable range."
+  answer: false
+  explanation: "48 × 6 is about 50 × 6 = 300. 298 is near and still wrong: it is 288. An estimate finds big slips, not small ones."
 
-- question: "Why is estimation useful even when you know how to calculate the exact product?"
+- question: "You can work out 23 × 4 exactly. Why is an estimate still useful?"
   type: short-answer
-  answer: "Estimation is a checking tool — it lets you quickly verify whether an exact calculation is in the right ballpark. If your exact answer is far from your estimate, you know to recheck. Estimation catches computational errors before they go unnoticed, especially when doing multi-step problems where a mistake in one step affects everything after."
-  explanation: "Even when exact computation is available, estimation plays a distinct role: it provides an independent check on the reasonableness of the result. Mental arithmetic errors, misplaced digits, and wrong facts can produce exact-looking answers that are actually wrong. An estimate like 80 (for 23 × 4) immediately flags an answer of 192 as suspicious. This is why professional mathematicians, engineers, and accountants estimate before or after computing — not as an alternative, but as a sanity check."
+  answer: "It shows me a big slip. 23 × 4 is about 20 × 4 = 80. If I get 812, I know that something went wrong, and I look again."
+  explanation: "You can make a slip and not see it. The estimate 20 × 4 = 80 tells you that 192 cannot be right for 23 × 4."
 ```
 
 ## Explainer
 
-Estimation and exact calculation are two different tools for two different purposes. Exact calculation gives you a precise answer when you need one. **Estimation** gives you a quick, close-enough answer that you can use to plan, check, or decide — without doing the full computation. For multiplication, estimating products means using your rounding skills to replace the actual numbers with friendlier ones, then multiplying those instead.
+Everybody makes slips. An estimate finds the big ones.
 
-The process has two steps: round first, then multiply. For 23 × 4, round 23 down to 20 (the nearest ten), then multiply: 20 × 4 = 80. The exact answer is 92, but 80 is close enough to tell you you're in the right neighborhood. For 48 × 6, round 48 up to 50: 50 × 6 = 300. The exact answer is 288 — your estimate of 300 is off by only 4%. That's plenty accurate for checking whether your calculation makes sense.
+Take 23 × 4. Somebody writes 812. The estimate is 20 × 4 = 80. So 812 is about ten times too large.
 
-You already know how to round from your work on rounding whole numbers. The key insight here is that rounding makes multiplication easier because you're replacing a messy number with a multiple of 10 or 100, and you already know those products cold. 50 × 6 uses the basic fact 5 × 6 = 30 and then you add a zero. Estimation is really just rounding plus the multiplication facts you've already memorized — nothing new, just applied in a new context.
+What happened? The 8 and the 12 were written side by side. The right answer is 80 + 12 = 92.
 
-The most important use of estimation is **checking exact answers**. After computing 23 × 4 with a written method, you might get 82 or 92 or 102 — estimation tells you the answer should be around 80, so 82 and 92 are plausible but 102 is suspicious and worth checking again. This is why estimation isn't an alternative to exact computation — it's a watchdog that catches errors before they go unnoticed. Always estimate before or after you compute, and use the estimate to decide whether your exact answer is reasonable.
+An answer that is far too small is a sign, too. 59 × 5 = 64 is wrong, because the estimate is 60 × 5 = 300.
+
+There is something an estimate cannot do. 48 × 6 = 298 has the right size and is still wrong. Exactly it is 288.
+
+So if your answer is far from the estimate, surely look again. If it is near, the size is right. When it matters, check it in another way.
+
+You can also mend an estimate. For 9 × 68, take 9 × 70 = 630. Each group is 2 too long, and there are 9 groups. That is 18 too much: 630 − 18 = 612.
+
+If you rounded down, then add. For 5 × 92, take 5 × 90 = 450. Each of the 5 groups needs 2 more, so add 5 × 2 = 10. That makes 460.

@@ -1,0 +1,669 @@
+{
+ "topic": "reading-scaled-bar-graphs-3rd",
+ "understand": {
+  "step": "first look what one line or square is worth, then read the bar",
+  "back": "to draw a bar, find how many steps fit into the number; half a step is half a square",
+  "zero": "bars can be compared by their height only when the side begins at 0"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "compares and adds bars with larger steps"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "finds how high a bar must be"
+  },
+  "fooled": {
+   "claim": "explain",
+   "does": "sees why a side that does not begin at 0 can fool the eye"
+  },
+  "two": {
+   "claim": "transfer",
+   "does": "answers and makes questions with two steps"
+  }
+ },
+ "errors": {
+  "counts-the-lines": {
+   "looks": "counts lines, not what they are worth",
+   "suggests": "may read each line as one",
+   "next": "ask: what is written at the side?"
+  },
+  "adds-instead": {
+   "looks": "adds the two bars",
+   "suggests": "may not notice: how many more",
+   "next": "put a finger at the top of each bar: what lies between?"
+  },
+  "reads-one-bar": {
+   "looks": "gives only one of the bars",
+   "suggests": "may stop halfway",
+   "next": "ask: and the other bar?"
+  },
+  "leaves-a-bar-out": {
+   "looks": "leaves one bar out",
+   "suggests": "may lose track while adding",
+   "next": "write the number above each bar"
+  },
+  "draws-the-number": {
+   "looks": "makes the bar as many squares high as there are people",
+   "suggests": "may take one square for one",
+   "next": "ask: how many people are in one square?"
+  },
+  "takes-the-step-away": {
+   "looks": "takes the step away from the number",
+   "suggests": "may use the numbers without a picture",
+   "next": "draw one square and write its number; go on until it is enough"
+  },
+  "one-square-off": {
+   "looks": "one square too high or too low",
+   "suggests": "may lose one while counting by steps",
+   "next": "write the numbers at the side, beginning with 0"
+  },
+  "gives-the-step": {
+   "looks": "gives what one square is worth",
+   "suggests": "may take the wrong number from the text",
+   "next": "ask: does that number belong to one square or to the whole bar?"
+  },
+  "leaves-the-half-out": {
+   "looks": "stops at the full square",
+   "suggests": "may not know what to do with the rest",
+   "next": "ask: how many people are still missing?"
+  },
+  "makes-the-half-a-whole": {
+   "looks": "draws a full square for half a step",
+   "suggests": "may round up",
+   "next": "ask: how many people would that bar show?"
+  }
+ },
+ "lines": {
+  "high.k20v60": "how high must the bar be?",
+  "high.k20v60.why": "3 × 20 = 60",
+  "high.k20v80": "how high must the bar be?",
+  "high.k20v80.why": "4 × 20 = 80",
+  "high.k20v110": "how high must the bar be?",
+  "high.k20v110.why": "5 × 20 = 100, and 10 more is half a square",
+  "high.k2v19": "how high must the bar be?",
+  "high.k2v19.why": "9 × 2 = 18, and 1 more is half a square",
+  "high.k2v16": "how high must the bar be?",
+  "high.k2v16.why": "8 × 2 = 16",
+  "high.k100v950": "how high must the bar be?",
+  "high.k100v950.why": "9 × 100 = 900, and 50 more is half a square",
+  "high.k100v750": "how high must the bar be?",
+  "high.k100v750.why": "7 × 100 = 700, and 50 more is half a square",
+  "high.k20v150": "how high must the bar be?",
+  "high.k20v150.why": "7 × 20 = 140, and 10 more is half a square",
+  "high.k100v350": "how high must the bar be?",
+  "high.k100v350.why": "3 × 100 = 300, and 50 more is half a square",
+  "high.k4v22": "how high must the bar be?",
+  "high.k4v22.why": "5 × 4 = 20, and 2 more is half a square",
+  "high.k20v160": "how high must the bar be?",
+  "high.k20v160.why": "8 × 20 = 160",
+  "high.k10v75": "how high must the bar be?",
+  "high.k10v75.why": "7 × 10 = 70, and 5 more is half a square",
+  "high.k10v65": "how high must the bar be?",
+  "high.k10v65.why": "6 × 10 = 60, and 5 more is half a square",
+  "high.k100v900": "how high must the bar be?",
+  "high.k100v900.why": "9 × 100 = 900",
+  "high.k50v475": "how high must the bar be?",
+  "high.k50v475.why": "9 × 50 = 450, and 25 more is half a square",
+  "high.k10v70": "how high must the bar be?",
+  "high.k10v70.why": "7 × 10 = 70",
+  "high.k4v10": "how high must the bar be?",
+  "high.k4v10.why": "2 × 4 = 8, and 2 more is half a square",
+  "high.k2v18": "how high must the bar be?",
+  "high.k2v18.why": "9 × 2 = 18",
+  "high.k50v150": "how high must the bar be?",
+  "high.k50v150.why": "3 × 50 = 150",
+  "high.k5v15": "how high must the bar be?",
+  "high.k5v15.why": "3 × 5 = 15",
+  "high.k2v5": "how high must the bar be?",
+  "high.k2v5.why": "2 × 2 = 4, and 1 more is half a square",
+  "high.k10v95": "how high must the bar be?",
+  "high.k10v95.why": "9 × 10 = 90, and 5 more is half a square",
+  "high.k20v180": "how high must the bar be?",
+  "high.k20v180.why": "9 × 20 = 180",
+  "high.k4v28": "how high must the bar be?",
+  "high.k4v28.why": "7 × 4 = 28",
+  "high.k4v32": "how high must the bar be?",
+  "high.k4v32.why": "8 × 4 = 32",
+  "high.k50v250": "how high must the bar be?",
+  "high.k50v250.why": "5 × 50 = 250",
+  "high.k5v35": "how high must the bar be?",
+  "high.k5v35.why": "7 × 5 = 35",
+  "high.k100v200": "how high must the bar be?",
+  "high.k100v200.why": "2 × 100 = 200",
+  "high.k10v50": "how high must the bar be?",
+  "high.k10v50.why": "5 × 10 = 50",
+  "high.k10v25": "how high must the bar be?",
+  "high.k10v25.why": "2 × 10 = 20, and 5 more is half a square",
+  "high.k4v18": "how high must the bar be?",
+  "high.k4v18.why": "4 × 4 = 16, and 2 more is half a square",
+  "high.k5v45": "how high must the bar be?",
+  "high.k5v45.why": "9 × 5 = 45",
+  "high.k20v130": "how high must the bar be?",
+  "high.k20v130.why": "6 × 20 = 120, and 10 more is half a square",
+  "high.k2v13": "how high must the bar be?",
+  "high.k2v13.why": "6 × 2 = 12, and 1 more is half a square",
+  "high.k50v425": "how high must the bar be?",
+  "high.k50v425.why": "8 × 50 = 400, and 25 more is half a square",
+  "high.k100v850": "how high must the bar be?",
+  "high.k100v850.why": "8 × 100 = 800, and 50 more is half a square"
+ },
+ "tasks": [
+  {
+   "id": "threes-eights-and-thirties",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "barGraph",
+   "params": {
+    "labels": [
+     "Mars",
+     "Venus",
+     "Saturn",
+     "Jupiter",
+     "Neptune",
+     "Mercury"
+    ],
+    "scale": [
+     3,
+     8,
+     30
+    ],
+    "tall": [
+     2,
+     8
+    ],
+    "asks": [
+     "more",
+     "all"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-high-must-the-bar-be",
+   "can": "draw",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "high",
+    "items": [
+     {
+      "id": "k20v60",
+      "show": "One square is 20 people. The bar has to show 60 people.",
+      "a": "3 squares high",
+      "no": {
+       "60 squares high": "draws-the-number",
+       "20 squares high": "gives-the-step"
+      }
+     },
+     {
+      "id": "k20v80",
+      "show": "One square is 20 people. The bar has to show 80 people.",
+      "a": "4 squares high",
+      "no": {
+       "80 squares high": "draws-the-number",
+       "3 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k20v110",
+      "show": "One square is 20 people. The bar has to show 110 people.",
+      "a": "5 1/2 squares high",
+      "no": {
+       "5 squares high": "leaves-the-half-out",
+       "4 1/2 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k2v19",
+      "show": "One square is 2 people. The bar has to show 19 people.",
+      "a": "9 1/2 squares high",
+      "no": {
+       "10 squares high": "makes-the-half-a-whole",
+       "10 1/2 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k2v16",
+      "show": "One square is 2 people. The bar has to show 16 people.",
+      "a": "8 squares high",
+      "no": {
+       "16 squares high": "draws-the-number",
+       "7 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k100v950",
+      "show": "One square is 100 people. The bar has to show 950 people.",
+      "a": "9 1/2 squares high",
+      "no": {
+       "9 squares high": "leaves-the-half-out",
+       "8 1/2 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k100v750",
+      "show": "One square is 100 people. The bar has to show 750 people.",
+      "a": "7 1/2 squares high",
+      "no": {
+       "8 squares high": "makes-the-half-a-whole",
+       "8 1/2 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k20v150",
+      "show": "One square is 20 people. The bar has to show 150 people.",
+      "a": "7 1/2 squares high",
+      "no": {
+       "6 1/2 squares high": "one-square-off",
+       "150 squares high": "draws-the-number"
+      }
+     },
+     {
+      "id": "k100v350",
+      "show": "One square is 100 people. The bar has to show 350 people.",
+      "a": "3 1/2 squares high",
+      "no": {
+       "3 squares high": "leaves-the-half-out",
+       "2 1/2 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k4v22",
+      "show": "One square is 4 people. The bar has to show 22 people.",
+      "a": "5 1/2 squares high",
+      "no": {
+       "6 squares high": "makes-the-half-a-whole",
+       "6 1/2 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k20v160",
+      "show": "One square is 20 people. The bar has to show 160 people.",
+      "a": "8 squares high",
+      "no": {
+       "140 squares high": "takes-the-step-away",
+       "7 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k10v75",
+      "show": "One square is 10 people. The bar has to show 75 people.",
+      "a": "7 1/2 squares high",
+      "no": {
+       "7 squares high": "leaves-the-half-out",
+       "6 1/2 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k10v65",
+      "show": "One square is 10 people. The bar has to show 65 people.",
+      "a": "6 1/2 squares high",
+      "no": {
+       "7 1/2 squares high": "one-square-off",
+       "65 squares high": "draws-the-number"
+      }
+     },
+     {
+      "id": "k100v900",
+      "show": "One square is 100 people. The bar has to show 900 people.",
+      "a": "9 squares high",
+      "no": {
+       "800 squares high": "takes-the-step-away",
+       "8 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k50v475",
+      "show": "One square is 50 people. The bar has to show 475 people.",
+      "a": "9 1/2 squares high",
+      "no": {
+       "9 squares high": "leaves-the-half-out",
+       "8 1/2 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k10v70",
+      "show": "One square is 10 people. The bar has to show 70 people.",
+      "a": "7 squares high",
+      "no": {
+       "8 squares high": "one-square-off",
+       "10 squares high": "gives-the-step"
+      }
+     },
+     {
+      "id": "k4v10",
+      "show": "One square is 4 people. The bar has to show 10 people.",
+      "a": "2 1/2 squares high",
+      "no": {
+       "2 squares high": "leaves-the-half-out",
+       "3 squares high": "makes-the-half-a-whole"
+      }
+     },
+     {
+      "id": "k2v18",
+      "show": "One square is 2 people. The bar has to show 18 people.",
+      "a": "9 squares high",
+      "no": {
+       "8 squares high": "one-square-off",
+       "2 squares high": "gives-the-step"
+      }
+     },
+     {
+      "id": "k50v150",
+      "show": "One square is 50 people. The bar has to show 150 people.",
+      "a": "3 squares high",
+      "no": {
+       "100 squares high": "takes-the-step-away",
+       "4 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k5v15",
+      "show": "One square is 5 people. The bar has to show 15 people.",
+      "a": "3 squares high",
+      "no": {
+       "2 squares high": "one-square-off",
+       "5 squares high": "gives-the-step"
+      }
+     },
+     {
+      "id": "k2v5",
+      "show": "One square is 2 people. The bar has to show 5 people.",
+      "a": "2 1/2 squares high",
+      "no": {
+       "2 squares high": "leaves-the-half-out",
+       "1 1/2 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k10v95",
+      "show": "One square is 10 people. The bar has to show 95 people.",
+      "a": "9 1/2 squares high",
+      "no": {
+       "10 1/2 squares high": "one-square-off",
+       "95 squares high": "draws-the-number"
+      }
+     },
+     {
+      "id": "k20v180",
+      "show": "One square is 20 people. The bar has to show 180 people.",
+      "a": "9 squares high",
+      "no": {
+       "160 squares high": "takes-the-step-away",
+       "8 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k4v28",
+      "show": "One square is 4 people. The bar has to show 28 people.",
+      "a": "7 squares high",
+      "no": {
+       "6 squares high": "one-square-off",
+       "4 squares high": "gives-the-step"
+      }
+     },
+     {
+      "id": "k4v32",
+      "show": "One square is 4 people. The bar has to show 32 people.",
+      "a": "8 squares high",
+      "no": {
+       "32 squares high": "draws-the-number",
+       "9 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k50v250",
+      "show": "One square is 50 people. The bar has to show 250 people.",
+      "a": "5 squares high",
+      "no": {
+       "250 squares high": "draws-the-number",
+       "4 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k5v35",
+      "show": "One square is 5 people. The bar has to show 35 people.",
+      "a": "7 squares high",
+      "no": {
+       "6 squares high": "one-square-off",
+       "5 squares high": "gives-the-step"
+      }
+     },
+     {
+      "id": "k100v200",
+      "show": "One square is 100 people. The bar has to show 200 people.",
+      "a": "2 squares high",
+      "no": {
+       "200 squares high": "draws-the-number",
+       "3 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k10v50",
+      "show": "One square is 10 people. The bar has to show 50 people.",
+      "a": "5 squares high",
+      "no": {
+       "50 squares high": "draws-the-number",
+       "4 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k10v25",
+      "show": "One square is 10 people. The bar has to show 25 people.",
+      "a": "2 1/2 squares high",
+      "no": {
+       "2 squares high": "leaves-the-half-out",
+       "1 1/2 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k4v18",
+      "show": "One square is 4 people. The bar has to show 18 people.",
+      "a": "4 1/2 squares high",
+      "no": {
+       "5 squares high": "makes-the-half-a-whole",
+       "18 squares high": "draws-the-number"
+      }
+     },
+     {
+      "id": "k5v45",
+      "show": "One square is 5 people. The bar has to show 45 people.",
+      "a": "9 squares high",
+      "no": {
+       "45 squares high": "draws-the-number",
+       "5 squares high": "gives-the-step"
+      }
+     },
+     {
+      "id": "k20v130",
+      "show": "One square is 20 people. The bar has to show 130 people.",
+      "a": "6 1/2 squares high",
+      "no": {
+       "6 squares high": "leaves-the-half-out",
+       "5 1/2 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k2v13",
+      "show": "One square is 2 people. The bar has to show 13 people.",
+      "a": "6 1/2 squares high",
+      "no": {
+       "7 squares high": "makes-the-half-a-whole",
+       "7 1/2 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k50v425",
+      "show": "One square is 50 people. The bar has to show 425 people.",
+      "a": "8 1/2 squares high",
+      "no": {
+       "8 squares high": "leaves-the-half-out",
+       "9 1/2 squares high": "one-square-off"
+      }
+     },
+     {
+      "id": "k100v850",
+      "show": "One square is 100 people. The bar has to show 850 people.",
+      "a": "8 1/2 squares high",
+      "no": {
+       "8 squares high": "leaves-the-half-out",
+       "7 1/2 squares high": "one-square-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-does-the-side-begin",
+   "can": "fooled",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "side": "20, 24, 28, 32, 36",
+      "b": "cats up to 24, dogs up to 28",
+      "look": "2 times as high",
+      "many": "2 times",
+      "a": "cats 24, dogs 28: only 4 more",
+      "lo": "20"
+     },
+     {
+      "side": "40, 45, 50, 55, 60",
+      "b": "cats up to 45, dogs up to 55",
+      "look": "3 times as high",
+      "many": "3 times",
+      "a": "cats 45, dogs 55: only 10 more",
+      "lo": "40"
+     },
+     {
+      "side": "100, 110, 120, 130, 140",
+      "b": "cats up to 110, dogs up to 140",
+      "look": "4 times as high",
+      "many": "4 times",
+      "a": "cats 110, dogs 140: only 30 more",
+      "lo": "100"
+     },
+     {
+      "side": "60, 62, 64, 66, 68",
+      "b": "cats up to 62, dogs up to 68",
+      "look": "4 times as high",
+      "many": "4 times",
+      "a": "cats 62, dogs 68: only 6 more",
+      "lo": "60"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "draw a side line with the numbers {side}, one on each line, the first at the bottom | draw two bars from the bottom: {b}",
+   "ask": "say: Kim says: the dog bar is {look} as the cat bar, so there are {many} as many dogs | ask: is Kim right about the bar? and about the dogs? | then: draw it again with a side that begins at 0, in larger steps | ask: what do you see now? | answer: {a}; the side began at {lo}, so the bottom part of both bars was missing",
+   "watch": [
+    {
+     "see": "looks at the numbers and not at the height",
+     "means": "knows where to look first",
+     "next": "ask: why might somebody draw it like that?"
+    },
+    {
+     "see": "says that there really are that many more dogs",
+     "means": "may go by the height",
+     "next": "read both numbers at the side"
+    },
+    {
+     "see": "new graph needs too many squares",
+     "means": "the step is too small for a side from 0",
+     "next": "ask: what could one square be worth now?"
+    },
+    {
+     "see": "says that the first graph is wrong",
+     "means": "its numbers are right; it only fools the eye",
+     "next": "ask: what could be written on it as a warning?"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  },
+  {
+   "id": "questions-with-two-steps",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "soccer 30, tennis 12, chess 9, judo 15",
+      "s": "3",
+      "q": "30 − 21 = 9",
+      "all": "66"
+     },
+     {
+      "n": "soccer 40, tennis 15, chess 10, judo 25",
+      "s": "5",
+      "q": "40 − 25 = 15",
+      "all": "90"
+     },
+     {
+      "n": "soccer 60, tennis 20, chess 25, judo 35",
+      "s": "5",
+      "q": "60 − 45 = 15",
+      "all": "140"
+     },
+     {
+      "n": "soccer 48, tennis 18, chess 24, judo 12",
+      "s": "6",
+      "q": "48 − 42 = 6",
+      "all": "102"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "write: votes: {n} | your child draws the bars; one square is worth {s}",
+   "ask": "ask: how many more chose soccer than tennis and chess together? | then: how many voted in all? | then your child makes a question for you that takes two steps | answer: {q}; in all {all}",
+   "watch": [
+    {
+     "see": "adds two bars first, then compares",
+     "means": "sees both steps",
+     "next": "ask: could you do it with a finger on the graph?"
+    },
+    {
+     "see": "compares soccer with only one of them",
+     "means": "may stop after the first step",
+     "next": "read the question again: which bars belong together?"
+    },
+    {
+     "see": "adds all three",
+     "means": "may add because there are many numbers",
+     "next": "ask: is soccer part of together?"
+    },
+    {
+     "see": "bars do not fit the numbers",
+     "means": "a slip while drawing",
+     "next": "check each bar: squares times {s}"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  }
+ ],
+ "left_out": {
+  "choosing the step": "scaled-bar-graphs and bar-graphs-3rd",
+  "lines with no number": "bar-graphs-scaled-3rd"
+ },
+ "sources": [
+  "https://www.cuemath.com/maths/3rd-grade-math/graphs-and-line-plots/"
+ ]
+}

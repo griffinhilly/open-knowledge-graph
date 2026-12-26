@@ -1,0 +1,168 @@
+{
+ "title": "Adding up to 100",
+ "intro": "Your child is learning that there are many good ways to add, and to look at the numbers before choosing one. A second way is a good check.",
+ "errors": {
+  "forgets-the-new-ten": {
+   "means": "Your child's total is ten too few, such as 72 for 47 + 35. Your child may write the ones and leave the new ten out.",
+   "next": "Add only the ones. Ask, \"Is there a full ten in them? Where did it go?\""
+  },
+  "writes-both-digits": {
+   "means": "Your child writes both digits of the ones, so 47 + 35 comes out as 712. Your child may put all 12 ones in the ones place.",
+   "next": "Ask, \"How many tens are in those 12 ones?\""
+  },
+  "other-sum": {
+   "means": "Your child adds where the sign says minus, or takes away where it says plus. Your child may have read past the sign.",
+   "next": "Point to the sign and say aloud what it asks."
+  },
+  "uses-the-sign-it-sees": {
+   "means": "Your child does the sign with the two numbers in sight. Your child may not be looking at which number is missing.",
+   "next": "Say it as a story and ask, \"Which part do we not know yet?\""
+  },
+  "one-off": {
+   "means": "Your child's answer is one too many or one too few. Your child may have a slip in counting.",
+   "next": "Put the answer into the empty place and work it out together."
+  },
+  "makes-ten-tens-and-ten-ones": {
+   "means": "Your child says that 37 + 73 is just 100. Your child may be making ten with the tens and ten with the ones as well.",
+   "next": "Ask, \"The ones make a ten. How many tens are there with it?\""
+  },
+  "forgets-the-ten-in-the-ones": {
+   "means": "Your child says that 37 + 63 is less than 100. Your child may count nine tens and overlook the tenth in the ones.",
+   "next": "Add the ones and ask, \"What do they make?\""
+  },
+  "stops-at-ten-ones": {
+   "means": "Your child says that 37 + 53 is just 100. Your child may see ten ones and think that it is done.",
+   "next": "Ask, \"How many tens are there with that new one?\""
+  },
+  "stops-near-a-hundred": {
+   "means": "Your child takes a sum near 100 for 100. Your child may have guessed by the size.",
+   "next": "Add the ones exactly and ask, \"Do they make just ten?\""
+  },
+  "adds-wrong": {
+   "means": "Your child puts the total on the wrong side of 100, more for less or less for more. Your child may have a slip in the tens.",
+   "next": "Add the tens, then the ones, and write both down."
+  }
+ },
+ "tasks": {
+  "under-just-or-over": {
+   "title": "Under, just or over 100",
+   "about": "This checks whether your child can see if a sum is under, just or over 100."
+  },
+  "the-partner-of-a-hundred": {
+   "title": "Partners of 100",
+   "about": "This checks whether your child can find the partner that makes 100."
+  },
+  "any-gap": {
+   "title": "Find the missing part",
+   "about": "This checks whether your child can add up to 100 and find a missing part."
+  },
+  "as-near-to-100-as-you-can": {
+   "title": "As near to 100 as you can",
+   "materials": "Four small paper cards with the digits {d}, one on each, with a line under each to show which way up. Paper and pencil.",
+   "setup": "Lay the cards face up.",
+   "say": "Say, \"Make two numbers of two digits with all four cards. Add them. How near to 100 can you get? Over or under, both count.\" Write each try. Ask, \"Which digits do you put in the tens places? Why?\" Then say, \"Change only the ones digits round. What happens to the total?\" Answer: the nearest is {m}: {x}. The two ones digits, or the two tens digits, may change places and give the same total.",
+   "watch": [
+    {
+     "see": "Chooses the tens digits first.",
+     "means": "Your child may see that they count most.",
+     "next": "Ask, \"How many tens should the two tens digits make together?\" The answer is 9, and the ones give the rest."
+    },
+    {
+     "see": "Sees that changing the two ones digits round keeps the total.",
+     "means": "Your child knows that only the places count.",
+     "next": "Ask, \"So how many different totals are there to try?\""
+    },
+    {
+     "see": "Tries without a plan.",
+     "means": "That is fine for a start.",
+     "next": "Ask, \"Was the last try too large or too small? What will you change?\""
+    },
+    {
+     "see": "Takes the largest numbers first.",
+     "means": "Your child may think that more is nearer.",
+     "next": "Write 100 in the middle and the tries left and right of it."
+    }
+   ],
+   "safety": "Paper cards are small pieces: a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  },
+  "who-fits-on-the-boat": {
+   "title": "Who fits on the boat?",
+   "materials": "Paper and pencil.",
+   "setup": "Tell your child, \"A boat has 100 seats. Four groups are waiting: {g} people. A group comes along whole or waits for the next boat.\"",
+   "say": "Ask, \"Which groups fill the boat best? How many seats stay empty?\" Then ask, \"How do you know that no other groups fill it better? Could all four go at once?\" Answer: {x}. Empty seats: {e}. All four make {l} people, which is too many.",
+   "watch": [
+    {
+     "see": "Estimates first and works out only the near ones.",
+     "means": "This saves work.",
+     "next": "Ask, \"Which pairs could you leave out at once?\""
+    },
+    {
+     "see": "Takes the first two that fit.",
+     "means": "Your child may stop at a way that works.",
+     "next": "Ask, \"Is there a fuller boat?\""
+    },
+    {
+     "see": "Works out every pair.",
+     "means": "That is sure and orderly.",
+     "next": "Ask, \"How do you know that you have them all?\""
+    },
+    {
+     "see": "Puts more than 100 on the boat.",
+     "means": "Your child may not have checked the total.",
+     "next": "Ask, \"Would somebody have to stand?\""
+    }
+   ],
+   "values": {
+    "41 + 58 or 41 + 25 + 33 = 99": "41 + 58 = 99, or 41 + 25 + 33 = 99"
+   }
+  }
+ },
+ "lines": {
+  "hundred": "Is it less than 100, just 100, or more? Tap one. Then tap the check mark.",
+  "hundred.n01": "10 tens and 4 ones make 104.",
+  "hundred.n02": "10 tens and 10 ones make 110.",
+  "hundred.n03": "9 tens and 9 ones make 99.",
+  "hundred.n04": "9 tens and 9 ones make 99.",
+  "hundred.n05": "9 tens and 6 ones make 96.",
+  "hundred.n06": "9 tens and 10 ones make 100.",
+  "hundred.n07": "10 tens and 10 ones make 110.",
+  "hundred.n08": "10 tens and 10 ones make 110.",
+  "hundred.n09": "10 tens and 4 ones make 104.",
+  "hundred.n10": "10 tens and 5 ones make 105.",
+  "hundred.n11": "9 tens and 10 ones make 100.",
+  "hundred.n12": "9 tens and 10 ones make 100.",
+  "hundred.n13": "9 tens and 9 ones make 99.",
+  "hundred.n14": "8 tens and 10 ones make 90.",
+  "hundred.n15": "9 tens and 10 ones make 100.",
+  "hundred.n16": "9 tens and 13 ones make 103.",
+  "hundred.n17": "10 tens and 8 ones make 108.",
+  "hundred.n18": "9 tens and 10 ones make 100.",
+  "hundred.n19": "8 tens and 10 ones make 90.",
+  "hundred.n20": "10 tens and 10 ones make 110.",
+  "hundred.n21": "8 tens and 12 ones make 92.",
+  "hundred.n22": "10 tens and 10 ones make 110.",
+  "hundred.n23": "9 tens and 10 ones make 100.",
+  "hundred.n24": "9 tens and 10 ones make 100.",
+  "hundred.n25": "10 tens and 10 ones make 110.",
+  "hundred.n26": "8 tens and 10 ones make 90.",
+  "hundred.n27": "9 tens and 10 ones make 100.",
+  "hundred.n28": "8 tens and 10 ones make 90.",
+  "hundred.n29": "8 tens and 10 ones make 90.",
+  "hundred.n30": "8 tens and 10 ones make 90.",
+  "hundred.n31": "10 tens and 10 ones make 110.",
+  "hundred.n32": "8 tens and 13 ones make 93.",
+  "hundred.n33": "9 tens and 16 ones make 106.",
+  "hundred.n34": "8 tens and 16 ones make 96.",
+  "hundred.n35": "9 tens and 10 ones make 100.",
+  "hundred.n36": "9 tens and 8 ones make 98.",
+  "hundred.n37": "9 tens and 12 ones make 102.",
+  "hundred.n38": "9 tens and 10 ones make 100.",
+  "hundred.n39": "9 tens and 10 ones make 100.",
+  "hundred.n40": "9 tens and 10 ones make 100.",
+  "hundred.n41": "9 tens and 10 ones make 100.",
+  "hundred.n42": "10 tens and 10 ones make 110.",
+  "hundred.n43": "8 tens and 12 ones make 92.",
+  "hundred.n44": "9 tens and 10 ones make 100.",
+  "hundred.n45": "9 tens and 10 ones make 100."
+ }
+}

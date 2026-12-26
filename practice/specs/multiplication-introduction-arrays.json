@@ -1,0 +1,514 @@
+{
+ "topic": "multiplication-introduction-arrays",
+ "understand": {
+  "rows": "rows go across, columns go up and down",
+  "each": "the number in each row is the number of columns; the number in each column is the number of rows",
+  "write": "this page writes the rows first: 3 rows of 5 is 3 × 5",
+  "grow": "one more row adds as many as a row holds; one more column adds as many as a column holds"
+ },
+ "can": {
+  "total": {
+   "claim": "produce",
+   "does": "finds the total of rows of dots"
+  },
+  "name": {
+   "claim": "recognize",
+   "does": "tells whether a number counts rows or columns"
+  },
+  "grow": {
+   "claim": "explain",
+   "does": "says how much a new row or a new column adds"
+  },
+  "order": {
+   "claim": "transfer",
+   "does": "finds an array that fits a room"
+  }
+ },
+ "errors": {
+  "counts-one-group": {
+   "looks": "gives the number in one group only",
+   "suggests": "may stop after the first group",
+   "next": "ask: is that all the dots, or one group?"
+  },
+  "counts-the-groups": {
+   "looks": "gives the number of groups",
+   "suggests": "may count the groups, not the dots",
+   "next": "ask: what did you count, groups or dots?"
+  },
+  "one-off": {
+   "looks": "one too many or too few",
+   "suggests": "may be a slip in the count",
+   "next": "put the number in and work it out again"
+  },
+  "adds-instead": {
+   "looks": "gives the sum of the two numbers, so 3 × 6 is 9",
+   "suggests": "may add the numbers in sight",
+   "next": "draw 3 rows with 6 dots in each; is that 9 dots?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few, so 3 × 8 is 32 or 16",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the total so far after each group, then count the groups"
+  },
+  "goes-by-the-word": {
+   "looks": "says rows because the word row is there, or columns because of the word column",
+   "suggests": "may listen for the word",
+   "next": "draw 3 rows with 5 dots in each, then count the columns"
+  },
+  "mixes-up-across-and-down": {
+   "looks": "takes across for up and down",
+   "suggests": "may mix up the two directions",
+   "next": "run a finger across a row of text, then down a door frame"
+  }
+ },
+ "tasks": [
+  {
+   "id": "rows-of-dots",
+   "can": "total",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "groupsPic",
+   "params": {
+    "groups": [
+     3,
+     6
+    ],
+    "each": [
+     3,
+     9
+    ],
+    "as": [
+     "rows"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "rows-or-columns",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "which",
+    "groups": {
+     "rows": "how many rows",
+     "cols": "how many columns"
+    },
+    "items": [
+     {
+      "t": "3 lines of dots go across",
+      "g": "rows",
+      "e": {
+       "cols": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "3 lines of dots go up and down",
+      "g": "cols",
+      "e": {
+       "rows": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "Every column has 3 dots",
+      "g": "rows",
+      "e": {
+       "cols": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "Every row has 3 dots",
+      "g": "cols",
+      "e": {
+       "rows": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "You count 3 dots from top to bottom",
+      "g": "rows",
+      "e": {
+       "cols": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "You count 3 dots from left to right",
+      "g": "cols",
+      "e": {
+       "rows": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "4 lines of dots go across",
+      "g": "rows",
+      "e": {
+       "cols": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "4 lines of dots go up and down",
+      "g": "cols",
+      "e": {
+       "rows": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "Every column has 4 dots",
+      "g": "rows",
+      "e": {
+       "cols": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "Every row has 4 dots",
+      "g": "cols",
+      "e": {
+       "rows": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "You count 4 dots from top to bottom",
+      "g": "rows",
+      "e": {
+       "cols": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "You count 4 dots from left to right",
+      "g": "cols",
+      "e": {
+       "rows": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "5 lines of dots go across",
+      "g": "rows",
+      "e": {
+       "cols": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "5 lines of dots go up and down",
+      "g": "cols",
+      "e": {
+       "rows": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "Every column has 5 dots",
+      "g": "rows",
+      "e": {
+       "cols": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "Every row has 5 dots",
+      "g": "cols",
+      "e": {
+       "rows": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "You count 5 dots from top to bottom",
+      "g": "rows",
+      "e": {
+       "cols": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "You count 5 dots from left to right",
+      "g": "cols",
+      "e": {
+       "rows": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "6 lines of dots go across",
+      "g": "rows",
+      "e": {
+       "cols": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "6 lines of dots go up and down",
+      "g": "cols",
+      "e": {
+       "rows": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "Every column has 6 dots",
+      "g": "rows",
+      "e": {
+       "cols": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "Every row has 6 dots",
+      "g": "cols",
+      "e": {
+       "rows": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "You count 6 dots from top to bottom",
+      "g": "rows",
+      "e": {
+       "cols": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "You count 6 dots from left to right",
+      "g": "cols",
+      "e": {
+       "rows": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "7 lines of dots go across",
+      "g": "rows",
+      "e": {
+       "cols": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "7 lines of dots go up and down",
+      "g": "cols",
+      "e": {
+       "rows": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "Every column has 7 dots",
+      "g": "rows",
+      "e": {
+       "cols": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "Every row has 7 dots",
+      "g": "cols",
+      "e": {
+       "rows": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "You count 7 dots from top to bottom",
+      "g": "rows",
+      "e": {
+       "cols": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "You count 7 dots from left to right",
+      "g": "cols",
+      "e": {
+       "rows": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "8 lines of dots go across",
+      "g": "rows",
+      "e": {
+       "cols": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "8 lines of dots go up and down",
+      "g": "cols",
+      "e": {
+       "rows": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "Every column has 8 dots",
+      "g": "rows",
+      "e": {
+       "cols": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "Every row has 8 dots",
+      "g": "cols",
+      "e": {
+       "rows": "goes-by-the-word"
+      }
+     },
+     {
+      "t": "You count 8 dots from top to bottom",
+      "g": "rows",
+      "e": {
+       "cols": "mixes-up-across-and-down"
+      }
+     },
+     {
+      "t": "You count 8 dots from left to right",
+      "g": "cols",
+      "e": {
+       "rows": "mixes-up-across-and-down"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "add-a-row-add-a-column",
+   "can": "grow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": 3,
+      "c": 4,
+      "ans": "12 dots at first | one more row adds 4: 16 | then one more column adds 4, not 3, because there are 4 rows now: 20",
+      "chk": "4 × 5 = 20"
+     },
+     {
+      "r": 2,
+      "c": 6,
+      "ans": "12 dots at first | one more row adds 6: 18 | then one more column adds 3, not 2, because there are 3 rows now: 21",
+      "chk": "3 × 7 = 21"
+     },
+     {
+      "r": 4,
+      "c": 5,
+      "ans": "20 dots at first | one more row adds 5: 25 | then one more column adds 5, not 4, because there are 5 rows now: 30",
+      "chk": "5 × 6 = 30"
+     },
+     {
+      "r": 5,
+      "c": 3,
+      "ans": "15 dots at first | one more row adds 3: 18 | then one more column adds 6, not 5, because there are 6 rows now: 24",
+      "chk": "6 × 4 = 24"
+     },
+     {
+      "r": 3,
+      "c": 7,
+      "ans": "21 dots at first | one more row adds 7: 28 | then one more column adds 4, not 3, because there are 4 rows now: 32",
+      "chk": "4 × 8 = 32"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "your child draws {r} rows with {c} dots in each",
+   "ask": "ask: how many dots? | say: I want one more row | ask before drawing: how many more dots is that? how many altogether? | draw it | say: now one more column | ask again before drawing | then check with × | answer: {ans} | {chk}",
+   "watch": [
+    {
+     "see": "knows the new amounts before drawing",
+     "means": "may see a row and a column as equal groups",
+     "next": "ask: what if you took a row away again?"
+    },
+    {
+     "see": "adds one dot for a new row or column",
+     "means": "may think of one more, not of one more in line",
+     "next": "draw it and count the new dots only"
+    },
+    {
+     "see": "forgets the corner dot of the new column",
+     "means": "the likely slip: there is one more row now",
+     "next": "run a finger down the new column"
+    },
+    {
+     "see": "counts every dot again",
+     "means": "right and safe",
+     "next": "ask: which dots are new?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "chairs-for-a-show",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 24,
+      "cond": "no row may have more than 5 chairs",
+      "ok": "6 rows of 4, 8 rows of 3, 12 rows of 2 or 24 rows of 1",
+      "only": ""
+     },
+     {
+      "n": 18,
+      "cond": "there is room for only 3 rows",
+      "ok": "3 rows of 6, 2 rows of 9 or 1 row of 18",
+      "only": ""
+     },
+     {
+      "n": 20,
+      "cond": "there must be as many rows as chairs in a row, or one more",
+      "ok": "5 rows of 4",
+      "only": ": the only way"
+     },
+     {
+      "n": 30,
+      "cond": "each row has to have more than 5 and fewer than 10 chairs",
+      "ok": "5 rows of 6",
+      "only": ": the only way"
+     },
+     {
+      "n": 16,
+      "cond": "the block must be as wide as it is deep: as many rows as chairs in a row",
+      "ok": "4 rows of 4",
+      "only": ": the only way"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil",
+   "setup": "say: {n} chairs are to stand in straight rows, the same number in every row, none left over",
+   "ask": "say: but {cond} | ask: how can they stand? draw it, one square for each chair | ask: how do you know that it works? write it with × | then: is there another way, or only this one? | answer: {ok}{only}",
+   "watch": [
+    {
+     "see": "checks both the number and the rule",
+     "means": "may use × to plan",
+     "next": "your child makes a new rule for you"
+    },
+    {
+     "see": "has the right number, but breaks the rule",
+     "means": "may keep only one thing in mind",
+     "next": "read the rule again and point to a row"
+    },
+    {
+     "see": "leaves some over or makes one short row",
+     "means": "may fit the rule and forget the number",
+     "next": "ask: are all rows the same?"
+    },
+    {
+     "see": "writes the number in a row first",
+     "means": "fine | ask what each number counts",
+     "next": "ask: how many rows, how many in a row?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "finding every array for a number": "arrays",
+  "turning the sheet": "arrays-2nd-grade, multiplication-arrays-3rd",
+  "cutting an array": "multiplication-strategies-arrays-3rd"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/media/ibwedpdp/pska-mult-q4.pdf",
+  "https://files.eric.ed.gov/fulltext/EJ1281074.pdf"
+ ],
+ "lines": {
+  "which": "This is about a full array. What does the number tell you?",
+  "which.rows": "rows lie one under another; when you count down one column, you meet each row once",
+  "which.cols": "columns stand side by side; when you count along one row, you meet each column once"
+ }
+}

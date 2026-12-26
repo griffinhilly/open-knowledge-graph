@@ -1,0 +1,968 @@
+{
+ "topic": "sensors-basics",
+ "understand": {
+  "sense": "a sensor notices one thing: light, warmth, sound, a push, movement, distance",
+  "tell": "it turns that into an electrical signal; a number, or yes and no",
+  "think": "the sensor does not decide; a circuit or a computer compares the signal with a rule",
+  "act": "something then acts: a lamp, a motor, a beeper",
+  "chain": "sense, decide, act",
+  "fool": "a sensor can be fooled: a covered light sensor thinks it is night; it knows only the one thing it feels",
+  "phone": "in bright light a phone makes its screen brighter, in the dark dimmer"
+ },
+ "can": {
+  "rule": {
+   "claim": "produce",
+   "does": "compares a reading with a rule"
+  },
+  "sense": {
+   "claim": "recognize",
+   "does": "names what a sensor notices"
+  },
+  "roles": {
+   "claim": "explain",
+   "does": "tells sensing, deciding and acting apart"
+  },
+  "play": {
+   "claim": "explain",
+   "does": "plays sensor, decider and doer"
+  },
+  "invent": {
+   "claim": "transfer",
+   "does": "plans a device with sense, rule and action"
+  }
+ },
+ "errors": {
+  "wrong-side": {
+   "looks": "takes the wrong side of the limit",
+   "suggests": "above and below are easily swapped",
+   "next": "draw a number line with the limit; where does the reading lie?"
+  },
+  "the-edge": {
+   "looks": "takes the limit itself as past the limit",
+   "suggests": "a fine point",
+   "next": "ask: is 65 below 65?"
+  },
+  "mixes-the-senses": {
+   "looks": "takes one thing that is sensed for another",
+   "suggests": "several things change at once",
+   "next": "ask: what is different at that spot, just before it acts?"
+  },
+  "forgets-to-act": {
+   "looks": "leaves out who does the work",
+   "suggests": "the sensor is the new part",
+   "next": "ask: and what moves, lights or rings?"
+  },
+  "sensor-knows-all": {
+   "looks": "thinks a sensor understands the scene",
+   "suggests": "it seems smart",
+   "next": "ask: which single thing does it feel?"
+  },
+  "sensor-decides": {
+   "looks": "thinks the sensor itself decides",
+   "suggests": "the device looks as if it thinks",
+   "next": "ask: who compares it with the rule?"
+  }
+ },
+ "lines": {
+  "rul": "read the rule and the number. does the machine act?",
+  "rul.y": "the number is past the limit of the rule",
+  "rul.n": "the number is not past the limit of the rule",
+  "rul.below": "the rule says below: the number must be smaller than the limit",
+  "rul.above": "the rule says above: the number must be larger than the limit",
+  "rul.edge": "the number is just the limit, neither above nor below it, so nothing happens yet",
+  "fee": "what does the sensor in it notice?",
+  "fee.l": "it reacts to bright and dark, or takes in a picture",
+  "fee.w": "it reacts to how warm something is",
+  "fee.s": "it reacts to loud and quiet, or to a voice",
+  "fee.t": "it reacts when it is pressed, shaken, tilted or loaded",
+  "sda.door": "which part opens it?",
+  "sda.door.why": "the sensor notices you, a circuit decides, the motor acts",
+  "sda.cold": "who compared 60 with the wish of 68?",
+  "sda.cold.why": "feeling and comparing are two jobs",
+  "sda.cover": "what does the lamp do?",
+  "sda.cover.why": "the sensor feels only: dark",
+  "sda.sun": "what does the screen do?",
+  "sda.sun.why": "against bright light a dim screen could not be read",
+  "sda.hall": "what happens?",
+  "sda.hall.why": "it notices warm things that move, not who it is",
+  "sda.where": "what goes wrong?",
+  "sda.where.why": "the sensor feels only the air around itself",
+  "sda.lazy": "what could the builder change?",
+  "sda.lazy.why": "the rule can get smarter, though the sensor stays the same",
+  "sda.order": "which part senses?",
+  "sda.order.why": "the float notices, the pump acts",
+  "sda.eye": "which part is like the sensor?",
+  "sda.eye.why": "eyes notice, the brain decides, hands act",
+  "sda.simple": "does it need a computer?",
+  "sda.simple.why": "the door itself works the switch"
+ },
+ "tasks": [
+  {
+   "id": "does-it-act",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "groups": {
+     "y": "yes, it acts",
+     "n": "no, it waits"
+    },
+    "items": [
+     {
+      "t": "Heater: on below 65 degrees. It reads 60.",
+      "g": "y",
+      "e": {
+       "n": "wrong-side"
+      },
+      "w": "below"
+     },
+     {
+      "t": "Heater: on below 65 degrees. It reads 64.",
+      "g": "y",
+      "e": {
+       "n": "wrong-side"
+      },
+      "w": "below"
+     },
+     {
+      "t": "Fan: on above 78 degrees. It reads 79.",
+      "g": "y",
+      "e": {
+       "n": "wrong-side"
+      },
+      "w": "above"
+     },
+     {
+      "t": "Fan: on above 78 degrees. It reads 85.",
+      "g": "y",
+      "e": {
+       "n": "wrong-side"
+      },
+      "w": "above"
+     },
+     {
+      "t": "Night lamp: on when light is below 20. It reads 5.",
+      "g": "y",
+      "e": {
+       "n": "wrong-side"
+      },
+      "w": "below"
+     },
+     {
+      "t": "Night lamp: on when light is below 20. It reads 18.",
+      "g": "y",
+      "e": {
+       "n": "wrong-side"
+      },
+      "w": "below"
+     },
+     {
+      "t": "Window shade: down when light is above 80. It reads 82.",
+      "g": "y",
+      "e": {
+       "n": "wrong-side"
+      },
+      "w": "above"
+     },
+     {
+      "t": "Window shade: down when light is above 80. It reads 95.",
+      "g": "y",
+      "e": {
+       "n": "wrong-side"
+      },
+      "w": "above"
+     },
+     {
+      "t": "Garden pump: on when dampness is below 30. It reads 10.",
+      "g": "y",
+      "e": {
+       "n": "wrong-side"
+      },
+      "w": "below"
+     },
+     {
+      "t": "Garden pump: on when dampness is below 30. It reads 28.",
+      "g": "y",
+      "e": {
+       "n": "wrong-side"
+      },
+      "w": "below"
+     },
+     {
+      "t": "Alarm: rings when noise is above 90. It reads 93.",
+      "g": "y",
+      "e": {
+       "n": "wrong-side"
+      },
+      "w": "above"
+     },
+     {
+      "t": "Alarm: rings when noise is above 90. It reads 99.",
+      "g": "y",
+      "e": {
+       "n": "wrong-side"
+      },
+      "w": "above"
+     },
+     {
+      "t": "Refrigerator: cools when it is above 38 degrees. It reads 41.",
+      "g": "y",
+      "e": {
+       "n": "wrong-side"
+      },
+      "w": "above"
+     },
+     {
+      "t": "Refrigerator: cools when it is above 38 degrees. It reads 45.",
+      "g": "y",
+      "e": {
+       "n": "wrong-side"
+      },
+      "w": "above"
+     },
+     {
+      "t": "Car beeper: on below 24 inches from a wall. It reads 8.",
+      "g": "y",
+      "e": {
+       "n": "wrong-side"
+      },
+      "w": "below"
+     },
+     {
+      "t": "Car beeper: on below 24 inches from a wall. It reads 20.",
+      "g": "y",
+      "e": {
+       "n": "wrong-side"
+      },
+      "w": "below"
+     },
+     {
+      "t": "Heater: on below 65 degrees. It reads 65.",
+      "g": "n",
+      "e": {
+       "y": "the-edge"
+      },
+      "w": "edge"
+     },
+     {
+      "t": "Heater: on below 65 degrees. It reads 68.",
+      "g": "n",
+      "e": {
+       "y": "wrong-side"
+      },
+      "w": "below"
+     },
+     {
+      "t": "Heater: on below 65 degrees. It reads 71.",
+      "g": "n",
+      "e": {
+       "y": "wrong-side"
+      },
+      "w": "below"
+     },
+     {
+      "t": "Fan: on above 78 degrees. It reads 70.",
+      "g": "n",
+      "e": {
+       "y": "wrong-side"
+      },
+      "w": "above"
+     },
+     {
+      "t": "Fan: on above 78 degrees. It reads 77.",
+      "g": "n",
+      "e": {
+       "y": "wrong-side"
+      },
+      "w": "above"
+     },
+     {
+      "t": "Fan: on above 78 degrees. It reads 78.",
+      "g": "n",
+      "e": {
+       "y": "the-edge"
+      },
+      "w": "edge"
+     },
+     {
+      "t": "Night lamp: on when light is below 20. It reads 20.",
+      "g": "n",
+      "e": {
+       "y": "the-edge"
+      },
+      "w": "edge"
+     },
+     {
+      "t": "Night lamp: on when light is below 20. It reads 25.",
+      "g": "n",
+      "e": {
+       "y": "wrong-side"
+      },
+      "w": "below"
+     },
+     {
+      "t": "Night lamp: on when light is below 20. It reads 60.",
+      "g": "n",
+      "e": {
+       "y": "wrong-side"
+      },
+      "w": "below"
+     },
+     {
+      "t": "Window shade: down when light is above 80. It reads 30.",
+      "g": "n",
+      "e": {
+       "y": "wrong-side"
+      },
+      "w": "above"
+     },
+     {
+      "t": "Window shade: down when light is above 80. It reads 79.",
+      "g": "n",
+      "e": {
+       "y": "wrong-side"
+      },
+      "w": "above"
+     },
+     {
+      "t": "Window shade: down when light is above 80. It reads 80.",
+      "g": "n",
+      "e": {
+       "y": "the-edge"
+      },
+      "w": "edge"
+     },
+     {
+      "t": "Garden pump: on when dampness is below 30. It reads 30.",
+      "g": "n",
+      "e": {
+       "y": "the-edge"
+      },
+      "w": "edge"
+     },
+     {
+      "t": "Garden pump: on when dampness is below 30. It reads 33.",
+      "g": "n",
+      "e": {
+       "y": "wrong-side"
+      },
+      "w": "below"
+     },
+     {
+      "t": "Garden pump: on when dampness is below 30. It reads 50.",
+      "g": "n",
+      "e": {
+       "y": "wrong-side"
+      },
+      "w": "below"
+     },
+     {
+      "t": "Alarm: rings when noise is above 90. It reads 40.",
+      "g": "n",
+      "e": {
+       "y": "wrong-side"
+      },
+      "w": "above"
+     },
+     {
+      "t": "Alarm: rings when noise is above 90. It reads 88.",
+      "g": "n",
+      "e": {
+       "y": "wrong-side"
+      },
+      "w": "above"
+     },
+     {
+      "t": "Alarm: rings when noise is above 90. It reads 90.",
+      "g": "n",
+      "e": {
+       "y": "the-edge"
+      },
+      "w": "edge"
+     },
+     {
+      "t": "Refrigerator: cools when it is above 38 degrees. It reads 34.",
+      "g": "n",
+      "e": {
+       "y": "wrong-side"
+      },
+      "w": "above"
+     },
+     {
+      "t": "Refrigerator: cools when it is above 38 degrees. It reads 37.",
+      "g": "n",
+      "e": {
+       "y": "wrong-side"
+      },
+      "w": "above"
+     },
+     {
+      "t": "Refrigerator: cools when it is above 38 degrees. It reads 38.",
+      "g": "n",
+      "e": {
+       "y": "the-edge"
+      },
+      "w": "edge"
+     },
+     {
+      "t": "Car beeper: on below 24 inches from a wall. It reads 24.",
+      "g": "n",
+      "e": {
+       "y": "the-edge"
+      },
+      "w": "edge"
+     },
+     {
+      "t": "Car beeper: on below 24 inches from a wall. It reads 30.",
+      "g": "n",
+      "e": {
+       "y": "wrong-side"
+      },
+      "w": "below"
+     },
+     {
+      "t": "Car beeper: on below 24 inches from a wall. It reads 60.",
+      "g": "n",
+      "e": {
+       "y": "wrong-side"
+      },
+      "w": "below"
+     }
+    ],
+    "ask": "rul"
+   },
+   "items": 10
+  },
+  {
+   "id": "what-does-it-feel",
+   "can": "sense",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "groups": {
+     "l": "light",
+     "w": "warm or cold",
+     "s": "sound",
+     "t": "a push, a tilt or weight"
+    },
+    "items": [
+     {
+      "t": "A street lamp that comes on at dusk",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-senses",
+       "s": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A phone screen that gets brighter in the sun",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-senses",
+       "s": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "The part of a camera that takes in the picture",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-senses",
+       "s": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A garden lamp that sleeps by day",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-senses",
+       "s": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A scanner that reads black and white stripes",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-senses",
+       "s": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A robot that follows a dark line on the floor",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-senses",
+       "s": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A shade that comes down when it gets very bright",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-senses",
+       "s": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A night lamp that goes off at sunrise",
+      "g": "l",
+      "e": {
+       "w": "mixes-the-senses",
+       "s": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A room heater that stops at 68 degrees",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-senses",
+       "s": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A refrigerator that starts to cool again",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-senses",
+       "s": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "An oven that keeps itself at 350 degrees",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-senses",
+       "s": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A fever thermometer that beeps",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-senses",
+       "s": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A car dash that warns of ice on the road",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-senses",
+       "s": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A hair dryer that shuts off before it burns",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-senses",
+       "s": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "An incubator that keeps eggs cozy",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-senses",
+       "s": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A fish tank heater that turns itself off",
+      "g": "w",
+      "e": {
+       "l": "mixes-the-senses",
+       "s": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A lamp that comes on when you clap",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-senses",
+       "w": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A speaker that wakes up when you call it",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-senses",
+       "w": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A baby monitor that sends the crying on",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-senses",
+       "w": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A toy parrot that repeats what you say",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-senses",
+       "w": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A meter that shows how noisy a room is",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-senses",
+       "w": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A phone that writes down what you say",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-senses",
+       "w": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A tuner that shows whether a string is too low",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-senses",
+       "w": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A robot dog that turns when you whistle",
+      "g": "s",
+      "e": {
+       "l": "mixes-the-senses",
+       "w": "mixes-the-senses",
+       "t": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A phone picture that turns as you turn the phone",
+      "g": "t",
+      "e": {
+       "l": "mixes-the-senses",
+       "w": "mixes-the-senses",
+       "s": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A kitchen scale that shows ounces",
+      "g": "t",
+      "e": {
+       "l": "mixes-the-senses",
+       "w": "mixes-the-senses",
+       "s": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A car that beeps: seat belt! once you sit down",
+      "g": "t",
+      "e": {
+       "l": "mixes-the-senses",
+       "w": "mixes-the-senses",
+       "s": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A game controller that you steer by tilting",
+      "g": "t",
+      "e": {
+       "l": "mixes-the-senses",
+       "w": "mixes-the-senses",
+       "s": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A step counter that feels each step on your wrist",
+      "g": "t",
+      "e": {
+       "l": "mixes-the-senses",
+       "w": "mixes-the-senses",
+       "s": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A robot that turns back after a bump",
+      "g": "t",
+      "e": {
+       "l": "mixes-the-senses",
+       "w": "mixes-the-senses",
+       "s": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A crosswalk button that you press",
+      "g": "t",
+      "e": {
+       "l": "mixes-the-senses",
+       "w": "mixes-the-senses",
+       "s": "mixes-the-senses"
+      }
+     },
+     {
+      "t": "A pinball table that notices when it is tipped",
+      "g": "t",
+      "e": {
+       "l": "mixes-the-senses",
+       "w": "mixes-the-senses",
+       "s": "mixes-the-senses"
+      }
+     }
+    ],
+    "ask": "fee"
+   },
+   "items": 10
+  },
+  {
+   "id": "sense-decide-act",
+   "can": "roles",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "sda",
+    "items": [
+     {
+      "id": "door",
+      "show": "A store door slides open as you walk up.",
+      "a": "A motor",
+      "no": {
+       "The sensor above the door": "forgets-to-act",
+       "The floor under your feet": "sensor-knows-all"
+      }
+     },
+     {
+      "id": "cold",
+      "show": "A thermostat shows 60 degrees. The heater starts.",
+      "a": "The circuit of the thermostat",
+      "no": {
+       "The warm air in the room": "sensor-decides",
+       "The part that feels the warmth": "sensor-decides"
+      }
+     },
+     {
+      "id": "cover",
+      "show": "A hand covers the light sensor of a night lamp at noon.",
+      "a": "It comes on",
+      "no": {
+       "It stays off, for it knows that it is noon": "sensor-knows-all",
+       "It breaks": "sensor-knows-all"
+      }
+     },
+     {
+      "id": "sun",
+      "show": "You carry a phone from a dark room into bright sunshine. The automatic setting is on.",
+      "a": "It gets brighter, to stay readable",
+      "no": {
+       "It gets darker, as there is light enough": "wrong-side",
+       "Nothing, it only feels touch": "mixes-the-senses"
+      }
+     },
+     {
+      "id": "hall",
+      "show": "A hall lamp comes on when something warm moves by. A cat walks past.",
+      "a": "It may well come on for the cat",
+      "no": {
+       "It waits for a person, it knows the difference": "sensor-knows-all",
+       "Nothing, cats are too quiet": "mixes-the-senses"
+      }
+     },
+     {
+      "id": "where",
+      "show": "A heater’s temperature sensor hangs right above the heater.",
+      "a": "It stops while the room is cold",
+      "no": {
+       "It heats the room far too much": "wrong-side",
+       "Nothing, the place does not matter": "sensor-knows-all"
+      }
+     },
+     {
+      "id": "lazy",
+      "show": "A lamp comes on at the first clap, and also when a door slams.",
+      "a": "Wait for two claps in a row",
+      "no": {
+       "Take the sensor away": "forgets-to-act",
+       "Paint the lamp another color": "mixes-the-senses"
+      }
+     },
+     {
+      "id": "order",
+      "show": "Water rises in a cellar. A float tips. A pump starts.",
+      "a": "The float",
+      "no": {
+       "The pump": "forgets-to-act",
+       "The water": "mixes-the-senses"
+      }
+     },
+     {
+      "id": "eye",
+      "show": "Compare it with yourself: you see a ball coming, think, and catch it.",
+      "a": "Your two eyes",
+      "no": {
+       "Your brain": "sensor-decides",
+       "Your hands": "forgets-to-act"
+      }
+     },
+     {
+      "id": "simple",
+      "show": "A lamp in a closet comes on with a small switch in the door frame.",
+      "a": "No, a small switch is enough",
+      "no": {
+       "Yes, nothing works without one": "sensor-decides",
+       "Yes, to know who is there": "sensor-knows-all"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "three-people-one-machine",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "if the voice is louder than a whisper, a flag goes up",
+      "sense": "listens and holds up fingers: 1 for silence to 5 for loud",
+      "test": "whisper, speak, sing, drop a spoon"
+     },
+     {
+      "rule": "if fewer than three books are on the pile, a bell rings",
+      "sense": "counts the books by touch with eyes shut and says the number, nothing else",
+      "test": "take one away, put two on, lay one crosswise"
+     },
+     {
+      "rule": "if the lamp in the room is off, the night light comes on",
+      "sense": "sits with eyes shut and says only: bright or dark, as it seems through the eyelids",
+      "test": "lamp off, lamp on, a hand held in front of the eyes, not touching"
+     }
+    ]
+   },
+   "materials": "paper slips with the rule | something that acts: a paper flag, a spoon and cup as a bell, or a sheet of paper as the night light",
+   "setup": "the rule, written on a slip: {rule} | three jobs: sensor, decider, doer; with two people one takes two of the jobs",
+   "ask": "the sensor: {sense} | only the decider has the slip and compares; only the doer acts | play it: {test} | then try to fool the sensor | ask: who knew the rule? who did the work? what would each one do without the others? | change the rule, not the sensor: what is different now?",
+   "watch": [
+    {
+     "see": "the sensor just says what it feels",
+     "means": "has the point",
+     "next": "ask: could the same sensor serve another machine?"
+    },
+    {
+     "see": "the sensor calls: flag up!",
+     "means": "decides and does not only feel",
+     "next": "say: a sensor knows no rule; what do you feel?"
+    },
+    {
+     "see": "finds a way to fool it",
+     "means": "that is what testers do",
+     "next": "ask: which rule would help against it?"
+    }
+   ],
+   "safety": "nobody covers a face or touches an eye | never look into a lamp; eyes stay shut or look away"
+  },
+  {
+   "id": "invent-a-watchful-thing",
+   "can": "invent",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "trouble": "plants dry out during a trip",
+      "ans": "soil dampness; if below a limit; a pump gives a little water",
+      "fool": "the sensor sits in the one wet corner of the pot"
+     },
+     {
+      "trouble": "the refrigerator door is often left open",
+      "ans": "a small switch or a light sensor inside; if open longer than a minute; it beeps",
+      "fool": "somebody unpacks groceries for five minutes"
+     },
+     {
+      "trouble": "a cat may come in, but the neighbor’s dog may not",
+      "ans": "weight or a tag on the collar; if it is light enough or the right tag; the flap unlocks",
+      "fool": "a very small dog"
+     },
+     {
+      "trouble": "somebody forgets to wash hands",
+      "ans": "a door switch and a tap that notices water; if the door opens with no water before; a picture lights up",
+      "fool": "somebody only turns the tap on"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the trouble: {trouble}",
+   "ask": "your child draws three boxes: sense, decide, act, and fills each with a few words | the rule must hold a number or a clear yes or no | you are the troublemaker and look for a way to fool it: {fool} | ask: is it worse if it acts for nothing, or if it misses one time? | for you, one way: {ans}",
+   "watch": [
+    {
+     "see": "writes a rule with a limit",
+     "means": "can be built like that",
+     "next": "ask: how did you choose the number? how would you test it?"
+    },
+    {
+     "see": "writes: it knows when ...",
+     "means": "sounds like a person",
+     "next": "ask: what does it feel, at that very moment?"
+    },
+    {
+     "see": "adds a camera for all of it",
+     "means": "a camera sees much, and people do not like to be filmed",
+     "next": "ask: is there something simpler that does not watch people?"
+    }
+   ],
+   "safety": "planning only, nothing is wired | real smoke and carbon monoxide alarms are never tested or covered in play"
+  }
+ ],
+ "left_out": {
+  "wiring a light sensor or a tilt switch": "live circuits; old tilt switches may hold mercury; the role play shows the same idea",
+  "smoke alarms as an experiment": "they are for real alarms"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sensor",
+  "https://en.wikipedia.org/wiki/Photoresistor",
+  "https://www.howtogeek.com/773303/how-does-auto-brightness-work-on-a-phone-or-laptop/ (summary only)"
+ ]
+}

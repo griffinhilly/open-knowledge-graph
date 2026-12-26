@@ -26,60 +26,78 @@ status: validated
 # Multiplication Word Problems
 
 ## Core Idea
-Multiplication word problems describe equal-groups situations: a number of groups, each with the same size. Students identify the number of groups and the group size, write the multiplication equation, and solve. Both equal-groups and comparison situations (3 times as many) appear at this level.
+Times stories come in two kinds. One kind has equal groups, such as 6 bags with 8 apples in each: 6 × 8 = 48. The other kind says times as many: if Ana has 6 cards and Ben has 4 times as many, Ben has 4 × 6 = 24, which is not the same as 4 more. Read who has more, because sometimes you must divide.
 
 ## How It's Best Learned
-Teach students to identify the two factors from a word problem: 'how many groups?' and 'how many in each group?' Drawing an array or grouping diagram before writing the equation builds comprehension.
+1. Draw equal groups, such as 3 bags with 5 dots in each. Write 3 × 5 = 15.
+2. Draw a line 2 inches long. Then draw one 3 times as long and one 3 inches longer. Compare them.
+3. For times as many, draw boxes: one box for Ana and four boxes like it for Ben.
+4. Put the number you know into the picture. Is it one box, or all the boxes?
+5. Ask three questions about one picture. How many has Ben? How many more? How many together?
+
+If you are stuck, ask who has more. Draw that person the longer bar.
 
 ## Common Misconceptions
-- Students confuse the number of groups with the group size, especially in comparison problems.
-- They may try to add repeatedly rather than multiply, not yet trusting multiplication as the efficient operation.
+- You may think that 4 times as many means 4 more. With 6 cards, 4 more is 10, but 4 times as many is 24.
+- You may think that the words times as many always mean multiply. Ana has 12, and that is 3 times as many as Ben has. So Ben has 12 ÷ 3 = 4.
+- You may think that for 6 bags with 8 apples in each you may add 6 + 8 = 14. That puts bags and apples together. It is 6 × 8 = 48.
+- You may think that the picture is for little ones. It shows which number is one group and which is all.
 
 ## Questions
 
 ```yaml
-- question: "'Mia has 4 times as many stickers as Tomás. Tomás has 6 stickers. How many stickers does Mia have?' A student writes 4 + 6 = 10. What is the error?"
+- question: "Tom has 6 stickers. Mia has 4 times as many. How many has Mia?"
   type: multiple-choice
   options:
-    - "The student added correctly but should then multiply the result by 4"
-    - "'4 times as many' signals a multiplicative comparison — the answer is 4 × 6 = 24, not an addition"
-    - "The student forgot to include Mia's stickers in the total"
-    - "'Times as many' means divide, so the answer should be 6 ÷ 4"
+    - "10"
+    - "24"
+    - "2"
+    - "64"
   answer: 1
-  explanation: "'Times as many' signals that one quantity is a multiple of another — it is a comparison using multiplication. Mia's amount equals Tomás's amount taken 4 times: 4 × 6 = 24. Adding 4 and 6 treats 'times' as if it meant 'more,' which confuses additive comparison ('4 more than') with multiplicative comparison ('4 times as many'). These are different operations with very different results."
+  explanation: "Mia has four groups of 6: 4 × 6 = 24. 10 would be 4 more."
 
-- question: "'There are 8 rows of chairs with 7 chairs in each row.' Which setup correctly identifies the two factors?"
+- question: "Ana has 12 shells. That is 3 times as many as Ben has. How many has Ben?"
   type: multiple-choice
   options:
-    - "8 is the group size and 7 is the number of groups"
-    - "7 is the total and 8 tells you how many to add"
-    - "8 is the number of groups and 7 is the group size"
-    - "This is a comparison problem, not an equal-groups problem"
-  answer: 2
-  explanation: "The 'rows' are the groups (8 of them), and the chairs in each row are the group size (7 each). Number of groups × group size = total: 8 × 7 = 56. Option A reverses the roles, which doesn't change the product here (multiplication is commutative) but reflects faulty understanding of the structure — understanding the structure matters especially for multi-step problems and division."
+    - "36"
+    - "15"
+    - "9"
+    - "4"
+  answer: 3
+  explanation: "Ana has more. 12 is three equal parts, and Ben has one of them: 12 ÷ 3 = 4."
 
-- question: "Drawing a picture of equal groups before writing an equation can help you correctly identify which number is the group size and which is the number of groups."
+- question: "A drawing of equal groups shows you which number counts the groups and which tells how many are in each."
   type: true-false
   answer: true
-  explanation: "Diagrams externalize the structure of the problem. Drawing 6 circles (groups) with 8 dots in each (group size) makes the multiplication structure visible before any numbers are written. This prevents the common error of confusing the two factors, especially in problems where the wording is ambiguous."
+  explanation: "Draw 6 rings with 8 dots in each. The rings show the number of groups, 6. The dots in one ring show the size, 8."
 
-- question: "'Jaylen collected 3 times as many rocks as Priya' means Jaylen collected 3 more rocks than Priya."
+- question: "Jay has 3 times as many rocks as Pia. So Jay has 3 more rocks than Pia."
   type: true-false
   answer: false
-  explanation: "'3 times as many' is multiplicative: if Priya has 7 rocks, Jaylen has 3 × 7 = 21. '3 more than' is additive: Jaylen would have 7 + 3 = 10. These are entirely different relationships. 'Times as many' always signals multiplication, never addition."
+  explanation: "If Pia has 7, Jay has 3 × 7 = 21. That is 14 more, not 3 more."
 
-- question: "What is the difference between an equal-groups multiplication problem and a comparison multiplication problem? Give one signal phrase that helps identify each type."
+- question: "Make up a story with 5 times as many and answer it."
   type: short-answer
-  answer: "An equal-groups problem describes several collections each containing the same number of items — the multiplication structure is explicit (e.g., '6 bags with 8 apples each'). A comparison problem states that one quantity is a multiple of another without describing physical groups (e.g., '4 times as many'). Signal phrases for equal groups include 'each,' 'per,' 'groups of,' and 'rows of.' Signal phrases for comparison include 'times as many' and 'times as much.'"
-  explanation: "Recognizing the problem type before writing an equation is the central skill. Both types call for multiplication, but students who only recognize equal-groups situations will miss comparison problems — or incorrectly add when they see 'times.'"
+  answer: "For example: a puppy weighs 4 pounds and its mother weighs 5 times as much: 5 × 4 = 20 pounds."
+  explanation: "The smaller amount is one part. The larger one is five parts like it."
 ```
 
 ## Explainer
 
-You know your multiplication facts and you understand equal groups — now word problems ask you to recognize those situations when they're hiding inside a story. The core skill is pulling two pieces of information out of a problem: **how many groups** and **how many in each group**. Once you have those two numbers, you multiply them to get the total.
+The first kind of times story has equal groups. There are 6 baskets with 8 apples in each. That is 6 × 8 = 48 apples.
 
-"There are 6 baskets. Each basket holds 8 apples. How many apples are there in all?" Six groups, eight per group: 6 × 8 = 48. The signal phrases here are "each" (telling you the group size) and "in all" (asking for the total). Other signals for multiplication include "per," "every," "groups of," and "rows of." When you see these, the story is almost always describing equal groups.
+The second kind compares two amounts. Ana has 6 cards, and Ben has 4 times as many. Think of Ana's cards as one box. Ben has four such boxes: 4 × 6 = 24.
 
-The second type of multiplication word problem is a **comparison**. "Jaylen has 3 times as many cards as Sofia. Sofia has 7 cards. How many does Jaylen have?" No groups are described — instead, one quantity is a multiple of another. "3 times as many" means Jaylen's amount equals Sofia's amount taken three times: 3 × 7 = 21. Comparison problems are trickier because they don't look like equal groups at first. The phrase "times as many" or "times as much" is the signal.
+Is it more, or is it times? If Ben has 4 more than Ana, he has 6 + 4 = 10.
 
-When a problem is confusing, draw the situation before writing an equation. For equal groups, draw circles (groups) with dots inside (items). For comparison problems, draw two bars — a short one for the smaller quantity and a longer one for the larger. The drawing forces you to identify which number is the group size and which is the number of groups — and once you see it, the equation almost writes itself.
+Now read two stories that sound almost the same.
+
+Ana has 12 shells. That is 3 more than Ben has. Who has more? Ana does. So take away: 12 − 3 = 9. Ben has 9 shells.
+
+Now change a few words. Ana has 12 shells, and that is 3 times as many as Ben has. Ana still has more. Her 12 shells fill three boxes, and Ben has one box: 12 ÷ 3 = 4. Ben has 4 shells.
+
+So no single word tells you the sign. A picture does.
+
+One picture can answer more questions. Say Ana has 6 and Ben has 24. Ben has 18 more than Ana. Together they have 30.
+
+At the end, check your answer. Does the person who should have more really have more?

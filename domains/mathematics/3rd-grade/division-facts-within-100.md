@@ -31,62 +31,81 @@ status: validated
 # Division Facts Within 100
 
 ## Core Idea
-Division facts (24 ÷ 6 = 4) arise from multiplication facts (6 × 4 = 24). Fluency with division facts within 100 mirrors fluency with multiplication: students retrieve quotients quickly and understand division as the inverse of multiplication.
+Every times fact gives you division facts, so 6 × 4 = 24 tells you that 24 ÷ 6 = 4. To find 56 ÷ 8, ask yourself: 8 times what is 56? You also need to know that 0 ÷ 8 is 0, 8 ÷ 8 is 1 and 8 ÷ 1 is 8, while 8 ÷ 0 has no answer. With practice the answers come quickly.
 
 ## How It's Best Learned
-Work through one table at a time, such as the 7s. For each fact the learner knows, like 7 × 8 = 56, they say both division facts aloud: 56 ÷ 7 = 8 and 56 ÷ 8 = 7. Then mix those division facts with the multiplication facts in short, quick rounds. Keep any slow facts in a small pile to start the next session.
+1. Take one table, such as the 7s. Say a times fact and both of its divisions: 7 × 8 = 56, 56 ÷ 7 = 8, 56 ÷ 8 = 7.
+2. Cover the answer and ask yourself: 7 times what is 56?
+3. Put the slow ones on small cards.
+4. Use a fact you know. 70 ÷ 7 = 10, so 63 ÷ 7 is one group less, which is 9.
+5. Before you work them out, compare 48 ÷ 4 and 48 ÷ 8.
+6. Mix the tables.
+
+If you are stuck, go to the nearest fact you know and count the groups from there.
+
+A few minutes each day are better than one long time.
 
 ## Common Misconceptions
-- To solve 56 ÷ 8, you count up by 8s until you reach 56. (That works but is slow. Fluency means asking "8 times what is 56?" and recalling 8 × 7 = 56.)
-- Dividing by a bigger number gives a bigger answer. (Dividing the same total by a bigger number gives a smaller answer: 24 ÷ 3 = 8, but 24 ÷ 6 = 4.)
-- A number divided by itself is 0. (A number other than 0 divided by itself is 1, as in 9 ÷ 9 = 1, because 9 × 1 = 9.)
-- Dividing by 1 gives 1. (Dividing by 1 leaves the number unchanged: 8 ÷ 1 = 8, because 1 × 8 = 8.)
+- You may think that counting up by 8s is wrong. It works, but it is slow. Ask yourself: 8 times what is 56?
+- You may think that dividing by a bigger number gives a bigger answer. 24 ÷ 3 = 8, but 24 ÷ 6 = 4. With more people there is less for each.
+- You may think that 9 ÷ 9 is 0. It is 1, because 9 × 1 = 9.
+- You may think that 8 ÷ 1 is 1. It is 8, because 1 × 8 = 8.
+- You may think that 8 ÷ 0 is 0. It has no answer, because no number times 0 gives 8. But 0 ÷ 8 is 0.
 
 ## Questions
 
 ```yaml
-- question: "A student sees 56 ÷ 8 = ? on a test. Which thinking strategy gets the answer fastest?"
+- question: "You forgot 63 ÷ 7, but you know 70 ÷ 7 = 10. What helps?"
   type: multiple-choice
   options:
-    - "Count upward from 8, adding 8 each time, until reaching 56 and keeping track of how many steps"
-    - "Subtract 8 from 56 repeatedly, counting each subtraction until reaching 0"
-    - "Ask: '8 times what equals 56?' and recall the multiplication fact"
-    - "Guess a number, multiply it by 8, and adjust until the product is 56"
-  answer: 2
-  explanation: "The fastest strategy is to reframe the division as a missing-factor multiplication question: '8 × ? = 56.' Because students have already memorized multiplication facts, the answer (7) pops out immediately from recall. Options A and B both work eventually but are slow and error-prone — they treat division as a process of repeated counting or subtraction rather than leveraging the multiplication facts already stored in memory. The inverse-operation insight is what makes fluency possible."
+    - "63 is 7 less, so the answer is 10 − 7"
+    - "63 is one 7 less, so it is 10 − 1"
+    - "63 is 7 less, so the answer is 10 + 1"
+  answer: 1
+  explanation: "The answer counts sevens. One seven less makes 9, and 7 × 9 = 63."
 
-- question: "What does it mean to say that multiplication and division are inverse operations?"
+- question: "Which of these has no answer?"
   type: multiple-choice
   options:
-    - "They use opposite symbols (× vs ÷)"
-    - "Division is always harder than multiplication"
-    - "Each operation undoes the other — dividing reverses multiplying and vice versa"
-    - "Multiplication goes left to right; division goes right to left"
+    - "0 ÷ 6"
+    - "6 ÷ 6"
+    - "6 ÷ 0"
+    - "6 ÷ 1"
   answer: 2
-  explanation: "Inverse operations are operations that undo each other. If 6 × 4 = 24, then dividing 24 by 6 brings you back to 4 — division undoes the multiplication. This is not about symbols or difficulty; it is about the mathematical relationship. The consequence is that every multiplication fact contains two division facts: from 6 × 4 = 24, you immediately know 24 ÷ 6 = 4 and 24 ÷ 4 = 6. One fact learned, three facts known."
+  explanation: "6 ÷ 0 would ask: 0 times what is 6? No number does that. The others are 0, 1 and 6."
 
-- question: "Knowing that 7 × 9 = 63 means you automatically know that 63 ÷ 7 = 9 and 63 ÷ 9 = 7."
+- question: "If you know 7 × 9 = 63, you also know 63 ÷ 7 = 9 and 63 ÷ 9 = 7."
   type: true-false
   answer: true
-  explanation: "The three facts 7 × 9 = 63, 63 ÷ 7 = 9, and 63 ÷ 9 = 7 form a fact family — they all express the same numerical relationship, just from different angles. Multiplication and division are inverse operations, so a single multiplication fact gives you both related division facts for free. This is why division fluency does not require a completely separate memorization effort."
+  explanation: "The numbers 7, 9 and 63 belong together. 7 times what is 63? It is 9. And 9 times what is 63? It is 7."
 
-- question: "To become fluent at division facts, students need to memorize a largely separate set of division facts from their multiplication facts."
+- question: "To learn 48 ÷ 6 you must learn something quite new, even if you know 6 × 8 = 48."
   type: true-false
   answer: false
-  explanation: "Division facts are not a separate set — they are multiplication facts read backwards. If you know all the multiplication facts through 9 × 9, you already have access to every division fact within 100. The key skill is recognizing that 24 ÷ 6 = ? is the same question as 6 × ? = 24. Fluency comes from practicing this reframing quickly, not from memorizing a second set of facts."
+  explanation: "6 × 8 = 48 tells you 48 ÷ 6 = 8 and 48 ÷ 8 = 6. You only read the fact the other way."
 
-- question: "Explain how to use a multiplication fact to solve a division fact. Use 48 ÷ 6 as your example."
+- question: "How can a times fact help you with 48 ÷ 6?"
   type: short-answer
-  answer: "Rewrite the division as a missing-factor multiplication: '6 × ? = 48.' Recall from multiplication facts that 6 × 8 = 48. Therefore 48 ÷ 6 = 8."
-  explanation: "The strategy of converting division to a missing-factor multiplication question is the engine of division fluency. Because your brain has multiplication facts stored and retrievable, framing division as 'what times the divisor equals the dividend?' lets you use that stored knowledge directly. Students who try to 'do' division from scratch are doing much more work than necessary."
+  answer: "I ask: 6 times what is 48? I know 6 × 8 = 48, so 48 ÷ 6 = 8."
+  explanation: "You look for the missing number in a times fact. It works for 56 ÷ 8, too: 8 × 7 = 56, so the answer is 7."
 ```
 
 ## Explainer
 
-You already know your multiplication facts through 9 × 9. Division facts are not a separate set of things to memorize — they are the *same* facts read backwards. When you know that 6 × 4 = 24, you automatically know that 24 ÷ 6 = 4 and 24 ÷ 4 = 6. These three facts form part of a **fact family**, and multiplication and division are two sides of the same relationship.
+You know more division facts than you think.
 
-The key shift in thinking is learning to read a division problem as a missing-factor question. When you see 24 ÷ 6 = ?, do not think "how many times does 6 go into 24?" in an abstract way — instead ask yourself: "6 times *what* equals 24?" Because you already know 6 × 4 = 24, the answer pops out immediately: 4. This strategy turns every division fact into a multiplication recall task, which your brain is already trained for.
+The times fact 6 × 4 = 24 holds two of them: 24 ÷ 6 = 4 and 24 ÷ 4 = 6.
 
-Fluency with these facts means retrieving the answer in seconds without counting or repeated subtraction. The path to fluency is the same as with multiplication: practice retrieving the facts across many short sessions rather than grinding through them all at once. Mixing multiplication and division in the same practice session (e.g., "6 × 4 = ?, 24 ÷ 6 = ?, 24 ÷ 4 = ?") reinforces the family structure and speeds up recall in both directions.
+So when you see 56 ÷ 8, read it as a question: 8 times what is 56? The answer is 7.
 
-Mastering division facts within 100 directly unlocks the next level of work. When you later divide a two-digit number by a one-digit number (e.g., 84 ÷ 7), the process leans on your immediate recall of facts like 7 × 12 = 84. If that recall is slow, multi-digit division becomes laborious. Fluency here is not just a goal in itself — it is the engine that makes harder division work feel manageable.
+What if you have forgotten one? Start near it. You may know that 40 ÷ 8 = 5. From 40 to 56 is 16, which is two more eights. So 56 ÷ 8 = 7.
+
+Try 72 ÷ 9 the same way. You know 90 ÷ 9 = 10. Since 72 is two nines less, the answer is 8.
+
+Now look at 48 ÷ 4 = 12 and 48 ÷ 8 = 6. Twice as many groups means half as much in each.
+
+There are four special cases. A number divided by itself is 1, though this does not work for 0. A number divided by 1 stays as it is. 0 divided by 7 is 0, because there is nothing to share and nobody gets anything.
+
+The last case is dividing by 0, which has no answer. 7 ÷ 0 would ask: 0 times what is 7? But 0 times anything is 0.
+
+When you practice, mix the easy facts and the slow ones. A slow right answer is better than a quick guess.

@@ -1,0 +1,669 @@
+{
+ "topic": "arithmetic-patterns-3rd",
+ "understand": {
+  "kinds": "some rows add the same number each time, some multiply by the same number each time, some do neither",
+  "test": "two numbers never settle the rule: test it on every step",
+  "growth": "a times rule soon runs far ahead of an adding rule with the same start",
+  "table": "rows of the times table belong together: the 2s row plus the 3s row gives the 5s row, since 2 groups and 3 groups are 5 groups"
+ },
+ "can": {
+  "gap": {
+   "claim": "produce",
+   "does": "finds the missing number in a row that adds, takes away or doubles"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells an adding rule from a times rule and from neither"
+  },
+  "race": {
+   "claim": "explain",
+   "does": "says why the times row runs ahead"
+  },
+  "rows": {
+   "claim": "explain",
+   "does": "finds a pattern in the times table and shows with dots why it holds"
+  }
+ },
+ "errors": {
+  "counts-on-by-one": {
+   "looks": "writes the next counting number",
+   "suggests": "may not look for the step",
+   "next": "ask: how do you get from one number to the next?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "goes up in a row that goes down, or the other way",
+   "suggests": "may read the row from the wrong end",
+   "next": "read the row aloud: does it grow or shrink?"
+  },
+  "adds-the-first-step-again": {
+   "looks": "adds the first jump again in a row that doubles",
+   "suggests": "may look at the first two numbers only",
+   "next": "write each jump under the row: are they all alike?"
+  },
+  "gives-the-step": {
+   "looks": "writes the size of the jump",
+   "suggests": "may stop before using it",
+   "next": "ask: and where does that jump land?"
+  },
+  "looks-at-the-first-pair": {
+   "looks": "decides after the first two numbers",
+   "suggests": "may not test the rule on the next step",
+   "next": "write the jump under each step; then try times"
+  },
+  "misses-the-rule": {
+   "looks": "says there is no such rule, though one works all along",
+   "suggests": "may try only one kind of rule",
+   "next": "test both: the same number added? the same number times?"
+  }
+ },
+ "lines": {
+  "kind": "one rule must fit every step; which kind is it?",
+  "kind.plus": "every jump is the same size",
+  "kind.times": "every number is the one before it times the same number",
+  "kind.no": "the jumps differ, and no one times number fits every step",
+  "kind.p2-6": "each jump is 4; times 3 would give 18 after 6",
+  "kind.t2-6": "each number is the one before times 3; the jumps are 4, 12, 36, not the same",
+  "kind.n2-6": "the jumps are 4, 6, 8, so not the same; 2 × 3 = 6, but 6 × 3 = 18, not 12",
+  "kind.p3-6": "each jump is 3; times 2 would give 12 after 6",
+  "kind.t3-6": "each number is the one before times 2; the jumps are 3, 6, 12, not the same",
+  "kind.n3-6": "the jumps are 3, 4, 5, so not the same; 3 × 2 = 6, but 6 × 2 = 12, not 10",
+  "kind.p1-4": "each jump is 3; times 4 would give 16 after 4",
+  "kind.t1-4": "each number is the one before times 4; the jumps are 3, 12, 48, not the same",
+  "kind.n1-4": "the jumps are 3, 5, 7, so not the same; 1 × 4 = 4, but 4 × 4 = 16, not 9",
+  "kind.p5-10": "each jump is 5; times 2 would give 20 after 10",
+  "kind.t5-10": "each number is the one before times 2; the jumps are 5, 10, 20, not the same",
+  "kind.n5-10": "the jumps are 5, 6, 7, so not the same; 5 × 2 = 10, but 10 × 2 = 20, not 16",
+  "kind.p1-3": "each jump is 2; times 3 would give 9 after 3",
+  "kind.t1-3": "each number is the one before times 3; the jumps are 2, 6, 18, not the same",
+  "kind.n1-3": "the jumps are 2, 3, 4, so not the same; 1 × 3 = 3, but 3 × 3 = 9, not 6",
+  "kind.p2-8": "each jump is 6; times 4 would give 32 after 8",
+  "kind.t2-8": "each number is the one before times 4; the jumps are 6, 24, 96, not the same",
+  "kind.n2-8": "the jumps are 6, 2, 6, so not the same; 2 × 4 = 8, but 8 × 4 = 32, not 10",
+  "kind.p1-5": "each jump is 4; times 5 would give 25 after 5",
+  "kind.t1-5": "each number is the one before times 5; the jumps are 4, 20, 100, not the same",
+  "kind.n1-5": "the jumps are 4, 1, 4, so not the same; 1 × 5 = 5, but 5 × 5 = 25, not 6",
+  "kind.p4-12": "each jump is 8; times 3 would give 36 after 12",
+  "kind.t4-12": "each number is the one before times 3; the jumps are 8, 24, 72, not the same",
+  "kind.n4-12": "the jumps are 8, 3, 8, so not the same; 4 × 3 = 12, but 12 × 3 = 36, not 15",
+  "kind.p2-10": "each jump is 8; times 5 would give 50 after 10",
+  "kind.t2-10": "each number is the one before times 5; the jumps are 8, 40, 200, not the same",
+  "kind.n2-10": "the jumps are 8, 3, 8, so not the same; 2 × 5 = 10, but 10 × 5 = 50, not 13",
+  "kind.p7-14": "each jump is 7; times 2 would give 28 after 14",
+  "kind.t7-14": "each number is the one before times 2; the jumps are 7, 14, 28, not the same",
+  "kind.n7-14": "the jumps are 7, 2, 7, so not the same; 7 × 2 = 14, but 14 × 2 = 28, not 16",
+  "kind.p10-20": "each jump is 10; times 2 would give 40 after 20",
+  "kind.t10-20": "each number is the one before times 2; the jumps are 10, 20, 40, not the same",
+  "kind.n10-20": "the jumps are 10, 5, 10, so not the same; 10 × 2 = 20, but 20 × 2 = 40, not 25",
+  "kind.p3-9": "each jump is 6; times 3 would give 27 after 9",
+  "kind.t3-9": "each number is the one before times 3; the jumps are 6, 18, 54, not the same",
+  "kind.n3-9": "the jumps are 6, 3, 6, so not the same; 3 × 3 = 9, but 9 × 3 = 27, not 12",
+  "kind.p6-12": "each jump is 6; times 2 would give 24 after 12",
+  "kind.t6-12": "each number is the one before times 2; the jumps are 6, 12, 24, not the same",
+  "kind.n6-12": "the jumps are 6, 8, 10, so not the same; 6 × 2 = 12, but 12 × 2 = 24, not 20",
+  "kind.p1-2": "each jump is 1; times 2 would give 4 after 2",
+  "kind.t1-2": "each number is the one before times 2; the jumps are 1, 2, 4, not the same",
+  "kind.n1-2": "the jumps are 1, 2, 3, so not the same; 1 × 2 = 2, but 2 × 2 = 4 and then 4 × 2 = 8, not 7"
+ },
+ "tasks": [
+  {
+   "id": "fill-the-gap",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "numberRule",
+   "params": {
+    "kinds": [
+     "add",
+     "take",
+     "double"
+    ],
+    "step": [
+     3,
+     9
+    ],
+    "max": 200,
+    "missing": true
+   },
+   "items": 8
+  },
+  {
+   "id": "plus-times-or-neither",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "plus": "the same number is added",
+     "times": "the same number is multiplied",
+     "no": "neither of the two"
+    },
+    "items": [
+     {
+      "t": "2, 6, 10, 14",
+      "g": "plus",
+      "e": {
+       "times": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "p2-6"
+     },
+     {
+      "t": "2, 6, 18, 54",
+      "g": "times",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "t2-6"
+     },
+     {
+      "t": "2, 6, 12, 20",
+      "g": "no",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "times": "looks-at-the-first-pair"
+      },
+      "w": "n2-6"
+     },
+     {
+      "t": "3, 6, 9, 12",
+      "g": "plus",
+      "e": {
+       "times": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "p3-6"
+     },
+     {
+      "t": "3, 6, 12, 24",
+      "g": "times",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "t3-6"
+     },
+     {
+      "t": "3, 6, 10, 15",
+      "g": "no",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "times": "looks-at-the-first-pair"
+      },
+      "w": "n3-6"
+     },
+     {
+      "t": "1, 4, 7, 10",
+      "g": "plus",
+      "e": {
+       "times": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "p1-4"
+     },
+     {
+      "t": "1, 4, 16, 64",
+      "g": "times",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "t1-4"
+     },
+     {
+      "t": "1, 4, 9, 16",
+      "g": "no",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "times": "looks-at-the-first-pair"
+      },
+      "w": "n1-4"
+     },
+     {
+      "t": "5, 10, 15, 20",
+      "g": "plus",
+      "e": {
+       "times": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "p5-10"
+     },
+     {
+      "t": "5, 10, 20, 40",
+      "g": "times",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "t5-10"
+     },
+     {
+      "t": "5, 10, 16, 23",
+      "g": "no",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "times": "looks-at-the-first-pair"
+      },
+      "w": "n5-10"
+     },
+     {
+      "t": "1, 3, 5, 7",
+      "g": "plus",
+      "e": {
+       "times": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "p1-3"
+     },
+     {
+      "t": "1, 3, 9, 27",
+      "g": "times",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "t1-3"
+     },
+     {
+      "t": "1, 3, 6, 10",
+      "g": "no",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "times": "looks-at-the-first-pair"
+      },
+      "w": "n1-3"
+     },
+     {
+      "t": "2, 8, 14, 20",
+      "g": "plus",
+      "e": {
+       "times": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "p2-8"
+     },
+     {
+      "t": "2, 8, 32, 128",
+      "g": "times",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "t2-8"
+     },
+     {
+      "t": "2, 8, 10, 16",
+      "g": "no",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "times": "looks-at-the-first-pair"
+      },
+      "w": "n2-8"
+     },
+     {
+      "t": "1, 5, 9, 13",
+      "g": "plus",
+      "e": {
+       "times": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "p1-5"
+     },
+     {
+      "t": "1, 5, 25, 125",
+      "g": "times",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "t1-5"
+     },
+     {
+      "t": "1, 5, 6, 10",
+      "g": "no",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "times": "looks-at-the-first-pair"
+      },
+      "w": "n1-5"
+     },
+     {
+      "t": "4, 12, 20, 28",
+      "g": "plus",
+      "e": {
+       "times": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "p4-12"
+     },
+     {
+      "t": "4, 12, 36, 108",
+      "g": "times",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "t4-12"
+     },
+     {
+      "t": "4, 12, 15, 23",
+      "g": "no",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "times": "looks-at-the-first-pair"
+      },
+      "w": "n4-12"
+     },
+     {
+      "t": "2, 10, 18, 26",
+      "g": "plus",
+      "e": {
+       "times": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "p2-10"
+     },
+     {
+      "t": "2, 10, 50, 250",
+      "g": "times",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "t2-10"
+     },
+     {
+      "t": "2, 10, 13, 21",
+      "g": "no",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "times": "looks-at-the-first-pair"
+      },
+      "w": "n2-10"
+     },
+     {
+      "t": "7, 14, 21, 28",
+      "g": "plus",
+      "e": {
+       "times": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "p7-14"
+     },
+     {
+      "t": "7, 14, 28, 56",
+      "g": "times",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "t7-14"
+     },
+     {
+      "t": "7, 14, 16, 23",
+      "g": "no",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "times": "looks-at-the-first-pair"
+      },
+      "w": "n7-14"
+     },
+     {
+      "t": "10, 20, 30, 40",
+      "g": "plus",
+      "e": {
+       "times": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "p10-20"
+     },
+     {
+      "t": "10, 20, 40, 80",
+      "g": "times",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "t10-20"
+     },
+     {
+      "t": "10, 20, 25, 35",
+      "g": "no",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "times": "looks-at-the-first-pair"
+      },
+      "w": "n10-20"
+     },
+     {
+      "t": "3, 9, 15, 21",
+      "g": "plus",
+      "e": {
+       "times": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "p3-9"
+     },
+     {
+      "t": "3, 9, 27, 81",
+      "g": "times",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "t3-9"
+     },
+     {
+      "t": "3, 9, 12, 18",
+      "g": "no",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "times": "looks-at-the-first-pair"
+      },
+      "w": "n3-9"
+     },
+     {
+      "t": "6, 12, 18, 24",
+      "g": "plus",
+      "e": {
+       "times": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "p6-12"
+     },
+     {
+      "t": "6, 12, 24, 48",
+      "g": "times",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "t6-12"
+     },
+     {
+      "t": "6, 12, 20, 30",
+      "g": "no",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "times": "looks-at-the-first-pair"
+      },
+      "w": "n6-12"
+     },
+     {
+      "t": "1, 2, 3, 4",
+      "g": "plus",
+      "e": {
+       "times": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "p1-2"
+     },
+     {
+      "t": "1, 2, 4, 8",
+      "g": "times",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "no": "misses-the-rule"
+      },
+      "w": "t1-2"
+     },
+     {
+      "t": "1, 2, 4, 7",
+      "g": "no",
+      "e": {
+       "plus": "looks-at-the-first-pair",
+       "times": "looks-at-the-first-pair"
+      },
+      "w": "n1-2"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "same-start-two-rules",
+   "can": "race",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 3,
+      "b": 6,
+      "s": 3,
+      "k": 2,
+      "x": "3, 6, 9, 12, 15, 18",
+      "y": "3, 6, 12, 24, 48, 96",
+      "d": 78
+     },
+     {
+      "a": 2,
+      "b": 6,
+      "s": 4,
+      "k": 3,
+      "x": "2, 6, 10, 14, 18, 22",
+      "y": "2, 6, 18, 54, 162, 486",
+      "d": 464
+     },
+     {
+      "a": 5,
+      "b": 10,
+      "s": 5,
+      "k": 2,
+      "x": "5, 10, 15, 20, 25, 30",
+      "y": "5, 10, 20, 40, 80, 160",
+      "d": 130
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write two rows, one under the other; both begin {a}, {b}",
+   "ask": "say: the top row adds {s} each time; the bottom row multiplies by {k} each time | ask before any writing: which one will be ahead at the 6th number? by a little or by a lot? | your child writes six numbers in each | ask: why does the bottom row run away? | answer: top {x} | bottom {y} | the bottom one is {d} ahead at the 6th number | its jumps grow, because each jump depends on a bigger number",
+   "watch": [
+    {
+     "see": "expects them to stay close",
+     "means": "may think of both rules as adding",
+     "next": "write the jumps under each row and compare them"
+    },
+    {
+     "see": "says the jumps in the bottom row get bigger",
+     "means": "may see what a times rule does",
+     "next": "ask: how big will the next jump be?"
+    },
+    {
+     "see": "adds {s} in the bottom row too",
+     "means": "may go by the first two numbers",
+     "next": "say the rule aloud before each step: times {k}"
+    },
+    {
+     "see": "has the right rule and one slip in the reckoning",
+     "means": "the rule is there; a fact slipped",
+     "next": "check that one step together"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-up-one-down",
+   "can": "rows",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": 5,
+      "q": 25,
+      "a": 6,
+      "b": 4,
+      "p": 24
+     },
+     {
+      "s": 7,
+      "q": 49,
+      "a": 8,
+      "b": 6,
+      "p": 48
+     },
+     {
+      "s": 4,
+      "q": 16,
+      "a": 5,
+      "b": 3,
+      "p": 15
+     },
+     {
+      "s": 8,
+      "q": 64,
+      "a": 9,
+      "b": 7,
+      "p": 63
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {s} × {s} = {q} and below it {a} × {b} = ?",
+   "ask": "say: one number went up by one, the other went down by one; guess first: is the result more, less or the same? | your child works it out | then the same with 6 × 6 and with 10 × 10 | ask: what do you see each time? | draw it: {s} rows of {s} dots; cross out one row and draw its dots again as a new column | ask: which dot is left without a place? | answer: {a} × {b} = {p}, one less than {q}, and so each time: the row has {s} dots, the new column needs only {b}",
+   "watch": [
+    {
+     "see": "says it must be the same",
+     "means": "may think that one up and one down cancel out, as in adding",
+     "next": "let your child work it out for two squares"
+    },
+    {
+     "see": "sees one less each time and stops",
+     "means": "may see the pattern, not yet the reason",
+     "next": "go to the drawing: how many dots does the new column need?"
+    },
+    {
+     "see": "explains the dot that is left",
+     "means": "may see why it holds for every square",
+     "next": "ask: what happens with two up and two down?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "odd and even patterns": "odd-and-even-numbers-patterns-3rd",
+  "the 9s row": "patterns-in-addition-and-multiplication-3rd",
+  "rows with one wrong number": "arithmetic-patterns-sequences-3rd"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/lesson-9/lesson.html",
+  "https://www.open.edu/openlearn/mod/oucontent/view.php?id=82662&section=1.1"
+ ]
+}

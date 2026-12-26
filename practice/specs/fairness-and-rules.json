@@ -1,0 +1,793 @@
+{
+ "topic": "fairness-and-rules",
+ "understand": {
+  "three": "three tests for a rule: can everybody tell what it means? does it hold for all, unless there is a good reason? does it do what it is for?",
+  "words": "whether a case breaks a rule is settled by the words of the rule: at most, only, or, unless, by five",
+  "gap": "every rule has gaps; one mends them by thinking of what it is for",
+  "alike": "like cases are treated alike; who treats two cases differently must name a difference that matters for this rule",
+  "change": "rules are made by people and can be changed, with reasons",
+  "safe": "no rule can make you keep quiet when somebody hurts you or is in danger: tell a grown-up you trust"
+ },
+ "can": {
+  "test": {
+   "claim": "recognize",
+   "does": "finds what is wrong with a rule"
+  },
+  "case": {
+   "claim": "recognize",
+   "does": "tells from the words whether a case breaks a rule"
+  },
+  "gap": {
+   "claim": "transfer",
+   "does": "closes a gap in a rule"
+  },
+  "alike": {
+   "claim": "explain",
+   "does": "says which difference between two cases matters"
+  }
+ },
+ "errors": {
+  "unclear-looks-fine": {
+   "looks": "overlooks that nobody can tell what the rule means",
+   "suggests": "one fills in one’s own meaning",
+   "next": "ask two people to keep the rule: would both do the same?"
+  },
+  "favor-looks-fine": {
+   "looks": "overlooks that the rule favors somebody",
+   "suggests": "the aim sounds good",
+   "next": "ask: would you still like it if you were the other one?"
+  },
+  "useless-looks-fine": {
+   "looks": "overlooks that the rule does not serve its aim",
+   "suggests": "the aim sounds good",
+   "next": "ask: suppose all keep it; is the aim reached?"
+  },
+  "slides-over-a-word": {
+   "looks": "passes over a small word such as only, or, unless, at most",
+   "suggests": "small words are read fast",
+   "next": "read the rule again and put a finger on each small word"
+  },
+  "stricter-than-the-rule": {
+   "looks": "calls something forbidden that the rule allows",
+   "suggests": "the case looks odd, so it seems wrong",
+   "next": "ask: which word of the rule forbids this?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-wrong-with-this-rule",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "fault",
+    "groups": {
+     "u": "nobody can tell what it means",
+     "f": "it favors some for no good reason",
+     "n": "it does not do what it is for"
+    },
+    "items": [
+     {
+      "t": "For a quiet library: be normal.",
+      "g": "u",
+      "e": {
+       "f": "unclear-looks-fine",
+       "n": "unclear-looks-fine"
+      }
+     },
+     {
+      "t": "For enough soup: do not take too much.",
+      "g": "u",
+      "e": {
+       "f": "unclear-looks-fine",
+       "n": "unclear-looks-fine"
+      }
+     },
+     {
+      "t": "For a good start: come early enough.",
+      "g": "u",
+      "e": {
+       "f": "unclear-looks-fine",
+       "n": "unclear-looks-fine"
+      }
+     },
+     {
+      "t": "For happy guests: play only nice games.",
+      "g": "u",
+      "e": {
+       "f": "unclear-looks-fine",
+       "n": "unclear-looks-fine"
+      }
+     },
+     {
+      "t": "For a good show: no strange hats.",
+      "g": "u",
+      "e": {
+       "f": "unclear-looks-fine",
+       "n": "unclear-looks-fine"
+      }
+     },
+     {
+      "t": "For short turns: swing for a while, then stop.",
+      "g": "u",
+      "e": {
+       "f": "unclear-looks-fine",
+       "n": "unclear-looks-fine"
+      }
+     },
+     {
+      "t": "For a good sound: not too loud, not too soft.",
+      "g": "u",
+      "e": {
+       "f": "unclear-looks-fine",
+       "n": "unclear-looks-fine"
+      }
+     },
+     {
+      "t": "For the picnic: bring something suitable.",
+      "g": "u",
+      "e": {
+       "f": "unclear-looks-fine",
+       "n": "unclear-looks-fine"
+      }
+     },
+     {
+      "t": "For respect: talk to the coach in the right way.",
+      "g": "u",
+      "e": {
+       "f": "unclear-looks-fine",
+       "n": "unclear-looks-fine"
+      }
+     },
+     {
+      "t": "For a clean room: everyone does a bit.",
+      "g": "u",
+      "e": {
+       "f": "unclear-looks-fine",
+       "n": "unclear-looks-fine"
+      }
+     },
+     {
+      "t": "For the trip: dress properly.",
+      "g": "u",
+      "e": {
+       "f": "unclear-looks-fine",
+       "n": "unclear-looks-fine"
+      }
+     },
+     {
+      "t": "For a clean yard: all sweep, except the captain’s friends.",
+      "g": "f",
+      "e": {
+       "u": "favor-looks-fine",
+       "n": "favor-looks-fine"
+      }
+     },
+     {
+      "t": "For a calm line: all wait their turn, except people with new shoes.",
+      "g": "f",
+      "e": {
+       "u": "favor-looks-fine",
+       "n": "favor-looks-fine"
+      }
+     },
+     {
+      "t": "For a fun recess: boys choose the game, girls keep score.",
+      "g": "f",
+      "e": {
+       "u": "favor-looks-fine",
+       "n": "favor-looks-fine"
+      }
+     },
+     {
+      "t": "For short meetings: only Max may speak twice.",
+      "g": "f",
+      "e": {
+       "u": "favor-looks-fine",
+       "n": "favor-looks-fine"
+      }
+     },
+     {
+      "t": "For a good match: Red may use hands, Blue may not.",
+      "g": "f",
+      "e": {
+       "u": "favor-looks-fine",
+       "n": "favor-looks-fine"
+      }
+     },
+     {
+      "t": "For bus money: all pay, except the kids from our street.",
+      "g": "f",
+      "e": {
+       "u": "favor-looks-fine",
+       "n": "favor-looks-fine"
+      }
+     },
+     {
+      "t": "For a new name: only Leo’s fans may vote.",
+      "g": "f",
+      "e": {
+       "u": "favor-looks-fine",
+       "n": "favor-looks-fine"
+      }
+     },
+     {
+      "t": "For a tidy hall: people named Ben hang up all the coats.",
+      "g": "f",
+      "e": {
+       "u": "favor-looks-fine",
+       "n": "favor-looks-fine"
+      }
+     },
+     {
+      "t": "For a quiet lunch: all whisper, but Ida’s team may shout.",
+      "g": "f",
+      "e": {
+       "u": "favor-looks-fine",
+       "n": "favor-looks-fine"
+      }
+     },
+     {
+      "t": "For a clear game: the one who made the rules is never out.",
+      "g": "f",
+      "e": {
+       "u": "favor-looks-fine",
+       "n": "favor-looks-fine"
+      }
+     },
+     {
+      "t": "For being on time: come by nine, but Eva’s cousins may be late.",
+      "g": "f",
+      "e": {
+       "u": "favor-looks-fine",
+       "n": "favor-looks-fine"
+      }
+     },
+     {
+      "t": "For a clean floor: sing before you come in.",
+      "g": "n",
+      "e": {
+       "u": "useless-looks-fine",
+       "f": "useless-looks-fine"
+      }
+     },
+     {
+      "t": "For less paper trash: use a new sheet for each word.",
+      "g": "n",
+      "e": {
+       "u": "useless-looks-fine",
+       "f": "useless-looks-fine"
+      }
+     },
+     {
+      "t": "For being on time: cover up all the clocks.",
+      "g": "n",
+      "e": {
+       "u": "useless-looks-fine",
+       "f": "useless-looks-fine"
+      }
+     },
+     {
+      "t": "For healthy plants: water them once a year.",
+      "g": "n",
+      "e": {
+       "u": "useless-looks-fine",
+       "f": "useless-looks-fine"
+      }
+     },
+     {
+      "t": "For finding your coat: all coats go on one heap.",
+      "g": "n",
+      "e": {
+       "u": "useless-looks-fine",
+       "f": "useless-looks-fine"
+      }
+     },
+     {
+      "t": "For a short line: everybody lines up twice.",
+      "g": "n",
+      "e": {
+       "u": "useless-looks-fine",
+       "f": "useless-looks-fine"
+      }
+     },
+     {
+      "t": "For getting books back: never write down who took them.",
+      "g": "n",
+      "e": {
+       "u": "useless-looks-fine",
+       "f": "useless-looks-fine"
+      }
+     },
+     {
+      "t": "For a clean park: lock the trash cans.",
+      "g": "n",
+      "e": {
+       "u": "useless-looks-fine",
+       "f": "useless-looks-fine"
+      }
+     },
+     {
+      "t": "For clear rules: keep the list secret.",
+      "g": "n",
+      "e": {
+       "u": "useless-looks-fine",
+       "f": "useless-looks-fine"
+      }
+     },
+     {
+      "t": "For saving light: leave the lamps on all night.",
+      "g": "n",
+      "e": {
+       "u": "useless-looks-fine",
+       "f": "useless-looks-fine"
+      }
+     },
+     {
+      "t": "For a rested rabbit: pet it all day.",
+      "g": "n",
+      "e": {
+       "u": "useless-looks-fine",
+       "f": "useless-looks-fine"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "kept-or-broken",
+   "can": "case",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "kept",
+    "groups": {
+     "k": "the rule is kept",
+     "b": "the rule is broken"
+    },
+    "items": [
+     {
+      "t": "Rule: take at most two books. Ben takes none.",
+      "g": "k",
+      "e": {
+       "b": "stricter-than-the-rule"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Rule: no ball games before ten. At half past ten Ida kicks a ball.",
+      "g": "k",
+      "e": {
+       "b": "stricter-than-the-rule"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Rule: only members may use the piano. Kim is a member and never plays it.",
+      "g": "k",
+      "e": {
+       "b": "stricter-than-the-rule"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Rule: pay a dollar or bring a cake. Leo brings a cake and pays nothing.",
+      "g": "k",
+      "e": {
+       "b": "stricter-than-the-rule"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Rule: bring a pencil and a ruler. Ana also brings an eraser.",
+      "g": "k",
+      "e": {
+       "b": "stricter-than-the-rule"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Rule: no phones at dinner, unless it is an emergency. Tom’s aunt has fallen, and he calls for help.",
+      "g": "k",
+      "e": {
+       "b": "stricter-than-the-rule"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Rule: children under eight come with a grown-up. Mia is eight and comes alone.",
+      "g": "k",
+      "e": {
+       "b": "stricter-than-the-rule"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Rule: be back by five. Raj is back at half past three.",
+      "g": "k",
+      "e": {
+       "b": "stricter-than-the-rule"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Rule: no pets, except fish. Zoe brings two goldfish.",
+      "g": "k",
+      "e": {
+       "b": "stricter-than-the-rule"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Rule: nobody gets a second turn before all have had one. Sam goes last, with his first turn.",
+      "g": "k",
+      "e": {
+       "b": "stricter-than-the-rule"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Rule: wash your cup or put it in the sink. Eva washes it in the sink and leaves it there.",
+      "g": "k",
+      "e": {
+       "b": "stricter-than-the-rule"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Rule: write with a pen. Omar writes with a green pen.",
+      "g": "k",
+      "e": {
+       "b": "stricter-than-the-rule"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Rule: stay silent while somebody reads aloud. Nora yawns without a sound.",
+      "g": "k",
+      "e": {
+       "b": "stricter-than-the-rule"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Rule: hang up your coat. Jo has come without a coat.",
+      "g": "k",
+      "e": {
+       "b": "stricter-than-the-rule"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Rule: at least three players on a team. Ivy’s team has five.",
+      "g": "k",
+      "e": {
+       "b": "stricter-than-the-rule"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Rule: ask before you borrow. Finn asks, gets a yes and takes the book.",
+      "g": "k",
+      "e": {
+       "b": "stricter-than-the-rule"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Rule: take at most two books. Ana takes three thin ones.",
+      "g": "b",
+      "e": {
+       "k": "slides-over-a-word"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Rule: no food in the tent. Ben eats just one grape in there.",
+      "g": "b",
+      "e": {
+       "k": "slides-over-a-word"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Rule: only members may vote. Kim is a guest and votes.",
+      "g": "b",
+      "e": {
+       "k": "slides-over-a-word"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Rule: put the ball back after the game. Leo hides it for tomorrow.",
+      "g": "b",
+      "e": {
+       "k": "slides-over-a-word"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Rule: bring a pencil and a ruler. Ida brings two pencils.",
+      "g": "b",
+      "e": {
+       "k": "slides-over-a-word"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Rule: everyone takes off their shoes. The coach keeps hers on.",
+      "g": "b",
+      "e": {
+       "k": "slides-over-a-word"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Rule: no phones at dinner, unless it is an emergency. Tom looks up a game score.",
+      "g": "b",
+      "e": {
+       "k": "slides-over-a-word"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Rule: ask before you borrow. Raj takes the book and asks in the evening.",
+      "g": "b",
+      "e": {
+       "k": "slides-over-a-word"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Rule: be back by five. Mia comes back at ten past five.",
+      "g": "b",
+      "e": {
+       "k": "slides-over-a-word"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Rule: stay silent while somebody reads aloud. Sam whispers a joke.",
+      "g": "b",
+      "e": {
+       "k": "slides-over-a-word"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Rule: each player rolls once. Zoe rolls again, for it was only a one.",
+      "g": "b",
+      "e": {
+       "k": "slides-over-a-word"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Rule: children under eight come with a grown-up. Finn is seven and comes alone.",
+      "g": "b",
+      "e": {
+       "k": "slides-over-a-word"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Rule: wash your cup or put it in the sink. Eva leaves it on the table.",
+      "g": "b",
+      "e": {
+       "k": "slides-over-a-word"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Rule: no pets, except fish. Omar brings a hamster.",
+      "g": "b",
+      "e": {
+       "k": "slides-over-a-word"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Rule: wait until all are seated. One is still standing, and Nora begins.",
+      "g": "b",
+      "e": {
+       "k": "slides-over-a-word"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Rule: at least three players on a team. Ivy’s team has two.",
+      "g": "b",
+      "e": {
+       "k": "slides-over-a-word"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-gap-in-the-rule",
+   "can": "gap",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "Say something nice to everybody.",
+      "trick": "you go around and say: something nice, something nice",
+      "aim": "that people feel welcome",
+      "mend": "tell each one something that you like about them"
+     },
+     {
+      "rule": "Put the spoons in the drawer.",
+      "trick": "you put them all in a sock drawer",
+      "aim": "that one finds them when one eats",
+      "mend": "put the clean spoons in the drawer beside the plates"
+     },
+     {
+      "rule": "Everyone draws one line on the picture.",
+      "trick": "you draw one line that goes on and on and fills the whole sheet",
+      "aim": "that all have room in it",
+      "mend": "everyone draws one line, no longer than a hand"
+     },
+     {
+      "rule": "Do not leave the table before the game is over.",
+      "trick": "you stay in your chair, turn your back to us and read a book",
+      "aim": "that all go on playing together",
+      "mend": "stay seated with us and play until the game is over"
+     }
+    ]
+   },
+   "materials": "paper and pencil; what the rule needs, if you want to act it",
+   "setup": "the rule: {rule} | you keep it in a silly way: {trick}",
+   "ask": "ask: did I keep the rule? | then: so what is wrong? | your child says what the rule is for | our view: {aim} | your child writes it again, so that your trick no longer works, and as short as it can be | one way: {mend} | you look for a new gap | swap: you make a rule, and your child finds the gap | after three rounds ask: can a rule be without any gap? what helps people when there is one? (they ask what it is for)",
+   "watch": [
+    {
+     "see": "mends it by the aim",
+     "means": "sees what the rule is for",
+     "next": "ask: does the new one forbid something harmless?"
+    },
+    {
+     "see": "forbids each trick, one by one",
+     "means": "the list gets long",
+     "next": "ask: what do all these tricks have in common?"
+    },
+    {
+     "see": "says: that is not what it means!",
+     "means": "is right about the aim",
+     "next": "say: true; now write it so that a stranger would know, too"
+    }
+   ],
+   "safety": "only rules about play and tidying up; no gaps in safety rules"
+  },
+  {
+   "id": "two-cases-one-rule",
+   "can": "alike",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rule": "Library books come back within two weeks. Late means: no new book for a week.",
+      "a": "Kim is late, for she forgot",
+      "b": "Raj is late, for he was in the hospital",
+      "matters": "Raj could not bring it back; that counts for this rule",
+      "not": "Raj is funnier than Kim"
+     },
+     {
+      "rule": "No eating in the music room.",
+      "a": "Ben eats chips",
+      "b": "Ida eats a glucose tablet, for she needs sugar at once because of an illness",
+      "matters": "she needs it for her health; the rule is there to keep the room clean, and health weighs more",
+      "not": "Ida is older"
+     },
+     {
+      "rule": "Every team member carries one box.",
+      "a": "Tom does not feel like it",
+      "b": "Zoe has her arm in a cast",
+      "matters": "she cannot carry; she can hold the door",
+      "not": "Zoe’s mother is the coach"
+     },
+     {
+      "rule": "Who is late waits until the break to come in.",
+      "a": "Eva is late, for she stopped to look at a cat",
+      "b": "Omar is late, for he stopped to look at a dog",
+      "matters": "nothing; the two cases are alike",
+      "not": "a dog is bigger than a cat"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "you are two judges | the rule: {rule} | case 1: {a} | case 2: {b}",
+   "ask": "each judge says first without giving a reason: the same for both, or not? | then: name a difference between the two cases | ask of each difference: does it matter for this rule? | one difference that does not count: {not} | our view: {matters} | now decide, and say it in one sentence that both people could hear | ask: would you decide the same if case 1 were your friend?",
+   "watch": [
+    {
+     "see": "names a difference that has to do with the rule",
+     "means": "can treat like cases alike",
+     "next": "ask: what would you add to the rule, so that the next judge knows?"
+    },
+    {
+     "see": "says: a rule is a rule",
+     "means": "wants it to be the same for all",
+     "next": "ask: could case 2 have kept it?"
+    },
+    {
+     "see": "decides for the one they like better",
+     "means": "that is how it often goes",
+     "next": "cover the names and read it once more"
+    },
+    {
+     "see": "the two of you differ",
+     "means": "real judges do, too",
+     "next": "say your reasons; find out which difference you weigh differently"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what a rule is for; writing a new rule; changing one at home": "rules-and-why-we-have-them",
+  "ideas of fair; sharing by need or work": "what-makes-something-fair and understanding-fairness",
+  "laws": "laws-and-government-basics"
+ },
+ "sources": [
+  "plain reasoning; each case of the game checked against the words of its rule"
+ ],
+ "lines": {
+  "fault": "what is wrong with this rule?",
+  "fault.u": "two people could keep it in quite different ways",
+  "fault.f": "it treats some better or worse, and what sets them apart has nothing to do with the aim",
+  "fault.n": "if all kept it, the aim would still be missed",
+  "kept": "go by the words of the rule: is it kept or broken?",
+  "kept.k": "no word of the rule forbids what happened",
+  "kept.b": "one word of the rule was not kept",
+  "kept.r1": "at most two: that can be two, one or none",
+  "kept.r2": "half past ten is after ten",
+  "kept.r3": "members may play; nobody says that they must",
+  "kept.r4": "or: one of the two is enough",
+  "kept.r5": "she has both things; more is not forbidden",
+  "kept.r6": "this is the case that the word unless is there for",
+  "kept.r7": "eight is not under eight",
+  "kept.r8": "by five means: at five or earlier",
+  "kept.r9": "goldfish are fish, and fish are allowed",
+  "kept.r10": "it is his first turn, and nobody had a second one",
+  "kept.r11": "she did both, and one was enough",
+  "kept.r12": "the rule names no color",
+  "kept.r13": "silent means without a sound",
+  "kept.r14": "where there is no coat, there is none to hang up",
+  "kept.r15": "at least three: that can be three or more",
+  "kept.r16": "he asked first",
+  "kept.r17": "three is more than two; the rule says nothing about thin",
+  "kept.r18": "one grape is food, too",
+  "kept.r19": "only members: a guest is not one",
+  "kept.r20": "hidden is not put back",
+  "kept.r21": "and: both things are needed; the ruler is missing",
+  "kept.r22": "everyone: the coach, too",
+  "kept.r23": "a score is no emergency",
+  "kept.r24": "he asked, but not before",
+  "kept.r25": "by five means: at five or earlier",
+  "kept.r26": "a whisper is not silent",
+  "kept.r27": "once is once, whatever comes up",
+  "kept.r28": "seven is under eight",
+  "kept.r29": "or: one of the two was needed, and she did neither",
+  "kept.r30": "only fish are the exception",
+  "kept.r31": "all: one is missing",
+  "kept.r32": "at least three: two are too few"
+ }
+}

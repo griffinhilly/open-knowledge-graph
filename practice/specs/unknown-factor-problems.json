@@ -1,0 +1,619 @@
+{
+ "topic": "unknown-factor-problems",
+ "understand": {
+  "gap": "7 × ? = 42 asks: 7 times what is 42? that is 42 ÷ 7",
+  "place": "the gap may stand first or second; × lets the two numbers change places, so the answer is the same",
+  "sign": "look at the sign: 5 + ? = 40 is found by taking away, 5 × ? = 40 by dividing",
+  "same": "the same box in one line stands for the same number"
+ },
+ "can": {
+  "second": {
+   "claim": "produce",
+   "does": "fills the gap when it stands second"
+  },
+  "first": {
+   "claim": "produce",
+   "does": "fills the gap when it stands first"
+  },
+  "sign": {
+   "claim": "explain",
+   "does": "says which sign finds the gap"
+  },
+  "box": {
+   "claim": "transfer",
+   "does": "finds one number for two boxes"
+  },
+  "hidden": {
+   "claim": "transfer",
+   "does": "uses the gap for a hidden part of a picture"
+  }
+ },
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "looks": "does the sign it sees with the two numbers it sees",
+   "suggests": "may not look at which number is missing",
+   "next": "put the answer in the gap and read the line aloud: is it true?"
+  },
+  "one-off": {
+   "looks": "is one too many or too few",
+   "suggests": "may be a slip in the fact",
+   "next": "put the answer in and work the line out"
+  },
+  "takes-away-for-times": {
+   "looks": "takes away where it should divide",
+   "suggests": "may treat every gap like a plus gap",
+   "next": "read it aloud: 5 times what is 40?"
+  },
+  "divides-for-plus": {
+   "looks": "divides where it should take away",
+   "suggests": "may not look at the sign",
+   "next": "read it aloud: 5 and how many more is 40?"
+  },
+  "repeats-the-sign": {
+   "looks": "uses the sign that stands in the line",
+   "suggests": "may do what it sees",
+   "next": "put your answer into the gap: is the line true?"
+  },
+  "takes-another-sign": {
+   "looks": "takes a sign that does not undo the one in the line",
+   "suggests": "may be guessing",
+   "next": "think of small numbers with the same sign first"
+  }
+ },
+ "lines": {
+  "sign": "which sign finds the missing number?",
+  "sign.div": "the line multiplies, so divide the total by the number you know",
+  "sign.sub": "the line adds, so take the number you know from the total",
+  "sign.mul": "the line divides the missing number, so multiply back",
+  "sign.add": "the line takes something from the missing number, so put it back"
+ },
+ "tasks": [
+  {
+   "id": "gap-comes-second",
+   "can": "second",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     4,
+     9
+    ],
+    "b": [
+     3,
+     9
+    ],
+    "empty": "second"
+   },
+   "items": 8
+  },
+  {
+   "id": "gap-comes-first",
+   "can": "first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     6,
+     12
+    ],
+    "b": [
+     4,
+     9
+    ],
+    "empty": "first",
+    "max": 99
+   },
+   "items": 8
+  },
+  {
+   "id": "which-sign-finds-it",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "sign",
+    "groups": {
+     "add": "+",
+     "sub": "−",
+     "mul": "×",
+     "div": "÷"
+    },
+    "items": [
+     {
+      "t": "5 × ? = 40",
+      "g": "div",
+      "e": {
+       "sub": "takes-away-for-times",
+       "mul": "repeats-the-sign",
+       "add": "takes-another-sign"
+      }
+     },
+     {
+      "t": "5 + ? = 40",
+      "g": "sub",
+      "e": {
+       "div": "divides-for-plus",
+       "add": "repeats-the-sign",
+       "mul": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? ÷ 5 = 40",
+      "g": "mul",
+      "e": {
+       "div": "repeats-the-sign",
+       "add": "takes-another-sign",
+       "sub": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? − 5 = 40",
+      "g": "add",
+      "e": {
+       "sub": "repeats-the-sign",
+       "mul": "takes-another-sign",
+       "div": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? × 6 = 54",
+      "g": "div",
+      "e": {
+       "sub": "takes-away-for-times",
+       "mul": "repeats-the-sign",
+       "add": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? + 6 = 54",
+      "g": "sub",
+      "e": {
+       "div": "divides-for-plus",
+       "add": "repeats-the-sign",
+       "mul": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? ÷ 6 = 54",
+      "g": "mul",
+      "e": {
+       "div": "repeats-the-sign",
+       "add": "takes-another-sign",
+       "sub": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? − 6 = 54",
+      "g": "add",
+      "e": {
+       "sub": "repeats-the-sign",
+       "mul": "takes-another-sign",
+       "div": "takes-another-sign"
+      }
+     },
+     {
+      "t": "4 × ? = 32",
+      "g": "div",
+      "e": {
+       "sub": "takes-away-for-times",
+       "mul": "repeats-the-sign",
+       "add": "takes-another-sign"
+      }
+     },
+     {
+      "t": "4 + ? = 32",
+      "g": "sub",
+      "e": {
+       "div": "divides-for-plus",
+       "add": "repeats-the-sign",
+       "mul": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? ÷ 4 = 32",
+      "g": "mul",
+      "e": {
+       "div": "repeats-the-sign",
+       "add": "takes-another-sign",
+       "sub": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? − 4 = 32",
+      "g": "add",
+      "e": {
+       "sub": "repeats-the-sign",
+       "mul": "takes-another-sign",
+       "div": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? × 7 = 35",
+      "g": "div",
+      "e": {
+       "sub": "takes-away-for-times",
+       "mul": "repeats-the-sign",
+       "add": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? + 7 = 35",
+      "g": "sub",
+      "e": {
+       "div": "divides-for-plus",
+       "add": "repeats-the-sign",
+       "mul": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? ÷ 7 = 35",
+      "g": "mul",
+      "e": {
+       "div": "repeats-the-sign",
+       "add": "takes-another-sign",
+       "sub": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? − 7 = 35",
+      "g": "add",
+      "e": {
+       "sub": "repeats-the-sign",
+       "mul": "takes-another-sign",
+       "div": "takes-another-sign"
+      }
+     },
+     {
+      "t": "8 × ? = 24",
+      "g": "div",
+      "e": {
+       "sub": "takes-away-for-times",
+       "mul": "repeats-the-sign",
+       "add": "takes-another-sign"
+      }
+     },
+     {
+      "t": "8 + ? = 24",
+      "g": "sub",
+      "e": {
+       "div": "divides-for-plus",
+       "add": "repeats-the-sign",
+       "mul": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? ÷ 8 = 24",
+      "g": "mul",
+      "e": {
+       "div": "repeats-the-sign",
+       "add": "takes-another-sign",
+       "sub": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? − 8 = 24",
+      "g": "add",
+      "e": {
+       "sub": "repeats-the-sign",
+       "mul": "takes-another-sign",
+       "div": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? × 9 = 63",
+      "g": "div",
+      "e": {
+       "sub": "takes-away-for-times",
+       "mul": "repeats-the-sign",
+       "add": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? + 9 = 63",
+      "g": "sub",
+      "e": {
+       "div": "divides-for-plus",
+       "add": "repeats-the-sign",
+       "mul": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? ÷ 9 = 63",
+      "g": "mul",
+      "e": {
+       "div": "repeats-the-sign",
+       "add": "takes-another-sign",
+       "sub": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? − 9 = 63",
+      "g": "add",
+      "e": {
+       "sub": "repeats-the-sign",
+       "mul": "takes-another-sign",
+       "div": "takes-another-sign"
+      }
+     },
+     {
+      "t": "3 × ? = 27",
+      "g": "div",
+      "e": {
+       "sub": "takes-away-for-times",
+       "mul": "repeats-the-sign",
+       "add": "takes-another-sign"
+      }
+     },
+     {
+      "t": "3 + ? = 27",
+      "g": "sub",
+      "e": {
+       "div": "divides-for-plus",
+       "add": "repeats-the-sign",
+       "mul": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? ÷ 3 = 27",
+      "g": "mul",
+      "e": {
+       "div": "repeats-the-sign",
+       "add": "takes-another-sign",
+       "sub": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? − 3 = 27",
+      "g": "add",
+      "e": {
+       "sub": "repeats-the-sign",
+       "mul": "takes-another-sign",
+       "div": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? × 6 = 48",
+      "g": "div",
+      "e": {
+       "sub": "takes-away-for-times",
+       "mul": "repeats-the-sign",
+       "add": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? + 6 = 48",
+      "g": "sub",
+      "e": {
+       "div": "divides-for-plus",
+       "add": "repeats-the-sign",
+       "mul": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? ÷ 6 = 48",
+      "g": "mul",
+      "e": {
+       "div": "repeats-the-sign",
+       "add": "takes-another-sign",
+       "sub": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? − 6 = 48",
+      "g": "add",
+      "e": {
+       "sub": "repeats-the-sign",
+       "mul": "takes-another-sign",
+       "div": "takes-another-sign"
+      }
+     },
+     {
+      "t": "8 × ? = 72",
+      "g": "div",
+      "e": {
+       "sub": "takes-away-for-times",
+       "mul": "repeats-the-sign",
+       "add": "takes-another-sign"
+      }
+     },
+     {
+      "t": "8 + ? = 72",
+      "g": "sub",
+      "e": {
+       "div": "divides-for-plus",
+       "add": "repeats-the-sign",
+       "mul": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? ÷ 8 = 72",
+      "g": "mul",
+      "e": {
+       "div": "repeats-the-sign",
+       "add": "takes-another-sign",
+       "sub": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? − 8 = 72",
+      "g": "add",
+      "e": {
+       "sub": "repeats-the-sign",
+       "mul": "takes-another-sign",
+       "div": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? × 4 = 36",
+      "g": "div",
+      "e": {
+       "sub": "takes-away-for-times",
+       "mul": "repeats-the-sign",
+       "add": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? + 4 = 36",
+      "g": "sub",
+      "e": {
+       "div": "divides-for-plus",
+       "add": "repeats-the-sign",
+       "mul": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? ÷ 4 = 36",
+      "g": "mul",
+      "e": {
+       "div": "repeats-the-sign",
+       "add": "takes-another-sign",
+       "sub": "takes-another-sign"
+      }
+     },
+     {
+      "t": "? − 4 = 36",
+      "g": "add",
+      "e": {
+       "sub": "repeats-the-sign",
+       "mul": "takes-another-sign",
+       "div": "takes-another-sign"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-box-twice",
+   "can": "box",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 16,
+      "a": 4,
+      "h": 8
+     },
+     {
+      "n": 36,
+      "a": 6,
+      "h": 18
+     },
+     {
+      "n": 64,
+      "a": 8,
+      "h": 32
+     },
+     {
+      "n": 100,
+      "a": 10,
+      "h": 50
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw two lines with empty boxes: box × box = {n} | box + box = {n}",
+   "ask": "say: in one line both boxes hide the same number; what is it in the first line? and in the second? | ask: why is it not the same number? | then make it box × other box = {n}: how many answers can you find now? | answer: first line {a}, since {a} × {a} = {n}; second line {h}, since {h} + {h} = {n}; with two different boxes there are several answers",
+   "watch": [
+    {
+     "see": "halves {n} in both lines",
+     "means": "may read both signs as adding",
+     "next": "put {h} into the × line: what does it give?"
+    },
+    {
+     "see": "gives two different numbers in the first line",
+     "means": "may forget that the same box is the same number",
+     "next": "say: the two boxes are twins"
+    },
+    {
+     "see": "tries numbers and gets nearer",
+     "means": "a good way to look for it",
+     "next": "ask: was that too much or too little? what next?"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "rows-under-the-paper",
+   "can": "hidden",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": 6,
+      "n": 42,
+      "k": 7,
+      "h": 6
+     },
+     {
+      "r": 8,
+      "n": 40,
+      "k": 5,
+      "h": 4
+     },
+     {
+      "r": 7,
+      "n": 28,
+      "k": 4,
+      "h": 3
+     },
+     {
+      "r": 9,
+      "n": 54,
+      "k": 6,
+      "h": 5
+     }
+    ]
+   },
+   "materials": "two sheets of paper and a pencil",
+   "setup": "draw {k} even rows with {r} dots in each and cover all but the first row with the second sheet, before your child looks",
+   "ask": "say: all rows are alike; there are {n} dots altogether | ask: how many rows are there? how many are under the paper? | your child writes it with a gap, then lifts the sheet | answer: {r} × ? = {n}, so {k} rows, {h} of them under the paper",
+   "watch": [
+    {
+     "see": "says {k} are under the paper",
+     "means": "may forget the row in sight",
+     "next": "ask: does your {k} count this row too?"
+    },
+    {
+     "see": "takes {r} from {n}",
+     "means": "finds how many dots are hidden, not the rows",
+     "next": "ask: how many rows do these dots make?"
+    },
+    {
+     "see": "counts in steps of {r}",
+     "means": "a right way",
+     "next": "ask: which fact would tell you at once?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "families of three numbers": "fact-families-multiplication-and-division-3rd"
+ },
+ "sources": [
+  "https://im.kendallhunt.com/k5/teachers/grade-3/unit-4/lesson-8/lesson.html",
+  "https://www.doe.mass.edu/frameworks/math/2017-06qrg-common-mult-divide.pdf"
+ ]
+}

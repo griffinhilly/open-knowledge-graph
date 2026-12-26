@@ -1,0 +1,126 @@
+{
+ "title": "Lines of symmetry",
+ "intro": "Your child is learning that a line of symmetry is a fold after which both halves lie right on each other.",
+ "errors": {
+  "cuts-beside-the-middle": {
+   "means": "Your child may be looking at the direction only.",
+   "next": "Ask, \"Is there as much on this side as on that side?\""
+  },
+  "any-line-through-the-middle": {
+   "means": "Your child may think that the middle is enough.",
+   "next": "Fold it in your head. Ask, \"Where does this corner land?\""
+  },
+  "folds-corner-to-corner": {
+   "means": "Your child may be going by equal halves.",
+   "next": "Fold a sheet of paper that way and ask, \"What sticks out?\""
+  },
+  "thinks-every-shape-has-one": {
+   "means": "Your child may never have met a shape without one.",
+   "next": "Draw it with those sides, cut it out and try to fold."
+  },
+  "counts-the-sides": {
+   "means": "Your child may think that more sides give more lines.",
+   "next": "That works only when all sides and all corners are equal."
+  },
+  "takes-equal-halves-for-a-fold": {
+   "means": "Your child may be thinking of cutting and turning, not of folding.",
+   "next": "Cut it out and fold it."
+  },
+  "misses-the-fold": {
+   "means": "Your child may stop after the first, or not look at which sides are equal.",
+   "next": "Turn the paper and ask, \"Is there another fold?\""
+  },
+  "wants-a-second-line": {
+   "means": "Your child may think that lines come in pairs.",
+   "next": "Try the fold across. Ask, \"Do the edges meet?\""
+  },
+  "does-not-see-the-square": {
+   "means": "Your child may not see that both sides are equal.",
+   "next": "Draw it, then try from corner to corner."
+  }
+ },
+ "tasks": {
+  "find-the-fold": {
+   "title": "Find the fold",
+   "about": "This checks whether your child can find the line of symmetry in a triangle or rectangle that may be turned."
+  },
+  "how-many-lines-of-symmetry": {
+   "title": "How many lines?",
+   "about": "This checks whether your child can tell from the sides how many lines a shape has."
+  },
+  "color-one-more-square": {
+   "title": "Color one more square",
+   "materials": "Paper and a pencil.",
+   "setup": "Draw a board of 3 by 3 squares and number them like a page: 1, 2, 3 in the top row, then 4, 5, 6, then 7, 8, 9. Shade these with the pencil: {s}.",
+   "say": "Say, \"Color just one more square, so that the board can be folded with color landing on color.\" Ask, \"Where is the fold? Is there another square that would do?\" Check by folding along the line. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Tries a fold first and looks for the lonely square.",
+     "means": "Your child works from the line.",
+     "next": "Now your child makes one for you."
+    },
+    {
+     "see": "Thinks only of the fold up and down.",
+     "means": "Slanted folds are easy to forget.",
+     "next": "Turn the board a little and look again."
+    },
+    {
+     "see": "Colors a square and hopes.",
+     "means": "Trying is a good start.",
+     "next": "Ask, \"Which square is its partner on the other side?\""
+    },
+    {
+     "see": "Colors more than one.",
+     "means": "Then more ways are open.",
+     "next": "Ask, \"Can it be done with one?\""
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  },
+  "is-that-always-so": {
+   "title": "Is that always so?",
+   "materials": "Paper, a pencil, a ruler and blunt scissors.",
+   "setup": "Read this aloud: {c}",
+   "say": "Ask, \"Is that always so, sometimes or never?\" Your child draws or cuts shapes to test it and shows you one that proves it. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Looks for a shape that breaks the rule.",
+     "means": "Your child knows how to test a claim.",
+     "next": "Ask, \"How many such shapes does it take?\""
+    },
+    {
+     "see": "Finds one that fits and stops.",
+     "means": "One example does not prove always.",
+     "next": "Say, \"Try to find one that does not fit.\""
+    },
+    {
+     "see": "Agrees because it sounds right.",
+     "means": "Your child may trust the sentence.",
+     "next": "Say, \"Show me with paper.\""
+    },
+    {
+     "see": "Gets folds that do not come out even.",
+     "means": "The shape was not cut exactly.",
+     "next": "Fold first, then cut the shape from the fold."
+    }
+   ],
+   "safety": "Your child cuts sitting down, with blunt scissors. Scissors go away after."
+  }
+ },
+ "lines": {
+  "many": "How many lines of symmetry does it have? Tap one. Then tap the check mark.",
+  "many.none": "No fold makes the halves meet.",
+  "many.one": "Just one fold works.",
+  "many.two": "Two folds work.",
+  "many.more": "Three or more folds work.",
+  "many.tri0": "It has three different sides, so no side can land on another.",
+  "many.para": "Both halves are equal, but when you fold it the corners stick out.",
+  "many.tri1": "Its two equal sides land on each other. There is no other fold.",
+  "many.kite": "The fold goes between the equal sides. The fold across does not work.",
+  "many.rect": "Both folds through the middles of the sides work. From corner to corner they do not.",
+  "many.rhomb": "It has four equal sides, but the corners are not square. The two folds from corner to corner work, the others do not.",
+  "many.reg": "All sides and all corners are equal, so there are as many folds as sides.",
+  "many.sq": "Both sides are equal, so it is a square: two folds through the sides and two through the corners.",
+  "many.circ": "Every line through the middle works, so there is no end to them."
+ }
+}

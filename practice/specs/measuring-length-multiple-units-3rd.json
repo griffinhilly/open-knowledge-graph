@@ -1,0 +1,830 @@
+{
+ "topic": "measuring-length-multiple-units-3rd",
+ "understand": {
+  "size": "the thing does not change; a smaller unit gives a larger number, a larger unit a smaller one",
+  "same": "before you compare two lengths, bring them to the same unit",
+  "choose": "the right unit depends on the thing and on what you want to do with the number"
+ },
+ "can": {
+  "way": {
+   "claim": "explain",
+   "does": "tells whether the number grows or shrinks in another unit"
+  },
+  "cmp": {
+   "claim": "produce",
+   "does": "compares two lengths in different units"
+  },
+  "two": {
+   "claim": "produce",
+   "does": "measures things in inches and centimeters and finds how the numbers go together"
+  },
+  "job": {
+   "claim": "transfer",
+   "does": "chooses a unit for a job and gives a reason"
+  }
+ },
+ "errors": {
+  "thinks-smaller-unit-smaller-number": {
+   "looks": "thinks that a smaller unit gives a smaller number",
+   "suggests": "may link small with less",
+   "next": "cross the room in big steps, then in small ones: which number is larger?"
+  },
+  "thinks-larger-unit-larger-number": {
+   "looks": "thinks that a larger unit gives a larger number",
+   "suggests": "may link large with more",
+   "next": "cross the room in small steps, then in big ones: which number is smaller?"
+  },
+  "goes-by-the-larger-number": {
+   "looks": "takes the larger number for the longer length",
+   "suggests": "may not look at the units",
+   "next": "change one of them first: how many small ones are in one large one?"
+  },
+  "close-is-not-the-same": {
+   "looks": "says that they are the same",
+   "suggests": "may have worked it out only roughly",
+   "next": "write both in the smaller unit"
+  },
+  "thinks-the-larger-unit-always-wins": {
+   "looks": "takes the larger unit for the longer length",
+   "suggests": "may look at the units only",
+   "next": "write both in the smaller unit"
+  }
+ },
+ "lines": {
+  "num": "one thing is measured twice: what happens to the number?",
+  "num.more": "the second unit is smaller, so it takes more of them",
+  "num.less": "the second unit is larger, so it takes fewer of them",
+  "len": "which one is longer?",
+  "len.a": "bring both to the smaller unit: the first one has more",
+  "len.b": "bring both to the smaller unit: the second one has more",
+  "len.s": "bring both to the smaller unit: they are the same"
+ },
+ "tasks": [
+  {
+   "id": "what-happens-to-the-number",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "num",
+    "groups": {
+     "more": "it gets larger",
+     "less": "it gets smaller"
+    },
+    "items": [
+     {
+      "t": "First in kilometers, then in yards",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in miles, then in feet",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in yards, then in inches",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in kilometers, then in meters",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in feet, then in centimeters",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in kilometers, then in inches",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in kilometers, then in feet",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in feet, then in millimeters",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in meters, then in feet",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in miles, then in yards",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in inches, then in millimeters",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in miles, then in meters",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in miles, then in kilometers",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in inches, then in centimeters",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in miles, then in inches",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in kilometers, then in centimeters",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in kilometers, then in millimeters",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in feet, then in inches",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in yards, then in millimeters",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in centimeters, then in millimeters",
+      "g": "more",
+      "e": {
+       "less": "thinks-smaller-unit-smaller-number"
+      }
+     },
+     {
+      "t": "First in millimeters, then in miles",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in inches, then in feet",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in centimeters, then in inches",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in meters, then in kilometers",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in yards, then in miles",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in centimeters, then in meters",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in kilometers, then in miles",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in centimeters, then in miles",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in inches, then in yards",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in millimeters, then in yards",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in inches, then in meters",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in millimeters, then in meters",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in feet, then in yards",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in feet, then in meters",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in centimeters, then in feet",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in millimeters, then in centimeters",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in feet, then in miles",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in inches, then in kilometers",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in meters, then in miles",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     },
+     {
+      "t": "First in centimeters, then in kilometers",
+      "g": "less",
+      "e": {
+       "more": "thinks-larger-unit-larger-number"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "same-unit-first",
+   "can": "cmp",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "len",
+    "groups": {
+     "a": "the first",
+     "b": "the second",
+     "s": "both the same"
+    },
+    "items": [
+     {
+      "t": "First: 4 feet. Second: 1 yard.",
+      "g": "a",
+      "e": {
+       "b": "thinks-the-larger-unit-always-wins",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 3 yards. Second: 106 inches.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-larger-number",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 410 centimeters. Second: 4 meters.",
+      "g": "a",
+      "e": {
+       "b": "thinks-the-larger-unit-always-wins",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 2 centimeters. Second: 19 millimeters.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-larger-number",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 4 yards. Second: 11 feet.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-larger-number",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 4 yards. Second: 133 inches.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-larger-number",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 130 centimeters. Second: 1 meter.",
+      "g": "a",
+      "e": {
+       "b": "thinks-the-larger-unit-always-wins",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 1 yard. Second: 27 inches.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-larger-number",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 2,400 meters. Second: 2 kilometers.",
+      "g": "a",
+      "e": {
+       "b": "thinks-the-larger-unit-always-wins",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 4 feet. Second: 47 inches.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-larger-number",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 420 centimeters. Second: 4 meters.",
+      "g": "a",
+      "e": {
+       "b": "thinks-the-larger-unit-always-wins",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 79 inches. Second: 2 yards.",
+      "g": "a",
+      "e": {
+       "b": "thinks-the-larger-unit-always-wins",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 53 millimeters. Second: 5 centimeters.",
+      "g": "a",
+      "e": {
+       "b": "thinks-the-larger-unit-always-wins",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 50 inches. Second: 4 feet.",
+      "g": "a",
+      "e": {
+       "b": "thinks-the-larger-unit-always-wins",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 32 inches. Second: 3 feet.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-larger-number",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 1 kilometer. Second: 1,400 meters.",
+      "g": "b",
+      "e": {
+       "a": "thinks-the-larger-unit-always-wins",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 2 feet. Second: 25 inches.",
+      "g": "b",
+      "e": {
+       "a": "thinks-the-larger-unit-always-wins",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 2 feet. Second: 28 inches.",
+      "g": "b",
+      "e": {
+       "a": "thinks-the-larger-unit-always-wins",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 2 yards. Second: 8 feet.",
+      "g": "b",
+      "e": {
+       "a": "thinks-the-larger-unit-always-wins",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 4 yards. Second: 148 inches.",
+      "g": "b",
+      "e": {
+       "a": "thinks-the-larger-unit-always-wins",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 4 kilometers. Second: 4,400 meters.",
+      "g": "b",
+      "e": {
+       "a": "thinks-the-larger-unit-always-wins",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 8 feet. Second: 3 yards.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-larger-number",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 3,700 meters. Second: 4 kilometers.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-larger-number",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 104 inches. Second: 3 yards.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-larger-number",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 380 centimeters. Second: 4 meters.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-larger-number",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 1 kilometer. Second: 1,100 meters.",
+      "g": "b",
+      "e": {
+       "a": "thinks-the-larger-unit-always-wins",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 29 millimeters. Second: 3 centimeters.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-larger-number",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 270 centimeters. Second: 3 meters.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-larger-number",
+       "s": "close-is-not-the-same"
+      }
+     },
+     {
+      "t": "First: 3 kilometers. Second: 3,000 meters.",
+      "g": "s",
+      "e": {
+       "a": "thinks-the-larger-unit-always-wins",
+       "b": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "First: 10 millimeters. Second: 1 centimeter.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-larger-number",
+       "b": "thinks-the-larger-unit-always-wins"
+      }
+     },
+     {
+      "t": "First: 12 feet. Second: 4 yards.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-larger-number",
+       "b": "thinks-the-larger-unit-always-wins"
+      }
+     },
+     {
+      "t": "First: 4 meters. Second: 400 centimeters.",
+      "g": "s",
+      "e": {
+       "a": "thinks-the-larger-unit-always-wins",
+       "b": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "First: 30 millimeters. Second: 3 centimeters.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-larger-number",
+       "b": "thinks-the-larger-unit-always-wins"
+      }
+     },
+     {
+      "t": "First: 3 centimeters. Second: 30 millimeters.",
+      "g": "s",
+      "e": {
+       "a": "thinks-the-larger-unit-always-wins",
+       "b": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "First: 48 inches. Second: 4 feet.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-larger-number",
+       "b": "thinks-the-larger-unit-always-wins"
+      }
+     },
+     {
+      "t": "First: 5 meters. Second: 500 centimeters.",
+      "g": "s",
+      "e": {
+       "a": "thinks-the-larger-unit-always-wins",
+       "b": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "First: 3 yards. Second: 108 inches.",
+      "g": "s",
+      "e": {
+       "a": "thinks-the-larger-unit-always-wins",
+       "b": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "First: 3 meters. Second: 300 centimeters.",
+      "g": "s",
+      "e": {
+       "a": "thinks-the-larger-unit-always-wins",
+       "b": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "First: 1 centimeter. Second: 10 millimeters.",
+      "g": "s",
+      "e": {
+       "a": "thinks-the-larger-unit-always-wins",
+       "b": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "First: 36 inches. Second: 1 yard.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-larger-number",
+       "b": "thinks-the-larger-unit-always-wins"
+      }
+     },
+     {
+      "t": "First: 2 meters. Second: 200 centimeters.",
+      "g": "s",
+      "e": {
+       "a": "thinks-the-larger-unit-always-wins",
+       "b": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "t": "First: 40 millimeters. Second: 4 centimeters.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-larger-number",
+       "b": "thinks-the-larger-unit-always-wins"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "two-columns",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a book, a spoon and a table",
+      "t": "the table"
+     },
+     {
+      "x": "an envelope, a shoe box and a tray",
+      "t": "the tray"
+     },
+     {
+      "x": "a pencil, a cushion and a chair, by its height",
+      "t": "the chair"
+     }
+    ]
+   },
+   "materials": "a ruler or a soft tape with inches and centimeters | paper",
+   "setup": "draw a table with two columns: inches and centimeters",
+   "ask": "choose: {x} | your child measures each to the nearest whole number in both units | ask: which column has the larger numbers? why? about how many times as large? | then cover the centimeters of one more thing and guess them from the inches | answer: the centimeters are about two and a half times the inches",
+   "watch": [
+    {
+     "see": "finds the two and a half, or says: more than double",
+     "means": "sees that the two columns belong together",
+     "next": "ask: 10 inches, how many centimeters about?"
+    },
+    {
+     "see": "one pair does not fit",
+     "means": "one of the two was read wrongly",
+     "next": "measure it again; did it start at 0?"
+    },
+    {
+     "see": "says that the thing is longer in centimeters",
+     "means": "may take the number for the length",
+     "next": "ask: did {t} grow?"
+    },
+    {
+     "see": "expects the same number",
+     "means": "may take an inch and a centimeter for the same",
+     "next": "lay a finger across one of each on the ruler"
+    }
+   ],
+   "safety": "only a ruler or a soft tape, and paper"
+  },
+  {
+   "id": "which-unit-for-this-job",
+   "can": "job",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "j": "a shelf has to fit between two walls",
+      "a": "inches with their small parts, or centimeters and millimeters; feet alone are too rough"
+     },
+     {
+      "j": "somebody asks how far it is to the next town",
+      "a": "miles or kilometers; in feet the number is too large to picture"
+     },
+     {
+      "j": "the length of a swimming pool goes on a sign",
+      "a": "yards, feet or meters; in inches the number would be too long"
+     },
+     {
+      "j": "a new strap has to fit a watch",
+      "a": "millimeters, or small parts of an inch; a whole inch is too rough"
+     }
+    ]
+   },
+   "materials": "paper",
+   "setup": "say: {j}",
+   "ask": "ask: which unit would you take? why? what would go wrong with a much larger or a much smaller one? | then your child thinks of a job for the smallest unit and one for the largest | answer: {a}",
+   "watch": [
+    {
+     "see": "names a unit and what the number is for",
+     "means": "thinks of the job, not only of the thing",
+     "next": "ask: how exact must it be?"
+    },
+    {
+     "see": "chooses feet where you thought of meters",
+     "means": "both are right; countries differ",
+     "next": "ask: what do people use there?"
+    },
+    {
+     "see": "chooses by size only",
+     "means": "a good start",
+     "next": "ask: would half a unit too much matter here?"
+    }
+   ],
+   "safety": "none beyond paper"
+  }
+ ],
+ "left_out": {
+  "feet against meters": "measuring-length-feet-meters",
+  "typing the new number": "measurement-conversions-customary and measurement-conversions-metric"
+ },
+ "sources": [
+  "https://www.nist.gov/document/2026-nist-handbook-44-appendix-c",
+  "https://files.eric.ed.gov/fulltext/EJ1093323.pdf"
+ ]
+}

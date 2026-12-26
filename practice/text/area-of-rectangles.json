@@ -1,0 +1,191 @@
+{
+ "title": "Area of rectangles",
+ "intro": "Your child is learning that the area of a rectangle is length times width, because every row has the same number of squares.",
+ "errors": {
+  "goes-around-instead": {
+   "means": "Your child may be counting the edge and not the inside.",
+   "next": "Color the inside with a finger, then follow the edge. Ask, \"Which one was asked?\""
+  },
+  "adds-two-sides": {
+   "means": "Your child may be putting the numbers together without a picture.",
+   "next": "Draw the first row. Ask, \"How many rows like this?\""
+  },
+  "one-row-off": {
+   "means": "Your child may be losing a row while counting.",
+   "next": "Touch each row and say how many so far."
+  },
+  "takes-one-side-away": {
+   "means": "Your child may be adding and taking away where times and sharing belong.",
+   "next": "Draw one row. Ask, \"How many rows until the area is full?\""
+  },
+  "takes-it-for-the-way-around": {
+   "means": "Your child may be mixing up area and the way around.",
+   "next": "Ask, \"Does it count squares or steps along the edge?\""
+  },
+  "repeats-a-number": {
+   "means": "Your child may think that all sides are alike.",
+   "next": "Multiply both sides. Ask, \"Do you get the area?\""
+  },
+  "slips-in-the-times-table": {
+   "means": "Your child may know the way but not this fact.",
+   "next": "Count up by the side you know."
+  },
+  "takes-a-surface-for-a-length": {
+   "means": "Your child may be thinking of one side only.",
+   "next": "Ask, \"Could you lay square tiles on it?\""
+  },
+  "takes-a-length-for-a-surface": {
+   "means": "Your child may be thinking of the thing, not of what is measured.",
+   "next": "Ask, \"Could you lay a string along it?\""
+  }
+ },
+ "tasks": {
+  "times-and-not-plus": {
+   "title": "Times, not plus",
+   "about": "This checks whether your child can find the area from two sides."
+  },
+  "the-other-side": {
+   "title": "The other side",
+   "about": "This checks whether your child can find a side from the area and the other side."
+  },
+  "feet-or-square-feet": {
+   "title": "Feet or square feet?",
+   "about": "This checks whether your child can tell whether something is measured in feet or in square feet."
+  },
+  "cut-it-and-slide-it": {
+   "title": "Cut it and slide it",
+   "materials": "Paper, a pencil, a ruler with centimeters and blunt scissors.",
+   "setup": "Your child draws and cuts out a rectangle, {a} centimeters.",
+   "say": "Ask, \"How large is its area? How long is the way around?\" Write both down. Then say, \"Cut it {c}. Put the pieces end to end: now it is {d}.\" Ask before measuring, \"What is the area now? And the way around?\" The area stays {A}. The way around goes from {p} to {q}.",
+   "watch": [
+    {
+     "see": "Says that the area stays, because it is the same paper.",
+     "means": "Your child may see what area is.",
+     "next": "Ask, \"What happens if you cut and lengthen it once more?\""
+    },
+    {
+     "see": "Says that both stay the same.",
+     "means": "Your child may think that the two always go together.",
+     "next": "Lay a string or a finger along the new edges."
+    },
+    {
+     "see": "Works out the new area with length times width.",
+     "means": "Your child checks it with numbers.",
+     "next": "Ask, \"Did you have to?\""
+    },
+    {
+     "see": "Has pieces of different height.",
+     "means": "The cut was not quite in the middle.",
+     "next": "Fold first, then cut on the fold."
+    }
+   ],
+   "safety": "Your child cuts sitting down, with blunt scissors. Scissors go away after."
+  },
+  "what-do-you-tell-kim": {
+   "title": "What do you tell Kim?",
+   "materials": "Paper and a pencil.",
+   "setup": "Say, \"Kim wants to cover a stage floor, {r}.\"",
+   "say": "Say, \"Kim writes: {w}.\" Ask, \"Is that right? Draw it if you like.\" Then ask, \"What did Kim do, and how would you explain it so that Kim sees it?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Explains with rows of squares.",
+     "means": "Your child has more than a rule.",
+     "next": "Ask, \"How would you explain it with no drawing?\""
+    },
+    {
+     "see": "Says only, \"You have to multiply.\"",
+     "means": "Your child knows the rule. The reason is still missing.",
+     "next": "Ask, \"Why times and not plus?\""
+    },
+    {
+     "see": "Looks only at the number, not at the unit.",
+     "means": "The unit is part of the answer.",
+     "next": "Ask, \"That many of what?\""
+    },
+    {
+     "see": "Finds a mistake where there is none.",
+     "means": "Kim can be right too.",
+     "next": "Draw it and count one row."
+    }
+   ],
+   "safety": "This needs only pencil and paper."
+  }
+ },
+ "lines": {
+  "side.a99s11": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a99s11.why": "11 × 9 = 99, so rows of 11 squares fit 9 times.",
+  "side.a32s4": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a32s4.why": "4 × 8 = 32, so rows of 4 squares fit 8 times.",
+  "side.a36s4": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a36s4.why": "4 × 9 = 36, so rows of 4 squares fit 9 times.",
+  "side.a84s12": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a84s12.why": "12 × 7 = 84, so rows of 12 squares fit 7 times.",
+  "side.a80s8": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a80s8.why": "8 × 10 = 80, so rows of 8 squares fit 10 times.",
+  "side.a55s5": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a55s5.why": "5 × 11 = 55, so rows of 5 squares fit 11 times.",
+  "side.a42s6": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a42s6.why": "6 × 7 = 42, so rows of 6 squares fit 7 times.",
+  "side.a132s12": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a132s12.why": "12 × 11 = 132, so rows of 12 squares fit 11 times.",
+  "side.a36s3": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a36s3.why": "3 × 12 = 36, so rows of 3 squares fit 12 times.",
+  "side.a70s10": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a70s10.why": "10 × 7 = 70, so rows of 10 squares fit 7 times.",
+  "side.a24s8": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a24s8.why": "8 × 3 = 24, so rows of 8 squares fit 3 times.",
+  "side.a120s10": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a120s10.why": "10 × 12 = 120, so rows of 10 squares fit 12 times.",
+  "side.a50s10": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a50s10.why": "10 × 5 = 50, so rows of 10 squares fit 5 times.",
+  "side.a44s11": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a44s11.why": "11 × 4 = 44, so rows of 11 squares fit 4 times.",
+  "side.a70s7": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a70s7.why": "7 × 10 = 70, so rows of 7 squares fit 10 times.",
+  "side.a110s10": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a110s10.why": "10 × 11 = 110, so rows of 10 squares fit 11 times.",
+  "side.a30s3": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a30s3.why": "3 × 10 = 30, so rows of 3 squares fit 10 times.",
+  "side.a84s7": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a84s7.why": "7 × 12 = 84, so rows of 7 squares fit 12 times.",
+  "side.a80s10": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a80s10.why": "10 × 8 = 80, so rows of 10 squares fit 8 times.",
+  "side.a60s12": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a60s12.why": "12 × 5 = 60, so rows of 12 squares fit 5 times.",
+  "side.a48s6": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a48s6.why": "6 × 8 = 48, so rows of 6 squares fit 8 times.",
+  "side.a24s4": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a24s4.why": "4 × 6 = 24, so rows of 4 squares fit 6 times.",
+  "side.a63s9": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a63s9.why": "9 × 7 = 63, so rows of 9 squares fit 7 times.",
+  "side.a21s3": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a21s3.why": "3 × 7 = 21, so rows of 3 squares fit 7 times.",
+  "side.a28s4": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a28s4.why": "4 × 7 = 28, so rows of 4 squares fit 7 times.",
+  "side.a24s3": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a24s3.why": "3 × 8 = 24, so rows of 3 squares fit 8 times.",
+  "side.a108s9": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a108s9.why": "9 × 12 = 108, so rows of 9 squares fit 12 times.",
+  "side.a48s8": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a48s8.why": "8 × 6 = 48, so rows of 8 squares fit 6 times.",
+  "side.a32s8": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a32s8.why": "8 × 4 = 32, so rows of 8 squares fit 4 times.",
+  "side.a48s4": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a48s4.why": "4 × 12 = 48, so rows of 4 squares fit 12 times.",
+  "side.a50s5": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a50s5.why": "5 × 10 = 50, so rows of 5 squares fit 10 times.",
+  "side.a110s11": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a110s11.why": "11 × 10 = 110, so rows of 11 squares fit 10 times.",
+  "side.a27s3": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a27s3.why": "3 × 9 = 27, so rows of 3 squares fit 9 times.",
+  "side.a30s10": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a30s10.why": "10 × 3 = 30, so rows of 10 squares fit 3 times.",
+  "side.a77s11": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a77s11.why": "11 × 7 = 77, so rows of 11 squares fit 7 times.",
+  "side.a40s5": "How long is the other side of this rectangle? Tap one. Then tap the check mark.",
+  "side.a40s5.why": "5 × 8 = 40, so rows of 5 squares fit 8 times.",
+  "unit": "You want to know how much or how far. Which unit fits? Tap one. Then tap the check mark.",
+  "unit.ft": "You go along a line, so you measure a length.",
+  "unit.sq": "You cover something flat, so you count squares."
+ }
+}

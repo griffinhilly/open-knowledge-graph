@@ -1,0 +1,195 @@
+{
+ "title": "Burning and fire",
+ "intro": "Your child is learning that burning is a chemical change: a fuel joins with oxygen and gives off heat and light. Fuel, oxygen and heat are all needed, and the burned stuff does not vanish. A substance is one kind of stuff.",
+ "errors": {
+  "mixes-up-the-sides": {
+   "means": "Your child may know the three words, but not yet what each one does.",
+   "next": "Ask, \"What was there, what could burn, and was it hot enough?\""
+  },
+  "thinks-it-is-destroyed": {
+   "means": "Your child may count only what can be seen. Many older students do, too.",
+   "next": "Ask, \"What went up into the air?\""
+  },
+  "forgets-the-oxygen": {
+   "means": "Your child may think that air weighs nothing.",
+   "next": "Say, \"Air has weight too.\" Then ask, \"What did the fuel take in?\""
+  },
+  "forgets-new-stuff": {
+   "means": "Your child may miss the new stuff because gases cannot be seen.",
+   "next": "Draw arrows for what goes in and what comes out."
+  },
+  "thinks-the-wick-burns": {
+   "means": "Your child may see the flame sitting on the wick.",
+   "next": "Ask, \"Then why does the candle get shorter?\""
+  },
+  "mixes-melting-and-burning": {
+   "means": "Your child may mix up the two, since both happen on a candle.",
+   "next": "Ask, \"Is it still the same stuff when it is cold?\""
+  },
+  "thinks-fire-is-a-thing": {
+   "means": "A flame moves and has a shape, so your child may take it for a thing.",
+   "next": "Ask, \"What is reacting there?\""
+  },
+  "thinks-only-wood-burns": {
+   "means": "Your child may have seen only wood and paper burn.",
+   "next": "Name others: wax, oil, gas, food, even thin iron."
+  },
+  "water-on-everything": {
+   "means": "Your child may know that water works on a wood fire.",
+   "next": "Say plainly, \"Never water on burning oil. Get out and shout for a grown-up.\""
+  },
+  "child-fights-fire": {
+   "means": "Your child may want to help, or may fear trouble.",
+   "next": "Say the order aloud together: out, shout, stay out, 911 from outside."
+  },
+  "does-not-use-the-text": {
+   "means": "Your child may be guessing.",
+   "next": "Read the text again and ask your child to tell it in their own words."
+  }
+ },
+ "tasks": {
+  "which-side-is-gone": {
+   "title": "Which side is gone?",
+   "about": "This checks whether your child can tell which side of the fire triangle was taken away."
+  },
+  "where-did-it-go": {
+   "title": "Where did it go?",
+   "about": "This checks whether your child can explain where the fuel went and what burning makes."
+  },
+  "in-and-out": {
+   "title": "What goes in and out",
+   "materials": "Paper and two colors. Nothing that burns.",
+   "setup": "Your child draws {thing} in the middle of the sheet, from memory or from a picture in a book.",
+   "say": "\"Draw arrows in one color for all that goes in. Use the other color for all that comes out. Write a word on each arrow.\" What goes in: {into}. What comes out: {out}. Ask, \"{q}\" Answer: {qa}. Then ask, \"If we caught it all and weighed it, would it be more or less than the fuel?\" Answer: more, because oxygen joined in.",
+   "watch": [
+    {
+     "see": "Draws an arrow in for air or oxygen.",
+     "means": "Your child may see burning as joining with something.",
+     "next": "Ask, \"Where is that oxygen afterward?\""
+    },
+    {
+     "see": "Draws only ash or only smoke coming out.",
+     "means": "Your child may be counting what the eye can see.",
+     "next": "Say, \"There are gases too. Which two do you know?\""
+    },
+    {
+     "see": "Says that the fuel is used up and gone.",
+     "means": "This is a very common idea, also among teenagers.",
+     "next": "Ask, \"Gone where?\" Follow it with your finger on the drawing."
+    },
+    {
+     "see": "Puts heat on both sides.",
+     "means": "That is right: heat starts it, and more heat comes out.",
+     "next": "Ask, \"Why does the fire then keep going by itself?\""
+    }
+   ],
+   "safety": "Nobody lights anything for this: no flame, candle, match, lighter or stove. A child who finds matches or a lighter does not touch them and tells a grown-up.",
+   "values": {
+    "why is the ash so light?": "Why is the ash so light?",
+    "why does it leave hardly any ash?": "Why does it leave hardly any ash?",
+    "why do we see nothing come out?": "Why do we see nothing come out?",
+    "why must the pipe point away from people?": "Why must the pipe point away from people?"
+   }
+  },
+  "the-fire-report": {
+   "title": "The fire report",
+   "materials": "Paper cut into three strips marked fuel, oxygen and heat, and tape.",
+   "setup": "Lay the three strips as a triangle. Read this made-up report: \"{r}\"",
+   "say": "\"Take away the strip that the report took away. Why did the fire stop?\" Answer: {side}. Ask, \"How else could trained people have stopped it?\" One answer: {other}. Then your child makes up a report for you. Last, ask, \"What would your own job be if you saw that fire?\" Answer: get out or away, shout for a grown-up, stay away, call 911 from outside.",
+   "watch": [
+    {
+     "see": "Takes the right strip and gives the reason from the report.",
+     "means": "Your child is using the triangle as a tool.",
+     "next": "Ask, \"Did that also change another side a little?\""
+    },
+    {
+     "see": "Says water for every fire.",
+     "means": "Water is what most stories show.",
+     "next": "Say, \"On burning oil, water throws the fire about. Trained people choose the way.\""
+    },
+    {
+     "see": "Names two sides.",
+     "means": "This can be right: one act can take away two sides.",
+     "next": "Ask, \"Which one did most of the work here?\""
+    },
+    {
+     "see": "Tells how they would put it out alone.",
+     "means": "Your child may want to be brave.",
+     "next": "Say, \"Getting out and calling is the brave job.\" Practice the words for a 911 call without dialing."
+    }
+   ],
+   "safety": "Nobody lights anything for this: no flame, candle, match, lighter or stove. A child who finds matches or a lighter does not touch them and tells a grown-up. Smoke or fire: Everybody gets out at once, takes nothing and shuts doors behind them. Feel a shut door with the back of your hand. If it is hot or has smoke behind it, it stays shut: use another way out. If there is no other way out, stay behind the shut door, call 911 and signal at the window. Crawl low under smoke only if that is the only way out. Go to the meeting place, call 911 from outside and never go back in."
+  }
+ },
+ "lines": {
+  "side": "What does this mostly take away from the fire? Tap one. Then tap the check mark.",
+  "side.f": "Nothing that can burn is left there, or it was moved out of the way.",
+  "side.o": "Fresh air cannot get to the fire. It soon has too little oxygen.",
+  "side.h": "Something cold takes the heat away. Soon it is too cool to burn.",
+  "side.r4": "There is no grass on the river, so the fire finds nothing to burn there.",
+  "side.r5": "Bare rock does not burn.",
+  "side.r10": "The goats ate what could have burned.",
+  "side.r11": "What could burn there was burned already.",
+  "side.r18": "The gas pushes the air away, and the oxygen goes with it.",
+  "burn.q1": "Where did the rest of the log go? Tap one. Then tap the check mark.",
+  "burn.q1.why": "The wood joined with oxygen and became gases, such as carbon dioxide and water vapor. Only the ash stayed.",
+  "burn.q2": "What does it all weigh, next to the log? Tap one. Then tap the check mark.",
+  "burn.q2.why": "Oxygen from the air joined the wood, and its weight counts too.",
+  "burn.q3": "What mostly fed the flame? Tap one. Then tap the check mark.",
+  "burn.q3.why": "The wax melts, climbs the wick, turns to gas and burns. The wick mostly carries it up.",
+  "burn.q4": "What happened to that wax? Tap one. Then tap the check mark.",
+  "burn.q4.why": "The wax on the plate is still wax. Only wax that feeds the flame burns.",
+  "burn.q5": "Where does the water on the window come from? Tap one. Then tap the check mark.",
+  "burn.q5.why": "Burning gas makes water vapor, which turns to drops on the cold glass.",
+  "burn.q6": "What is fire really? Tap one. Then tap the check mark.",
+  "burn.q6.why": "A flame is hot, glowing gas and soot where fuel and oxygen are reacting.",
+  "burn.q7": "Which side of the triangle is missing? Tap one. Then tap the check mark.",
+  "burn.q7.why": "Wood and air are there. What is missing is enough heat to start.",
+  "burn.q8": "Why can a campfire not burn out there? Tap one. Then tap the check mark.",
+  "burn.q8.why": "A campfire takes its oxygen from the air, and there is no air in space.",
+  "burn.q9": "Which side of the triangle is missing? Tap one. Then tap the check mark.",
+  "burn.q9.why": "Sand has already joined with oxygen long ago. It is no fuel.",
+  "burn.q10": "Why? Tap one. Then tap the check mark.",
+  "burn.q10.why": "Thin wood has a lot of outside for its weight, so it heats up faster.",
+  "burn.q11": "Why is the danger high? Tap one. Then tap the check mark.",
+  "burn.q11.why": "Dry grass heats up fast, and wind brings oxygen and carries sparks.",
+  "burn.q12": "Which idea does this film prove wrong? Tap one. Then tap the check mark.",
+  "burn.q12.why": "Some metals burn too, when they are thin and hot enough.",
+  "burn.q13": "What made them heavier? Tap one. Then tap the check mark.",
+  "burn.q13.why": "The iron took oxygen out of the air and held on to it.",
+  "burn.q14": "What is true? Tap one. Then tap the check mark.",
+  "burn.q14.why": "A candle flame stops well before all of the oxygen is gone.",
+  "burn.q15": "Where is it now? Tap one. Then tap the check mark.",
+  "burn.q15.why": "It is part of the carbon dioxide and the water vapor.",
+  "burn.q16": "Why can the flake not become paper again? Tap one. Then tap the check mark.",
+  "burn.q16.why": "Burning made new substances. The paper is not hiding in the flake.",
+  "burn.q17": "Which one made new substances? Tap one. Then tap the check mark.",
+  "burn.q17.why": "Melted ice is still water. Burned paper is ash and gases.",
+  "burn.q18": "What does the science say? Tap one. Then tap the check mark.",
+  "burn.q18.why": "The water sinks, turns to steam at once and throws the burning oil around. Nobody puts water on it.",
+  "burn.q19": "What do you do? Tap one. Then tap the check mark.",
+  "burn.q19.why": "Children do not put out fires. Everybody gets out and calls 911 from outside.",
+  "burn.q20": "What do you do? Tap one. Then tap the check mark.",
+  "burn.q20.why": "A lighter is heat and fuel in one. A grown-up takes care of it.",
+  "burn.q21": "What comes first? Tap one. Then tap the check mark.",
+  "burn.q21.why": "Go out, take nothing, call 911 from outside and never go back in.",
+  "burn.q22": "What is right? Tap one. Then tap the check mark.",
+  "burn.q22.why": "Nobody goes back in, not for a pet, a person or a thing. Firefighters have the gear.",
+  "burn.q23": "What is in that gas? Tap one. Then tap the check mark.",
+  "burn.q23.why": "Carbon dioxide and water vapor came out of gasoline and oxygen. Exhaust is poison to breathe.",
+  "burn.q24": "What are they waiting for? Tap one. Then tap the check mark.",
+  "burn.q24.why": "No fresh air gets in, so the oxygen is used up little by little.",
+  "burn.q25": "What is smoke? Tap one. Then tap the check mark.",
+  "burn.q25.why": "Smoke holds soot, tar and gases. It is poison to breathe.",
+  "burn.q26": "What did the lightning bring? Tap one. Then tap the check mark.",
+  "burn.q26.why": "The tree is the fuel, and the air was there already.",
+  "burn.q27": "What did the pump bring? Tap one. Then tap the check mark.",
+  "burn.q27.why": "With more oxygen the coal burns faster.",
+  "burn.q28": "Why? Tap one. Then tap the check mark.",
+  "burn.q28.why": "The heat first has to boil the water away.",
+  "burn.q29": "Where did the warmth come from? Tap one. Then tap the check mark.",
+  "burn.q29.why": "The reaction gives off energy as heat and light.",
+  "burn.q30": "How is that like a fire? Tap one. Then tap the check mark.",
+  "burn.q30.why": "You breathe out carbon dioxide and water vapor, which a fire makes too."
+ }
+}

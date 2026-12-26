@@ -1,0 +1,928 @@
+{
+ "topic": "muscular-system-ls",
+ "understand": {
+  "three": "three kinds: skeletal muscle has stripes and works when you want it to; smooth muscle has no stripes, sits in the walls of hollow parts and works by itself; heart muscle has stripes and branches and beats by itself",
+  "pull": "a muscle can only pull and let go, never push",
+  "pair": "so each joint has muscles on both sides that take turns",
+  "cord": "a tendon ties muscle to bone; the pull runs along it",
+  "still": "muscles also work when nothing moves",
+  "heat": "working muscles give off heat",
+  "bodies": "every body has all three kinds; strength differs, and chairs, braces and helpers are part of how people move"
+ },
+ "can": {
+  "type": {
+   "claim": "recognize",
+   "does": "tells the three kinds apart by place, look and job"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains movement and stillness by pull, partner, tendon and signal"
+  },
+  "bite": {
+   "claim": "explain",
+   "does": "tells which kind works at each stage of an everyday event"
+  },
+  "picture": {
+   "claim": "transfer",
+   "does": "reads from a picture which side of a joint pulls"
+  }
+ },
+ "errors": {
+  "mixes-up-the-kinds": {
+   "looks": "mixes up skeletal and heart muscle, or names another kind",
+   "suggests": "both have stripes",
+   "next": "ask: where is it, and does it wait for you?"
+  },
+  "forgets-hidden-muscle": {
+   "looks": "does not count the muscles inside",
+   "suggests": "the word muscle is mostly used for arms",
+   "next": "ask: what moves the food along?"
+  },
+  "one-kind-inside": {
+   "looks": "mixes up heart and smooth muscle",
+   "suggests": "both work by themselves",
+   "next": "ask: is it in the heart? only then is it heart muscle"
+  },
+  "muscle-pushes": {
+   "looks": "says that a muscle pushes",
+   "suggests": "we do push things",
+   "next": "ask: which joint gets straight, and where is the muscle that pulls it?"
+  },
+  "bone-moves-itself": {
+   "looks": "says that the part moves by itself",
+   "suggests": "the pull cannot be seen",
+   "next": "feel your own upper arm while you bend it softly"
+  },
+  "forgets-the-tendon": {
+   "looks": "leaves out what ties muscle to bone",
+   "suggests": "may be a new word",
+   "next": "feel the cord above your heel"
+  },
+  "still-means-idle": {
+   "looks": "says that muscles rest when nothing moves",
+   "suggests": "no movement can be seen",
+   "next": "hold an empty hand out for a few breaths: what do you feel?"
+  },
+  "heart-obeys": {
+   "looks": "says that one can order the heart, or the dark dot in the eye",
+   "suggests": "they do change",
+   "next": "try it: tell the heart to stop; it goes on"
+  },
+  "bodies-must-match": {
+   "looks": "says that weak or small muscles are no muscles",
+   "suggests": "pictures of muscles mostly show big ones",
+   "next": "say: every body has all three kinds"
+  },
+  "does-not-use-the-text": {
+   "looks": "picks something that does not follow",
+   "suggests": "may be guessing",
+   "next": "read again: what pulls on what?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-of-the-three",
+   "can": "type",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "type",
+    "groups": {
+     "k": "skeletal muscle",
+     "s": "smooth muscle",
+     "h": "heart muscle"
+    },
+    "items": [
+     {
+      "t": "lifts a spoon to your mouth",
+      "g": "k",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "h": "mixes-up-the-kinds"
+      }
+     },
+     {
+      "t": "has stripes and works when you want it to",
+      "g": "k",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "h": "mixes-up-the-kinds"
+      }
+     },
+     {
+      "t": "is tied to a bone by a tendon",
+      "g": "k",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "h": "mixes-up-the-kinds"
+      }
+     },
+     {
+      "t": "turns the wheels of a wheelchair",
+      "g": "k",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "h": "mixes-up-the-kinds"
+      }
+     },
+     {
+      "t": "closes your jaw on a cracker",
+      "g": "k",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "h": "mixes-up-the-kinds"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "pulls the corners of your mouth into a smile",
+      "g": "k",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "h": "mixes-up-the-kinds"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "straightens your knee",
+      "g": "k",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "h": "mixes-up-the-kinds"
+      }
+     },
+     {
+      "t": "moves your eyeball to the left",
+      "g": "k",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "h": "mixes-up-the-kinds"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "keeps your head up while you read",
+      "g": "k",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "h": "mixes-up-the-kinds"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "presses the keys of a piano",
+      "g": "k",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "h": "mixes-up-the-kinds"
+      }
+     },
+     {
+      "t": "holds a pencil",
+      "g": "k",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "h": "mixes-up-the-kinds"
+      }
+     },
+     {
+      "t": "squeezes a swallowed bite down to the stomach",
+      "g": "s",
+      "e": {
+       "k": "forgets-hidden-muscle",
+       "h": "one-kind-inside"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "squeezes and mixes food in the stomach",
+      "g": "s",
+      "e": {
+       "k": "forgets-hidden-muscle",
+       "h": "one-kind-inside"
+      }
+     },
+     {
+      "t": "moves mush along the gut",
+      "g": "s",
+      "e": {
+       "k": "forgets-hidden-muscle",
+       "h": "one-kind-inside"
+      }
+     },
+     {
+      "t": "makes a blood vessel narrower when you are cold",
+      "g": "s",
+      "e": {
+       "k": "forgets-hidden-muscle",
+       "h": "one-kind-inside"
+      }
+     },
+     {
+      "t": "has no stripes and works slowly",
+      "g": "s",
+      "e": {
+       "k": "forgets-hidden-muscle",
+       "h": "one-kind-inside"
+      }
+     },
+     {
+      "t": "makes the dark dot in your eye smaller",
+      "g": "s",
+      "e": {
+       "k": "forgets-hidden-muscle",
+       "h": "one-kind-inside"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "sits in the wall of the bladder",
+      "g": "s",
+      "e": {
+       "k": "forgets-hidden-muscle",
+       "h": "one-kind-inside"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "makes the tubes in the lungs narrower",
+      "g": "s",
+      "e": {
+       "k": "forgets-hidden-muscle",
+       "h": "one-kind-inside"
+      }
+     },
+     {
+      "t": "stands your arm hairs up in goose bumps",
+      "g": "s",
+      "e": {
+       "k": "forgets-hidden-muscle",
+       "h": "one-kind-inside"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "squeezes the baby out in a birth",
+      "g": "s",
+      "e": {
+       "k": "forgets-hidden-muscle",
+       "h": "one-kind-inside"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "lets more blood into a warm hand",
+      "g": "s",
+      "e": {
+       "k": "forgets-hidden-muscle",
+       "h": "one-kind-inside"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "pumps blood to the lungs",
+      "g": "h",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "s": "one-kind-inside"
+      }
+     },
+     {
+      "t": "has stripes and works by itself",
+      "g": "h",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "s": "one-kind-inside"
+      }
+     },
+     {
+      "t": "squeezes about once each second while you sit",
+      "g": "h",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "s": "one-kind-inside"
+      }
+     },
+     {
+      "t": "has branched cells that pass the signal on",
+      "g": "h",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "s": "one-kind-inside"
+      }
+     },
+     {
+      "t": "never works in an arm, a leg or the gut",
+      "g": "h",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "s": "one-kind-inside"
+      }
+     },
+     {
+      "t": "pushes blood out to your toes with each beat",
+      "g": "h",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "s": "one-kind-inside"
+      }
+     },
+     {
+      "t": "makes the beat that you can feel at your wrist",
+      "g": "h",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "s": "one-kind-inside"
+      }
+     },
+     {
+      "t": "rests only for a moment between two beats",
+      "g": "h",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "s": "one-kind-inside"
+      }
+     },
+     {
+      "t": "makes the thump that a doctor listens for",
+      "g": "h",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "s": "one-kind-inside"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "goes faster by itself when you run",
+      "g": "h",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "s": "one-kind-inside"
+      }
+     },
+     {
+      "t": "squeezes from bottom to top to send blood out",
+      "g": "h",
+      "e": {
+       "k": "mixes-up-the-kinds",
+       "s": "one-kind-inside"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-pulls-here",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "move",
+    "items": [
+     {
+      "id": "q1",
+      "show": "The biceps bends the elbow. Now Noor wants to straighten her arm.",
+      "a": "The muscle at the back",
+      "no": {
+       "The biceps, by pushing": "muscle-pushes",
+       "The bone, by itself": "bone-moves-itself"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "Ty pushes a shopping cart. \"See,\" he says, \"muscles can push!\"",
+      "a": "Muscles pull his elbows straight.",
+      "no": {
+       "Muscles get longer and press.": "muscle-pushes",
+       "Air fills the muscles up.": "muscle-pushes"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "A tendon in a made-up robot arm is cut. The motor still pulls.",
+      "a": "It does not move.",
+      "no": {
+       "It moves faster.": "forgets-the-tendon",
+       "It moves backward.": "forgets-the-tendon"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "An astronaut in space swallows a bite. Up there nothing falls down.",
+      "a": "Yes, muscle squeezes it along.",
+      "no": {
+       "No, food can only fall down.": "forgets-hidden-muscle",
+       "No, the mouth must close first.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "Lena sleeps. Her arms and legs are quiet.",
+      "a": "Heart, gut and breathing ones",
+      "no": {
+       "None of them, she rests": "forgets-hidden-muscle",
+       "Only those of the legs": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "You sit still and hold a cup in the air. Nothing moves.",
+      "a": "They keep on pulling.",
+      "no": {
+       "They have a rest.": "still-means-idle",
+       "They push the cup up.": "muscle-pushes"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "Omar tells his heart: \"Stop for one second!\"",
+      "a": "It goes on beating.",
+      "no": {
+       "It stops for one second.": "heart-obeys",
+       "It turns over once.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "Rosa runs to the bus, and her heart beats fast.",
+      "a": "Nerves and messengers in the blood",
+      "no": {
+       "Rosa, by a clear order": "heart-obeys",
+       "Her legs, by pulling on it": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "Kai has weak muscles from birth and drives a power chair with one finger.",
+      "a": "His heart and gut muscles work too.",
+      "no": {
+       "He has no muscles at all.": "bodies-must-match",
+       "His finger moves with no muscle.": "forgets-hidden-muscle"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "June wheels her chair up a ramp.",
+      "a": "Arms, shoulders and chest",
+      "no": {
+       "Calves and feet": "does-not-use-the-text",
+       "Only those in the hands": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "Two muscles sit on both sides of a joint. Both pull equally hard.",
+      "a": "It stays still and firm.",
+      "no": {
+       "It bends and stretches at once.": "does-not-use-the-text",
+       "It falls apart right away.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "A muscle gets shorter.",
+      "a": "It gets thicker.",
+      "no": {
+       "It gets lighter.": "does-not-use-the-text",
+       "It fills with air.": "muscle-pushes"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "The smile muscles are tied to skin.",
+      "a": "The skin of the face",
+      "no": {
+       "The bones of the skull": "does-not-use-the-text",
+       "The teeth in the jaw": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "Sam shivers at the bus stop.",
+      "a": "Muscles make heat.",
+      "no": {
+       "Muscles scare the cold away.": "does-not-use-the-text",
+       "Muscles get a short nap.": "still-means-idle"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "A drink of cold water moves along the gut for hours, though you think of other things.",
+      "a": "Smooth muscle",
+      "no": {
+       "Skeletal muscle": "mixes-up-the-kinds",
+       "Heart muscle": "one-kind-inside"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "Two pictures: muscle A has stripes, muscle B has none. One is from an arm, one from a stomach.",
+      "a": "B",
+      "no": {
+       "A": "mixes-up-the-kinds",
+       "Neither of them": "forgets-hidden-muscle"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "A picture shows striped cells with branches that hang together.",
+      "a": "The heart",
+      "no": {
+       "The stomach": "one-kind-inside",
+       "The thigh": "mixes-up-the-kinds"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "Pip has thin arms and Max has thick ones. Pip lifts the box more easily, because he has done it all summer.",
+      "a": "Size is not all that counts.",
+      "no": {
+       "Thin arms are always stronger.": "bodies-must-match",
+       "Max has fewer muscles.": "bodies-must-match"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "A frog, a bird and a person all bend a leg.",
+      "a": "Muscles that pull",
+      "no": {
+       "Blood that pushes": "muscle-pushes",
+       "Skin that shrinks": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "A nerve in a made-up story cannot bring the signal to the foot.",
+      "a": "It does not move when wanted.",
+      "no": {
+       "It moves by its own plan.": "bone-moves-itself",
+       "It moves better than before.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "Bo's leg was in a cast for weeks. The muscle got thinner.",
+      "a": "Using it, step by step",
+      "no": {
+       "Resting it for a year": "still-means-idle",
+       "Pushing it with a finger": "muscle-pushes"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "You step from the dark into bright light. The dark dot in your eye gets small.",
+      "a": "No, smooth muscle does it.",
+      "no": {
+       "Yes, I gave the order.": "heart-obeys",
+       "No, no muscle is there.": "forgets-hidden-muscle"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "You breathe without thinking. But you can also take one slow breath on purpose.",
+      "a": "Skeletal muscle",
+      "no": {
+       "Smooth muscle": "forgets-hidden-muscle",
+       "Heart muscle": "one-kind-inside"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "A blood vessel gets narrower in the cold.",
+      "a": "Heat",
+      "no": {
+       "Food": "does-not-use-the-text",
+       "Air": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q25",
+      "show": "Ligament and tendon sound alike. One ties bone to bone, one ties muscle to bone.",
+      "a": "The tendon",
+      "no": {
+       "The ligament": "forgets-the-tendon",
+       "Neither of them": "forgets-the-tendon"
+      }
+     },
+     {
+      "id": "q26",
+      "show": "Mo opens his hand wide. The muscles for that sit mostly in the lower arm.",
+      "a": "Along thin, long tendons",
+      "no": {
+       "Through the blood": "does-not-use-the-text",
+       "Through the nails": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q27",
+      "show": "The arm is straight. The front muscle is long and soft.",
+      "a": "It lets go.",
+      "no": {
+       "It pushes.": "muscle-pushes",
+       "It is broken.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q28",
+      "show": "A doctor hears a heart: thump, pause, thump, pause.",
+      "a": "It fills with blood.",
+      "no": {
+       "It is switched off.": "does-not-use-the-text",
+       "It takes a breath of air.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q29",
+      "show": "A bodybuilder and a baby stand in a drawing.",
+      "a": "Both of them",
+      "no": {
+       "Only the bodybuilder": "bodies-must-match",
+       "Only the baby": "bodies-must-match"
+      }
+     },
+     {
+      "id": "q30",
+      "show": "Ravi's brace holds his ankle, because the muscles there are weak.",
+      "a": "It holds the joint for them.",
+      "no": {
+       "It turns into a muscle.": "does-not-use-the-text",
+       "It stops all his muscles.": "bodies-must-match"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-works-when",
+   "can": "bite",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ev": "eating an apple slice",
+      "st": "the hand lifts it: skeletal; the jaw chews: skeletal; the food pipe squeezes it down: smooth; the stomach mixes it: smooth; blood carries the food on: heart"
+     },
+     {
+      "ev": "coming in from the cold",
+      "st": "shivering: skeletal; goose bumps: smooth; vessels in the skin get narrower: smooth; blood goes on round: heart; the hand rubs the arm: skeletal"
+     },
+     {
+      "ev": "reading a book in bed",
+      "st": "the eyes run along the line: skeletal; the dark dot in the eye fits the light: smooth; the hand turns a page: skeletal; breathing: skeletal; supper moves on: smooth; the heart beats: heart"
+     },
+     {
+      "ev": "going up a ramp, on foot or in a wheelchair",
+      "st": "legs, or arms and shoulders: skeletal; vessels in the working muscles get wider: smooth; the heart beats faster: heart; back and belly hold you up: skeletal"
+     }
+    ]
+   },
+   "materials": "paper; three colors",
+   "setup": "today: {ev} | your child draws a figure, of any body and any way of moving",
+   "ask": "your child tells it step by step and marks each place where a muscle works | one color for each kind: skeletal, smooth, heart | some that belong there: {st} | ask: which of them waited for an order? | ask: which would still work if you fell asleep now? | your child finds one more",
+   "watch": [
+    {
+     "see": "marks muscles inside too",
+     "means": "sees more than arms and legs",
+     "next": "ask: which hollow part is it in the wall of?"
+    },
+    {
+     "see": "marks breathing as smooth",
+     "means": "a fair guess, since it runs by itself",
+     "next": "say: it is striped, and you can take it over; ask how one could test that"
+    },
+    {
+     "see": "colors only big muscles",
+     "means": "may think of sport",
+     "next": "ask: how does the bite get from mouth to stomach?"
+    },
+    {
+     "see": "asks about a part of the own body that is weak or hurts",
+     "means": "wants to know",
+     "next": "answer calmly; a doctor or a therapist can say more"
+    }
+   ],
+   "safety": "drawing and talking | nobody eats while lying down, running or laughing"
+  },
+  {
+   "id": "which-side-pulls",
+   "can": "picture",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "somebody in a wheelchair with straight arms, hands on the wheels",
+      "side": "the back of the upper arms: it pulled the elbows straight",
+      "back": "the front of the upper arms bends them again for the next push"
+     },
+     {
+      "pic": "a cook who lifts a spoon to taste",
+      "side": "the front of the upper arm: it bent the elbow",
+      "back": "the front lets go slowly and the arm sinks by its weight; to pull it quite straight, the back of the upper arm works"
+     },
+     {
+      "pic": "somebody who sits and stretches one lower leg out",
+      "side": "the front of the thigh: it pulls the knee straight",
+      "back": "the back of the thigh bends it"
+     },
+     {
+      "pic": "a dog that lifts its nose to the sky",
+      "side": "the back of the neck",
+      "back": "the front of the neck, helped by the weight of the head"
+     }
+    ]
+   },
+   "materials": "a picture or a quick drawing | a pencil",
+   "setup": "the picture: {pic}",
+   "ask": "your child draws the bones as sticks and one joint as a dot | then draws the muscle that got shorter, as a thick line on the side of the joint where it sits | answer: {side} | ask: how does it get back? | answer: {back} | ask: where would the tendon be? (at the ends of the thick line) | last, your child poses softly, or you do, and the other says who pulls",
+   "watch": [
+    {
+     "see": "draws the muscle across the joint",
+     "means": "knows that it must reach the next bone",
+     "next": "ask: what would happen if both its ends were on one bone?"
+    },
+    {
+     "see": "draws it on the wrong side",
+     "means": "left and right of a joint are hard to see",
+     "next": "bend a strip of paper: which side gets shorter?"
+    },
+    {
+     "see": "says that the same muscle pushes it back",
+     "means": "the most common mistake",
+     "next": "pull a string, then push it: what does it do?"
+    },
+    {
+     "see": "cannot or does not want to pose",
+     "means": "fine: the drawing is the task",
+     "next": "pick a picture of a person or an animal your child likes"
+    }
+   ],
+   "safety": "easy, slow moves only; no lifting, no holding as long as one can, nobody is compared | stop if anything hurts | string goes near no neck and is put away after"
+  },
+  {
+   "id": "answer-the-letter",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "I am ten and I do no sport. So I have no muscles, right?",
+      "a": "you have more than 600 that move bones and skin, and smooth ones and a heart too; you use them to sit, blink and write"
+     },
+     {
+      "l": "My muscles push me up the stairs, so they can push.",
+      "a": "they pull the knee and the hip straight; the leg then pushes on the stair"
+     },
+     {
+      "l": "My heart must get tired. Should I tell it to rest?",
+      "a": "it rests for a moment between two beats, and it does not take orders"
+     },
+     {
+      "l": "My friend uses a wheelchair. Do the muscles of my friend work?",
+      "a": "yes: heart, gut, face and breathing muscles do; how strong arms and legs are differs from person to person; the friend knows best and need not explain"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read a made-up letter to a science page: {l}",
+   "ask": "your child writes or says an answer: kind, short and true | some facts for it: {a} | ask: which one sentence helps the writer most? | ask: what could the writer look at or feel to see it? | then your child makes up a letter with a mistake for you",
+   "watch": [
+    {
+     "see": "answers the mistake and stays friendly",
+     "means": "can explain, not only know",
+     "next": "ask: what would the writer ask next?"
+    },
+    {
+     "see": "writes only yes or no",
+     "means": "knows it, but not how to show it",
+     "next": "ask: how do you know?"
+    },
+    {
+     "see": "uses the word tendon or smooth muscle",
+     "means": "has the words",
+     "next": "ask: how would you say it to a child of five?"
+    },
+    {
+     "see": "laughs at the writer",
+     "means": "the mistakes can sound funny",
+     "next": "say: many grown-ups believe this one; how did they get the idea?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which muscles obey and which do not": "muscular-system-overview has that game",
+  "feeling both sides of the arm": "bones-and-muscles",
+  "tests of strength or how long one can hold": "bodies differ; no contests",
+  "fibers and how they slide": "later"
+ },
+ "sources": [
+  "https://training.seer.cancer.gov/anatomy/muscular/types.html",
+  "https://medlineplus.gov/ency/anatomyvideos/000089.htm (opened: nerves only)",
+  "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-7-cardiac-muscle-tissue",
+  "https://en.wikipedia.org/wiki/Smooth_muscle",
+  "https://en.wikipedia.org/wiki/Esophagus"
+ ],
+ "lines": {
+  "type": "which kind of muscle?",
+  "type.k": "it pulls on a bone or on skin, and you can use it when you want to",
+  "type.s": "it sits in the wall of a hollow part inside the body and works by itself",
+  "type.h": "this kind is found only in the wall of the heart",
+  "type.r5": "the jaw is a bone",
+  "type.r6": "it pulls on skin, and it is of the same striped kind",
+  "type.r8": "six small striped muscles turn each eye",
+  "type.r9": "it works for hours without your thinking of it, but you can nod when you want",
+  "type.r12": "the lower part of the food pipe works by itself",
+  "type.r17": "the ring in the colored part of the eye is smooth muscle",
+  "type.r18": "it squeezes by itself; the gate below it has a striped part that you can hold",
+  "type.r20": "a tiny smooth muscle sits at each hair",
+  "type.r21": "the wall of the womb is smooth muscle",
+  "type.r22": "it lets go, and the vessel gets wider",
+  "type.r31": "the valves shut with a thump when it squeezes",
+  "type.r33": "the lower rooms wring the blood upward",
+  "move.q1": "what pulls?",
+  "move.q1.why": "a muscle can only pull; its partner on the other side pulls the arm straight",
+  "move.q2": "what happens in his arms?",
+  "move.q2.why": "the hands push the cart, but inside the arm a muscle pulls on a bone",
+  "move.q3": "what does the arm do?",
+  "move.q3.why": "the pull does not reach the bone; a tendon ties muscle to bone",
+  "move.q4": "does the bite still reach the stomach?",
+  "move.q4.why": "rings of muscle pull tight behind the bite, and that squeezes it along, also where nothing falls",
+  "move.q5": "which muscles are at work?",
+  "move.q5.why": "the inside never stops, day or night",
+  "move.q6": "what do the arm muscles do?",
+  "move.q6.why": "to hold is work too: without the pull the cup would sink",
+  "move.q7": "what happens?",
+  "move.q7.why": "heart muscle has a beat of its own and does not wait for orders",
+  "move.q8": "who told it to?",
+  "move.q8.why": "the body does it by itself; one cannot simply order it",
+  "move.q9": "which is true?",
+  "move.q9.why": "every body has muscles of all three kinds; how strong they are differs",
+  "move.q10": "which muscles do the most work?",
+  "move.q10.why": "they pull and straighten the arms again and again",
+  "move.q11": "what does the joint do?",
+  "move.q11.why": "this is how you hold a hand steady",
+  "move.q12": "what else happens to it?",
+  "move.q12.why": "the same muscle stuff is in a shorter space",
+  "move.q13": "what do they move?",
+  "move.q13.why": "not each muscle needs a bone at both ends",
+  "move.q14": "what is the shivering good for?",
+  "move.q14.why": "working muscle gives off warmth",
+  "move.q15": "which kind of muscle does that?",
+  "move.q15.why": "smooth muscle sits in the walls of hollow parts and needs no orders",
+  "move.q16": "which is from the stomach?",
+  "move.q16.why": "smooth muscle has no stripes, and so it has its name",
+  "move.q17": "where are they from?",
+  "move.q17.why": "only heart muscle has both stripes and branches",
+  "move.q18": "what does that show?",
+  "move.q18.why": "practice and the signals from the nerves count too; bodies differ",
+  "move.q19": "what moves the bones?",
+  "move.q19.why": "animals with bones move them in the same way",
+  "move.q20": "what does the foot do, though its muscles are healthy?",
+  "move.q20.why": "a skeletal muscle waits for a signal along a nerve",
+  "move.q21": "what helps it to come back?",
+  "move.q21.why": "a muscle that is used builds up; a doctor or a therapist says how much",
+  "move.q22": "did you decide that?",
+  "move.q22.why": "it shields the eye by itself",
+  "move.q23": "which kind is the breathing muscle?",
+  "move.q23.why": "the diaphragm is striped; it runs by itself and also takes orders",
+  "move.q24": "what does that save?",
+  "move.q24.why": "less warm blood flows to the cold skin",
+  "move.q25": "which one does a muscle pull on?",
+  "move.q25.why": "the tendon passes the pull on to the bone",
+  "move.q26": "how does the pull get to the fingers?",
+  "move.q26.why": "look at the back of a hand: the cords under the skin are tendons",
+  "move.q27": "what is the front muscle doing?",
+  "move.q27.why": "while one pulls, its partner lets go",
+  "move.q28": "what happens in the pause?",
+  "move.q28.why": "the muscle lets go, and blood flows in",
+  "move.q29": "who has a smooth muscle in the gut?",
+  "move.q29.why": "each body has all three kinds",
+  "move.q30": "what does the brace do?",
+  "move.q30.why": "a brace, a chair or a hand can do a part of the work"
+ }
+}

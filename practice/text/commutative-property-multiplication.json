@@ -1,0 +1,92 @@
+{
+ "title": "Swapping the numbers in ×",
+ "intro": "Your child is learning that in × the two numbers may change places and the product stays. The sign = means that both sides are the same amount.",
+ "errors": {
+  "adds-instead": {
+   "means": "Your child gave the sum of the two numbers, such as 9 for 3 × 6. They may add the numbers in sight.",
+   "next": "Draw 3 rows with 6 dots in each. Ask, \"Is that 9 dots?\""
+  },
+  "multiplies-one-part-only": {
+   "means": "Your child multiplied only the tens or only the ones, such as 32 or 16 for 12 × 3. They may lose a part of the larger number.",
+   "next": "Draw 3 rows with ten dots and 2 dots in each. Ask, \"Which dots were left out?\""
+  },
+  "one-group-off": {
+   "means": "Your child had one group too many or too few, such as 32 or 16 for 3 × 8. They may lose track of the groups while counting on.",
+   "next": "Write the total so far after each group. Then count the groups."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child picked one that has little to do with the question. It may be a guess.",
+   "next": "Draw it with dots, then look again."
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child wrote the number that stands there already, or the product. They may read = as \"here comes the answer\".",
+   "next": "Cover the right side. Ask, \"What must it be worth?\""
+  }
+ },
+ "tasks": {
+  "both-sides-the-same": {
+   "title": "Both sides the same",
+   "about": "This checks whether your child can find the missing number when the two numbers have swapped."
+  },
+  "turn-it-if-it-helps": {
+   "title": "Turn it if it helps",
+   "about": "This checks whether your child can work out products in whichever order is easier."
+  },
+  "two-seats-at-one-corner": {
+   "title": "Two seats, one sheet",
+   "materials": "Paper, a pencil and a table with a corner.",
+   "setup": "Sit on one side of the table, with your child on the next side, around the corner. Between you lies a sheet with {r} rows of {c} dots, straight for you.",
+   "say": "\"Write with × what you see from your seat, rows first. I will too.\" Show both. Ask, \"Who is right? How can both be right?\" Then change seats and look again. Answer: {ans}. Nobody touched a dot.",
+   "watch": [
+    {
+     "see": "Says that both are right and why.",
+     "means": "Your child may see that the order depends on where you look from.",
+     "next": "Ask, \"Is there a sheet where we both write the same? Try 4 rows of 4.\""
+    },
+    {
+     "see": "Says that one of you is wrong.",
+     "means": "Your child may think there is one right way to look.",
+     "next": "Change seats and read again."
+    },
+    {
+     "see": "Writes both facts at once.",
+     "means": "Your child may see rows and columns together.",
+     "next": "Ask, \"Which one belongs to your seat?\""
+    },
+    {
+     "see": "Writes the number in a row first.",
+     "means": "That is fine. It is another way of writing.",
+     "next": "Agree on rows first, then compare."
+    }
+   ]
+  },
+  "the-easier-way-round": {
+   "title": "The easier way round",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {f}.",
+   "say": "\"You can add up {b} again and again, or add up {a} again and again.\" Ask before working it out, \"Which would you rather do? Why?\" Then, \"Do it. Why may you choose?\" Answer: {t}. Ways: {w}.",
+   "watch": [
+    {
+     "see": "Chooses with a reason: fewer steps, or friendlier numbers.",
+     "means": "Your child may use the swap as a tool.",
+     "next": "Ask, \"When does it make no difference?\""
+    },
+    {
+     "see": "Always starts with the first number.",
+     "means": "Your child may not trust the swap yet.",
+     "next": "Do both and compare the last number."
+    },
+    {
+     "see": "Likes the way with more steps because those jumps are easy.",
+     "means": "That is a good reason too.",
+     "next": "Ask, \"How do you keep count of the jumps?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "gap": "Both sides must be worth the same. Which number is missing? Tap one. Then tap the check mark.",
+  "gap.why": "The same two numbers stand on both sides, only in another order. So you need not work out anything.",
+  "gap.one": "Times 1 changes nothing, so here you do need the product of the other side."
+ }
+}

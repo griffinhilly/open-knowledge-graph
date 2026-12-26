@@ -1,0 +1,235 @@
+{
+ "title": "Taking three-digit numbers apart",
+ "intro": "Your child is learning that 247 is 200 and 40 and 7, and that the parts can be chosen in other ways. Taking a number apart does not change it.",
+ "errors": {
+  "gives-the-digit": {
+   "means": "Your child gives 5 where 50 is missing. Your child may read the digit, not its worth.",
+   "next": "Ask, \"Five what? Ones, tens or hundreds?\""
+  },
+  "one-place-off": {
+   "means": "Your child gives ten times too much or too little. Your child may put the part in the wrong place.",
+   "next": "Add all the parts together and ask, \"Do you get the number?\""
+  },
+  "counts-a-part-twice": {
+   "means": "Your child gives a part that is there already, together with the missing one. Your child may not have crossed off the parts in sight.",
+   "next": "Cross off each part you see and ask, \"What is left?\""
+  },
+  "looks-at-the-digit-only": {
+   "means": "Your child gives the usual part, though a hundred or a ten is still missing. Your child may expect the usual parts only.",
+   "next": "Add the parts you see and ask, \"How far is it to the number?\""
+  },
+  "adds-the-digits": {
+   "means": "Your child adds the last two digits. Your child may treat digits as ones.",
+   "next": "Say the number aloud and ask, \"Which part comes after the hundreds?\""
+  },
+  "trusts-only-the-usual-parts": {
+   "means": "Your child says that 200 + 140 + 7 is not 347. Your child may think that only 300 + 40 + 7 is allowed.",
+   "next": "Add the parts from left to right."
+  },
+  "matches-the-digits-only": {
+   "means": "Your child sees the right digits and says yes. Your child may not look at what each part is worth.",
+   "next": "Add the parts and compare."
+  },
+  "looks-the-wrong-way": {
+   "means": "Your child sees that the two differ, but not which is more. Your child may mix up the two.",
+   "next": "Write both numbers one under the other."
+  },
+  "adds-the-parts-wrong": {
+   "means": "Your child says that hundreds, tens and ones do not make the number, though they do, such as 1 + 700 + 40 for 741. Your child may have a slip in adding, or expect the hundreds first.",
+   "next": "Say each part aloud, the largest first, then the whole number."
+  }
+ },
+ "tasks": {
+  "the-missing-part": {
+   "title": "The missing part",
+   "about": "This checks whether your child can find the missing part."
+  },
+  "do-the-parts-make-it": {
+   "title": "Do the parts make it?",
+   "about": "This checks whether your child can see whether parts make the number."
+  },
+  "cards-that-cover-each-other": {
+   "title": "Cards that cover each other",
+   "materials": "Paper cards, all of the same height: 100 to 900 on long ones, 10 to 90 on middle ones, 1 to 9 on short ones. A pencil.",
+   "setup": "Lay out {p}. Show how to lay the shorter cards on the longer ones, all level at the right end.",
+   "say": "Ask, \"Which number will it be? Say it before you lay the cards together.\" Then lay them together and read. Ask, \"What is hidden under the cards?\" Your child pulls the number apart and writes it with plus. Answer: {n} = {s}. Cards used: {k}. {z}.",
+   "watch": [
+    {
+     "see": "Says the number before laying the cards.",
+     "means": "Your child may join the parts in the head.",
+     "next": "Ask, \"Which card must change to make it 10 more?\""
+    },
+    {
+     "see": "Writes the parts in a row: {b}.",
+     "means": "Your child may write what is heard.",
+     "next": "Lay the cards on top of each other and ask, \"Where did the zeros go?\""
+    },
+    {
+     "see": "Asks where the 0 comes from, or why there is none.",
+     "means": "Your child looks closely.",
+     "next": "Pull the short card away and ask, \"What comes to light?\""
+    },
+    {
+     "see": "Lays the cards level at the left end.",
+     "means": "The places no longer fit.",
+     "next": "Say, \"The ones stand under the ones, at the right.\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in.",
+   "values": {
+    "no card for the tens: the 0 of the 300 stays in sight": "There is no card for the tens, so the 0 of the 300 stays in sight",
+    "no card for the ones: the 0 of the 80 stays in sight": "There is no card for the ones, so the 0 of the 80 stays in sight",
+    "no 0 in sight": "There is no 0 in sight"
+   }
+  },
+  "when-the-hundreds-run-out": {
+   "title": "When the hundreds run out",
+   "materials": "Paper slips that you make together, marked 100, 10 and 1. Make 5 of the hundreds, and at least 15 each of 10 and 1.",
+   "setup": "Say, \"These are points in a play game. Pay {n} points.\"",
+   "say": "Your child lays out {n} with as few slips as possible. Say, \"Now the bank has only {H} of the hundreds. Pay {n} again.\" Ask, \"Is it still the same amount? How can you be sure? Could you pay with no hundreds at all?\" Answer: {x}. Then {y}. With no hundreds, on paper only: {o}.",
+   "watch": [
+    {
+     "see": "Puts ten tens in place of one hundred.",
+     "means": "Your child may see that ten tens are a hundred.",
+     "next": "Ask, \"What if the tens run out too?\""
+    },
+    {
+     "see": "Begins again from nothing.",
+     "means": "That works too.",
+     "next": "Ask, \"What could you have left lying?\""
+    },
+    {
+     "see": "Puts one ten in place of one hundred.",
+     "means": "Your child may swap piece for piece.",
+     "next": "Count the points of both and ask, \"Are they the same?\""
+    },
+    {
+     "see": "Counts slips and says that it is more now.",
+     "means": "Your child may be counting pieces.",
+     "next": "Ask, \"More slips, or more points?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. Small pieces are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  }
+ },
+ "lines": {
+  "part.n01": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n01.why": "The parts you see make 903. From 903 to 943 it is 40.",
+  "part.n02": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n02.why": "The parts you see make 830. From 830 to 839 it is 9.",
+  "part.n03": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n03.why": "The parts you see make 41. From 41 to 541 it is 500.",
+  "part.n04": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n04.why": "The parts you see make 801. From 801 to 941 it is 140.",
+  "part.n05": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n05.why": "The parts you see make 660. From 660 to 678 it is 18.",
+  "part.n06": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n06.why": "The parts you see make 800. From 800 to 897 it is 97.",
+  "part.n07": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n07.why": "The parts you see make 208. From 208 to 268 it is 60.",
+  "part.n08": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n08.why": "The parts you see make 450. From 450 to 456 it is 6.",
+  "part.n09": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n09.why": "The parts you see make 36. From 36 to 236 it is 200.",
+  "part.n10": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n10.why": "The parts you see make 308. From 308 to 478 it is 170.",
+  "part.n11": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n11.why": "The parts you see make 330. From 330 to 349 it is 19.",
+  "part.n12": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n12.why": "The parts you see make 300. From 300 to 376 it is 76.",
+  "part.n13": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n13.why": "The parts you see make 706. From 706 to 756 it is 50.",
+  "part.n14": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n14.why": "The parts you see make 340. From 340 to 341 it is 1.",
+  "part.n15": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n15.why": "The parts you see make 72. From 72 to 872 it is 800.",
+  "part.n16": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n16.why": "The parts you see make 306. From 306 to 496 it is 190.",
+  "part.n17": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n17.why": "The parts you see make 610. From 610 to 623 it is 13.",
+  "part.n18": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n18.why": "The parts you see make 600. From 600 to 698 it is 98.",
+  "part.n19": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n19.why": "The parts you see make 709. From 709 to 789 it is 80.",
+  "part.n20": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n20.why": "The parts you see make 640. From 640 to 642 it is 2.",
+  "part.n21": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n21.why": "The parts you see make 23. From 23 to 923 it is 900.",
+  "part.n22": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n22.why": "The parts you see make 201. From 201 to 351 it is 150.",
+  "part.n23": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n23.why": "The parts you see make 270. From 270 to 289 it is 19.",
+  "part.n24": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n24.why": "The parts you see make 900. From 900 to 971 it is 71.",
+  "part.n25": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n25.why": "The parts you see make 304. From 304 to 384 it is 80.",
+  "part.n26": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n26.why": "The parts you see make 490. From 490 to 497 it is 7.",
+  "part.n27": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n27.why": "The parts you see make 81. From 81 to 681 it is 600.",
+  "part.n28": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n28.why": "The parts you see make 609. From 609 to 769 it is 160.",
+  "part.n29": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n29.why": "The parts you see make 960. From 960 to 974 it is 14.",
+  "part.n30": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n30.why": "The parts you see make 800. From 800 to 847 it is 47.",
+  "part.n31": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n31.why": "The parts you see make 204. From 204 to 254 it is 50.",
+  "part.n32": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n32.why": "The parts you see make 260. From 260 to 269 it is 9.",
+  "part.n33": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n33.why": "The parts you see make 57. From 57 to 457 it is 400.",
+  "part.n34": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n34.why": "The parts you see make 204. From 204 to 364 it is 160.",
+  "part.n35": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n35.why": "The parts you see make 640. From 640 to 651 it is 11.",
+  "part.n36": "Which part is missing? Tap one. Then tap the check mark.",
+  "part.n36.why": "The parts you see make 700. From 700 to 743 it is 43.",
+  "same": "Do these parts make the number? Tap one. Then tap the check mark.",
+  "same.n01": "700 + 30 + 14 = 744.",
+  "same.n02": "500 + 2 + 3 = 505.",
+  "same.n03": "8 + 200 + 4 = 212.",
+  "same.n04": "800 + 150 + 3 = 953.",
+  "same.n05": "500 + 130 + 4 = 634.",
+  "same.n06": "400 + 90 + 4 = 494.",
+  "same.n07": "700 + 100 + 91 = 891.",
+  "same.n08": "700 + 60 + 4 = 764.",
+  "same.n09": "1 + 700 + 40 = 741.",
+  "same.n10": "400 + 50 + 11 = 461.",
+  "same.n11": "500 + 10 + 58 = 568.",
+  "same.n12": "1 + 300 + 20 = 321.",
+  "same.n13": "300 + 4 + 2 = 306.",
+  "same.n14": "1 + 500 + 9 = 510.",
+  "same.n15": "700 + 10 + 76 = 786.",
+  "same.n16": "400 + 60 + 13 = 473.",
+  "same.n17": "200 + 190 + 1 = 391.",
+  "same.n18": "600 + 60 + 3 = 663.",
+  "same.n19": "800 + 50 + 1 = 851.",
+  "same.n20": "700 + 100 + 41 = 841.",
+  "same.n21": "300 + 4 + 7 = 311.",
+  "same.n22": "200 + 50 + 4 = 254.",
+  "same.n23": "700 + 10 + 19 = 729.",
+  "same.n24": "300 + 100 + 49 = 449.",
+  "same.n25": "9 + 200 + 7 = 216.",
+  "same.n26": "700 + 100 + 92 = 892.",
+  "same.n27": "9 + 800 + 40 = 849.",
+  "same.n28": "200 + 160 + 9 = 369.",
+  "same.n29": "700 + 130 + 5 = 835.",
+  "same.n30": "800 + 30 + 1 = 831.",
+  "same.n31": "800 + 50 + 14 = 864.",
+  "same.n32": "600 + 40 + 1 = 641.",
+  "same.n33": "700 + 10 + 1 = 711.",
+  "same.n34": "1 + 500 + 30 = 531.",
+  "same.n35": "500 + 10 + 94 = 604.",
+  "same.n36": "300 + 60 + 5 = 365.",
+  "same.n37": "900 + 40 + 9 = 949.",
+  "same.n38": "800 + 50 + 12 = 862.",
+  "same.n39": "1 + 600 + 80 = 681.",
+  "same.n40": "700 + 100 + 42 = 842.",
+  "same.n41": "900 + 60 + 3 = 963.",
+  "same.n42": "4 + 300 + 30 = 334.",
+  "same.n43": "500 + 70 + 6 = 576.",
+  "same.n44": "700 + 100 + 74 = 874.",
+  "same.n45": "100 + 180 + 7 = 287."
+ }
+}

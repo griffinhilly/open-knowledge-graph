@@ -1,0 +1,931 @@
+{
+ "topic": "cooking-as-chemical-change",
+ "understand": {
+  "what": "cooking often makes new substances, with a new color, smell, taste and firmness",
+  "not": "not all kitchen work does: melting butter, boiling water, warming soup, cutting and stirring keep the substances as they are",
+  "back": "cooling does not undo it: a cold cake is a cake",
+  "clue": "a new color or smell is a clue, not a proof: food coloring is only mixed in",
+  "brown": "brown on toast, meat and cookies is new substances, made from sugars and proteins when it is hot and dry enough",
+  "cold": "food can change without heat too: yogurt, a brown apple, dough with yeast",
+  "safe": "a grown-up does the heat; raw dough, egg and meat are not tasted"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells new stuff from same stuff in the kitchen"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains what the heat did and why it does not go back"
+  },
+  "photo": {
+   "claim": "explain",
+   "does": "reads the clues on two pictures of one food"
+  },
+  "cook": {
+   "claim": "transfer",
+   "does": "asks a cook and finds both kinds of change in one meal"
+  }
+ },
+ "errors": {
+  "misses-the-new-stuff": {
+   "looks": "sees only a new look, no new stuff",
+   "suggests": "may look at the shape and not at smell, color and firmness",
+   "next": "ask: would it be the old food again when it is cold?"
+  },
+  "every-heat-is-chemical": {
+   "looks": "calls everything that gets warm a new substance",
+   "suggests": "heat is there each time",
+   "next": "think of butter: melted, and firm again in the cold"
+  },
+  "misses-the-same-stuff": {
+   "looks": "calls cut, melted or streaky food a new substance",
+   "suggests": "it looks different",
+   "next": "ask: what is it made of now?"
+  },
+  "thinks-cooling-undoes-it": {
+   "looks": "thinks that cooling brings the raw food back",
+   "suggests": "it works for ice and butter",
+   "next": "ask: what does a cake look like the next day?"
+  },
+  "one-clue-is-proof": {
+   "looks": "takes one clue for a proof",
+   "suggests": "has learned a list of signs",
+   "next": "ask: could it look or smell so without new stuff?"
+  },
+  "thinks-it-is-destroyed": {
+   "looks": "says that what is missing is gone for good",
+   "suggests": "steam and gas are easy to forget",
+   "next": "ask: what went into the air?"
+  },
+  "tastes-raw-food": {
+   "looks": "would taste raw dough",
+   "suggests": "many people do it",
+   "next": "say: raw flour and raw egg can carry germs; wait for the baked one"
+  },
+  "touches-heat": {
+   "looks": "would touch the stove or fight a fire",
+   "suggests": "wants to help",
+   "next": "say: a grown-up does the heat; you ask, keep away and shout"
+  },
+  "does-not-use-the-text": {
+   "looks": "picks something that does not follow from the text",
+   "suggests": "may be guessing",
+   "next": "read it again and tell it in your own words"
+  }
+ },
+ "tasks": [
+  {
+   "id": "new-in-the-kitchen",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "ask": "cook",
+    "groups": {
+     "n": "a new substance was made",
+     "s": "still the same stuff"
+    },
+    "items": [
+     {
+      "t": "Bread turns brown in the toaster.",
+      "g": "n",
+      "e": {
+       "s": "misses-the-new-stuff"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The clear white of an egg turns firm and white in the pan.",
+      "g": "n",
+      "e": {
+       "s": "misses-the-new-stuff"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Sugar turns brown and smells of caramel in a hot pan.",
+      "g": "n",
+      "e": {
+       "s": "misses-the-new-stuff"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Sliced onions turn deep brown in the pan.",
+      "g": "n",
+      "e": {
+       "s": "misses-the-new-stuff"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A marshmallow gets a black crust.",
+      "g": "n",
+      "e": {
+       "s": "misses-the-new-stuff"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Baking powder makes gas in hot batter.",
+      "g": "n",
+      "e": {
+       "s": "misses-the-new-stuff"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A steak gets a dark, tasty crust.",
+      "g": "n",
+      "e": {
+       "s": "misses-the-new-stuff"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Milk turns sour and thick and becomes yogurt.",
+      "g": "n",
+      "e": {
+       "s": "misses-the-new-stuff"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Yeast in the dough turns sugar into gas.",
+      "g": "n",
+      "e": {
+       "s": "misses-the-new-stuff"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A cut apple turns brown on the plate.",
+      "g": "n",
+      "e": {
+       "s": "misses-the-new-stuff"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Green coffee beans are roasted until they are dark.",
+      "g": "n",
+      "e": {
+       "s": "misses-the-new-stuff"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Cookies get golden edges in the oven.",
+      "g": "n",
+      "e": {
+       "s": "misses-the-new-stuff"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Toast burns black, and smoke rises.",
+      "g": "n",
+      "e": {
+       "s": "misses-the-new-stuff"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Cheese gets brown spots on a hot pizza.",
+      "g": "n",
+      "e": {
+       "s": "misses-the-new-stuff"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Cake batter bakes into a firm, light cake.",
+      "g": "n",
+      "e": {
+       "s": "misses-the-new-stuff"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Peanuts are roasted until they are brown and smell strong.",
+      "g": "n",
+      "e": {
+       "s": "misses-the-new-stuff"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Fish turns white and firm in lemon juice.",
+      "g": "n",
+      "e": {
+       "s": "misses-the-new-stuff"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Butter melts in a warm pan.",
+      "g": "s",
+      "e": {
+       "n": "every-heat-is-chemical"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Chocolate melts in a bowl over warm water.",
+      "g": "s",
+      "e": {
+       "n": "every-heat-is-chemical"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Water boils in the pasta pot.",
+      "g": "s",
+      "e": {
+       "n": "every-heat-is-chemical"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Cold soup is warmed up.",
+      "g": "s",
+      "e": {
+       "n": "every-heat-is-chemical"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Sugar dissolves in hot tea.",
+      "g": "s",
+      "e": {
+       "n": "every-heat-is-chemical"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A carrot is grated into a salad.",
+      "g": "s",
+      "e": {
+       "n": "every-heat-is-chemical"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Juice freezes on a stick.",
+      "g": "s",
+      "e": {
+       "n": "every-heat-is-chemical"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "White milk turns brown when cocoa is stirred in.",
+      "g": "s",
+      "e": {
+       "n": "every-heat-is-chemical"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Coconut oil gets hard in the refrigerator.",
+      "g": "s",
+      "e": {
+       "n": "every-heat-is-chemical"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Ice cream melts on the plate.",
+      "g": "s",
+      "e": {
+       "n": "every-heat-is-chemical"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Wet lettuce is spun dry.",
+      "g": "s",
+      "e": {
+       "n": "every-heat-is-chemical"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Flour and sugar are stirred together in a bowl.",
+      "g": "s",
+      "e": {
+       "n": "every-heat-is-chemical"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Red food coloring is stirred into white frosting.",
+      "g": "s",
+      "e": {
+       "n": "every-heat-is-chemical"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "White rice turns brown when hot gravy is poured on it.",
+      "g": "s",
+      "e": {
+       "n": "every-heat-is-chemical"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A thick syrup gets thin when it is warmed.",
+      "g": "s",
+      "e": {
+       "n": "every-heat-is-chemical"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Peas are frozen in a bag.",
+      "g": "s",
+      "e": {
+       "n": "every-heat-is-chemical"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "Honey turns grainy in the cold, and clear when warmed.",
+      "g": "s",
+      "e": {
+       "n": "every-heat-is-chemical"
+      },
+      "w": "r34"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask-the-kitchen",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "why",
+    "items": [
+     {
+      "id": "q1",
+      "show": "A baked cake stands on the table until it is cold.",
+      "a": "A cold cake",
+      "no": {
+       "Raw batter": "thinks-cooling-undoes-it",
+       "Half cake, half batter": "thinks-cooling-undoes-it"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "Butter melted in a pan. Then the pan stood in a cold room all night.",
+      "a": "Firm butter",
+      "no": {
+       "New stuff that is not butter": "every-heat-is-chemical",
+       "Cooked butter that stays runny": "every-heat-is-chemical"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "Mia says: \"Toast is brown because it got a tan.\"",
+      "a": "New substances, made by heat",
+      "no": {
+       "A paint from the toaster": "misses-the-new-stuff",
+       "Shadow from the hot wires": "misses-the-new-stuff"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "Toast tastes unlike bread. Somebody weighs it: it is lighter than the slice was.",
+      "a": "Water, as vapor",
+      "no": {
+       "Heat, as light": "does-not-use-the-text",
+       "Bread, as nothing": "thinks-it-is-destroyed"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "Potatoes in boiling water stay pale. Potatoes in a hot oven get a brown crust.",
+      "a": "The wet pot stays cooler.",
+      "no": {
+       "The oven has brown light.": "does-not-use-the-text",
+       "Boiled potatoes are still raw.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "A cook heats sugar. At first it is clear and runny. Later it is brown and smells of caramel.",
+      "a": "When it turned brown",
+      "no": {
+       "When it was put in": "every-heat-is-chemical",
+       "When it was cold again": "thinks-cooling-undoes-it"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "A cake recipe says: 1 spoon of baking powder. The cook forgot it.",
+      "a": "Flat and heavy",
+      "no": {
+       "Black on the outside": "does-not-use-the-text",
+       "Sweeter than usual": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "Slices of bread have many small holes.",
+      "a": "Bubbles of gas from the yeast",
+      "no": {
+       "A fork from the baker": "does-not-use-the-text",
+       "Drops of melted flour": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "Egg white turns firm in a hot pan long before water would boil.",
+      "a": "Its proteins join into a net.",
+      "no": {
+       "The water in it freezes.": "does-not-use-the-text",
+       "The shell melts into it.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "A bowl of raw cookie dough stands on the table. It smells of sugar.",
+      "a": "No, it can carry germs.",
+      "no": {
+       "Yes, a very small bit.": "tastes-raw-food",
+       "Yes, if it is cold.": "tastes-raw-food"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "Two pans of soup: one was warmed for lunch, one was forgotten and has a black crust at the bottom.",
+      "a": "In the forgotten pan",
+      "no": {
+       "In the warmed pan": "every-heat-is-chemical",
+       "In both, just the same": "every-heat-is-chemical"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "The kitchen smells of baking bread.",
+      "a": "New substances are in the air.",
+      "no": {
+       "The oven must be getting very old.": "does-not-use-the-text",
+       "Flour is flying around in the kitchen.": "misses-the-new-stuff"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "Pepper is ground, and you smell it more strongly.",
+      "a": "No, more of it gets out.",
+      "no": {
+       "Yes, each smell proves it.": "one-clue-is-proof",
+       "Yes, grinding is cooking.": "every-heat-is-chemical"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "Lemon juice turns red cabbage juice from purple to pink.",
+      "a": "A new substance may have formed.",
+      "no": {
+       "The juice must have been cooked by now.": "does-not-use-the-text",
+       "There must be pink paint in the lemon.": "misses-the-new-stuff"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "Blue food coloring turns yellow frosting green.",
+      "a": "No, two colors are mixed.",
+      "no": {
+       "Yes, each color change shows it.": "one-clue-is-proof",
+       "Yes, frosting is always cooked.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "Popcorn: a drop of water inside each corn grain gets hot and turns to steam.",
+      "a": "The steam pushes from inside.",
+      "no": {
+       "The corn wants to get out.": "does-not-use-the-text",
+       "The pot hits it from below.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "Chocolate got warm in a pocket. Later it is hard, with white streaks.",
+      "a": "Yes, its fat only moved.",
+      "no": {
+       "No, it became chalk.": "misses-the-same-stuff",
+       "No, white means new stuff.": "one-clue-is-proof"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "Meat is brown on the outside after two minutes.",
+      "a": "No, only a thermometer does.",
+      "no": {
+       "Yes, brown means done.": "one-clue-is-proof",
+       "Yes, if it smells good.": "one-clue-is-proof"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "Rice was hard. After 20 minutes in hot water it is soft and three times as big.",
+      "a": "Water",
+      "no": {
+       "Salt": "does-not-use-the-text",
+       "Steel": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "Ann puts a slice of toast into the refrigerator to get soft bread back.",
+      "a": "Cold toast",
+      "no": {
+       "Soft bread": "thinks-cooling-undoes-it",
+       "Raw dough": "thinks-cooling-undoes-it"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "A pot of salted water boiled until it was dry.",
+      "a": "Salt",
+      "no": {
+       "Nothing": "thinks-it-is-destroyed",
+       "Sugar": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "A cook stirs lemon juice into warm milk. White lumps form.",
+      "a": "Milk proteins that joined up",
+      "no": {
+       "Lemon seeds that swelled": "does-not-use-the-text",
+       "Frozen bits of the milk": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "Apple slices lie on two plates. One plate is covered tightly. That one browns less.",
+      "a": "Oxygen from the air",
+      "no": {
+       "Light from the lamp": "does-not-use-the-text",
+       "Sugar from the apple": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "The recipe says 350°F for 30 minutes. A cook thinks: 700°F for 15 minutes.",
+      "a": "Black outside, raw inside",
+      "no": {
+       "The same cake, only sooner": "does-not-use-the-text",
+       "A cake with no holes at all": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q25",
+      "show": "You want to know whether the oven is hot.",
+      "a": "Ask the grown-up who is cooking.",
+      "no": {
+       "Look inside by yourself.": "touches-heat",
+       "Guess, and put the food in.": "touches-heat"
+      }
+     },
+     {
+      "id": "q26",
+      "show": "Oil in a pan starts to burn. You are in the kitchen.",
+      "a": "Get out and shout for a grown-up.",
+      "no": {
+       "Pour a glass of water on it.": "touches-heat",
+       "Pull the pan off the stove.": "touches-heat"
+      }
+     },
+     {
+      "id": "q27",
+      "show": "Ben cut a banana into 20 slices. He says: \"Now I have cooked it.\"",
+      "a": "It is banana in small bits.",
+      "no": {
+       "Cutting is a kind of cooking.": "misses-the-same-stuff",
+       "Each slice is a new substance.": "misses-the-same-stuff"
+      }
+     },
+     {
+      "id": "q28",
+      "show": "A cook weighs the batter, bakes it and weighs the cake. The cake is lighter.",
+      "a": "Water and gas went into the air.",
+      "no": {
+       "Cooking destroys some of the food.": "thinks-it-is-destroyed",
+       "Hot things weigh nothing.": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q29",
+      "show": "An egg white is whipped with a whisk until it is white foam. After an hour, runny white is under it.",
+      "a": "Air bubbles",
+      "no": {
+       "Milk": "does-not-use-the-text",
+       "Melted sugar": "does-not-use-the-text"
+      }
+     },
+     {
+      "id": "q30",
+      "show": "A cook asks how to tell whether cooking made something new.",
+      "a": "Is there a substance that was not there before?",
+      "no": {
+       "Did it get warm in the pan or in the oven?": "every-heat-is-chemical",
+       "Did it look nicer on the plate than it did before?": "one-clue-is-proof"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-pictures-of-one-food",
+   "can": "photo",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "a slice of bread and a slice of toast",
+      "clues": "brown, crisp, a new smell, a little lighter",
+      "kind": "new substances on the outside; the middle is much like bread",
+      "no": "brown paint would also look brown, but it would not smell or crunch like that"
+     },
+     {
+      "food": "a stick of butter and a pan with melted butter",
+      "clues": "runny and clear",
+      "kind": "the same stuff: it sets again in the cold",
+      "no": "it looks quite different, and still it is butter"
+     },
+     {
+      "food": "cake batter and a slice of cake",
+      "clues": "firm, light, full of holes, brown on top",
+      "kind": "new substances: gas made the holes, egg and flour set, the crust browned",
+      "no": "a cake cut in slices is only smaller"
+     },
+     {
+      "food": "an ice pop and a puddle of juice",
+      "clues": "runny, no shape of its own",
+      "kind": "the same stuff: it can freeze again",
+      "no": "warmth did it, as with a cake, and still nothing new is there"
+     }
+    ]
+   },
+   "materials": "two photos or drawings of {food} | paper",
+   "setup": "cover the second picture",
+   "ask": "ask: what will this food look like after the change? say it before you see it | show it | your child writes all that is different | the clues: {clues} | ask: a new substance, or the same stuff in a new shape? | answer: {kind} | ask: what else could make it look so? | one thought: {no}",
+   "watch": [
+    {
+     "see": "asks whether it goes back when it is cold",
+     "means": "a good test",
+     "next": "ask: is there something that does not go back and still is the same stuff? cut paper is one"
+    },
+    {
+     "see": "says new stuff because it was hot",
+     "means": "heat is not the test",
+     "next": "lay the butter pictures beside the toast pictures"
+    },
+    {
+     "see": "says it is the same because it is still food, or still bread",
+     "means": "uses the name and not the stuff",
+     "next": "ask: does toast smell and break like bread?"
+    },
+    {
+     "see": "finds a clue that is not listed",
+     "means": "looks closely",
+     "next": "write it down, and look for it on another food"
+    }
+   ],
+   "safety": "pictures only; a grown-up does all the heat: stove, oven, toaster, hot pans | children stay 3 feet (1 meter) from the stove | nobody tastes raw dough, batter, egg or meat: they can carry germs"
+  },
+  {
+   "id": "ask-a-cook",
+   "can": "cook",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {
+     "dish": [
+      "a pizza",
+      "scrambled eggs with toast",
+      "a vegetable soup with onions",
+      "a flat bread or a pancake",
+      "rice pudding or another sweet dish"
+     ]
+    }
+   },
+   "materials": "paper with two columns: same stuff, new stuff",
+   "setup": "choose somebody who cooks, at home or on the phone | the dish: {dish}",
+   "ask": "your child asks: what do you do, step by step? what do you see, smell and hear at each step? | your child writes each step in one of the two columns | at least two steps in each | ask the cook: how do you know when it is done? | then your child explains one step of each kind to the cook",
+   "watch": [
+    {
+     "see": "puts cutting, mixing and melting on one side and browning on the other",
+     "means": "uses the stuff, not the heat",
+     "next": "ask: which step could you take back?"
+    },
+    {
+     "see": "is not sure about a step",
+     "means": "often right: some steps do both",
+     "next": "write it in the middle and say what would settle it"
+    },
+    {
+     "see": "puts every hot step under new stuff",
+     "means": "heat hides the difference",
+     "next": "ask: what about the water that boils?"
+    },
+    {
+     "see": "asks only for the recipe",
+     "means": "the easy half",
+     "next": "say: ask what it smells like, and when that smell starts"
+    }
+   ],
+   "safety": "a grown-up does all the heat: stove, oven, toaster, hot pans | children stay 3 feet (1 meter) from the stove | nobody tastes raw dough, batter, egg or meat: they can carry germs | your child asks and writes, at the table or on the phone, not at the stove | burn: Get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in."
+  },
+  {
+   "id": "mend-the-kitchen-report",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "wrong": "The cake melted in the oven and froze again on the table.",
+      "good": "gas formed, egg and flour set and the crust browned; it is no frozen batter, and warming it does not make it runny"
+     },
+     {
+      "wrong": "The toaster dried the bread. Drying makes things brown.",
+      "good": "it did dry, but dry bread on a shelf stays pale; the heat made new brown substances"
+     },
+     {
+      "wrong": "The soup boiled, so it turned into a new substance.",
+      "good": "boiling turns some water to steam, and steam is water; raw vegetables in it did change, though"
+     },
+     {
+      "wrong": "The egg got hard because its water dried up.",
+      "good": "an egg boiled in its shell loses hardly any water and gets firm all the same: its proteins joined up"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write down what a made-up kitchen helper reported: {wrong}",
+   "ask": "say: something in this is right and something is not | your child marks both and writes a better report | one answer: {good} | ask: how could one show the helper, with something seen or smelled? | then your child writes a wrong report for you to mend",
+   "watch": [
+    {
+     "see": "keeps the part that is right",
+     "means": "reads with care",
+     "next": "ask: which word made it wrong?"
+    },
+    {
+     "see": "says only that it is wrong",
+     "means": "knows it but has no reason yet",
+     "next": "ask: what would you see if the helper were right?"
+    },
+    {
+     "see": "names a test, such as warming the cake again",
+     "means": "thinks like a scientist",
+     "next": "ask: what would come out, by each idea?"
+    },
+    {
+     "see": "agrees with the helper",
+     "means": "the reports sound sensible",
+     "next": "compare with something you both know: does dry bread on the shelf turn brown?"
+    }
+   ],
+   "safety": "words only; a grown-up does all the heat: stove, oven, toaster, hot pans | children stay 3 feet (1 meter) from the stove | nobody tastes raw dough, batter, egg or meat: they can carry germs"
+  }
+ ],
+ "left_out": {
+  "how to cook an egg": "egg-cooking-basics",
+  "a raw egg or dough to look at": "pictures do the same without germs",
+  "names such as Maillard reaction": "the lesson has it; no game asks for it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Maillard_reaction",
+  "https://en.wikipedia.org/wiki/Denaturation_(biochemistry)",
+  "https://www.curriculumtopicstudy2.org/152-153",
+  "https://www.cdc.gov/food-safety/foods/no-raw-dough.html (from SAFETY-FACTS)"
+ ],
+ "lines": {
+  "cook": "is there a new substance in the food now, or is it the same stuff as before?",
+  "cook.n": "something is there that was not there before, and cooling does not bring the old food back",
+  "cook.s": "only its size, its warmth or its shape changed; each substance in it is what it was",
+  "cook.r1": "heat made brown substances with a new smell; cold toast stays toast",
+  "cook.r2": "its proteins joined into a firm net that does not come apart",
+  "cook.r3": "melted sugar would still be sugar; brown means that it broke up into new substances",
+  "cook.r4": "browning makes new substances with a new taste",
+  "cook.r5": "the sugar in the crust burned to something black that is not sugar",
+  "cook.r6": "the gas was not in the bowl before; it lifts the cake",
+  "cook.r7": "proteins and sugars in the meat made new brown substances",
+  "cook.r8": "tiny living things turned its sugar into an acid, with hardly any heat",
+  "cook.r9": "the sugar is used up and a gas is there",
+  "cook.r10": "the cut flesh reacted with oxygen from the air; no heat was needed",
+  "cook.r11": "roasting makes hundreds of new substances with a new smell",
+  "cook.r12": "golden brown means new substances; they were not in the dough",
+  "cook.r13": "the black is mostly carbon, and gases went off",
+  "cook.r14": "melting alone keeps it cheese; the brown spots are new",
+  "cook.r15": "gas forms, egg and flour set, and the crust browns",
+  "cook.r16": "the brown and the smell come from new substances",
+  "cook.r17": "the acid changed the proteins; no heat was needed, and it does not kill germs as cooking does",
+  "cook.r18": "it is butter as a liquid; in the cold it sets again",
+  "cook.r19": "it is still chocolate and gets hard again",
+  "cook.r20": "steam is water too",
+  "cook.r21": "it is the same soup, only warmer",
+  "cook.r22": "you taste it, so it is still there",
+  "cook.r23": "small bits of carrot are carrot",
+  "cook.r24": "it melts back into juice",
+  "cook.r25": "the brown came with the cocoa: the two are only mixed",
+  "cook.r26": "warm it, and it is liquid oil again",
+  "cook.r27": "frozen again it is icy, yet it is made of the same substances",
+  "cook.r28": "the water only flew off",
+  "cook.r29": "a mixture: each grain is what it was",
+  "cook.r30": "a new color, but only mixed in; color alone proves nothing",
+  "cook.r31": "the brown is the gravy: it only lies on the rice",
+  "cook.r32": "it gets thick again in the cold",
+  "cook.r33": "the water in them is ice; it melts again",
+  "cook.r34": "its sugar only made crystals; it went back",
+  "why.q1": "what is it now?",
+  "why.q1.why": "cooling takes heat out, but the new substances stay",
+  "why.q2": "what is in the pan now?",
+  "why.q2.why": "melting goes both ways; butter is butter",
+  "why.q3": "what is the brown?",
+  "why.q3.why": "sugars and proteins in the bread react with each other when it is hot and dry enough",
+  "why.q4": "what mostly left the bread?",
+  "why.q4.why": "the heat dried the bread, and brown substances formed in the dry outside",
+  "why.q5": "why?",
+  "why.q5.why": "boiling water stays near 212°F; browning goes fast only near 300°F and on a dry outside",
+  "why.q6": "when did a new substance form?",
+  "why.q6.why": "clear, melted sugar was still sugar; the color and the smell came with new substances",
+  "why.q7": "how does the cake come out?",
+  "why.q7.why": "baking powder makes the gas that lifts the batter",
+  "why.q8": "what made them?",
+  "why.q8.why": "yeast turns sugar into gas, the dough stretches, and the oven sets it",
+  "why.q9": "what makes the egg firm?",
+  "why.q9.why": "the long proteins unfold and hold on to each other",
+  "why.q10": "may you taste a little?",
+  "why.q10.why": "raw flour and raw egg can make you ill; baked cookies are for tasting",
+  "why.q11": "where did a new substance form?",
+  "why.q11.why": "warm soup is soup; the black crust is something new",
+  "why.q12": "what does your nose tell you?",
+  "why.q12.why": "a new smell is a clue that something new was made",
+  "why.q13": "is that smell a sign of new stuff?",
+  "why.q13.why": "a clue is not a proof: grinding opens the grains and lets out the smell that was there",
+  "why.q14": "what does the color tell you?",
+  "why.q14.why": "nobody put pink in; a color that comes by itself is a good clue",
+  "why.q15": "did a new substance form?",
+  "why.q15.why": "here somebody put the color in; both colors are still there",
+  "why.q16": "what makes the grain burst?",
+  "why.q16.why": "steam needs far more room than water; the soft inside puffs up and sets",
+  "why.q17": "is it still chocolate?",
+  "why.q17.why": "the white is cocoa butter that came to the outside",
+  "why.q18": "does the brown tell that it is cooked through?",
+  "why.q18.why": "browning happens on the outside only; a grown-up measures the middle",
+  "why.q19": "what did it take in?",
+  "why.q19.why": "the starch in the grains swells with water and stays soft",
+  "why.q20": "what will she find?",
+  "why.q20.why": "cooling does not take the new substances apart",
+  "why.q21": "what is left in the pot?",
+  "why.q21.why": "the water left as steam; the salt had only been mixed in",
+  "why.q22": "what are the lumps?",
+  "why.q22.why": "the acid makes the proteins clump: that is how some cheese is begun",
+  "why.q23": "what did the cover keep away?",
+  "why.q23.why": "the browning needs oxygen",
+  "why.q24": "what would come out?",
+  "why.q24.why": "the outside burns before the heat gets to the middle",
+  "why.q25": "what do you do?",
+  "why.q25.why": "a grown-up does the heat; children stay 3 feet away",
+  "why.q26": "what do you do?",
+  "why.q26.why": "do not fight the fire, and put no water on it; no grown-up at once: everyone leaves and calls 911 from outside",
+  "why.q27": "what is right?",
+  "why.q27.why": "the shape changed, and the stuff did not",
+  "why.q28": "why?",
+  "why.q28.why": "what left the cake is in the air of the kitchen",
+  "why.q29": "what is mostly in foam?",
+  "why.q29.why": "the whisk beats air in; with raw egg white this is a cook's job, not for tasting",
+  "why.q30": "which question helps most?",
+  "why.q30.why": "warm soup got hot too; what counts is whether new stuff is there"
+ }
+}

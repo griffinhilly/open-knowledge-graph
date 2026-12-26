@@ -1,0 +1,109 @@
+{
+ "title": "From adding to times",
+ "intro": "Your child is learning that the same number added again and again can be written with ×. A number that does not match stays outside the ×.",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "Your child picked one that has little to do with the question. It may be a guess.",
+   "next": "Draw it with dots, then look again."
+  },
+  "mostly-equal": {
+   "means": "Your child said yes, though one number is different. They may look at the first numbers only.",
+   "next": "Put a finger on each number. Ask, \"Are they all the same?\""
+  },
+  "goes-by-the-total": {
+   "means": "Your child said yes to a sum of different numbers. They may think every sum can be written with ×.",
+   "next": "Ask, \"Which number would come again and again?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child had the count of the numbers wrong, or swapped the odd number with the one that repeats. They may count the plus signs, which are one fewer than the numbers.",
+   "next": "Touch each number and count them aloud."
+  },
+  "wrong-group": {
+   "means": "Your child put it in another group. It may be a guess or a quick tap.",
+   "next": "Read it again together and draw it."
+  }
+ },
+ "tasks": {
+  "can-times-say-it": {
+   "title": "Can times say it",
+   "about": "This checks whether your child can tell a long sum that one × can say from one that it cannot."
+  },
+  "long-and-short": {
+   "title": "Long and short",
+   "about": "This checks whether your child can match long sums and × both ways."
+  },
+  "one-odd-number": {
+   "title": "One odd number",
+   "about": "This checks whether your child can write a sum with one odd number as × and +."
+  },
+  "ring-them-in-pairs": {
+   "title": "Ring them in pairs",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {sum}.",
+   "say": "Ask, \"Which × says this?\" \"Put a ring around every two numbers and write what each ring makes.\" Ask, \"How does the sum look now? Which × says that? Why is the total still the same?\" Answer: {k} × {s}, then {short}, so {h} × {d}. Both make {t}.",
+   "watch": [
+    {
+     "see": "Sees half as many numbers, each twice as large.",
+     "means": "Your child may see why the total stays.",
+     "next": "Ask, \"Could you ring in pairs once more? What if one is left alone?\""
+    },
+    {
+     "see": "Writes {s} × {k} for the first one.",
+     "means": "That is fine. People write the two numbers in either order.",
+     "next": "Ask, \"Which number tells how often?\""
+    },
+    {
+     "see": "Rings pairs, then still writes {k} × {d}.",
+     "means": "Your child may change one number and forget the other.",
+     "next": "Count the rings aloud."
+    },
+    {
+     "see": "Adds one number after another.",
+     "means": "That is right and safe, only slower.",
+     "next": "Ask, \"What do two of them make?\""
+    }
+   ]
+  },
+  "is-it-the-same-amount": {
+   "title": "Is it the same",
+   "materials": "Paper and a pencil.",
+   "setup": "Write {sum} and under it {w}.",
+   "say": "\"Someone wanted to say the first line in a shorter way.\" Ask, \"Do both lines make the same amount? How can you find out? If not, what may have happened? What would you write?\" Answer: {ans}",
+   "watch": [
+    {
+     "see": "Works out or draws both lines, then says what happened.",
+     "means": "Your child may see what each number in × stands for.",
+     "next": "Ask your child to write a line like this for you, right or wrong."
+    },
+    {
+     "see": "Counts the plus signs too.",
+     "means": "This is common. There is one sign fewer than numbers.",
+     "next": "Ask, \"In 4 + 4, how many fours? How many plus signs?\""
+    },
+    {
+     "see": "Says at once right or wrong, with no reason.",
+     "means": "Your child may guess, since there are only two answers.",
+     "next": "Ask, \"How would you show it to me?\""
+    }
+   ],
+   "values": {
+    "not right: the long sum makes 20, and 4 × 4 makes 16; plus signs were counted: 4 signs, but 5 numbers; 5 × 4 fits": "Not right: the long sum makes 20, and 4 × 4 makes 16; plus signs were counted: 4 signs, but 5 numbers; 5 × 4 fits.",
+    "not right: the long sum makes 28, and 3 × 7 makes 21; plus signs were counted: 3 signs, but 4 numbers; 4 × 7 fits": "Not right: the long sum makes 28, and 3 × 7 makes 21; plus signs were counted: 3 signs, but 4 numbers; 4 × 7 fits.",
+    "right: 6 times the 3, 18 both ways": "Right: 6 times the 3, 18 both ways.",
+    "not right: the long sum makes 24, and 3 + 8 makes 11; a plus was written for a ×; 3 × 8 fits": "Not right: the long sum makes 24, and 3 + 8 makes 11; a plus was written for a ×; 3 × 8 fits.",
+    "not right: the long sum makes 15, and 5 × 5 × 5 makes 125; the plus signs were only swapped for ×; 3 × 5 fits": "Not right: the long sum makes 15, and 5 × 5 × 5 makes 125; the plus signs were only swapped for ×; 3 × 5 fits.",
+    "right: 7 times the 2, 14 both ways": "Right: 7 times the 2, 14 both ways."
+   }
+  }
+ },
+ "lines": {
+  "fits": "Is the same number added every time, so that one × can say this sum just as it stands? Tap one. Then tap the check mark.",
+  "fits.yes": "Every number is the same, so × can say how many times it comes.",
+  "fits.no": "The numbers are not all the same, so one × cannot say it just as it stands.",
+  "short": "Which one says the same, only shorter? Tap one. Then tap the check mark.",
+  "short.flip": "Which long sum says the same? Tap one. Then tap the check mark.",
+  "short.why": "Count how many times the number is added. That count goes in front of ×, and the number itself behind it.",
+  "odd": "One number is different. Which one says the same as this sum? Tap one. Then tap the check mark.",
+  "odd.why": "Only the numbers that are the same go into the ×. The other one is added once. Multiply first, then add."
+ }
+}

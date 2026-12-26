@@ -1,0 +1,149 @@
+{
+ "title": "Saying sorry and forgiving",
+ "intro": "Your child is learning that a sorry that mends says what was done, sees what it did to the other one, and puts something right or changes something. The one who was hurt is free to forgive now, later, partly or not at all.",
+ "errors": {
+  "sorry-with-a-way-out": {
+   "means": "A sentence that pushes the thing away often comes with the word sorry.",
+   "next": "Ask, \"Who is it about now: me, or the one who was hurt?\""
+  },
+  "hears-pushing-everywhere": {
+   "means": "Your child may expect excuses, even in an honest part.",
+   "next": "Ask, \"Does it blame anybody else, or make it small?\""
+  },
+  "telling-is-not-mending": {
+   "means": "Telling what happened and putting it right both belong to a sorry.",
+   "next": "Ask, \"Is anything better after this sentence, or do we only know what happened?\""
+  },
+  "misses-the-push": {
+   "means": "A pushy sentence may sound friendly, or usual.",
+   "next": "Ask, \"What happens if the other one says no?\""
+  },
+  "hears-a-push-in-an-offer": {
+   "means": "Any wish can sound like a push.",
+   "next": "Ask, \"May the other one say no to this?\""
+  }
+ },
+ "lines": {
+  "part": "Somebody did wrong and talks about it. What does this sentence do? Tap one. Then tap the check mark.",
+  "part.s": "It says plainly what the speaker did, with no way out.",
+  "part.m": "It makes something better now, or changes what happens next time.",
+  "part.p": "It makes the thing small, or hands it to somebody else.",
+  "part.r9": "It names the wrong thing that was said. Telling the others would come next.",
+  "part.r21": "Asking is a first step to putting it right. The hurt one knows what helps.",
+  "part.r24": "It makes the thing small. The other one did not laugh.",
+  "part.r28": "That is another matter. Here it only turns the talk away.",
+  "part.r32": "It has the word sorry, but it is about the other one’s feelings. It skips the speaker’s deed.",
+  "room": "The sorry has been said. What does this sentence do with the other one? Tap one. Then tap the check mark.",
+  "room.r": "The other one may say yes, no or later.",
+  "room.p": "It makes it hard to say no or later. Nobody owes forgiveness.",
+  "room.r25": "A present does not buy forgiveness. The other one decides.",
+  "room.r28": "Now the one who was hurt has to do the comforting."
+ },
+ "tasks": {
+  "what-does-this-part-do": {
+   "title": "What does it do?",
+   "about": "This checks whether your child can tell what a sentence in a sorry does."
+  },
+  "does-it-leave-room": {
+   "title": "Room to choose",
+   "about": "This checks whether your child can hear if a sorry leaves the other one free."
+  },
+  "a-sorry-in-the-repair-shop": {
+   "title": "The sorry repair shop",
+   "materials": "Paper and a pencil.",
+   "setup": "This happened: {what}. The sorry was: “{said}”",
+   "say": "Say that sorry aloud. Your child is the mechanic. Ask, \"How does it sound to the one who was hurt? What is broken?\" Our view: {fault}. Your child builds a new sorry from three parts: what I did, how it was for you, what I do now. One way: \"{way}\" Say the new one aloud while your child listens as the one who was hurt. Ask, \"Which part helped most?\"",
+   "watch": [
+    {
+     "see": "Finds a deed that fits.",
+     "means": "Your child may see that mending is more than a word.",
+     "next": "Ask, \"What if the thing cannot be replaced?\" Some answers: ask what would help, or do it differently from now on."
+    },
+    {
+     "see": "Stops at \"Say sorry nicely.\"",
+     "means": "The word is what one hears most.",
+     "next": "Ask, \"Is the ball back now?\""
+    },
+    {
+     "see": "Makes a long speech about how bad one feels.",
+     "means": "Your child wants to show that it is meant.",
+     "next": "Ask, \"Who is it about now?\""
+    },
+    {
+     "see": "Tells of a sorry of their own.",
+     "means": "Your child needs a calm ear.",
+     "next": "Listen. Help to mend it only if your child would like that."
+    }
+   ],
+   "safety": "Use made-up children. Leave alone any quarrel that is still sore.",
+   "values": {
+    "I made a joke about your coat in front of all. That hurt you. I will stop that": "I made a joke about your coat in front of all. That hurt you. I will stop that.",
+    "I took your markers again and did not ask. Here they are. From now on I ask first, or I use my own": "I took your markers again and did not ask. Here they are. From now on I ask first, or I use my own.",
+    "I lost your ball. I will look for it after school. If it is gone, you can have mine": "I lost your ball. I will look for it after school. If it is gone, you can have mine.",
+    "I forgot your show. You looked for me, and I was not there. Would you play me the song?": "I forgot your show. You looked for me, and I was not there. Would you play me the song?"
+   }
+  },
+  "not-yet-is-an-answer": {
+   "title": "Not yet",
+   "materials": "Three slips of paper: \"Thank you, it is over for me.\" \"Not yet.\" \"I heard you, and I do not want to play with you now.\"",
+   "setup": "You play the one who did it. Your child plays the one who was hurt. What happened, in your child’s words: \"{what}.\"",
+   "say": "Say a sorry with all its parts. Your child draws or chooses a slip and answers that way. Say, \"Thank you for telling me,\" and leave your child in peace. Do all three. Ask, \"Which was hardest to say?\" Say, \"All three are all right. Nobody has to forgive because somebody said sorry.\" Ask, \"Anger gone, trust back, friends again: are those the same?\" Trust may come back in small steps, such as this: {later}. Then swap: your child says the sorry and hears \"Not yet.\"",
+   "watch": [
+    {
+     "see": "Takes \"Not yet\" without begging.",
+     "means": "Your child can leave the other one free.",
+     "next": "Ask, \"What could one do in the meantime?\""
+    },
+    {
+     "see": "Says \"It is all right\" each time.",
+     "means": "Your child may think that one has to.",
+     "next": "Say, \"You may also be angry.\" Try the second slip."
+    },
+    {
+     "see": "Asks again and again, \"And now?\"",
+     "means": "Waiting is hard.",
+     "next": "Say, \"Asking once is fine. Then the other one comes when ready.\""
+    },
+    {
+     "see": "Does not want to play it.",
+     "means": "It may be too close.",
+     "next": "Leave it. Use two toys, or stop."
+    }
+   ],
+   "safety": "No hug and no handshake in this game."
+  },
+  "nobody-has-to-say-it-is-all-right": {
+   "title": "Nobody has to",
+   "materials": "Nothing needed.",
+   "setup": "You talk together. This is no quiz. Tell the story: {story}",
+   "say": "Say, \"That was wrong, and it is not {who}’s fault. {who} does not have to forgive, hug, shake hands or say that it is all right. Not today and not later.\" Ask, \"What could {who} do or say?\" One way: {way}. Say, \"If the first grown-up does not help, tell the next one, until somebody does. You can always tell me, about anybody, also about somebody who said sorry.\"",
+   "watch": [
+    {
+     "see": "Says that {who} need not forgive.",
+     "means": "Your child has understood that nobody owes it.",
+     "next": "Ask, \"Whom could {who} tell? Name two, in two different places.\""
+    },
+    {
+     "see": "Says that the other one did say sorry.",
+     "means": "A sorry often ends a story.",
+     "next": "Say, \"A sorry does not make it safe. A grown-up has to see to it that it stops.\""
+    },
+    {
+     "see": "Asks, \"And if they really are sorry?\"",
+     "means": "It is a real question.",
+     "next": "Say, \"Then they can change what they do. {who} still owes them nothing, and a grown-up still has to know.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use made-up children. Never ask, \"Has that happened to you?\" No child is ever made to meet or hug somebody who hurt them.",
+   "values": {
+    "the toy changes nothing, whether Leo keeps it or not; Leo tells a grown-up he trusts what happened, and about the words: tell nobody": "the toy changes nothing, whether Leo keeps it or not. Leo tells a grown-up he trusts what happened, and also that the uncle said to tell nobody",
+    "I do not want to hug; I want it to stop; please help me": "Ana says, “I do not want to hug. I want it to stop. Please help me”"
+   }
+  }
+ }
+}

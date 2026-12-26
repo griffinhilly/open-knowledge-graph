@@ -1,0 +1,156 @@
+{
+ "title": "Cut the number, then multiply",
+ "intro": "Your child is learning to cut a two-digit number into parts, multiply each part and add. Any cut works when every part is multiplied.",
+ "errors": {
+  "adds-instead": {
+   "means": "It may be a quick slip, or your child may read × as +.",
+   "next": "Ask, \"How many groups, and how many in each one?\""
+  },
+  "multiplies-one-part-only": {
+   "means": "Your child may be forgetting one part.",
+   "next": "Draw a rectangle in two parts and write a number into each."
+  },
+  "one-group-off": {
+   "means": "Your child may have lost count of the groups.",
+   "next": "Ask which fact next to it your child knows for sure. Then go one group on or back."
+  },
+  "repeats-a-number": {
+   "means": "It may be a guess.",
+   "next": "Ask, \"What do we want to find out?\""
+  },
+  "uses-the-whole-number": {
+   "means": "Your child may not see that one part is done.",
+   "next": "Ask, \"Which part of it has not been multiplied yet?\""
+  },
+  "gives-the-product": {
+   "means": "Your child may be reading past the gap.",
+   "next": "Cover the left side and look at what the gap must add."
+  },
+  "trusts-only-tens-and-ones": {
+   "means": "Your child may know one way of cutting only.",
+   "next": "Work out both and compare."
+  },
+  "thinks-it-is-the-same": {
+   "means": "Your child may be looking at the digits only.",
+   "next": "Ask, \"How many times does each part come?\""
+  }
+ },
+ "tasks": {
+  "the-missing-part": {
+   "title": "The missing part",
+   "about": "This checks whether your child can find the missing part."
+  },
+  "up-to-forty-times-six": {
+   "title": "Up to 40, times 3 to 6",
+   "about": "This checks whether your child can multiply a two-digit number under 40 by 3 to 6."
+  },
+  "same-value-or-not": {
+   "title": "Same value or not?",
+   "about": "This checks whether your child can tell which ways of cutting keep the value."
+  },
+  "build-and-trade": {
+   "title": "Build and trade",
+   "materials": "You need paper strips for tens (about 12), small paper squares for ones (about 40), paper and a pencil.",
+   "setup": "One strip stands for ten, and one square for one.",
+   "say": "Say, \"Build {n} once, then again, until it lies there {m} times.\" Ask, \"How many tens are there? How many ones?\" Then say, \"Trade every ten ones for one strip.\" Your child writes down each step. Ask, \"Is it still the same amount after trading?\" Answer: {x} tens and {y} ones. Trade {z}. Then there are {t} tens and {r} ones, which is {p}.",
+   "watch": [
+    {
+     "see": "Counts every square one by one.",
+     "means": "Your child may not be using the tens yet.",
+     "next": "Cover the ones and ask, \"How much do the strips make?\""
+    },
+    {
+     "see": "Writes {x} and {y} side by side.",
+     "means": "Your child may be forgetting that {x} means tens.",
+     "next": "Ask, \"How much are {x} strips worth?\""
+    },
+    {
+     "see": "Trades before being asked.",
+     "means": "Your child may see how the written way will work.",
+     "next": "Ask, \"How many tens will {m} × {o} ones give?\""
+    },
+    {
+     "see": "Trades nine or eleven for a strip.",
+     "means": "It may be a slip in counting.",
+     "next": "Lay ten squares along one strip."
+    }
+   ],
+   "safety": "Small things are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  },
+  "three-ways-to-cut-it": {
+   "title": "Three ways to cut it",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write {m} × {n}.",
+   "say": "Say, \"Cut the {n} into two parts, multiply both, and put them together.\" Then say, \"Do it with another cut, and a third one. One may use a number that is too big and take some off.\" Ask, \"Did you get the same each time? Must that be so? Which way was the easiest for you?\" Answer: {p} each time, for example {e}.",
+   "watch": [
+    {
+     "see": "Multiplies one part and adds the other as it is.",
+     "means": "Your child may be forgetting that every part comes {m} times.",
+     "next": "Draw a rectangle {m} high and ask, \"How high is the small part?\""
+    },
+    {
+     "see": "Finds only tens and ones.",
+     "means": "That is the usual cut, and there are more.",
+     "next": "Ask, \"Is there a round number close to {n}?\""
+    },
+    {
+     "see": "Gets two different results.",
+     "means": "There is a slip somewhere, and that is why two ways are useful.",
+     "next": "Ask, \"Which one fits your estimate?\""
+    },
+    {
+     "see": "Names one way as the easiest and says why.",
+     "means": "Your child may be choosing by the numbers.",
+     "next": "Ask for a number where another way is easier."
+    }
+   ],
+   "values": {
+    "6 × 20 + 6 × 8 = 120 + 48 | 6 × 30 − 6 × 2 = 180 − 12 | 6 × 25 + 6 × 3 = 150 + 18": "6 × 20 + 6 × 8 = 120 + 48, or 6 × 30 − 6 × 2 = 180 − 12, or 6 × 25 + 6 × 3 = 150 + 18",
+    "4 × 30 + 4 × 5 = 120 + 20 | 4 × 40 − 4 × 5 = 160 − 20 | 4 × 20 + 4 × 15 = 80 + 60": "4 × 30 + 4 × 5 = 120 + 20, or 4 × 40 − 4 × 5 = 160 − 20, or 4 × 20 + 4 × 15 = 80 + 60",
+    "3 × 40 + 3 × 9 = 120 + 27 | 3 × 50 − 3 × 1 = 150 − 3 | 3 × 25 + 3 × 24 = 75 + 72": "3 × 40 + 3 × 9 = 120 + 27, or 3 × 50 − 3 × 1 = 150 − 3, or 3 × 25 + 3 × 24 = 75 + 72",
+    "5 × 10 + 5 × 8 = 50 + 40 | 5 × 20 − 5 × 2 = 100 − 10 | 5 × 9 + 5 × 9 = 45 + 45": "5 × 10 + 5 × 8 = 50 + 40, or 5 × 20 − 5 × 2 = 100 − 10, or 5 × 9 + 5 × 9 = 45 + 45"
+   }
+  }
+ },
+ "lines": {
+  "same": "Does the second line have the same value as the first? Tap one. Then tap the check mark.",
+  "same.yes": "Both come to the same number.",
+  "same.no": "The two lines come to different numbers.",
+  "same.6x28a": "6 × 28 = 168. 6 × 20 + 6 × 8 = 168, the same.",
+  "same.6x28b": "6 × 28 = 168. 6 × 30 − 6 × 2 = 168, the same.",
+  "same.6x28c": "6 × 28 = 168. 6 × 20 + 8 = 128, not the same.",
+  "same.6x28d": "6 × 28 = 168. 6 × 2 + 6 × 8 = 60, not the same.",
+  "same.4x35a": "4 × 35 = 140. 4 × 30 + 4 × 5 = 140, the same.",
+  "same.4x35b": "4 × 35 = 140. 3 × 35 + 35 = 140, the same.",
+  "same.4x35c": "4 × 35 = 140. 4 × 3 + 4 × 5 = 32, not the same.",
+  "same.4x35d": "4 × 35 = 140. 4 × 40 − 5 = 155, not the same.",
+  "same.7x19a": "7 × 19 = 133. 7 × 10 + 7 × 9 = 133, the same.",
+  "same.7x19b": "7 × 19 = 133. 7 × 14 + 7 × 5 = 133, the same.",
+  "same.7x19c": "7 × 19 = 133. 7 × 20 − 1 = 139, not the same.",
+  "same.7x19d": "7 × 19 = 133. 7 × 10 + 9 = 79, not the same.",
+  "same.3x46a": "3 × 46 = 138. 3 × 40 + 3 × 6 = 138, the same.",
+  "same.3x46b": "3 × 46 = 138. 3 × 50 − 3 × 4 = 138, the same.",
+  "same.3x46c": "3 × 46 = 138. 3 × 40 + 6 = 126, not the same.",
+  "same.3x46d": "3 × 46 = 138. 3 × 4 + 3 × 6 = 30, not the same.",
+  "same.5x18a": "5 × 18 = 90. 5 × 10 + 5 × 8 = 90, the same.",
+  "same.5x18b": "5 × 18 = 90. 4 × 18 + 18 = 90, the same.",
+  "same.5x18c": "5 × 18 = 90. 5 × 1 + 5 × 8 = 45, not the same.",
+  "same.5x18d": "5 × 18 = 90. 5 × 20 − 2 = 98, not the same.",
+  "same.8x27a": "8 × 27 = 216. 8 × 20 + 8 × 7 = 216, the same.",
+  "same.8x27b": "8 × 27 = 216. 8 × 22 + 8 × 5 = 216, the same.",
+  "same.8x27c": "8 × 27 = 216. 8 × 30 − 3 = 237, not the same.",
+  "same.8x27d": "8 × 27 = 216. 8 × 20 + 7 = 167, not the same.",
+  "same.6x39a": "6 × 39 = 234. 6 × 30 + 6 × 9 = 234, the same.",
+  "same.6x39b": "6 × 39 = 234. 6 × 40 − 6 × 1 = 234, the same.",
+  "same.6x39c": "6 × 39 = 234. 6 × 30 + 9 = 189, not the same.",
+  "same.6x39d": "6 × 39 = 234. 6 × 3 + 6 × 9 = 72, not the same.",
+  "same.4x58a": "4 × 58 = 232. 4 × 50 + 4 × 8 = 232, the same.",
+  "same.4x58b": "4 × 58 = 232. 3 × 58 + 58 = 232, the same.",
+  "same.4x58c": "4 × 58 = 232. 4 × 5 + 4 × 8 = 52, not the same.",
+  "same.4x58d": "4 × 58 = 232. 4 × 60 − 2 = 238, not the same.",
+  "same.9x23a": "9 × 23 = 207. 9 × 20 + 9 × 3 = 207, the same.",
+  "same.9x23b": "9 × 23 = 207. 9 × 18 + 9 × 5 = 207, the same.",
+  "same.9x23c": "9 × 23 = 207. 9 × 30 − 7 = 263, not the same.",
+  "same.9x23d": "9 × 23 = 207. 9 × 20 + 3 = 183, not the same."
+ }
+}

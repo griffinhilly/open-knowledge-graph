@@ -1,0 +1,121 @@
+{
+ "title": "Multiples and factors",
+ "intro": "Your child is learning what a multiple is and how it differs from a factor. A number can be a multiple of two numbers at once.",
+ "errors": {
+  "mixes-multiple-and-factor": {
+   "means": "Your child may know that the two belong together, but not which is which.",
+   "next": "Ask, \"Do you count up to it in steps, or does it fit into the number?\""
+  },
+  "sees-no-link": {
+   "means": "Your child may not have tried to divide.",
+   "next": "Divide the larger number by the smaller and ask, \"Is anything left?\""
+  },
+  "takes-near-for-exact": {
+   "means": "Your child may be stopping at a number that is close.",
+   "next": "Count in steps together and ask, \"Do you land on it?\""
+  },
+  "checks-one-number-only": {
+   "means": "Your child may be forgetting the second question.",
+   "next": "Ask both: \"Is it a multiple of 3? Is it a multiple of 4?\""
+  },
+  "sees-one-too-many": {
+   "means": "It may be a slip in the fact.",
+   "next": "Count in steps up to it together."
+  }
+ },
+ "tasks": {
+  "multiple-or-factor": {
+   "title": "Multiple or factor?",
+   "about": "This checks whether your child can tell a multiple from a factor."
+  },
+  "three-four-or-both": {
+   "title": "Of 3, of 4, or both?",
+   "about": "This checks whether your child can find multiples of 3, of 4 and of both."
+  },
+  "two-clappers": {
+   "title": "Two clappers",
+   "materials": "You need nothing but your hands.",
+   "setup": "Count aloud together, slowly: 1, 2, 3 and on. You clap on the multiples of {a}, and your child claps on the multiples of {b}.",
+   "say": "Before you begin, ask, \"On which numbers will we both clap?\" Count to 36 and listen. Ask, \"How far apart are they? Where would the next one be?\" Answer: {m}. They are always {d} apart, and {x}.",
+   "watch": [
+    {
+     "see": "Waits and finds out by clapping.",
+     "means": "That is fine for the first round.",
+     "next": "Ask for the next place before you go on."
+    },
+    {
+     "see": "Writes both lists and looks for the same numbers.",
+     "means": "That is a sure way.",
+     "next": "Ask, \"Can you go on from the first one without the lists?\""
+    },
+    {
+     "see": "Says it is always the two numbers multiplied.",
+     "means": "That number is always shared, but it is not always the first.",
+     "next": "Try 4 and 6."
+    },
+    {
+     "see": "Loses the beat.",
+     "means": "Your child may be busy with the rhythm, and that says nothing about multiples.",
+     "next": "One of you counts and the other taps, slower."
+    }
+   ]
+  },
+  "the-nearest-one": {
+   "title": "The nearest one",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write this: multiples of {k}.",
+   "say": "Ask, \"Which multiple of {k} comes just before {n}? Which one just after? Find them without counting from the start.\" Then ask, \"Which is the first one past 100?\" And then, \"Is there a last one?\" Answer: {lo} and {hi}. The first past 100 is {big}. There is no last one, because you can always add {k} more.",
+   "watch": [
+    {
+     "see": "Counts all the way up.",
+     "means": "That is sure, but slow.",
+     "next": "Ask, \"How much is 5 × {k}? And 10 × {k}? Begin there.\""
+    },
+    {
+     "see": "Uses 10 × {k} and goes on or back.",
+     "means": "Your child may be using facts as stepping stones.",
+     "next": "Ask for the first one past 200."
+    },
+    {
+     "see": "Says there is a last one.",
+     "means": "Your child may think that the times table ends the list.",
+     "next": "Let your child name it, then add {k}."
+    }
+   ]
+  },
+  "is-that-always-so": {
+   "title": "Is that always so?",
+   "materials": "You need paper and a pencil.",
+   "setup": "Read it out: \"Somebody says that {c}.\"",
+   "say": "Ask, \"Is that so? How could you find out?\" Your child tries some numbers. Ask, \"Are you sure for all of them? Why?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Tries two numbers and says always.",
+     "means": "Your child may think that a few examples prove it.",
+     "next": "Ask, \"Why must it be so? Draw the groups.\""
+    },
+    {
+     "see": "Finds one that does not fit.",
+     "means": "That settles it, and the claim is false.",
+     "next": "Ask, \"How could we change the sentence so that it is true?\""
+    },
+    {
+     "see": "Gives a reason with groups.",
+     "means": "Your child may see why it holds for all.",
+     "next": "Let your child make up a claim for you."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "which": "Look at the first number. What is it for the second one? Tap one. Then tap the check mark.",
+  "which.mul": "The first number is the second one times a whole number.",
+  "which.fac": "The first number goes into the second one with nothing left.",
+  "which.no": "Whichever way you divide, something is left.",
+  "both": "Is it a multiple of 3, of 4, of both, or of neither? Tap one. Then tap the check mark.",
+  "both.three": "It is 3 times a whole number, but not 4 times one.",
+  "both.four": "It is 4 times a whole number, but not 3 times one.",
+  "both.both": "It is 3 times a whole number and also 4 times one. Such numbers are 12 apart.",
+  "both.none": "Neither 3 nor 4 goes into it with nothing left."
+ }
+}

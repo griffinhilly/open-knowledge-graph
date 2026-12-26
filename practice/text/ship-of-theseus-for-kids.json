@@ -1,0 +1,212 @@
+{
+ "title": "The Ship of Theseus",
+ "intro": "Your child is learning that one can go by what a thing is made of, by whether it goes on without a gap, or by its looks and work. Mostly these agree, and in this old puzzle they pull apart. Which view is right is open.",
+ "errors": {
+  "stuff-or-story": {
+   "means": "New parts come in while the thing goes on, so both are there.",
+   "next": "Ask, \"Does the sentence speak of the material, or of the time in between?\""
+  },
+  "stuff-or-shape": {
+   "means": "One sees the material and the looks at once.",
+   "next": "Ask, \"Could another material look or work the same?\""
+  },
+  "story-or-shape": {
+   "means": "Both can stay while the parts change.",
+   "next": "Ask, \"Does it speak of a time without a gap, or of how it looks and works?\""
+  },
+  "the-other-view": {
+   "means": "One view may feel more natural to your child.",
+   "next": "Say the view in your own words, then look only at that."
+  },
+  "view-is-not-used": {
+   "means": "Your child may have heard that the puzzle is open.",
+   "next": "Say, \"Which view is right is open. What this view says here is not.\""
+  },
+  "fills-the-gap-by-guessing": {
+   "means": "One likes to have an answer, even with a fact missing.",
+   "next": "Ask, \"What would this view have to know? Does the story say it?\""
+  }
+ },
+ "lines": {
+  "goby": "Is it still the old one? What does this reason go by? Tap one. Then tap the check mark.",
+  "goby.s": "It speaks of the material or the parts.",
+  "goby.g": "It speaks of the time from then to now, and whether there is a gap.",
+  "goby.f": "It speaks of how it looks, sounds or works.",
+  "says.boat1": "By this view, where is the old boat? Tap one. Then tap the check mark.",
+  "says.boat1.why": "The old stuff is in the shed now. This view does not ask about a gap.",
+  "says.boat2": "By this view, where is the old boat? Tap one. Then tap the check mark.",
+  "says.boat2.why": "The one in the harbor was there day after day. The other began when somebody built it.",
+  "says.boat3": "By this view, is it still the old boat? Tap one. Then tap the check mark.",
+  "says.boat3.why": "Nothing of the old stuff is left in it. Being always in use does not count here.",
+  "says.boat4": "By this view, is it still the old boat? Tap one. Then tap the check mark.",
+  "says.boat4.why": "For three years there were only parts in boxes. That is a gap.",
+  "says.wagon1": "By this view, where is the old wagon? Tap one. Then tap the check mark.",
+  "says.wagon1.why": "The old stuff is in the barn now. This view does not ask about a gap.",
+  "says.wagon2": "By this view, where is the old wagon? Tap one. Then tap the check mark.",
+  "says.wagon2.why": "The one in the yard was there day after day. The other began when somebody built it.",
+  "says.wagon3": "By this view, is it still the old wagon? Tap one. Then tap the check mark.",
+  "says.wagon3.why": "Every part is the old part. For this view the three years in boxes do not matter.",
+  "says.wagon4": "By this view, is it still the old wagon? Tap one. Then tap the check mark.",
+  "says.wagon4.why": "There was never a gap. For this view new parts do not matter.",
+  "says.quilt1": "By this view, where is the old quilt? Tap one. Then tap the check mark.",
+  "says.quilt1.why": "The old stuff is in the attic now. This view does not ask about a gap.",
+  "says.quilt2": "By this view, where is the old quilt? Tap one. Then tap the check mark.",
+  "says.quilt2.why": "The one on the bed was there day after day. The other began when somebody built it.",
+  "says.quilt3": "By this view, is it still the old quilt? Tap one. Then tap the check mark.",
+  "says.quilt3.why": "Nothing of the old stuff is left in it. Being always in use does not count here.",
+  "says.quilt4": "By this view, is it still the old quilt? Tap one. Then tap the check mark.",
+  "says.quilt4.why": "For three years there were only parts in boxes. That is a gap.",
+  "says.clock1": "By this view, where is the old clock? Tap one. Then tap the check mark.",
+  "says.clock1.why": "The old stuff is in the cellar now. This view does not ask about a gap.",
+  "says.clock2": "By this view, where is the old clock? Tap one. Then tap the check mark.",
+  "says.clock2.why": "The one on the tower was there day after day. The other began when somebody built it.",
+  "says.clock3": "By this view, is it still the old clock? Tap one. Then tap the check mark.",
+  "says.clock3.why": "Every part is the old part. For this view the three years in boxes do not matter.",
+  "says.clock4": "By this view, is it still the old clock? Tap one. Then tap the check mark.",
+  "says.clock4.why": "There was never a gap. For this view new parts do not matter.",
+  "says.fence1": "By this view, where is the old fence? Tap one. Then tap the check mark.",
+  "says.fence1.why": "The old stuff is by the brook now. This view does not ask about a gap.",
+  "says.fence2": "By this view, where is the old fence? Tap one. Then tap the check mark.",
+  "says.fence2.why": "The one by the road was there day after day. The other began when somebody built it.",
+  "says.fence3": "By this view, is it still the old fence? Tap one. Then tap the check mark.",
+  "says.fence3.why": "Nothing of the old stuff is left in it. Being always in use does not count here.",
+  "says.fence4": "By this view, is it still the old fence? Tap one. Then tap the check mark.",
+  "says.fence4.why": "For three years there were only parts in boxes. That is a gap.",
+  "says.bridge1": "By this view, where is the old bridge? Tap one. Then tap the check mark.",
+  "says.bridge1.why": "The old stuff is in the park now. This view does not ask about a gap.",
+  "says.bridge2": "By this view, where is the old bridge? Tap one. Then tap the check mark.",
+  "says.bridge2.why": "The one over the stream was there day after day. The other began when somebody built it.",
+  "says.bridge3": "By this view, is it still the old bridge? Tap one. Then tap the check mark.",
+  "says.bridge3.why": "Every part is the old part. For this view the three years in boxes do not matter.",
+  "says.bridge4": "By this view, is it still the old bridge? Tap one. Then tap the check mark.",
+  "says.bridge4.why": "There was never a gap. For this view new parts do not matter.",
+  "says.bike1": "By this view, where is the old bike? Tap one. Then tap the check mark.",
+  "says.bike1.why": "The old stuff is in the garage now. This view does not ask about a gap.",
+  "says.bike2": "By this view, where is the old bike? Tap one. Then tap the check mark.",
+  "says.bike2.why": "The one by the door was there day after day. The other began when somebody built it.",
+  "says.bike3": "By this view, is it still the old bike? Tap one. Then tap the check mark.",
+  "says.bike3.why": "Nothing of the old stuff is left in it. Being always in use does not count here.",
+  "says.bike4": "By this view, is it still the old bike? Tap one. Then tap the check mark.",
+  "says.bike4.why": "For three years there were only parts in boxes. That is a gap.",
+  "says.guitar1": "By this view, where is the old guitar? Tap one. Then tap the check mark.",
+  "says.guitar1.why": "The old stuff is in the closet now. This view does not ask about a gap.",
+  "says.guitar2": "By this view, where is the old guitar? Tap one. Then tap the check mark.",
+  "says.guitar2.why": "The one on the stage was there day after day. The other began when somebody built it.",
+  "says.guitar3": "By this view, is it still the old guitar? Tap one. Then tap the check mark.",
+  "says.guitar3.why": "Every part is the old part. For this view the three years in boxes do not matter.",
+  "says.guitar4": "By this view, is it still the old guitar? Tap one. Then tap the check mark.",
+  "says.guitar4.why": "There was never a gap. For this view new parts do not matter.",
+  "says.boat5": "By this view, is it still the old boat? Tap one. Then tap the check mark.",
+  "says.boat5.why": "This view needs to know about a gap, and nobody knows. Old parts matter to the other view.",
+  "says.wagon5": "By this view, is it still the old wagon? Tap one. Then tap the check mark.",
+  "says.wagon5.why": "This view needs to know what it is made of, and nobody knows. Use matters to the other view.",
+  "says.quilt5": "By this view, is it still the old quilt? Tap one. Then tap the check mark.",
+  "says.quilt5.why": "This view needs to know about a gap, and nobody knows. Old parts matter to the other view.",
+  "says.clock5": "By this view, is it still the old clock? Tap one. Then tap the check mark.",
+  "says.clock5.why": "This view needs to know what it is made of, and nobody knows. Use matters to the other view.",
+  "says.fence5": "By this view, is it still the old fence? Tap one. Then tap the check mark.",
+  "says.fence5.why": "This view needs to know about a gap, and nobody knows. Old parts matter to the other view.",
+  "says.bridge5": "By this view, is it still the old bridge? Tap one. Then tap the check mark.",
+  "says.bridge5.why": "This view needs to know what it is made of, and nobody knows. Use matters to the other view.",
+  "says.bike5": "By this view, is it still the old bike? Tap one. Then tap the check mark.",
+  "says.bike5.why": "This view needs to know about a gap, and nobody knows. Old parts matter to the other view.",
+  "says.guitar5": "By this view, is it still the old guitar? Tap one. Then tap the check mark.",
+  "says.guitar5.why": "This view needs to know what it is made of, and nobody knows. Use matters to the other view."
+ },
+ "tasks": {
+  "what-does-the-reason-go-by": {
+   "title": "What does it go by?",
+   "about": "This checks whether your child can tell what a reason goes by."
+  },
+  "what-does-this-view-say": {
+   "title": "What does the view say?",
+   "about": "This checks whether your child can work out what a view says about a case."
+  },
+  "one-piece-at-a-time": {
+   "title": "One piece at a time",
+   "materials": "Ten blocks or paper shapes in one color and ten in another, and a paper strip with a line from yes to no.",
+   "setup": "Your child builds {thing} from ten pieces of one color and gives it a name, such as {name}.",
+   "say": "Swap one piece for one of the other color and lay the old one aside. Each time ask, \"Is it still {name}?\" You each point on the line. Go on until all ten are new. Ask, \"Did your finger move? At which piece, and why?\" Build a second one from the old pieces, in the same shape. Ask, \"Where is {name} now?\" Each gives the best reason for one, then the other. Ask, \"Which belongs in a museum? Which would you play with? Is that the same question?\"",
+   "watch": [
+    {
+     "see": "Says yes to the end and gives a reason.",
+     "means": "Your child goes by the slow change.",
+     "next": "Ask, \"And what do you say to the pile of old pieces?\""
+    },
+    {
+     "see": "Says no from the first piece on.",
+     "means": "Your child goes strictly by the stuff.",
+     "next": "Ask, \"Is a bike with a new bell another bike?\""
+    },
+    {
+     "see": "Tips over at the half.",
+     "means": "Half is a place where one can hold on.",
+     "next": "Ask, \"Why does one more piece change so much?\""
+    },
+    {
+     "see": "Says, \"Both of them!\"",
+     "means": "Thinkers have had that thought, too.",
+     "next": "Ask, \"Can one thing be in two places at once?\""
+    },
+    {
+     "see": "Asks for the right answer.",
+     "means": "Your child would like it settled.",
+     "next": "Say, \"People have argued about it for about two thousand years.\" Ask, \"Which reason holds best for you?\""
+    }
+   ],
+   "safety": "Keep small blocks away from a child under 3 or one who mouths things."
+  },
+  "a-label-for-the-museum": {
+   "title": "Museum label",
+   "materials": "Slips of paper and a pencil.",
+   "setup": "You run a museum. This comes in: {thing}. What is known: {facts}.",
+   "say": "Say, \"A visitor asks: is that the real one?\" Your child writes a label that is wholly true and hides nothing: what is old, what is new, and was there a gap? One label: \"{one}.\" You are the visitor and ask, \"So is it the old one or not?\" Your child answers with a reason that begins \"I go by ...\" Ask, \"Does the word real mean the same to each visitor?\"",
+   "watch": [
+    {
+     "see": "Names what is old and what is new.",
+     "means": "Your child can tell the facts apart from the open question.",
+     "next": "Ask, \"Which facts would all visitors agree on?\""
+    },
+    {
+     "see": "Writes only \"real.\"",
+     "means": "A short label is tempting.",
+     "next": "Ask, \"Would a visitor feel fooled on hearing about the new parts?\""
+    },
+    {
+     "see": "Writes \"fake.\"",
+     "means": "Your child goes by the new parts.",
+     "next": "Ask, \"Did somebody want to fool people here?\""
+    }
+   ],
+   "values": {
+    "fire engine; engine from the first day, tires and paint new; stood still for twenty years": "Fire engine. Engine from the first day, tires and paint new. Stood still for twenty years",
+    "violin; body as the player had it; strings, bow and pegs changed since then": "Violin. Body as the player had it. Strings, bow and pegs changed since then",
+    "temple, built after a very old plan; the wood is new": "Temple, built after a very old plan. The wood is new",
+    "the school goes on; the house is new; the first house still stands and is a shop": "The school goes on. The house is new. The first house still stands and is a shop"
+   }
+  },
+  "slowly-or-all-at-once": {
+   "title": "Slowly or at once",
+   "materials": "Paper and a pencil.",
+   "setup": "Think of {thing}. First way: {slow}. Second way: {fast}.",
+   "say": "Ask for each way, \"Is it still the same one?\" Write the two answers side by side. Ask, \"At the end nearly everything is new both times. So why might one answer differently?\" Your child finds what makes the difference. Is it the slowness, that new and old were there together, or that somebody handed it on? Change just that one thing and ask again. Ask, \"Does it work for something of your own, too, like a team, a game or a street?\"",
+   "watch": [
+    {
+     "see": "Finds that the new ones learned it from the old ones.",
+     "means": "Your child goes by what is handed on.",
+     "next": "Ask, \"Could that happen in one day, too?\""
+    },
+    {
+     "see": "Gives the same answer to both.",
+     "means": "Your child can be right.",
+     "next": "Ask, \"Which reason holds for both?\""
+    },
+    {
+     "see": "Says, \"It depends.\"",
+     "means": "That is a good beginning.",
+     "next": "Ask, \"On what? Try to say it in one word.\""
+    }
+   ]
+  }
+ }
+}

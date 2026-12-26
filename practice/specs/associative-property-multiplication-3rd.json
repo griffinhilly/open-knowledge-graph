@@ -1,0 +1,807 @@
+{
+ "topic": "associative-property-multiplication-3rd",
+ "understand": {
+  "look": "look at all the numbers before you start; a pair that makes full tens is a gift",
+  "two-rules": "for neighbors, grouping is enough; to bring two numbers together that stand apart, you also swap",
+  "where": "parentheses may move when there is only × or only +; not with −, ÷ or mixed signs",
+  "once": "when you regroup, each number is still used once"
+ },
+ "can": {
+  "pair": {
+   "claim": "recognize",
+   "does": "finds the two numbers that make full tens"
+  },
+  "move": {
+   "claim": "explain",
+   "does": "tells where parentheses may move"
+  },
+  "head": {
+   "claim": "transfer",
+   "does": "multiplies three numbers in the head and says the first step"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds what went wrong in regrouped work"
+  }
+ },
+ "errors": {
+  "goes-from-left-to-right": {
+   "looks": "takes the first two though another pair makes full tens",
+   "suggests": "may always begin at the left",
+   "next": "say all three pairs before you choose"
+  },
+  "misses-the-easy-pair": {
+   "looks": "takes a pair that makes no full tens",
+   "suggests": "may not have tried all the pairs",
+   "next": "look for the 5 and an even number"
+  },
+  "always-moves-them": {
+   "looks": "says the same though the signs do not allow it",
+   "suggests": "may carry the rule for × over to every sign",
+   "next": "work out both sides, parentheses first"
+  },
+  "never-moves-them": {
+   "looks": "says different though there is only × or only +",
+   "suggests": "may think that parentheses always matter",
+   "next": "work out both sides, parentheses first"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-pair-makes-tens",
+   "can": "pair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "pair",
+    "groups": {
+     "first": "the first two",
+     "last": "the last two",
+     "apart": "the first and the last"
+    },
+    "items": [
+     {
+      "t": "2 × 5 × 7",
+      "g": "first",
+      "e": {
+       "last": "misses-the-easy-pair",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "7 × 2 × 5",
+      "g": "last",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "2 × 7 × 5",
+      "g": "apart",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "last": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "5 × 4 × 3",
+      "g": "first",
+      "e": {
+       "last": "misses-the-easy-pair",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "3 × 5 × 4",
+      "g": "last",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "5 × 3 × 4",
+      "g": "apart",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "last": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "6 × 5 × 7",
+      "g": "first",
+      "e": {
+       "last": "misses-the-easy-pair",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "7 × 6 × 5",
+      "g": "last",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "6 × 7 × 5",
+      "g": "apart",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "last": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "5 × 8 × 3",
+      "g": "first",
+      "e": {
+       "last": "misses-the-easy-pair",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "3 × 5 × 8",
+      "g": "last",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "5 × 3 × 8",
+      "g": "apart",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "last": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "5 × 2 × 9",
+      "g": "first",
+      "e": {
+       "last": "misses-the-easy-pair",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "9 × 5 × 2",
+      "g": "last",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "5 × 9 × 2",
+      "g": "apart",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "last": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "4 × 5 × 9",
+      "g": "first",
+      "e": {
+       "last": "misses-the-easy-pair",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "9 × 4 × 5",
+      "g": "last",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "4 × 9 × 5",
+      "g": "apart",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "last": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "5 × 6 × 9",
+      "g": "first",
+      "e": {
+       "last": "misses-the-easy-pair",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "9 × 5 × 6",
+      "g": "last",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "5 × 9 × 6",
+      "g": "apart",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "last": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "8 × 5 × 7",
+      "g": "first",
+      "e": {
+       "last": "misses-the-easy-pair",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "7 × 8 × 5",
+      "g": "last",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "8 × 7 × 5",
+      "g": "apart",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "last": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "2 × 5 × 3",
+      "g": "first",
+      "e": {
+       "last": "misses-the-easy-pair",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "3 × 2 × 5",
+      "g": "last",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "2 × 3 × 5",
+      "g": "apart",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "last": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "5 × 4 × 7",
+      "g": "first",
+      "e": {
+       "last": "misses-the-easy-pair",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "7 × 5 × 4",
+      "g": "last",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "5 × 7 × 4",
+      "g": "apart",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "last": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "25 × 4 × 3",
+      "g": "first",
+      "e": {
+       "last": "misses-the-easy-pair",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "3 × 25 × 4",
+      "g": "last",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "25 × 3 × 4",
+      "g": "apart",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "last": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "5 × 2 × 13",
+      "g": "first",
+      "e": {
+       "last": "misses-the-easy-pair",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "13 × 5 × 2",
+      "g": "last",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "5 × 13 × 2",
+      "g": "apart",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "last": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "2 × 15 × 7",
+      "g": "first",
+      "e": {
+       "last": "misses-the-easy-pair",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "7 × 2 × 15",
+      "g": "last",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "2 × 7 × 15",
+      "g": "apart",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "last": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "15 × 4 × 3",
+      "g": "first",
+      "e": {
+       "last": "misses-the-easy-pair",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "3 × 15 × 4",
+      "g": "last",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "apart": "misses-the-easy-pair"
+      }
+     },
+     {
+      "t": "15 × 3 × 4",
+      "g": "apart",
+      "e": {
+       "first": "goes-from-left-to-right",
+       "last": "misses-the-easy-pair"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "may-the-parentheses-move",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "move",
+    "groups": {
+     "same": "worth the same",
+     "other": "not worth the same"
+    },
+    "items": [
+     {
+      "t": "(2 × 3) × 4 and 2 × (3 × 4)",
+      "g": "same",
+      "e": {
+       "other": "never-moves-them"
+      }
+     },
+     {
+      "t": "(6 × 5) × 2 and 6 × (5 × 2)",
+      "g": "same",
+      "e": {
+       "other": "never-moves-them"
+      }
+     },
+     {
+      "t": "(3 × 3) × 5 and 3 × (3 × 5)",
+      "g": "same",
+      "e": {
+       "other": "never-moves-them"
+      }
+     },
+     {
+      "t": "(7 × 2) × 5 and 7 × (2 × 5)",
+      "g": "same",
+      "e": {
+       "other": "never-moves-them"
+      }
+     },
+     {
+      "t": "(4 × 2) × 9 and 4 × (2 × 9)",
+      "g": "same",
+      "e": {
+       "other": "never-moves-them"
+      }
+     },
+     {
+      "t": "(2 × 8) × 3 and 2 × (8 × 3)",
+      "g": "same",
+      "e": {
+       "other": "never-moves-them"
+      }
+     },
+     {
+      "t": "(5 × 4) × 3 and 5 × (4 × 3)",
+      "g": "same",
+      "e": {
+       "other": "never-moves-them"
+      }
+     },
+     {
+      "t": "(9 × 2) × 2 and 9 × (2 × 2)",
+      "g": "same",
+      "e": {
+       "other": "never-moves-them"
+      }
+     },
+     {
+      "t": "(8 + 7) + 3 and 8 + (7 + 3)",
+      "g": "same",
+      "e": {
+       "other": "never-moves-them"
+      }
+     },
+     {
+      "t": "(15 + 5) + 6 and 15 + (5 + 6)",
+      "g": "same",
+      "e": {
+       "other": "never-moves-them"
+      }
+     },
+     {
+      "t": "(9 + 4) + 6 and 9 + (4 + 6)",
+      "g": "same",
+      "e": {
+       "other": "never-moves-them"
+      }
+     },
+     {
+      "t": "(20 + 13) + 7 and 20 + (13 + 7)",
+      "g": "same",
+      "e": {
+       "other": "never-moves-them"
+      }
+     },
+     {
+      "t": "(6 + 19) + 1 and 6 + (19 + 1)",
+      "g": "same",
+      "e": {
+       "other": "never-moves-them"
+      }
+     },
+     {
+      "t": "(30 + 8) + 2 and 30 + (8 + 2)",
+      "g": "same",
+      "e": {
+       "other": "never-moves-them"
+      }
+     },
+     {
+      "t": "(12 + 5) + 5 and 12 + (5 + 5)",
+      "g": "same",
+      "e": {
+       "other": "never-moves-them"
+      }
+     },
+     {
+      "t": "(7 + 14) + 6 and 7 + (14 + 6)",
+      "g": "same",
+      "e": {
+       "other": "never-moves-them"
+      }
+     },
+     {
+      "t": "(12 − 5) − 2 and 12 − (5 − 2)",
+      "g": "other",
+      "e": {
+       "same": "always-moves-them"
+      },
+      "w": "minus"
+     },
+     {
+      "t": "(20 − 8) − 3 and 20 − (8 − 3)",
+      "g": "other",
+      "e": {
+       "same": "always-moves-them"
+      },
+      "w": "minus"
+     },
+     {
+      "t": "(15 − 6) − 4 and 15 − (6 − 4)",
+      "g": "other",
+      "e": {
+       "same": "always-moves-them"
+      },
+      "w": "minus"
+     },
+     {
+      "t": "(10 − 4) − 1 and 10 − (4 − 1)",
+      "g": "other",
+      "e": {
+       "same": "always-moves-them"
+      },
+      "w": "minus"
+     },
+     {
+      "t": "(18 − 9) − 5 and 18 − (9 − 5)",
+      "g": "other",
+      "e": {
+       "same": "always-moves-them"
+      },
+      "w": "minus"
+     },
+     {
+      "t": "(24 ÷ 6) ÷ 2 and 24 ÷ (6 ÷ 2)",
+      "g": "other",
+      "e": {
+       "same": "always-moves-them"
+      },
+      "w": "share"
+     },
+     {
+      "t": "(16 ÷ 4) ÷ 2 and 16 ÷ (4 ÷ 2)",
+      "g": "other",
+      "e": {
+       "same": "always-moves-them"
+      },
+      "w": "share"
+     },
+     {
+      "t": "(36 ÷ 6) ÷ 3 and 36 ÷ (6 ÷ 3)",
+      "g": "other",
+      "e": {
+       "same": "always-moves-them"
+      },
+      "w": "share"
+     },
+     {
+      "t": "(40 ÷ 10) ÷ 2 and 40 ÷ (10 ÷ 2)",
+      "g": "other",
+      "e": {
+       "same": "always-moves-them"
+      },
+      "w": "share"
+     },
+     {
+      "t": "(18 ÷ 6) ÷ 3 and 18 ÷ (6 ÷ 3)",
+      "g": "other",
+      "e": {
+       "same": "always-moves-them"
+      },
+      "w": "share"
+     },
+     {
+      "t": "(4 × 5) + 2 and 4 × (5 + 2)",
+      "g": "other",
+      "e": {
+       "same": "always-moves-them"
+      },
+      "w": "mixed"
+     },
+     {
+      "t": "(3 × 6) + 1 and 3 × (6 + 1)",
+      "g": "other",
+      "e": {
+       "same": "always-moves-them"
+      },
+      "w": "mixed"
+     },
+     {
+      "t": "(2 × 7) + 4 and 2 × (7 + 4)",
+      "g": "other",
+      "e": {
+       "same": "always-moves-them"
+      },
+      "w": "mixed"
+     },
+     {
+      "t": "(3 + 2) × 5 and 3 + (2 × 5)",
+      "g": "other",
+      "e": {
+       "same": "always-moves-them"
+      },
+      "w": "mixed"
+     },
+     {
+      "t": "(6 + 4) × 2 and 6 + (4 × 2)",
+      "g": "other",
+      "e": {
+       "same": "always-moves-them"
+      },
+      "w": "mixed"
+     },
+     {
+      "t": "(8 + 1) × 3 and 8 + (1 × 3)",
+      "g": "other",
+      "e": {
+       "same": "always-moves-them"
+      },
+      "w": "mixed"
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "look-before-you-start",
+   "can": "head",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "4 boxes, 9 bags in each, 5 nuts in each bag",
+      "s": "4 × 9 × 5",
+      "r": "4 × 5 = 20, 20 × 9 = 180",
+      "t": 180
+     },
+     {
+      "q": "2 trains, 8 cars each, 50 seats in each car",
+      "s": "2 × 8 × 50",
+      "r": "2 × 50 = 100, 100 × 8 = 800",
+      "t": 800
+     },
+     {
+      "q": "7 days, 2 trips a day, 5 miles each trip",
+      "s": "7 × 2 × 5",
+      "r": "2 × 5 = 10, 7 × 10 = 70",
+      "t": 70
+     },
+     {
+      "q": "5 shelves, 3 stacks on each, 6 books in each stack",
+      "s": "5 × 3 × 6",
+      "r": "5 × 6 = 30, 30 × 3 = 90",
+      "t": 90
+     },
+     {
+      "q": "3 floors, 25 rooms on each, 4 lamps in each room",
+      "s": "3 × 25 × 4",
+      "r": "25 × 4 = 100, 3 × 100 = 300",
+      "t": 300
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say and write: {q} | {s}",
+   "ask": "say: do not work it out yet | ask: which two numbers would you like to multiply first? why? | then do it in your head | ask: would another start give another answer? | answer: {t} | an easy way: {r}",
+   "watch": [
+    {
+     "see": "looks at all three and chooses",
+     "means": "may use the freedom that × gives",
+     "next": "your child makes up one with a hidden easy pair for you"
+    },
+    {
+     "see": "begins at the left every time",
+     "means": "right, often harder",
+     "next": "ask: is there a 5 and an even number?"
+    },
+    {
+     "see": "chooses another pair and gets it right",
+     "means": "fine, if it was easy for them",
+     "next": "compare the two ways"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "was-every-number-used-once",
+   "can": "judge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "2 × 3 × 4 = (2 × 3) × (2 × 4) = 6 × 8 = 48",
+      "ans": "not right: the 2 was used twice; 6 × 4 = 24"
+     },
+     {
+      "w": "5 × 7 × 2 = (5 × 2) × 7 = 10 × 7 = 70",
+      "ans": "right: each number is used once; the 2 was moved next to the 5"
+     },
+     {
+      "w": "4 × 3 × 5 = 4 × 15 = 60",
+      "ans": "right: 3 × 5 = 15 was done first"
+     },
+     {
+      "w": "6 × 2 × 5 = 12 + 5 = 17",
+      "ans": "not right: the last × became a +; 12 × 5 = 60"
+     },
+     {
+      "w": "3 × 2 × 9 = 6 × 9 × 2 = 108",
+      "ans": "not right: the 2 was used up already in 6; 6 × 9 = 54"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write: {w}",
+   "ask": "say: someone worked out the first part like this | ask: is it right? follow each number with a finger: where does it go? | then: if not, what would you write? | answer: {ans}",
+   "watch": [
+    {
+     "see": "follows each number and finds the one that was used twice or changed",
+     "means": "may see what regrouping leaves alone",
+     "next": "your child writes one with a slip for you"
+    },
+    {
+     "see": "works out the first part and compares",
+     "means": "a sure check",
+     "next": "ask: and where exactly did it go wrong?"
+    },
+    {
+     "see": "says wrong because the numbers changed places",
+     "means": "a fair doubt | × allows it",
+     "next": "work it out in both orders"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "boxes of blocks and stories": "associative-property-multiplication",
+  "telling swapping from grouping": "associative-property-multiplication",
+  "typed sums with parentheses": "order-of-operations-intro, distributive-property-3rd"
+ },
+ "sources": [
+  "https://www.ncetm.org.uk/media/ibwedpdp/pska-mult-q4.pdf",
+  "https://im.kendallhunt.com/K5/teachers/grade-3/unit-4/lesson-11/lesson.html"
+ ],
+ "lines": {
+  "pair": "Which two numbers make full tens, so that the rest is easy?",
+  "pair.first": "the first two make full tens; begin there",
+  "pair.last": "the last two make full tens; begin there, that is only a new grouping",
+  "pair.apart": "the first and the last make full tens; swap to bring them together, then begin there",
+  "move": "Are these two worth the same?",
+  "move.same": "there is only × or only +, so you may work out either pair first",
+  "move.other": "work out the parentheses first on both sides; the two are not equal",
+  "move.minus": "with − it matters: in the second one less is taken away, so more is left",
+  "move.share": "with ÷ it matters: in the second one you divide by a smaller number, so more comes out",
+  "move.mixed": "two different signs: what stands in the parentheses decides what is multiplied"
+ }
+}

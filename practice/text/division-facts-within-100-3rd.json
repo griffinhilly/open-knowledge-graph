@@ -1,0 +1,106 @@
+{
+ "title": "Division facts and their names",
+ "intro": "Your child is learning the names of the three numbers in a division, and to fill a gap in any place. The two numbers around ÷ may not change places.",
+ "errors": {
+  "repeats-a-number": {
+   "means": "It may be a guess.",
+   "next": "Ask, \"What do we want to find out?\""
+  },
+  "takes-away-instead": {
+   "means": "Your child may be reading ÷ as −.",
+   "next": "Ask, \"How many groups of that size fit in?\""
+  },
+  "one-group-off": {
+   "means": "Your child may have lost count of the groups.",
+   "next": "Ask which fact next to it your child knows for sure. Then go one group on or back."
+  },
+  "uses-the-sign-it-sees": {
+   "means": "Your child may not be looking at which number is missing.",
+   "next": "Put the answer in the gap and read the line aloud. Ask, \"Is it true?\""
+  },
+  "one-off": {
+   "means": "It may be a slip in the fact.",
+   "next": "Put the answer in and work the line out together."
+  },
+  "mixes-dividend-and-divisor": {
+   "means": "Your child may know the words but not which is which.",
+   "next": "Ask, \"Which number is being split up?\""
+  },
+  "mixes-the-answer-with-another": {
+   "means": "Your child may be going by the place in the line.",
+   "next": "Read it aloud and ask, \"Which number do we find out?\""
+  }
+ },
+ "tasks": {
+  "what-is-it-called": {
+   "title": "What is it called?",
+   "about": "This checks whether your child can name the three numbers of a division."
+  },
+  "gap-anywhere": {
+   "title": "A gap anywhere",
+   "about": "This checks whether your child can fill a gap anywhere in a division."
+  },
+  "quotient-bingo": {
+   "title": "Answer bingo",
+   "materials": "You need paper and a pencil for each player.",
+   "setup": "Each of you draws a square with 3 by 3 boxes. Write the numbers 2 to 10 into it, each number once, in any order.",
+   "say": "Read one division at a time, without its answer. The answers in brackets are for you: {l}. You both cross out the answer on your own square. Whoever has three in a line, also slanting, calls out. Then your child says the division for each number in that line.",
+   "watch": [
+    {
+     "see": "Needs a while for some.",
+     "means": "Your child may be working them out, and that is fine.",
+     "next": "Wait, and ask afterward how it was found."
+    },
+    {
+     "see": "Crosses out the divisor.",
+     "means": "Your child may be repeating a number they hear.",
+     "next": "Read it again and ask, \"How many groups, or how many in each?\""
+    },
+    {
+     "see": "Guesses quickly to be first.",
+     "means": "Your child may feel it is a race.",
+     "next": "Say, \"There is no hurry.\" Both wait until both are ready."
+    },
+    {
+     "see": "Has all of them at once.",
+     "means": "The facts are there.",
+     "next": "Let your child be the caller and make up the divisions."
+    }
+   ]
+  },
+  "write-just-what-i-say": {
+   "title": "Write what I say",
+   "materials": "You need paper and a pencil.",
+   "setup": "Tell the story: {s}.",
+   "say": "Say, \"Tell me what to write, sign by sign. I am the hand.\" Then write it once more the wrong way round, {w}, and ask, \"Is this the same? What story would it tell?\" Answer: {g} = {a} {u}. The other way round it is {m}.",
+   "watch": [
+    {
+     "see": "Says that both are the same.",
+     "means": "Your child may be carrying over the rule for ×.",
+     "next": "Ask, \"6 cookies for 2 children, or 2 cookies for 6 children. Is that the same?\""
+    },
+    {
+     "see": "Sees that the big number comes first and says it is always so.",
+     "means": "It is right in these facts. With other numbers, the amount that is split comes first.",
+     "next": "Ask, \"2 pizzas for 4 people. What do we write?\""
+    },
+    {
+     "see": "Tells what the other line would mean.",
+     "means": "Your child may understand what each place stands for.",
+     "next": "Let your child tell a new story and catch you."
+    },
+    {
+     "see": "Says {w} cannot be done.",
+     "means": "There is no whole number, but each one gets a part.",
+     "next": "Say, \"Right, it is less than one for each.\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "names": "Look at the first number and its line. What is this number called there? Tap one. Then tap the check mark.",
+  "names.dividend": "The dividend is the amount that is split up.",
+  "names.divisor": "The divisor is the number you divide by. It comes right after the ÷ sign.",
+  "names.quotient": "The quotient is the answer of a division."
+ }
+}

@@ -1,0 +1,615 @@
+{
+ "topic": "multiplication-word-problems",
+ "understand": {
+  "compare": "3 times as many as 12 is three twelves, 36; 3 more than 12 is 15",
+  "who": "the word times does not always mean multiply: if Ana has 12, and that is 3 times as many as Ben has, Ben has 4",
+  "groups": "one number tells how many groups, the other how many in each; in a comparing story the groups are as many copies of the smaller amount",
+  "draw": "two bars, one under the other, show it"
+ },
+ "can": {
+  "who": {
+   "claim": "transfer",
+   "does": "answers comparing stories with times as many and more than"
+  },
+  "sign": {
+   "claim": "recognize",
+   "does": "chooses the sum for a story"
+  },
+  "line": {
+   "claim": "explain",
+   "does": "shows the difference between times as long and longer by"
+  },
+  "ask": {
+   "claim": "transfer",
+   "does": "asks and answers several questions about one picture"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "gives the answer to a story that sounds almost the same",
+   "suggests": "may mix up times as many and more, or who has more",
+   "next": "ask: who has more? draw a bar for each person"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes one that is far off",
+   "suggests": "may be guessing",
+   "next": "do one together, step by step"
+  },
+  "follows-the-word": {
+   "looks": "goes by one word, such as more or gave away",
+   "suggests": "may not picture what happens",
+   "next": "tell the story with your own words, or draw it"
+  },
+  "chooses-another-way": {
+   "looks": "takes another sign than the story needs",
+   "suggests": "may go by the numbers only",
+   "next": "draw the story first, then choose"
+  }
+ },
+ "lines": {
+  "who": "how many does Ben have?",
+  "who.times": "Ben has as many groups of the first number as the story says, so multiply",
+  "who.more": "more tells how much must be added; nothing is multiplied",
+  "who.back": "Ana has the larger amount; Ben has one part of it, so divide",
+  "who.less": "Ana is the one with more, so Ben has that many fewer: take away"
+ },
+ "tasks": [
+  {
+   "id": "which-sum-fits",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "whichSum",
+   "params": {
+    "ops": [
+     "×",
+     "+",
+     "−",
+     "÷"
+    ],
+    "small": [
+     3,
+     9
+    ],
+    "max": 72,
+    "only": [
+     "times-as-many",
+     "more-than",
+     "how-many-more",
+     "in-each",
+     "cut-up"
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-has-ben",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "who",
+    "pairs": [
+     {
+      "q": "Ana has 12 shells. Ben has 3 times as many.",
+      "a": "36",
+      "near": [
+       "15",
+       "4"
+      ],
+      "w": "times"
+     },
+     {
+      "q": "Ana has 12 shells. Ben has 3 more.",
+      "a": "15",
+      "near": [
+       "36",
+       "4"
+      ],
+      "w": "more"
+     },
+     {
+      "q": "Ana has 12 shells. That is 3 times as many as Ben.",
+      "a": "4",
+      "near": [
+       "36",
+       "15"
+      ],
+      "w": "back"
+     },
+     {
+      "q": "Ana has 8 stickers. Ben has 4 times as many.",
+      "a": "32",
+      "near": [
+       "12",
+       "2"
+      ],
+      "w": "times"
+     },
+     {
+      "q": "Ana has 8 stickers. Ben has 4 more.",
+      "a": "12",
+      "near": [
+       "32",
+       "2"
+      ],
+      "w": "more"
+     },
+     {
+      "q": "Ana has 4 times as many stickers as Ben. Ana has 8.",
+      "a": "2",
+      "near": [
+       "32",
+       "12"
+      ],
+      "w": "back"
+     },
+     {
+      "q": "Ana has 10 marbles. Ben has 5 times as many.",
+      "a": "50",
+      "near": [
+       "15",
+       "2"
+      ],
+      "w": "times"
+     },
+     {
+      "q": "Ana has 10 marbles. Ben has 5 more.",
+      "a": "15",
+      "near": [
+       "50",
+       "2"
+      ],
+      "w": "more"
+     },
+     {
+      "q": "Ana has 10 marbles. That is 5 times as many as Ben.",
+      "a": "2",
+      "near": [
+       "50",
+       "15"
+      ],
+      "w": "back"
+     },
+     {
+      "q": "Ana has 18 books. Ben has 2 times as many.",
+      "a": "36",
+      "near": [
+       "16",
+       "9"
+      ],
+      "w": "times"
+     },
+     {
+      "q": "Ana has 18 books. That is 2 more than Ben.",
+      "a": "16",
+      "near": [
+       "36",
+       "9"
+      ],
+      "w": "less"
+     },
+     {
+      "q": "Ana has 18 books. That is 2 times as many as Ben.",
+      "a": "9",
+      "near": [
+       "36",
+       "16"
+      ],
+      "w": "back"
+     },
+     {
+      "q": "Ana has 15 cards. Ben has 3 times as many.",
+      "a": "45",
+      "near": [
+       "18",
+       "5"
+      ],
+      "w": "times"
+     },
+     {
+      "q": "Ana has 15 cards. Ben has 3 more.",
+      "a": "18",
+      "near": [
+       "45",
+       "5"
+      ],
+      "w": "more"
+     },
+     {
+      "q": "Ana has 3 times as many cards as Ben. Ana has 15.",
+      "a": "5",
+      "near": [
+       "45",
+       "18"
+      ],
+      "w": "back"
+     },
+     {
+      "q": "Ana has 20 stamps. Ben has 4 times as many.",
+      "a": "80",
+      "near": [
+       "16",
+       "5"
+      ],
+      "w": "times"
+     },
+     {
+      "q": "Ana has 20 stamps. That is 4 more than Ben.",
+      "a": "16",
+      "near": [
+       "80",
+       "5"
+      ],
+      "w": "less"
+     },
+     {
+      "q": "Ana has 20 stamps. That is 4 times as many as Ben.",
+      "a": "5",
+      "near": [
+       "80",
+       "16"
+      ],
+      "w": "back"
+     },
+     {
+      "q": "Ana has 24 beads. Ben has 6 times as many.",
+      "a": "144",
+      "near": [
+       "30",
+       "4"
+      ],
+      "w": "times"
+     },
+     {
+      "q": "Ana has 24 beads. Ben has 6 more.",
+      "a": "30",
+      "near": [
+       "144",
+       "4"
+      ],
+      "w": "more"
+     },
+     {
+      "q": "Ana has 6 times as many beads as Ben. Ana has 24.",
+      "a": "4",
+      "near": [
+       "144",
+       "30"
+      ],
+      "w": "back"
+     },
+     {
+      "q": "Ana has 14 pens. Ben has 2 times as many.",
+      "a": "28",
+      "near": [
+       "12",
+       "7"
+      ],
+      "w": "times"
+     },
+     {
+      "q": "Ana has 14 pens. That is 2 more than Ben.",
+      "a": "12",
+      "near": [
+       "28",
+       "7"
+      ],
+      "w": "less"
+     },
+     {
+      "q": "Ana has 14 pens. That is 2 times as many as Ben.",
+      "a": "7",
+      "near": [
+       "28",
+       "12"
+      ],
+      "w": "back"
+     },
+     {
+      "q": "Ana has 9 stones. Ben has 3 times as many.",
+      "a": "27",
+      "near": [
+       "12",
+       "3"
+      ],
+      "w": "times"
+     },
+     {
+      "q": "Ana has 9 stones. Ben has 3 more.",
+      "a": "12",
+      "near": [
+       "27",
+       "3"
+      ],
+      "w": "more"
+     },
+     {
+      "q": "Ana has 3 times as many stones as Ben. Ana has 9.",
+      "a": "3",
+      "near": [
+       "27",
+       "12"
+      ],
+      "w": "back"
+     },
+     {
+      "q": "Ana has 12 photos. Ben has 4 times as many.",
+      "a": "48",
+      "near": [
+       "8",
+       "3"
+      ],
+      "w": "times"
+     },
+     {
+      "q": "Ana has 12 photos. That is 4 more than Ben.",
+      "a": "8",
+      "near": [
+       "48",
+       "3"
+      ],
+      "w": "less"
+     },
+     {
+      "q": "Ana has 12 photos. That is 4 times as many as Ben.",
+      "a": "3",
+      "near": [
+       "48",
+       "8"
+      ],
+      "w": "back"
+     },
+     {
+      "q": "Ana has 21 buttons. Ben has 3 times as many.",
+      "a": "63",
+      "near": [
+       "18",
+       "7"
+      ],
+      "w": "times"
+     },
+     {
+      "q": "Ana has 21 buttons. That is 3 more than Ben.",
+      "a": "18",
+      "near": [
+       "63",
+       "7"
+      ],
+      "w": "less"
+     },
+     {
+      "q": "Ana has 21 buttons. That is 3 times as many as Ben.",
+      "a": "7",
+      "near": [
+       "63",
+       "18"
+      ],
+      "w": "back"
+     },
+     {
+      "q": "Ana has 16 cups. Ben has 4 times as many.",
+      "a": "64",
+      "near": [
+       "20",
+       "4"
+      ],
+      "w": "times"
+     },
+     {
+      "q": "Ana has 16 cups. Ben has 4 more.",
+      "a": "20",
+      "near": [
+       "64",
+       "4"
+      ],
+      "w": "more"
+     },
+     {
+      "q": "Ana has 4 times as many cups as Ben. Ana has 16.",
+      "a": "4",
+      "near": [
+       "64",
+       "20"
+      ],
+      "w": "back"
+     },
+     {
+      "q": "Ana has 30 shells. Ben has 5 times as many.",
+      "a": "150",
+      "near": [
+       "25",
+       "6"
+      ],
+      "w": "times"
+     },
+     {
+      "q": "Ana has 30 shells. That is 5 more than Ben.",
+      "a": "25",
+      "near": [
+       "150",
+       "6"
+      ],
+      "w": "less"
+     },
+     {
+      "q": "Ana has 30 shells. That is 5 times as many as Ben.",
+      "a": "6",
+      "near": [
+       "150",
+       "25"
+      ],
+      "w": "back"
+     },
+     {
+      "q": "Ana has 40 cards. Ben has 4 times as many.",
+      "a": "160",
+      "near": [
+       "44",
+       "10"
+      ],
+      "w": "times"
+     },
+     {
+      "q": "Ana has 40 cards. Ben has 4 more.",
+      "a": "44",
+      "near": [
+       "160",
+       "10"
+      ],
+      "w": "more"
+     },
+     {
+      "q": "Ana has 4 times as many cards as Ben. Ana has 40.",
+      "a": "10",
+      "near": [
+       "160",
+       "44"
+      ],
+      "w": "back"
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "times-as-long",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 2,
+      "k": 3,
+      "t": 6,
+      "p": 5
+     },
+     {
+      "a": 2,
+      "k": 5,
+      "t": 10,
+      "p": 7
+     },
+     {
+      "a": 3,
+      "k": 3,
+      "t": 9,
+      "p": 6
+     },
+     {
+      "a": 2,
+      "k": 4,
+      "t": 8,
+      "p": 6
+     }
+    ]
+   },
+   "materials": "paper, pencil and a ruler with inches",
+   "setup": "your child draws a line {a} inches long",
+   "ask": "say: now draw one that is {k} times as long; under it one that is {k} inches longer than the first | ask before drawing: will they be the same? which one is longer? | measure both | ask: how many of the first line fit into each? | answer: {k} times as long: {t} inches; {k} inches longer: {p} inches",
+   "watch": [
+    {
+     "see": "draws both alike",
+     "means": "may read times as long as longer by",
+     "next": "lay the first line end to end {k} times with a strip of paper"
+    },
+    {
+     "see": "says that one is always longer",
+     "means": "may not have tried other numbers",
+     "next": "try a line of 2 inches with 2 times and 2 inches more: both give 4"
+    },
+    {
+     "see": "explains it with copies of the first line",
+     "means": "may see what times as long means",
+     "next": "ask for a line half as long"
+    },
+    {
+     "see": "the ends are a little off",
+     "means": "a slip of the hand",
+     "next": "pass over it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-bar-four-bars",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": 6,
+      "k": 4,
+      "t": 24,
+      "d": 18,
+      "s": 30
+     },
+     {
+      "a": 5,
+      "k": 3,
+      "t": 15,
+      "d": 10,
+      "s": 20
+     },
+     {
+      "a": 8,
+      "k": 2,
+      "t": 16,
+      "d": 8,
+      "s": 24
+     },
+     {
+      "a": 7,
+      "k": 5,
+      "t": 35,
+      "d": 28,
+      "s": 42
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw one box with {a} in it for Mia; under it {k} boxes like that in a row for Tom",
+   "ask": "say: tell me a story that fits | then ask three different questions about it, and answer them | answer: many stories fit | Tom has {k} × {a} = {t} | Tom has {d} more than Mia | together they have {s}",
+   "watch": [
+    {
+     "see": "says Tom has {k} more",
+     "means": "may count the boxes, not what is in them",
+     "next": "ask: how much is in one box?"
+    },
+    {
+     "see": "finds only the first question",
+     "means": "may think each picture has one answer",
+     "next": "ask: what about both together? what about the difference?"
+    },
+    {
+     "see": "tells it the other way: Mia has one part of what Tom has",
+     "means": "just as right",
+     "next": "ask: then how do you find what Mia has, if you know Tom?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "equal groups or not, making up stories": "multiplication-word-problems-3rd"
+ },
+ "sources": [
+  "https://www.doe.mass.edu/frameworks/math/2017-06qrg-common-mult-divide.pdf",
+  "https://www.open.edu/openlearn/mod/oucontent/view.php?id=82662&section=1.1"
+ ]
+}

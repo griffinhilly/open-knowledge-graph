@@ -1,0 +1,138 @@
+{
+ "title": "Building towers",
+ "intro": "Your child is learning what helps a tall thing stand. Each part carries all that is above it, and wind pushes from the side.",
+ "errors": {
+  "mixes-the-helpers": {
+   "means": "Real towers use all three helpers at once, so your child may take one for another.",
+   "next": "Ask, \"Is it about the foot, the top or the slanting bars?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and work it out again, slowly."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "top-heavy-is-fine": {
+   "means": "The top is what one looks at, so your child may put more stuff up there.",
+   "next": "Ask your child to hold a broom upright, brush up, then brush down. Ask, \"Which one feels as if it would fall?\""
+  },
+  "weight-only": {
+   "means": "One feels weight but not wind, so your child may think only weight matters.",
+   "next": "Ask, \"Which way does the wind push?\""
+  },
+  "taller-is-better": {
+   "means": "Towers are praised for height, so your child may count only the height.",
+   "next": "Ask, \"And when the wind comes?\""
+  },
+  "more-stuff-everywhere": {
+   "means": "Stronger sounds safer, so your child may want to make everything thicker.",
+   "next": "Ask, \"Who carries the extra weight?\""
+  },
+  "stiff-means-safe": {
+   "means": "Swaying looks dangerous, so your child may think a tower may not move at all.",
+   "next": "Ask, \"What happens to a dry twig, and what to a green one?\""
+  }
+ },
+ "tasks": {
+  "which-helper": {
+   "title": "Which helper?",
+   "about": "This checks whether your child can tell which of three helpers is at work."
+  },
+  "how-many-on-its-back": {
+   "title": "How many on its back?",
+   "about": "This checks whether your child can work out how many blocks a block in a stack carries."
+  },
+  "will-it-stand": {
+   "title": "Will it stand?",
+   "about": "This checks whether your child can explain why a tall thing stands or tips."
+  },
+  "the-cardboard-wind": {
+   "title": "The cardboard wind",
+   "materials": "Six sheets of used paper, tape, blunt scissors and a flat piece of cardboard as big as a book, to make wind.",
+   "setup": "Build on the floor, no higher than your child’s knee when sitting on a chair. Use nothing but paper and tape, with nothing on top.",
+   "say": "Your child builds in 15 minutes. You make wind: wave the cardboard from three big steps away, then two, then one. Write down at which step it falls. Ask, \"Did it tip, lean or fold?\" Now make one change only, {helper}: {how}. Use the same wind again. Usual result: {r}. Ask, \"Which helper would you add next, and why?\"",
+   "watch": [
+    {
+     "see": "Tells tipping from folding.",
+     "means": "Your child looks closely.",
+     "next": "Ask, \"Which helper is good against each?\""
+    },
+    {
+     "see": "Builds higher and higher.",
+     "means": "Height is fun.",
+     "next": "Ask, \"What happens to it at one step of wind?\""
+    },
+    {
+     "see": "Tapes it to the floor.",
+     "means": "That is clever. Real towers are fixed in the ground.",
+     "next": "Say, \"Good. Now try it without.\""
+    },
+    {
+     "see": "The tower falls before the wind comes.",
+     "means": "Rolled paper is stiffer than flat paper.",
+     "next": "Ask, \"Which part gave way?\" Roll or fold that one."
+    },
+    {
+     "see": "The tower still stands at one step.",
+     "means": "It is a good tower, or a weak wind.",
+     "next": "Wave from half a step. Still up? It has won. Make the foot smaller and find out when it falls."
+    }
+   ],
+   "safety": "Use paper and tape only, and build low, so that nothing hurts when it falls. Nobody climbs on a chair or table to build higher. Use blunt scissors, sitting down. Use no electric fan."
+  },
+  "read-a-tower": {
+   "title": "Read a tower",
+   "materials": "A picture of {tower} from a book or a screen, paper and crayons in three colors.",
+   "setup": "Look at the picture of {tower} together.",
+   "say": "Your child draws it with few lines and marks the foot in one color, the top in another and the slanting bars in the third. Ask, \"Which helper does most of the work here?\" For you: {ans}. Ask, \"Where does the most weight press? Where does the wind push?\" Then say, \"Draw a tower that breaks all three rules, and tell what happens to it in a storm.\"",
+   "watch": [
+    {
+     "see": "Finds a helper that is not in your list.",
+     "means": "Your child has good eyes.",
+     "next": "Ask, \"How would you test whether it helps?\""
+    },
+    {
+     "see": "Says there is no helper.",
+     "means": "A plain wall hides it.",
+     "next": "Ask, \"How thick is the wall below, and how thick above?\""
+    },
+    {
+     "see": "Draws the silly tower with joy.",
+     "means": "Your child knows the rules well enough to break them.",
+     "next": "Ask, \"Which rule would you mend first?\""
+    }
+   ],
+   "safety": "Use pictures only. Stay away from real masts, power lines and building sites."
+  }
+ },
+ "lines": {
+  "twr": "Which helper is at work here? Tap one. Then tap the check mark.",
+  "twr.w": "The parts that touch the ground stand far apart, so it is harder to tip.",
+  "twr.t": "Less stuff high up means less to carry, and less for the wind to push.",
+  "twr.b": "Slanting bars make triangles, so the frame cannot lean over.",
+  "blk": "How many blocks rest on it? Tap one. Then tap the check mark.",
+  "blk.why": "It carries all the blocks above it. That is the whole number less its own place.",
+  "wst.low": "Which box gets squashed first? Tap one. Then tap the check mark.",
+  "wst.low.why": "It carries all the others.",
+  "wst.wind": "Which one does the wind push harder? Tap one. Then tap the check mark.",
+  "wst.wind.why": "The wind blows through the open frame.",
+  "wst.high": "Where does it tip more easily? Tap one. Then tap the check mark.",
+  "wst.high.why": "The higher the push, the more it turns the tower over its foot.",
+  "wst.pin": "Why does it stand better than upside down? Tap one. Then tap the check mark.",
+  "wst.pin.why": "Its middle of weight lies clearly below half its height.",
+  "wst.tall": "Which one does the job? Tap one. Then tap the check mark.",
+  "wst.tall.why": "A tower must stand, or its height is worth nothing.",
+  "wst.thick": "What is the trouble? Tap one. Then tap the check mark.",
+  "wst.thick.why": "Extra stuff high up is extra load for all below.",
+  "wst.sway": "What does that mean? Tap one. Then tap the check mark.",
+  "wst.sway.why": "Something that gives a little does not snap.",
+  "wst.lean": "What do you add? Tap one. Then tap the check mark.",
+  "wst.lean.why": "Triangles stop the leaning.",
+  "wst.eiffel": "What is that good for? Tap one. Then tap the check mark.",
+  "wst.eiffel.why": "It is wide below, and narrow and open above. It was made with the wind in mind.",
+  "wst.base": "Which one tips later when the table is tilted? Tap one. Then tap the check mark.",
+  "wst.base.why": "The wider foot lets it lean farther before it goes over."
+ }
+}

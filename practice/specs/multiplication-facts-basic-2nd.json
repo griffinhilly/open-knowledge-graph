@@ -1,0 +1,561 @@
+{
+ "topic": "multiplication-facts-basic-2nd",
+ "understand": {
+  "zero": "0 groups, or groups with 0 in them, make 0",
+  "one": "1 group of 8 is 8",
+  "plus-or-times": "+ 0 changes nothing, × 0 leaves nothing; + 1 makes one more, × 1 changes nothing",
+  "two": "2 times a number is its double"
+ },
+ "can": {
+  "ones-twos": {
+   "claim": "produce",
+   "does": "types products with 1 and 2"
+  },
+  "tell": {
+   "claim": "recognize",
+   "does": "tells apart + and × with 0 and 1"
+  },
+  "act": {
+   "claim": "explain",
+   "does": "shows with plates why × 0 gives 0"
+  },
+  "compare": {
+   "claim": "transfer",
+   "does": "tells which is more without working it out"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "gives the sum of the two numbers, so 3 × 6 is 9",
+   "suggests": "may add the numbers in sight",
+   "next": "draw 3 rows with 6 dots in each; is that 9 dots?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few, so 3 × 8 is 32 or 16",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the total so far after each group, then count the groups"
+  },
+  "plus-for-times": {
+   "looks": "takes × for +, so 0 × 7 is 7 and 1 × 7 is 8",
+   "suggests": "may add out of habit",
+   "next": "say it with bags: no bags of 7; one bag of 7"
+  },
+  "zero-takes-all": {
+   "looks": "says that 7 + 0 or 7 − 0 is 0",
+   "suggests": "may use the rule for × 0 everywhere",
+   "next": "hold 7 things and add nothing: how many?"
+  },
+  "times-for-plus": {
+   "looks": "takes + 1 for × 1, so 7 + 1 is 7",
+   "suggests": "may use the rule for × 1 everywhere",
+   "next": "hold 7 things and add one"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group",
+   "suggests": "may guess or tap in a hurry",
+   "next": "read it again and draw it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "ones-and-doubles",
+   "can": "ones-twos",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     3,
+     10
+    ],
+    "b": [
+     1,
+     2
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "nothing-the-same-or-more",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "comes",
+    "groups": {
+     "zero": "0",
+     "same": "the large number itself",
+     "more": "one more than the large number"
+    },
+    "items": [
+     {
+      "t": "0 × 4",
+      "g": "zero",
+      "e": {
+       "same": "plus-for-times"
+      }
+     },
+     {
+      "t": "4 × 0",
+      "g": "zero",
+      "e": {
+       "same": "plus-for-times"
+      }
+     },
+     {
+      "t": "4 − 4",
+      "g": "zero",
+      "e": {
+       "same": "wrong-group"
+      }
+     },
+     {
+      "t": "1 × 4",
+      "g": "same",
+      "e": {
+       "more": "plus-for-times"
+      }
+     },
+     {
+      "t": "4 × 1",
+      "g": "same",
+      "e": {
+       "more": "plus-for-times"
+      }
+     },
+     {
+      "t": "4 + 0",
+      "g": "same",
+      "e": {
+       "zero": "zero-takes-all"
+      }
+     },
+     {
+      "t": "4 − 0",
+      "g": "same",
+      "e": {
+       "zero": "zero-takes-all"
+      }
+     },
+     {
+      "t": "4 + 1",
+      "g": "more",
+      "e": {
+       "same": "times-for-plus"
+      }
+     },
+     {
+      "t": "1 + 4",
+      "g": "more",
+      "e": {
+       "same": "times-for-plus"
+      }
+     },
+     {
+      "t": "0 × 6",
+      "g": "zero",
+      "e": {
+       "same": "plus-for-times"
+      }
+     },
+     {
+      "t": "6 × 0",
+      "g": "zero",
+      "e": {
+       "same": "plus-for-times"
+      }
+     },
+     {
+      "t": "6 − 6",
+      "g": "zero",
+      "e": {
+       "same": "wrong-group"
+      }
+     },
+     {
+      "t": "1 × 6",
+      "g": "same",
+      "e": {
+       "more": "plus-for-times"
+      }
+     },
+     {
+      "t": "6 × 1",
+      "g": "same",
+      "e": {
+       "more": "plus-for-times"
+      }
+     },
+     {
+      "t": "6 + 0",
+      "g": "same",
+      "e": {
+       "zero": "zero-takes-all"
+      }
+     },
+     {
+      "t": "6 − 0",
+      "g": "same",
+      "e": {
+       "zero": "zero-takes-all"
+      }
+     },
+     {
+      "t": "6 + 1",
+      "g": "more",
+      "e": {
+       "same": "times-for-plus"
+      }
+     },
+     {
+      "t": "1 + 6",
+      "g": "more",
+      "e": {
+       "same": "times-for-plus"
+      }
+     },
+     {
+      "t": "0 × 7",
+      "g": "zero",
+      "e": {
+       "same": "plus-for-times"
+      }
+     },
+     {
+      "t": "7 × 0",
+      "g": "zero",
+      "e": {
+       "same": "plus-for-times"
+      }
+     },
+     {
+      "t": "7 − 7",
+      "g": "zero",
+      "e": {
+       "same": "wrong-group"
+      }
+     },
+     {
+      "t": "1 × 7",
+      "g": "same",
+      "e": {
+       "more": "plus-for-times"
+      }
+     },
+     {
+      "t": "7 × 1",
+      "g": "same",
+      "e": {
+       "more": "plus-for-times"
+      }
+     },
+     {
+      "t": "7 + 0",
+      "g": "same",
+      "e": {
+       "zero": "zero-takes-all"
+      }
+     },
+     {
+      "t": "7 − 0",
+      "g": "same",
+      "e": {
+       "zero": "zero-takes-all"
+      }
+     },
+     {
+      "t": "7 + 1",
+      "g": "more",
+      "e": {
+       "same": "times-for-plus"
+      }
+     },
+     {
+      "t": "1 + 7",
+      "g": "more",
+      "e": {
+       "same": "times-for-plus"
+      }
+     },
+     {
+      "t": "0 × 9",
+      "g": "zero",
+      "e": {
+       "same": "plus-for-times"
+      }
+     },
+     {
+      "t": "9 × 0",
+      "g": "zero",
+      "e": {
+       "same": "plus-for-times"
+      }
+     },
+     {
+      "t": "9 − 9",
+      "g": "zero",
+      "e": {
+       "same": "wrong-group"
+      }
+     },
+     {
+      "t": "1 × 9",
+      "g": "same",
+      "e": {
+       "more": "plus-for-times"
+      }
+     },
+     {
+      "t": "9 × 1",
+      "g": "same",
+      "e": {
+       "more": "plus-for-times"
+      }
+     },
+     {
+      "t": "9 + 0",
+      "g": "same",
+      "e": {
+       "zero": "zero-takes-all"
+      }
+     },
+     {
+      "t": "9 − 0",
+      "g": "same",
+      "e": {
+       "zero": "zero-takes-all"
+      }
+     },
+     {
+      "t": "9 + 1",
+      "g": "more",
+      "e": {
+       "same": "times-for-plus"
+      }
+     },
+     {
+      "t": "1 + 9",
+      "g": "more",
+      "e": {
+       "same": "times-for-plus"
+      }
+     },
+     {
+      "t": "0 × 12",
+      "g": "zero",
+      "e": {
+       "same": "plus-for-times"
+      }
+     },
+     {
+      "t": "12 × 0",
+      "g": "zero",
+      "e": {
+       "same": "plus-for-times"
+      }
+     },
+     {
+      "t": "12 − 12",
+      "g": "zero",
+      "e": {
+       "same": "wrong-group"
+      }
+     },
+     {
+      "t": "1 × 12",
+      "g": "same",
+      "e": {
+       "more": "plus-for-times"
+      }
+     },
+     {
+      "t": "12 × 1",
+      "g": "same",
+      "e": {
+       "more": "plus-for-times"
+      }
+     },
+     {
+      "t": "12 + 0",
+      "g": "same",
+      "e": {
+       "zero": "zero-takes-all"
+      }
+     },
+     {
+      "t": "12 − 0",
+      "g": "same",
+      "e": {
+       "zero": "zero-takes-all"
+      }
+     },
+     {
+      "t": "12 + 1",
+      "g": "more",
+      "e": {
+       "same": "times-for-plus"
+      }
+     },
+     {
+      "t": "1 + 12",
+      "g": "more",
+      "e": {
+       "same": "times-for-plus"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "empty-plates",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 5,
+      "m": 4,
+      "ans": "5 plates with 0 on each: 5 × 0 = 0 | 0 plates: 0 × 5 = 0 | 1 plate with 5: 1 × 5 = 5",
+      "p": "4 + 0 = 4, but 4 × 0 = 0"
+     },
+     {
+      "n": 6,
+      "m": 3,
+      "ans": "6 plates with 0 on each: 6 × 0 = 0 | 0 plates: 0 × 6 = 0 | 1 plate with 6: 1 × 6 = 6",
+      "p": "3 + 0 = 3, but 3 × 0 = 0"
+     },
+     {
+      "n": 3,
+      "m": 7,
+      "ans": "3 plates with 0 on each: 3 × 0 = 0 | 0 plates: 0 × 3 = 0 | 1 plate with 3: 1 × 3 = 3",
+      "p": "7 + 0 = 7, but 7 × 0 = 0"
+     },
+     {
+      "n": 4,
+      "m": 8,
+      "ans": "4 plates with 0 on each: 4 × 0 = 0 | 0 plates: 0 × 4 = 0 | 1 plate with 4: 1 × 4 = 4",
+      "p": "8 + 0 = 8, but 8 × 0 = 0"
+     }
+    ]
+   },
+   "materials": "{n} paper plates, or circles drawn on paper | about 20 small things",
+   "setup": "set out {n} plates with nothing on them",
+   "ask": "ask: how many things are on the plates altogether? how can you write that with ×? | then: take all the plates away. What does 0 × {n} look like? | then: one plate; put {n} things on it. Which × is that? | ask: someone says that {m} × 0 is {m}, because nothing was added. What do you tell them? | answer: {ans} | {p}",
+   "watch": [
+    {
+     "see": "says that there is nothing, however many plates there are",
+     "means": "may see why × 0 is 0",
+     "next": "ask: what is 100 × 0? and a thousand?"
+    },
+    {
+     "see": "says {n} for the empty plates",
+     "means": "may count the plates",
+     "next": "ask: how many things can you pick up?"
+    },
+    {
+     "see": "explains the slip: the plus and the times were mixed up",
+     "means": "may tell + 0 and × 0 apart",
+     "next": "ask: which other number has a rule like this?"
+    },
+    {
+     "see": "finds 0 plates funny or strange",
+     "means": "fair",
+     "next": "say: an empty table is 0 plates of cookies, too"
+    }
+   ],
+   "safety": "small things: choking risk for a child under 3 or one who mouths things; count them out and back in"
+  },
+  {
+   "id": "which-is-more",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "0 × 100",
+      "b": "0 + 1",
+      "ans": "0 × 100 is 0 and 0 + 1 is 1: 0 + 1 is more"
+     },
+     {
+      "a": "1 × 9",
+      "b": "1 + 9",
+      "ans": "1 × 9 is 9 and 1 + 9 is 10: 1 + 9 is more"
+     },
+     {
+      "a": "2 × 8",
+      "b": "8 + 2",
+      "ans": "2 × 8 is 16 and 8 + 2 is 10: 2 × 8 is more"
+     },
+     {
+      "a": "1 × 50",
+      "b": "0 × 90",
+      "ans": "1 × 50 is 50 and 0 × 90 is 0: 1 × 50 is more"
+     },
+     {
+      "a": "2 × 2",
+      "b": "2 + 2",
+      "ans": "2 × 2 is 4 and 2 + 2 is 4: both the same"
+     },
+     {
+      "a": "6 × 1",
+      "b": "6 + 0",
+      "ans": "6 × 1 is 6 and 6 + 0 is 6: both the same"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {a} and {b} side by side",
+   "ask": "ask: which one is more, or are they the same? say how you know, without working out more than you need | then: tell a very short story for each | answer: {ans}",
+   "watch": [
+    {
+     "see": "gives a reason from the meaning, such as no groups at all",
+     "means": "may think before working out",
+     "next": "your child writes two for you"
+    },
+    {
+     "see": "goes by the larger numbers",
+     "means": "may look at the size of the numbers and not at the sign",
+     "next": "draw both"
+    },
+    {
+     "see": "works both out",
+     "means": "right and safe",
+     "next": "ask: could you have known one of them at a glance?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fives and tens": "multiplication-facts-twos-fives-tens",
+  "groups of 2 as a count": "skip-counting-as-multiplication",
+  "0 × ? as typed sums": "the rule once seen needs no eight questions; it is in the sorting game"
+ },
+ "sources": [
+  "https://acs.ist.psu.edu/iccm2016/proceedings/buwalda2016iccm.pdf",
+  "https://files.eric.ed.gov/fulltext/EJ776257.pdf"
+ ],
+ "lines": {
+  "comes": "What does it make?",
+  "comes.zero": "no groups, groups with nothing in them, or everything taken away: 0 is left",
+  "comes.same": "one group of it, or nothing added or taken away: the number stays as it is",
+  "comes.more": "one is added, so it is one more"
+ }
+}

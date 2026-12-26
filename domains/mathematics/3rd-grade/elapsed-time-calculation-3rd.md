@@ -21,36 +21,50 @@ status: validated
 # Finding Elapsed Time
 
 ## Core Idea
-Elapsed time is how much time passes between two times. If an activity starts at 10:00 and ends at 10:45, the elapsed time is 45 minutes. Count on or calculate the difference.
+Elapsed time is how much time passes between two times. An hour has 60 minutes, not 100, so times cannot be taken away like plain numbers when a full hour lies between. Jump to the full hour first, then on to the end, and add the jumps. From 9:40 to 10:25 it is 20 minutes to 10:00, then 25 minutes, together 45 minutes.
 
 ## How It's Best Learned
-Use timelines and number lines. Count on from start to end time by 5s and 1s.
+1. Find or make up a small timetable. A bus leaves at 9:40 and arrives at 10:25.
+2. Draw a line and write 9:40, 10:00 and 10:25 on it.
+3. How far is it to the full hour? 20 minutes.
+4. How far from there to the end? 25 minutes.
+5. Add: 45 minutes.
+6. Now take the numbers away like plain ones: 1025 less 940 is 85. That is 40 too many.
+
+Try two more rides, each shorter than an hour, with a full hour in between. You get 40 too many again. Can you say why?
+
+To find when you arrive, do the same: fill up the hour, then add what is left.
+
+Stuck? Ask only: how many minutes are missing until the full hour?
 
 ## Common Misconceptions
-Confusing start and end times; incorrectly adding instead of subtracting; times crossing the hour.
+- You take times away like plain numbers. From 9:40 to 10:25 is 45 minutes, not 85. An hour gives 60 minutes, not 100.
+- You read the minutes on the clock as the minutes to the full hour. At 9:40 there are 20 left, not 40.
+- You stop at the full hour. Count the minutes after it too.
+- You say the ride that ends later is the longer one. Look at the start as well.
 
 ## Questions
 
 ```yaml
-- question: "A class starts at 1:15 and ends at 3:00. A student subtracts: 3:00 − 1:15 = 1:85. Why is this answer wrong?"
+- question: "From 4:35 to 5:20 it is 45 minutes. Sam takes 435 from 520 and gets 85. Why is that too much?"
   type: multiple-choice
   options:
-    - "The student should have subtracted minutes before hours"
-    - "Time is not base-10 — hours have 60 minutes, not 100 — so '85 minutes' is not a valid result"
-    - "The student forgot to convert hours to seconds first"
-    - "3:00 − 1:15 cannot be calculated and must be estimated from a clock"
-  answer: 1
-  explanation: "Regular subtraction treats numbers as base-10 (10 units = 1 of the next unit). But time uses base-60 for minutes: 60 minutes = 1 hour, not 100. Subtracting 1:15 from 3:00 as if they were decimals produces a nonsense answer because '85 minutes' is not a unit in the time system. The reliable approach is a number-line strategy: jump to the next clean hour, then count remaining minutes."
+    - "Sam took the end from the start by mistake"
+    - "Sam forgot that 4:35 is before noon and 5:20 after it"
+    - "An hour has 60 minutes, and Sam took it for 100"
+    - "The minutes have to be added when the hour changes"
+  answer: 2
+  explanation: "The full hour lies between, and Sam counted it as 100. So the answer is 40 too large: 85 less 40 is 45."
 
-- question: "What is the best strategy for finding elapsed time from 9:40 to 10:25?"
+- question: "You want to know how long it is from 9:40 to 10:25. Which jumps fit?"
   type: multiple-choice
   options:
-    - "Subtract: 10:25 − 9:40 = 0:85, so 85 minutes"
-    - "Jump from 9:40 to 10:00 (20 minutes), then from 10:00 to 10:25 (25 minutes) — total: 45 minutes"
-    - "Convert both times to minutes since midnight, then subtract"
-    - "Count forward from 9:40 by individual minutes until reaching 10:25"
+    - "40 minutes to 10:00, then 25 minutes"
+    - "20 minutes to 10:00, then 25 minutes"
+    - "20 minutes to 10:00, and then 5 minutes"
+    - "60 minutes to 10:40, and then 15 minutes on"
   answer: 1
-  explanation: "The jump-to-the-hour strategy breaks elapsed time into manageable chunks that respect the 60-minute structure of hours. From 9:40 to 10:00 is 20 minutes (60 − 40 = 20). From 10:00 to 10:25 is 25 minutes. Total: 20 + 25 = 45 minutes. This approach avoids the base-10 error and is far less error-prone than counting by individual minutes. Option A is the classic mistake: treating time notation like base-10 decimal numbers."
+  explanation: "At 9:40 there are 20 minutes left in the hour, and 25 more come after 10:00: together 45 minutes."
 
 - question: "Drawing a number line is a useful strategy for elapsed time problems because it makes the passage of time visible and helps avoid base-10 errors."
   type: true-false
@@ -70,10 +84,12 @@ Confusing start and end times; incorrectly adding instead of subtracting; times 
 
 ## Explainer
 
-You already know how to tell time to the minute — reading a clock face and saying "it's 10:35." Elapsed time asks a different question: not "what time is it now?" but "how long did something take?" If a movie starts at 1:15 and ends at 3:00, elapsed time asks: how many minutes or hours passed between those two points?
+A bus leaves at 9:40 and arrives at 10:25. How long is the ride?
 
-The trap students fall into is treating this like ordinary subtraction — subtracting 1:15 from 3:00. But time doesn't work like regular numbers, because hours have 60 minutes, not 100. Trying to do "3:00 minus 1:15" as if it were "300 minus 115" gives the wrong answer. The reliable approach is to use a **timeline** (or open number line): mark the start time, mark the end time, and figure out the jumps in between.
+Inside one hour you could just take the minutes away. Here a full hour lies between. Try it like plain numbers: 1025 less 940 is 85. But the ride is not 85 minutes long. Why not? Plain numbers go to 100 before they start again, and minutes go only to 60.
 
-Here is a reliable strategy: **jump to the next clean hour, then count the remaining minutes.** Starting at 1:15, count up to 2:00 — that's 45 minutes. Then from 2:00 to 3:00 is exactly 60 minutes. Total: 45 + 60 = 105 minutes, or 1 hour and 45 minutes. This approach works because it breaks the problem into chunks you can count confidently, rather than trying to do arithmetic on hours and minutes simultaneously.
+So stop at the full hour. From 9:40 to 10:00 is 20 minutes, because 40 and 20 make 60. From 10:00 to 10:25 is 25 minutes. 20 and 25 are 45 minutes. A line helps: start on the left, end on the right, the full hour in between.
 
-The same strategy works in reverse: if you know the start time and how long something lasts, you add the elapsed time to find the end time. Start at 9:40, activity lasts 35 minutes — jump from 9:40 to 10:00 (20 minutes), then add the remaining 15 minutes to get 10:15. The key habit to build is **drawing the number line** instead of doing the calculation in your head. Visualizing time as a line, where you move right as time passes, turns an abstract problem into something you can see and count.
+It also works when you look for the end. The train leaves at 7:50 and takes 25 minutes. 10 minutes fill up the hour and 15 are left, so it arrives at 8:15.
+
+To see which of two rides takes longer, find both lengths. Does a full hour lie between? Then stop there. If not, just take the minutes away. A ride that ends later may have started later. Check: is the answer less than an hour when it should be?

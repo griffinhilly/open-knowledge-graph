@@ -28,10 +28,18 @@ status: validated
 # Basic Division Facts
 
 ## Core Idea
-Division facts relate directly to multiplication facts. If 2 × 5 = 10, then 10 ÷ 2 = 5 and 10 ÷ 5 = 2. Fact families show this inverse relationship. Students learn division facts linked to known multiplication facts.
+Every ÷ fact comes from a × fact. Since 2 × 5 = 10, you also know 10 ÷ 2 = 5 and 10 ÷ 5 = 2. For 18 ÷ 6, ask: 6 times what is 18? It is 3. A number divided by 1 stays as it is, and any number but 0, divided by itself, is 1.
 
 ## How It's Best Learned
-Start each division fact from a known multiplication fact drawn as an array: a 3-by-4 array of dots shows 3 × 4, 4 × 3, 12 ÷ 3 and 12 ÷ 4. Fact-family triangles help too: put the product at the top and the two factors below, cover one factor, and ask for it. Practice one family at a time, such as the 2s, 5s and 10s, before mixing.
+1. Your child draws 3 rows of 4 dots and reads four facts from it: 3 × 4 = 12, 4 × 3 = 12, 12 ÷ 3 = 4 and 12 ÷ 4 = 3.
+2. Draw a triangle with 18 at the top and 3 and 6 below. Cover one corner. Your child says the hidden number and the fact.
+3. For 30 ÷ 5, ask, "5 times what is 30?"
+4. Go family by family: 2s, 5s, then 10s. Then mix them.
+5. Two facts get mixed up. 7 ÷ 1 = 7, because one person gets all 7. 7 ÷ 7 = 1, because seven people get 1 each.
+6. One total can have many families. For 24, find 3 and 8, 4 and 6, and 2 and 12.
+7. Do a few each day, with no clock.
+
+If your child is stuck, draw a block with that many squares and count the rows.
 
 ## Common Misconceptions
 - Division facts are a new list to memorize from scratch. (Each division fact comes from a multiplication fact: 18 ÷ 6 = 3 because 6 × 3 = 18.)
@@ -41,15 +49,15 @@ Start each division fact from a known multiplication fact drawn as an array: a 3
 ## Questions
 
 ```yaml
-- question: "A student is trying to solve 24 ÷ 6 and cannot remember the answer. What is the most effective strategy?"
+- question: "You know your × facts, but not 24 ÷ 6. Which fact gives you the answer at once?"
   type: multiple-choice
   options:
-    - "Count up from 6 one by one until reaching 24, keeping track of how many steps it took"
-    - "Try to memorize 24 ÷ 6 = 4 by repeating it many times right now"
-    - "Ask 'What number times 6 equals 24?' and use known multiplication facts to get the answer"
-    - "Draw 24 objects and circle groups of 6 to find the answer"
+    - "24 × 6 = 144"
+    - "3 × 8 = 24"
+    - "6 × 4 = 24"
+    - "24 ÷ 24 = 1"
   answer: 2
-  explanation: "Because division is the inverse of multiplication, every division fact can be solved by asking the corresponding multiplication question: '6 × ? = 24.' If you know 6 × 4 = 24, you immediately have 24 ÷ 6 = 4. This is much faster than counting up (option A) or drawing objects (option D), and more useful than isolated memorization (option B) because it builds on a connected understanding."
+  explanation: "6 × 4 = 24, so 24 ÷ 6 = 4. The fact 3 × 8 has the right total but no 6. 24 ÷ 24 has no 6 in it, and 24 × 6 goes the wrong way."
 
 - question: "Which set of facts forms a complete fact family using the numbers 3, 7, and 21?"
   type: multiple-choice
@@ -57,24 +65,24 @@ Start each division fact from a known multiplication fact drawn as an array: a 3
     - "3 × 7 = 21 and 21 ÷ 3 = 7 only — you cannot get more facts from these three numbers"
     - "3 + 7 = 10 and 10 − 3 = 7 — fact families use any operation"
     - "3 × 7 = 21, 7 × 3 = 21, 21 ÷ 3 = 7, and 21 ÷ 7 = 3"
-    - "3 × 7 = 21 and 21 × 1 = 21 — the identity property gives the second fact"
+    - "3 × 7 = 21 and 21 × 1 = 21, because both make 21"
   answer: 2
-  explanation: "A fact family contains all the multiplication and division facts that can be made from three related numbers. Because multiplication is commutative (3 × 7 = 7 × 3), and division 'undoes' multiplication in two ways (dividing by either factor), you always get exactly four facts. Option A misses three of the four. Option B confuses multiplication fact families with addition fact families — those are separate."
+  explanation: "With × you can swap the 3 and the 7, and you can divide 21 by either of them. That makes four facts. With two equal numbers, such as 4, 4 and 16, there are only two. The answer with only two facts misses two of the four. The answer with + and − is a plus family, and that is another thing."
 
 - question: "Knowing that 8 × 4 = 32 automatically means you also know both 32 ÷ 8 = 4 and 32 ÷ 4 = 8."
   type: true-false
   answer: true
-  explanation: "Yes — this is exactly the inverse relationship. Every multiplication fact generates two division facts (and another multiplication fact with the factors swapped). The three numbers 4, 8, and 32 form a fact family. Learning one fact for free means you get three more, which is why mastering multiplication facts gives you most of your division fluency at the same time."
+  explanation: "Yes, because ÷ undoes ×. A × fact with two different numbers gives two ÷ facts and one more × fact, with the numbers swapped. The three numbers 4, 8, and 32 form a fact family. Learn one fact with two different numbers, and you get three more for free. So your × facts give you most of your ÷ facts at the same time."
 
 - question: "Division facts must be memorized largely separately from multiplication facts, since the two operations work differently."
   type: true-false
   answer: false
-  explanation: "This is the key misconception this topic addresses. Because division is the inverse of multiplication, division facts are not independent — they are derived from multiplication facts. 18 ÷ 6 = 3 because 6 × 3 = 18. Students who understand the inverse relationship don't need to memorize a separate set of division facts; they ask 'what times the divisor equals the dividend?' and use what they already know."
+  explanation: "Each ÷ fact comes from a × fact. 18 ÷ 6 = 3 because 6 × 3 = 18. So ask: 6 times what is 18?"
 
-- question: "Explain how the inverse relationship between multiplication and division helps you solve a division fact you can't immediately recall."
+- question: "You forgot 42 ÷ 7. How can a × fact help you?"
   type: short-answer
-  answer: "Division and multiplication undo each other. So when you see a division problem like 42 ÷ 7, you can rephrase it as a multiplication question: '7 times what number equals 42?' If you know 7 × 6 = 42, you have your answer: 6. You don't need to memorize 42 ÷ 7 = 6 separately — you just use the multiplication fact you already know."
-  explanation: "The inverse relationship means division facts are not isolated facts to memorize — they are multiplication facts viewed from the other direction. This understanding is more durable than rote memorization because even if you momentarily forget a division fact, you can reconstruct it from the corresponding multiplication. It also reveals why fact families (sets of three related numbers) are so useful: they show four connected facts at once."
+  answer: "Ask: 7 times what is 42? You know that 7 × 6 = 42, so 42 ÷ 7 = 6. It works because ÷ undoes ×."
+  explanation: "The numbers 6, 7 and 42 belong together. When you know two of them, you can find the third."
 ```
 
 ## Explainer
@@ -85,4 +93,4 @@ This is where **fact families** come in. A fact family is a set of three numbers
 
 Think of it as asking a question. 3 × 4 = 12 answers: "3 groups of 4 equals how many?" Division flips the question: 12 ÷ 3 = ? asks "12 split into 3 equal groups is how many in each group?" The answer is 4 — the missing factor from the multiplication. This is why division facts don't need to be memorized separately from scratch. Instead, when you see 18 ÷ 6, you ask yourself: "6 times what equals 18?" If you know 6 × 3 = 18, you have the answer: 3.
 
-The goal is to build **fluency** — being able to recall division facts quickly without having to work them out step by step every time. Just as you practiced multiplication facts until they felt automatic, practicing division facts the same way frees up thinking power for bigger problems later, like long division, fractions, and algebra.
+In time you will know many of these facts by heart. Do a few each day, with no clock. If you forget one, think of the × fact. Working one out is always fine.

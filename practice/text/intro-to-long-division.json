@@ -1,0 +1,225 @@
+{
+ "title": "Starting long division",
+ "intro": "Your child is learning to divide a large number place by place from the left, and to write a 0 where the divisor does not fit. A multiplication checks the answer.",
+ "errors": {
+  "repeats-a-number": {
+   "means": "It may be a guess.",
+   "next": "Ask, \"What do we want to find out?\""
+  },
+  "takes-away-instead": {
+   "means": "Your child may be reading ÷ as −.",
+   "next": "Ask, \"How many groups of that size fit in?\""
+  },
+  "one-group-off": {
+   "means": "Your child may have lost count of the groups.",
+   "next": "Ask which fact next to it your child knows for sure. Then go one group on or back."
+  },
+  "starts-too-early": {
+   "means": "Your child may think that the first digit always gives a digit of the answer.",
+   "next": "Ask, \"Can so few be shared among so many?\""
+  },
+  "starts-too-late": {
+   "means": "Your child may be taking two digits every time.",
+   "next": "Ask, \"Does the divisor fit into the first digit alone?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not yet see what each step needs.",
+   "next": "Ask, \"Which number do you need before you can do this?\""
+  },
+  "does-not-check": {
+   "means": "Your child may be trusting an answer that looks tidy.",
+   "next": "Multiply back and add what is left."
+  },
+  "does-not-trust-it": {
+   "means": "Your child may be put off by a 0 or a remainder.",
+   "next": "Multiply back and add what is left."
+  },
+  "sees-another-slip": {
+   "means": "Your child may be guessing what went wrong.",
+   "next": "Check two things together. Is what is left smaller than the divisor? Does multiplying back give the first number?"
+  },
+  "starts-at-the-end": {
+   "means": "Your child may be reading from the answer back.",
+   "next": "Ask, \"With which digits of the number do we begin?\""
+  }
+ },
+ "tasks": {
+  "where-does-it-begin": {
+   "title": "Where does it begin?",
+   "about": "This checks whether your child can say at which place the answer begins."
+  },
+  "three-digits-by-one": {
+   "title": "Divide three digits",
+   "about": "This checks whether your child can divide three-digit numbers."
+  },
+  "put-the-steps-in-order": {
+   "title": "Steps in order",
+   "about": "This checks whether your child can put the steps in order."
+  },
+  "right-or-which-slip": {
+   "title": "Right, or which slip?",
+   "about": "This checks whether your child can find the lost 0 and a leftover that is too large."
+  },
+  "hundreds-tens-and-ones": {
+   "title": "Hundreds, tens and ones",
+   "materials": "You need {d} sheets of paper as plates, more paper and a pencil.",
+   "setup": "Draw {n}: hundreds as squares ({h}), tens as strips ({te}), ones as dots ({o}).",
+   "say": "Say, \"Share {n} onto {d} plates, the largest pieces first. What cannot be shared is traded for ten of the next smaller kind.\" Draw instead of cutting, and cross out what is traded. After each kind, write one step of the written way beside it. Ask, \"Where do you see bring down in the picture?\" Answer: {a}.",
+   "watch": [
+    {
+     "see": "Writes the steps and cannot show them in the picture.",
+     "means": "Your child may be following the pattern without the meaning.",
+     "next": "Ask, \"What are the numbers you just subtracted: hundreds, tens or ones?\""
+    },
+    {
+     "see": "Begins with the ones.",
+     "means": "Your child may be used to that from adding.",
+     "next": "Ask, \"What will you do with a large piece that is left at the end?\""
+    },
+    {
+     "see": "Says that bring down means putting the traded pieces with the next kind.",
+     "means": "Your child may see what the step means.",
+     "next": "Let your child explain it to somebody who only knows the steps."
+    }
+   ],
+   "values": {
+    "hundreds: 0 each, 1 left, so 15 tens | tens: 3 each, 3 left, so 36 ones | ones: 9 each | 156 ÷ 4 = 39": "hundreds: 0 each, 1 left, so 15 tens. Tens: 3 each, 3 left, so 36 ones. Ones: 9 each. So 156 ÷ 4 = 39",
+    "hundreds: 0 each, 2 left, so 22 tens | tens: 7 each, 1 left, so 15 ones | ones: 5 each | 225 ÷ 3 = 75": "hundreds: 0 each, 2 left, so 22 tens. Tens: 7 each, 1 left, so 15 ones. Ones: 5 each. So 225 ÷ 3 = 75",
+    "hundreds: 1 each, 0 left, so 4 tens | tens: 1 each, 1 left, so 12 ones | ones: 4 each | 342 ÷ 3 = 114": "hundreds: 1 each, 0 left, so 4 tens. Tens: 1 each, 1 left, so 12 ones. Ones: 4 each. So 342 ÷ 3 = 114",
+    "hundreds: 0 each, 2 left, so 23 tens | tens: 5 each, 3 left, so 32 ones | ones: 8 each | 232 ÷ 4 = 58": "hundreds: 0 each, 2 left, so 23 tens. Tens: 5 each, 3 left, so 32 ones. Ones: 8 each. So 232 ÷ 4 = 58"
+   }
+  },
+  "can-so-little-be-right": {
+   "title": "Can so little be right?",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write this: {n} stickers, {d} albums, the same number in each. Add an answer: {bad} in each album.",
+   "say": "Ask, \"Can that be right? Tell without dividing.\" Then ask, \"About how many must it be?\" Your child works it out in the written way. Ask, \"At which place did {d} not fit? What must stand there?\" Answer: {d} × {bad} is only {b}, and {d} × 100 is already {e}. Right is {q}. The 0 keeps the tens place.",
+   "watch": [
+    {
+     "see": "Says it is right because every step was done.",
+     "means": "Your child may be trusting the steps.",
+     "next": "Ask, \"How many stickers are in all the albums then?\""
+    },
+    {
+     "see": "Knows that it must be more than 100.",
+     "means": "Your child may be using size as a check.",
+     "next": "Ask, \"How did you see that?\""
+    },
+    {
+     "see": "Says that 0 is nothing and can be left out.",
+     "means": "Your child may not see what the 0 does for the other digits.",
+     "next": "Ask, \"What is the first digit worth with the 0, and without it?\""
+    }
+   ]
+  }
+ },
+ "lines": {
+  "place": "Which place does the first digit of the answer have? Tap one. Then tap the check mark.",
+  "place.th": "The thousands can already be shared, at least one for each.",
+  "place.h": "There are enough hundreds, but not enough thousands, to share.",
+  "place.t": "There are too few hundreds to share, so they are traded for tens.",
+  "place.3200d5": "5 does not fit into 3. Take 32 hundreds: 640.",
+  "place.5484d3": "3 fits into 5, so it begins with thousands: 1,828.",
+  "place.3816d3": "3 fits into 3, so it begins with thousands: 1,272.",
+  "place.642d6": "6 fits into 6, so it begins with hundreds: 107.",
+  "place.6186d3": "3 fits into 6, so it begins with thousands: 2,062.",
+  "place.1415d5": "5 does not fit into 1. Take 14 hundreds: 283.",
+  "place.555d3": "3 fits into 5, so it begins with hundreds: 185.",
+  "place.189d7": "7 does not fit into 1. Take 18 tens: 27.",
+  "place.592d8": "8 does not fit into 5. Take 59 tens: 74.",
+  "place.8190d5": "5 fits into 8, so it begins with thousands: 1,638.",
+  "place.4696d8": "8 does not fit into 4. Take 46 hundreds: 587.",
+  "place.8706d3": "3 fits into 8, so it begins with thousands: 2,902.",
+  "place.537d3": "3 fits into 5, so it begins with hundreds: 179.",
+  "place.9114d7": "7 fits into 9, so it begins with thousands: 1,302.",
+  "place.9088d4": "4 fits into 9, so it begins with thousands: 2,272.",
+  "place.9520d5": "5 fits into 9, so it begins with thousands: 1,904.",
+  "place.210d7": "7 does not fit into 2. Take 21 tens: 30.",
+  "place.2028d6": "6 does not fit into 2. Take 20 hundreds: 338.",
+  "place.6408d6": "6 fits into 6, so it begins with thousands: 1,068.",
+  "place.184d8": "8 does not fit into 1. Take 18 tens: 23.",
+  "place.9288d8": "8 fits into 9, so it begins with thousands: 1,161.",
+  "place.500d4": "4 fits into 5, so it begins with hundreds: 125.",
+  "place.2754d3": "3 does not fit into 2. Take 27 hundreds: 918.",
+  "place.760d8": "8 does not fit into 7. Take 76 tens: 95.",
+  "place.6172d4": "4 fits into 6, so it begins with thousands: 1,543.",
+  "place.7872d3": "3 fits into 7, so it begins with thousands: 2,624.",
+  "place.928d4": "4 fits into 9, so it begins with hundreds: 232.",
+  "place.477d9": "9 does not fit into 4. Take 47 tens: 53.",
+  "place.2752d4": "4 does not fit into 2. Take 27 hundreds: 688.",
+  "place.852d6": "6 fits into 8, so it begins with hundreds: 142.",
+  "place.6531d7": "7 does not fit into 6. Take 65 hundreds: 933.",
+  "place.192d3": "3 does not fit into 1. Take 19 tens: 64.",
+  "place.390d6": "6 does not fit into 3. Take 39 tens: 65.",
+  "place.828d9": "9 does not fit into 8. Take 82 tens: 92.",
+  "place.690d3": "3 fits into 6, so it begins with hundreds: 230.",
+  "place.162d9": "9 does not fit into 1. Take 16 tens: 18.",
+  "place.168d6": "6 does not fit into 1. Take 16 tens: 28.",
+  "place.588d7": "7 does not fit into 5. Take 58 tens: 84.",
+  "place.264d8": "8 does not fit into 2. Take 26 tens: 33.",
+  "place.172d4": "4 does not fit into 1. Take 17 tens: 43.",
+  "s156d4": "156 ÷ 4 in the written way. What comes in which order? Tap them in order. Then tap the check mark.",
+  "s156d4.why": "Divide 15, multiply, subtract, bring down the 6, divide again. The answer is 39.",
+  "s171d3": "171 ÷ 3 in the written way. What comes in which order? Tap them in order. Then tap the check mark.",
+  "s171d3.why": "Divide 17, multiply, subtract, bring down the 1, divide again. The answer is 57.",
+  "s235d5": "235 ÷ 5 in the written way. What comes in which order? Tap them in order. Then tap the check mark.",
+  "s235d5.why": "Divide 23, multiply, subtract, bring down the 5, divide again. The answer is 47.",
+  "s192d8": "192 ÷ 8 in the written way. What comes in which order? Tap them in order. Then tap the check mark.",
+  "s192d8.why": "Divide 19, multiply, subtract, bring down the 2, divide again. The answer is 24.",
+  "s318d6": "318 ÷ 6 in the written way. What comes in which order? Tap them in order. Then tap the check mark.",
+  "s318d6.why": "Divide 31, multiply, subtract, bring down the 8, divide again. The answer is 53.",
+  "s252d7": "252 ÷ 7 in the written way. What comes in which order? Tap them in order. Then tap the check mark.",
+  "s252d7.why": "Divide 25, multiply, subtract, bring down the 2, divide again. The answer is 36.",
+  "s144d9": "144 ÷ 9 in the written way. What comes in which order? Tap them in order. Then tap the check mark.",
+  "s144d9.why": "Divide 14, multiply, subtract, bring down the 4, divide again. The answer is 16.",
+  "s266d7": "266 ÷ 7 in the written way. What comes in which order? Tap them in order. Then tap the check mark.",
+  "s266d7.why": "Divide 26, multiply, subtract, bring down the 6, divide again. The answer is 38.",
+  "s174d3": "174 ÷ 3 in the written way. What comes in which order? Tap them in order. Then tap the check mark.",
+  "s174d3.why": "Divide 17, multiply, subtract, bring down the 4, divide again. The answer is 58.",
+  "s332d4": "332 ÷ 4 in the written way. What comes in which order? Tap them in order. Then tap the check mark.",
+  "s332d4.why": "Divide 33, multiply, subtract, bring down the 2, divide again. The answer is 83.",
+  "slip": "R means what is left over. Is the answer right? Tap one. Then tap the check mark.",
+  "slip.ok": "Multiplied back, with the rest added, it gives the first number, and the rest is less than the divisor.",
+  "slip.zero": "At one place the divisor did not fit, and the 0 for it was not written.",
+  "slip.rest": "The rest is as large as the divisor or larger, so one more fits.",
+  "slip.247d3": "3 × 82 = 246, and 1 is 247.",
+  "slip.627d3": "3 × 29 is only 87. The tens place needs a 0: 209.",
+  "slip.386d5": "6 is enough for one more 5: 77 R1.",
+  "slip.818d4": "4 × 204 = 816, and 2 is 818.",
+  "slip.526d5": "5 × 15 is only 75. The tens place needs a 0: 105 R1.",
+  "slip.877d5": "7 is enough for one more 5: 175 R2.",
+  "slip.649d4": "4 × 162 = 648, and 1 is 649.",
+  "slip.809d4": "4 × 22 is only 88. The tens place needs a 0: 202 R1.",
+  "slip.584d6": "8 is enough for one more 6: 97 R2.",
+  "slip.904d3": "3 × 301 = 903, and 1 is 904.",
+  "slip.957d9": "9 × 16 is only 144. The tens place needs a 0: 106 R3.",
+  "slip.847d9": "10 is enough for one more 9: 94 R1.",
+  "slip.863d6": "6 × 143 = 858, and 5 is 863.",
+  "slip.833d4": "4 × 28 is only 112. The tens place needs a 0: 208 R1.",
+  "slip.435d7": "8 is enough for one more 7: 62 R1.",
+  "slip.944d9": "9 × 104 = 936, and 8 is 944.",
+  "slip.425d4": "4 × 16 is only 64. The tens place needs a 0: 106 R1.",
+  "slip.891d9": "9 is enough for one more 9: 99.",
+  "slip.215d4": "4 × 53 = 212, and 3 is 215.",
+  "slip.759d7": "7 × 18 is only 126. The tens place needs a 0: 108 R3.",
+  "slip.436d4": "4 is enough for one more 4: 109.",
+  "slip.611d6": "6 × 101 = 606, and 5 is 611.",
+  "slip.309d3": "3 × 13 is only 39. The tens place needs a 0: 103.",
+  "slip.298d9": "10 is enough for one more 9: 33 R1.",
+  "slip.520d8": "8 × 65 = 520.",
+  "slip.405d4": "4 × 11 is only 44. The tens place needs a 0: 101 R1.",
+  "slip.232d4": "4 is enough for one more 4: 58.",
+  "slip.615d3": "3 × 205 = 615.",
+  "slip.758d7": "7 × 18 is only 126. The tens place needs a 0: 108 R2.",
+  "slip.471d7": "9 is enough for one more 7: 67 R2.",
+  "slip.491d8": "8 × 61 = 488, and 3 is 491.",
+  "slip.837d8": "8 × 14 is only 112. The tens place needs a 0: 104 R5.",
+  "slip.389d4": "5 is enough for one more 4: 97 R1.",
+  "slip.619d3": "3 × 206 = 618, and 1 is 619.",
+  "slip.608d6": "6 × 11 is only 66. The tens place needs a 0: 101 R2.",
+  "slip.128d3": "5 is enough for one more 3: 42 R2.",
+  "slip.204d6": "6 × 34 = 204.",
+  "slip.629d6": "6 × 14 is only 84. The tens place needs a 0: 104 R5.",
+  "slip.568d8": "8 is enough for one more 8: 71."
+ }
+}

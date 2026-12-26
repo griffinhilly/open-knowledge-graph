@@ -1,0 +1,118 @@
+{
+ "title": "Times and division families",
+ "intro": "Your child is learning that three numbers are a times family if two of them multiplied give the third. One family holds two or four facts.",
+ "errors": {
+  "adds-instead": {
+   "means": "It may be a quick slip, or your child may read × as +.",
+   "next": "Ask, \"How many groups, and how many in each one?\""
+  },
+  "one-group-off": {
+   "means": "Your child may have lost count of the groups.",
+   "next": "Ask which fact next to it your child knows for sure. Then go one group on or back."
+  },
+  "repeats-a-number": {
+   "means": "It may be a guess.",
+   "next": "Ask, \"What do we want to find out?\""
+  },
+  "takes-away-instead": {
+   "means": "Your child may be reading ÷ as −.",
+   "next": "Ask, \"How many groups of that size fit in?\""
+  },
+  "uses-the-sign-it-sees": {
+   "means": "Your child may not be looking at which number is missing.",
+   "next": "Put the answer in the gap and read the line aloud. Ask, \"Is it true?\""
+  },
+  "one-off": {
+   "means": "It may be a slip in the fact.",
+   "next": "Put the answer in and work the line out together."
+  },
+  "takes-adding-for-times": {
+   "means": "Your child may be testing with + instead of ×.",
+   "next": "Ask, \"Multiply the two smaller numbers. Do you get the largest?\""
+  },
+  "is-near-but-not-exact": {
+   "means": "Your child may be trusting a number that looks right.",
+   "next": "Work the product out together."
+  },
+  "counts-a-double-twice": {
+   "means": "Your child may be writing the same line twice.",
+   "next": "Write all the lines down and cross out the twins."
+  },
+  "miscounts-the-facts": {
+   "means": "Your child may be forgetting the swapped lines.",
+   "next": "Write all the lines with × and all the lines with ÷."
+  },
+  "misses-the-product": {
+   "means": "Your child may be looking at the first two numbers only.",
+   "next": "Put the largest number last, then multiply the others."
+  }
+ },
+ "tasks": {
+  "is-it-a-family": {
+   "title": "Is it a family?",
+   "about": "This checks whether your child can tell if three numbers are a family and how many facts it has."
+  },
+  "gap-in-any-line": {
+   "title": "A gap in any line",
+   "about": "This checks whether your child can fill any gap in a × or ÷ line."
+  },
+  "hunt-for-families": {
+   "title": "Hunt for families",
+   "materials": "You need 7 paper slips and a pencil.",
+   "setup": "Write one number on each slip: {s}.",
+   "say": "Say, \"Lay three slips together that make a × and ÷ family. Write it down. Then put the slips back, so you can use them again.\" Go on until no new family can be found. Ask, \"How do you know that you have them all?\" Your child says one fact with ÷ for each family. Answer: there are {k} families: {f}.",
+   "watch": [
+    {
+     "see": "Tries slips at random and finds the same one again.",
+     "means": "Your child may be searching without an order.",
+     "next": "Say, \"Take the smallest slip and try it with each of the others.\""
+    },
+    {
+     "see": "Lays numbers that belong together by adding.",
+     "means": "Your child may be testing with +.",
+     "next": "Ask, \"What do you get if you multiply the two smaller ones?\""
+    },
+    {
+     "see": "Takes one large number and looks for its pairs.",
+     "means": "That is a sure way.",
+     "next": "Ask, \"Which large numbers are still to do?\""
+    }
+   ],
+   "values": {
+    "2, 3, 6 | 2, 4, 8 | 2, 6, 12 | 2, 12, 24 | 3, 4, 12 | 3, 8, 24 | 4, 6, 24": "2, 3, 6 and 2, 4, 8 and 2, 6, 12 and 2, 12, 24 and 3, 4, 12 and 3, 8, 24 and 4, 6, 24",
+    "3, 5, 15 | 4, 5, 20 | 5, 6, 30": "3, 5, 15 and 4, 5, 20 and 5, 6, 30",
+    "2, 4, 8 | 2, 5, 10 | 2, 10, 20 | 2, 20, 40 | 4, 5, 20 | 4, 10, 40 | 5, 8, 40": "2, 4, 8 and 2, 5, 10 and 2, 10, 20 and 2, 20, 40 and 4, 5, 20 and 4, 10, 40 and 5, 8, 40",
+    "2, 3, 6 | 2, 7, 14 | 2, 21, 42 | 3, 7, 21 | 3, 14, 42 | 6, 7, 42": "2, 3, 6 and 2, 7, 14 and 2, 21, 42 and 3, 7, 21 and 3, 14, 42 and 6, 7, 42"
+   }
+  },
+  "mend-the-family": {
+   "title": "Mend the family",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write these lines under each other: {l}.",
+   "say": "Say, \"This should be one whole family.\" Ask, \"Is anything wrong? Is anything missing? How do you know?\" Your child mends it. Answer: {a}.",
+   "watch": [
+    {
+     "see": "Checks only whether each line is true.",
+     "means": "Your child may be forgetting the three numbers.",
+     "next": "Write the three numbers above and look again."
+    },
+    {
+     "see": "Adds two more lines to the short one.",
+     "means": "Your child may think that every family has four.",
+     "next": "Read the new lines aloud and ask, \"Are they new?\""
+    },
+    {
+     "see": "Finds the fault and tells why.",
+     "means": "Your child may know what makes a family.",
+     "next": "Let your child spoil a family for you."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "test": "Do the three numbers make a × and ÷ family? Tap one. Then tap the check mark.",
+  "test.four": "Two different numbers multiplied give the third, so there are four facts.",
+  "test.two": "The same number twice: one fact with × and one with ÷.",
+  "test.no": "No two of them multiplied give the third."
+ }
+}

@@ -1,0 +1,858 @@
+{
+ "topic": "area-rectangles-counting-squares-2nd",
+ "understand": {
+  "rows": "in a rectangle every row has the same number of squares, so count row by row",
+  "long": "a long thin rectangle need not cover more than a short wide one",
+  "plus": "one row and one column together do not cover the rectangle"
+ },
+ "can": {
+  "rows": {
+   "claim": "produce",
+   "does": "finds all the squares of a rectangle from one row and one column"
+  },
+  "more": {
+   "claim": "explain",
+   "does": "compares two rectangles by what they cover"
+  },
+  "rest": {
+   "claim": "transfer",
+   "does": "finds the area from one row and one column"
+  },
+  "cut": {
+   "claim": "explain",
+   "does": "checks a comparison by cutting and laying on top"
+  }
+ },
+ "errors": {
+  "adds-instead": {
+   "looks": "adds rows and columns",
+   "suggests": "may put the two numbers together",
+   "next": "draw it: is the middle counted too?"
+  },
+  "one-group-off": {
+   "looks": "one row too many or too few",
+   "suggests": "may lose a row",
+   "next": "touch each row while counting on"
+  },
+  "goes-by-the-longest-side": {
+   "looks": "takes the longer rectangle for the larger one",
+   "suggests": "may go by the look",
+   "next": "draw both on squared paper and count"
+  },
+  "adds-the-sides": {
+   "looks": "goes by rows and columns added up",
+   "suggests": "may not see the squares in the middle",
+   "next": "draw all squares of the first one"
+  },
+  "does-not-count-both": {
+   "looks": "chooses one that does not cover more",
+   "suggests": "may have counted only one of them",
+   "next": "write both numbers down, then compare"
+  },
+  "counts-what-shows": {
+   "looks": "counts only the tiles that can be seen",
+   "suggests": "may leave out what is hidden",
+   "next": "point to the rug: are there tiles under it?"
+  }
+ },
+ "lines": {
+  "more": "both are made of the same small squares: which rectangle covers more?",
+  "more.a": "count both row by row: the first one has more squares",
+  "more.b": "count both row by row: the second one has more squares",
+  "more.s": "count both row by row: they have the same number of squares, in another shape",
+  "rug.r3c3": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r3c3.why": "every row has 3 tiles, also under the rug; 3 rows of 3 are 9",
+  "rug.r3c4": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r3c4.why": "every row has 4 tiles, also under the rug; 3 rows of 4 are 12",
+  "rug.r3c5": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r3c5.why": "every row has 5 tiles, also under the rug; 3 rows of 5 are 15",
+  "rug.r3c6": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r3c6.why": "every row has 6 tiles, also under the rug; 3 rows of 6 are 18",
+  "rug.r3c7": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r3c7.why": "every row has 7 tiles, also under the rug; 3 rows of 7 are 21",
+  "rug.r3c8": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r3c8.why": "every row has 8 tiles, also under the rug; 3 rows of 8 are 24",
+  "rug.r3c10": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r3c10.why": "every row has 10 tiles, also under the rug; 3 rows of 10 are 30",
+  "rug.r4c3": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r4c3.why": "every row has 3 tiles, also under the rug; 4 rows of 3 are 12",
+  "rug.r4c4": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r4c4.why": "every row has 4 tiles, also under the rug; 4 rows of 4 are 16",
+  "rug.r4c5": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r4c5.why": "every row has 5 tiles, also under the rug; 4 rows of 5 are 20",
+  "rug.r4c6": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r4c6.why": "every row has 6 tiles, also under the rug; 4 rows of 6 are 24",
+  "rug.r4c7": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r4c7.why": "every row has 7 tiles, also under the rug; 4 rows of 7 are 28",
+  "rug.r4c8": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r4c8.why": "every row has 8 tiles, also under the rug; 4 rows of 8 are 32",
+  "rug.r4c10": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r4c10.why": "every row has 10 tiles, also under the rug; 4 rows of 10 are 40",
+  "rug.r5c3": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r5c3.why": "every row has 3 tiles, also under the rug; 5 rows of 3 are 15",
+  "rug.r5c4": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r5c4.why": "every row has 4 tiles, also under the rug; 5 rows of 4 are 20",
+  "rug.r5c5": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r5c5.why": "every row has 5 tiles, also under the rug; 5 rows of 5 are 25",
+  "rug.r5c6": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r5c6.why": "every row has 6 tiles, also under the rug; 5 rows of 6 are 30",
+  "rug.r5c7": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r5c7.why": "every row has 7 tiles, also under the rug; 5 rows of 7 are 35",
+  "rug.r5c8": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r5c8.why": "every row has 8 tiles, also under the rug; 5 rows of 8 are 40",
+  "rug.r5c10": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r5c10.why": "every row has 10 tiles, also under the rug; 5 rows of 10 are 50",
+  "rug.r6c3": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r6c3.why": "every row has 3 tiles, also under the rug; 6 rows of 3 are 18",
+  "rug.r6c4": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r6c4.why": "every row has 4 tiles, also under the rug; 6 rows of 4 are 24",
+  "rug.r6c5": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r6c5.why": "every row has 5 tiles, also under the rug; 6 rows of 5 are 30",
+  "rug.r6c10": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r6c10.why": "every row has 10 tiles, also under the rug; 6 rows of 10 are 60",
+  "rug.r8c3": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r8c3.why": "every row has 3 tiles, also under the rug; 8 rows of 3 are 24",
+  "rug.r8c5": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r8c5.why": "every row has 5 tiles, also under the rug; 8 rows of 5 are 40",
+  "rug.r10c3": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r10c3.why": "every row has 3 tiles, also under the rug; 10 rows of 3 are 30",
+  "rug.r10c4": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r10c4.why": "every row has 4 tiles, also under the rug; 10 rows of 4 are 40",
+  "rug.r10c5": "a floor is a rectangle of square tiles: how many tiles has it in all?",
+  "rug.r10c5.why": "every row has 5 tiles, also under the rug; 10 rows of 5 are 50"
+ },
+ "tasks": [
+  {
+   "id": "row-after-row",
+   "can": "rows",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "rug",
+    "items": [
+     {
+      "id": "r3c3",
+      "show": "Top row: 3 tiles. Left column: 3 tiles. A rug hides the rest.",
+      "a": "9 tiles",
+      "no": {
+       "5 tiles": "counts-what-shows",
+       "6 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r3c4",
+      "show": "Top row: 4 tiles. Left column: 3 tiles. A rug hides the rest.",
+      "a": "12 tiles",
+      "no": {
+       "7 tiles": "adds-instead",
+       "16 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r3c5",
+      "show": "Top row: 5 tiles. Left column: 3 tiles. A rug hides the rest.",
+      "a": "15 tiles",
+      "no": {
+       "20 tiles": "one-group-off",
+       "18 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r3c6",
+      "show": "Top row: 6 tiles. Left column: 3 tiles. A rug hides the rest.",
+      "a": "18 tiles",
+      "no": {
+       "9 tiles": "adds-instead",
+       "12 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r3c7",
+      "show": "Top row: 7 tiles. Left column: 3 tiles. A rug hides the rest.",
+      "a": "21 tiles",
+      "no": {
+       "9 tiles": "counts-what-shows",
+       "28 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r3c8",
+      "show": "Top row: 8 tiles. Left column: 3 tiles. A rug hides the rest.",
+      "a": "24 tiles",
+      "no": {
+       "32 tiles": "one-group-off",
+       "27 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r3c10",
+      "show": "Top row: 10 tiles. Left column: 3 tiles. A rug hides the rest.",
+      "a": "30 tiles",
+      "no": {
+       "12 tiles": "counts-what-shows",
+       "20 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r4c3",
+      "show": "Top row: 3 tiles. Left column: 4 tiles. A rug hides the rest.",
+      "a": "12 tiles",
+      "no": {
+       "15 tiles": "one-group-off",
+       "16 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r4c4",
+      "show": "Top row: 4 tiles. Left column: 4 tiles. A rug hides the rest.",
+      "a": "16 tiles",
+      "no": {
+       "7 tiles": "counts-what-shows",
+       "12 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r4c5",
+      "show": "Top row: 5 tiles. Left column: 4 tiles. A rug hides the rest.",
+      "a": "20 tiles",
+      "no": {
+       "9 tiles": "adds-instead",
+       "25 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r4c6",
+      "show": "Top row: 6 tiles. Left column: 4 tiles. A rug hides the rest.",
+      "a": "24 tiles",
+      "no": {
+       "30 tiles": "one-group-off",
+       "28 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r4c7",
+      "show": "Top row: 7 tiles. Left column: 4 tiles. A rug hides the rest.",
+      "a": "28 tiles",
+      "no": {
+       "11 tiles": "adds-instead",
+       "21 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r4c8",
+      "show": "Top row: 8 tiles. Left column: 4 tiles. A rug hides the rest.",
+      "a": "32 tiles",
+      "no": {
+       "11 tiles": "counts-what-shows",
+       "40 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r4c10",
+      "show": "Top row: 10 tiles. Left column: 4 tiles. A rug hides the rest.",
+      "a": "40 tiles",
+      "no": {
+       "50 tiles": "one-group-off",
+       "44 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r5c3",
+      "show": "Top row: 3 tiles. Left column: 5 tiles. A rug hides the rest.",
+      "a": "15 tiles",
+      "no": {
+       "7 tiles": "counts-what-shows",
+       "18 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r5c4",
+      "show": "Top row: 4 tiles. Left column: 5 tiles. A rug hides the rest.",
+      "a": "20 tiles",
+      "no": {
+       "24 tiles": "one-group-off",
+       "25 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r5c5",
+      "show": "Top row: 5 tiles. Left column: 5 tiles. A rug hides the rest.",
+      "a": "25 tiles",
+      "no": {
+       "9 tiles": "counts-what-shows",
+       "20 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r5c6",
+      "show": "Top row: 6 tiles. Left column: 5 tiles. A rug hides the rest.",
+      "a": "30 tiles",
+      "no": {
+       "11 tiles": "adds-instead",
+       "36 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r5c7",
+      "show": "Top row: 7 tiles. Left column: 5 tiles. A rug hides the rest.",
+      "a": "35 tiles",
+      "no": {
+       "42 tiles": "one-group-off",
+       "40 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r5c8",
+      "show": "Top row: 8 tiles. Left column: 5 tiles. A rug hides the rest.",
+      "a": "40 tiles",
+      "no": {
+       "13 tiles": "adds-instead",
+       "32 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r5c10",
+      "show": "Top row: 10 tiles. Left column: 5 tiles. A rug hides the rest.",
+      "a": "50 tiles",
+      "no": {
+       "14 tiles": "counts-what-shows",
+       "60 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r6c3",
+      "show": "Top row: 3 tiles. Left column: 6 tiles. A rug hides the rest.",
+      "a": "18 tiles",
+      "no": {
+       "9 tiles": "adds-instead",
+       "15 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r6c4",
+      "show": "Top row: 4 tiles. Left column: 6 tiles. A rug hides the rest.",
+      "a": "24 tiles",
+      "no": {
+       "9 tiles": "counts-what-shows",
+       "28 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r6c5",
+      "show": "Top row: 5 tiles. Left column: 6 tiles. A rug hides the rest.",
+      "a": "30 tiles",
+      "no": {
+       "35 tiles": "one-group-off",
+       "36 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r6c10",
+      "show": "Top row: 10 tiles. Left column: 6 tiles. A rug hides the rest.",
+      "a": "60 tiles",
+      "no": {
+       "15 tiles": "counts-what-shows",
+       "50 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r8c3",
+      "show": "Top row: 3 tiles. Left column: 8 tiles. A rug hides the rest.",
+      "a": "24 tiles",
+      "no": {
+       "11 tiles": "adds-instead",
+       "27 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r8c5",
+      "show": "Top row: 5 tiles. Left column: 8 tiles. A rug hides the rest.",
+      "a": "40 tiles",
+      "no": {
+       "45 tiles": "one-group-off",
+       "48 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r10c3",
+      "show": "Top row: 3 tiles. Left column: 10 tiles. A rug hides the rest.",
+      "a": "30 tiles",
+      "no": {
+       "13 tiles": "adds-instead",
+       "27 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r10c4",
+      "show": "Top row: 4 tiles. Left column: 10 tiles. A rug hides the rest.",
+      "a": "40 tiles",
+      "no": {
+       "44 tiles": "one-group-off",
+       "50 tiles": "one-group-off"
+      }
+     },
+     {
+      "id": "r10c5",
+      "show": "Top row: 5 tiles. Left column: 10 tiles. A rug hides the rest.",
+      "a": "50 tiles",
+      "no": {
+       "15 tiles": "adds-instead",
+       "45 tiles": "one-group-off"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-one-covers-more",
+   "can": "more",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "more",
+    "groups": {
+     "a": "the first",
+     "b": "the second",
+     "s": "both the same"
+    },
+    "items": [
+     {
+      "t": "First: 6 rows of 5. Second: 4 rows of 7.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-longest-side",
+       "s": "adds-the-sides"
+      }
+     },
+     {
+      "t": "First: 6 rows of 3. Second: 6 rows of 2.",
+      "g": "a",
+      "e": {
+       "b": "does-not-count-both",
+       "s": "goes-by-the-longest-side"
+      }
+     },
+     {
+      "t": "First: 2 rows of 7. Second: 1 row of 9.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-longest-side",
+       "s": "does-not-count-both"
+      }
+     },
+     {
+      "t": "First: 6 rows of 3. Second: 2 rows of 6.",
+      "g": "a",
+      "e": {
+       "b": "does-not-count-both",
+       "s": "goes-by-the-longest-side"
+      }
+     },
+     {
+      "t": "First: 5 rows of 6. Second: 3 rows of 8.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-longest-side",
+       "s": "adds-the-sides"
+      }
+     },
+     {
+      "t": "First: 2 rows of 3. Second: 1 row of 5.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-longest-side",
+       "s": "does-not-count-both"
+      }
+     },
+     {
+      "t": "First: 3 rows of 4. Second: 1 row of 7.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-longest-side",
+       "s": "does-not-count-both"
+      }
+     },
+     {
+      "t": "First: 4 rows of 7. Second: 3 rows of 8.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-longest-side",
+       "s": "adds-the-sides"
+      }
+     },
+     {
+      "t": "First: 4 rows of 2. Second: 1 row of 5.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-longest-side",
+       "s": "adds-the-sides"
+      }
+     },
+     {
+      "t": "First: 4 rows of 5. Second: 6 rows of 2.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-longest-side",
+       "s": "does-not-count-both"
+      }
+     },
+     {
+      "t": "First: 3 rows of 3. Second: 1 row of 6.",
+      "g": "a",
+      "e": {
+       "b": "goes-by-the-longest-side",
+       "s": "does-not-count-both"
+      }
+     },
+     {
+      "t": "First: 4 rows of 2. Second: 1 row of 4.",
+      "g": "a",
+      "e": {
+       "b": "does-not-count-both",
+       "s": "goes-by-the-longest-side"
+      }
+     },
+     {
+      "t": "First: 1 row of 7. Second: 6 rows of 2.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-longest-side",
+       "s": "adds-the-sides"
+      }
+     },
+     {
+      "t": "First: 3 rows of 5. Second: 4 rows of 5.",
+      "g": "b",
+      "e": {
+       "a": "does-not-count-both",
+       "s": "goes-by-the-longest-side"
+      }
+     },
+     {
+      "t": "First: 6 rows of 3. Second: 4 rows of 6.",
+      "g": "b",
+      "e": {
+       "a": "does-not-count-both",
+       "s": "goes-by-the-longest-side"
+      }
+     },
+     {
+      "t": "First: 1 row of 7. Second: 2 rows of 6.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-longest-side",
+       "s": "adds-the-sides"
+      }
+     },
+     {
+      "t": "First: 1 row of 8. Second: 2 rows of 7.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-longest-side",
+       "s": "adds-the-sides"
+      }
+     },
+     {
+      "t": "First: 4 rows of 6. Second: 6 rows of 5.",
+      "g": "b",
+      "e": {
+       "a": "does-not-count-both",
+       "s": "goes-by-the-longest-side"
+      }
+     },
+     {
+      "t": "First: 4 rows of 5. Second: 5 rows of 5.",
+      "g": "b",
+      "e": {
+       "a": "does-not-count-both",
+       "s": "goes-by-the-longest-side"
+      }
+     },
+     {
+      "t": "First: 3 rows of 7. Second: 4 rows of 6.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-longest-side",
+       "s": "adds-the-sides"
+      }
+     },
+     {
+      "t": "First: 2 rows of 8. Second: 5 rows of 4.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-longest-side",
+       "s": "does-not-count-both"
+      }
+     },
+     {
+      "t": "First: 3 rows of 9. Second: 6 rows of 5.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-longest-side",
+       "s": "does-not-count-both"
+      }
+     },
+     {
+      "t": "First: 2 rows of 6. Second: 4 rows of 4.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-longest-side",
+       "s": "adds-the-sides"
+      }
+     },
+     {
+      "t": "First: 5 rows of 2. Second: 3 rows of 4.",
+      "g": "b",
+      "e": {
+       "a": "goes-by-the-longest-side",
+       "s": "adds-the-sides"
+      }
+     },
+     {
+      "t": "First: 4 rows of 3. Second: 6 rows of 2.",
+      "g": "s",
+      "e": {
+       "a": "does-not-count-both",
+       "b": "goes-by-the-longest-side"
+      }
+     },
+     {
+      "t": "First: 1 row of 6. Second: 2 rows of 3.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-longest-side",
+       "b": "does-not-count-both"
+      }
+     },
+     {
+      "t": "First: 6 rows of 2. Second: 3 rows of 4.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-longest-side",
+       "b": "does-not-count-both"
+      }
+     },
+     {
+      "t": "First: 4 rows of 4. Second: 2 rows of 8.",
+      "g": "s",
+      "e": {
+       "a": "does-not-count-both",
+       "b": "goes-by-the-longest-side"
+      }
+     },
+     {
+      "t": "First: 2 rows of 9. Second: 6 rows of 3.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-longest-side",
+       "b": "does-not-count-both"
+      }
+     },
+     {
+      "t": "First: 2 rows of 8. Second: 4 rows of 4.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-longest-side",
+       "b": "does-not-count-both"
+      }
+     },
+     {
+      "t": "First: 1 row of 6. Second: 3 rows of 2.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-longest-side",
+       "b": "does-not-count-both"
+      }
+     },
+     {
+      "t": "First: 3 rows of 3. Second: 1 row of 9.",
+      "g": "s",
+      "e": {
+       "a": "does-not-count-both",
+       "b": "goes-by-the-longest-side"
+      }
+     },
+     {
+      "t": "First: 3 rows of 2. Second: 1 row of 6.",
+      "g": "s",
+      "e": {
+       "a": "does-not-count-both",
+       "b": "goes-by-the-longest-side"
+      }
+     },
+     {
+      "t": "First: 6 rows of 2. Second: 4 rows of 3.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-longest-side",
+       "b": "does-not-count-both"
+      }
+     },
+     {
+      "t": "First: 1 row of 8. Second: 4 rows of 2.",
+      "g": "s",
+      "e": {
+       "a": "goes-by-the-longest-side",
+       "b": "does-not-count-both"
+      }
+     },
+     {
+      "t": "First: 2 rows of 2. Second: 1 row of 4.",
+      "g": "s",
+      "e": {
+       "a": "does-not-count-both",
+       "b": "goes-by-the-longest-side"
+      }
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "one-row-and-one-column",
+   "can": "rest",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "3 squares high and 5 squares wide",
+      "l": "7 squares",
+      "a": "15 squares",
+      "s": "5, 10, 15",
+      "w": "8"
+     },
+     {
+      "r": "4 squares high and 6 squares wide",
+      "l": "9 squares",
+      "a": "24 squares",
+      "s": "6, 12, 18, 24",
+      "w": "10"
+     },
+     {
+      "r": "2 squares high and 7 squares wide",
+      "l": "8 squares",
+      "a": "14 squares",
+      "s": "7, 14",
+      "w": "9"
+     },
+     {
+      "r": "5 squares high and 4 squares wide",
+      "l": "8 squares",
+      "a": "20 squares",
+      "s": "4, 8, 12, 16, 20",
+      "w": "9"
+     }
+    ]
+   },
+   "materials": "plain paper | pencil",
+   "setup": "draw a rectangle on plain paper: {r}, each square about as wide as your thumb | inside, draw only the squares of the top row and of the left column",
+   "ask": "say: this floor gets tiles; only one row and one column are done: {l} | ask: how many squares will there be when all is full? tell me before you draw | then your child draws the rest and counts | answer: {a}; row by row: {s}",
+   "watch": [
+    {
+     "see": "counts on by the row",
+     "means": "sees that all rows are alike",
+     "next": "ask: what if there were one more row?"
+    },
+    {
+     "see": "says {l}, or {w}",
+     "means": "may count only what can be seen, the corner once or twice",
+     "next": "point to the empty part: does it get tiles too?"
+    },
+    {
+     "see": "draws squares of different size",
+     "means": "drawing even rows is hard",
+     "next": "start each new square right under one that is there"
+    },
+    {
+     "see": "counts one by one",
+     "means": "right too",
+     "next": "ask: is there a quicker way with the rows?"
+    }
+   ],
+   "safety": "none beyond pencil and paper"
+  },
+  {
+   "id": "long-and-thin",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "1 by 10",
+      "b": "4 by 4",
+      "x": "10 and 16 squares: the short wide one covers more",
+      "h": "cut the long one after every 4 squares: 4, 4 and 2 squares; 6 squares stay free"
+     },
+     {
+      "a": "2 by 8",
+      "b": "4 by 4",
+      "x": "16 and 16 squares: they cover the same",
+      "h": "cut the long one in the middle and lay both halves on the other: it fits"
+     },
+     {
+      "a": "2 by 9",
+      "b": "4 by 5",
+      "x": "18 and 20 squares: the short wide one covers more",
+      "h": "cut the long one after 5 squares: 2 by 5 and 2 by 4; 2 squares stay free"
+     },
+     {
+      "a": "1 by 12",
+      "b": "3 by 4",
+      "x": "12 and 12 squares: they cover the same",
+      "h": "cut the long one after every 4 squares: three rows of 4; it fits"
+     }
+    ]
+   },
+   "materials": "squared paper | pencil | blunt scissors",
+   "setup": "your child draws and cuts out two rectangles: {a} squares and {b} squares",
+   "ask": "ask before anybody counts: which one covers more, or is it the same? | then: how could we find out without counting? try it with the scissors | then count both | answer: {x}; {h}",
+   "watch": [
+    {
+     "see": "cuts the long one and lays it on the other",
+     "means": "knows that cutting and moving changes nothing about how much it covers",
+     "next": "ask: and is the way around still the same?"
+    },
+    {
+     "see": "chooses the long one",
+     "means": "may go by the longest side",
+     "next": "lay the pieces on top and look for free squares"
+    },
+    {
+     "see": "counts first",
+     "means": "a good way too",
+     "next": "ask: can the scissors show the same?"
+    },
+    {
+     "see": "pieces lie on top of each other",
+     "means": "then something is covered twice",
+     "next": "say: each square has to lie on its own square"
+    }
+   ],
+   "safety": "your child cuts sitting down, with blunt scissors; scissors go away after"
+  }
+ ],
+ "left_out": {
+  "rectangles with numbers only": "area-of-rectangles",
+  "holes and overlaps": "area-by-counting-unit-squares"
+ },
+ "sources": [
+  "https://teachers.yale.edu/curriculum/units/2019/5/7/2"
+ ]
+}

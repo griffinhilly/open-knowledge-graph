@@ -1,0 +1,119 @@
+{
+ "title": "Building first models",
+ "intro": "Your child is learning that a prototype is a first, rough thing built to answer one question, such as whether it fits, holds or can be used.",
+ "errors": {
+  "question-is-missed": {
+   "means": "One model can seem to answer everything, so your child may take one kind of question for another.",
+   "next": "Ask, \"What would you look at while testing: size, strength or people?\""
+  },
+  "fails-means-bad": {
+   "means": "Breaking feels like losing, so your child may throw the idea away after one failure.",
+   "next": "Ask, \"What do you know now that you did not know before?\""
+  },
+  "must-be-pretty": {
+   "means": "Finished things are praised, so your child may want the first model to look finished.",
+   "next": "Ask, \"What do we want to find out?\""
+  },
+  "proves-too-much": {
+   "means": "A model looks like the real thing, so your child may think it answers more than it can.",
+   "next": "Ask, \"Did we test that, or do we only hope it?\""
+  },
+  "explains-too-soon": {
+   "means": "It hurts to watch, so your child may help the tester at once.",
+   "next": "Ask, \"Will you stand beside each buyer?\""
+  },
+  "needs-costly-stuff": {
+   "means": "The real thing seems better, so your child may wait for the real material.",
+   "next": "Ask, \"What can cardboard tell us today?\""
+  }
+ },
+ "tasks": {
+  "what-does-it-ask": {
+   "title": "What does it ask?",
+   "about": "This checks whether your child can tell which question a first model helps to answer."
+  },
+  "what-does-the-model-tell": {
+   "title": "What does it tell?",
+   "about": "This checks whether your child can say what a model shows, what it does not, and what to do next."
+  },
+  "fifteen-minutes-one-question": {
+   "title": "Fifteen minutes, one question",
+   "materials": "Scrap cardboard and paper, tape, blunt scissors, a timer and the thing the model is for.",
+   "setup": "Tell your child the job: {thing}. The one question: {q}",
+   "say": "Set the timer to 15 minutes. Your child builds, and ugly is fine. When it rings, stop and test only the one question. Write what the model told you and what it does not tell you. Take five more minutes for one change and test again. If stuck, say, \"Try this: {hint}.\" Ask, \"What do you know now that you did not know before you built it?\"",
+   "watch": [
+    {
+     "see": "Stops at the bell and tests.",
+     "means": "Your child knows what the model is for.",
+     "next": "Ask, \"Which question comes next?\""
+    },
+    {
+     "see": "Decorates before testing.",
+     "means": "Pretty is fun.",
+     "next": "Say, \"First the question, colors after.\""
+    },
+    {
+     "see": "Is sad that it fell over.",
+     "means": "Failing hurts, also in play.",
+     "next": "Ask, \"Which way did it fall? So what does it need?\""
+    },
+    {
+     "see": "Has nothing ready after 15 minutes.",
+     "means": "The plan was too big.",
+     "next": "Ask, \"Which part answers the question all alone?\""
+    }
+   ],
+   "safety": "Use blunt scissors, sitting down. You cut thick cardboard. Nobody carries scissors about."
+  },
+  "the-paper-machine": {
+   "title": "The paper machine",
+   "materials": "Three sheets of paper for the screens or the front of the machine, and a pencil.",
+   "setup": "Your child draws the front of {machine} with its buttons, and what it shows after each press.",
+   "say": "Say, \"I am the customer. My job: {task}.\" Your child is the machine. They swap the sheets or change the picture as you press, and say not a word. Think aloud: \"I would press this, since ...\" Make an honest mistake where it is not clear. Then your child tells what they saw, changes one thing, and you try again. Ask, \"Was I too slow, or was the machine unclear?\"",
+   "watch": [
+    {
+     "see": "Keeps quiet and takes notes.",
+     "means": "The hardest part is done.",
+     "next": "Ask, \"What surprised you most?\""
+    },
+    {
+     "see": "Says, \"No, not there!\"",
+     "means": "Your child wants to help.",
+     "next": "Say, \"Machines do not talk. Note what I did.\""
+    },
+    {
+     "see": "Says that you did it wrong.",
+     "means": "That is a common first thought.",
+     "next": "Ask, \"What could the machine do so that I get it right?\""
+    }
+   ],
+   "safety": "Use paper only. Make up names and numbers: no real passwords, addresses or cards."
+  }
+ },
+ "lines": {
+  "prq": "What does this first model help to find out? Tap one. Then tap the check mark.",
+  "prq.f": "It shows size and room, before anything strong is built.",
+  "prq.h": "It is loaded, pulled or bumped to see what it can take.",
+  "prq.u": "People try it, and somebody watches what they do.",
+  "prt.break": "What is the best next step? Tap one. Then tap the check mark.",
+  "prt.break.why": "The fold shows the weak spot.",
+  "prt.rain": "What do we not know yet? Tap one. Then tap the check mark.",
+  "prt.rain.why": "Paper told us about size, not about weather.",
+  "prt.gold": "Who will probably learn more? Tap one. Then tap the check mark.",
+  "prt.gold.why": "Each rough model can answer another question.",
+  "prt.quiet": "What do you do? Tap one. Then tap the check mark.",
+  "prt.quiet.why": "A buyer would be alone with it, so the puzzle is the news.",
+  "prt.half": "May that be called a prototype? Tap one. Then tap the check mark.",
+  "prt.half.why": "A part is enough if the question is about that part.",
+  "prt.wait": "What can the team do today? Tap one. Then tap the check mark.",
+  "prt.wait.why": "Size, shape and use can be tested right away.",
+  "prt.one": "What is the trouble? Tap one. Then tap the check mark.",
+  "prt.one.why": "One question at a time gives a clear answer.",
+  "prt.small": "Does a real boat of paper float as well? Tap one. Then tap the check mark.",
+  "prt.small.why": "A small model does not prove how a big one behaves.",
+  "prt.love": "What makes it hard for him? Tap one. Then tap the check mark.",
+  "prt.love.why": "The more work is in it, the harder it is to change.",
+  "prt.wright": "Why did they use small ones? Tap one. Then tap the check mark.",
+  "prt.wright.why": "Many cheap tries showed which shape was worth building large."
+ }
+}

@@ -23,60 +23,74 @@ status: validated
 # Conjunction Types: A Unified Framework
 
 ## Core Idea
-English conjunctions fall into three families, each expressing a different relationship between the elements they join. Coordinating conjunctions (for, and, nor, but, or, yet, so) link grammatically equal elements; subordinating conjunctions (because, although, when, if) make one clause dependent on another; and correlative conjunctions (both...and, either...or, neither...nor, not only...but also) work in pairs to emphasize parallel relationships. Recognizing which type of conjunction is at work reveals the logical relationship the writer intends — addition, contrast, cause, condition, or choice.
+Conjunctions are joining words, and there are three families. And, but, or, so, yet, nor and for join equals. Because, although, when, if and until make one part lean on the other. Both and, either or, neither nor and not only but also work as pairs. The family shows how two ideas belong together, and the school names are coordinating, subordinating and correlative.
 
 ## How It's Best Learned
-Classify conjunctions encountered in reading by type and by the logical relationship they express. Then practice rewriting the same idea using all three conjunction types to see how each changes emphasis, clause status, and sentence structure.
+1. Write joining words on slips. Lay them in three piles: joins equals, makes a part lean, works as a pair.
+2. Test a leaning word: read the part after it alone. Does it wait?
+3. Say one idea in three ways, once with each pile.
+4. For pairs, check that both sides are built alike: likes both swimming and rowing.
+5. Hunt for joining words on a page of a story, and count how many belong to each pile.
+
+Stuck? Turn the parts around. A leaning part can come first. An equal one cannot.
 
 ## Common Misconceptions
-- Treating correlative conjunctions as optional stylistic flourishes when they actually impose strict parallelism requirements on the elements they connect.
-- Believing that subordinating conjunctions always come at the beginning of a sentence; they introduce the dependent clause, which can appear before or after the independent clause.
+- The wrong idea: because can only stand in the middle. Right: Because it rained, we stayed in is fine.
+- The wrong idea: a sentence must not begin with and or but. Right: it may. Some teachers and formal texts avoid it.
+- The wrong idea: either goes with nor. Right: it is either or, and neither nor.
+- The wrong idea: neither needs another not. Right: he does not have neither says no twice. School writing uses one.
+- The wrong idea: the two sides of a pair may look as they like. Right: they match: likes both swimming and rowing, not to row.
+- The wrong idea: joining words are all the same. Right: compare the soup is hot, but good with the soup is good because it is hot.
 
 ## Questions
 
 ```yaml
-- question: "Compare these two sentences: (A) 'She was exhausted, but she finished the report.' (B) 'Although she was exhausted, she finished the report.' What is the key structural difference?"
+- question: "What is different in 'Ana was tired, but she read on' and 'Although Ana was tired, she read on'?"
   type: multiple-choice
   options:
-    - "Sentence B makes finishing the report the main point, while treating exhaustion as a concession that supports it"
-    - "Sentence A is grammatically correct; sentence B is a fragment because it begins with a subordinating conjunction"
-    - "They express exactly the same logical relationship — only the word choice differs"
-    - "Sentence B uses a correlative conjunction, making both clauses equally prominent"
-  answer: 0
-  explanation: "This is the core difference between coordination and subordination. In sentence A, 'but' is a coordinating conjunction — both clauses are grammatically equal, and both get roughly equal weight. In sentence B, 'although' is a subordinating conjunction that demotes the exhaustion clause to a dependent (supporting) role. The main clause — 'she finished the report' — becomes the primary point. Choosing between these structures is a choice about what you want the reader to take away. Sentence B is grammatically complete; a subordinating conjunction can begin a sentence when the dependent clause comes first."
+    - "The second one is no whole sentence, because it begins with although"
+    - "In the second one, one part leans on the other"
+    - "In the first one, Ana did not read any more"
+    - "The first one has a pair of joining words"
+  answer: 1
+  explanation: "But joins two equals. Although makes the first part lean. Both are whole sentences and tell the same facts."
 
-- question: "Which sentence contains a parallelism error caused by a correlative conjunction?"
+- question: "Which sentence has two sides that do not match?"
   type: multiple-choice
   options:
-    - "She is not only talented but also works hard."
-    - "She is both talented and dedicated."
-    - "Either you study for the test or you accept a low grade."
-    - "Neither the coach nor the players were satisfied."
-  answer: 0
-  explanation: "Correlative conjunctions require strict parallel structure between their two halves. In option A, 'not only talented' pairs an adjective with 'but also works hard,' which is a verb phrase — mismatched forms. The parallel version is: 'She is not only talented but also hardworking.' Options B, C, and D all maintain parallelism: adjective+adjective, clause+clause, and noun+noun respectively. Recognizing that correlative conjunctions impose this grammatical constraint is the key practical skill."
+    - "The dog is both big and gentle."
+    - "The dog is not only big but also barks."
+    - "Either the dog or the neighbor was here."
+    - "Neither the dog nor the cat was here."
+  answer: 1
+  explanation: "Big tells what the dog is like, and barks tells what it does. A matching pair: The dog is not only big but also loud."
 
-- question: "A subordinating conjunction can introduce a clause that appears either at the beginning or the end of a sentence."
+- question: "A part with because can stand at the beginning or at the end of a sentence."
   type: true-false
   answer: true
-  explanation: "The dependent clause introduced by a subordinating conjunction is mobile: 'Because it was raining, I stayed in' and 'I stayed in because it was raining' are both grammatically correct. When the dependent clause comes first, it is typically followed by a comma. The subordinating conjunction introduces the dependent clause wherever it appears — it does not anchor that clause to the start of the sentence."
+  explanation: "Because it rained, we stayed in. We stayed in because it rained. In front it gets a comma after it."
 
-- question: "Subordinating conjunctions always appear at the beginning of a sentence."
+- question: "'He has neither a hat nor a coat' means that he has one of the two."
   type: true-false
   answer: false
-  explanation: "Subordinating conjunctions introduce the dependent clause, and that clause can appear before or after the main clause. 'Although he was tired, he finished the work' places the dependent clause first; 'He finished the work although he was tired' places it last. Both are grammatical. The misconception likely arises because introductory examples often place the dependent clause first. In practice, writers vary placement for rhythm and emphasis."
+  explanation: "Neither nor says no to both. One of the two would be either or."
 
-- question: "How does choosing between a coordinating conjunction and a subordinating conjunction change what you communicate to the reader about the relationship between two ideas?"
+- question: "Join 'the shop is small' and 'it has everything' in two ways, once with but and once with although. What is different?"
   type: short-answer
-  answer: "A coordinating conjunction treats both ideas as grammatically equal — neither dominates the other. The reader receives both pieces of information at the same logical level. A subordinating conjunction creates a hierarchy: one clause becomes the main point and the other becomes supporting context. This signals to the reader which idea to prioritize. For example, 'He was tired, but he finished the report' (coordination) presents both facts equally. 'Although he was tired, he finished the report' (subordination) foregrounds the finishing and treats tiredness as a concession — the reader's attention is directed toward the accomplishment."
-  explanation: "This is why the choice of conjunction is a rhetorical decision, not just a grammatical one. Skilled writers choose conjunction types deliberately to guide how readers weigh and remember information."
+  answer: "The shop is small, but it has everything. Although the shop is small, it has everything."
+  explanation: "But joins two equals. Although makes the first part lean, so it cannot stand alone. The facts are the same."
 ```
 
 ## Explainer
 
-You already know coordinating conjunctions (FANBOYS: for, and, nor, but, or, yet, so) and subordinating conjunctions (because, although, when, if, since, unless). This topic is about seeing those two families as part of a single three-part system — and adding the third member, **correlative conjunctions** — so you can make deliberate, informed choices about how to connect ideas.
+Joining words tell how two ideas belong together. There are three families.
 
-The key distinction between the three families is what they do to the grammatical weight of the elements they join. Coordinating conjunctions treat both sides as **equals**: "I like coffee, and she likes tea" puts both clauses on the same footing. Neither depends on the other. Subordinating conjunctions, by contrast, create a **hierarchy**: one clause (the dependent one) is made to serve the other. In "I stayed in because it was raining," the because-clause explains the main clause — it has a supporting role, not an equal one. The choice between coordination and subordination is therefore a choice about **logical emphasis**: what do you want foregrounded?
+**Family 1 joins equals:** and, but, or, so, yet, nor, for. Think of *rope and lantern*, or *The path was steep, but the view was fine.* Both sides have the same rank, and each whole sentence could stand alone.
 
-**Correlative conjunctions** work in matched pairs: *both...and*, *either...or*, *neither...nor*, *not only...but also*. They share the coordinating conjunction's equality principle — both elements are still grammatically parallel — but they add **rhetorical emphasis and scope**. Compare "She is smart and hardworking" with "She is not only smart but also hardworking." The second version intensifies the claim and signals to the reader that both qualities are being asserted together as a unit. Because correlative conjunctions demand strict parallel structure between their two halves, they are both a stylistic tool and a grammatical constraint: "She is not only smart but also works hard" violates the parallelism rule (adjective vs. verb phrase).
+**Family 2 makes one part lean:** because, although, when, if, until, unless, while. In *We stayed in because the wind howled*, the part after the word waits for the other one. It may also come first: *Because the wind howled, we stayed in.*
 
-The practical skill this framework gives you is **rewriting for effect**. Take any two related ideas and you can express their relationship in three ways: as equals with a coordinating conjunction, as a main-plus-support structure with a subordinating conjunction, or as a paired emphasis with a correlative conjunction. "He was tired, but he finished the report" (coordination, equal weight). "Although he was tired, he finished the report" (subordination — tiredness is a concession, finishing is the point). "Not only was he tired, but he also finished the report" (correlative — both facts are highlighted and the second is surprising). The ideas are the same; the structure tells the reader how to weigh them.
+**Family 3 works in pairs:** both and, either or, neither nor, not only but also, whether or. One word stands in front of each side: *both a rope and a lantern*. Both sides are built alike: *Leo likes both swimming and rowing.* Neither nor says no to both: *Neither the owl nor the mouse made a sound.*
+
+You can say one idea in three ways. With equals: *The boat is old, but it is fast.* With one leaning part: *Although the boat is old, it is fast.* With a pair: *The boat is both old and fast.* The facts stay the same, and each one sounds a little different.
+
+At school you may hear the names coordinating, subordinating and correlative conjunctions.

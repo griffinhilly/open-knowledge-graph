@@ -1,0 +1,177 @@
+{
+ "title": "Four sentences from one picture",
+ "intro": "Your child is learning that one picture of dots in rows tells two times sentences and two division sentences with the same three numbers.",
+ "errors": {
+  "finds-the-other-number": {
+   "means": "Your child may be mixing up the rows and what is in one row.",
+   "next": "Ask, \"Do you want to know how many rows, or how many in one?\""
+  },
+  "answers-for-the-total": {
+   "means": "Your child may see rows and think of ×.",
+   "next": "Ask, \"Which number do we not know yet?\""
+  },
+  "splits-though-nothing-is-split": {
+   "means": "Your child may be taking the largest number for something told.",
+   "next": "Ask, \"Which number do we not know yet?\""
+  },
+  "puts-the-total-last": {
+   "means": "Your child may be swapping the numbers as with ×.",
+   "next": "Ask, \"What is split up here?\""
+  },
+  "takes-a-visitor-for-family": {
+   "means": "Your child may be checking only whether the sentence is true.",
+   "next": "Write the three numbers. Ask, \"Is each number in the sentence one of them?\""
+  },
+  "does-not-check": {
+   "means": "Your child may be looking only at whether the numbers belong.",
+   "next": "Read it aloud and work it out. Ask, \"Can that be?\""
+  },
+  "does-not-know-its-own": {
+   "means": "Your child may know only one or two of the four sentences.",
+   "next": "Draw the dots, turn the sheet, or cover all but one row."
+  },
+  "calls-it-false": {
+   "means": "It may be a slip in a fact.",
+   "next": "Work it out once more together."
+  }
+ },
+ "tasks": {
+  "which-sentence-answers": {
+   "title": "Which sentence tells it?",
+   "about": "This checks whether your child can pick the sentence of the family that answers a question."
+  },
+  "does-it-belong": {
+   "title": "Does it belong?",
+   "about": "This checks whether your child can sort sentences into the family, true but from another, and not true."
+  },
+  "read-it-four-ways": {
+   "title": "Read it four ways",
+   "materials": "You need paper and a pencil.",
+   "setup": "Your child draws dots in {a} even rows with {b} in each.",
+   "say": "Say, \"This one picture holds four sentences, two with × and two with ÷. Show me each one with your finger or your hand.\" To help, read it by rows, turn the sheet, or circle one row or one column. Write each sentence next to what was shown. Answer: {a} × {b} = {n}, {b} × {a} = {n}, {n} ÷ {a} = {b} and {n} ÷ {b} = {a}.",
+   "watch": [
+    {
+     "see": "Says the sentences from memory and shows nothing.",
+     "means": "Your child may know the pattern without the picture.",
+     "next": "Ask, \"Where in the picture is the {n}? Where is the answer {b}?\""
+    },
+    {
+     "see": "Writes {a} ÷ {n}.",
+     "means": "Your child may be swapping the numbers as with ×.",
+     "next": "Ask, \"What do we split up here, the {n} dots or the {a}?\""
+    },
+    {
+     "see": "Finds the two with × only.",
+     "means": "Your child may not see splitting in the picture.",
+     "next": "Circle each row and ask, \"{n} dots in {a} rows. How many in one?\""
+    },
+    {
+     "see": "Shows all four.",
+     "means": "Your child may see one thing told in four ways.",
+     "next": "Ask, \"What would a picture with only two sentences look like?\""
+    }
+   ]
+  },
+  "four-sentences-about-a-thing": {
+   "title": "Four sentences about a thing",
+   "materials": "You need {p}.",
+   "setup": "Look at it together and count the {r}: {a}.",
+   "say": "Say, \"Tell me four sentences about it, two with × and two with ÷. Use the words {x} and {r}, not only numbers.\" Your child points to each part while saying it. Then say a wrong one, such as \"{a} {x} split into {n} {r}.\" Does your child notice? Answer: {a} {r} of {b} {x} are {n} {x}, so {a} × {b} = {n}. Seen the other way, {b} × {a} = {n}. {n} {x} in {a} {r} are {b} in each, so {n} ÷ {a} = {b}. {n} {x} with {b} in each make {a} {r}, so {n} ÷ {b} = {a}.",
+   "watch": [
+    {
+     "see": "Says the numbers without the words.",
+     "means": "Your child may know the pattern by heart.",
+     "next": "Ask, \"{b} what? Where do you see them?\""
+    },
+    {
+     "see": "Finds the two × sentences only.",
+     "means": "Your child may not think of splitting when the thing is whole.",
+     "next": "Say, \"Imagine that we empty it and put everything back in.\""
+    },
+    {
+     "see": "Tells all four with the right words.",
+     "means": "Your child may see one thing in four ways.",
+     "next": "Let your child find another thing in even rows."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "which.t3x7": "How many chairs are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.t3x7.why": "The total is not known, so multiply.",
+  "which.e3x7": "How many are in one row? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.e3x7.why": "The 21 are split into 3 rows, 7 in each.",
+  "which.r3x7": "How many rows are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.r3x7.why": "The 21 are put into rows of 7. That makes 3 rows.",
+  "which.t4x6": "How many plants are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.t4x6.why": "The total is not known, so multiply.",
+  "which.e4x6": "How many are in one row? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.e4x6.why": "The 24 are split into 4 rows, 6 in each.",
+  "which.r4x6": "How many rows are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.r4x6.why": "The 24 are put into rows of 6. That makes 4 rows.",
+  "which.t4x8": "How many stamps are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.t4x8.why": "The total is not known, so multiply.",
+  "which.e4x8": "How many are in one row? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.e4x8.why": "The 32 are split into 4 rows, 8 in each.",
+  "which.r4x8": "How many rows are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.r4x8.why": "The 32 are put into rows of 8. That makes 4 rows.",
+  "which.t5x7": "How many eggs are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.t5x7.why": "The total is not known, so multiply.",
+  "which.e5x7": "How many are in one row? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.e5x7.why": "The 35 are split into 5 rows, 7 in each.",
+  "which.r5x7": "How many rows are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.r5x7.why": "The 35 are put into rows of 7. That makes 5 rows.",
+  "which.t6x8": "How many tiles are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.t6x8.why": "The total is not known, so multiply.",
+  "which.e6x8": "How many are in one row? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.e6x8.why": "The 48 are split into 6 rows, 8 in each.",
+  "which.r6x8": "How many rows are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.r6x8.why": "The 48 are put into rows of 8. That makes 6 rows.",
+  "which.t3x9": "How many cups are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.t3x9.why": "The total is not known, so multiply.",
+  "which.e3x9": "How many are in one row? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.e3x9.why": "The 27 are split into 3 rows, 9 in each.",
+  "which.r3x9": "How many rows are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.r3x9.why": "The 27 are put into rows of 9. That makes 3 rows.",
+  "which.t6x7": "How many chairs are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.t6x7.why": "The total is not known, so multiply.",
+  "which.e6x7": "How many are in one row? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.e6x7.why": "The 42 are split into 6 rows, 7 in each.",
+  "which.r6x7": "How many rows are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.r6x7.why": "The 42 are put into rows of 7. That makes 6 rows.",
+  "which.t5x9": "How many plants are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.t5x9.why": "The total is not known, so multiply.",
+  "which.e5x9": "How many are in one row? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.e5x9.why": "The 45 are split into 5 rows, 9 in each.",
+  "which.r5x9": "How many rows are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.r5x9.why": "The 45 are put into rows of 9. That makes 5 rows.",
+  "which.t4x9": "How many stamps are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.t4x9.why": "The total is not known, so multiply.",
+  "which.e4x9": "How many are in one row? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.e4x9.why": "The 36 are split into 4 rows, 9 in each.",
+  "which.r4x9": "How many rows are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.r4x9.why": "The 36 are put into rows of 9. That makes 4 rows.",
+  "which.t7x8": "How many tiles are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.t7x8.why": "The total is not known, so multiply.",
+  "which.e7x8": "How many are in one row? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.e7x8.why": "The 56 are split into 7 rows, 8 in each.",
+  "which.r7x8": "How many rows are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.r7x8.why": "The 56 are put into rows of 8. That makes 7 rows.",
+  "which.t3x8": "How many cars are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.t3x8.why": "The total is not known, so multiply.",
+  "which.e3x8": "How many are in one row? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.e3x8.why": "The 24 are split into 3 rows, 8 in each.",
+  "which.r3x8": "How many rows are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.r3x8.why": "The 24 are put into rows of 8. That makes 3 rows.",
+  "which.t6x9": "How many trees are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.t6x9.why": "The total is not known, so multiply.",
+  "which.e6x9": "How many are in one row? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.e6x9.why": "The 54 are split into 6 rows, 9 in each.",
+  "which.r6x9": "How many rows are there? Which sentence tells it? Tap one. Then tap the check mark.",
+  "which.r6x9.why": "The 54 are put into rows of 9. That makes 6 rows.",
+  "member": "Look at the family of three. What about the sentence after it? Tap one. Then tap the check mark.",
+  "member.fam": "It is true and uses just the three numbers.",
+  "member.other": "It is true, but it does not use just these three numbers.",
+  "member.no": "Work it out: it is not true."
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "title": "Force and mass",
+ "intro": "Your child is learning that how fast motion changes depends on two things: the force that is left over and the mass.",
+ "errors": {
+  "heavy-moves-more": {
+   "means": "Heavy things hit harder, and your child may mix that in and think the same push changes the heavy one more.",
+   "next": "Ask, \"Which is easier to get going, an empty wagon or a full one?\""
+  },
+  "mass-does-not-count": {
+   "means": "The push is what one feels, so your child may leave the mass out.",
+   "next": "Ask, \"Is the same push enough for a full wagon?\""
+  },
+  "mixes-the-two-up": {
+   "means": "Your child may have mixed up the two numbers.",
+   "next": "Say it aloud together: this push, on this mass."
+  },
+  "force-does-not-count": {
+   "means": "Your child may look only at the thing and leave the force out.",
+   "next": "Ask, \"What if you push the same cart harder?\""
+  },
+  "looks-at-force-only": {
+   "means": "The larger number stands out, so your child may take the larger push as the winner.",
+   "next": "Ask, \"How much push is there for each bit of mass?\""
+  },
+  "looks-at-mass-only": {
+   "means": "Your child may have half of the rule and take the lighter one as the winner, whatever the push.",
+   "next": "Ask, \"And who gets the larger push?\""
+  },
+  "push-keeps-it-going": {
+   "means": "On the floor everything stops, so your child may think a thing needs a push to keep moving.",
+   "next": "Ask, \"What stops it? And if that were gone?\""
+  },
+  "forgets-rubbing": {
+   "means": "It is true only where nothing rubs or holds, but your child may think any push moves anything.",
+   "next": "Ask, \"Does a heavy sofa move when you push it with one finger?\""
+  },
+  "mass-is-weight": {
+   "means": "Both words are used for heavy in daily life, so your child may think mass is gone where weight is gone.",
+   "next": "Ask, \"Is there less stuff in it now?\""
+  }
+ },
+ "tasks": {
+  "which-one-speeds-up-faster": {
+   "title": "Which speeds up faster?",
+   "about": "This checks whether your child can compare two carts by both push and mass."
+  },
+  "push-stop-and-glide": {
+   "title": "Push, stop and glide",
+   "about": "This checks whether your child can explain how mass and force change the way things move."
+  },
+  "the-card-that-pushes-both": {
+   "title": "The card that pushes both",
+   "materials": "Two toy cars of the same kind that roll well, a strip of stiff card as long as a hand, folded once in the middle like a V, playdough from a shop, a ruler and a smooth floor.",
+   "setup": "On the floor, stand the cars back to back with the folded card pressed flat between them. One hand holds each car. This time: {load}.",
+   "say": "Ask your child to bet first: \"Which car goes farther, or both alike?\" Let go of both at the same moment. Measure both ways. Do five goes, since single tries jump about. Usual result: {r}. Ask, \"Which car did the card push harder?\" Neither, it pushes both alike. Ask, \"So why do they not go equally far?\"",
+   "watch": [
+    {
+     "see": "Says, \"Same push, but more stuff to move.\"",
+     "means": "Your child has the idea of mass.",
+     "next": "Ask, \"What would you load to make it a tie again?\""
+    },
+    {
+     "see": "Says the card pushed the empty car harder.",
+     "means": "The result looks like that.",
+     "next": "Turn the card round and swap the cars. Ask, \"Does the winner change?\""
+    },
+    {
+     "see": "The cars hardly move.",
+     "means": "The card is soft or the wheels are sticky.",
+     "next": "Take a stiffer card or a piece of a cereal box. Try the wheels first."
+    },
+    {
+     "see": "Sees one try go the other way.",
+     "means": "Letting go at different moments does that.",
+     "next": "Ask, \"How many tries until you trust it?\""
+    }
+   ],
+   "safety": "Work on the floor, with faces well away from the card and the cars. Toy car wheels are a choking risk for a child under 3 or one who mouths things. Playdough is not for eating. Many contain wheat: check for allergy, and keep it from pets. Put the cars away off the floor afterwards, so that nobody slips."
+  },
+  "feel-the-mass": {
+   "title": "Feel the mass",
+   "materials": "Two boxes of the same size with lids, such as shoe boxes, and six round pencils or markers. To put in: {a}; {b}; {c}.",
+   "setup": "Your child looks away. Put {a} into one box and {b} into the other, and stuff paper round it so that nothing slides. Each box lies on three pencils in the middle of the table. Nobody lifts a box.",
+   "say": "Your child pushes each box a hand’s width back and forth on the pencils with one finger, quickly. Ask, \"Which one has more in it? How can you tell without lifting?\" Answer: the one that is hard to start and hard to stop. Open and look. Then change the full box to {c}. Ask, \"Can you still tell?\"",
+   "watch": [
+    {
+     "see": "Says it does not want to start, and then does not want to stop.",
+     "means": "Your child has felt mass, not only weight.",
+     "next": "Ask, \"Would this work on a spaceship, where nothing weighs anything?\" It would."
+    },
+    {
+     "see": "Wants to lift it.",
+     "means": "Weight is the usual way.",
+     "next": "Ask, \"What is the table doing for you now?\""
+    },
+    {
+     "see": "Cannot feel a difference.",
+     "means": "The pencils may stick or lie crooked.",
+     "next": "Lay them side by side again and push faster."
+    }
+   ],
+   "safety": "The boxes stay on the table, well away from the edge, so that nothing falls on feet. Rice and beans are a choking risk for a child under 3 or one who mouths things. Keep the bag closed. Put the pencils away after, because they roll underfoot.",
+   "values": {
+    "nothing": "nothing at all"
+   }
+  }
+ },
+ "lines": {
+  "spd": "Two carts roll without rubbing. Which one speeds up faster? Tap one. Then tap the check mark.",
+  "spd.f": "More push for each bit of mass wins.",
+  "spd.s": "More push for each bit of mass wins.",
+  "spd.q": "Each bit of mass gets the same push in both carts.",
+  "spd.mass": "The push is the same, so the cart with less mass speeds up faster.",
+  "spd.force": "The mass is the same, so the harder push wins.",
+  "spd.both": "Divide the push by the mass on both sides. The larger result speeds up faster.",
+  "spd.same": "Push divided by mass gives the same number on both sides.",
+  "fam.stop": "Which one is harder to stop? Tap one. Then tap the check mark.",
+  "fam.stop.why": "More mass is harder to start and harder to stop.",
+  "fam.dbl": "How does it speed up now? Tap one. Then tap the check mark.",
+  "fam.dbl.why": "The same push is shared by twice the mass.",
+  "fam.two": "How does it speed up without rubbing? Tap one. Then tap the check mark.",
+  "fam.two.why": "There is twice the push on the same mass.",
+  "fam.glide": "How much push keeps it moving? Tap one. Then tap the check mark.",
+  "fam.glide.why": "Without a force the speed does not change.",
+  "fam.cup": "Why does it not move? Tap one. Then tap the check mark.",
+  "fam.cup.why": "The push is balanced by the grip of the floor.",
+  "fam.ice": "What happens over a long time? Tap one. Then tap the check mark.",
+  "fam.ice.why": "A small push on a huge mass gives a tiny change, but still a change.",
+  "fam.moon": "What about its mass? Tap one. Then tap the check mark.",
+  "fam.moon.why": "Mass is how much stuff there is. Weight is the pull of gravity on it.",
+  "fam.truck": "Which one stops later? Tap one. Then tap the check mark.",
+  "fam.truck.why": "The same force slows the larger mass more slowly.",
+  "fam.turn": "Which one needs more force to turn? Tap one. Then tap the check mark.",
+  "fam.turn.why": "Turning is a change of motion too.",
+  "fam.fair": "What is wrong with her test? Tap one. Then tap the check mark.",
+  "fam.fair.why": "To see what mass does, the push must stay the same.",
+  "fam.roll": "What does its speed do? Tap one. Then tap the check mark.",
+  "fam.roll.why": "After the hand lets go nothing pushes it on, and a little rubbing slows it."
+ }
+}

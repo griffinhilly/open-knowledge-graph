@@ -1,0 +1,137 @@
+{
+ "title": "Dividing past the times tables",
+ "intro": "Your child is learning to share the tens first and to trade tens that are left over for ones. A multiplication checks the answer.",
+ "errors": {
+  "repeats-a-number": {
+   "means": "It may be a guess.",
+   "next": "Ask, \"What do we want to find out?\""
+  },
+  "takes-away-instead": {
+   "means": "Your child may be reading ÷ as −.",
+   "next": "Ask, \"How many groups of that size fit in?\""
+  },
+  "one-group-off": {
+   "means": "Your child may have lost count of the groups.",
+   "next": "Ask which fact next to it your child knows for sure. Then go one group on or back."
+  },
+  "splits-into-tens-and-ones": {
+   "means": "Your child may be carrying over the cut from ×.",
+   "next": "Divide each part and ask, \"Is anything left?\""
+  },
+  "misses-a-good-split": {
+   "means": "It may be a slip in a fact.",
+   "next": "Divide each part and multiply back."
+  },
+  "does-not-test-both": {
+   "means": "Your child may see only that the parts add up to the number.",
+   "next": "Divide one part and ask, \"Is anything left?\""
+  }
+ },
+ "tasks": {
+  "past-the-tables": {
+   "title": "Past the tables",
+   "about": "This checks whether your child can divide past the times tables."
+  },
+  "does-the-split-help": {
+   "title": "Does the cut help?",
+   "about": "This checks whether your child can see which way of cutting a number helps."
+  },
+  "trade-the-ten": {
+   "title": "Trade the ten",
+   "materials": "You need paper strips for tens (about 8), small paper squares for ones (about 40), {d} sheets of paper as plates, and a pencil.",
+   "setup": "Your child builds {n}: {te} strips and {o} squares.",
+   "say": "Say, \"Share it fairly onto {d} plates, and begin with the strips.\" Ask, \"How many strips does each plate get? What can you do with the {l} that cannot be shared?\" Trade each for ten squares and go on. Your child writes down each step. To check, put the plates together again. Answer: {e} each, {l} left. With the squares that makes {s} ones, {f} each. So {n} ÷ {d} = {q}.",
+   "watch": [
+    {
+     "see": "Leaves the extra strip lying.",
+     "means": "Your child may think that it cannot be shared.",
+     "next": "Ask, \"Is there a way to change it so that it can be shared?\""
+    },
+    {
+     "see": "Begins with the squares.",
+     "means": "Your child may be used to beginning with the ones. It can work, with more trading.",
+     "next": "Try it once more, strips first, and compare."
+    },
+    {
+     "see": "Counts out squares one by one.",
+     "means": "Your child may not know yet how many fit.",
+     "next": "Ask, \"How many can you safely give each plate at once?\""
+    },
+    {
+     "see": "Checks by multiplying.",
+     "means": "Your child may be using × to be sure.",
+     "next": "Ask, \"{d} × {q}: how do you work that out?\""
+    }
+   ],
+   "safety": "Small things are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  },
+  "the-lost-ten": {
+   "title": "The lost ten",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write this: {n} ÷ {d} = {w}. Under it write the work of somebody: {te} tens ÷ {d} is {e}, {o} ones ÷ {d} is {f}.",
+   "say": "Ask, \"Is it right? How can you check it without dividing again?\" Then ask, \"How much is missing? Where did it get lost?\" Your child mends it. Answer: {w} × {d} = {b}, so {g} is missing. That is {l} that could not be shared and got forgotten. Right is {q}.",
+   "watch": [
+    {
+     "see": "Says it is right, since both parts were divided.",
+     "means": "Your child may not notice what was left of the tens.",
+     "next": "Ask, \"{te} strips on {d} plates. Are all of them gone?\""
+    },
+    {
+     "see": "Divides again and gets {q}.",
+     "means": "That is right, and the check by multiplying is a second way.",
+     "next": "Ask, \"And what became of the {g}?\""
+    },
+    {
+     "see": "Finds the lost tens from the gap.",
+     "means": "Your child may see how the check helps to mend it.",
+     "next": "Let your child hide such a slip for you."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "split": "Do both parts come out even? Tap one. Then tap the check mark.",
+  "split.yes": "Both parts can be divided with nothing left.",
+  "split.no": "Both parts leave something over.",
+  "split.64d4a20": "20 ÷ 4 = 5 and 44 ÷ 4 = 11, together 16.",
+  "split.78d6a70": "70 ÷ 6 is 11 with 4 left, 8 ÷ 6 is 1 with 2 left. One that works: 60 + 18.",
+  "split.76d4a36": "36 ÷ 4 = 9 and 40 ÷ 4 = 10, together 19.",
+  "split.72d6a22": "22 ÷ 6 is 3 with 4 left, 50 ÷ 6 is 8 with 2 left. One that works: 60 + 12.",
+  "split.51d3a15": "15 ÷ 3 = 5 and 36 ÷ 3 = 12, together 17.",
+  "split.65d5a21": "21 ÷ 5 is 4 with 1 left, 44 ÷ 5 is 8 with 4 left. One that works: 50 + 15.",
+  "split.57d3a33": "33 ÷ 3 = 11 and 24 ÷ 3 = 8, together 19.",
+  "split.42d3a32": "32 ÷ 3 is 10 with 2 left, 10 ÷ 3 is 3 with 1 left. One that works: 30 + 12.",
+  "split.39d3a33": "33 ÷ 3 = 11 and 6 ÷ 3 = 2, together 13.",
+  "split.69d3a53": "53 ÷ 3 is 17 with 2 left, 16 ÷ 3 is 5 with 1 left. One that works: 30 + 39.",
+  "split.78d6a66": "66 ÷ 6 = 11 and 12 ÷ 6 = 2, together 13.",
+  "split.84d7a66": "66 ÷ 7 is 9 with 3 left, 18 ÷ 7 is 2 with 4 left. One that works: 70 + 14.",
+  "split.72d4a40": "40 ÷ 4 = 10 and 32 ÷ 4 = 8, together 18.",
+  "split.92d4a90": "90 ÷ 4 is 22 with 2 left, 2 ÷ 4 is 0 with 2 left. One that works: 40 + 52.",
+  "split.56d4a36": "36 ÷ 4 = 9 and 20 ÷ 4 = 5, together 14.",
+  "split.88d4a77": "77 ÷ 4 is 19 with 1 left, 11 ÷ 4 is 2 with 3 left. One that works: 40 + 48.",
+  "split.54d3a33": "33 ÷ 3 = 11 and 21 ÷ 3 = 7, together 18.",
+  "split.98d7a90": "90 ÷ 7 is 12 with 6 left, 8 ÷ 7 is 1 with 1 left. One that works: 70 + 28.",
+  "split.92d4a20": "20 ÷ 4 = 5 and 72 ÷ 4 = 18, together 23.",
+  "split.72d3a65": "65 ÷ 3 is 21 with 2 left, 7 ÷ 3 is 2 with 1 left. One that works: 30 + 42.",
+  "split.69d3a15": "15 ÷ 3 = 5 and 54 ÷ 3 = 18, together 23.",
+  "split.48d4a22": "22 ÷ 4 is 5 with 2 left, 26 ÷ 4 is 6 with 2 left. One that works: 40 + 8.",
+  "split.48d3a27": "27 ÷ 3 = 9 and 21 ÷ 3 = 7, together 16.",
+  "split.72d4a17": "17 ÷ 4 is 4 with 1 left, 55 ÷ 4 is 13 with 3 left. One that works: 40 + 32.",
+  "split.42d3a21": "21 ÷ 3 = 7 and 21 ÷ 3 = 7, together 14.",
+  "split.72d4a66": "66 ÷ 4 is 16 with 2 left, 6 ÷ 4 is 1 with 2 left. One that works: 40 + 32.",
+  "split.66d3a15": "15 ÷ 3 = 5 and 51 ÷ 3 = 17, together 22.",
+  "split.96d6a25": "25 ÷ 6 is 4 with 1 left, 71 ÷ 6 is 11 with 5 left. One that works: 60 + 36.",
+  "split.51d3a30": "30 ÷ 3 = 10 and 21 ÷ 3 = 7, together 17.",
+  "split.39d3a35": "35 ÷ 3 is 11 with 2 left, 4 ÷ 3 is 1 with 1 left. One that works: 30 + 9.",
+  "split.65d5a55": "55 ÷ 5 = 11 and 10 ÷ 5 = 2, together 13.",
+  "split.85d5a19": "19 ÷ 5 is 3 with 4 left, 66 ÷ 5 is 13 with 1 left. One that works: 50 + 35.",
+  "split.84d6a42": "42 ÷ 6 = 7 and 42 ÷ 6 = 7, together 14.",
+  "split.54d3a41": "41 ÷ 3 is 13 with 2 left, 13 ÷ 3 is 4 with 1 left. One that works: 30 + 24.",
+  "split.84d6a66": "66 ÷ 6 = 11 and 18 ÷ 6 = 3, together 14.",
+  "split.45d3a23": "23 ÷ 3 is 7 with 2 left, 22 ÷ 3 is 7 with 1 left. One that works: 30 + 15.",
+  "split.72d3a33": "33 ÷ 3 = 11 and 39 ÷ 3 = 13, together 24.",
+  "split.92d4a51": "51 ÷ 4 is 12 with 3 left, 41 ÷ 4 is 10 with 1 left. One that works: 40 + 52.",
+  "split.39d3a15": "15 ÷ 3 = 5 and 24 ÷ 3 = 8, together 13.",
+  "split.54d3a26": "26 ÷ 3 is 8 with 2 left, 28 ÷ 3 is 9 with 1 left. One that works: 30 + 24."
+ }
+}

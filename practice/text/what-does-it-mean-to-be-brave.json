@@ -1,0 +1,166 @@
+{
+ "title": "Being brave",
+ "intro": "Your child is learning that people often call it brave to be scared and still do something for a good reason. A dare is not brave, some fear is a warning, and fetching help is brave.",
+ "errors": {
+  "scared-is-not-brave": {
+   "means": "Brave people often look calm in stories.",
+   "next": "Ask, \"What did they do, though they were scared? What for?\""
+  },
+  "calm-taken-for-scared": {
+   "means": "The thing would be scary for your child.",
+   "next": "Ask, \"Is there a word that shows fear?\""
+  },
+  "dare-looks-brave": {
+   "means": "A dare or a show is loud and looks bold.",
+   "next": "Ask, \"Whom does it help? What if nobody were watching?\""
+  },
+  "goes-on-in-spite-of-a-warning": {
+   "means": "Your child has heard that one must get over fear.",
+   "next": "Ask, \"Could somebody be hurt here, or does somebody want it kept quiet? Who can help?\""
+  },
+  "jitters-seen-as-danger": {
+   "means": "The stomach feels the same for both.",
+   "next": "Ask, \"What is the worst that could happen? Could it hurt anybody? Is there a touch you do not want, or a secret?\""
+  }
+ },
+ "lines": {
+  "brave": "Which one fits this little story? Tap one. Then tap the check mark.",
+  "brave.b": "There is fear in the story, and there is something that matters more.",
+  "brave.n": "Nothing in the story shows fear. It can be a good thing all the same.",
+  "brave.d": "A dare or show is about how one looks. It can end badly. Say no.",
+  "brave.r4": "She is scared, and she gets help. Telling is one of the bravest things.",
+  "brave.r7": "Saying no to a dare can take more courage than the dare.",
+  "voice": "You feel scared. What is this fear telling you? Tap one. Then tap the check mark.",
+  "voice.w": "Something here can hurt you. Get away and tell a grown-up at once. That is brave.",
+  "voice.j": "Nothing here can hurt you. Nobody touches you in a way you do not want or asks you to keep quiet. Try it in small steps, or another day.",
+  "voice.r2": "Do not send it and do not answer. Show it to a grown-up you trust.",
+  "voice.r3": "Stay off the ice, whatever they say, and tell a grown-up at once.",
+  "voice.r4": "Say no and go. Tell a grown-up, so that nobody gets hurt.",
+  "voice.r5": "Everybody gets out at once and takes nothing. Call 911 from outside, and never go back in.",
+  "voice.r6": "Leave the water at once. Get into a building or a closed car with a metal roof. Wait until 30 minutes after the last thunder.",
+  "voice.r7": "Do not fight over it. Go where people are and tell a grown-up. It is not your fault.",
+  "voice.r8": "Nobody takes any. Tell a grown-up at once. If one was swallowed, call Poison Help, 1-800-222-1222. Call 911 if somebody collapses, has a seizure, has trouble breathing or cannot be woken.",
+  "voice.r9": "Do not go near. Go back to where people are, and tell a grown-up you trust.",
+  "voice.r10": "Stay far away, at least 35 feet, and warn others. Tell a grown-up, who calls 911 and the power company. No grown-up near: call 911 yourself.",
+  "voice.r11": "Do not go. Trains kill people. Tell a grown-up at once.",
+  "voice.r12": "Stay off it. Ladders are for grown-ups.",
+  "voice.r13": "Keep well away from the edge, and stay with a grown-up.",
+  "voice.r14": "Stop. Do not touch it, and let nobody else touch it, even if it looks like a toy. Leave the place at once. Tell a grown-up right away.",
+  "voice.r15": "Do not drink it. Go away and tell a grown-up you trust at once. You need not keep quiet about it. If you drank some, you are not in the wrong. Tell at once, also when you feel well, and call Poison Help, 1-800-222-1222. Call 911 if somebody collapses, has a seizure, has trouble breathing or cannot be woken.",
+  "voice.r16": "You do not have to keep it quiet, also when nothing hurt. It is not your fault. Tell a grown-up you trust, and the next one if the first does not help.",
+  "voice.dog": "Do not run and do not stare at the dog. Back away slowly, then tell a grown-up."
+ },
+ "tasks": {
+  "scared-calm-or-showing-off": {
+   "title": "Brave, calm or show?",
+   "about": "This checks whether your child can tell brave from not scared and from a dare."
+  },
+  "a-warning-or-the-jitters": {
+   "title": "Warning or jitters?",
+   "about": "This checks whether your child can tell a warning from the jitters."
+  },
+  "a-staircase-of-small-steps": {
+   "title": "A staircase of steps",
+   "materials": "Paper and a pencil.",
+   "setup": "Made-up {who} is scared of this: {fear}. Draw a staircase with five steps.",
+   "say": "Ask, \"Is it safe? Is this a warning or the jitters?\" Then your child writes the easiest step at the bottom and the hardest at the top. One staircase: {steps}. Ask, \"How does {who} know when to go up a step?\" Perhaps when it gets boring, or when {who} wants to. Ask, \"What may {who} do when it is too much?\" Stay, go down one step or stop for today. Ask, \"Who could stand beside {who}?\" Only if your child wants to, make one of your own.",
+   "watch": [
+    {
+     "see": "Makes the first step quite small.",
+     "means": "Your child may see how one begins.",
+     "next": "Ask, \"Is there one that is smaller still?\""
+    },
+    {
+     "see": "Goes from the bottom to the top in one leap.",
+     "means": "Your child wants it to be over.",
+     "next": "Ask, \"What could be in the middle?\""
+    },
+    {
+     "see": "Says that {who} just has to get over it.",
+     "means": "Your child may have been told so.",
+     "next": "Say, \"Small steps work, too, and nobody has to.\""
+    },
+    {
+     "see": "Tells of a fear that is there day after day.",
+     "means": "Your child may need more than steps.",
+     "next": "Listen. If it keeps your child from sleeping, school or friends, talk to the doctor."
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "Use this only for things that are safe. If your child fears a person, or somebody coming in at night, make no staircase. Listen. Never push, trick or shame a child into a step. With real dogs a grown-up is there, and the owner is asked first."
+  },
+  "the-one-who-ran-for-help": {
+   "title": "Run for help",
+   "materials": "Nothing needed.",
+   "setup": "Read this: {story}",
+   "say": "Ask, \"What might {who} be scared of?\" {who} does not go into it, but gets away and fetches a grown-up. Your child walks fast to you, in the room, and says who, where and what in one breath. One way: \"{say}.\" You answer, \"Thank you. Good that you came to me. I am going to see to it now.\" Ask, \"What if {who} had tried alone?\" Our view: {wrong}. Ask, \"Was {who} brave? Why?\" Say, \"If nobody is near and somebody is in danger, call 911. If the first grown-up does not help, tell the next one.\"",
+   "watch": [
+    {
+     "see": "Says who, where and what.",
+     "means": "Your child can fetch help quickly.",
+     "next": "Ask, \"And if I said that I have no time now?\" The answer is to say it again, or tell the next one."
+    },
+    {
+     "see": "Wants to go in alone.",
+     "means": "Heroes in stories do so.",
+     "next": "Say, \"With real danger the strongest help is a grown-up who comes in time.\""
+    },
+    {
+     "see": "Says, \"That is telling tales.\"",
+     "means": "Your child has heard it.",
+     "next": "Say, \"Whoever fetches help for somebody in danger does right, every time.\""
+    },
+    {
+     "see": "Says something that worries you.",
+     "means": "Your child needs a calm listener.",
+     "next": "Stay calm and listen. Do not press for details. Say, \"Thank you for telling me.\" If someone may have hurt your child, or your child may be unsafe, say, \"I believe you. It is not your fault.\" Do not promise to keep it secret. Keep your child away from the person who may have done it. Call 911 if there is danger now. If not, report it to local or state child-protection services. To find their number, or to talk it over first, call the Childhelp hotline at 1-800-422-4453, day or night, or text GO to that number. Childhelp gives advice and does not take reports. You do not need proof."
+    }
+   ],
+   "safety": "You play only the fetching, never the danger. Use made-up children.",
+   "values": {
+    "Ben is on the shed roof behind the school and cannot get down; please come now": "Ben is on the shed roof behind the school and cannot get down; please come now",
+    "two boys are hitting a small one behind the gym; come quickly": "Two boys are hitting a small one behind the gym; come quickly",
+    "my friend told me that a grown-up hurts her; I am worried; please help her": "My friend told me that a grown-up hurts her; I am worried; please help her",
+    "come with me, away from the ice! and then to a grown-up: a ball is on the ice, and she wants to go after it": "Come with me, away from the ice!\" Then to a grown-up, \"A ball is on the ice, and she wants to go after it"
+   }
+  },
+  "brave-without-being-scared": {
+   "title": "Brave without fear?",
+   "materials": "Nothing, or two chairs for yes and no.",
+   "setup": "The case: {case}",
+   "say": "Ask, \"Would you call that brave?\" Your child gives a reason, then the best reason for the other side. One for yes: {yes} One for no: {no} Ask, \"So what does it take: fear, a good reason, knowing the danger, a choice?\" Your child ends the sentence \"Brave is when ...\" Try the sentence on a second case. Ask, \"Does it still fit?\"",
+   "watch": [
+    {
+     "see": "Mends the sentence after the second case.",
+     "means": "Your child thinks like somebody who looks for a good definition.",
+     "next": "Ask, \"Is there a case that would break it again?\""
+    },
+    {
+     "see": "Says, \"Brave is whoever is not scared.\"",
+     "means": "That is very common.",
+     "next": "Ask, \"And Eva with the spider?\""
+    },
+    {
+     "see": "Would rather not decide.",
+     "means": "Both sides have something.",
+     "next": "Ask, \"Which reason is the stronger one today?\""
+    }
+   ],
+   "safety": "Only talk about the wave, the spider and the accident.",
+   "values": {
+    "she knows the danger and goes to help all the same": "She knows the danger and goes to help all the same.",
+    "it costs her nothing now; it was brave the first time": "It costs her nothing now; it was brave the first time.",
+    "he looks bold": "He looks bold.",
+    "he does not know the danger; that is not courage; somebody has to hold his hand": "He does not know the danger; that is not courage; somebody has to hold his hand.",
+    "for her it was hard, and she did it for him": "For her it was hard, and she did it for him.",
+    "the spider could not hurt anybody, some would say; does that matter?": "The spider could not hurt anybody, some would say; does that matter?",
+    "he could have stayed in bed with a made-up tummy ache": "He could have stayed in bed with a made-up tummy ache.",
+    "he had no choice; does one need a choice to be brave?": "He had no choice; does one need a choice to be brave?"
+   }
+  }
+ }
+}

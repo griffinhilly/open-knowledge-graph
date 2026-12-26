@@ -30,62 +30,78 @@ status: validated
 # Two-Digit Subtraction with Regrouping
 
 ## Core Idea
-When the ones digit we are subtracting is larger than the ones digit we are subtracting from, we need to regroup — trading 1 ten for 10 ones. For example, 53 − 27 requires regrouping in the ones column because 3 < 7: we borrow a ten, making the ones 13, and the tens column becomes 4. The total value of the number does not change; we are just representing it differently.
+There are two good ways to take 27 from 53. You can open a ten: 53 is 4 tens and 13 ones, so take away 2 tens and 7 ones, and 26 is left. Or you can go up from 27 to 53 in jumps: 3 to 30, 20 to 50 and 3 to 53. That is 26 too. Add to check: 26 + 27 = 53.
 
 ## How It's Best Learned
-Start with base-ten blocks to show physically breaking apart a tens rod into 10 ones. Use the 'can I subtract?' check on the ones column as a decision-making habit. Compare with the counting-up strategy (counting up from 27 to 53 on a number line) so students see multiple valid methods.
+1. Write 53 − 27. One of you opens a ten in columns. The other draws jumps from 27 up to 53. Compare.
+2. Tell a story with a gap: "You have finished page 38 of a book with 64 pages. How many are still to read?" The answer is 26.
+3. Write answers as if somebody had done them, such as 63 − 28 = 45. Your child checks by adding: 45 + 28 = 73, not 63, so the answer is ten too large.
+4. Let three people solve one sum in three ways, one with a slip. Your child finds the slip.
+
+If your child is stuck, draw the line and mark both numbers and the full tens between them. Write the size of each jump above it.
 
 ## Common Misconceptions
-- Subtracting the smaller digit from the larger regardless of position (e.g., computing 53 − 27 as 34 by doing 7 − 3 in ones).
-- Forgetting to reduce the tens column after regrouping.
-- Confusing regrouping in subtraction with regrouping in addition.
+- Your child takes the smaller digit from the larger, so 53 − 27 becomes 34. Add to check: 34 + 27 = 61, not 53.
+- Your child still counts the opened ten, so 53 − 27 becomes 36. Ask, "How many tens are left after you opened one?"
+- Your child opens a ten though there are enough ones, as in 47 − 23. Before anything else, ask, "Can I take 3 from 7?"
+- Your child leaves out a jump when adding them up. Write the size above each jump.
 
 ## Questions
 
 ```yaml
-- question: "A student computes 63 − 28 and gets 45, writing '8 − 3 = 5' in the ones column and '6 − 2 = 4' in the tens column. What error did they make?"
+- question: "Somebody works out 63 − 28 and writes 45. What went wrong?"
   type: multiple-choice
   options:
-    - "They subtracted the bottom digit from the top digit in the ones column regardless of which was larger"
-    - "They forgot to carry a value into the tens column"
-    - "They subtracted in the wrong order — tens before ones"
-    - "They made an arithmetic error in the tens column"
-  answer: 0
-  explanation: "The student swapped the subtraction in the ones column: instead of computing 3 − 8 (which requires regrouping), they computed 8 − 3 = 5. This 'subtract the smaller from the larger' error is the most common mistake in two-digit subtraction. The correct approach is to recognize that 3 < 8, regroup (trade 1 ten for 10 ones), then compute 13 − 8 = 5 in ones and 5 − 2 = 3 in tens, giving 35."
+    - "Nothing, 45 is right"
+    - "The numbers were added, not taken away"
+    - "The 3 was taken from the 8, not the 8 from 13"
+    - "Two tens were opened, though one would have been enough"
+  answer: 2
+  explanation: "8 − 3 = 5 and 6 − 2 = 4 gives 45. But 3 ones are too few to take 8 away. Open a ten: 13 − 8 = 5 and 5 − 2 = 3, so the answer is 35. Check: 35 + 28 = 63."
 
-- question: "In the problem 53 − 27, after regrouping the tens column changes from 5 tens to 4 tens. Why?"
+- question: "You go up from 27 to 53 in jumps: 27, 30, 50, 53. How much is 53 − 27?"
   type: multiple-choice
   options:
-    - "You traded 1 ten for 10 ones so the ones column has enough to subtract from, leaving one fewer ten"
-    - "You subtracted 1 from the tens column as the first step of finding the answer"
-    - "The tens digit decreases whenever the ones digit in the subtrahend is larger"
-    - "It is a procedural step with no connection to the value of the number"
+    - "26"
+    - "20"
+    - "23"
+    - "53"
   answer: 0
-  explanation: "Regrouping means making an exchange: 1 ten is traded for 10 ones. The 53 is re-expressed as 4 tens and 13 ones — still the same total value, just represented differently. This exchange is why the tens column shows one fewer ten after regrouping. Understanding the exchange (not just the procedure) helps students catch the most common post-regrouping error: forgetting to reduce the tens digit before subtracting in the tens column."
+  explanation: "The jumps are 3, 20 and 3, and together they make 26. 20 is only the big jump. 23 leaves one of the small jumps out. 53 is the last number and not the way to it."
 
-- question: "After regrouping in a subtraction problem, the total value of the number you started with has not changed — only how it is represented has changed."
+- question: "When you open a ten in 53, the number is still 53."
   type: true-false
   answer: true
-  explanation: "Regrouping is an exchange, not a removal: 1 ten becomes 10 ones, so 53 becomes '4 tens + 13 ones,' which still equals 53. The total is preserved. This is why regrouping works: it rearranges the same quantity into a form that allows digit-by-digit subtraction. Students who don't grasp this sometimes think they are 'taking' something from the number, which can lead to confusion about why the tens digit must be updated."
+  explanation: "One ten turns into ten ones. 5 tens and 3 ones are now 4 tens and 13 ones. 40 + 13 is 53. It only looks different."
 
-- question: "When solving a two-digit subtraction problem with regrouping, you should check the tens column first to decide whether regrouping is needed."
+- question: "To see if you have to open a ten, look at the tens first."
   type: true-false
   answer: false
-  explanation: "Always check the ones column first. Regrouping is triggered by a ones-column problem (the bottom ones digit is larger than the top ones digit), not by anything in the tens column. The useful habit is: before subtracting ones, ask 'Can I subtract?' If yes, proceed. If no, regroup first — borrow a ten, update the tens digit, then subtract. Checking the tens column first leads students to start subtracting there prematurely or to miss the need for regrouping entirely."
+  explanation: "Look at the ones first. Ask: can I take these ones away? In 53 − 27 you cannot take 7 from 3, so open a ten. In 47 − 23 you can take 3 from 7, so go on."
 
-- question: "Explain why regrouping (borrowing a ten) does not change the total value of the number, even though it changes the digits."
+- question: "Why does 53 stay the same when you open a ten, although you write other digits?"
   type: short-answer
-  answer: "Regrouping is an exchange based on the fact that 1 ten equals exactly 10 ones. When we regroup, we break apart one ten and add 10 to the ones column — the quantity is rearranged but not changed. For example, 53 can be expressed as 5 tens and 3 ones, or as 4 tens and 13 ones. Both representations equal 53. This is the same principle underlying place value: different combinations of tens and ones can represent the same total."
-  explanation: "This understanding is what separates students who genuinely grasp regrouping from those who have only memorized the steps. If a student knows WHY the tens digit drops by 1, they will remember to update it — and they won't confuse regrouping in subtraction with regrouping in addition (where 10 ones bundle into a new ten, going the other direction)."
+  answer: "1 ten is just as much as 10 ones. Open one ten of 53, and you have 4 tens and 13 ones. 40 + 13 is 53, as before."
+  explanation: "When you add, ten ones can make a new ten. When you take away, a ten can turn into ten ones. Both times the amount stays the same."
 ```
 
 ## Explainer
 
-You already know place value — that a two-digit number like 53 is made of 5 tens and 3 ones. You also know how to subtract within 20. **Regrouping** (sometimes called borrowing) is what happens when those two skills meet a problem they cannot handle separately: there are not enough ones to subtract from.
+You know that 53 is 5 tens and 3 ones. Sometimes there are not enough ones to take away from. Then you open a ten. This is called **regrouping**. Many people say borrowing.
 
-Consider 53 − 27. Start with the ones column: can you subtract 7 from 3? No, because 3 is too small. So you **regroup** — you trade one of the tens for 10 ones. The 5 tens becomes 4 tens, and the 3 ones becomes 13 ones. Now you can subtract: 13 − 7 = 6 in the ones place. Then subtract the tens: 4 − 2 = 2. The answer is 26. Crucially, the total value of 53 never changed — you just re-expressed it as 4 tens and 13 ones instead of 5 tens and 3 ones.
+Try 53 − 27.
 
-This mirrors what you learned in addition with regrouping, but in reverse. In addition, 10 or more ones bundled up into a new ten. In subtraction, a ten unbundles into 10 ones when you need them. The place-value structure allows both kinds of exchange because 1 ten always equals 10 ones exactly.
+Start with the ones. Can you take 7 from 3? No, because 3 is too small.
 
-A useful habit: before subtracting, look at the ones column first. Ask "can I subtract?" If yes, proceed. If no, regroup first, then subtract. After regrouping, always update the tens digit — it drops by 1 — before continuing to the tens column. Forgetting that update is the most common error in the whole procedure.
+So open one of the tens. It gives you 10 more ones. Now 53 is 4 tens and 13 ones.
+
+Take away the ones: 13 − 7 = 6. Then take away the tens: 4 − 2 = 2. The answer is 26.
+
+The number 53 did not change. You only showed it in another way.
+
+You have seen this with adding, but the other way round. When you add, 10 ones make a new ten. When you take away, a ten can turn into 10 ones. It works both ways, because 1 ten is always 10 ones.
+
+Here is a good habit. Look at the ones first and ask: can I take away? If you can, go on. If you cannot, open a ten first.
+
+After you open a ten, change the tens digit. It is 1 less. Many people forget this step, so check it each time.
 

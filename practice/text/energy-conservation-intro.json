@@ -1,0 +1,141 @@
+{
+ "title": "Energy is never lost",
+ "intro": "Your child is learning that energy is never made and never lost. It changes its form or its place.",
+ "errors": {
+  "less-is-lost": {
+   "means": "Less height looks like less energy, so your child may think a lower bounce breaks the rule.",
+   "next": "Ask, \"What else did the bounce make? Listen!\""
+  },
+  "loses-count": {
+   "means": "A slip in adding may make your child call a correct sum impossible.",
+   "next": "Add the parts once more, with a finger on each."
+  },
+  "more-out-than-in": {
+   "means": "Your child may not have added the numbers, and so accepts that more comes out than went in.",
+   "next": "Ask, \"Where would the extra come from?\""
+  },
+  "some-just-vanished": {
+   "means": "\"Used up\" is what people say, so your child may accept that some energy is missing.",
+   "next": "Ask, \"How much went in, how much came out? Where is the rest?\""
+  },
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and work it out again, slowly."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "runs-for-ever": {
+   "means": "A clever drawing can look right, so your child may believe in a machine that never stops.",
+   "next": "Ask, \"Does it rub anywhere? Does it make a sound?\""
+  },
+  "energy-is-made": {
+   "means": "People talk as if power plants or batteries make energy, and your child may think so too.",
+   "next": "Ask, \"What goes into the power plant?\""
+  },
+  "two-meanings": {
+   "means": "The same word is used for the rule and for the advice to switch lamps off, so your child may mix them.",
+   "next": "Ask, \"Does the rule tell what is, or what we ought to do?\""
+  }
+ },
+ "tasks": {
+  "can-that-be-true": {
+   "title": "Can that be true?",
+   "about": "This checks whether your child can tell whether a story about energy can happen."
+  },
+  "where-is-the-rest": {
+   "title": "Where is the rest?",
+   "about": "This checks whether your child can work out the part that leaves as warmth."
+  },
+  "gone-or-changed": {
+   "title": "Gone or changed?",
+   "about": "This checks whether your child can say where energy went when it seems to be gone."
+  },
+  "the-bank-of-twenty-slips": {
+   "title": "The bank of twenty slips",
+   "materials": "Twenty equal paper slips, where one slip is one unit of energy, and a sheet with six fields: food or battery, height, motion, light, sound, warmth.",
+   "setup": "All twenty slips lie in the first field of the story. The story: {story}.",
+   "say": "Tell the story slowly. At each step your child moves slips from field to field. No slip leaves the sheet and none is added. After each step ask, \"Count aloud: is it still twenty?\" The shares are a guess, and only the total must be right. One way: {ans}. Ask, \"Which field only ever gets fuller?\" Warmth. Ask, \"Why can the warmth not run the story again?\"",
+   "watch": [
+    {
+     "see": "Moves a few slips to warmth at each step without being told.",
+     "means": "Your child sees the hidden part.",
+     "next": "Ask, \"At which step was it most?\""
+    },
+    {
+     "see": "Wants to throw slips away at the end.",
+     "means": "\"Used up\" is what we say.",
+     "next": "Ask, \"Which things are a tiny bit warmer now?\""
+    },
+    {
+     "see": "Asks how many slips it really is.",
+     "means": "That is a fair question.",
+     "next": "Say, \"We only guess the shares. The total is sure.\""
+    }
+   ],
+   "safety": "Use paper only. Small slips are a choking risk for a child under 3 or one who mouths things, so keep them from a child who puts things in the mouth."
+  },
+  "back-to-the-mark": {
+   "title": "Back to the mark",
+   "materials": "A thread as long as a forearm, an eraser tied to it, tape, a big sheet of paper with a straight level line, and a pencil.",
+   "setup": "Tape the thread to the front edge of a table so that the eraser hangs free. Tape the sheet to the same edge, so that it hangs down behind the thread. The eraser swings along the edge, just in front of the sheet. The line marks the height for the start, well below the table top. This time: {change}.",
+   "say": "Your child bets: \"How high will it come on the other side: above, at or below the line?\" Pull the eraser back to the line with the string tight and let go. Do not push. Mark how high it comes, three times. Usual result: {r}. Ask, \"Can it ever come above the line? Why not?\" Ask, \"Where does the missing bit go?\"",
+   "watch": [
+    {
+     "see": "Says, \"Only if I push it.\"",
+     "means": "Your child has the rule.",
+     "next": "Ask, \"And what would the push bring in?\""
+    },
+    {
+     "see": "Sees it come above the line.",
+     "means": "There was a small push or a loose string.",
+     "next": "Let go more gently, with the string tight, and do it again."
+    },
+    {
+     "see": "Looks at how far, not how high.",
+     "means": "Both are easily mixed.",
+     "next": "Lay a ruler level with the line."
+    },
+    {
+     "see": "The thread rubs on the sheet.",
+     "means": "It hangs too close.",
+     "next": "Lay a pencil between thread and sheet at the table edge, and tape it there."
+    }
+   ],
+   "safety": "Never put the thread around a neck, wrist or finger, and put it away after. Sit beside the swing, not in its way, with faces back. The eraser is a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "can": "Nobody pushes, nothing else goes in, and nothing stays inside a device. Can this be true? Tap one. Then tap the check mark.",
+  "can.y": "Nothing is made and nothing is missing.",
+  "can.n": "Energy cannot come from nothing, and it cannot vanish.",
+  "can.down": "It comes back less high. The rest became warmth and a little sound.",
+  "can.up": "It cannot come higher than it began, because nobody gave it more energy.",
+  "can.sum": "The parts add up to just what went in.",
+  "can.more": "The parts add up to more than went in.",
+  "can.less": "The parts add up to less than went in, and nothing stayed inside.",
+  "rst": "All the rest leaves as warmth. How much is that? Tap one. Then tap the check mark.",
+  "rst.why": "Take away what you know from what went in. The parts must add up.",
+  "gon.stop": "Where is its energy now? Tap one. Then tap the check mark.",
+  "gon.stop.why": "Rubbing turned motion into a little warmth.",
+  "gon.ever": "What do you say? Tap one. Then tap the check mark.",
+  "gon.ever.why": "The lamp takes energy out, and nothing puts any in.",
+  "gon.plant": "What would be more exact? Tap one. Then tap the check mark.",
+  "gon.plant.why": "Fuel, wind, falling water or sunlight goes in, and electrical energy comes out.",
+  "gon.save": "What is the poster about? Tap one. Then tap the check mark.",
+  "gon.save.why": "The amount stays the same, but spread-out warmth cannot run a lamp again.",
+  "gon.hill": "How high may the second hill be? Tap one. Then tap the check mark.",
+  "gon.hill.why": "Rubbing and air take a part, so it cannot get as high again.",
+  "gon.top": "Where is its energy of motion? Tap one. Then tap the check mark.",
+  "gon.top.why": "On the way down it turns into motion again.",
+  "gon.putty": "Where did its energy go? Tap one. Then tap the check mark.",
+  "gon.putty.why": "The dough was squashed, and that warms it a tiny bit.",
+  "gon.batt": "What about the energy it had? Tap one. Then tap the check mark.",
+  "gon.batt.why": "All of it is somewhere, but too spread out to use.",
+  "gon.bounce": "What is true for the low one? Tap one. Then tap the check mark.",
+  "gon.bounce.why": "Each time the parts add up. Only the shares differ.",
+  "gon.pend": "How far does it come back? Tap one. Then tap the check mark.",
+  "gon.pend.why": "It cannot come higher than it began."
+ }
+}

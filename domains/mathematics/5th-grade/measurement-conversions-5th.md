@@ -20,62 +20,76 @@ status: validated
 # Measurement Conversions (Multi-Step)
 
 ## Core Idea
-Fifth grade extends measurement conversion to multi-step problems that require converting units and then computing. For example: "A recipe calls for 2 cups of flour. If you triple the recipe, how many quarts of flour do you need?" (2 x 3 = 6 cups, 6 / 4 = 1.5 quarts). Students also convert within a problem to make units compatible: "You have 3 feet 7 inches of ribbon and use 1 foot 10 inches. How much is left?" (Convert to inches: 43 - 22 = 21 inches = 1 foot 9 inches). These problems integrate conversion with the four operations in realistic contexts.
+Some problems take more than one step: you calculate, and you change the unit. If the units do not match, change them first. 3 feet 7 inches less 1 foot 10 inches is 43 less 22 inches, which is 21 inches, or 1 foot 9 inches. If they match already, calculate first and change at the end: 3 times 2 cups are 6 cups, or 1 and a half quarts. Write the unit beside every number, and look at the end which unit was asked for.
 
 ## How It's Best Learned
-Embed conversions in word problems that require multiple steps. Use tables and conversion chains. Practice converting before and after operations. Include both customary and metric units. Emphasize reasonableness checks: "Does it make sense that I need 1.5 quarts?"
+1. Read the problem and write down every number with its unit.
+2. Underline the unit that the answer must have.
+3. Do the units match? If not, change them first.
+4. If they match, calculate and change at the end.
+5. Check: does the size make sense? 15 cups cannot be 60 quarts.
+6. Try both ways on one problem and compare. Which was easier?
+7. Cross out units: 6 cups times 1 quart over 4 cups. The cups go, the quarts stay.
+
+Make up a problem with feet and inches for somebody else, and solve it yourself, too.
+
+Stuck? Put everything into the smallest unit. That always works.
 
 ## Common Misconceptions
-- Converting at the wrong step in a multi-step problem.
-- Mixing up conversion factors under pressure.
-- Giving answers in the wrong unit (computing correctly but not converting to the requested unit).
+- You take the smaller number from the larger with feet and inches. 3 feet 7 inches less 1 foot 10 inches is not 2 feet 3 inches, so write both in inches.
+- You break a foot and get 10 inches. It gives 12, and a pound gives 16 ounces.
+- You call 15 cups 15 quarts. The name cannot change without the number.
+- You think you must always change first, or always last. Look at the units to decide.
+- You stop with the wrong unit. That answer is not finished, so read the question again.
 
 ## Questions
 
 ```yaml
-- question: "You have 2 feet 9 inches of rope and cut off 1 foot 11 inches. Which approach correctly solves this problem?"
+- question: "You have 2 feet 9 inches of rope. 1 foot 11 inches is cut off. How much is left?"
   type: multiple-choice
   options:
-    - "Subtract column by column: feet minus feet (2 − 1 = 1) and inches minus inches (9 − 11 = −2 inches), giving 1 foot −2 inches"
-    - "Convert everything to inches first (33 − 23 = 10 inches = 0 feet 10 inches), then interpret the result"
-    - "Convert only the larger measurement to inches, leave the smaller in feet"
-    - "Ignore the unit mismatch and subtract the raw numbers: 29 − 111 = −82"
+    - "1 foot 2 inches"
+    - "10 inches"
+    - "8 inches"
+    - "1 foot 10 inches"
   answer: 1
-  explanation: "When units are mixed within a quantity (feet and inches together), you must convert to a single unit before computing. Column-by-column subtraction fails here because 9 inches − 11 inches requires borrowing from the feet column — a step many students skip, producing a nonsensical negative. Converting to all inches first (2 ft 9 in = 33 in; 1 ft 11 in = 23 in) makes the subtraction straightforward: 33 − 23 = 10 inches."
+  explanation: "In inches, 33 less 23 is 10. 1 foot 2 inches comes from taking 9 from 11. 8 inches comes from breaking the foot into 10, and 1 foot 10 inches from keeping the foot that was broken."
 
-- question: "A recipe calls for 3 cups of milk per batch. You are making 5 batches. How many quarts of milk do you need? (4 cups = 1 quart)"
+- question: "One batch takes 3 cups of milk. You make 5 batches. How many quarts is that? 4 cups make a quart."
   type: multiple-choice
   options:
-    - "5 quarts (1 quart per batch × 5 batches)"
-    - "3.75 quarts (3 × 5 = 15 cups, then 15 ÷ 4 = 3.75 quarts)"
-    - "20 quarts (3 × 5 = 15, then 15 × 4 = 60 — wait, ÷ 4, but some students multiply)"
-    - "0.6 quarts (3 ÷ 5)"
+    - "60 quarts"
+    - "3 3/4 quarts"
+    - "7 1/2 quarts"
+    - "15 quarts"
   answer: 1
-  explanation: "Step 1: multiply to get total cups (3 × 5 = 15 cups). Step 2: convert to quarts (15 ÷ 4 = 3.75 quarts). Here, computing comes first, then converting — because both measurements are in the same unit (cups) for the multiplication step. Option A confuses 'per batch' with 'per quart.' Option C is the classic error of multiplying instead of dividing by the conversion factor."
+  explanation: "5 times 3 is 15 cups, and 15 divided by 4 is three and three quarters. With 15 you are still in cups, 60 went the wrong way, and 7 1/2 took 2 cups for a quart."
 
 - question: "In a multi-step measurement problem, the best strategy is always to convert all units at the very end, after performing all calculations."
   type: true-false
   answer: false
-  explanation: "The timing of conversion depends on the problem structure. When units are mixed within a single quantity (e.g., 3 feet 7 inches), you must convert before computing, or the arithmetic breaks down. When all values share a common unit and you just need a different unit for the final answer, converting after computing works fine. 'Always convert at the end' is a false rule that fails on mixed-unit problems."
+  explanation: "The timing of conversion depends on the problem structure. When units are mixed within a single quantity (e.g., 3 feet 7 inches), convert first, or break one large unit; both work. When all values share a common unit and you just need a different unit for the final answer, converting after computing works fine. 'Always convert at the end' is a false rule that fails on mixed-unit problems."
 
-- question: "Writing units as fractions and canceling them — for example, '6 cups × (1 quart / 4 cups) = 1.5 quarts' — is a reliable check that a conversion was set up correctly."
+- question: "Writing units as fractions and canceling them — for example, '6 cups × (1 quart / 4 cups) = 1.5 quarts' — shows that the fraction is the right way up."
   type: true-false
   answer: true
-  explanation: "Unit cancellation is a built-in error-checker. If you set up the conversion factor correctly, the unwanted unit appears in both numerator and denominator and cancels, leaving only the target unit. If units do not cancel cleanly, the conversion factor is inverted or wrong. This technique works for any unit system and any number of conversion steps."
+  explanation: "If the unit you want to lose stands above and below, it can be crossed out, and the unit you want stays. If not, turn the fraction over. This does not show that the number is right: 6 cups × (1 quart / 2 cups) crosses out just as well and is wrong."
 
 - question: "Explain the 'convert before computing' vs. 'convert after computing' decision. When should you use each strategy?"
   type: short-answer
-  answer: "Convert before computing when units are mixed within the same quantity (e.g., 3 feet 7 inches), because you cannot operate on mixed units directly without errors. Convert after computing when all quantities already share a compatible unit and you only need the final answer in a different unit (e.g., multiply cups and then convert the total to quarts). The key question is: 'Are my units compatible for the operation I am about to do?'"
+  answer: "Convert before computing when units are mixed within the same quantity (e.g., 3 feet 7 inches), because it is easy to go wrong with mixed units; breaking a foot works, too. Convert after computing when all quantities already share a compatible unit and you only need the final answer in a different unit (e.g., multiply cups and then convert the total to quarts). The key question is: 'Are my units compatible for the operation I am about to do?'"
   explanation: "A reliable habit: before any operation, check that all quantities involved have the same unit. If not, convert first. After the operation, check whether the answer unit matches what the problem asks for — if not, convert at the end. Keeping units written at every step makes both checks automatic."
 ```
 
 ## Explainer
 
-You already know how to convert within customary units (feet to inches, cups to quarts) and within metric units (kilometers to meters, liters to milliliters). Fifth grade adds one new challenge: problems that require you to *also compute* with the measurements, not just convert them. The conversion and the computation are both necessary, and doing them in the wrong order — or forgetting one entirely — produces a wrong answer even when each individual step is done correctly.
+You can change units, and you can calculate. Now you need both in one problem. What comes first? Look at the units.
 
-The key discipline is **unit tracking**. Every quantity in a multi-step problem has a unit attached to it, and that unit is as important as the number. When you write "6 cups," the "cups" is not decorative — it tells you what conversion factor applies next. A useful habit is to write units in every step, like a fraction. To convert 6 cups to quarts: 6 cups × (1 quart / 4 cups) = 6/4 quarts = 1.5 quarts. Notice how "cups" in the numerator and denominator cancel, leaving only "quarts." When units cancel correctly, you know you set up the conversion right. When they do not cancel, something is wrong.
+Say you have 3 feet 7 inches of ribbon and use 1 foot 10 inches. You cannot take 10 inches from 7. So change first: 43 inches and 22 inches. 21 inches are left, which is 1 foot 9 inches. Or break one foot into 12 inches: 2 feet 19 inches less 1 foot 10 inches gives the same answer.
 
-The hardest part of multi-step measurement problems is deciding *when* to convert. Consider: "You have 3 feet 7 inches and use 1 foot 10 inches. How much is left?" You cannot subtract mixed units directly — 7 inches minus 10 inches goes negative if you try column-by-column. The solution is to convert everything to the smallest unit first (all inches: 43 − 22 = 21 inches), then convert the answer back if needed (21 inches = 1 foot 9 inches). The rule of thumb: **convert before computing** when units are mixed within the same quantity; **convert after computing** when you just need the final answer in a different unit.
+Another one: a cake takes 6 ounces of nuts. How many pounds for 8 cakes? All numbers are ounces, so calculate first: 48 ounces. Then change: 48 divided by 16 is 3 pounds. It is the same with liters: 4 jugs of 750 milliliters are 3,000 milliliters, or 3 liters.
 
-Your soft prerequisite — **multiplying decimals** — comes in for metric conversions and word problems with fractional quantities. "A recipe calls for 0.75 liters of water per batch. How many milliliters for 4 batches?" Here you first multiply (4 × 0.75 = 3 liters), then convert (3 × 1000 = 3000 mL). The decimal multiplication and the metric conversion are separate steps, each drawing on a different skill. Being fluent in both lets you chain them cleanly. The overall message of 5th-grade measurement: real-world quantities rarely arrive in the convenient unit you need, and mathematicians who can fluidly re-express them are solving the same problems faster and with fewer errors.
+Here is a check. Write the link as a fraction: 6 cups times 1 quart over 4 cups. Top and bottom are the same amount, so the fraction is worth 1. Cups stand above and below and can be crossed out, and quarts stay. If the wrong unit stays, turn the fraction over. But crossing out does not catch a wrong number: 1 quart over 2 cups would cross out just as well. So make sure first that 4 cups make a quart.
+
+Last look: is that the unit they asked for, and does the size make sense?
 

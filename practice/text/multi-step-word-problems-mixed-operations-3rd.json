@@ -1,0 +1,179 @@
+{
+ "title": "Planning stories with two steps",
+ "intro": "Your child is learning to plan a story that needs times or division and also adding or taking away. A right sum with a wrong plan still gives a wrong answer.",
+ "errors": {
+  "stops-after-one-step": {
+   "means": "Your child may be stopping after the first step.",
+   "next": "Read the question again and ask, \"Is that what it asks?\""
+  },
+  "does-it-to-every-group": {
+   "means": "Your child may be tying the last number to the groups.",
+   "next": "Draw the groups and show where the last number belongs."
+  },
+  "adds-all-the-numbers": {
+   "means": "Your child may not be seeing the equal groups.",
+   "next": "Draw one group and ask, \"How many like that are there?\""
+  },
+  "changes-the-order": {
+   "means": "Your child may be going by the order that feels easier.",
+   "next": "Act it out and ask, \"What happens first?\""
+  },
+  "counts-one-kind-only": {
+   "means": "Your child may be losing part of the story.",
+   "next": "Cross out each part of the story when it is done."
+  },
+  "goes-by-the-first-number": {
+   "means": "Your child may be reading a story like a line of sums.",
+   "next": "Ask, \"What must you know before you can do that?\""
+  },
+  "takes-the-other-of-the-pair": {
+   "means": "Your child may see equal groups, but not whether the total is known.",
+   "next": "Ask, \"Do you know how many there are altogether?\""
+  },
+  "turns-a-step-round": {
+   "means": "Your child may be mixing up the direction.",
+   "next": "Ask, \"Are there more or fewer afterward?\""
+  },
+  "leaves-out-the-sharing": {
+   "means": "Your child may be skipping the equal sharing.",
+   "next": "Ask, \"How many does one have before the extra ones come?\""
+  }
+ },
+ "tasks": {
+  "two-steps-with-times": {
+   "title": "Two steps with groups",
+   "about": "This checks whether your child can answer stories with × or ÷ and + or −."
+  },
+  "what-comes-first": {
+   "title": "What comes first?",
+   "about": "This checks whether your child can say which step comes first."
+  },
+  "a-plan-without-numbers": {
+   "title": "Plan without numbers",
+   "materials": "You need paper and a pencil.",
+   "setup": "Read it out. There are no numbers in it: {q}",
+   "say": "Ask, \"What do we want to know? What would you have to find out first? With which sign? And then?\" Your child writes the plan in words or draws it. Only then give the numbers: {n}. Ask, \"Did the plan work?\" Answer: {p}. Then: {a}.",
+   "watch": [
+    {
+     "see": "Asks for the numbers at once.",
+     "means": "Your child may be choosing the sign by looking at the numbers.",
+     "next": "Say, \"You get them when the plan is ready.\""
+    },
+    {
+     "see": "Names one step only.",
+     "means": "Your child may not see the middle number.",
+     "next": "Ask, \"Do we know how many there are altogether?\""
+    },
+    {
+     "see": "Plans another way that works too.",
+     "means": "That is just as right.",
+     "next": "Try both with the numbers and compare."
+    },
+    {
+     "see": "Has the plan and slips in the reckoning.",
+     "means": "The plan is what counts here.",
+     "next": "Check that one step together."
+    }
+   ]
+  },
+  "right-sums-wrong-plan": {
+   "title": "Right sums, wrong plan",
+   "materials": "You need paper and a pencil.",
+   "setup": "Read it out: {q} Then show the work of somebody: {w}.",
+   "say": "Say, \"Every sum here is reckoned right. Is the answer right too?\" Ask, \"What story would fit this work?\" Your child writes a plan that fits the real story. Answer: {a}. The wrong plan: {h}.",
+   "watch": [
+    {
+     "see": "Checks only the reckoning and says it is right.",
+     "means": "Your child may think that right sums make a right answer.",
+     "next": "Ask, \"Point to each number in the story. What does it do there?\""
+    },
+    {
+     "see": "Works it out new and sees another answer.",
+     "means": "That is a good check.",
+     "next": "Ask, \"And where did the other one leave the story?\""
+    },
+    {
+     "see": "Tells a story that fits the wrong work.",
+     "means": "Your child may see what each step means.",
+     "next": "Let your child make up such a trap for you."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "mix.gone-1": "How many rolls are left? Tap one. Then tap the check mark.",
+  "mix.gone-1.why": "3 × 7 = 21, then 21 − 6 = 15.",
+  "mix.gone-2": "How many pens are left? Tap one. Then tap the check mark.",
+  "mix.gone-2.why": "5 × 8 = 40, then 40 − 2 = 38.",
+  "mix.gone-3": "How many rolls are left? Tap one. Then tap the check mark.",
+  "mix.gone-3.why": "3 × 7 = 21, then 21 − 2 = 19.",
+  "mix.gone-4": "How many pens are left? Tap one. Then tap the check mark.",
+  "mix.gone-4.why": "3 × 7 = 21, then 21 − 6 = 15.",
+  "mix.gone-5": "How many rolls are left? Tap one. Then tap the check mark.",
+  "mix.gone-5.why": "4 × 7 = 28, then 28 − 4 = 24.",
+  "mix.gone-6": "How many pens are left? Tap one. Then tap the check mark.",
+  "mix.gone-6.why": "3 × 9 = 27, then 27 − 8 = 19.",
+  "mix.gone-7": "How many pens are left? Tap one. Then tap the check mark.",
+  "mix.gone-7.why": "3 × 5 = 15, then 15 − 2 = 13.",
+  "mix.twokinds-1": "How many pens are there? Tap one. Then tap the check mark.",
+  "mix.twokinds-1.why": "4 × 5 = 20, 9 × 6 = 54, then 20 + 54 = 74.",
+  "mix.twokinds-2": "How many chairs are there? Tap one. Then tap the check mark.",
+  "mix.twokinds-2.why": "5 × 4 = 20, 2 × 7 = 14, then 20 + 14 = 34.",
+  "mix.twokinds-3": "How many pens are there? Tap one. Then tap the check mark.",
+  "mix.twokinds-3.why": "4 × 9 = 36, 2 × 7 = 14, then 36 + 14 = 50.",
+  "mix.twokinds-4": "How many chairs are there? Tap one. Then tap the check mark.",
+  "mix.twokinds-4.why": "6 × 4 = 24, 7 × 5 = 35, then 24 + 35 = 59.",
+  "mix.twokinds-5": "How many pens are there? Tap one. Then tap the check mark.",
+  "mix.twokinds-5.why": "4 × 6 = 24, 2 × 3 = 6, then 24 + 6 = 30.",
+  "mix.twokinds-6": "How many chairs are there? Tap one. Then tap the check mark.",
+  "mix.twokinds-6.why": "8 × 6 = 48, 7 × 5 = 35, then 48 + 35 = 83.",
+  "mix.twokinds-7": "How many pens are there? Tap one. Then tap the check mark.",
+  "mix.twokinds-7.why": "7 × 5 = 35, 9 × 6 = 54, then 35 + 54 = 89.",
+  "mix.loose-1": "How many cards are there? Tap one. Then tap the check mark.",
+  "mix.loose-1.why": "7 × 8 = 56, then 56 + 2 = 58.",
+  "mix.loose-2": "How many books are there altogether? Tap one. Then tap the check mark.",
+  "mix.loose-2.why": "6 × 5 = 30, then 30 + 2 = 32.",
+  "mix.loose-3": "How many cards are there? Tap one. Then tap the check mark.",
+  "mix.loose-3.why": "5 × 6 = 30, then 30 + 5 = 35.",
+  "mix.loose-4": "How many books are there altogether? Tap one. Then tap the check mark.",
+  "mix.loose-4.why": "7 × 8 = 56, then 56 + 6 = 62.",
+  "mix.loose-5": "How many cards are there? Tap one. Then tap the check mark.",
+  "mix.loose-5.why": "3 × 9 = 27, then 27 + 2 = 29.",
+  "mix.loose-6": "How many books are there altogether? Tap one. Then tap the check mark.",
+  "mix.loose-6.why": "3 × 4 = 12, then 12 + 2 = 14.",
+  "mix.loose-7": "How many cards are there? Tap one. Then tap the check mark.",
+  "mix.loose-7.why": "5 × 4 = 20, then 20 + 8 = 28.",
+  "mix.share-1": "How many children are in a team? Tap one. Then tap the check mark.",
+  "mix.share-1.why": "84 − 14 = 70, then 70 ÷ 7 = 10.",
+  "mix.share-2": "How many plums are in a bowl? Tap one. Then tap the check mark.",
+  "mix.share-2.why": "56 − 14 = 42, then 42 ÷ 7 = 6.",
+  "mix.share-3": "How many children are in a team? Tap one. Then tap the check mark.",
+  "mix.share-3.why": "66 − 12 = 54, then 54 ÷ 6 = 9.",
+  "mix.share-4": "How many children are in a team? Tap one. Then tap the check mark.",
+  "mix.share-4.why": "36 − 9 = 27, then 27 ÷ 3 = 9.",
+  "mix.share-5": "How many plums are in a bowl? Tap one. Then tap the check mark.",
+  "mix.share-5.why": "56 − 21 = 35, then 35 ÷ 7 = 5.",
+  "mix.share-6": "How many plums are in a bowl? Tap one. Then tap the check mark.",
+  "mix.share-6.why": "33 − 9 = 24, then 24 ÷ 3 = 8.",
+  "mix.share-7": "How many children are in a team? Tap one. Then tap the check mark.",
+  "mix.share-7.why": "44 − 12 = 32, then 32 ÷ 4 = 8.",
+  "mix.then-1": "How many cards has one player now? Tap one. Then tap the check mark.",
+  "mix.then-1.why": "63 ÷ 7 = 9, then 9 + 5 = 14.",
+  "mix.then-2": "How many beads are on one string now? Tap one. Then tap the check mark.",
+  "mix.then-2.why": "30 ÷ 6 = 5, then 5 + 3 = 8.",
+  "mix.then-3": "How many cards has one player now? Tap one. Then tap the check mark.",
+  "mix.then-3.why": "40 ÷ 8 = 5, then 5 + 9 = 14.",
+  "mix.then-4": "How many beads are on one string now? Tap one. Then tap the check mark.",
+  "mix.then-4.why": "36 ÷ 4 = 9, then 9 + 7 = 16.",
+  "mix.then-5": "How many cards has one player now? Tap one. Then tap the check mark.",
+  "mix.then-5.why": "27 ÷ 3 = 9, then 9 + 3 = 12.",
+  "mix.then-6": "How many beads are on one string now? Tap one. Then tap the check mark.",
+  "mix.then-6.why": "24 ÷ 3 = 8, then 8 + 5 = 13.",
+  "mix.then-7": "How many cards has one player now? Tap one. Then tap the check mark.",
+  "mix.then-7.why": "45 ÷ 5 = 9, then 9 + 2 = 11.",
+  "first": "What must you find out first? Tap one. Then tap the check mark.",
+  "first.mul": "You need the number in all the equal groups before the next step.",
+  "first.div": "You need one share, or the number of groups, before the next step.",
+  "first.pm": "The amount changes, or two amounts come together, before anything is shared."
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "topic": "multiplication-facts-within-100",
+ "understand": {
+  "range": "the facts from 1 × 1 to 10 × 10",
+  "gap": "a fact works in every direction: 7 × ? = 56",
+  "inside": "most facts are used inside a longer task: multiply first, then add or take away",
+  "many": "one product can belong to several facts"
+ },
+ "can": {
+  "any-gap": {
+   "claim": "produce",
+   "does": "finds whichever number is missing"
+  },
+  "inside": {
+   "claim": "transfer",
+   "does": "uses a fact inside a longer sum"
+  },
+  "hunt": {
+   "claim": "explain",
+   "does": "finds all facts for one product and knows that none is missing"
+  },
+  "stand": {
+   "claim": "transfer",
+   "does": "uses facts for prices, and checks the total"
+  }
+ },
+ "errors": {
+  "uses-the-sign-it-sees": {
+   "looks": "multiplies the two numbers in sight, so ? × 6 = 24 gives 144",
+   "suggests": "may do the sign without asking what is missing",
+   "next": "read it aloud: how many sixes make 24?"
+  },
+  "one-off": {
+   "looks": "one too many or too few",
+   "suggests": "may be a slip in the count",
+   "next": "put the number in and work it out again"
+  },
+  "adds-instead": {
+   "looks": "gives the sum of the two numbers, so 3 × 6 is 9",
+   "suggests": "may add the numbers in sight",
+   "next": "draw 3 rows with 6 dots in each; is that 9 dots?"
+  },
+  "one-group-off": {
+   "looks": "one group too many or too few, so 3 × 8 is 32 or 16",
+   "suggests": "may lose track of the groups while counting on",
+   "next": "write the total so far after each group, then count the groups"
+  },
+  "adds-or-takes-first": {
+   "looks": "does the + or − first, so 4 × 6 + 3 is 36",
+   "suggests": "may pass over the × that comes first",
+   "next": "say it as bags: 4 bags of 6, and 3 loose ones"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whatever-is-missing",
+   "can": "any-gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "calc",
+   "params": {
+    "op": "×",
+    "a": [
+     2,
+     10
+    ],
+    "b": [
+     2,
+     10
+    ],
+    "empty": "any"
+   },
+   "items": 8
+  },
+  {
+   "id": "a-fact-inside-a-longer-sum",
+   "can": "inside",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "expr",
+   "params": {
+    "kinds": [
+     "a×b+c",
+     "a×b−c"
+    ],
+    "nums": [
+     2,
+     9
+    ],
+    "max": 100
+   },
+   "items": 8
+  },
+  {
+   "id": "all-the-facts-for-one-number",
+   "can": "hunt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": 24,
+      "ans": "3 × 8, 4 × 6",
+      "big": "1 × 24, 2 × 12"
+     },
+     {
+      "n": 36,
+      "ans": "4 × 9, 6 × 6",
+      "big": "1 × 36, 2 × 18, 3 × 12"
+     },
+     {
+      "n": 12,
+      "ans": "2 × 6, 3 × 4",
+      "big": "1 × 12"
+     },
+     {
+      "n": 18,
+      "ans": "2 × 9, 3 × 6",
+      "big": "1 × 18"
+     },
+     {
+      "n": 40,
+      "ans": "4 × 10, 5 × 8",
+      "big": "1 × 40, 2 × 20"
+     },
+     {
+      "n": 16,
+      "ans": "2 × 8, 4 × 4",
+      "big": "1 × 16"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "write {n} in the middle of the paper",
+   "ask": "say: find every × fact that makes this number, with numbers from 1 to 10 | ask: how do you know that none is missing? | answer: {ans}, and each one turned round | with larger numbers there is also: {big}",
+   "watch": [
+    {
+     "see": "tries 1, 2, 3 and so on in order",
+     "means": "may have a way that misses nothing",
+     "next": "ask: when can you stop trying?"
+    },
+    {
+     "see": "finds one or two and says done",
+     "means": "may go by memory only",
+     "next": "ask: did you try 3? 4?"
+    },
+    {
+     "see": "names a fact with a number over 10",
+     "means": "right, though outside this table",
+     "next": "write it down in another corner"
+    },
+    {
+     "see": "writes a fact and the same one turned round",
+     "means": "fine | two ways of saying one fact",
+     "next": "join the twins with a line"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "is-the-bill-right",
+   "can": "stand",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "6 jars of jam at 4 dollars each, and 3 loaves at 7 dollars each",
+      "wrong": 49,
+      "ans": "6 × 4 = 24, 3 × 7 = 21, together 45 dollars",
+      "why": "49 is 4 dollars too much: 7 jars of jam were counted"
+     },
+     {
+      "o": "8 juices at 3 dollars each, and 2 cakes at 9 dollars each",
+      "wrong": 45,
+      "ans": "8 × 3 = 24, 2 × 9 = 18, together 42 dollars",
+      "why": "45 is 3 dollars too much: 9 juices were counted"
+     },
+     {
+      "o": "7 plants at 5 dollars each, and 4 pots at 6 dollars each",
+      "wrong": 64,
+      "ans": "7 × 5 = 35, 4 × 6 = 24, together 59 dollars",
+      "why": "64 is 5 dollars too much: 8 plants were counted"
+     },
+     {
+      "o": "9 cards at 2 dollars each, and 6 books at 8 dollars each",
+      "wrong": 68,
+      "ans": "9 × 2 = 18, 6 × 8 = 48, together 66 dollars",
+      "why": "68 is 2 dollars too much: 10 cards were counted"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "say and write: {o}",
+   "ask": "say: this is pretend: you are at the stand and the seller says {wrong} dollars | ask: is that right? work it out | then: what may have happened? what do you say to the seller? | answer: {ans} | {why}",
+   "watch": [
+    {
+     "see": "works out both parts, adds them and finds the slip",
+     "means": "may use facts inside a longer task",
+     "next": "change places: your child is the seller and may slip on purpose"
+    },
+    {
+     "see": "works out one part and stops",
+     "means": "may forget the second thing",
+     "next": "read the order again; put a mark on each part"
+    },
+    {
+     "see": "adds all four numbers",
+     "means": "may take the price for an amount to add",
+     "next": "draw one of the things with its price, then all of them"
+    },
+    {
+     "see": "agrees with the seller",
+     "means": "may not check when someone sounds sure",
+     "next": "say: anybody can slip, sellers too"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "ways to find a forgotten fact": "the pages for 3s to 9s",
+  "the order of steps with all signs": "order-of-operations-intro",
+  "story problems on the screen": "the word problem pages"
+ },
+ "sources": [
+  "https://www.miragenews.com/research-highlights-multiplication-learning-1476080/",
+  "https://im.kendallhunt.com/K5/teachers/grade-3/unit-4/lesson-9/lesson.html"
+ ]
+}

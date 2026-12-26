@@ -1,0 +1,208 @@
+{
+ "title": "Puzzles and paradoxes",
+ "intro": "Your child is learning about tales in which each step looks right and the end cannot be right. Some hide a slip and can be solved, and some are still open.",
+ "errors": {
+  "believes-the-sentence": {
+   "means": "Most sentences one reads are true, so your child may take it at its word.",
+   "next": "Say, \"Test it. Count, or look at the letters.\""
+  },
+  "doubts-the-sentence": {
+   "means": "Your child may have miscounted, or may expect a trick.",
+   "next": "Put a finger on each word and count again."
+  },
+  "stops-halfway": {
+   "means": "The first step went well, so it may seem to fit.",
+   "next": "Say, \"Call card A true and follow it all the way back to A.\" Ask, \"What is A now?\""
+  },
+  "false-means-no-way": {
+   "means": "The word false may sound like trouble.",
+   "next": "Ask, \"May a card be false?\" Then try it."
+  }
+ },
+ "lines": {
+  "self": "This sentence speaks about itself. Is it true? Tap one. Then tap the check mark.",
+  "self.t": "Test it. What it says about itself is so.",
+  "self.f": "Test it. What it says about itself is not so.",
+  "self.r1": "Count: this, sentence, has, five, words. That makes five.",
+  "self.r6": "It has seven words, and seven is more than five.",
+  "self.r7": "The last word is indeed blue.",
+  "self.r8": "Count two words in. The second word is second.",
+  "self.r9": "Look at its end. There is a small dot.",
+  "self.r10": "The comma stands before the word as.",
+  "self.r11": "Dog is the third word.",
+  "self.r12": "The number stands at the end.",
+  "self.r13": "Sandwich has eight letters, and no other word has.",
+  "self.r14": "You are reading it in English.",
+  "self.r15": "Elephant has eight letters, and no other word has as many.",
+  "self.r16": "The first letter is a T.",
+  "self.r17": "Here stands at place three and at place five.",
+  "self.r23": "It has seven words, and seven is not fewer than five.",
+  "self.r24": "The last word is green.",
+  "self.r25": "The third word is \"word\".",
+  "self.r26": "The letter z stands there by itself.",
+  "self.r27": "It ends with a period.",
+  "self.r28": "There is a comma before the word as.",
+  "self.r29": "It says that dog is not there, and there it is: the third word.",
+  "self.r30": "Count the letters. The word \"every\" has five, and the word \"has\" has three.",
+  "self.r31": "It is written in English.",
+  "self.r32": "Longest is itself a longer word than cat.",
+  "self.r33": "It begins with a T.",
+  "self.r34": "Count again. Blue is there only twice.",
+  "ring": "Can you mark every card true or false so that it all fits? Tap one. Then tap the check mark.",
+  "ring.y": "Try it. There is a way to mark them.",
+  "ring.n": "Whichever way you begin, a card comes back turned around.",
+  "self.r2": "Count the words. It has seven.",
+  "self.r3": "Count the words. It has eight.",
+  "self.r4": "Count the words. It has nine.",
+  "self.r5": "Count the words. It has four.",
+  "self.r18": "Count the words. It has five.",
+  "self.r19": "Count the words. It has eight.",
+  "self.r20": "Count the words. It has nine.",
+  "self.r21": "Count the words. It has seven.",
+  "self.r22": "Count the words. It has five.",
+  "ring.r1": "One way that fits: A true. There is a second way, too.",
+  "ring.r2": "One way that fits: A true, B true. There is a second way, too.",
+  "ring.r3": "One way that fits: A false, B true. There is a second way, too.",
+  "ring.r4": "One way that fits: A false, B false, C true. There is a second way, too.",
+  "ring.r7": "One way that fits: A true, B true, C true. There is a second way, too.",
+  "ring.r10": "One way that fits: A true, B false.",
+  "ring.r11": "One way that fits: A true, B true.",
+  "ring.r12": "One way that fits: A false, B true.",
+  "ring.r13": "One way that fits: A false, B false.",
+  "ring.r14": "One way that fits: A false, B true, C false.",
+  "ring.r15": "One way that fits: A true, B true, C false.",
+  "ring.r16": "One way that fits: A false, B true, C true.",
+  "ring.r17": "Start at card A. Call A true, and it comes back false. Call A false, and it comes back true.",
+  "ring.r18": "Start at card A. Call A true, and it comes back false. Call A false, and it comes back true.",
+  "ring.r19": "Start at card A. Call A true, and it comes back false. Call A false, and it comes back true.",
+  "ring.r20": "Start at card A. Call A true, and it comes back false. Call A false, and it comes back true.",
+  "ring.r21": "Start at card A. Call A true, and it comes back false. Call A false, and it comes back true.",
+  "ring.r24": "Start at card B. Call B true, and it comes back false. Call B false, and it comes back true.",
+  "ring.r26": "Start at card B. Call B true, and it comes back false. Call B false, and it comes back true.",
+  "ring.r28": "Start at card B. Call B true, and it comes back false. Call B false, and it comes back true.",
+  "ring.r29": "Start at card B. Call B true, and it comes back false. Call B false, and it comes back true.",
+  "ring.r30": "Start at card A. Call A true, and it comes back false. Call A false, and it comes back true.",
+  "ring.r31": "Start at card A. Call A true, and it comes back false. Call A false, and it comes back true."
+ },
+ "tasks": {
+  "a-sentence-about-itself": {
+   "title": "About itself",
+   "about": "This checks whether your child can test a sentence that speaks about itself."
+  },
+  "do-the-cards-fit": {
+   "title": "Do the cards fit?",
+   "about": "This checks whether your child can follow cards that speak about each other."
+  },
+  "the-runner-and-the-turtle": {
+   "title": "Runner and turtle",
+   "materials": "A long paper strip numbered 0 to 25, two buttons or bits of paper, and another strip to fold.",
+   "setup": "The turtle starts at {head} and the runner at 0. Each second the runner makes {fast} steps and the turtle makes {slow}.",
+   "say": "Tell Zeno’s old puzzle. {gap}. So the runner seems never to catch up. Ask, \"Where could the slip be?\" Move both, second by second, and write it down. {table}. Ask, \"When are they level?\" It is {meet}. So the end is wrong. Fold the other strip in half and put one half down. Halve the rest, and go on. Ask, \"How many pieces could there be? How long are they together?\" No end, and never longer than the strip. Say, \"Each gap takes less time, and all fit into a short time. Thinkers still discuss how best to put this.\"",
+   "watch": [
+    {
+     "see": "Says, \"He does catch him, so what is wrong with the story?\"",
+     "means": "Your child has seen what a paradox is.",
+     "next": "Ask, \"Which sentence of the story sounds right and leads us wrong?\""
+    },
+    {
+     "see": "Says, \"The runner just jumps over.\"",
+     "means": "Your child knows how it ends.",
+     "next": "Say, \"Right. But Zeno says that he must come through every gap.\" Ask, \"Do endlessly many gaps need endless time?\""
+    },
+    {
+     "see": "Folds until it no longer works.",
+     "means": "Paper has a limit.",
+     "next": "Say, \"In thought we can go on.\" Ask, \"What would the next piece be?\""
+    },
+    {
+     "see": "Mixes up the steps.",
+     "means": "Two movers at once are hard.",
+     "next": "Move only the runner first, then the turtle, second by second."
+    }
+   ],
+   "safety": "Keep small buttons away from a child under 3 or one who mouths things. Bits of paper do as well.",
+   "values": {
+    "after 0: runner 0, turtle 9; after 1: runner 10, turtle 10; after 2: runner 20, turtle 11": "After 0: runner 0, turtle 9. After 1: runner 10, turtle 10. After 2: runner 20, turtle 11",
+    "the first gap is 9 steps; when the runner has closed it, the turtle is a little ahead: a new, smaller gap; and so on without end": "The first gap is 9 steps. When the runner has closed it, the turtle is a little ahead: a new, smaller gap. And so on without end",
+    "after 0: runner 0, turtle 8; after 1: runner 5, turtle 9; after 2: runner 10, turtle 10; after 3: runner 15, turtle 11": "After 0: runner 0, turtle 8. After 1: runner 5, turtle 9. After 2: runner 10, turtle 10. After 3: runner 15, turtle 11",
+    "the first gap is 8 steps; when the runner has closed it, the turtle is a little ahead: a new, smaller gap; and so on without end": "The first gap is 8 steps. When the runner has closed it, the turtle is a little ahead: a new, smaller gap. And so on without end",
+    "after 0: runner 0, turtle 12; after 1: runner 4, turtle 13; after 2: runner 8, turtle 14; after 3: runner 12, turtle 15; after 4: runner 16, turtle 16; after 5: runner 20, turtle 17": "After 0: runner 0, turtle 12. After 1: runner 4, turtle 13. After 2: runner 8, turtle 14. After 3: runner 12, turtle 15. After 4: runner 16, turtle 16. After 5: runner 20, turtle 17",
+    "the first gap is 12 steps; when the runner has closed it, the turtle is a little ahead: a new, smaller gap; and so on without end": "The first gap is 12 steps. When the runner has closed it, the turtle is a little ahead: a new, smaller gap. And so on without end",
+    "after 0: runner 0, turtle 10; after 1: runner 3, turtle 11; after 2: runner 6, turtle 12; after 3: runner 9, turtle 13; after 4: runner 12, turtle 14; after 5: runner 15, turtle 15; after 6: runner 18, turtle 16": "After 0: runner 0, turtle 10. After 1: runner 3, turtle 11. After 2: runner 6, turtle 12. After 3: runner 9, turtle 13. After 4: runner 12, turtle 14. After 5: runner 15, turtle 15. After 6: runner 18, turtle 16",
+    "the first gap is 10 steps; when the runner has closed it, the turtle is a little ahead: a new, smaller gap; and so on without end": "The first gap is 10 steps. When the runner has closed it, the turtle is a little ahead: a new, smaller gap. And so on without end"
+   }
+  },
+  "find-the-slip": {
+   "title": "Find the slip",
+   "materials": "Paper and a pencil. For sums, ten small coins or paper dots.",
+   "setup": "Read this aloud slowly, twice: \"{tale}\"",
+   "say": "Ask, \"What is odd about the end?\" Go through it step by step, and each of you checks what is surely right. Ask, \"Which step is shaky?\" A hint, if wanted: {hint} Our view: {answer}. The kind of trouble: {kind}. Ask, \"Did we solve it, or only find where it is hard?\" Then your child tells it to somebody else, with a straight face.",
+   "watch": [
+    {
+     "see": "Points at one step.",
+     "means": "Your child does not take or leave the whole thing.",
+     "next": "Ask, \"How would one have to say it so that it is right?\""
+    },
+    {
+     "see": "Says, \"That is just silly.\"",
+     "means": "The end is silly, yes.",
+     "next": "Say, \"Exactly. So one step must be wrong. Which one?\""
+    },
+    {
+     "see": "Is annoyed at having been fooled.",
+     "means": "Such tales are made to fool people.",
+     "next": "Say, \"They have fooled very many people. That is their job.\""
+    },
+    {
+     "see": "Finds another slip than ours.",
+     "means": "Your child may be right.",
+     "next": "Test it. Mend that step and see whether the odd end is gone."
+    }
+   ],
+   "safety": "Keep coins and dots away from a child under 3 or one who mouths things.",
+   "values": {
+    "what does: no cat, mean the first time, and what the second time?": "What does \"no cat\" mean the first time, and what the second time?",
+    "who has the 27 dollars now?": "Who has the 27 dollars now?",
+    "if it is a rule, what must it have?": "If it is a rule, what must it have?",
+    "at which grain would you say: now it is no heap any more?": "At which grain would you say: now it is no heap any more?",
+    "solved: the first time it means: there is no such cat; the second time it is used as if: no cat, were an animal with eight tails": "Solved. The first time, \"no cat\" means there is no such cat. The second time it is used as if \"no cat\" were an animal with eight tails",
+    "solved: nothing is missing; of the 27 dollars 25 are with the owner and 2 with the helper; the 2 are already in the 27; add the 3 that the friends got back, and it is 30": "Solved. Nothing is missing. Of the 27 dollars, 25 are with the owner and 2 with the helper. The 2 are already in the 27. Add the 3 that the friends got back, and it is 30",
+    "solved: if it were true, it would itself need an exception, a rule with no exception, and then it would be false; so it cannot be true; it is simply false": "Solved. If it were true, it would need an exception itself, which is a rule with no exception. Then it would be false. So it cannot be true. It is simply false",
+    "open: the end is wrong, but thinkers differ about which step to blame; the word heap has no sharp edge": "Open. The end is wrong, but thinkers differ about which step to blame. The word heap has no sharp edge"
+   }
+  },
+  "make-one-that-goes-round": {
+   "title": "Make your own",
+   "materials": "Slips of paper and a pencil.",
+   "setup": "The task: make {task}.",
+   "say": "Your child tries first. Only then show one that works: {one} Test it. {test} Ask, \"What makes it go wrong? What does it speak about?\" Change one word so that it works like any other sentence. Show it to somebody and let them think before you say anything.",
+   "watch": [
+    {
+     "see": "Tests it all the way round.",
+     "means": "Your child does not stop after the first step.",
+     "next": "Ask, \"Can you make one with three cards?\""
+    },
+    {
+     "see": "Makes one that is simply false.",
+     "means": "False is not yet a paradox.",
+     "next": "Say, \"Call it false.\" Ask, \"Does that settle it?\" Then it is no paradox."
+    },
+    {
+     "see": "Gets dizzy.",
+     "means": "So do others.",
+     "next": "Write true or false on slips and lay them on the cards."
+    }
+   ],
+   "values": {
+    "front: the back is true; back: the front is false": "Front: \"The back is true.\" Back: \"The front is false.\"",
+    "do not read this sign": "\"Do not read this sign.\"",
+    "will your answer to this question be no?": "\"Will your answer to this question be no?\"",
+    "this sentence has five words; now add: only": "\"This sentence has five words.\" Now add the word only.",
+    "call the front true and follow it round": "Call the front true and follow it round.",
+    "try to do what it says": "Try to do what it says.",
+    "say yes, and say no; does either one come true?": "Say yes, and say no. Does either one come true?",
+    "count both times": "Count both times."
+   }
+  }
+ }
+}

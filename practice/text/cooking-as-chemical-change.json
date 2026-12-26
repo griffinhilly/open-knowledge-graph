@@ -1,0 +1,238 @@
+{
+ "title": "Cooking and chemical change",
+ "intro": "Your child is learning that cooking often makes new substances, while melting, boiling, warming, cutting and stirring keep the substances as they are. A grown-up does the heat. A substance is one kind of stuff.",
+ "errors": {
+  "misses-the-new-stuff": {
+   "means": "Your child may be looking at the shape and not at smell, color and firmness.",
+   "next": "Ask, \"Would it be the old food again when it is cold?\""
+  },
+  "every-heat-is-chemical": {
+   "means": "Heat is there each time, so your child may call every warm thing new stuff.",
+   "next": "Think of butter: melted, and firm again in the cold."
+  },
+  "misses-the-same-stuff": {
+   "means": "Cut, melted or streaky food looks different to your child.",
+   "next": "Ask, \"What is it made of now?\""
+  },
+  "thinks-cooling-undoes-it": {
+   "means": "Cooling works for ice and butter, so your child may expect it to work here.",
+   "next": "Ask, \"What does a cake look like the next day?\""
+  },
+  "one-clue-is-proof": {
+   "means": "Your child may have learned a list of signs.",
+   "next": "Ask, \"Could it look or smell so without new stuff?\""
+  },
+  "thinks-it-is-destroyed": {
+   "means": "Steam and gas are easy to forget.",
+   "next": "Ask, \"What went into the air?\""
+  },
+  "tastes-raw-food": {
+   "means": "Many people taste raw dough, so your child may think it is fine.",
+   "next": "Say, \"Raw flour and raw egg can carry germs. Wait for the baked one.\""
+  },
+  "touches-heat": {
+   "means": "Your child may want to help.",
+   "next": "Say, \"A grown-up does the heat. You ask, keep away and shout.\""
+  },
+  "does-not-use-the-text": {
+   "means": "Your child may be guessing.",
+   "next": "Read it again and ask your child to tell it in their own words."
+  }
+ },
+ "tasks": {
+  "new-in-the-kitchen": {
+   "title": "Something new in the kitchen?",
+   "about": "This checks whether your child can tell new stuff from the same stuff in the kitchen."
+  },
+  "ask-the-kitchen": {
+   "title": "Ask the kitchen",
+   "about": "This checks whether your child can explain what the heat did and why it does not go back."
+  },
+  "two-pictures-of-one-food": {
+   "title": "Two pictures of food",
+   "materials": "Two photos or drawings of {food}, and paper.",
+   "setup": "Cover the second picture.",
+   "say": "Ask, \"What will this food look like after the change? Say it before you see it.\" Show it. Your child writes all that is different. Clues to look for: {clues}. Ask, \"Is it a new substance, or the same stuff in a new shape?\" Answer: {kind}. Ask, \"What else could make it look so?\" One thought: {no}.",
+   "watch": [
+    {
+     "see": "Asks whether it goes back when it is cold.",
+     "means": "That is a good test.",
+     "next": "Ask, \"Is there something that does not go back and is still the same stuff?\" Cut paper is one."
+    },
+    {
+     "see": "Says new stuff because it was hot.",
+     "means": "Heat is not the test.",
+     "next": "Lay the butter pictures beside the toast pictures."
+    },
+    {
+     "see": "Says it is the same because it is still food, or still bread.",
+     "means": "Your child is using the name and not the stuff.",
+     "next": "Ask, \"Does toast smell and break like bread?\""
+    },
+    {
+     "see": "Finds a clue that is not listed.",
+     "means": "Your child looks closely.",
+     "next": "Write it down, and look for it on another food."
+    }
+   ],
+   "safety": "Pictures only. A grown-up does all the heat: stove, oven, toaster, hot pans. Children stay 3 feet (1 meter) from the stove. Nobody tastes raw dough, batter, egg or meat: they can carry germs."
+  },
+  "ask-a-cook": {
+   "title": "Ask a cook",
+   "materials": "Paper with two columns: same stuff and new stuff.",
+   "setup": "Choose somebody who cooks, at home or on the phone. The dish is {dish}.",
+   "say": "Your child asks, \"What do you do, step by step? What do you see, smell and hear at each step?\" Your child writes each step in one of the two columns, at least two in each. Then they ask, \"How do you know when it is done?\" Last, your child explains one step of each kind to the cook.",
+   "watch": [
+    {
+     "see": "Puts cutting, mixing and melting on one side and browning on the other.",
+     "means": "Your child is using the stuff, not the heat.",
+     "next": "Ask, \"Which step could you take back?\""
+    },
+    {
+     "see": "Is not sure about a step.",
+     "means": "Often that is right: some steps do both.",
+     "next": "Write it in the middle and say what would settle it."
+    },
+    {
+     "see": "Puts every hot step under new stuff.",
+     "means": "Heat hides the difference.",
+     "next": "Ask, \"What about the water that boils?\""
+    },
+    {
+     "see": "Asks only for the recipe.",
+     "means": "That is the easy half.",
+     "next": "Say, \"Ask what it smells like, and when that smell starts.\""
+    }
+   ],
+   "safety": "A grown-up does all the heat: stove, oven, toaster, hot pans. Children stay 3 feet (1 meter) from the stove. Nobody tastes raw dough, batter, egg or meat: they can carry germs. Your child asks and writes, at the table or on the phone, not at the stove. Burn: Get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in."
+  },
+  "mend-the-kitchen-report": {
+   "title": "Mend the kitchen report",
+   "materials": "Paper and pencil.",
+   "setup": "Write down what a made-up kitchen helper reported: \"{wrong}\"",
+   "say": "\"Something in this is right and something is not. Mark both and write a better report.\" One answer: {good}. Ask, \"How could you show the helper, with something seen or smelled?\" Then your child writes a wrong report for you to mend.",
+   "watch": [
+    {
+     "see": "Keeps the part that is right.",
+     "means": "Your child reads with care.",
+     "next": "Ask, \"Which word made it wrong?\""
+    },
+    {
+     "see": "Says only that it is wrong.",
+     "means": "Your child knows it but has no reason yet.",
+     "next": "Ask, \"What would you see if the helper were right?\""
+    },
+    {
+     "see": "Names a test, such as warming the cake again.",
+     "means": "Your child is thinking like a scientist.",
+     "next": "Ask, \"What would come out, by each idea?\""
+    },
+    {
+     "see": "Agrees with the helper.",
+     "means": "The reports sound sensible.",
+     "next": "Compare with something you both know. Ask, \"Does dry bread on the shelf turn brown?\""
+    }
+   ],
+   "safety": "Words only. A grown-up does all the heat: stove, oven, toaster, hot pans. Children stay 3 feet (1 meter) from the stove. Nobody tastes raw dough, batter, egg or meat: they can carry germs."
+  }
+ },
+ "lines": {
+  "cook": "Is there a new substance in the food now, or is it the same stuff as before? Tap one. Then tap the check mark.",
+  "cook.n": "Something is there that was not there before. Cooling does not bring the old food back.",
+  "cook.s": "Only its size, its warmth or its shape changed. Each substance in it is what it was.",
+  "cook.r1": "Heat made brown substances with a new smell. Cold toast stays toast.",
+  "cook.r2": "Its proteins joined into a firm net that does not come apart.",
+  "cook.r3": "Melted sugar would still be sugar. Brown means that it broke up into new substances.",
+  "cook.r4": "Browning makes new substances with a new taste.",
+  "cook.r5": "The sugar in the crust burned to something black that is not sugar.",
+  "cook.r6": "The gas was not in the bowl before. It lifts the cake.",
+  "cook.r7": "Proteins and sugars in the meat made new brown substances.",
+  "cook.r8": "Tiny living things turned its sugar into an acid, with hardly any heat.",
+  "cook.r9": "The sugar is used up and a gas is there.",
+  "cook.r10": "The cut flesh reacted with oxygen from the air. No heat was needed.",
+  "cook.r11": "Roasting makes hundreds of new substances with a new smell.",
+  "cook.r12": "Golden brown means new substances. They were not in the dough.",
+  "cook.r13": "The black is mostly carbon, and gases went off.",
+  "cook.r14": "Melting alone keeps it cheese. The brown spots are new.",
+  "cook.r15": "Gas forms, egg and flour set, and the crust browns.",
+  "cook.r16": "The brown and the smell come from new substances.",
+  "cook.r17": "The acid changed the proteins without heat. It does not kill germs as cooking does.",
+  "cook.r18": "It is butter as a liquid. In the cold it sets again.",
+  "cook.r19": "It is still chocolate and gets hard again.",
+  "cook.r20": "Steam is water too.",
+  "cook.r21": "It is the same soup, only warmer.",
+  "cook.r22": "You taste it, so it is still there.",
+  "cook.r23": "Small bits of carrot are carrot.",
+  "cook.r24": "It melts back into juice.",
+  "cook.r25": "The brown came with the cocoa: the two are only mixed.",
+  "cook.r26": "Warm it, and it is liquid oil again.",
+  "cook.r27": "Frozen again it is icy, yet it is made of the same substances.",
+  "cook.r28": "The water only flew off.",
+  "cook.r29": "A mixture: each grain is what it was.",
+  "cook.r30": "A new color, but only mixed in. Color alone proves nothing.",
+  "cook.r31": "The brown is the gravy: it only lies on the rice.",
+  "cook.r32": "It gets thick again in the cold.",
+  "cook.r33": "The water in them is ice. It melts again.",
+  "cook.r34": "Its sugar only made crystals. It went back.",
+  "why.q1": "What is it now? Tap one. Then tap the check mark.",
+  "why.q1.why": "Cooling takes heat out, but the new substances stay.",
+  "why.q2": "What is in the pan now? Tap one. Then tap the check mark.",
+  "why.q2.why": "Melting goes both ways. Butter is butter.",
+  "why.q3": "What is the brown? Tap one. Then tap the check mark.",
+  "why.q3.why": "Sugars and proteins in the bread react with each other when it is hot and dry enough.",
+  "why.q4": "What mostly left the bread? Tap one. Then tap the check mark.",
+  "why.q4.why": "The heat dried the bread, and brown substances formed in the dry outside.",
+  "why.q5": "Why? Tap one. Then tap the check mark.",
+  "why.q5.why": "Boiling water stays near 212°F. Browning goes fast only on a dry outside, near 300°F.",
+  "why.q6": "When did a new substance form? Tap one. Then tap the check mark.",
+  "why.q6.why": "Clear, melted sugar was still sugar. The color and the smell came with new substances.",
+  "why.q7": "How does the cake come out? Tap one. Then tap the check mark.",
+  "why.q7.why": "Baking powder makes the gas that lifts the batter.",
+  "why.q8": "What made them? Tap one. Then tap the check mark.",
+  "why.q8.why": "Yeast turns sugar into gas, the dough stretches, and the oven sets it.",
+  "why.q9": "What makes the egg firm? Tap one. Then tap the check mark.",
+  "why.q9.why": "The long proteins unfold and hold on to each other.",
+  "why.q10": "May you taste a little? Tap one. Then tap the check mark.",
+  "why.q10.why": "Raw flour and raw egg can make you ill. Baked cookies are for tasting.",
+  "why.q11": "Where did a new substance form? Tap one. Then tap the check mark.",
+  "why.q11.why": "Warm soup is soup. The black crust is something new.",
+  "why.q12": "What does your nose tell you? Tap one. Then tap the check mark.",
+  "why.q12.why": "A new smell is a clue that something new was made.",
+  "why.q13": "Is that smell a sign of new stuff? Tap one. Then tap the check mark.",
+  "why.q13.why": "A clue is not a proof. Grinding opens the grains and lets out the smell that was there.",
+  "why.q14": "What does the color tell you? Tap one. Then tap the check mark.",
+  "why.q14.why": "Nobody put pink in. A color that comes by itself is a good clue.",
+  "why.q15": "Did a new substance form? Tap one. Then tap the check mark.",
+  "why.q15.why": "Here somebody put the color in. Both colors are still there.",
+  "why.q16": "What makes the grain burst? Tap one. Then tap the check mark.",
+  "why.q16.why": "Steam needs far more room than water. The soft inside puffs up and sets.",
+  "why.q17": "Is it still chocolate? Tap one. Then tap the check mark.",
+  "why.q17.why": "The white is cocoa butter that came to the outside.",
+  "why.q18": "Does the brown tell that it is cooked through? Tap one. Then tap the check mark.",
+  "why.q18.why": "Browning happens on the outside only. A grown-up measures the middle.",
+  "why.q19": "What did it take in? Tap one. Then tap the check mark.",
+  "why.q19.why": "The starch in the grains swells with water and stays soft.",
+  "why.q20": "What will she find? Tap one. Then tap the check mark.",
+  "why.q20.why": "Cooling does not take the new substances apart.",
+  "why.q21": "What is left in the pot? Tap one. Then tap the check mark.",
+  "why.q21.why": "The water left as steam. The salt had only been mixed in.",
+  "why.q22": "What are the lumps? Tap one. Then tap the check mark.",
+  "why.q22.why": "The acid makes the proteins clump: that is how some cheese is begun.",
+  "why.q23": "What did the cover keep away? Tap one. Then tap the check mark.",
+  "why.q23.why": "The browning needs oxygen.",
+  "why.q24": "What would come out? Tap one. Then tap the check mark.",
+  "why.q24.why": "The outside burns before the heat gets to the middle.",
+  "why.q25": "What do you do? Tap one. Then tap the check mark.",
+  "why.q25.why": "A grown-up does the heat. Children stay 3 feet away.",
+  "why.q26": "What do you do? Tap one. Then tap the check mark.",
+  "why.q26.why": "Do not fight the fire, and put no water on it. If no grown-up comes at once, everyone leaves and calls 911 from outside.",
+  "why.q27": "What is right? Tap one. Then tap the check mark.",
+  "why.q27.why": "The shape changed, and the stuff did not.",
+  "why.q28": "Why? Tap one. Then tap the check mark.",
+  "why.q28.why": "What left the cake is in the air of the kitchen.",
+  "why.q29": "What is mostly in foam? Tap one. Then tap the check mark.",
+  "why.q29.why": "The whisk beats air in. With raw egg white this is a job for a cook, and not for tasting.",
+  "why.q30": "Which question helps most? Tap one. Then tap the check mark.",
+  "why.q30.why": "Warm soup got hot too. What counts is whether new stuff is there."
+ }
+}

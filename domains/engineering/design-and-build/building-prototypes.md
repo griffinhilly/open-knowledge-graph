@@ -21,10 +21,20 @@ status: validated
 # Building Prototypes
 
 ## Core Idea
-A prototype is a first version of a design built to test whether an idea works. Prototypes do not need to be perfect, pretty, or made from final materials — they just need to be real enough to test. A cardboard model of a phone stand, a tape-and-straw version of a bridge, or a paper cup version of a water filter are all prototypes. The purpose of a prototype is to turn an idea from your head into something you can hold, try, and learn from. Building a quick, rough prototype almost always reveals problems that no amount of planning could have predicted.
+A **prototype** is a first, rough model built to answer a question. Does it fit? Does it hold? Can people use it? It may be of cardboard and tape, and it may look odd. Building it shows you things that thinking does not. If it fails, you have learned what to change.
 
 ## How It's Best Learned
-Give students a simple design challenge and limit both time (20 minutes) and materials (cardboard, tape, straws, paper clips, rubber bands). The constraints force quick, imperfect building — which is the point. After building, have students describe what they learned from making the prototype that they did not know from just thinking about the design. Emphasize that a prototype that fails is still successful if it teaches you something. Show examples of real product prototypes (early iPhone mockups, first airplane models) to normalize rough first versions.
+1. Pick a small job: a stand for a postcard, or a holder for three pencils.
+2. Write one question. Does it hold the card when I blow?
+3. Take cardboard, paper and tape. Set a timer to 15 minutes and build. Ugly is fine.
+4. When it rings, stop and test that one question.
+5. Write two lines. What did it tell me? What does it not tell me?
+6. Change one thing and test again.
+7. Let somebody else use it. Say nothing and watch.
+
+Stuck? Ask yourself: which part answers my question all alone? Build only that.
+
+Use blunt scissors, sitting down. A grown-up cuts thick cardboard.
 
 ## Common Misconceptions
 - A prototype should look like the finished product. (Prototypes are rough, quick, and made from whatever is available. Their job is to test ideas, not to look good.)
@@ -35,11 +45,11 @@ Give students a simple design challenge and limit both time (20 minutes) and mat
 ## Questions
 
 ```yaml
-- question: "What is the main purpose of building a prototype?"
+- question: "What is a prototype mainly for?"
   type: multiple-choice
-  options: ["To create a beautiful final product", "To test whether a design idea actually works", "To show off to classmates", "To use up leftover materials"]
+  options: ["To have something pretty to sell in a shop", "To find out whether an idea really works", "To use up old cardboard and leftover tape", "To show that no more changes are needed"]
   answer: 1
-  explanation: "A prototype exists to test an idea. It converts a design from something imagined into something physical that can be tried, observed, and learned from. Beauty and polish come much later — if at all."
+  explanation: "It is a rough model that answers a question. Looks come later."
 
 - question: "A prototype that breaks during testing is a failure and means the idea should be abandoned."
   type: true-false
@@ -53,10 +63,12 @@ Give students a simple design challenge and limit both time (20 minutes) and mat
 ```
 
 ## Explainer
-You have brainstormed ideas, picked your best one, and made a plan. Now it is time to **build** — but not the final product. You are building a **prototype**: a quick, rough, testable version of your idea. Think of it as a draft, like a first draft of an essay. You would not submit your first draft as the final paper. You write it to see what works, what sounds weird, and what needs to change. A prototype does the same thing for a physical design.
+You have picked your best idea and made a plan. Now it is time to **build**. But you do not build the finished thing yet. You build a **prototype**: a quick, rough model that you can test. Think of the first draft of a story. You write it to see what works and what to change. A prototype does the same for a thing you build.
 
-The most important thing about prototypes is that they do not need to be perfect. In fact, they should not be. If you spend too long making a prototype look beautiful, you will not want to change it when testing reveals problems — and testing almost always reveals problems. The best prototypes are built fast from simple materials: cardboard, tape, paper clips, straws, rubber bands, string, cups. These materials are cheap, easy to cut and reshape, and easy to throw away if the idea does not work.
+A prototype is rough on purpose. If you spend a long time making it pretty, you will not want to change it. You want to change it gladly, because testing almost always shows problems. So build fast, from simple stuff: cardboard, tape, paper clips, straws, rubber bands, string, cups. It is cheap, easy to cut and easy to throw away.
 
-Here is what makes prototyping so valuable: **building reveals things that thinking cannot**. You might plan a paper airplane launcher and think the design is perfect — until you build it and realize the rubber band is not strong enough, or the launching platform tips over because it is too narrow. These are discoveries you can only make by holding a real object in your hands and trying it out. Every problem you discover in a prototype is a problem you can fix before building the real thing.
+Here is what makes first models so useful: **building shows what thinking does not**. You plan a stand for a postcard and think it is perfect. Then you build it. The card slides out, and the stand tips forward because its foot is too short. You could not feel that on paper. Now you know what to change before you build the real one.
 
-Professional engineers build many prototypes, not just one. The first prototype might test whether the basic shape works. The second might test whether it is strong enough. The third might test whether it is easy to use. Each prototype answers a specific question, and each one gets closer to a final design. The Wright brothers built and tested over 200 wing designs before their airplane flew. Your first prototype is the start of a journey, not the end of one.
+Builders make many models, not just one. Each answers one question: does the shape fit? Does it hold? Is it easy to use?
+
+Before their airplane flew in 1903, the Wright brothers tried between 100 and 200 small model wings in a box with wind, in 1901. Then they studied about 30 of the best more closely, and changed only one thing from one wing to the next. So your first model is a start, not an end.

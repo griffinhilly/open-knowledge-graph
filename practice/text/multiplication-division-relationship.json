@@ -1,0 +1,135 @@
+{
+ "title": "Multiplying and dividing undo each other",
+ "intro": "Your child is learning to check a division by multiplying, and to choose between × and ÷ when a unit such as weeks changes into days.",
+ "errors": {
+  "keeps-the-number": {
+   "means": "Your child may not see that the unit changes.",
+   "next": "Ask, \"Is a week as long as a day?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may not be asking which unit is larger.",
+   "next": "Ask, \"Will there be more of them or fewer?\""
+  },
+  "adds-or-takes-instead": {
+   "means": "Your child may be thinking in steps of adding.",
+   "next": "Draw two weeks and count the days."
+  },
+  "does-not-check": {
+   "means": "Your child may be trusting an answer that looks tidy.",
+   "next": "Multiply it back and ask, \"Do you get the first number?\""
+  },
+  "does-not-trust-it": {
+   "means": "Your child may not have multiplied back.",
+   "next": "Multiply it back and ask, \"Do you get the first number?\""
+  },
+  "mixes-too-small-and-too-large": {
+   "means": "Your child may be comparing the wrong two numbers.",
+   "next": "Multiply back and ask, \"Is that more or less than the first number?\""
+  }
+ },
+ "tasks": {
+  "weeks-and-days": {
+   "title": "Weeks and days",
+   "about": "This checks whether your child can choose × or ÷ and work it out."
+  },
+  "check-by-multiplying": {
+   "title": "Check by multiplying",
+   "about": "This checks whether your child can check a division by multiplying."
+  },
+  "apart-and-together": {
+   "title": "Apart and together",
+   "materials": "You need {m} playing cards or paper slips, paper and a pencil.",
+   "setup": "Count out {n} and lay the rest aside.",
+   "say": "Say, \"Deal them into {p} equal piles and write down what you did.\" Then say, \"Put the piles together again and write that down.\" Ask, \"What do you see in the two lines?\" Then lay out {p} piles as before and ask, \"I will put one more on each pile. How many are there altogether now? Which division takes that apart?\" Answer: {n} ÷ {p} = {s}, then {p} × {s} = {n}. With one more on each there are {p} more, so {m}. Then {m} ÷ {p} is one more than {s}.",
+   "watch": [
+    {
+     "see": "Writes two lines with ÷.",
+     "means": "Your child may be describing only the piles.",
+     "next": "Ask, \"Which sign tells that the piles come together?\""
+    },
+    {
+     "see": "Says one more in all, not one more for each pile.",
+     "means": "Your child may be thinking of one pile.",
+     "next": "Put them on and ask, \"How many did I use?\""
+    },
+    {
+     "see": "Says that the second line takes back the first.",
+     "means": "Your child may see how the two hang together.",
+     "next": "Ask, \"Does that work the other way round too, first ×, then ÷?\""
+    }
+   ],
+   "safety": "Small things are a choking risk for a child under 3 or one who mouths things. Count them out and back in."
+  },
+  "which-check-is-better": {
+   "title": "Which check is better?",
+   "materials": "You need paper and a pencil.",
+   "setup": "Write this: {n} ÷ {d} = {w}.",
+   "say": "Say, \"Ana worked this out and wants to be sure. She does the same division again and gets {w} again. Leo works out {d} × {w}.\" Ask, \"What does Leo find? Whose check is better? Why?\" Then ask, \"How can you get the right answer from what Leo found?\" Answer: {d} × {w} = {b}, not {n}. One more {d} is needed, so the answer is {q}. The same slip can happen twice on the same way, and another way shows it.",
+   "watch": [
+    {
+     "see": "Says Ana is sure, since it came out the same twice.",
+     "means": "Your child may take the same result for a proof.",
+     "next": "Ask, \"Could the same slip happen twice?\""
+    },
+    {
+     "see": "Divides anew to find the right answer.",
+     "means": "That is right, but there is a shorter way.",
+     "next": "Ask, \"How far is {b} from {n}? How many times {d} is that?\""
+    },
+    {
+     "see": "Uses the gap to mend the answer.",
+     "means": "Your child may be using × and ÷ together.",
+     "next": "Let your child write a wrong one for you to check."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "check": "Multiply back. Is the answer right? Tap one. Then tap the check mark.",
+  "check.ok": "The answer times the divisor gives the first number.",
+  "check.lo": "Multiplied back it gives less than the first number.",
+  "check.hi": "Multiplied back it gives more than the first number.",
+  "check.80d4": "4 × 20 = 80, the first number.",
+  "check.95d5": "5 × 17 = 85, not 95. 5 × 19 = 95.",
+  "check.60d4": "4 × 17 = 68, not 60. 4 × 15 = 60.",
+  "check.60d5": "5 × 12 = 60, the first number.",
+  "check.70d5": "5 × 13 = 65, not 70. 5 × 14 = 70.",
+  "check.51d3": "3 × 20 = 60, not 51. 3 × 17 = 51.",
+  "check.64d4": "4 × 16 = 64, the first number.",
+  "check.91d7": "7 × 10 = 70, not 91. 7 × 13 = 91.",
+  "check.78d6": "6 × 16 = 96, not 78. 6 × 13 = 78.",
+  "check.72d4": "4 × 18 = 72, the first number.",
+  "check.66d3": "3 × 19 = 57, not 66. 3 × 22 = 66.",
+  "check.33d3": "3 × 13 = 39, not 33. 3 × 11 = 33.",
+  "check.69d3": "3 × 23 = 69, the first number.",
+  "check.84d6": "6 × 11 = 66, not 84. 6 × 14 = 84.",
+  "check.39d3": "3 × 14 = 42, not 39. 3 × 13 = 39.",
+  "check.88d8": "8 × 11 = 88, the first number.",
+  "check.68d4": "4 × 14 = 56, not 68. 4 × 17 = 68.",
+  "check.72d6": "6 × 15 = 90, not 72. 6 × 12 = 72.",
+  "check.98d7": "7 × 14 = 98, the first number.",
+  "check.90d6": "6 × 12 = 72, not 90. 6 × 15 = 90.",
+  "check.75d5": "5 × 18 = 90, not 75. 5 × 15 = 75.",
+  "check.54d3": "3 × 18 = 54, the first number.",
+  "check.55d5": "5 × 8 = 40, not 55. 5 × 11 = 55.",
+  "check.63d3": "3 × 22 = 66, not 63. 3 × 21 = 63.",
+  "check.84d7": "7 × 12 = 84, the first number.",
+  "check.60d3": "3 × 19 = 57, not 60. 3 × 20 = 60.",
+  "check.52d4": "4 × 16 = 64, not 52. 4 × 13 = 52.",
+  "check.96d8": "8 × 12 = 96, the first number.",
+  "check.90d5": "5 × 16 = 80, not 90. 5 × 18 = 90.",
+  "check.65d5": "5 × 14 = 70, not 65. 5 × 13 = 65.",
+  "check.85d5": "5 × 17 = 85, the first number.",
+  "check.76d4": "4 × 18 = 72, not 76. 4 × 19 = 76.",
+  "check.45d3": "3 × 16 = 48, not 45. 3 × 15 = 45.",
+  "check.96d6": "6 × 16 = 96, the first number.",
+  "check.88d4": "4 × 19 = 76, not 88. 4 × 22 = 88.",
+  "check.36d3": "3 × 13 = 39, not 36. 3 × 12 = 36.",
+  "check.80d5": "5 × 16 = 80, the first number.",
+  "check.42d3": "3 × 11 = 33, not 42. 3 × 14 = 42.",
+  "check.48d4": "4 × 13 = 52, not 48. 4 × 12 = 48.",
+  "check.84d4": "4 × 21 = 84, the first number.",
+  "check.66d6": "6 × 9 = 54, not 66. 6 × 11 = 66.",
+  "check.92d4": "4 × 25 = 100, not 92. 4 × 23 = 92."
+ }
+}
