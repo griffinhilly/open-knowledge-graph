@@ -19,7 +19,7 @@ status: validated
 # Measuring Length in Standard Units
 
 ## Core Idea
-Students measure lengths using rulers (inches, centimeters) and meter sticks, reading measurements to the nearest inch or centimeter. Hands-on practice with real objects develops accuracy and understanding of unit size.
+You can measure length with rulers (inches or centimeters) and meter sticks, and read to the nearest inch or centimeter. Practicing on real things helps you measure accurately and get a feel for how big each unit is.
 
 ## How It's Best Learned
 1. Get a wooden or plastic ruler, paper strips, a pencil and blunt scissors. Use the scissors sitting down.

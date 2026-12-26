@@ -1,0 +1,523 @@
+{
+ "topic": "shapes-in-structures",
+ "understand": {
+  "tri": "three bars pinned at their ends can form only one triangle: it cannot lean",
+  "four": "four pinned bars lean over; one bar from corner to corner makes two triangles and stops it",
+  "more": "five or six sides need more than one extra bar",
+  "mid": "a bar straight across the middle of a pinned square does not stop the leaning",
+  "arch": "an arch passes the load along its curve and pushes its feet outward: something must hold the feet",
+  "slab": "a wall or a panel also stops a frame from leaning",
+  "both": "the shape alone does not carry all: a triangle of weak bars still breaks"
+ },
+ "can": {
+  "firm": {
+   "claim": "recognize",
+   "does": "tells which pinned frames lean"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains triangles and arches"
+  },
+  "feet": {
+   "claim": "explain",
+   "does": "shows what the feet of an arch do"
+  },
+  "spy": {
+   "claim": "transfer",
+   "does": "finds what keeps a real thing from leaning"
+  }
+ },
+ "errors": {
+  "trusts-the-look": {
+   "looks": "calls a frame firm that leans",
+   "suggests": "neat shapes look firm",
+   "next": "look for triangles: is every part one?"
+  },
+  "doubts-a-triangle": {
+   "looks": "calls a frame of triangles wobbly",
+   "suggests": "it may look thin or pointed",
+   "next": "ask: can this side get longer?"
+  },
+  "any-bar-helps": {
+   "looks": "thinks that any extra bar stops the leaning",
+   "suggests": "one more part sounds stronger",
+   "next": "lean it in your mind: does the bar get in the way?"
+  },
+  "curve-is-magic": {
+   "looks": "thinks a curve is strong by itself",
+   "suggests": "famous arches look strong",
+   "next": "ask: where do its feet want to go?"
+  },
+  "shape-is-all": {
+   "looks": "thinks a triangle can never break",
+   "suggests": "firm and strong sound alike",
+   "next": "ask: what if the bars were spaghetti?"
+  }
+ },
+ "lines": {
+  "shl": "the bars are pinned so that they can turn at the ends. push from the side: does the frame lean?",
+  "shl.f": "every part of it is a triangle",
+  "shl.l": "there is a part with four or more sides, and nothing cuts that part into triangles",
+  "shl.w3": "the bar leans along with the square: it goes from side to side, not from corner to corner",
+  "shl.w4": "one bar cuts off a triangle, and four sides remain: they lean",
+  "shl.w5": "a doubled side is only thicker; nothing goes from corner to corner",
+  "shl.w6": "the square without the bar still leans",
+  "shw.one": "how many different triangles can you pin from them?",
+  "shw.one.why": "you can flip it over, but its shape is always the same; so it cannot lean",
+  "shw.four": "what changes?",
+  "shw.four.why": "the bars stay as long as they were; the corners open and close, and it leans",
+  "shw.spag": "what happens?",
+  "shw.spag.why": "the triangle keeps its shape until a bar gives way",
+  "shw.feet": "what do the feet do?",
+  "shw.feet.why": "an arch pushes outward at its feet",
+  "shw.hold": "what stops them?",
+  "shw.hold.why": "hills, thick walls or the next arch in the row take the push",
+  "shw.shelf": "what helps most?",
+  "shw.shelf.why": "it makes triangles; a flat panel nailed on the back does the same",
+  "shw.panel": "why does it not lean?",
+  "shw.panel.why": "a stiff board does the job of the slanted bar",
+  "shw.stone": "why did builders make stone bridges as arches?",
+  "shw.stone.why": "the curve turns the load into pressing, and stone is good at that",
+  "shw.two": "where does it go?",
+  "shw.two.why": "only from corner to corner does it make two triangles",
+  "shw.tripod": "why does it stand without rocking, even on a rough floor?",
+  "shw.tripod.why": "with four legs one can hang in the air"
+ },
+ "tasks": [
+  {
+   "id": "lean-or-firm",
+   "can": "firm",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "params": {
+    "ask": "shl",
+    "groups": {
+     "f": "stays firm",
+     "l": "leans over"
+    },
+    "items": [
+     {
+      "t": "a triangle of three equal bars",
+      "g": "f",
+      "e": {
+       "l": "doubts-a-triangle"
+      }
+     },
+     {
+      "t": "a tall, thin triangle",
+      "g": "f",
+      "e": {
+       "l": "doubts-a-triangle"
+      }
+     },
+     {
+      "t": "a square with one bar from corner to corner",
+      "g": "f",
+      "e": {
+       "l": "doubts-a-triangle"
+      }
+     },
+     {
+      "t": "a long rectangle with one bar from corner to corner",
+      "g": "f",
+      "e": {
+       "l": "doubts-a-triangle"
+      }
+     },
+     {
+      "t": "two triangles that share one side",
+      "g": "f",
+      "e": {
+       "l": "doubts-a-triangle"
+      }
+     },
+     {
+      "t": "a square with two bars, corner to corner, both ways",
+      "g": "f",
+      "e": {
+       "l": "doubts-a-triangle"
+      }
+     },
+     {
+      "t": "a five-sided frame, two bars from one corner",
+      "g": "f",
+      "e": {
+       "l": "doubts-a-triangle"
+      }
+     },
+     {
+      "t": "a kite shape with a bar down its middle, tip to tip",
+      "g": "f",
+      "e": {
+       "l": "doubts-a-triangle"
+      }
+     },
+     {
+      "t": "a small triangle inside a big one, pinned to its sides",
+      "g": "f",
+      "e": {
+       "l": "doubts-a-triangle"
+      }
+     },
+     {
+      "t": "four triangles in a row, each sharing a side with the next",
+      "g": "f",
+      "e": {
+       "l": "doubts-a-triangle"
+      }
+     },
+     {
+      "t": "a square of four equal bars",
+      "g": "l",
+      "e": {
+       "f": "trusts-the-look"
+      }
+     },
+     {
+      "t": "a tall, thin rectangle",
+      "g": "l",
+      "e": {
+       "f": "trusts-the-look"
+      }
+     },
+     {
+      "t": "a square with one bar straight across the middle",
+      "g": "l",
+      "e": {
+       "f": "any-bar-helps"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "a kite shape with nothing inside",
+      "g": "l",
+      "e": {
+       "f": "trusts-the-look"
+      }
+     },
+     {
+      "t": "a five-sided frame with nothing inside",
+      "g": "l",
+      "e": {
+       "f": "trusts-the-look"
+      }
+     },
+     {
+      "t": "a five-sided frame with one bar, corner to corner",
+      "g": "l",
+      "e": {
+       "f": "any-bar-helps"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "a six-sided frame, like a honeycomb",
+      "g": "l",
+      "e": {
+       "f": "trusts-the-look"
+      }
+     },
+     {
+      "t": "a square with a small bar added along one side",
+      "g": "l",
+      "e": {
+       "f": "any-bar-helps"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "two squares side by side, one of them with a corner bar",
+      "g": "l",
+      "e": {
+       "f": "any-bar-helps"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "a slanted shape with four equal bars",
+      "g": "l",
+      "e": {
+       "f": "trusts-the-look"
+      }
+     },
+     {
+      "t": "a gate frame with one bar from corner to corner",
+      "g": "f",
+      "e": {
+       "l": "doubts-a-triangle"
+      }
+     },
+     {
+      "t": "a square with bars from its middle to all four corners",
+      "g": "f",
+      "e": {
+       "l": "doubts-a-triangle"
+      }
+     },
+     {
+      "t": "a six-sided frame, three bars from one corner",
+      "g": "f",
+      "e": {
+       "l": "doubts-a-triangle"
+      }
+     },
+     {
+      "t": "a diamond with one bar from tip to tip",
+      "g": "f",
+      "e": {
+       "l": "doubts-a-triangle"
+      }
+     },
+     {
+      "t": "three triangles around one point, sharing sides",
+      "g": "f",
+      "e": {
+       "l": "doubts-a-triangle"
+      }
+     },
+     {
+      "t": "a gate frame with two level bars",
+      "g": "l",
+      "e": {
+       "f": "trusts-the-look"
+      }
+     },
+     {
+      "t": "a six-sided frame with one bar, corner to corner",
+      "g": "l",
+      "e": {
+       "f": "trusts-the-look"
+      }
+     },
+     {
+      "t": "a house shape: a triangle on an open square",
+      "g": "l",
+      "e": {
+       "f": "trusts-the-look"
+      }
+     },
+     {
+      "t": "a ladder: two long bars and four rungs",
+      "g": "l",
+      "e": {
+       "f": "trusts-the-look"
+      }
+     },
+     {
+      "t": "three squares in a row, corner bars in two",
+      "g": "l",
+      "e": {
+       "f": "trusts-the-look"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "why-does-it-hold",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "shw",
+    "items": [
+     {
+      "id": "one",
+      "show": "You have three bars: 3, 4 and 5 inches long.",
+      "a": "Only one",
+      "no": {
+       "As many as you like": "trusts-the-look",
+       "Two, a wide one and a thin one": "doubts-a-triangle"
+      }
+     },
+     {
+      "id": "four",
+      "show": "Four equal bars are pinned to a square. You push at one corner.",
+      "a": "Only the corners, not the bars",
+      "no": {
+       "The bars get longer on one side": "doubts-a-triangle",
+       "Nothing, a square stays a square": "trusts-the-look"
+      }
+     },
+     {
+      "id": "spag",
+      "show": "A triangle is built from dry spaghetti. A brick is put on it.",
+      "a": "It breaks, the bars are too weak",
+      "no": {
+       "It holds, as triangles cannot be broken": "shape-is-all",
+       "It leans over like a square": "doubts-a-triangle"
+      }
+     },
+     {
+      "id": "feet",
+      "show": "A card is bent into an arch on a smooth table. You press on its top.",
+      "a": "They slide apart on the table",
+      "no": {
+       "They pull together": "curve-is-magic",
+       "They lift up": "curve-is-magic"
+      }
+     },
+     {
+      "id": "hold",
+      "show": "The feet of an arch slide apart.",
+      "a": "Something heavy beside each foot",
+      "no": {
+       "A rounder, taller curve": "curve-is-magic",
+       "Paint on its top": "curve-is-magic"
+      }
+     },
+     {
+      "id": "shelf",
+      "show": "A tall shelf without a back leans to the side. It is empty and the wood is thick.",
+      "a": "A bar from corner to corner",
+      "no": {
+       "A bar along the middle, side to side": "any-bar-helps",
+       "Much thicker boards on all sides": "shape-is-all"
+      }
+     },
+     {
+      "id": "panel",
+      "show": "A cabinet has no slanted bars. Its back is one flat board, screwed on all around.",
+      "a": "The board cannot change its shape",
+      "no": {
+       "It leans, as only triangles can help": "trusts-the-look",
+       "The cabinet is too heavy": "shape-is-all"
+      }
+     },
+     {
+      "id": "stone",
+      "show": "Stone breaks easily when bent, but it can be pressed very hard.",
+      "a": "In an arch the stones are pressed",
+      "no": {
+       "An arch makes stones lighter": "curve-is-magic",
+       "In an arch the stones are bent even more": "curve-is-magic"
+      }
+     },
+     {
+      "id": "two",
+      "show": "A square gate sags at the side away from its hinges. One slanted board would help.",
+      "a": "From one corner to the opposite one",
+      "no": {
+       "Straight across the middle": "any-bar-helps",
+       "Along the top edge": "any-bar-helps"
+      }
+     },
+     {
+      "id": "tripod",
+      "show": "A stool has three legs that spread out.",
+      "a": "Three feet always find the floor",
+      "no": {
+       "Three legs are stronger than four": "shape-is-all",
+       "Its seat is round, and round is firm": "curve-is-magic"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "the-feet-of-the-arch",
+   "can": "feet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "hold": "a book lying flat against each foot",
+      "r": "the arch now carries clearly more"
+     },
+     {
+      "hold": "a strip of paper taped from foot to foot under the arch",
+      "r": "the strip gets tight and holds the feet together; it carries more than before"
+     }
+    ]
+   },
+   "materials": "a strip of card, three fingers wide and about 11 inches long | two books that lie flat | erasers or paper pads as the load | tape",
+   "setup": "bend the card into a low arch on a smooth table",
+   "ask": "press lightly with one finger on its top | ask: what do the feet do? they slide outward | now hold them: {hold} | your child lays on the load bit by bit, low above the table, before and after; count | usual result: {r} | ask: on a real bridge, what holds the feet? | look at pictures: hills, thick walls, the next arch",
+   "watch": [
+    {
+     "see": "says: the arch pushes sideways",
+     "means": "has found what is hard to see",
+     "next": "ask: which way does the push go if the next arch stands beside it?"
+    },
+    {
+     "see": "says: the books make it stronger, no more",
+     "means": "sees the result, not yet the reason",
+     "next": "let a finger replace a book: what do you feel?"
+    },
+    {
+     "see": "the load slides off",
+     "means": "a curve has no flat top",
+     "next": "lay a small card on top as a deck"
+    }
+   ],
+   "safety": "light loads only, a hand above the table: no stones, no jars; nobody presses with body weight | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "what-stops-the-leaning",
+   "can": "spy",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "in the kitchen or living room",
+      "ex": "an ironing board, a shelf with a back, a folding chair"
+     },
+     {
+      "place": "at a playground or a bus stop",
+      "ex": "swing frames, a climbing net, the roof"
+     },
+     {
+      "place": "in pictures of cranes, bridges and roofs",
+      "ex": "crane arms, trusses, bridge arches"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you go together: {place}",
+   "ask": "your child finds three things with a frame and draws the lines only | for each: what stops it from leaning sideways? a triangle, a flat panel, an arch, a stiff corner, or nothing? | examples: {ex} | color the triangles | ask: which bar would you take away last?",
+   "watch": [
+    {
+     "see": "finds a panel or a stiff corner that does the job",
+     "means": "knows more than the rule about triangles",
+     "next": "ask: which way uses less stuff?"
+    },
+    {
+     "see": "calls every slanted line a triangle",
+     "means": "the third side may be the floor or missing",
+     "next": "go round it with a finger: three sides?"
+    },
+    {
+     "see": "wants to shake it",
+     "means": "shaking a real shelf or stand can bring it down",
+     "next": "look only; nobody pushes or climbs"
+    }
+   ],
+   "safety": "look, do not shake, push or climb | near streets and playgrounds you stay beside your child | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "paper towers, folded paper, pulled and pressed parts": "in what-makes-a-strong-structure"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Arch",
+  "https://en.wikipedia.org/wiki/Structural_rigidity (summary only)"
+ ]
+}

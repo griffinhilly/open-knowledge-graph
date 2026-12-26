@@ -22,7 +22,7 @@ status: validated
 # Number Recognition: 1–100
 
 ## Core Idea
-Students identify written numerals 1–100 and connect them to quantity and spoken names. This includes recognizing two-digit numerals and understanding which digits compose them (e.g., 47 contains a 4 and a 7).
+You can learn to read the written numbers from 1 to 100, say their names, and know how many each one means. You can also tell which digits make up a two-digit number, so 47 has a 4 and a 7.
 
 ## How It's Best Learned
 1. Read numbers you meet, such as house numbers, pages and prices. Ask, "How do you say it?"

@@ -21,24 +21,32 @@ status: validated
 # Natural vs. Manufactured Materials
 
 ## Core Idea
-Materials come from two sources: nature and manufacturing. Natural materials — wood, stone, cotton, wool, clay, and leather — come directly from plants, animals, or the earth. Manufactured materials — plastic, glass, steel, concrete, and nylon — are made by people by processing raw materials in factories. Each type has advantages: natural materials are often renewable and biodegradable, while manufactured materials can be designed with specific properties (exact strength, flexibility, or heat resistance). Most modern engineering uses both: a house might have a wood frame (natural), steel nails (manufactured from natural iron ore), glass windows (manufactured from natural sand), and plastic pipes (manufactured from natural petroleum).
+To tell materials apart, ask one question: was the stuff only cut, spun or shaped, or did it become a new stuff? Wood, stone, cotton and wool are only shaped, and we call them natural. Glass from sand, steel from iron ore, most plastic from oil and concrete are made into new stuff that we call manufactured; every one of them starts with something from nature, and some things, such as paper and leather, are in between. Neither kind is always better, so the job decides: wood grows again and rots in time, stone does not rot, and made materials can be kept very even. A house uses both, with its wooden frame, steel nails, glass windows and plastic pipes.
 
 ## How It's Best Learned
-Bring in a collection of objects and materials: a wooden block, a rock, a plastic bottle, a glass jar, a cotton t-shirt, a nylon rope, a steel spoon, a clay pot. Have students sort them into natural and manufactured. Then discuss the trickier cases: is paper natural or manufactured? (Both — it comes from natural wood but is processed in a factory.) Is glass natural? (Sand is natural, but glass is manufactured from sand.) This leads to the key insight that most manufactured materials start as natural materials that have been processed to change their properties.
+1. Collect ten things that cannot break, such as a wooden spoon, a stone, a wool sock, a plastic lid, a steel spoon, a cotton cloth and paper.
+2. For each, ask: was it only shaped, or made into new stuff? Make two rows, and leave a place in the middle for things in between.
+3. Take one thing and draw it back to its beginning: plant, animal or ground.
+4. Look at the label in your jacket. What is it made of? Look up one word you do not know.
+5. Choose one thing and ask: what if it were made of something else? Think of a cotton umbrella or a glass hammer.
+
+Use no glass and nothing sharp. Break nothing and take nothing apart. Keep pencils and pens point down when walking about. Small stones are a choking risk for a child under 3 or one who mouths things.
+
+If you are stuck, ask what the truck brought to the factory.
 
 ## Common Misconceptions
-- Natural materials are always better than manufactured ones. (Each has advantages and disadvantages. Natural materials are often renewable but can be inconsistent in quality. Manufactured materials can be precisely controlled but may not be biodegradable.)
+- Natural materials are always better than manufactured ones. (Each has advantages and disadvantages. Wood grows again, but each board is a little different. Made materials can be kept even, but most plastics do not rot. Natural does not mean safe or harmless either: some berries are poisonous.)
 - Manufactured materials come from nowhere — they are completely artificial. (Almost all manufactured materials start with natural raw materials. Plastic comes from petroleum, glass comes from sand, steel comes from iron ore. Manufacturing transforms natural materials, not creates materials from nothing.)
-- Natural materials are always weaker than manufactured ones. (Some natural materials are remarkably strong. Spider silk is stronger than steel by weight. Bamboo has higher tensile strength than many steel alloys. Wood is an excellent structural material that has been used for thousands of years.)
+- Natural materials are always weaker than manufactured ones. (Some natural materials are remarkably strong. Spider silk is stronger than steel by weight. Bamboo is very strong for its weight; in some places builders use it for scaffolds. Wood is an excellent structural material that has been used for thousands of years.)
 
 ## Questions
 
 ```yaml
 - question: "Which of these is a manufactured material?"
   type: multiple-choice
-  options: ["Wood", "Wool", "Plastic", "Cotton"]
+  options: ["The wood of a spoon", "The wool of a sock", "The plastic of a bucket", "The cotton of a shirt"]
   answer: 2
-  explanation: "Plastic is manufactured — it is made in factories by processing petroleum (a natural raw material) through chemical reactions. Wood comes from trees, wool comes from sheep, and cotton comes from cotton plants. All three are natural materials used with minimal processing."
+  explanation: "Plastic is a new stuff, mostly made from oil in a factory. Wood, wool and cotton are cut, spun or woven, but they stay the same stuff."
 
 - question: "Manufactured materials are created from nothing in factories — they do not come from natural raw materials."
   type: true-false
@@ -52,12 +60,16 @@ Bring in a collection of objects and materials: a wooden block, a rock, a plasti
 ```
 
 ## Explainer
-Everything you build is made from materials, and all materials ultimately come from the earth. But there is an important difference between materials that come to us nearly ready to use and materials that require significant processing to become useful.
+Everything you build is made of **materials**. All of them start with something from nature.
 
-**Natural materials** are used in a form close to how they are found in nature. Wood comes from trees — you cut the tree, dry the lumber, and build with it. Stone is quarried from the ground and cut to shape. Cotton is picked from plants, spun into thread, and woven into fabric. Wool is sheared from sheep and processed into yarn. Clay is dug from the ground, shaped, and fired. These materials have been used for thousands of years because they are available, workable, and effective.
+To tell them apart, ask one question. Was the stuff only cut, spun or shaped? Or did it become a new stuff?
 
-**Manufactured materials** are created by processing raw materials in ways that fundamentally change their properties. Sand is melted at extremely high temperatures to make **glass** — which is transparent, smooth, and rigid, properties that sand does not have. Iron ore is smelted with carbon to make **steel** — which is far stronger, harder, and more versatile than raw iron. Petroleum is processed through chemical reactions to make **plastic** — which can be molded into any shape, made flexible or rigid, and colored any way you want. The manufacturing process transforms ordinary raw materials into extraordinary ones.
+**Natural materials** are only shaped. Wood is cut from trees and dried. Stone is dug up and cut. Cotton is picked from plants, spun into thread and made into cloth. Wool is cut from sheep and made into yarn.
 
-Here is the key insight: manufactured materials do not come from nowhere. They start as natural raw materials — sand, ore, petroleum, wood pulp — and are transformed by human ingenuity and energy. Paper is a good example of the blurry line between natural and manufactured: it comes from wood (natural), but the wood is chipped, dissolved in chemicals, pressed into sheets, and dried (manufacturing). Is paper natural or manufactured? In a sense, it is both — and this is true of most materials we use daily.
+**Manufactured materials** are made into new stuff. Sand is melted with great heat to make **glass**. Glass is clear, smooth and stiff, and sand is not. Iron comes out of a rock called iron ore. Then it is made into **steel**, which is stronger than pure iron. Most **plastic** is made from oil. It can be made stiff or bendy, clear or not, and in many colors.
 
-Engineers choose between natural and manufactured materials based on the project's needs. Natural materials are often **renewable** (trees can be replanted) and **biodegradable** (cotton decomposes naturally), but they can be inconsistent — one piece of wood might be knotty and weak while the next is clear and strong. Manufactured materials offer **consistency** (every sheet of plywood has the same strength) and **customizable properties** (plastic can be made rigid or flexible, transparent or opaque), but they often require more energy to produce and may not break down naturally. The best engineering usually combines both: a house with a wood frame, steel fasteners, glass windows, and plastic plumbing is a partnership of natural and manufactured materials, each contributing what it does best.
+Here is an example. Think about paper. It starts as wood, which is natural. Then the wood is chipped, broken down with chemicals, pressed flat and dried. So paper is in between.
+
+Neither kind is always better. Trees can be planted again, and wood and cotton rot in time. But one piece of wood may have knots and be weak, while the next is strong. Made materials can be kept very even. Steel bars of one kind come out nearly alike. But making them often takes more power, and some do not rot.
+
+So the job decides. A house uses both. It can have a wooden frame, steel nails, glass windows and plastic pipes.

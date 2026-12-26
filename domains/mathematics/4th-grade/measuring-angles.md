@@ -17,7 +17,7 @@ status: validated
 # Measuring Angles with a Protractor
 
 ## Core Idea
-A protractor measures angles in degrees, a unit defined so that a full rotation is 360 degrees. To measure an angle, place the protractor's center point on the vertex and align the baseline with one ray, then read the degree marking where the other ray crosses the scale. Protractors have two scales (inner and outer); choosing the correct one requires thinking about whether the angle is acute or obtuse. Students also learn to draw angles of a specified size. Angle measurement connects to real applications in navigation, construction, and later in trigonometry.
+A protractor measures angles in degrees, and one full turn is 360 degrees. Put the center point of the protractor on the vertex (the corner), line up its baseline (zero line) with one ray (side), and read the number where the other ray crosses the scale. There is an inner scale and an outer scale, so think about whether the angle is acute or obtuse to pick the right one. You can also draw an angle of a size you choose. Measuring angles is used in finding your way and in building, and later in trigonometry, a kind of math about triangles.
 
 ## How It's Best Learned
 You need a protractor made of plastic or printed on paper, a ruler, paper and a pencil.

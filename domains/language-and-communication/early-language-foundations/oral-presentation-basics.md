@@ -22,7 +22,7 @@ status: validated
 # Oral Presentation Basics
 
 ## Core Idea
-Oral presentation basics involve speaking clearly and audibly to a group, staying on a single topic, and keeping the listeners in mind, whether they can hear and whether they can follow. This is a child's first structured step beyond casual conversation into purposeful communication -- sharing a "show and tell," giving a brief report, or explaining how to do something. It builds on the narrative skills from storytelling and extends them into a more formal, audience-oriented context.
+An oral presentation is when you speak to a group clearly and loudly enough, stick to one topic, and think about your listeners: can they hear you, and can they follow? It might be show and tell, a short report, or explaining how to do something. It is a first step from everyday chatting to talking for a purpose. It uses what you know about telling stories, in a more formal way, for an audience.
 
 ## How It's Best Learned
 1. Choose something you know well, and one thing people should remember.

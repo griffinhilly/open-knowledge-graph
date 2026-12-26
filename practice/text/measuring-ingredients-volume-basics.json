@@ -1,0 +1,132 @@
+{
+ "title": "Measuring with cups and spoons",
+ "intro": "Your child is learning to change between spoons and cups, and to fill them the right way for dry and wet things.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and point to each part."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "keeps-the-number": {
+   "means": "The number is what one sees first, so your child may change only the name.",
+   "next": "Ask, \"Which spoon is bigger? So do you need more of them or fewer?\""
+  },
+  "goes-the-wrong-way": {
+   "means": "Your child may have the right number, 3 or 16, but multiply where it should divide, or the other way round.",
+   "next": "Say, \"Small spoon, many times.\""
+  },
+  "one-place-off": {
+   "means": "Your child may have slipped in the sum, with a zero too many or too few.",
+   "next": "Say, \"Guess first. About ten, or about a hundred?\""
+  },
+  "adds-or-takes-instead": {
+   "means": "Your child may mix up three more and three times.",
+   "next": "Fill one tablespoon with a teaspoon and count."
+  },
+  "packs-the-flour": {
+   "means": "Full looks fuller, so your child may press or tap flour into the cup.",
+   "next": "Ask, \"How much air was in there?\""
+  },
+  "reads-from-above": {
+   "means": "Reading while standing is quicker than bending down.",
+   "next": "Say, \"Eyes as high as the line.\""
+  },
+  "one-way-for-all": {
+   "means": "A cup is a cup, so your child may measure all things the same way.",
+   "next": "Ask, \"Does it run, does it heap, does it stick?\""
+  },
+  "tastes-raw-flour": {
+   "means": "Raw dough and flour look harmless to your child.",
+   "next": "Say, \"Flour is raw. Germs in it die in the oven.\""
+  }
+ },
+ "tasks": {
+  "spoons-and-cups": {
+   "title": "Spoons and cups",
+   "about": "This checks whether your child can change between spoons and cups."
+  },
+  "how-many-scoops": {
+   "title": "How many scoops?",
+   "about": "This checks whether your child can find how many scoops are needed."
+  },
+  "which-way-to-measure": {
+   "title": "Which way to measure?",
+   "about": "This checks whether your child can choose how to measure."
+  },
+  "fluffy-or-pressed": {
+   "title": "Fluffy or pressed",
+   "materials": "You need {stuff}, a bowl and a spoon. Two equal plastic cups or measuring cups, a table knife without teeth to level, and a kitchen scale if there is one.",
+   "setup": "Set it all on a tray at the table.",
+   "say": "Your child spoons the first cup full loosely and levels it. For the second, your child presses down with the spoon, fills up, presses again and levels. Ask first, \"Which one is heavier?\" Weigh both, or pour both out side by side and compare the heaps. Usual result: {r}. Ask, \"With which things must a recipe say how to fill the cup?\"",
+   "watch": [
+    {
+     "see": "Says there is less air in it.",
+     "means": "Your child has the reason.",
+     "next": "Ask, \"What does a scale make of it?\""
+    },
+    {
+     "see": "Says a cup is a cup.",
+     "means": "That is true for the room, not for the stuff.",
+     "next": "Pour the pressed one back loosely and ask, \"Does it still fit?\""
+    },
+    {
+     "see": "Taps while leveling.",
+     "means": "Everybody does.",
+     "next": "Do it once with tapping and once without, and ask, \"Do you see the difference?\""
+    }
+   ],
+   "safety": "Use no raw flour for this, because it can carry germs. Spoon gently, with no powder clouds near a face. Wipe up what falls, for it is slippery. Check for allergies before touching or tasting. Dry rice is a choking risk for a child under 3 or one who mouths things."
+  },
+  "the-spoon-is-missing": {
+   "title": "The spoon is missing",
+   "materials": "Paper and a pencil, {have}, and water in a jug.",
+   "setup": "Write down the recipe: {rec}. Say, \"We only have {have}.\"",
+   "say": "Ask your child to write a new recipe that works with these. Answer: {ans}. Check one line with water and ask, \"Does it fill the bigger measure?\" Then your child writes a recipe that you must mend.",
+   "watch": [
+    {
+     "see": "Counts up in fourths or thirds.",
+     "means": "Your child uses fractions as steps.",
+     "next": "Ask, \"And for half the recipe?\""
+    },
+    {
+     "see": "Guesses and does not check.",
+     "means": "Your child may feel unsure with fractions.",
+     "next": "Pour water and count the scoops aloud."
+    },
+    {
+     "see": "Mixes up teaspoon and tablespoon.",
+     "means": "The names sound alike.",
+     "next": "Put them side by side and ask, \"How many of these fill that one?\""
+    }
+   ],
+   "safety": "Use water only, and wipe up spills at once. Use cups of plastic or metal, no glass. Nothing is cooked for this card."
+  }
+ },
+ "lines": {
+  "msc": "How often do you fill it? Tap one. Then tap the check mark.",
+  "msc.why": "Ask how many of the small ones make the big one. Count up in fourths, thirds, halves or eighths.",
+  "mhw.flour": "What do you do? Tap one. Then tap the check mark.",
+  "mhw.flour.why": "Pushing and tapping press the air out, and more flour gets in.",
+  "mhw.brown": "What do you do? Tap one. Then tap the check mark.",
+  "mhw.brown.why": "Here the recipe wants it pressed. It should keep the shape of the cup.",
+  "mhw.milk": "Where are your eyes? Tap one. Then tap the check mark.",
+  "mhw.milk.why": "From above the milk seems higher than it is, and you stop too soon.",
+  "mhw.hand": "What would be better? Tap one. Then tap the check mark.",
+  "mhw.hand.why": "In the hand the cup tilts, and so does the water.",
+  "mhw.same": "Why? Tap one. Then tap the check mark.",
+  "mhw.same.why": "The same cup with less air holds more flour.",
+  "mhw.scale": "What do you need? Tap one. Then tap the check mark.",
+  "mhw.scale.why": "Grams tell how heavy it is. Cups tell how much room it takes.",
+  "mhw.heap": "What do you do? Tap one. Then tap the check mark.",
+  "mhw.heap.why": "A heap can be nearly a second spoon, and that changes the cake.",
+  "mhw.taste": "What do you do? Tap one. Then tap the check mark.",
+  "mhw.taste.why": "Flour is raw too and can carry germs. The oven kills them.",
+  "mhw.over": "Why is that a bad place? Tap one. Then tap the check mark.",
+  "mhw.over.why": "Nobody can pick salt out of dough again, so measure beside the bowl.",
+  "mhw.honey": "What is best? Tap one. Then tap the check mark.",
+  "mhw.honey.why": "Then what you measured is also in the bowl."
+ }
+}

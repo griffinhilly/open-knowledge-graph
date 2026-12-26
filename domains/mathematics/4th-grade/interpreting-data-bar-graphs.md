@@ -25,7 +25,7 @@ status: validated
 # Interpreting Data and Bar Graphs
 
 ## Core Idea
-Bar graphs use the lengths of bars to represent quantities, making it easy to compare categories at a glance. Students should be able to read bar graphs (including those with scaled axes where each grid line represents more than 1), create bar graphs from data tables, and answer multi-step questions: "How many more votes did A get than B?" "What is the total across all categories?" Interpreting data means going beyond reading values to drawing conclusions, making comparisons, and identifying trends. Students also work with pictographs (where each symbol represents multiple units) and tables.
+A bar graph uses the lengths of bars to show amounts, so you can compare groups quickly. You can read bar graphs (even when each grid line stands for more than 1), make them from tables, and answer questions like "How many more votes did A get than B?" or "What is the total of all the groups?" Go further than reading numbers: compare them, look for trends (how amounts change), and say what you can tell from them. You will also use pictographs, where each symbol stands for several, and tables.
 
 ## How It's Best Learned
 1. Before anything else, find out what was counted, what the names under the bars are, and what one line at the side is worth.

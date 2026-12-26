@@ -22,7 +22,7 @@ status: validated
 # Introduction to Fractions
 
 ## Core Idea
-A fraction represents a part of a whole that has been divided into equal parts. In the fraction 3/4, the denominator (4) tells how many equal parts the whole is divided into, and the numerator (3) tells how many of those parts we have. Fractions also represent division (3/4 = 3 divided by 4) and points on a number line. Understanding that fractions are numbers -- not just "parts of pizzas" -- is a critical conceptual shift. Students must grasp that the parts must be equal in size, that the whole matters (1/2 of a small pizza is not the same amount as 1/2 of a large pizza), and that fractions can be greater than 1.
+A fraction shows part of a whole that is cut into equal parts: in 3/4, the denominator (4) says how many equal parts there are, and the numerator (3) says how many you have. A fraction can also mean division (3/4 = 3 ÷ 4) and can be a point on a number line, so it is a number, not only a piece of pizza. The parts must be equal in size, and the size of the whole matters, because 1/2 of a small pizza is not as much as 1/2 of a large one. A fraction can also be more than 1.
 
 ## How It's Best Learned
 You need paper strips, a pencil and a ruler with centimeters. If you cut, use blunt scissors, sitting down. Small paper pieces can choke a child under 3 or one who mouths things.

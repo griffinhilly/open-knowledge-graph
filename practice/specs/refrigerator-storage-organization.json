@@ -1,0 +1,727 @@
+{
+ "topic": "refrigerator-storage-organization",
+ "understand": {
+  "cold": "a refrigerator is at 40°F (4°C) or colder, checked with a thermometer",
+  "meat": "raw meat, poultry and fish: well wrapped, lowest shelf, where nothing can drip on other food; the grown-up handles them",
+  "door": "the door is the warmest place: ketchup, mustard, jam; milk and eggs go inside",
+  "drawer": "greens and vegetables go into the drawer, where they dry out less",
+  "time": "from the FDA chart: cooked leftovers and soup 3 to 4 days, hard cooked eggs 1 week, opened lunch meat 3 to 5 days",
+  "two": "food that spoils goes back within 2 hours, on days hotter than 90°F within 1 hour",
+  "front": "old in front, new behind, with the day written on it",
+  "air": "cold air must get round the food: do not stuff it full",
+  "doubt": "smell and looks do not tell whether food is safe: too old or unsure, a grown-up throws it out"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "finds the right place"
+  },
+  "last": {
+   "claim": "produce",
+   "does": "works out the last day"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "gives the reason behind a rule"
+  },
+  "queue": {
+   "claim": "produce",
+   "does": "puts food in order of use"
+  },
+  "look": {
+   "claim": "transfer",
+   "does": "checks the refrigerator at home with a grown-up"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and point to each part"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "door-is-handy": {
+   "looks": "puts food that spoils into the door",
+   "suggests": "many doors even have egg cups",
+   "next": "ask: what happens to the door twenty times a day?"
+  },
+  "hides-it-inside": {
+   "looks": "puts something in a cold place that does not need it",
+   "suggests": "inside seems safest for all",
+   "next": "say: it keeps well anyhow; the cold places are for food that spoils"
+  },
+  "forgets-the-drawer": {
+   "looks": "forgets the drawer for vegetables",
+   "suggests": "shelves are what one sees",
+   "next": "ask: which food goes limp when it dries out?"
+  },
+  "drawer-for-all": {
+   "looks": "puts ready food into the vegetable drawer",
+   "suggests": "may think that cut or cooked still counts as a vegetable",
+   "next": "say: ready food on a shelf, where one sees it"
+  },
+  "trusts-the-nose": {
+   "looks": "judges by smell or looks",
+   "suggests": "spoiled food often smells, unsafe food often does not",
+   "next": "say: the day on the lid decides"
+  },
+  "cold-kills-germs": {
+   "looks": "thinks that cold kills germs",
+   "suggests": "cold food feels clean",
+   "next": "say: the cold only slows them"
+  },
+  "fuller-is-better": {
+   "looks": "fills every gap",
+   "suggests": "a full refrigerator looks good",
+   "next": "ask: how does the cold air get there?"
+  },
+  "meat-anywhere": {
+   "looks": "puts raw meat above other food",
+   "suggests": "it is wrapped, after all",
+   "next": "ask: where does it go if the pack leaks?"
+  }
+ },
+ "lines": {
+  "rpl": "where is a good place for it?",
+  "rpl.d": "it keeps well, so the warmest place is good enough",
+  "rpl.s": "it spoils soon and needs steady cold",
+  "rpl.v": "the drawer keeps the air moist, so it stays crisp longer",
+  "rld": "the day after counts as day 1. which is the last day?",
+  "rld.why": "count on from the next day; the times come from a chart of the United States food agency",
+  "rwy.drip": "what can go wrong?",
+  "rwy.drip.why": "the salad is not cooked any more, so the germs would be eaten; the lowest shelf is the place for raw meat",
+  "rwy.smell": "what now?",
+  "rwy.smell.why": "germs that make people ill often have no smell; three to four days was the limit",
+  "rwy.cold": "what did the cold do to the germs?",
+  "rwy.cold.why": "they still grow, only slowly; that is why cold food has a last day too",
+  "rwy.egg": "where do the eggs go?",
+  "rwy.egg.why": "the door warms up each time it opens; inside it stays colder",
+  "rwy.full": "what helps?",
+  "rwy.full.why": "cold comes with moving air; 40°F or colder is the goal, and a grown-up sets it",
+  "rwy.milk": "which one stands in front?",
+  "rwy.milk.why": "what must go first stands in front, so that a hand takes it first",
+  "rwy.out": "what now?",
+  "rwy.out.why": "two hours is the limit; cold cannot undo what has grown",
+  "rwy.feel": "how do you know that it is cold enough?",
+  "rwy.feel.why": "a hand cannot tell 38 from 45",
+  "rwy.open": "what happens inside?",
+  "rwy.open.why": "warm air flows in; think first, then open",
+  "rwy.label": "what now?",
+  "rwy.label.why": "without a day nobody knows; next time write it on the lid"
+ },
+ "tasks": [
+  {
+   "id": "where-does-it-go",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "rpl",
+    "groups": {
+     "d": "in the door",
+     "s": "on a shelf inside",
+     "v": "in the vegetable drawer"
+    },
+    "items": [
+     {
+      "t": "ketchup",
+      "g": "d",
+      "e": {
+       "s": "hides-it-inside",
+       "v": "hides-it-inside"
+      }
+     },
+     {
+      "t": "mustard",
+      "g": "d",
+      "e": {
+       "s": "hides-it-inside",
+       "v": "hides-it-inside"
+      }
+     },
+     {
+      "t": "strawberry jam",
+      "g": "d",
+      "e": {
+       "s": "hides-it-inside",
+       "v": "hides-it-inside"
+      }
+     },
+     {
+      "t": "a jar of pickles",
+      "g": "d",
+      "e": {
+       "s": "hides-it-inside",
+       "v": "hides-it-inside"
+      }
+     },
+     {
+      "t": "barbecue sauce",
+      "g": "d",
+      "e": {
+       "s": "hides-it-inside",
+       "v": "hides-it-inside"
+      }
+     },
+     {
+      "t": "maple syrup",
+      "g": "d",
+      "e": {
+       "s": "hides-it-inside",
+       "v": "hides-it-inside"
+      }
+     },
+     {
+      "t": "a jar of olives",
+      "g": "d",
+      "e": {
+       "s": "hides-it-inside",
+       "v": "hides-it-inside"
+      }
+     },
+     {
+      "t": "hot pepper sauce",
+      "g": "d",
+      "e": {
+       "s": "hides-it-inside",
+       "v": "hides-it-inside"
+      }
+     },
+     {
+      "t": "milk",
+      "g": "s",
+      "e": {
+       "d": "door-is-handy",
+       "v": "drawer-for-all"
+      }
+     },
+     {
+      "t": "a carton of eggs",
+      "g": "s",
+      "e": {
+       "d": "door-is-handy",
+       "v": "drawer-for-all"
+      }
+     },
+     {
+      "t": "yogurt",
+      "g": "s",
+      "e": {
+       "d": "door-is-handy",
+       "v": "drawer-for-all"
+      }
+     },
+     {
+      "t": "leftover soup",
+      "g": "s",
+      "e": {
+       "d": "door-is-handy",
+       "v": "drawer-for-all"
+      }
+     },
+     {
+      "t": "cooked rice",
+      "g": "s",
+      "e": {
+       "d": "door-is-handy",
+       "v": "drawer-for-all"
+      }
+     },
+     {
+      "t": "sliced ham",
+      "g": "s",
+      "e": {
+       "d": "door-is-handy",
+       "v": "drawer-for-all"
+      }
+     },
+     {
+      "t": "cut melon in a box",
+      "g": "s",
+      "e": {
+       "d": "door-is-handy",
+       "v": "drawer-for-all"
+      }
+     },
+     {
+      "t": "cooked beans",
+      "g": "s",
+      "e": {
+       "d": "door-is-handy",
+       "v": "drawer-for-all"
+      }
+     },
+     {
+      "t": "a head of lettuce",
+      "g": "v",
+      "e": {
+       "d": "forgets-the-drawer",
+       "s": "forgets-the-drawer"
+      }
+     },
+     {
+      "t": "carrots",
+      "g": "v",
+      "e": {
+       "d": "forgets-the-drawer",
+       "s": "forgets-the-drawer"
+      }
+     },
+     {
+      "t": "broccoli",
+      "g": "v",
+      "e": {
+       "d": "forgets-the-drawer",
+       "s": "forgets-the-drawer"
+      }
+     },
+     {
+      "t": "fresh spinach",
+      "g": "v",
+      "e": {
+       "d": "forgets-the-drawer",
+       "s": "forgets-the-drawer"
+      }
+     },
+     {
+      "t": "celery",
+      "g": "v",
+      "e": {
+       "d": "forgets-the-drawer",
+       "s": "forgets-the-drawer"
+      }
+     },
+     {
+      "t": "a cucumber",
+      "g": "v",
+      "e": {
+       "d": "forgets-the-drawer",
+       "s": "forgets-the-drawer"
+      }
+     },
+     {
+      "t": "green beans",
+      "g": "v",
+      "e": {
+       "d": "forgets-the-drawer",
+       "s": "forgets-the-drawer"
+      }
+     },
+     {
+      "t": "radishes",
+      "g": "v",
+      "e": {
+       "d": "forgets-the-drawer",
+       "s": "forgets-the-drawer"
+      }
+     },
+     {
+      "t": "soy sauce",
+      "g": "d",
+      "e": {
+       "s": "hides-it-inside",
+       "v": "hides-it-inside"
+      }
+     },
+     {
+      "t": "a bottle of lemon juice",
+      "g": "d",
+      "e": {
+       "s": "hides-it-inside",
+       "v": "hides-it-inside"
+      }
+     },
+     {
+      "t": "leftover pizza",
+      "g": "s",
+      "e": {
+       "d": "door-is-handy",
+       "v": "drawer-for-all"
+      }
+     },
+     {
+      "t": "opened lunch meat",
+      "g": "s",
+      "e": {
+       "d": "door-is-handy",
+       "v": "drawer-for-all"
+      }
+     },
+     {
+      "t": "a cabbage",
+      "g": "v",
+      "e": {
+       "d": "forgets-the-drawer",
+       "s": "forgets-the-drawer"
+      }
+     },
+     {
+      "t": "cauliflower",
+      "g": "v",
+      "e": {
+       "d": "forgets-the-drawer",
+       "s": "forgets-the-drawer"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "the-last-day",
+   "can": "last",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "rld",
+    "pairs": [
+     {
+      "q": "Cooked chicken: at most 4 days. Cooked on Monday.",
+      "a": "Friday",
+      "near": [
+       "Thursday",
+       "Saturday"
+      ]
+     },
+     {
+      "q": "Vegetable soup: at most 4 days. Cooked on Tuesday.",
+      "a": "Saturday",
+      "near": [
+       "Friday",
+       "Thursday"
+      ]
+     },
+     {
+      "q": "Pasta with meat sauce: at most 4 days. Cooked on Saturday.",
+      "a": "Wednesday",
+      "near": [
+       "Thursday",
+       "Friday"
+      ]
+     },
+     {
+      "q": "Cooked fish: at most 4 days. Cooked on Sunday.",
+      "a": "Thursday",
+      "near": [
+       "Wednesday",
+       "Friday"
+      ]
+     },
+     {
+      "q": "Meat stew: at most 4 days. Cooked on Thursday.",
+      "a": "Monday",
+      "near": [
+       "Sunday",
+       "Saturday"
+      ]
+     },
+     {
+      "q": "Pizza with ham: at most 4 days. Baked on Friday.",
+      "a": "Tuesday",
+      "near": [
+       "Wednesday",
+       "Thursday"
+      ]
+     },
+     {
+      "q": "Meat gravy: at most 2 days. Cooked on Sunday.",
+      "a": "Tuesday",
+      "near": [
+       "Monday",
+       "Wednesday"
+      ]
+     },
+     {
+      "q": "Meat gravy: at most 2 days. Cooked on Friday.",
+      "a": "Sunday",
+      "near": [
+       "Saturday",
+       "Friday"
+      ]
+     },
+     {
+      "q": "Chicken broth: at most 2 days. Cooked on Wednesday.",
+      "a": "Friday",
+      "near": [
+       "Saturday",
+       "Sunday"
+      ]
+     },
+     {
+      "q": "Egg salad: at most 4 days. Made on Monday.",
+      "a": "Friday",
+      "near": [
+       "Thursday",
+       "Saturday"
+      ]
+     },
+     {
+      "q": "Tuna salad: at most 4 days. Made on Wednesday.",
+      "a": "Sunday",
+      "near": [
+       "Saturday",
+       "Monday"
+      ]
+     },
+     {
+      "q": "Chicken salad: at most 4 days. Made on Saturday.",
+      "a": "Wednesday",
+      "near": [
+       "Thursday",
+       "Tuesday"
+      ]
+     },
+     {
+      "q": "Opened lunch meat: at most 5 days. Opened on Tuesday.",
+      "a": "Sunday",
+      "near": [
+       "Saturday",
+       "Monday"
+      ]
+     },
+     {
+      "q": "Opened lunch meat: at most 5 days. Opened on Friday.",
+      "a": "Wednesday",
+      "near": [
+       "Tuesday",
+       "Monday"
+      ]
+     },
+     {
+      "q": "Cooked beef: at most 4 days. Cooked on Wednesday.",
+      "a": "Sunday",
+      "near": [
+       "Monday",
+       "Tuesday"
+      ]
+     },
+     {
+      "q": "Tuna salad: at most 4 days. Made on Sunday.",
+      "a": "Thursday",
+      "near": [
+       "Wednesday",
+       "Friday"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-is-the-reason",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "rwy",
+    "items": [
+     {
+      "id": "drip",
+      "show": "A pack of raw chicken lies above an open bowl of salad.",
+      "a": "Its juice can drip on the salad",
+      "no": {
+       "The salad gets too cold": "fuller-is-better",
+       "Nothing, it is wrapped": "meat-anywhere"
+      }
+     },
+     {
+      "id": "smell",
+      "show": "Leftover chicken has stood in the refrigerator for a week. It smells fine.",
+      "a": "A grown-up throws it out",
+      "no": {
+       "Eat it, since bad food always smells bad": "trusts-the-nose",
+       "Taste a tiny bit to find out": "trusts-the-nose"
+      }
+     },
+     {
+      "id": "cold",
+      "show": "Yesterday’s soup is cold.",
+      "a": "It slowed them down",
+      "no": {
+       "It killed every one of them": "cold-kills-germs",
+       "Nothing at all": "cold-kills-germs"
+      }
+     },
+     {
+      "id": "egg",
+      "show": "The door has a tray with round hollows for eggs.",
+      "a": "Inside, in their carton",
+      "no": {
+       "Into the door, since the tray was made for it": "door-is-handy",
+       "In a deep bowl": "drawer-for-all"
+      }
+     },
+     {
+      "id": "full",
+      "show": "After shopping not a gap is left on the shelves. The thermometer shows 46°F.",
+      "a": "Taking things out, so that air can move",
+      "no": {
+       "Filling the last gaps as well, for more cold in there": "fuller-is-better",
+       "Opening the door": "fuller-is-better"
+      }
+     },
+     {
+      "id": "milk",
+      "show": "Two cartons of milk. One lasts until the 9th, the other until the 15th.",
+      "a": "The one with the 9th",
+      "no": {
+       "The one with the 15th, it is fresher": "fuller-is-better",
+       "Either of them": "trusts-the-nose"
+      }
+     },
+     {
+      "id": "out",
+      "show": "Pizza with cheese and ham stood on the table all night, 9 hours.",
+      "a": "A grown-up throws it out",
+      "no": {
+       "Put it in the cold now, then it is fine again": "cold-kills-germs",
+       "Smell it first, then decide": "trusts-the-nose"
+      }
+     },
+     {
+      "id": "feel",
+      "show": "The refrigerator feels cold to the hand.",
+      "a": "A thermometer inside shows it",
+      "no": {
+       "The light goes on": "cold-kills-germs",
+       "It hums all day long": "cold-kills-germs"
+      }
+     },
+     {
+      "id": "open",
+      "show": "Somebody stands in front of the open door for five minutes and thinks.",
+      "a": "It gets warmer bit by bit",
+      "no": {
+       "It gets colder": "cold-kills-germs",
+       "Nothing at all": "fuller-is-better"
+      }
+     },
+     {
+      "id": "label",
+      "show": "A box of leftovers has no day on it. Nobody remembers when it was cooked.",
+      "a": "A grown-up throws it out",
+      "no": {
+       "Write the day of today on it and keep it longer": "trusts-the-nose",
+       "Look for mold; if there is none, eat it": "trusts-the-nose"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "who-goes-first",
+   "can": "queue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "today": "Thursday",
+      "box": "soup, cooked Monday; noodles with vegetables, cooked Wednesday; hard cooked eggs, Tuesday; chicken, cooked last Friday",
+      "ans": "the chicken is out: its last day was Tuesday; then the soup, last day tomorrow; then the noodles, until Sunday; then the eggs, until next Tuesday"
+     },
+     {
+      "today": "Sunday",
+      "box": "stew, cooked Wednesday; tuna salad, made Friday; hard cooked eggs, Saturday; gravy, cooked Thursday",
+      "ans": "the gravy is out: last day was Saturday; then stew, last day today, then tuna salad, last day Tuesday; the eggs last until next Saturday"
+     }
+    ]
+   },
+   "materials": "paper slips, a pencil | a sheet with the times: cooked food and soup 4 days, gravy 2 days, egg or tuna salad 4 days, hard cooked eggs 7 days",
+   "setup": "write one slip for each: {box}",
+   "ask": "say: today is {today}; the day after cooking counts as day 1 | your child writes the last day on each slip and lays them in a row: who is eaten first? who is out? | answer: {ans} | ask: how would you stand them on the shelf?",
+   "watch": [
+    {
+     "see": "counts from the day after and finds the one that is out",
+     "means": "reads the times as limits",
+     "next": "ask: what could be frozen in time?"
+    },
+    {
+     "see": "counts the cooking day as day 1",
+     "means": "very common, and it errs on the safe side",
+     "next": "count together on a week drawn on paper"
+    },
+    {
+     "see": "puts the favorite food first",
+     "means": "that is how it goes at home",
+     "next": "ask: and which one ends in the bin then?"
+    }
+   ],
+   "safety": "paper only; nobody tastes old food to test it | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "a-look-inside",
+   "can": "look",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "what stands in the door that should be inside?",
+      "tip": "milk and eggs"
+     },
+     {
+      "q": "which three things must be eaten first?",
+      "tip": "opened and cooked food first"
+     },
+     {
+      "q": "is there room for the air, and how cold is it?",
+      "tip": "40°F or colder; a thermometer costs little"
+     }
+    ]
+   },
+   "materials": "your refrigerator | paper, pencil, tape for labels | a refrigerator thermometer, if there is one",
+   "setup": "your child sits at the table and draws the shelves, the drawer and the door | you stand at the refrigerator",
+   "ask": "you open the door for a moment and name what stands where; your child writes it into the drawing | door shut | the question: {q} | think of: {tip} | your child says what should move; you move it | then write labels with the day for all leftovers | ask: which rule was the hardest to keep, and why?",
+   "watch": [
+    {
+     "see": "gives a reason for each move",
+     "means": "knows the why and not only the place",
+     "next": "ask: what would you do in a tiny refrigerator?"
+    },
+    {
+     "see": "wants everything to look neat, by color or size",
+     "means": "neat helps to find things",
+     "next": "ask: and what is old, can I see it?"
+    },
+    {
+     "see": "wants to reach for the meat",
+     "means": "helping hands",
+     "next": "say: that one is mine; then I wash my hands"
+    }
+   ],
+   "safety": "raw meat, poultry and fish, glass jars and heavy things are moved by you; wash hands after | nobody climbs on the shelves or into any refrigerator, also not an old one: the door can shut, and there is no air inside | old food goes into the bin unopened, by you | check for allergies before tasting anything"
+  }
+ ],
+ "left_out": {
+  "how germs move, hand washing": "in food-safety-cross-contamination",
+  "what needs the cold at all": "in food-safety-storage"
+ },
+ "sources": [
+  "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely",
+  "https://www.fda.gov/media/74435/download (opened as a file, March 2018: the times agree; egg, tuna and chicken salad stand there with 3 to 5 days, the newer chart at https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts has 3 to 4 (summary only), and we take 4; pizza counts as a cooked dish)",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/refrigerator-thermometers-cold-facts-about-food-safety"
+ ]
+}

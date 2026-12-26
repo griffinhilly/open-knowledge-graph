@@ -26,7 +26,7 @@ status: validated
 # Addition and Subtraction Word Problems
 
 ## Core Idea
-Word problems present real-world situations requiring addition or subtraction. Understanding the context (joining, removing, putting together, comparing) guides students to choose the correct operation and solve meaningfully.
+A word problem is a story from real life that you solve by adding or subtracting. Ask what happens in the story: are things joining, being taken away, being put together, or being compared? That helps you choose to add or subtract, and solve it so that it makes sense.
 
 ## How It's Best Learned
 1. Read the story twice. Your child tells it back without numbers.

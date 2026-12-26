@@ -1,0 +1,122 @@
+{
+ "title": "Knife skills: the cuts",
+ "intro": "Your child is learning the names and sizes of kitchen cuts, which one a dish needs, and that sharp knives are for grown-ups.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and point to each part."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "any-cut-will-do": {
+   "means": "It all ends up in one pot, so your child may think the cut is only for looks.",
+   "next": "Ask, \"Which piece is hot in the middle first?\""
+  },
+  "more-force-helps": {
+   "means": "Force works with many things, so your child may want to press harder.",
+   "next": "Say, \"Force is what makes a blade slip.\""
+  },
+  "takes-the-knife": {
+   "means": "Your child wants to help, and may think of the cook’s job with the sharp knife.",
+   "next": "Say, \"Name the cut and get the bowl. The knife is for the grown-up.\""
+  },
+  "sharp-means-safe": {
+   "means": "Your child may have heard that a sharp knife is safer, and take it for harmless.",
+   "next": "Say, \"It slips less, but it cuts deeper.\""
+  }
+ },
+ "tasks": {
+  "which-cut-is-it": {
+   "title": "Which cut is it?",
+   "about": "This checks whether your child can name a cut from its shape and size."
+  },
+  "in-the-kitchen": {
+   "title": "In the kitchen",
+   "about": "This checks whether your child can choose a cut and say who does what."
+  },
+  "cuts-in-dough": {
+   "title": "Cuts in dough",
+   "materials": "Playdough, a ruler, a plastic knife or a table knife with a round tip and no teeth, and a tray.",
+   "setup": "Roll the dough flat, as thick as the cut needs. The cut: {cut}, {size}.",
+   "say": "Ask your child to cut ten pieces, with fingertips curled in on the hand that holds. Your child lays them in a row and measures the biggest and the smallest. Ask, \"Which ones would be done first in a pan? Which one last?\" Then try the other size: {next}. Ask, \"How did you get straight sticks?\"",
+   "watch": [
+    {
+     "see": "Cuts slabs, then sticks, then cubes.",
+     "means": "Your child has the order that cooks use.",
+     "next": "Ask, \"What do you change for smaller cubes?\""
+    },
+    {
+     "see": "Makes cubes one by one from a lump.",
+     "means": "This works, but they all differ.",
+     "next": "Say, \"A flat slab first.\""
+    },
+    {
+     "see": "Holds the fingers flat in front of the knife.",
+     "means": "The claw is new.",
+     "next": "Stop and make the claw together before the next cut."
+    },
+    {
+     "see": "The sizes differ by half.",
+     "means": "That is normal at the start.",
+     "next": "Press the ruler lightly into the dough as marks."
+    }
+   ],
+   "safety": "Sit beside your child and stay. Use a plastic or table knife with a round tip and no teeth. Take playdough from a shop, or dough that was cooked, never made with raw flour. It is not for eating. Many kinds contain wheat, so check for allergy. Keep it from pets."
+  },
+  "you-are-the-chef": {
+   "title": "You are the chef",
+   "materials": "Playdough shaped like {veg}, a plastic knife or a table knife with a round tip and no teeth, a ruler and a tray.",
+   "setup": "You are the cook and your child is the chef. The dish: {dish}.",
+   "say": "Say, \"You are the chef. Which cut, how big, and why?\" You cut a little of the dough, just as told, no better. Your child looks at the pieces and measures one. Ask, \"Is it what you meant?\" One fitting cut: {ans}. Ask, \"What would go wrong with the opposite cut?\" Then change roles.",
+   "watch": [
+    {
+     "see": "Says cut, size and reason.",
+     "means": "This is a clear order.",
+     "next": "Ask, \"And what if it had to cook in half the time?\""
+    },
+    {
+     "see": "Says only \"small\".",
+     "means": "Your child means something, but the cook must guess.",
+     "next": "Cut much too fine and ask, \"Like this?\""
+    },
+    {
+     "see": "Wants to do it with real food and the sharp knife.",
+     "means": "Your child is proud and curious.",
+     "next": "Say, \"The sharp knife is for a grown-up. The dough takes your orders just as well.\""
+    },
+    {
+     "see": "Chooses another cut, with a good reason.",
+     "means": "That is just as right.",
+     "next": "Ask, \"How would the dish be different?\""
+    }
+   ],
+   "safety": "Sit beside your child and stay. Only the dough is cut, with a plastic or table knife that has a round tip and no teeth, and there is no sharp knife and no real food for this card. Use playdough from a shop, or dough that was cooked, never dough made with raw flour. It is not for eating. Many kinds contain wheat, so check for allergy, and keep it from pets."
+  }
+ },
+ "lines": {
+  "kct": "What is this cut called? Tap one. Then tap the check mark.",
+  "kct.why": "Look at the shape first: rough lump, cube, stick or leaf ribbon. Then look at the size.",
+  "kki.soup": "Which cut is enough? Tap one. Then tap the check mark.",
+  "kki.soup.why": "It cooks long and gets blended, so shape does not matter here.",
+  "kki.mix": "What happens? Tap one. Then tap the check mark.",
+  "kki.mix.why": "Heat needs longer to reach the middle of a big piece.",
+  "kki.toma": "What does the cook do? Tap one. Then tap the check mark.",
+  "kki.toma.why": "The knife is dull. More force is what makes it slip.",
+  "kki.slide": "What helps? Tap one. Then tap the check mark.",
+  "kki.slide.why": "Wet cloth grips, and no hand has to go near the blade.",
+  "kki.sink": "What does the cook do with it? Tap one. Then tap the check mark.",
+  "kki.sink.why": "A hand that reaches into the foam cannot see the blade.",
+  "kki.help": "What fits? Tap one. Then tap the check mark.",
+  "kki.help.why": "No other hand goes near the board. There is plenty else to do.",
+  "kki.sharp": "What is right? Tap one. Then tap the check mark.",
+  "kki.sharp.why": "Less slipping helps a trained cook. It is still a tool for grown-ups.",
+  "kki.garl": "Which cut? Tap one. Then tap the check mark.",
+  "kki.garl.why": "The finer the bits, the more evenly the taste spreads.",
+  "kki.fall": "What does everybody do? Tap one. Then tap the check mark.",
+  "kki.fall.why": "Nobody can be sure to catch the handle. The floor can take it.",
+  "kki.round": "What does the cook do first? Tap one. Then tap the check mark.",
+  "kki.round.why": "A flat side stays put. This is a job for the grown-up."
+ }
+}

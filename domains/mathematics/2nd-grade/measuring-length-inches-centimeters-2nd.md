@@ -21,7 +21,7 @@ status: validated
 # Measuring Length: Inches and Centimeters
 
 ## Core Idea
-Inches (customary) and centimeters (metric) are both used for measuring length. Rulers display both scales. Approximately 1 inch = 2.5 centimeters. Students measure the same objects in both units to understand how unit choice affects the numerical result.
+You can measure length in inches (customary) or in centimeters (metric), and many rulers show both. 1 inch is about 2.5 centimeters. Measure the same thing in both units and see how the unit you choose changes the number you get.
 
 ## How It's Best Learned
 1. Look at the ruler together. Your child finds in and cm, and the 0 on both edges. The 0 is not always at the very end.

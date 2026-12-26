@@ -25,7 +25,7 @@ status: validated
 # Coins and Their Values
 
 ## Core Idea
-U.S. coins have fixed values: a penny = 1¢, nickel = 5¢, dime = 10¢, quarter = 25¢. The U.S. has stopped making new pennies for everyday use, but the ones we have still count as money. Half dollars and dollar coins exist too, but are rarely seen. Students identify coins by appearance and know their values. Understanding coin values enables counting money and making change.
+Each U.S. coin has a set value: a penny is 1¢, a nickel is 5¢, a dime is 10¢, and a quarter is 25¢. The U.S. has stopped making new pennies for everyday use, but the ones we have still count as money. There are half dollars and dollar coins too, but you rarely see them. When you can tell coins apart by how they look and know what they are worth, you can count money and make change.
 
 ## How It's Best Learned
 1. Use real US coins, washed: a few pennies, nickels and dimes, and one or two quarters. Coins are a choking risk for a child under 3 or one who mouths things. Count them out and back in, and wash hands. If a coin is swallowed, or may have been, call a doctor at once, even if your child seems fine. If it could have been a button battery, go to the emergency room at once. If there is trouble breathing, or your child cannot cough or talk, call 911 at once.

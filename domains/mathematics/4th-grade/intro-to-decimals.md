@@ -24,7 +24,7 @@ status: validated
 # Introduction to Decimals
 
 ## Core Idea
-Decimals extend the place value system to represent quantities less than one. Just as moving left multiplies by 10, moving right of the ones place divides by 10: the tenths place is 1/10, the hundredths place is 1/100. The decimal point separates the whole-number part from the fractional part. So 3.47 means 3 ones + 4 tenths + 7 hundredths. Decimals are fractions written in place-value notation -- 0.25 is simply 25/100 or 1/4. Students encounter decimals primarily through money (dollars and cents) and measurement.
+Decimals use place value to show amounts less than one: a place to the left is 10 times bigger, and a place to the right of the ones is divided by 10, giving tenths (1/10) and then hundredths (1/100). The decimal point separates the whole number part from the part less than one, so 3.47 means 3 ones, 4 tenths, and 7 hundredths. Decimals are fractions written with place value, so 0.25 is 25/100, or 1/4. You often meet them in money (dollars and cents) and in measuring.
 
 ## How It's Best Learned
 You need squared paper, a pencil and a measuring tape with centimeters.

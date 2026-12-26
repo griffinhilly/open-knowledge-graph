@@ -1,0 +1,694 @@
+{
+ "topic": "managing-digital-subscriptions",
+ "understand": {
+  "again": "a subscription takes money again and again until somebody stops it",
+  "year": "small each month, large in a year: times twelve",
+  "trial": "many free trials turn into paid ones by themselves; mark the last day",
+  "stop": "deleting the app does not end it; it must be canceled, and the answer kept",
+  "check": "a grown-up looks through the list now and then: used? worth it? dearer than before?",
+  "rules": "rules differ from country to country; so read how to cancel before the start",
+  "ask": "a learner never signs up, taps Buy or types card data; they ask a grown-up"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells paying once from paying again and again"
+  },
+  "year": {
+   "claim": "produce",
+   "does": "works out the cost of a year"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "explains trials, renewals and canceling"
+  },
+  "audit": {
+   "claim": "transfer",
+   "does": "goes through a made-up list and decides"
+  },
+  "mark": {
+   "claim": "produce",
+   "does": "marks the right days in a calendar"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and point to each part"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "thinks-it-is-over": {
+   "looks": "takes a repeated payment for a single one",
+   "suggests": "only the first payment is seen",
+   "next": "ask: what happens next month?"
+  },
+  "sees-traps-everywhere": {
+   "looks": "takes a single payment for a repeated one",
+   "suggests": "careful, perhaps too careful",
+   "next": "look for the words: each month, each year, until canceled"
+  },
+  "free-is-free": {
+   "looks": "thinks that free stays free",
+   "suggests": "the word is large, the rest is small",
+   "next": "ask: what happens on the day after the trial?"
+  },
+  "gone-from-the-screen": {
+   "looks": "thinks that deleting or not using it ends it",
+   "suggests": "out of sight",
+   "next": "ask: who told the seller?"
+  },
+  "small-does-not-matter": {
+   "looks": "looks at the monthly price only",
+   "suggests": "three dollars sound like nothing",
+   "next": "say: times twelve"
+  },
+  "does-it-alone": {
+   "looks": "would sign up, pay or click alone",
+   "suggests": "it takes only one tap",
+   "next": "say: money and real names are for a grown-up"
+  }
+ },
+ "lines": {
+  "sbk": "how is it paid?",
+  "sbk.o": "you pay, and that is all",
+  "sbk.r": "the money goes out each time, until somebody cancels",
+  "sby": "what does it cost in one year?",
+  "sby.why": "a year has 12 months; count how often it is paid and multiply",
+  "sbn.trial": "what happens on day 8, if nobody does anything?",
+  "sbn.trial.why": "many trials go on by themselves; so the last day belongs in the calendar",
+  "sbn.card": "why does it want that?",
+  "sbn.card.why": "the card is there for the day after the trial",
+  "sbn.del": "what happens to the payments?",
+  "sbn.del.why": "the app is only the picture on the screen; the contract is with the seller",
+  "sbn.unused": "what does it cost?",
+  "sbn.unused.why": "it is paid by the month, not by the film",
+  "sbn.up": "how can one notice such a thing?",
+  "sbn.up.why": "prices can go up quietly; a grown-up looks through the list now and then",
+  "sbn.tap": "what do you do?",
+  "sbn.tap.why": "one tap can start something that is paid each week; the money is not yours to give",
+  "sbn.proof": "what is wise?",
+  "sbn.proof.why": "if money is taken all the same, he can show when he canceled",
+  "sbn.mail": "what is right?",
+  "sbn.mail.why": "such mails are often fake; the grown-up opens the real page by its own address",
+  "sbn.bund": "what is cheaper for you?",
+  "sbn.bund.why": "a pack saves money only when you use what is in it",
+  "sbn.how": "which question comes before signing up?",
+  "sbn.how.why": "easy in, hard out: a grown-up reads that before the start; rules differ by country"
+ },
+ "tasks": [
+  {
+   "id": "once-or-again",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "sbk",
+    "groups": {
+     "o": "once",
+     "r": "again and again"
+    },
+    "items": [
+     {
+      "t": "A ticket for one film",
+      "g": "o",
+      "e": {
+       "r": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "A game for $12, yours to keep",
+      "g": "o",
+      "e": {
+       "r": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "A song, bought for $1",
+      "g": "o",
+      "e": {
+       "r": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "A used bike",
+      "g": "o",
+      "e": {
+       "r": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "One day at the swimming pool",
+      "g": "o",
+      "e": {
+       "r": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "A book from the shop",
+      "g": "o",
+      "e": {
+       "r": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "A poster for your wall",
+      "g": "o",
+      "e": {
+       "r": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "A bus ride into town",
+      "g": "o",
+      "e": {
+       "r": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "A toy at the flea market",
+      "g": "o",
+      "e": {
+       "r": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "A new battery for the clock",
+      "g": "o",
+      "e": {
+       "r": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "Films at home for $9 a month",
+      "g": "r",
+      "e": {
+       "o": "thinks-it-is-over"
+      }
+     },
+     {
+      "t": "Extra space for photos, $2 a month",
+      "g": "r",
+      "e": {
+       "o": "thinks-it-is-over"
+      }
+     },
+     {
+      "t": "A comic in the mail each week",
+      "g": "r",
+      "e": {
+       "o": "thinks-it-is-over"
+      }
+     },
+     {
+      "t": "A game pass that renews by itself",
+      "g": "r",
+      "e": {
+       "o": "thinks-it-is-over"
+      }
+     },
+     {
+      "t": "Music without ads, $5 a month",
+      "g": "r",
+      "e": {
+       "o": "thinks-it-is-over"
+      }
+     },
+     {
+      "t": "A club, $40 each year",
+      "g": "r",
+      "e": {
+       "o": "thinks-it-is-over"
+      }
+     },
+     {
+      "t": "A news page, $1 a week",
+      "g": "r",
+      "e": {
+       "o": "thinks-it-is-over"
+      }
+     },
+     {
+      "t": "A trial week, then $8 a month",
+      "g": "r",
+      "e": {
+       "o": "thinks-it-is-over"
+      }
+     },
+     {
+      "t": "A box of snacks each month",
+      "g": "r",
+      "e": {
+       "o": "thinks-it-is-over"
+      }
+     },
+     {
+      "t": "A drawing app, $30 a year",
+      "g": "r",
+      "e": {
+       "o": "thinks-it-is-over"
+      }
+     },
+     {
+      "t": "A museum ticket for Sunday",
+      "g": "o",
+      "e": {
+       "r": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "A film for $10, yours to keep",
+      "g": "o",
+      "e": {
+       "r": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "A pair of socks",
+      "g": "o",
+      "e": {
+       "r": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "A wall calendar for the year, $8",
+      "g": "o",
+      "e": {
+       "r": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "A kite from the toy shop",
+      "g": "o",
+      "e": {
+       "r": "sees-traps-everywhere"
+      }
+     },
+     {
+      "t": "A phone plan for $20 a month",
+      "g": "r",
+      "e": {
+       "o": "thinks-it-is-over"
+      }
+     },
+     {
+      "t": "Extra game levels, $3 every week",
+      "g": "r",
+      "e": {
+       "o": "thinks-it-is-over"
+      }
+     },
+     {
+      "t": "A magazine, until you cancel",
+      "g": "r",
+      "e": {
+       "o": "thinks-it-is-over"
+      }
+     },
+     {
+      "t": "A club card that renews each spring",
+      "g": "r",
+      "e": {
+       "o": "thinks-it-is-over"
+      }
+     },
+     {
+      "t": "A meal box every Friday",
+      "g": "r",
+      "e": {
+       "o": "thinks-it-is-over"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-a-year-costs",
+   "can": "year",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "sby",
+    "pairs": [
+     {
+      "q": "$2 each month",
+      "a": "$24",
+      "near": [
+       "$20",
+       "$36"
+      ]
+     },
+     {
+      "q": "$3 each month",
+      "a": "$36",
+      "near": [
+       "$24",
+       "$20"
+      ]
+     },
+     {
+      "q": "$4 each month",
+      "a": "$48",
+      "near": [
+       "$40",
+       "$60"
+      ]
+     },
+     {
+      "q": "$5 each month",
+      "a": "$60",
+      "near": [
+       "$72",
+       "$84"
+      ]
+     },
+     {
+      "q": "$6 each month",
+      "a": "$72",
+      "near": [
+       "$84",
+       "$96"
+      ]
+     },
+     {
+      "q": "$7 each month",
+      "a": "$84",
+      "near": [
+       "$72",
+       "$96"
+      ]
+     },
+     {
+      "q": "$8 each month",
+      "a": "$96",
+      "near": [
+       "$84",
+       "$108"
+      ]
+     },
+     {
+      "q": "$9 each month",
+      "a": "$108",
+      "near": [
+       "$96",
+       "$84"
+      ]
+     },
+     {
+      "q": "$10 each month",
+      "a": "$120",
+      "near": [
+       "$108",
+       "$96"
+      ]
+     },
+     {
+      "q": "$11 each month",
+      "a": "$132",
+      "near": [
+       "$144",
+       "$180"
+      ]
+     },
+     {
+      "q": "$12 each month",
+      "a": "$144",
+      "near": [
+       "$120",
+       "$180"
+      ]
+     },
+     {
+      "q": "$15 each month",
+      "a": "$180",
+      "near": [
+       "$144",
+       "$108"
+      ]
+     },
+     {
+      "q": "$5, paid 4 times a year",
+      "a": "$20",
+      "near": [
+       "$24",
+       "$60"
+      ]
+     },
+     {
+      "q": "$10, paid 4 times a year",
+      "a": "$40",
+      "near": [
+       "$48",
+       "$120"
+      ]
+     },
+     {
+      "q": "$30, paid 2 times a year",
+      "a": "$60",
+      "near": [
+       "$36",
+       "$48"
+      ]
+     },
+     {
+      "q": "$9, paid 4 times a year",
+      "a": "$36",
+      "near": [
+       "$24",
+       "$40"
+      ]
+     },
+     {
+      "q": "$6, paid 4 times a year",
+      "a": "$24",
+      "near": [
+       "$72",
+       "$36"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-happens-next",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "sbn",
+    "items": [
+     {
+      "id": "trial",
+      "show": "Free for 7 days! Below it, very small: then $8 a month until canceled.",
+      "a": "The first $8 are taken",
+      "no": {
+       "The app says goodbye and turns itself off": "free-is-free",
+       "Nothing, free is free": "free-is-free"
+      }
+     },
+     {
+      "id": "card",
+      "show": "A free trial asks for the number of a bank card.",
+      "a": "So that it can charge when the week is over",
+      "no": {
+       "To check the user’s age": "free-is-free",
+       "To make the week longer": "free-is-free"
+      }
+     },
+     {
+      "id": "del",
+      "show": "Aunt Jo deletes an app she pays for each month.",
+      "a": "They go on until she cancels",
+      "no": {
+       "They stop, since the app is gone from her phone": "gone-from-the-screen",
+       "She gets money back": "gone-from-the-screen"
+      }
+     },
+     {
+      "id": "unused",
+      "show": "Nobody has opened the film service for five months.",
+      "a": "As much as before",
+      "no": {
+       "Nothing, since nobody used it at all": "gone-from-the-screen",
+       "Half, since it was used less": "gone-from-the-screen"
+      }
+     },
+     {
+      "id": "up",
+      "show": "The price was $6. Now $8 are taken. A mail had said so, months ago.",
+      "a": "By looking through the payments",
+      "no": {
+       "By waiting until somebody calls about it": "small-does-not-matter",
+       "One cannot, prices are secret": "small-does-not-matter"
+      }
+     },
+     {
+      "id": "tap",
+      "show": "In a game a button says: Go on for only $1! The tablet remembers the card.",
+      "a": "Do not tap, ask a grown-up",
+      "no": {
+       "Tap once, since one dollar is so little": "small-does-not-matter",
+       "Buy it, then tell a grown-up": "does-it-alone"
+      }
+     },
+     {
+      "id": "proof",
+      "show": "Dad cancels a service. The page says: you have canceled.",
+      "a": "Keeping a picture of that page",
+      "no": {
+       "Closing it and forgetting it": "gone-from-the-screen",
+       "Signing up again to see": "does-it-alone"
+      }
+     },
+     {
+      "id": "mail",
+      "show": "A mail says: your film service ends today! Click here and type in your card.",
+      "a": "Do not click, show a grown-up",
+      "no": {
+       "Click before the day ends": "does-it-alone",
+       "Answer: no thanks": "does-it-alone"
+      }
+     },
+     {
+      "id": "bund",
+      "show": "Three services in one pack for $20. You would use only one, which costs $9 alone.",
+      "a": "The one for $9",
+      "no": {
+       "The pack, as you get three for one price": "small-does-not-matter",
+       "Both cost the same": "small-does-not-matter"
+      }
+     },
+     {
+      "id": "how",
+      "show": "Two music services cost the same. With one you cancel on its page; the other wants a letter.",
+      "a": "How do we get out again?",
+      "no": {
+       "Which one has the nicer picture on its page?": "free-is-free",
+       "Who is quicker?": "does-it-alone"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-list-to-tidy",
+   "can": "audit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "Moonfilm $9, watched each week; Plinkmusic $5, last used in spring; Cloudbox $2, all photos are in it",
+      "goal": "save at least $50 in a year",
+      "ans": "without Plinkmusic $60 are saved"
+     },
+     {
+      "l": "Zappgames $8, played daily; Comix $4, unread since winter; Fitfox $6, used twice",
+      "goal": "save at least $100 in a year",
+      "ans": "without Comix and Fitfox $120 are saved"
+     },
+     {
+      "l": "Moonfilm $9 and Starfilm $7, both watched now and then; Recipe Club $3, used on Sundays",
+      "goal": "keep one film service at a time",
+      "ans": "taking turns, half a year each, costs $96 and not $192"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a made-up family has this list, prices for each month: {l} | their wish: {goal}",
+   "ask": "your child writes for each: a year costs..., used?, keep or stop? | one answer: {ans} | then you argue for one that your child wants to stop: my film is in there! | ask: what must be saved before stopping, such as photos? what day would you put in the calendar to look again?",
+   "watch": [
+    {
+     "see": "asks who uses it before stopping it",
+     "means": "thinks of people too, not only of sums",
+     "next": "ask: how could they share or take turns?"
+    },
+    {
+     "see": "stops everything",
+     "means": "saves the most, and somebody will be sad",
+     "next": "ask: which one would you miss tomorrow?"
+    },
+    {
+     "see": "keeps all since each is so small",
+     "means": "the monthly price hides the sum",
+     "next": "add up the year for all of them"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, passwords, accounts or card numbers | nobody signs up, buys or cancels anything for this card; a grown-up decides about real ones"
+  },
+  {
+   "id": "the-day-before",
+   "can": "mark",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a trial of 7 days that starts on Monday the 3rd",
+      "ans": "days 1 to 7 are the 3rd to the 9th; mark the 7th or 8th"
+     },
+     {
+      "s": "a trial of 14 days that starts on the 10th",
+      "ans": "the last day is the 23rd; mark the 21st or 22nd"
+     },
+     {
+      "s": "a trial of 30 days that starts on the 1st of a month with 31 days",
+      "ans": "the last day is the 30th; mark the 28th or 29th"
+     }
+    ]
+   },
+   "materials": "an empty month drawn on paper, 31 fields | a pencil",
+   "setup": "made up: {s}",
+   "ask": "your child counts the days on the calendar; the first day counts as day 1 | circles the last free day, and makes a star one or two days before it | answer: {ans} | ask: why not wait for the last day? what must be written at the star, so that somebody else would understand it?",
+   "watch": [
+    {
+     "see": "counts the first day too, and leaves a day or two",
+     "means": "plans with a margin",
+     "next": "ask: what if that day is a holiday?"
+    },
+    {
+     "see": "is one day late",
+     "means": "the usual slip: 10 and 14 make 24",
+     "next": "put a finger on the 10th: that is day 1"
+    },
+    {
+     "see": "writes only: stop!",
+     "means": "clear today, a riddle in three weeks",
+     "next": "ask: stop what, where, how?"
+    }
+   ],
+   "safety": "made-up examples only: no real names, addresses, passwords, accounts or card numbers | nobody signs up, buys or cancels anything for this card; a grown-up decides about real ones"
+  }
+ ],
+ "left_out": {
+  "passwords, accounts": "in online-account-management",
+  "real statements": "for the grown-up alone"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/getting-and-out-free-trials-auto-renewals-and-negative-option-subscriptions"
+ ]
+}

@@ -17,7 +17,7 @@ status: validated
 # Line Plots
 
 ## Core Idea
-A line plot (also called a dot plot) displays data along a number line, with an X or dot above each value for each occurrence. In fourth grade, line plots frequently use fractional measurements (lengths measured to the nearest 1/4 or 1/2 inch), connecting data analysis to fraction understanding. Students learn to create line plots from raw data, read information from existing plots, and answer questions about the data: "What is the most common measurement?" "How many items are longer than 3/4 inch?" "What is the difference between the longest and shortest?"
+A line plot (also called a dot plot) shows data on a number line, with one X or dot above a value each time that value comes up. You will often plot lengths measured to the nearest 1/4 or 1/2 inch, so you use fractions too. You can make a line plot from a list of data, read one, and answer questions such as "What is the most common measurement?", "How many items are longer than 3/4 inch?" and "What is the difference between the longest and shortest?"
 
 ## How It's Best Learned
 1. Tear ten strips of paper, each as close to 4 inches long as your eye can judge, with no ruler.

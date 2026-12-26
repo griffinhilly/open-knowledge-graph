@@ -1,0 +1,129 @@
+{
+ "title": "Natural and manufactured materials",
+ "intro": "Your child is learning to tell stuff that was only shaped from stuff that was made into something new, and why a job gets one or the other.",
+ "errors": {
+  "starts-at-the-end": {
+   "means": "The finished thing is the part we know, so your child may have begun there.",
+   "next": "Ask, \"What was it before that?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not see what each step needs.",
+   "next": "Ask, \"Could that be done with it as it is now?\""
+  },
+  "handled-means-new": {
+   "means": "A machine did something to it, so your child may think it is a new stuff.",
+   "next": "Ask, \"Is it still wood? Is it still wool?\""
+  },
+  "forgets-the-change": {
+   "means": "Glass and steel look as if they had always been there, so your child may miss the change.",
+   "next": "Ask, \"Could you find this lying in nature?\""
+  },
+  "natural-is-better": {
+   "means": "The word \"natural\" sounds good, so your child may take it for better or safer.",
+   "next": "Ask, \"Better for what?\""
+  },
+  "made-is-better": {
+   "means": "New things look clever, so your child may think they are better in all ways.",
+   "next": "Ask, \"What happens to it in the rain, in the fire, after use?\""
+  },
+  "comes-from-nothing": {
+   "means": "The beginning is never seen in a shop, so your child may not know of it.",
+   "next": "Ask, \"What did the truck bring to the factory?\""
+  }
+ },
+ "tasks": {
+  "from-raw-to-thing": {
+   "title": "From raw stuff to thing",
+   "about": "This checks whether your child can put the way from raw stuff to thing in order."
+  },
+  "shaped-or-new-stuff": {
+   "title": "Shaped or new stuff?",
+   "about": "This checks whether your child can tell shaping from making new stuff."
+  },
+  "why-this-stuff": {
+   "title": "Why this stuff?",
+   "about": "This checks whether your child can explain why a job got this material."
+  },
+  "trace-it-back": {
+   "title": "Trace it back",
+   "materials": "Paper and a pencil, and {thing}.",
+   "setup": "Put the thing in the middle and draw it.",
+   "say": "Ask your child to name its parts and draw a line from each part back to where it began: plant, animal, or out of the ground. At each line ask, \"Only shaped, or made into new stuff?\" Then look up together the one you were not sure of. For you: {ans}. Ask, \"Which part could be made of something else? What would get worse?\"",
+   "watch": [
+    {
+     "see": "Finds a part that is in between.",
+     "means": "That is good. People made the boxes.",
+     "next": "Ask, \"What speaks for the one, and what for the other?\""
+    },
+    {
+     "see": "Stops at \"from the shop\".",
+     "means": "That is the usual end of what we see.",
+     "next": "Ask, \"And what came to the factory on a truck?\""
+    },
+    {
+     "see": "Says, \"I do not know what that is.\"",
+     "means": "Nobody knows them all.",
+     "next": "Say, \"Write a question mark. We will look it up.\""
+    }
+   ],
+   "safety": "Whole things stay whole: nothing is cut open or taken apart. Pencils and pens point down when walking about."
+  },
+  "why-plywood": {
+   "title": "Why plywood?",
+   "materials": "Two sheets of newspaper, one to try and one to cut. Also baking paper so that nothing sticks to the book, white school glue and a brush, scissors and a heavy book.",
+   "setup": "First tear one sheet from the top down, then from the side. One way goes straight, the other goes crooked. The straight way runs along the grain. Cut six squares as large as a hand, and draw an arrow along the grain on each.",
+   "say": "Your child glues three squares with a thin film, the arrow of the middle one across the other two. That is A. For B: {b}. Put baking paper under and over both, lay the book on top and leave it until tomorrow. Then tear A and B from the top and from the side, and hold each by one end. Ask, \"Which one droops?\" Usual result: {r}. Ask, \"Why do builders glue wood in crossed layers?\"",
+   "watch": [
+    {
+     "see": "Says that the crossed layers help each other.",
+     "means": "Your child has the idea of plywood.",
+     "next": "Ask, \"Why an odd number of layers in real plywood?\" It is so that both outer faces run the same way."
+    },
+    {
+     "see": "Uses so much glue that all is soaked.",
+     "means": "Thin works better.",
+     "next": "Spread a thin film, then press."
+    },
+    {
+     "see": "Tears before it is dry.",
+     "means": "Waiting is hard.",
+     "next": "Say that wet paper is weak. Keep one for tomorrow and compare."
+    }
+   ],
+   "safety": "School glue stays on the table and not near the mouth. Wash hands after. The book lies on the table, not on an edge. Use scissors with round tips. Your child sits down to cut and carries them with the blades closed in the palm, with a grown-up in the room."
+  }
+ },
+ "lines": {
+  "ntr": "How does a tree become a book? Tap them in order. Then tap the check mark.",
+  "ntr.why": "The wood is taken apart into fibers, the wet fibers become a sheet, and only a dry sheet can be printed.",
+  "nsd": "How does sand become a window? Tap them in order. Then tap the check mark.",
+  "nsd.why": "Sand must melt before it can flow flat, and cool before it can be cut.",
+  "nor": "How does rock become a spoon? Tap them in order. Then tap the check mark.",
+  "nor.why": "The metal must come out of the rock first. Then it is made into steel, rolled and pressed.",
+  "nct": "How does cotton become a shirt? Tap them in order. Then tap the check mark.",
+  "nct.why": "Seeds out, thread, cloth, pieces, seams: each step needs the one before.",
+  "nms": "Was the stuff only shaped, or did it become a new stuff? Tap one. Then tap the check mark.",
+  "nms.s": "It was cut, spun, woven or polished, but it is still the same stuff.",
+  "nms.n": "Heat or mixing changed the stuff itself. You would not find it like this in nature.",
+  "nwy.zero": "What is right? Tap one. Then tap the check mark.",
+  "nwy.zero.why": "Factories change stuff. They cannot make it out of nothing.",
+  "nwy.stone": "What is left? Tap one. Then tap the check mark.",
+  "nwy.stone.why": "Natural does not always mean that it rots.",
+  "nwy.berry": "What does that tell you about eating it? Tap one. Then tap the check mark.",
+  "nwy.berry.why": "Natural tells where it comes from, not whether it is safe. Never eat an unknown berry.",
+  "nwy.ply": "What is that good for? Tap one. Then tap the check mark.",
+  "nwy.ply.why": "Wood splits along its grain, and crossed layers hold one another.",
+  "nwy.two": "Why do bridge builders like that about steel? Tap one. Then tap the check mark.",
+  "nwy.two.why": "Made stuff can be kept even. A grown board must be looked at one by one.",
+  "nwy.paper": "What do you call paper? Tap one. Then tap the check mark.",
+  "nwy.paper.why": "The fibers grew in a tree, and the sheet was made by people. Not everything fits one box.",
+  "nwy.pot": "What did the fire do? Tap one. Then tap the check mark.",
+  "nwy.pot.why": "Dried clay goes soft again. Fired clay has become a new, hard stuff.",
+  "nwy.coat": "Which reason fits the job? Tap one. Then tap the check mark.",
+  "nwy.coat.why": "The job decides. Here water must stay out.",
+  "nwy.towel": "Which reason fits the job? Tap one. Then tap the check mark.",
+  "nwy.towel.why": "The job decides. Here water must go in.",
+  "nwy.spider": "What does that show? Tap one. Then tap the check mark.",
+  "nwy.spider.why": "One example says something about spider silk, not about all natural stuff."
+ }
+}

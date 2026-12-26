@@ -22,61 +22,67 @@ status: validated
 # Clicking Links and Buttons on Web Pages
 
 ## Core Idea
-Websites have links (usually blue, underlined text) and buttons (usually colored boxes) that you can click on with your mouse. Clicking a link takes you to a different web page, usually related to the text. Clicking a button might submit a form, play a video, or do something else on the website.
+A **link** opens another page or another place on the page. Often it is colored or underlined, but not always. A **button** does something, such as play, print or send, and some buttons open a new page as well. You click with a mouse or tap with a finger, so read the words first: what do they promise? If you are not sure, do not click to find out; ask a grown-up.
 
 ## How It's Best Learned
-Open a website with children and find a link. Have them move the mouse over it to see it change or highlight. Then, on a page that a grown-up has opened and chosen, the child clicks the link and sees the new page load, with the grown-up beside them.
+1. Draw a page on paper with three links and a button. Somebody else is the visitor, and you are the computer.
+2. A grown-up opens a page that they have chosen, and stays beside you for every step on the screen. Keep your hands in your lap and point: is it a link, a button, only text or an ad?
+3. With a mouse, rest the pointer on a link. It often becomes a hand, and a lower corner often shows the address. A touch screen shows neither.
+4. Say what will happen before anything is clicked.
+5. Then, with the grown-up beside you, click the link on the page that they chose and see the new page load.
 
 ## Common Misconceptions
-- Thinking all blue text is a link (only underlined blue text usually is).
-- Not knowing that buttons can look different on different websites.
-- Clicking when the mouse isn't directly over the link or button.
+- Links are always blue and underlined. (Pages choose their own colors, and a link can also be a picture.)
+- A button never leaves the page. (Many do something right there, but some open a new page.)
+- The pointing hand means it is safe. (It only shows that it can be clicked.)
+- Clicking is a good way to find out. (The click itself can be the risk. Ask a grown-up.)
+- If nothing happens, click many times. (Wait first; it may be on its way.)
 
 ## Questions
 
 ```yaml
-- question: "You are reading a recipe online and click 'Print Recipe.' The page reformats into a printer-friendly view. Did you click a link or a button, and why?"
+- question: "On a recipe page you read four things you could click. Which one tells the computer to do something?"
   type: multiple-choice
   options:
-    - "A link — because clicking navigated the page to a new view"
-    - "A link — because it was probably blue or underlined text"
-    - "A button — because it performed an action on the current page rather than taking you to a new website"
-    - "A button — because buttons are always found on recipe websites"
+    - "More soup recipes from our kitchen"
+    - "About the cook"
+    - "Print this recipe on paper"
+    - "Back to the start page"
   answer: 2
-  explanation: "Buttons perform actions on the current page — formatting for print, submitting a form, playing a video. Links navigate you to a new page or website. Even though the page changed visually, you stayed on the same recipe site; the action happened where you already were. The behavior, not the visual appearance, is what distinguishes a button from a link."
+  explanation: "Print is something to do. The other three are names of pages, so they are links. The words tell you more than color or shape."
 
-- question: "Before clicking something that looks like it might be a link, which two signals tell you it is a real link and where it leads?"
+- question: "You use a mouse and rest the pointer on a word. It becomes a pointing hand, and an address shows in a lower corner. What do you know now?"
   type: multiple-choice
   options:
-    - "The color of the text and whether it is larger than surrounding text"
-    - "Whether the cursor changes to a pointing hand AND whether a destination URL appears at the bottom-left of the browser window"
-    - "Whether the text is capitalized and whether it is inside a colored box"
-    - "The font style and whether other links appear nearby on the page"
+    - "That the page behind it is safe and real"
+    - "That it is a link, and where it says it goes"
+    - "That a grown-up has already checked the page for you and allowed it"
+    - "That it is an ad"
   answer: 1
-  explanation: "The most reliable signals are behavioral: the cursor changes from an arrow to a pointing hand when hovering over a link, and the destination URL appears in the browser's status bar (bottom-left corner) before you click. These signals work even when links are styled unconventionally — not blue, not underlined — which is common on modern websites. Color and font style alone are unreliable because they are purely design choices. The signals show that it is a link and where it goes, not that it is safe: if you are not sure, ask a grown-up first."
+  explanation: "The hand and the address show that it is a link and where it goes, not that it is safe. If you are not sure, ask a grown-up first. On a touch screen there is no hand, so there you read the words and ask."
 
 - question: "When you hover your mouse over a link, the cursor changes from an arrow to a pointing hand."
   type: true-false
   answer: true
-  explanation: "Yes — this cursor change is the most reliable visual indicator that an element is a clickable link. It works across all major browsers and is a consistent web standard. The cursor behavior tells you an element is interactive even when it does not follow the classic blue-underlined-text convention."
+  explanation: "Yes, in most browsers. The hand shows that you can click there, and some buttons show it too. It says nothing about safety, and a touch screen has no pointer."
 
 - question: "Clicking a button on a web page always takes you to a new web page."
   type: true-false
   answer: false
-  explanation: "Buttons perform actions on the current page — they do not navigate you away. Examples: 'Submit' sends a form, 'Play' starts a video, 'Add to Cart' updates a shopping list, 'Download' begins a file download. The core distinction is: links navigate; buttons act. A link takes you somewhere new; a button does something where you already are."
+  explanation: "Many buttons do something right where you are: play, pause, print, zoom. Some, such as Send, can open a new page after they have done their work. So read the words."
 
-- question: "What is the key difference between a link and a button on a web page? Describe what each one does when clicked."
+- question: "What is the difference between a link and a button? Give an example of each."
   type: short-answer
-  answer: "A link navigates you to a new location — a different page, a different website, or a different section of the same page. A button performs an action on the current page — submitting a form, playing media, adding to a cart, or downloading a file. The key test: does clicking take you somewhere new (link) or does something happen right here (button)?"
-  explanation: "This distinction is the foundation of web interaction. Understanding it helps you predict what will happen when you click something and also helps with safe browsing: a link that unexpectedly takes you somewhere unrelated is a warning sign, while a button that unexpectedly downloads something is suspicious. Both elements have predictable, consistent behavior once you understand the underlying difference."
+  answer: "A link opens another page or place, for example: More about owls. A button does something, for example: Play."
+  explanation: "The line is not sharp: some buttons open a page when they are done. If something you did not expect happens, stop, close it and tell a grown-up."
 ```
 
 ## Explainer
 
 You've learned to open a web browser and move the mouse pointer around the screen. The next step is understanding how a webpage responds when you click on things. Unlike a printed page, a website is a live document with **interactive elements** built into it — parts that are designed to respond when you click, not just display text. The two most common interactive elements are **links** and **buttons**, and recognizing them is the foundation of navigating the web.
 
-A **hyperlink** (usually just called a "link") is text or an image that, when clicked, takes your browser to a different web address — a new page, a different website, or a new section of the same page. The long-standing browser convention is that links appear as blue, underlined text, though modern websites often style them differently: differently-colored text, underlined text of any color, or even images. The most reliable signal is not visual styling but cursor behavior: when you hover the mouse over a link, the cursor changes from an arrow pointer to a pointing hand. You can also look at the bottom-left corner of the browser window while hovering — the destination web address (called a **URL**) appears there, letting you preview where the link will take you before clicking.
+A **hyperlink** (usually just called a "link") is text or an image that, when clicked, takes your browser to a different web address — a new page, a different website, or a new section of the same page. The long-standing browser convention is that links appear as blue, underlined text, though modern websites often style them differently: differently-colored text, underlined text of any color, or even images. With a mouse, the pointer mostly becomes a hand when it rests on a link. On a tablet or phone there is no pointer, so read the words. You can also look at the bottom-left corner of the browser window while hovering — the destination web address (called a **URL**) appears there, letting you preview where the link will take you before clicking. Do this with a grown-up who is beside you and stays.
 
-A **button** is an interactive element that performs an action on the current page rather than navigating you away. Common examples: "Submit" on a form, "Play" on a video, "Add to Cart" in an online store, or "Download" for a file. Buttons typically look like raised or colored rectangles with a label inside. When you click a button, the page responds immediately — a video starts, a form sends, a file begins downloading. The core distinction from links is: a link navigates you somewhere new; a button does something where you already are. Modern websites sometimes blur this visual distinction, but the behavioral difference stays consistent.
+A **button** does something: Play starts a film, Print prints, and Send sends a form. Often it looks like a colored box with a word in it. Most buttons work right where you are, and some open a new page when they are done. Download brings a file onto the computer, and only a grown-up does that. When nothing seems to happen, wait, because many clicks can send a thing many times.
 
 One important habit to develop early: before clicking any link or button, pause briefly to ask whether it makes sense in context. Legitimate websites don't surprise you with unexpected requests. A link that fits the page and shows an address you know is a good sign, but no proof: fake sites copy real names and looks. Ask a grown-up before you click a link in a message, a pop-up or an ad. Never type a password, name or address, and never download, on a page that a link brought you to. Ask a grown-up, who goes to the real site by its own address. A button that suddenly appears while you're reading a recipe, urging you to "Download a Critical Update Now," is suspicious. The pointing hand shows that something is a link, not that it is safe. The address preview helps you notice a wrong address. When you are not sure, do not click, and ask a grown-up. Building the reflex of glancing at the URL before clicking is one of the most valuable habits in digital literacy.

@@ -1,0 +1,440 @@
+{
+ "topic": "inclined-planes-in-building",
+ "understand": {
+  "pick": "the builder picks the slope: gentle needs less push but more room",
+  "sum": "room needed: height times the feet of ramp for each foot of height",
+  "rule": "wheelchair ramps have rules; in the US for new public buildings: at least 12 along for each 1 up, a flat rest after 30 inches of height at most; other countries have their own",
+  "fold": "too little room: fold the ramp into a zigzag with flat turns, or wind it round",
+  "screw": "a screw is a ramp wound round a rod; close threads: more turns, less effort for each",
+  "hold": "rubbing keeps a screw or a wedge from sliding back"
+ },
+ "can": {
+  "room": {
+   "claim": "produce",
+   "does": "works out how long a ramp must be"
+  },
+  "pick": {
+   "claim": "explain",
+   "does": "chooses slope, zigzag, screw or wedge for a job"
+  },
+  "fold": {
+   "claim": "transfer",
+   "does": "fits a long ramp into a small yard"
+  },
+  "wind": {
+   "claim": "explain",
+   "does": "winds a paper ramp into a screw and compares threads"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and point to each part"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "steep-saves-work": {
+   "looks": "chooses the short, steep one where force is scarce",
+   "suggests": "short looks like less work",
+   "next": "ask: who has to push, and how strong are they?"
+  },
+  "forgets-the-room": {
+   "looks": "chooses a gentle slope where there is no room for it",
+   "suggests": "has learned that gentle is better",
+   "next": "ask: how long is the yard?"
+  },
+  "forgets-rubbing": {
+   "looks": "forgets that rubbing holds it or slows it",
+   "suggests": "nobody sees rubbing",
+   "next": "ask: what if it were made of ice?"
+  },
+  "screw-is-no-ramp": {
+   "looks": "sees no ramp in a screw",
+   "suggests": "the ramp is wound up and tiny",
+   "next": "wind a paper triangle round a pencil"
+  }
+ },
+ "lines": {
+  "rom": "how long does the ramp get?",
+  "rom.why": "height times the feet along for each foot up",
+  "slo.yard": "what does the builder do?",
+  "slo.yard.why": "a zigzag keeps the slope gentle in a short yard",
+  "slo.rest": "what are they for?",
+  "slo.rest.why": "on a slope a wheelchair wants to roll back; a flat place gives a rest",
+  "slo.cars": "why is that possible?",
+  "slo.cars.why": "the slope is chosen for the force that is there, and it saves room",
+  "slo.road": "what is the price for the gentle slope?",
+  "slo.road.why": "less force at each spot, over a longer way",
+  "slo.thread": "which one needs more turns to go in all the way?",
+  "slo.thread.why": "each turn moves the screw by one gap; small gaps, many turns, and each turn is easier",
+  "slo.lid": "where is the ramp?",
+  "slo.lid.why": "run your eye along the ridge: it climbs as it goes round",
+  "slo.hold": "what keeps it in?",
+  "slo.hold.why": "wood presses on the long thread, and rubbing stops it from sliding down its own ramp",
+  "slo.door": "what is missing on the tile?",
+  "slo.door.why": "the slope presses the wedge down, and rubbing keeps it there",
+  "slo.cart": "who has to push harder?",
+  "slo.cart.why": "the same height on a shorter way is steeper",
+  "slo.rain": "what would you change?",
+  "slo.rain.why": "feet and wheels need rubbing to hold on a slope"
+ },
+ "tasks": [
+  {
+   "id": "how-much-room",
+   "can": "room",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "rom",
+    "pairs": [
+     {
+      "q": "Up 1 foot, with 12 feet along for each foot up",
+      "a": "12 feet",
+      "near": [
+       "16 feet",
+       "18 feet"
+      ]
+     },
+     {
+      "q": "Up 2 feet, with 12 feet along for each foot up",
+      "a": "24 feet",
+      "near": [
+       "20 feet",
+       "18 feet"
+      ]
+     },
+     {
+      "q": "Up 3 feet, with 12 feet along for each foot up",
+      "a": "36 feet",
+      "near": [
+       "30 feet",
+       "24 feet"
+      ]
+     },
+     {
+      "q": "Up 5 feet, with 12 feet along for each foot up",
+      "a": "60 feet",
+      "near": [
+       "40 feet",
+       "36 feet"
+      ]
+     },
+     {
+      "q": "Up 2 feet, with 10 feet along for each foot up",
+      "a": "20 feet",
+      "near": [
+       "12 feet",
+       "18 feet"
+      ]
+     },
+     {
+      "q": "Up 3 feet, with 10 feet along for each foot up",
+      "a": "30 feet",
+      "near": [
+       "36 feet",
+       "40 feet"
+      ]
+     },
+     {
+      "q": "Up 4 feet, with 10 feet along for each foot up",
+      "a": "40 feet",
+      "near": [
+       "30 feet",
+       "60 feet"
+      ]
+     },
+     {
+      "q": "Up 6 feet, with 10 feet along for each foot up",
+      "a": "60 feet",
+      "near": [
+       "40 feet",
+       "36 feet"
+      ]
+     },
+     {
+      "q": "Up 2 feet, with 8 feet along for each foot up",
+      "a": "16 feet",
+      "near": [
+       "12 feet",
+       "20 feet"
+      ]
+     },
+     {
+      "q": "Up 3 feet, with 8 feet along for each foot up",
+      "a": "24 feet",
+      "near": [
+       "30 feet",
+       "36 feet"
+      ]
+     },
+     {
+      "q": "Up 5 feet, with 8 feet along for each foot up",
+      "a": "40 feet",
+      "near": [
+       "36 feet",
+       "60 feet"
+      ]
+     },
+     {
+      "q": "Up 2 feet, with 6 feet along for each foot up",
+      "a": "12 feet",
+      "near": [
+       "16 feet",
+       "18 feet"
+      ]
+     },
+     {
+      "q": "Up 3 feet, with 6 feet along for each foot up",
+      "a": "18 feet",
+      "near": [
+       "24 feet",
+       "20 feet"
+      ]
+     },
+     {
+      "q": "Up 4 feet, with 5 feet along for each foot up",
+      "a": "20 feet",
+      "near": [
+       "16 feet",
+       "24 feet"
+      ]
+     },
+     {
+      "q": "Up 4 feet, with 4 feet along for each foot up",
+      "a": "16 feet",
+      "near": [
+       "20 feet",
+       "18 feet"
+      ]
+     },
+     {
+      "q": "Up 6 feet, with 3 feet along for each foot up",
+      "a": "18 feet",
+      "near": [
+       "12 feet",
+       "24 feet"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "pick-the-slope",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "slo",
+    "items": [
+     {
+      "id": "yard",
+      "show": "A gentle ramp would be 24 feet long. The yard is only 14 feet long, but wide.",
+      "a": "Fold the ramp, with a flat turn",
+      "no": {
+       "Build it steeper, so that it fits": "steep-saves-work",
+       "Build all 24 feet out into the street": "forgets-the-room"
+      }
+     },
+     {
+      "id": "rest",
+      "show": "A long ramp for wheelchairs has flat places along the way.",
+      "a": "To rest, to stop and to turn",
+      "no": {
+       "To look nicer": "forgets-the-room",
+       "To save wood on the slope": "steep-saves-work"
+      }
+     },
+     {
+      "id": "cars",
+      "show": "A garage for cars has steeper ramps than a ramp for wheelchairs.",
+      "a": "Motors push harder than arms",
+      "no": {
+       "Cars are lighter than chairs": "forgets-rubbing",
+       "Steep ramps need less force from everybody": "steep-saves-work"
+      }
+     },
+     {
+      "id": "road",
+      "show": "A road climbs a mountain in many bends.",
+      "a": "The way up gets much longer",
+      "no": {
+       "The mountain gets flatter": "forgets-the-room",
+       "Cars need more force everywhere": "steep-saves-work"
+      }
+     },
+     {
+      "id": "thread",
+      "show": "Two screws are equally long. The threads of A lie close together, those of B far apart.",
+      "a": "Screw A, close threads",
+      "no": {
+       "Screw B, wide threads": "screw-is-no-ramp",
+       "Both need as many turns": "screw-is-no-ramp"
+      }
+     },
+     {
+      "id": "lid",
+      "show": "The lid of a jar goes round and comes down. It holds tight.",
+      "a": "In the slanted ridge on the glass",
+      "no": {
+       "In the flat top of the lid": "screw-is-no-ramp",
+       "There is none, a jar has no slope": "screw-is-no-ramp"
+      }
+     },
+     {
+      "id": "hold",
+      "show": "A screw holds two boards together. Nobody holds it, and it does not turn back.",
+      "a": "Rubbing all along its threads",
+      "no": {
+       "The weight of its head": "forgets-rubbing",
+       "The pointed tip at its end": "screw-is-no-ramp"
+      }
+     },
+     {
+      "id": "door",
+      "show": "A wedge under a door holds well on carpet. On a wet tile it slides away.",
+      "a": "Rubbing between wedge and floor",
+      "no": {
+       "A steeper, shorter wedge": "steep-saves-work",
+       "More weight on the door": "forgets-rubbing"
+      }
+     },
+     {
+      "id": "cart",
+      "show": "Two people of the same strength push the same cart up to the same stage. One ramp is 6 feet long, one is 18.",
+      "a": "The one on the 6 foot ramp",
+      "no": {
+       "The one on the 18 foot ramp, as it is longer": "steep-saves-work",
+       "Nobody": "forgets-the-room"
+      }
+     },
+     {
+      "id": "rain",
+      "show": "A ramp has the right slope. In rain people slip on it.",
+      "a": "The surface: make it rough",
+      "no": {
+       "The slope: make it steeper": "steep-saves-work",
+       "The color: paint it dark blue and shiny": "forgets-rubbing"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-ramp-in-a-small-yard",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "yard": "36 squares long and 6 wide",
+      "ans": "one straight run of 24 fits, with 5 flat squares at the door and 5 at the bottom: 5, 24 and 5 are 34"
+     },
+     {
+      "yard": "22 squares long and 14 wide",
+      "ans": "two runs of 12 beside each other, with a flat turn of 5 at the far end and the flat place of 5 at the door: 5, 12 and 5 are 22"
+     },
+     {
+      "yard": "18 squares long and 20 wide",
+      "ans": "three runs of 8 in a zigzag, with a flat turn of 5 after the first and the second, and 5 flat squares at the door: 5, 8 and 5 are 18"
+     }
+    ]
+   },
+   "materials": "squared paper; one square is one foot | a paper strip 24 squares long and 3 wide, cut by your child | pencil, scissors",
+   "setup": "draw the yard: {yard} | at one side stands a house; its door is 2 feet above the ground",
+   "ask": "the ramp is for a wheelchair: 12 feet along for each foot up; how long? answer: 24 | lay the strip into the yard; cut it into runs if it does not fit, and leave 5 squares for each flat turn and 5 flat squares at the door | the top of the ramp is at the door | one way: {ans} | other ways are fine if the runs add up to 24 and each turn is flat | ask: what would go wrong with a ramp of 10 feet?",
+   "watch": [
+    {
+     "see": "folds the strip and keeps all 24 squares",
+     "means": "has seen that the slope must not change",
+     "next": "ask: what if the door were 3 feet up?"
+    },
+    {
+     "see": "cuts a piece off to make it fit",
+     "means": "the usual shortcut: it becomes too steep",
+     "next": "ask: how high is the end now? is that the door?"
+    },
+    {
+     "see": "forgets the flat turns",
+     "means": "easy to overlook on paper",
+     "next": "turn a toy car round on the strip: does it need room?"
+    },
+    {
+     "see": "wants a lift or another door",
+     "means": "a real builder thinks of that too",
+     "next": "say: good; what would it cost, and what if the power fails?"
+    }
+   ],
+   "safety": "scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room | pencils and pens: point down when walking about | paper only: no real ramp is built, loaded or ridden for this"
+  },
+  {
+   "id": "a-paper-screw",
+   "can": "wind",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "2 inches high and 4 inches long",
+      "b": "2 inches high and 8 inches long",
+      "r": "the long one makes about twice as many rounds, and they lie closer together"
+     },
+     {
+      "a": "4 inches high and 8 inches long",
+      "b": "2 inches high and 8 inches long",
+      "r": "the lower one has the gentler slope: as many rounds, but closer together"
+     }
+    ]
+   },
+   "materials": "paper, a marker, tape, a pencil | scissors",
+   "setup": "two paper triangles, each with one square corner. A: {a} | B: {b} | color the slanted edge of each",
+   "ask": "ask first: where is the ramp in this triangle? | tape the high side along the pencil and wind the paper round it, bottom edge even | look at the colored line; count how often it goes round | the same with B | usual result: {r} | ask: which one would be the screw that is easier to turn? which one goes in faster? | then find the climbing ridge on a clean plastic bottle and turn its cap: how far down does it go in one round?",
+   "watch": [
+    {
+     "see": "says: gentle ramp, close threads, more turns, less effort",
+     "means": "has joined ramp and screw",
+     "next": "ask: why does a jar lid need only one short turn?"
+    },
+    {
+     "see": "the line does not go round but up",
+     "means": "wound the wrong way",
+     "next": "tape the high side, not the slanted edge, to the pencil"
+    },
+    {
+     "see": "says the steep one is better since it is quick",
+     "means": "right when speed counts",
+     "next": "ask: and if the wood is hard?"
+    }
+   ],
+   "safety": "scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room | bottle that held food or drink only | bottle caps, marker caps: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "telling ramps from wedges, measuring the pull, wedges in dough": "in inclined-planes-and-wedges",
+  "real screws and screwdrivers": "in basic-hand-tools"
+ },
+ "sources": [
+  "https://www.access-board.gov/ada/guides/chapter-4-ramps-and-curb-ramps/",
+  "https://en.wikipedia.org/wiki/Screw_(simple_machine) (summary only)"
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "title": "Gears and wheels",
+ "intro": "Your child is learning how gears push each other round, which way they turn, and what a small or a large gear gains and loses.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and point to each part."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "same-way-round": {
+   "means": "Your child may be thinking of belts and bike chains. In studies this is common.",
+   "next": "Lay two palms together and slide one. Ask, \"Which way is the other one pushed?\""
+  },
+  "big-is-fast": {
+   "means": "Big may look strong and quick to your child. It can be a stubborn idea.",
+   "next": "Count teeth. Ask, \"How many must go past?\""
+  },
+  "both-for-free": {
+   "means": "Machines look as if they could give both, and your child may think so.",
+   "next": "Ask, \"What did it cost?\""
+  },
+  "mixes-front-and-back": {
+   "means": "Two gears change at once on a bike, so your child may mix them up.",
+   "next": "Count together: in one round of the pedals, how many rounds does the wheel make?"
+  }
+ },
+ "tasks": {
+  "count-the-turns": {
+   "title": "Count the turns",
+   "about": "This checks whether your child can work out turns from teeth."
+  },
+  "which-way-how-hard": {
+   "title": "Which way, how hard?",
+   "about": "This checks whether your child can predict direction, speed and force."
+  },
+  "two-lids-and-a-line": {
+   "title": "Two lids and a line",
+   "materials": "You need {pair}, clean, with none smaller than an egg. Also a strip of paper longer than your arm, taped to the table, a marker and a ruler.",
+   "setup": "Make a dot on the rim of each lid. Draw a start line.",
+   "say": "Roll the big lid on its edge along the paper, from dot down to dot down again, and mark where it ends. Before the next roll ask, \"How many rounds will the small lid need for the same way?\" Roll and count. Usual result: {r}. Then lay both flat with rims touching, one fingertip loose in the middle of each. Turn one slowly by its rim, like a gear. Ask, \"Which way does the other one want to go?\" Answer: the opposite way. Ask, \"Why do real gears have teeth?\"",
+   "watch": [
+    {
+     "see": "Says the small one needs more rounds, and the way is the same.",
+     "means": "Your child has the rule.",
+     "next": "Ask, \"A gear with 60 teeth and one with 20: how many rounds?\""
+    },
+    {
+     "see": "Counts one round too many.",
+     "means": "Children often begin to count at the start dot.",
+     "next": "Say, \"Count each time the dot comes back down.\""
+    },
+    {
+     "see": "The second lid does not turn.",
+     "means": "Smooth rims slip.",
+     "next": "Say, \"That is why gears have teeth.\" Let one finger at the rim show which way it would be pushed."
+    },
+    {
+     "see": "The numbers do not come out even.",
+     "means": "Lids are seldom exactly half as wide.",
+     "next": "Ask, \"A bit more or a bit less than two?\""
+    }
+   ],
+   "safety": "Use plastic or wooden lids, with no cut metal edges. Small pieces are a choking risk for a child under 3 or one who mouths things. Marker caps count too."
+  },
+  "look-at-a-bike": {
+   "title": "Look at a bike",
+   "materials": "A bike with several gears that stands still and firm, or a clear picture of one. Paper and a pencil.",
+   "setup": "Hold or lean the bike so that it cannot fall. Nobody turns the pedals or the wheels.",
+   "say": "With hands behind the back, your child looks. Then your child draws the front gear, the back gears and the chain. Ask, \"Which way do both gears turn?\" They turn the same way, because the chain joins them. Ask, \"Which two would you pick for {ride}?\" Answer: {ans}. For a bike with one gear, ask what it is good at, and where it is hard work.",
+   "watch": [
+    {
+     "see": "Picks and gives the price: easy but slow, or fast but hard.",
+     "means": "Your child has the trade.",
+     "next": "Ask, \"Where else have you met this trade?\" Ramps and levers are two places."
+    },
+    {
+     "see": "Says large is always the hard one.",
+     "means": "That is true in front, and the other way round at the back.",
+     "next": "Ask, \"How often does the wheel go round for one round of the pedals?\""
+    },
+    {
+     "see": "Wants to turn the pedals.",
+     "means": "Your child is curious. Fingers can be cut or crushed between chain and gear.",
+     "next": "Say, \"Hands off. We use the drawing.\""
+    }
+   ],
+   "safety": "Chain and gears can cut off a fingertip. Nobody turns pedals or wheels, and no hands go near the chain. Tie long hair and scarves back. There is no riding for this card."
+  }
+ },
+ "lines": {
+  "gea": "The first gear turns round once. How much does the second one turn? Tap one. Then tap the check mark.",
+  "gea.why": "Just as many teeth go past on both gears. Divide the teeth of the first by the teeth of the second.",
+  "grr.two": "Which way does the right one turn? Tap one. Then tap the check mark.",
+  "grr.two.why": "Where they touch, one side goes down and pushes the other side down. So the wheels turn opposite ways.",
+  "grr.three": "Which way does the third turn? Tap one. Then tap the check mark.",
+  "grr.three.why": "Each touch turns the way round once more: against, then back again.",
+  "grr.ring": "What happens when you turn one? Tap one. Then tap the check mark.",
+  "grr.ring.why": "Touching gears must turn opposite ways, and three of them cannot all do that.",
+  "grr.belt": "How do they turn? Tap one. Then tap the check mark.",
+  "grr.belt.why": "The belt pulls both rims along in the same direction. A bike chain does the same.",
+  "grr.fast": "What is the small gear like? Tap one. Then tap the check mark.",
+  "grr.fast.why": "It makes 5 rounds for each round of the hand. The speed is paid for with turning force.",
+  "grr.strong": "Which gears help? Tap one. Then tap the check mark.",
+  "grr.strong.why": "A small gear that drives a large one gives a slower turn with more turning force.",
+  "grr.same": "What changes from one to the other? Tap one. Then tap the check mark.",
+  "grr.same.why": "They have the same number of teeth, so the speed and force are the same. Only the direction is opposite.",
+  "grr.hill": "Which gears make pedaling easiest? Tap one. Then tap the check mark.",
+  "grr.hill.why": "One round of the pedals turns the back wheel only a little, so each push is easier.",
+  "grr.flat": "With which one does the wheel turn more for each round of the pedals? Tap one. Then tap the check mark.",
+  "grr.flat.why": "48 teeth go past 12 teeth four times, but past 24 teeth only twice.",
+  "grr.idle": "How often does the last one turn for one round of the first? Tap one. Then tap the check mark.",
+  "grr.idle.why": "Still 30 teeth go past. The gear in the middle only changes the way round."
+ }
+}

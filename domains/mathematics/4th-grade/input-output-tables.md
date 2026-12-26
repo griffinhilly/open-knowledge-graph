@@ -20,7 +20,7 @@ status: validated
 # Input-Output Tables
 
 ## Core Idea
-An input-output table shows a consistent rule applied to each input to produce an output. Given inputs of 2, 5, 8 and outputs of 6, 15, 24, the rule is "multiply by 3." Students learn to identify the rule from given pairs, complete missing values, and express the rule in words. This is early function thinking -- the idea that a rule maps each input to exactly one output -- which is foundational for algebra. Input-output tables also reinforce arithmetic fluency as students test different operations to discover the pattern.
+An input-output table uses one rule on every input to make an output. If the inputs are 2, 5 and 8 and the outputs are 6, 15 and 24, the rule is "multiply by 3." You can find the rule from the pairs, fill in missing numbers, and say the rule in words, and trying different operations gives you good arithmetic practice. A rule gives each input exactly one output, which is an early idea of a function and very important for algebra.
 
 ## How It's Best Learned
 1. Start with a rule you are given, times 4: 1 → 4, 2 → 8, 5 → 20. Fill in a table.

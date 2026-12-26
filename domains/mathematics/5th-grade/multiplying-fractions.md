@@ -25,7 +25,7 @@ status: validated
 # Multiplying Fractions
 
 ## Core Idea
-Multiplying fractions answers the question "what is a fraction of a fraction?" 2/3 x 3/4 means "2/3 of 3/4," and the result is 6/12 = 1/2. The algorithm is straightforward: multiply numerators and multiply denominators. But the conceptual meaning is crucial -- multiplying by a proper fraction makes the result smaller, which is counterintuitive for students used to multiplication making things bigger. The area model (a rectangle with fractional side lengths) makes this visual: 2/3 x 3/4 is the doubly-shaded region in a unit square, covering 6 of the 12 equal parts.
+Multiplying fractions finds a fraction of a fraction: 2/3 × 3/4 means 2/3 of 3/4, and the answer is 6/12 = 1/2. To work it out, multiply the numerators (top numbers) and multiply the denominators (bottom numbers). When you multiply by a proper fraction (less than 1), the answer gets smaller, even though you may be used to multiplying making things bigger. You can see this with an area model: in a square that is 1 by 1, shade 3/4 one way and 2/3 the other way, and 6 of the 12 equal parts are shaded twice.
 
 ## How It's Best Learned
 You need a sheet of paper and two colors. Crayon bits and marker caps are a choking risk for a child under 3 or one who mouths things.

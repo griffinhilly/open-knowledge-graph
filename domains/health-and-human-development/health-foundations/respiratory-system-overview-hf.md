@@ -19,7 +19,7 @@ status: validated
 
 ## Core Idea
 
-The respiratory system brings oxygen in and takes carbon dioxide, a waste gas, out. Air goes through your nose or mouth, down the windpipe (trachea), into two large tubes (bronchi), along thinner and thinner branches, to hundreds of millions of tiny air sacs (alveoli). In the sacs oxygen passes into the blood and carbon dioxide passes out, and then you breathe out. It runs by itself. Grown-ups at rest breathe about 12 to 20 times a minute, children often faster, and everybody faster when moving.
+Your respiratory system brings oxygen in and takes carbon dioxide, a waste gas, out. Air goes through your nose or mouth, down the windpipe (trachea), into two large tubes (bronchi), and along thinner and thinner branches to hundreds of millions of tiny air sacs (alveoli). In the sacs, oxygen passes into the blood and carbon dioxide passes out of it, and then you breathe out. Breathing runs by itself. Grown-ups at rest breathe about 12 to 20 times a minute, children often faster, and everybody faster when moving.
 
 ## How It's Best Learned
 

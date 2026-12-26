@@ -21,7 +21,7 @@ status: validated
 # Elapsed Time
 
 ## Core Idea
-Elapsed time is the amount of time that passes between a start time and an end time. Calculating elapsed time is tricky because time uses a base-60 system (60 minutes in an hour, 60 seconds in a minute) rather than base-10. Students learn to find elapsed time, end times, and start times in problems like "A movie starts at 2:45 PM and is 1 hour 35 minutes long. When does it end?" This is a practical life skill and also reinforces flexible reasoning with non-decimal number systems.
+Elapsed time is how much time passes from a start time to an end time. It can be tricky because time counts in 60s (60 minutes in an hour, 60 seconds in a minute), not in tens. You can find the elapsed time, the end time, or the start time, as in: "A movie starts at 2:45 PM and is 1 hour 35 minutes long. When does it end?" This is useful in daily life and helps you think flexibly about numbers that do not work in tens.
 
 ## How It's Best Learned
 1. Draw a line. Write the start time at the left end and the end time at the right.

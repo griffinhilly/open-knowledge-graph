@@ -26,7 +26,7 @@ status: validated
 # Consonant Blends - Reading
 
 ## Core Idea
-Consonant blends occur when two or three consonants appear together at the beginning or end of a word, and each consonant sound is pronounced. In "blend," the initial "bl" is a blend: you hear both /b/ and /l/. In "jump," the final "mp" is a blend. Blends are different from digraphs (like "ch" or "sh") where two letters make one sound. Blends require a reader to recognize that multiple consonants can appear adjacent and that each contributes its own sound. Blends are an early step beyond three-letter words such as cat, and they open up many more words a child can sound out.
+In a consonant blend, two or three consonants sit together at the start or end of a word, and you say each sound. In "blend" you hear both /b/ and /l/ at the start, and "jump" ends with the blend "mp." A blend is different from a digraph (like "ch" or "sh"), where two letters make one sound. Once you can read words like cat, blends are an early next step that lets you sound out many more words.
 
 ## How It's Best Learned
 Start from a word your child reads well and add one letter: lap, slap; nap, snap; top, stop. Ask, "What did the new letter add?" Your child says each sound in order, voice running on. Teach each sound and then join them, instead of teaching blends as lumps. Keep letter sounds short, so black does not start with buh-lack.

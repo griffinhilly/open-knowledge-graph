@@ -1,0 +1,128 @@
+{
+ "title": "Building a simple circuit",
+ "intro": "Your child is learning to plan a circuit on paper, to predict what a change does, and to say what to check when the lamp stays dark.",
+ "errors": {
+  "starts-at-the-end": {
+   "means": "Your child may have begun with the goal.",
+   "next": "Ask, \"What must be there before that?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not see what one step needs from another.",
+   "next": "Ask, \"May anything be moved while the battery is in?\""
+  },
+  "changes-many-things": {
+   "means": "Starting anew may feel quicker to your child.",
+   "next": "Ask, \"How would we know which change helped?\""
+  },
+  "blames-the-parts": {
+   "means": "Parts do break, only less often than joints come loose. Your child may not know this yet.",
+   "next": "Ask, \"What can we check without buying anything?\""
+  },
+  "forgets-the-loop": {
+   "means": "The way round has many places to look at, and your child may have missed one.",
+   "next": "Trace it with a finger, from the battery and back."
+  },
+  "battery-stays-in": {
+   "means": "The danger cannot be seen, so your child may not think of it.",
+   "next": "Say, \"Battery out first, each time.\""
+  },
+  "full-light-for-each": {
+   "means": "At home each lamp has its own way to the power, so your child may expect the same here.",
+   "next": "Ask, \"How many lamps must the same current pass?\""
+  }
+ },
+ "tasks": {
+  "plan-build-look": {
+   "title": "Plan, build, look",
+   "about": "This checks whether your child can put building and fault-finding in order."
+  },
+  "what-to-check-next": {
+   "title": "What to check next",
+   "about": "This checks whether your child can use clues to say what to check next."
+  },
+  "a-circuit-of-paper": {
+   "title": "A circuit of paper",
+   "materials": "Paper slips: one battery with a plus and a minus end, two lamps with two dots each, one switch with two dots. Six pieces of string or wool as long as a hand. No real battery.",
+   "setup": "Slips and strings lie on the table. The job: {job}.",
+   "say": "Ask your child to lay the strings from dot to dot. Then walk your finger out at one end of the battery and along the strings. Stop at every gap and turn back. Ask, \"Do I get home? Did I pass a lamp?\" Answer: {ans}. Then ask your child to hide one fault for you to find.",
+   "watch": [
+    {
+     "see": "Lays one string from battery to lamp and stops.",
+     "means": "Lamps look as if they need one wire only.",
+     "next": "Walk your finger and say, \"I am at the lamp. How do I get home?\""
+    },
+    {
+     "see": "Puts both strings on one dot of the lamp.",
+     "means": "A common slip: the way does not go through the lamp.",
+     "next": "Ask, \"Did I pass through the lamp, or only touch it?\""
+    },
+    {
+     "see": "Joins the two ends of the battery with a string.",
+     "means": "On paper it is harmless, so it is a good moment to talk.",
+     "next": "Say, \"A real one would get hot. The lamp is always in the loop.\""
+    },
+    {
+     "see": "Finds two ways that both do the job.",
+     "means": "There is often more than one.",
+     "next": "Ask, \"Which one uses less string?\""
+    }
+   ],
+   "safety": "Use paper only, with no real battery on the table. String never goes around a neck, wrist or finger. Put it away after. Small pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "one-lamp-more": {
+   "title": "One lamp more",
+   "materials": "Paper, a pencil and a colored pencil. No real battery, wire or bulb.",
+   "setup": "Draw one battery, one lamp and two lines that make a loop. Say, \"In the drawing this lamp shines.\"",
+   "say": "Ask your child to trace the loop in color, from the battery and back. Draw it again beside it, with one change: {change}. Before you say anything, your child writes a bet for the lamp or lamps: brighter, dimmer, dark or the same? Then your child traces the new drawing and says why. Answer: {r}. After that your child draws one change for you, and you bet.",
+   "watch": [
+    {
+     "see": "Explains it by the way round the loop.",
+     "means": "Your child has the idea.",
+     "next": "Ask, \"And with three lamps in one loop?\""
+    },
+    {
+     "see": "Says the second lamp gets less, since it comes after the first.",
+     "means": "This is the usual picture: the first one eats the current.",
+     "next": "Trace the loop together. The same current goes through both, so both are equally dim."
+    },
+    {
+     "see": "Says two loops give half the light each.",
+     "means": "Your child shares the light out like a cake.",
+     "next": "Cover one loop with a hand and ask, \"Is the other one still whole?\""
+    },
+    {
+     "see": "Wants to try it with a real battery.",
+     "means": "Your child is eager. That is a job for a grown-up.",
+     "next": "Say, \"A grown-up builds a real one. The page on simple circuits has the steps.\""
+    }
+   ],
+   "safety": "This is paper only, with no real battery, wire or bulb on the table. Your child never joins the ends of a battery with wire, foil or a coin, because it gets hot fast and can burn. Nothing here goes near a wall outlet, a plug or a cord, because that electricity can kill. Pencils point down when walking about."
+  }
+ },
+ "lines": {
+  "bld": "A circuit is built for you. What comes first, and what comes after? Tap them in order. Then tap the check mark.",
+  "bld.why": "The plan comes before the parts, the check comes before the battery, and the battery goes in last.",
+  "fix": "A loose clip makes the lamp stay dark. How is it mended? Tap them in order. Then tap the check mark.",
+  "fix.why": "The battery comes out before anything is moved, and goes back when all is joined.",
+  "chk.dark": "What does the grown-up do first? Tap one. Then tap the check mark.",
+  "chk.dark.why": "Loose joints are the most common fault, and nothing is moved with the battery in.",
+  "chk.flick": "What is the likeliest fault? Tap one. Then tap the check mark.",
+  "chk.flick.why": "A bump opens and closes a gap. A weak bulb would be weak all the time, bump or no bump.",
+  "chk.swap": "What does Lee know? Tap one. Then tap the check mark.",
+  "chk.swap.why": "Four things changed at once, so nobody can tell which one helped.",
+  "chk.good": "What have you learned? Tap one. Then tap the check mark.",
+  "chk.good.why": "One part is cleared. The fault sits somewhere else in the dark loop.",
+  "chk.turn": "What does the bulb do? Tap one. Then tap the check mark.",
+  "chk.turn.why": "The current goes round the other way, and a thin wire glows both ways. A buzzer or an LED would mind.",
+  "chk.second": "What do you see? Tap one. Then tap the check mark.",
+  "chk.second.why": "The current must pass both lamps, so less of it flows.",
+  "chk.own": "How bright are they? Tap one. Then tap the check mark.",
+  "chk.own.why": "Each lamp has its own way round. The battery runs down sooner.",
+  "chk.move": "What comes first? Tap one. Then tap the check mark.",
+  "chk.move.why": "Nothing is moved while the battery is in.",
+  "chk.short": "What do you say? Tap one. Then tap the check mark.",
+  "chk.short.why": "A way with no lamp in it lets a big current flow. Wire and battery get hot fast and can burn.",
+  "chk.half": "What is missing? Tap one. Then tap the check mark.",
+  "chk.half.why": "The current needs a whole loop."
+ }
+}

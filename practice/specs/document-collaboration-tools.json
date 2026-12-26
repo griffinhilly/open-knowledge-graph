@@ -1,0 +1,563 @@
+{
+ "topic": "document-collaboration-tools",
+ "understand": {
+  "one": "one text for all, not a copy for each: so nobody works on an old one",
+  "rights": "three rights: look, comment, edit; give the smallest one that does the job",
+  "suggest": "a suggestion can be taken or refused; a change is simply there",
+  "history": "the history can bring back older versions; but it may not keep every small step, and only people who may edit see it",
+  "view": "whoever may look can also copy: with a photo, by hand, often by download",
+  "erase": "the owner can delete the whole text for good",
+  "manner": "say what you change; do not erase others’ words without asking",
+  "who": "accounts and sharing are set by a grown-up"
+ },
+ "can": {
+  "right": {
+   "claim": "recognize",
+   "does": "chooses the smallest right that fits"
+  },
+  "back": {
+   "claim": "explain",
+   "does": "explains versions, copies and history"
+  },
+  "notes": {
+   "claim": "produce",
+   "does": "comments and suggests without overwriting"
+  },
+  "versions": {
+   "claim": "transfer",
+   "does": "brings back a lost part from older versions"
+  }
+ },
+ "errors": {
+  "gives-too-much": {
+   "looks": "gives a bigger right than needed",
+   "suggests": "simple, and it feels friendly",
+   "next": "ask: what is the worst slip that could happen with it?"
+  },
+  "gives-too-little": {
+   "looks": "gives too small a right for the job",
+   "suggests": "careful is good, but the work stops",
+   "next": "ask: how can they do the job now?"
+  },
+  "view-means-safe": {
+   "looks": "thinks that looking leaves no copy",
+   "suggests": "the copy button is gone, after all",
+   "next": "ask: could they take a photo of the screen?"
+  },
+  "nothing-is-lost": {
+   "looks": "thinks that everything can be brought back",
+   "suggests": "undo works so often",
+   "next": "ask: who can see the history? what if the whole text is deleted?"
+  },
+  "all-is-lost": {
+   "looks": "thinks that an erased part is gone for ever",
+   "suggests": "on paper it is so",
+   "next": "ask: what did it look like yesterday?"
+  },
+  "sends-copies": {
+   "looks": "sends a copy to each one",
+   "suggests": "known from mail",
+   "next": "ask: three copies come back with changes: which is the right one?"
+  }
+ },
+ "lines": {
+  "dcr": "which right is enough?",
+  "dcr.v": "they only need to read it",
+  "dcr.c": "they say what they think, and the words stay as they are",
+  "dcr.e": "they write in the text itself",
+  "dch.three": "what is the trouble now?",
+  "dch.three.why": "somebody must put them together by hand; one shared text saves that",
+  "dch.lost": "what helps?",
+  "dch.lost.why": "stop typing, tell the others, look for the version before the slip",
+  "dch.photo": "can the plan still get out?",
+  "dch.photo.why": "what somebody can see, they can copy; so secrets are not shared at all",
+  "dch.who": "what happens?",
+  "dch.who.why": "in some tools only people who may edit can open it; he can ask one of them",
+  "dch.gone": "does the history help?",
+  "dch.gone.why": "the history lives in the text; for important things keep a copy",
+  "dch.sug": "what is the fairest way?",
+  "dch.sug.why": "a suggestion shows both, the old and the new; the author decides",
+  "dch.same": "what is a good rule?",
+  "dch.same.why": "the tool puts both into one text, but the sentence may turn into a muddle",
+  "dch.old": "what must you look at?",
+  "dch.old.why": "going back can take away newer work; copy the lost part out instead",
+  "dch.link": "who can change the text now?",
+  "dch.link.why": "a link is like a door that stands open; a grown-up can limit it to names",
+  "dch.how": "what would help the author?",
+  "dch.how.why": "a good comment names the place, the trouble and an idea"
+ },
+ "tasks": [
+  {
+   "id": "the-smallest-right",
+   "can": "right",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "dcr",
+    "groups": {
+     "v": "may only look",
+     "c": "may comment",
+     "e": "may edit"
+    },
+    "items": [
+     {
+      "t": "Grandpa wants to read the finished story",
+      "g": "v",
+      "e": {
+       "c": "gives-too-much",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "The class looks up the day of the trip",
+      "g": "v",
+      "e": {
+       "c": "gives-too-much",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "Guests read what is on the menu",
+      "g": "v",
+      "e": {
+       "c": "gives-too-much",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "The team checks when practice starts",
+      "g": "v",
+      "e": {
+       "c": "gives-too-much",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "A cousin reads the rules of your game",
+      "g": "v",
+      "e": {
+       "c": "gives-too-much",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "Parents read the songs for the concert",
+      "g": "v",
+      "e": {
+       "c": "gives-too-much",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "A neighbor looks up when the sale begins",
+      "g": "v",
+      "e": {
+       "c": "gives-too-much",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "A friend tells you which part is boring",
+      "g": "c",
+      "e": {
+       "v": "gives-too-little",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "The coach asks a question about your plan",
+      "g": "c",
+      "e": {
+       "v": "gives-too-little",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "Your aunt says where a comma is missing",
+      "g": "c",
+      "e": {
+       "v": "gives-too-little",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "A teacher writes beside it what is good",
+      "g": "c",
+      "e": {
+       "v": "gives-too-little",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "Your sister suggests another title for you to choose",
+      "g": "c",
+      "e": {
+       "v": "gives-too-little",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "A tester notes where the rules are unclear",
+      "g": "c",
+      "e": {
+       "v": "gives-too-little",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "Grandma asks at one line: when was that?",
+      "g": "c",
+      "e": {
+       "v": "gives-too-little",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "Your partner writes the second half",
+      "g": "e",
+      "e": {
+       "v": "gives-too-little",
+       "c": "gives-too-little"
+      }
+     },
+     {
+      "t": "Four children each fill in one part",
+      "g": "e",
+      "e": {
+       "v": "gives-too-little",
+       "c": "gives-too-little"
+      }
+     },
+     {
+      "t": "Your brother adds his own items to the list",
+      "g": "e",
+      "e": {
+       "v": "gives-too-little",
+       "c": "gives-too-little"
+      }
+     },
+     {
+      "t": "Two authors rewrite the ending together",
+      "g": "e",
+      "e": {
+       "v": "gives-too-little",
+       "c": "gives-too-little"
+      }
+     },
+     {
+      "t": "Mia types up her part of the report",
+      "g": "e",
+      "e": {
+       "v": "gives-too-little",
+       "c": "gives-too-little"
+      }
+     },
+     {
+      "t": "Each player enters the points of the game",
+      "g": "e",
+      "e": {
+       "v": "gives-too-little",
+       "c": "gives-too-little"
+      }
+     },
+     {
+      "t": "Your partner mends mistakes right in the text",
+      "g": "e",
+      "e": {
+       "v": "gives-too-little",
+       "c": "gives-too-little"
+      }
+     },
+     {
+      "t": "A visitor checks where the party is",
+      "g": "v",
+      "e": {
+       "c": "gives-too-much",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "The goalkeeper reads the list of games",
+      "g": "v",
+      "e": {
+       "c": "gives-too-much",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "Your uncle enjoys the finished poem",
+      "g": "v",
+      "e": {
+       "c": "gives-too-much",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "A friend points out a word used twice",
+      "g": "c",
+      "e": {
+       "v": "gives-too-little",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "Your brother asks why the dragon is sad",
+      "g": "c",
+      "e": {
+       "v": "gives-too-little",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "A listener tells you which joke is not clear",
+      "g": "c",
+      "e": {
+       "v": "gives-too-little",
+       "e": "gives-too-much"
+      }
+     },
+     {
+      "t": "Three cooks each type in a recipe",
+      "g": "e",
+      "e": {
+       "v": "gives-too-little",
+       "c": "gives-too-little"
+      }
+     },
+     {
+      "t": "Kim puts the wrong dates in the table right",
+      "g": "e",
+      "e": {
+       "v": "gives-too-little",
+       "c": "gives-too-little"
+      }
+     },
+     {
+      "t": "Your friend writes the next chapter",
+      "g": "e",
+      "e": {
+       "v": "gives-too-little",
+       "c": "gives-too-little"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "copies-and-history",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "dch",
+    "items": [
+     {
+      "id": "three",
+      "show": "Ada sends her text to three friends by mail. Each one sends back a changed one.",
+      "a": "There are four versions",
+      "no": {
+       "The text is now three times as good": "sends-copies",
+       "Mail is slow": "sends-copies"
+      }
+     },
+     {
+      "id": "lost",
+      "show": "By mistake a whole part of the shared text is erased. You may edit the text.",
+      "a": "An older version from the history",
+      "no": {
+       "Nothing, it is gone": "all-is-lost",
+       "Making the letters bigger": "all-is-lost"
+      }
+     },
+     {
+      "id": "photo",
+      "show": "Your friend may only look at your secret plan.",
+      "a": "Yes, by a photo of the screen",
+      "no": {
+       "No, since looking leaves no copy at all behind": "view-means-safe",
+       "Yes, but only if you allow it later": "view-means-safe"
+      }
+     },
+     {
+      "id": "who",
+      "show": "Ben may only look at a text. He wants to see what it was like last week.",
+      "a": "He may not see the history",
+      "no": {
+       "He sees everything, history is for all": "nothing-is-lost",
+       "He gets last week’s text by mail each Monday": "nothing-is-lost"
+      }
+     },
+     {
+      "id": "gone",
+      "show": "The owner has deleted the whole text for good.",
+      "a": "No, it went with the text",
+      "no": {
+       "Yes, the history keeps everything for ever": "nothing-is-lost",
+       "No, but a comment brings it back": "nothing-is-lost"
+      }
+     },
+     {
+      "id": "sug",
+      "show": "You think a sentence of your partner should be shorter.",
+      "a": "Suggest it and let them choose",
+      "no": {
+       "Change it quietly, they will not notice it": "gives-too-much",
+       "Say nothing": "gives-too-little"
+      }
+     },
+     {
+      "id": "same",
+      "show": "Two people type in the same sentence at the same moment.",
+      "a": "Each one takes a part",
+      "no": {
+       "The faster one wins, that is only fair": "gives-too-much",
+       "Both stop using the text": "all-is-lost"
+      }
+     },
+     {
+      "id": "old",
+      "show": "You bring back the version from noon. Kim has added a page since then.",
+      "a": "What Kim wrote after noon that day",
+      "no": {
+       "Nothing, older is better": "nothing-is-lost",
+       "The color": "all-is-lost"
+      }
+     },
+     {
+      "id": "link",
+      "show": "Everybody who has the link may edit. Somebody passes the link on.",
+      "a": "Anyone who gets the link",
+      "no": {
+       "Only the friends you had in mind when you made it": "view-means-safe",
+       "Nobody": "view-means-safe"
+      }
+     },
+     {
+      "id": "how",
+      "show": "A comment says only: bad.",
+      "a": "Saying which part it is, and why",
+      "no": {
+       "Saying it in big letters": "gives-too-much",
+       "Erasing the bad part": "gives-too-much"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "one-sheet-two-pens",
+   "can": "notes",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "an invitation to a picnic",
+      "twist": "the first draft forgets to say when"
+     },
+     {
+      "t": "the rules of a ball game you make up",
+      "twist": "one rule can be read in two ways"
+     },
+     {
+      "t": "the start of a story",
+      "twist": "two sentences say the same thing"
+     }
+    ]
+   },
+   "materials": "one sheet of paper | two pencils of different colors | sticky notes in two colors",
+   "setup": "you write a short draft: {t}; {twist} | notes of one color are questions, those of the other are suggestions",
+   "ask": "your child does not touch your words: puts notes beside them, one thing on each | then you take each note: accept it and change the text, or refuse it and say why | then change roles: your child writes, you put the notes | ask: which note helped most? what was in it?",
+   "watch": [
+    {
+     "see": "names place, trouble and an idea",
+     "means": "a comment one can use",
+     "next": "ask: how would you say it to somebody who is proud of it?"
+    },
+    {
+     "see": "writes straight into your text",
+     "means": "quick, and meant well",
+     "next": "say: oh, where is my sentence? put it on a note"
+    },
+    {
+     "see": "is cross when a suggestion is refused",
+     "means": "it was a good idea, after all",
+     "next": "say: the author decides; ask me for my reason"
+    },
+    {
+     "see": "writes only: good",
+     "means": "kind, but it does not help",
+     "next": "ask: which line exactly, and what does it do?"
+    }
+   ],
+   "safety": "paper only, no account needed | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "versions-in-envelopes",
+   "can": "versions",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a poem of four lines",
+      "loss": "the best line"
+     },
+     {
+      "t": "a shopping list for a party",
+      "loss": "three things at the end"
+     },
+     {
+      "t": "a treasure plan with five steps",
+      "loss": "step three"
+     }
+    ]
+   },
+   "materials": "paper, pencil | four envelopes or folded sheets, numbered 1 to 4",
+   "setup": "together you write {t}",
+   "ask": "after each change your child copies the text quickly and puts the copy into the next envelope: that is the history | at version 3 you leave out {loss}, and add something good at the end | version 4: another small change | say: oh no, something is missing! how do we get it back and lose nothing new? | answer: take the missing part out of version 2 and put it into version 4; going back to 2 would lose the new end | ask: what if somebody throws all the envelopes away? what if I may only look at the sheet, not into the envelopes?",
+   "watch": [
+    {
+     "see": "fetches only the missing part",
+     "means": "has seen that going back costs something",
+     "next": "ask: how did you find the right envelope?"
+    },
+    {
+     "see": "goes back to version 2",
+     "means": "simple and natural",
+     "next": "ask: what is gone now that was good?"
+    },
+    {
+     "see": "asks why one does not copy after each letter",
+     "means": "a clever question",
+     "next": "say: the tools save often, but they may join small steps together"
+    }
+   ],
+   "safety": "paper only, no account needed | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "accounts, real sharing": "done by a grown-up; the cards work on paper",
+  "saving files": "in saving-and-opening-files"
+ },
+ "sources": [
+  "https://support.google.com/docs/answer/190843",
+  "https://support.google.com/a/users/answer/9283053"
+ ]
+}

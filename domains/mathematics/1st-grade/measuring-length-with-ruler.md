@@ -23,7 +23,7 @@ status: validated
 # Measuring Length With a Ruler
 
 ## Core Idea
-Using a ruler with standard units (inches or centimeters) introduces precise, conventional measurement. Students learn to align the zero mark and read the correct ending point accurately.
+A ruler has standard units, inches or centimeters, so your measurement is exact in a way that everyone agrees on. Line up one end of the object with the zero mark, then read carefully where the other end is.
 
 ## How It's Best Learned
 1. Make a paper ruler. Cut a few paper pieces, each 1 inch long, with blunt scissors while sitting down. Small paper pieces are a choking risk for a child under 3 or one who mouths things. Lay them end to end along a paper strip and draw a mark at each end.

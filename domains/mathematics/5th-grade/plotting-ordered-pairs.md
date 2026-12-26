@@ -17,7 +17,7 @@ status: validated
 # Plotting Ordered Pairs
 
 ## Core Idea
-Plotting ordered pairs means placing points on the coordinate plane at the locations specified by their x- and y-coordinates. Students learn to both plot given pairs (place a point at (4, 7)) and read coordinates from plotted points (identify that a point at 3 units right and 2 units up is (3, 2)). This skill extends to plotting data from tables, generating ordered pairs from rules (y = x + 3 produces pairs like (1,4), (2,5), (3,6)), and recognizing patterns in plotted points. Plotting is the bridge between numerical relationships and visual representations.
+Plotting an ordered pair means putting a point on the coordinate plane where its x number (across) and y number (up) tell you, such as (4, 7). You can also read a point: one that is 3 units right and 2 units up is (3, 2). You can plot data from a table, or pairs made by a rule, so y = x + 3 gives (1,4), (2,5) and (3,6), and then look for patterns in the points. Plotting turns the way numbers are related into a picture.
 
 ## How It's Best Learned
 You need squared paper, a pencil, a ruler and somebody to send pictures to.

@@ -15,7 +15,7 @@ status: validated
 # Points, Lines, Rays, and Segments
 
 ## Core Idea
-These are the fundamental building blocks of geometry. A point is a specific location with no size. A line extends infinitely in both directions through two points. A ray starts at a point (its endpoint) and extends infinitely in one direction. A line segment is the portion of a line between two endpoints -- it has a definite length. Students learn to identify, name (using proper notation: line AB, ray AB, segment AB), and draw these objects. Understanding these definitions precisely is necessary for all subsequent geometry work, from angles to shapes to coordinate planes.
+Points, lines, rays and segments are the basic building blocks of geometry, and a point is an exact place with no size. A line goes through two points and on forever in both directions, a ray starts at a point (its endpoint) and goes on forever one way, and a line segment is the part of a line between two endpoints, so it has a definite length. You can learn to spot them, draw them and name them: line AB, ray AB, segment AB. You need to know exactly what these words mean for the rest of geometry, from angles to shapes to coordinate planes.
 
 ## How It's Best Learned
 You need paper, a pencil and a ruler.

@@ -22,7 +22,7 @@ status: validated
 
 ## Core Idea
 
-Our number system is positional -- the value of a digit depends on its position. The digit 3 means 3 ones, 30, 300, or 3,000 depending on where it sits. Each position is worth 10 times the position to its right. A student who understands place value can decompose numbers (4,527 = 4,000 + 500 + 20 + 7), compare multi-digit numbers by examining digits left to right, and understand why our standard algorithms for addition and subtraction work.
+In our number system, what a digit is worth depends on its place, so a 3 can mean 3, 30, 300, or 3,000. Each place is worth 10 times the place to its right. When you understand this, you can take a number apart (4,527 = 4,000 + 500 + 20 + 7) and compare big numbers by looking at their digits from left to right. It also explains why the written ways of adding and subtracting work.
 
 ## How It's Best Learned
 

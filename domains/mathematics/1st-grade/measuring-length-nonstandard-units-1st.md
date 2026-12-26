@@ -21,7 +21,7 @@ status: validated
 # Measuring Length with Non-Standard Units
 
 ## Core Idea
-Before using rulers, students measure with blocks, paper clips, hand spans, or footsteps: 'My desk is 8 blocks long.' This develops an understanding of measurement as repeated units and comparisons, and makes the shift to standard units meaningful.
+Before you use a ruler, you can measure with blocks, paper clips, hand spans, or footsteps, and say something like 'My desk is 8 blocks long.' Measuring means counting one unit again and again, and comparing. This helps you understand why people use standard units, the same for everyone.
 
 ## How It's Best Learned
 1. Choose one unit you have many of, all the same length: paper strips, spoons of one kind or paper clips. Use no knives or forks. Small units such as clips are a choking risk for a child under 3 or one who mouths things.

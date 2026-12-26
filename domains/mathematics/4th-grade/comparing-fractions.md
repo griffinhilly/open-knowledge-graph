@@ -31,7 +31,7 @@ status: validated
 # Comparing and Ordering Fractions
 
 ## Core Idea
-To compare fractions, students need strategies beyond "bigger number means bigger fraction." When denominators are the same, the fraction with the larger numerator is greater (3/5 > 2/5). When numerators are the same, the fraction with the smaller denominator is greater (1/3 > 1/5, because thirds are larger pieces). For fractions with different numerators and denominators, finding a common denominator or using benchmark fractions (0, 1/2, 1) are the standard approaches. Students should use <, >, and = symbols and be able to order sets of fractions.
+A fraction with bigger numbers is not always a bigger fraction. If the denominators (bottom numbers) are the same, the larger numerator (top number) wins, so 3/5 > 2/5. If the numerators are the same, the smaller denominator wins, so 1/3 > 1/5, because thirds are larger pieces. If both numbers are different, find a common denominator, or compare with benchmark fractions such as 0, 1/2 and 1. You can write what you find with <, > and =, and put a set of fractions in order.
 
 ## How It's Best Learned
 You need squared paper and a pencil for coloring.

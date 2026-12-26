@@ -20,7 +20,7 @@ status: validated
 # Addition Word Problems
 
 ## Core Idea
-Word problems require reading for understanding, identifying the operation, solving, and verifying. Addition contexts include combining groups, adding to, and comparing. Students learn to translate words into mathematical expressions.
+To solve a word problem, read until you understand it, choose what to do, work it out, and then check your answer. An addition story may put groups together, add more to a group, or compare two amounts. You learn to turn the words into math, such as a number sentence.
 
 ## How It's Best Learned
 1. Read the story twice. Your child tells it without numbers, then says what is asked.

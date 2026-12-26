@@ -1,0 +1,113 @@
+{
+ "title": "Shapes in structures",
+ "intro": "Your child is learning why triangles keep their shape, why other frames lean, and what holds an arch up.",
+ "errors": {
+  "trusts-the-look": {
+   "means": "Neat shapes look firm to your child.",
+   "next": "Look for triangles together. Ask, \"Is every part one?\""
+  },
+  "doubts-a-triangle": {
+   "means": "A triangle may look thin or pointed, so your child may think it wobbles.",
+   "next": "Ask, \"Can this side get longer?\""
+  },
+  "any-bar-helps": {
+   "means": "One more part sounds stronger.",
+   "next": "Say, \"Lean it in your mind. Does the bar get in the way?\""
+  },
+  "curve-is-magic": {
+   "means": "Famous arches look strong, so your child may think a curve is strong by itself.",
+   "next": "Ask, \"Where do its feet want to go?\""
+  },
+  "shape-is-all": {
+   "means": "Firm and strong sound alike, so your child may think a triangle can never break.",
+   "next": "Ask, \"What if the bars were spaghetti?\""
+  }
+ },
+ "tasks": {
+  "lean-or-firm": {
+   "title": "Lean or firm?",
+   "about": "This checks whether your child can tell which pinned frames lean."
+  },
+  "why-does-it-hold": {
+   "title": "Why does it hold?",
+   "about": "This checks whether your child can explain triangles and arches."
+  },
+  "the-feet-of-the-arch": {
+   "title": "The feet of the arch",
+   "materials": "A strip of card, three fingers wide and about 11 inches long. Two books that lie flat. Erasers or paper pads as the load, and tape.",
+   "setup": "Bend the card into a low arch on a smooth table.",
+   "say": "Press lightly with one finger on its top. Ask, \"What do the feet do?\" They slide outward. Now hold them with {hold}. Your child lays on the load bit by bit, low above the table, before and after, and counts. Usual result: {r}. Ask, \"On a real bridge, what holds the feet?\" Look at pictures: hills, thick walls, the next arch.",
+   "watch": [
+    {
+     "see": "Says the arch pushes sideways.",
+     "means": "Your child has found what is hard to see.",
+     "next": "Ask, \"Which way does the push go if the next arch stands beside it?\""
+    },
+    {
+     "see": "Says the books make it stronger, and no more.",
+     "means": "Your child sees the result, not yet the reason.",
+     "next": "Let a finger take the place of a book and ask, \"What do you feel?\""
+    },
+    {
+     "see": "The load slides off.",
+     "means": "A curve has no flat top.",
+     "next": "Lay a small card on top as a deck."
+    }
+   ],
+   "safety": "Use light loads only, with a hand above the table: no stones and no jars. Nobody presses with body weight. Small pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "what-stops-the-leaning": {
+   "title": "What stops the leaning?",
+   "materials": "Paper and a pencil.",
+   "setup": "You go together {place}.",
+   "say": "Ask your child to find three things with a frame and draw the lines only. For each one ask, \"What stops it from leaning sideways? A triangle, a flat panel, an arch, a stiff corner, or nothing?\" Some examples are {ex}. Your child colors the triangles. Ask, \"Which bar would you take away last?\"",
+   "watch": [
+    {
+     "see": "Finds a panel or a stiff corner that does the job.",
+     "means": "Your child knows more than the rule about triangles.",
+     "next": "Ask, \"Which way uses less stuff?\""
+    },
+    {
+     "see": "Calls every slanted line a triangle.",
+     "means": "The third side may be the floor, or it may be missing.",
+     "next": "Go round it with a finger and ask, \"Are there three sides?\""
+    },
+    {
+     "see": "Wants to shake it.",
+     "means": "Shaking a real shelf or stand can bring it down.",
+     "next": "Say, \"Look only. Nobody pushes or climbs.\""
+    }
+   ],
+   "safety": "Look, and do not shake, push or climb. Near streets and playgrounds, stay beside your child. Pencils and pens point down when walking about."
+  }
+ },
+ "lines": {
+  "shl": "The bars are pinned so that they can turn at the ends. Push from the side. Does the frame lean? Tap one. Then tap the check mark.",
+  "shl.f": "Every part of it is a triangle.",
+  "shl.l": "There is a part with four or more sides, and nothing cuts that part into triangles.",
+  "shl.w3": "The bar leans along with the square. It goes from side to side, not from corner to corner.",
+  "shl.w4": "One bar cuts off a triangle, and four sides remain. They lean.",
+  "shl.w5": "A doubled side is only thicker. Nothing goes from corner to corner.",
+  "shl.w6": "The square without the bar still leans.",
+  "shw.one": "How many different triangles can you pin from them? Tap one. Then tap the check mark.",
+  "shw.one.why": "You can flip it over, but its shape is always the same, so it cannot lean.",
+  "shw.four": "What changes? Tap one. Then tap the check mark.",
+  "shw.four.why": "The bars stay as long as they were. The corners open and close, and it leans.",
+  "shw.spag": "What happens? Tap one. Then tap the check mark.",
+  "shw.spag.why": "The triangle keeps its shape until a bar gives way.",
+  "shw.feet": "What do the feet do? Tap one. Then tap the check mark.",
+  "shw.feet.why": "An arch pushes outward at its feet.",
+  "shw.hold": "What stops them? Tap one. Then tap the check mark.",
+  "shw.hold.why": "Hills, thick walls or the next arch in the row take the push.",
+  "shw.shelf": "What helps most? Tap one. Then tap the check mark.",
+  "shw.shelf.why": "It makes triangles. A flat panel nailed on the back does the same.",
+  "shw.panel": "Why does it not lean? Tap one. Then tap the check mark.",
+  "shw.panel.why": "A stiff board does the job of the slanted bar.",
+  "shw.stone": "Why did builders make stone bridges as arches? Tap one. Then tap the check mark.",
+  "shw.stone.why": "The curve turns the load into pressing, and stone is good at that.",
+  "shw.two": "Where does it go? Tap one. Then tap the check mark.",
+  "shw.two.why": "Only from corner to corner does it make two triangles.",
+  "shw.tripod": "Why does it stand without rocking, even on a rough floor? Tap one. Then tap the check mark.",
+  "shw.tripod.why": "With four legs, one can hang in the air."
+ }
+}

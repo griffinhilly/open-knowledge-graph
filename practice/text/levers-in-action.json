@@ -1,0 +1,117 @@
+{
+ "title": "Levers in action",
+ "intro": "Your child is learning to put the fulcrum, the point where a bar turns, in the right place for the job: near the load for force, near the hand for reach.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and point to each part."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "puts-it-the-wrong-way": {
+   "means": "The two ends are easy to mix up, and even printed pages do.",
+   "next": "Ask, \"Which side must be long, the one of the hand or the one of the load?\""
+  },
+  "wants-both": {
+   "means": "Your child may expect one lever to give a light push and a big lift.",
+   "next": "Ask, \"What gets worse when this gets better?\""
+  },
+  "middle-is-best": {
+   "means": "Balance may look right to your child.",
+   "next": "Ask, \"Must it balance, or must it lift?\""
+  },
+  "forgets-the-bar": {
+   "means": "Drawings show stiff bars, so your child may not think of a bar bending or slipping.",
+   "next": "Press a thin ruler and a thick one."
+  }
+ },
+ "tasks": {
+  "how-far-does-it-rise": {
+   "title": "How far does it rise?",
+   "about": "This checks whether your child can work out how far the load moves."
+  },
+  "where-does-it-go": {
+   "title": "Where does it go?",
+   "about": "This checks whether your child can choose the place of the fulcrum for a job."
+  },
+  "raise-the-flag": {
+   "title": "Raise the flag",
+   "materials": "A stiff wooden ruler. A thick marker or six-sided pencil as the fulcrum, which is where the ruler turns, taped to the table. Tape. The load: {load}.",
+   "setup": "Put the load at one end of the ruler and tape it down. The job: {job}.",
+   "say": "Ask your child to bet where the fulcrum should go, mark the place, tape it, try it and move it. Allow three tries. Each time write: near the hand, middle or near the load, how high and how hard. Answer: {ans}. Ask, \"What got better when you moved it? What got worse?\"",
+   "watch": [
+    {
+     "see": "Moves the fulcrum on purpose, and says why.",
+     "means": "Your child is designing, not only trying.",
+     "next": "Ask, \"Where would it go for a job in between?\""
+    },
+    {
+     "see": "Moves it the wrong way first.",
+     "means": "This happens to everybody, and one try shows it.",
+     "next": "Ask, \"Did it get higher or lower? So which way now?\""
+    },
+    {
+     "see": "Hits the ruler to make it jump.",
+     "means": "It is fun, and things fly into faces.",
+     "next": "Stop. Allow a slow press only, with all loads taped down."
+    },
+    {
+     "see": "The fulcrum rolls or slips.",
+     "means": "It needs to stay put.",
+     "next": "Tape it again on both sides."
+    }
+   ],
+   "safety": "Press slowly and never hit the end, because a ruler can fly up or break. Nothing loose lies on the ruler: whatever sits on it is taped down, so that nothing can fly. Keep faces away from above it and fingers out from under it. Small pieces are a choking risk for a child under 3 or one who mouths things."
+  },
+  "draw-a-lever-for-it": {
+   "title": "Draw a lever for it",
+   "materials": "Paper and a pencil.",
+   "setup": "The job: {job}.",
+   "say": "Your child draws a bar and three marks: where it turns, where the hand pushes and where the work happens. First ask, \"Does this job need force or reach?\" Then ask, \"So which side is long?\" For you: {ans}. Ask, \"What is the price? What could bend or slip?\"",
+   "watch": [
+    {
+     "see": "Asks what the job needs before drawing.",
+     "means": "Your child starts at the right end.",
+     "next": "Ask, \"What would change for a much heavier load?\""
+    },
+    {
+     "see": "Draws the turning point in the middle.",
+     "means": "This is the seesaw picture.",
+     "next": "Ask, \"Is your hand then stronger or quicker than the load?\" It is neither."
+    },
+    {
+     "see": "Invents a thing that needs two levers.",
+     "means": "Scissors and tongs are like that.",
+     "next": "Say, \"Good. Draw both turning points.\""
+    }
+   ],
+   "safety": "This is drawing only. Pencils and pens point down when walking about."
+  }
+ },
+ "lines": {
+  "ris": "How far does the load move? Tap one. Then tap the check mark.",
+  "ris.why": "Compare the two distances from the fulcrum. A load half as far out moves half as far, and one twice as far out moves twice as far.",
+  "plc.stone": "Where does the fulcrum go? Tap one. Then tap the check mark.",
+  "plc.stone.why": "A long side for the hands gives an easy push and a small lift, and more lift is not needed.",
+  "plc.flag": "Where does the fulcrum go? Tap one. Then tap the check mark.",
+  "plc.flag.why": "The flag is light, so force does not matter. The long side makes the big move.",
+  "plc.high": "What do you change? Tap one. Then tap the check mark.",
+  "plc.high.why": "The crate will rise higher, and you must push harder.",
+  "plc.hard": "What do you change? Tap one. Then tap the check mark.",
+  "plc.hard.why": "The push gets easier, and the box rises less.",
+  "plc.bend": "What is wrong? Tap one. Then tap the check mark.",
+  "plc.bend.why": "Your push goes into bending the bar. Take a stiffer one.",
+  "plc.oar": "What does the rower gain? Tap one. Then tap the check mark.",
+  "plc.oar.why": "The water end is farther from the turning point, so it moves more, with less force.",
+  "plc.longer": "What changes? Tap one. Then tap the check mark.",
+  "plc.longer.why": "You push less, and your hand goes a longer way.",
+  "plc.pedal": "How can a small step open it so far? Tap one. Then tap the check mark.",
+  "plc.pedal.why": "Close to the hinge, a small move becomes a big one at the edge.",
+  "plc.two": "What is the matter with that? Tap one. Then tap the check mark.",
+  "plc.two.why": "To raise the books that high, the finger would have to travel much, much farther.",
+  "plc.slip": "What do you do? Tap one. Then tap the check mark.",
+  "plc.slip.why": "A fulcrum must stay put."
+ }
+}

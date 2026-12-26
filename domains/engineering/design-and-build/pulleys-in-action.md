@@ -24,29 +24,37 @@ status: validated
 # Pulleys in Action
 
 ## Core Idea
-Engineers use pulleys to lift heavy loads, move materials to hard-to-reach places, and control the direction of force. A single fixed pulley changes the direction of your pull (you pull down, the load goes up) but does not reduce the force needed. By adding more pulleys in a system, engineers can cut the force needed in half, in thirds, or even more — but the rope has to be pulled a longer distance. Building and testing pulley systems teaches the core engineering trade-off: you never get something for nothing, but you can rearrange force and distance to match the task.
+Engineers use pulleys to lift, to reach high places and to turn a pull round. A wheel that stays in place only changes the direction: you pull down, the load goes up, and the pull stays the same. A wheel that goes up with the load helps with the weight, because it hangs in two parts of the rope and you pull about half. Count the rope parts that hold the load: with 2 parts you pull about half as hard, and with 3 about a third. The price is more rope, twice as much for 2 parts and three times for 3, and wheels rub, so the real pull is a little more.
 
 ## How It's Best Learned
-Use spools, string, and small buckets of pennies to build pulley systems. Start with a single fixed pulley and measure the effort needed to lift a bucket. Then add a second pulley to create a compound system and measure again. Students see the force drop but notice they have to pull more rope. Flagpoles, window blinds, and construction cranes make great real-world examples. Challenge students to design a pulley system that can lift a heavy book using only one finger.
+1. Draw one fixed wheel, a rope and a load. Which way do you pull? How many rope parts hold the load? One.
+2. Now draw a wheel on the load. The rope is tied to a beam, goes down round the wheel and up to your hand. Count: two.
+3. Fill in: to rise 1 foot, how much rope do you pull? 2 feet.
+4. A grown-up is beside you and stays. Lay one short string round the leg of a heavy chair, flat on the floor, and clip a paper message to one end. Pull the other end. The leg only turns the pull round.
+5. Look at a crane from far away or in a picture. Count the ropes at its hook.
+
+Lift nothing heavy. Never stand under a load, not even for a moment. String and window cords never go around a neck or body, because young children have strangled in cords. Tie no loops, and keep toddlers and pets away. Nobody climbs on the chair. Put the string away right after. Small wheels and clips are a choking risk for a child under 3 or one who mouths things.
+
+If you are stuck, cover everything but the load and count the ropes going up.
 
 ## Common Misconceptions
-- A single pulley reduces the force you need. (A single fixed pulley only changes direction — it takes the same force. You need at least two pulleys working together to reduce force.)
+- A single pulley reduces the force you need. (A single wheel that stays in place only changes the direction. But a single wheel that goes up with the load already cuts the pull to about half, since two rope parts hold it.)
 - More pulleys always means less work. (More pulleys reduce force but increase the distance you pull. The total work stays the same — you just spread it over a longer rope pull.)
 - Pulleys are old technology that nobody uses anymore. (Cranes, elevators, sailboats, gym equipment, and window blinds all use pulleys today.)
 
 ## Questions
 
 ```yaml
-- question: "What is the advantage of a single fixed pulley?"
+- question: "A rope runs over one wheel fixed to a beam. What does the wheel do for you?"
   type: multiple-choice
-  options: ["It cuts the force needed in half", "It changes the direction of your pull so you pull down to lift up", "It makes the load lighter", "It doubles the speed of lifting"]
+  options: ["It cuts the pull you need in half", "It turns your pull the other way round", "It makes the load weigh less than before", "It doubles the speed of the load"]
   answer: 1
-  explanation: "A single fixed pulley changes the direction of force — you pull down on the rope and the load goes up. This is useful because pulling down is easier than reaching up and lifting. However, it does not reduce the force needed. To reduce force, you need a compound pulley system with two or more pulleys."
+  explanation: "You pull down and the load goes up. That is handy, for you can lean on the rope with your weight. The pull stays the same; a wheel that moves up with the load would cut it to about half."
 
-- question: "A compound pulley system lets you lift a heavy load with less force, but you have to pull the rope a longer distance."
+- question: "With rope and pulleys you can lift a load with less force, but you must pull more rope."
   type: true-false
   answer: true
-  explanation: "This is the fundamental trade-off. A two-pulley system cuts the force in half, but you must pull twice as much rope. A three-pulley system cuts force to one-third, but requires pulling three times as much rope. The total work (force times distance) stays the same — the pulleys just let you spread it out."
+  explanation: "Count the rope parts that hold the load. With two, you pull about half as hard and twice as much rope. With three, about a third as hard and three times as much. Rubbing in the wheels adds a little."
 
 - question: "Name two places where pulleys are used in everyday life."
   type: short-answer
@@ -55,12 +63,18 @@ Use spools, string, and small buckets of pennies to build pulley systems. Start 
 ```
 
 ## Explainer
-You know that a pulley is a wheel with a groove for a rope. Now let's think about pulleys like an engineer: as **tools you choose and combine to solve lifting problems**.
+A **pulley** is a wheel with a groove for a rope. Builders use pulleys to lift things.
 
-A **single fixed pulley** — one wheel attached to a beam or ceiling — is the simplest setup. You thread a rope over it, attach a load to one end, and pull down on the other end. The load goes up. This is how a flagpole works: you stand on the ground and pull the rope down, and the flag goes up. The pulley changes the direction of your pull, which is useful because pulling down is much easier than reaching up overhead. But here is the key: the force needed is the same. If the bucket weighs 10 pounds, you still have to pull with 10 pounds of force.
+A wheel that stays in place only turns your pull round. It is fixed up high, and the rope runs over it. You pull down, and the load goes up. A flag goes up a flagpole this way. Pulling down is much easier than reaching up. But the pull stays the same. For a 10 pound bucket, you pull with 10 pounds.
 
-To actually reduce force, you need a **compound pulley system** — two or more pulleys working together. Here is the simplest version: one pulley is fixed to the ceiling, and a second pulley is attached to the load itself. The rope goes up to the fixed pulley, back down around the moving pulley, and back up again. Now two sections of rope are supporting the load instead of one. Each section carries half the weight, so you only need to pull with half the force. A 10-pound bucket? You pull with just 5 pounds.
+A wheel that goes up with the load helps with the weight. The rope is tied to a beam. It goes down round the wheel on the load and up to your hand. Now 2 parts of the rope hold the load.
 
-But there is a catch — there is always a catch in engineering. To lift the bucket one foot, you have to pull **two feet** of rope. The force was cut in half, but the distance doubled. Add a third pulley and you cut the force to one-third, but you pull three times as much rope. The total **work** — force multiplied by distance — stays the same no matter how many pulleys you use. Pulleys do not create energy from nothing. They rearrange the effort to make it more manageable for a human.
+Here is an example. The bucket weighs 10 pounds. Each rope part carries half. So you pull with about 5 pounds, plus a little because the wheel rubs. But to lift the bucket 1 foot, you must pull 2 feet of rope.
 
-Engineers choose the number of pulleys based on the task. A construction crane uses a massive compound pulley system because the loads are so heavy that no cable could survive pulling them with a single pulley. An elevator uses a counterweight on the other side of a pulley so the motor only needs to lift the difference between the car's weight and the counterweight. A window blind uses a simple cord-and-pulley to let you raise heavy blinds with a light pull. In each case, the engineer asked: "How can I rearrange force and distance to make this task fit the available equipment and human strength?"
+With 3 rope parts, you pull about a third as hard. You pull 3 times as much rope. You never get the work for free.
+
+A wheel on the load and a fixed wheel at the top can work together. Then you can pull down again.
+
+A crane has several parts of cable at its hook. They share the load, so the cable can be thinner and the motor smaller. An elevator has a heavy weight on the other side of a pulley. The motor lifts only the difference.
+
+Some window blinds have a cord over small wheels. Such cords can strangle a young child, so many new blinds have none. Keep away from cords.

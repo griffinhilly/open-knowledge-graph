@@ -1,0 +1,594 @@
+{
+ "topic": "natural-vs-manufactured-materials",
+ "understand": {
+  "test": "ask: was the stuff only cut, spun or shaped, or did it become a new stuff?",
+  "start": "every manufactured material starts with something from nature: glass with sand, steel with iron ore, most plastic with oil",
+  "gain": "the new stuff can do what the old one could not: sand lets no picture through, glass does",
+  "mix": "some things are in between: paper is wood that was taken apart into fibers; plywood is thin wood glued in crossed layers",
+  "even": "made stuff comes out more evenly; grown stuff differs from piece to piece",
+  "rot": "wood and cotton rot in time; stone is natural and does not; most plastics do not",
+  "best": "neither kind is always better: the job decides"
+ },
+ "can": {
+  "chain": {
+   "claim": "produce",
+   "does": "puts the way from raw stuff to thing in order"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells shaping from making new stuff"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why a job got this material"
+  },
+  "trace": {
+   "claim": "transfer",
+   "does": "traces a thing at home back to nature"
+  }
+ },
+ "errors": {
+  "starts-at-the-end": {
+   "looks": "begins with the finished thing",
+   "suggests": "that is the part we know",
+   "next": "ask: what was it before that?"
+  },
+  "swaps-two-steps": {
+   "looks": "swaps two steps",
+   "suggests": "may not see what each step needs",
+   "next": "ask: could that be done with it as it is now?"
+  },
+  "handled-means-new": {
+   "looks": "thinks that cutting or spinning makes a new stuff",
+   "suggests": "a machine did something to it",
+   "next": "ask: is it still wood? is it still wool?"
+  },
+  "forgets-the-change": {
+   "looks": "misses that the stuff itself was changed",
+   "suggests": "glass and steel look as if they had always been there",
+   "next": "ask: could you find this lying in nature?"
+  },
+  "natural-is-better": {
+   "looks": "takes natural for better, or safer",
+   "suggests": "the word sounds good",
+   "next": "ask: better for what?"
+  },
+  "made-is-better": {
+   "looks": "takes factory-made for better or stronger in all ways",
+   "suggests": "new things look clever",
+   "next": "ask: what happens to it in the rain, in the fire, after use?"
+  },
+  "comes-from-nothing": {
+   "looks": "thinks factories make stuff out of nothing",
+   "suggests": "the beginning is never seen in a shop",
+   "next": "ask: what did the truck bring to the factory?"
+  }
+ },
+ "lines": {
+  "ntr": "how does a tree become a book?",
+  "ntr.why": "the wood is taken apart into fibers, the wet fibers become a sheet, and only a dry sheet can be printed",
+  "nsd": "how does sand become a window?",
+  "nsd.why": "sand must melt before it can flow flat, and cool before it can be cut",
+  "nor": "how does rock become a spoon?",
+  "nor.why": "the metal must come out of the rock first; then it is made into steel, rolled and pressed",
+  "nct": "how does cotton become a shirt?",
+  "nct.why": "seeds out, thread, cloth, pieces, seams: each step needs the one before",
+  "nms": "was the stuff only shaped, or did it become a new stuff?",
+  "nms.s": "it was cut, spun, woven or polished, but it is still the same stuff",
+  "nms.n": "heat or mixing changed the stuff itself: you would not find it like this in nature",
+  "nwy.zero": "what is right?",
+  "nwy.zero.why": "factories change stuff; they cannot make it out of nothing",
+  "nwy.stone": "what is left?",
+  "nwy.stone.why": "natural does not always mean that it rots",
+  "nwy.berry": "what does that tell you about eating it?",
+  "nwy.berry.why": "natural tells where it comes from, not whether it is safe: never eat an unknown berry",
+  "nwy.ply": "what is that good for?",
+  "nwy.ply.why": "wood splits along its grain; crossed layers hold one another",
+  "nwy.two": "why do bridge builders like that about steel?",
+  "nwy.two.why": "made stuff can be kept even; a grown board must be looked at one by one",
+  "nwy.paper": "what do you call paper?",
+  "nwy.paper.why": "the fibers grew in a tree, the sheet was made by people; not everything fits one box",
+  "nwy.pot": "what did the fire do?",
+  "nwy.pot.why": "dried clay goes soft again; fired clay has become a new, hard stuff",
+  "nwy.coat": "which reason fits the job?",
+  "nwy.coat.why": "the job decides: here water must stay out",
+  "nwy.towel": "which reason fits the job?",
+  "nwy.towel.why": "the job decides: here water must go in",
+  "nwy.spider": "what does that show?",
+  "nwy.spider.why": "one example says something about spider silk, not about all natural stuff"
+ },
+ "tasks": [
+  {
+   "id": "from-raw-to-thing",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "ntr",
+      "steps": [
+       "A tree is cut down",
+       "The wood is chopped into small chips",
+       "The chips are cooked into a wet mush",
+       "The mush is pressed flat and dried",
+       "Words are printed on the sheets",
+       "The pages are bound together"
+      ]
+     },
+     {
+      "id": "nsd",
+      "steps": [
+       "Sand is dug up",
+       "Soda and lime are mixed in",
+       "The mix melts in a very hot oven",
+       "The hot glass flows out flat",
+       "The sheet cools slowly",
+       "The cold sheet is cut to size"
+      ]
+     },
+     {
+      "id": "nor",
+      "steps": [
+       "Rock with iron in it is dug up",
+       "The rock is heated until iron runs out",
+       "The iron is turned into steel",
+       "The steel is rolled into thin sheets",
+       "A press stamps out spoons",
+       "The spoons are polished"
+      ]
+     },
+     {
+      "id": "nct",
+      "steps": [
+       "White cotton is picked in the field",
+       "The seeds are taken out",
+       "The fluff is spun into thread",
+       "The thread is knitted into cloth",
+       "The cloth is cut into pieces",
+       "The pieces are sewn together"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "shaped-or-new-stuff",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "nms",
+    "groups": {
+     "s": "only shaped",
+     "n": "made into new stuff"
+    },
+    "items": [
+     {
+      "t": "a wooden spoon",
+      "g": "s",
+      "e": {
+       "n": "handled-means-new"
+      }
+     },
+     {
+      "t": "a wool sock",
+      "g": "s",
+      "e": {
+       "n": "handled-means-new"
+      }
+     },
+     {
+      "t": "a stone step",
+      "g": "s",
+      "e": {
+       "n": "handled-means-new"
+      }
+     },
+     {
+      "t": "a cotton string",
+      "g": "s",
+      "e": {
+       "n": "handled-means-new"
+      }
+     },
+     {
+      "t": "a straw hat",
+      "g": "s",
+      "e": {
+       "n": "handled-means-new"
+      }
+     },
+     {
+      "t": "a marble floor tile",
+      "g": "s",
+      "e": {
+       "n": "handled-means-new"
+      }
+     },
+     {
+      "t": "a cork from a bottle",
+      "g": "s",
+      "e": {
+       "n": "handled-means-new"
+      }
+     },
+     {
+      "t": "a basket of willow twigs",
+      "g": "s",
+      "e": {
+       "n": "handled-means-new"
+      }
+     },
+     {
+      "t": "a silk ribbon",
+      "g": "s",
+      "e": {
+       "n": "handled-means-new"
+      }
+     },
+     {
+      "t": "a wooden toy train, sanded smooth",
+      "g": "s",
+      "e": {
+       "n": "handled-means-new"
+      }
+     },
+     {
+      "t": "a window pane",
+      "g": "n",
+      "e": {
+       "s": "forgets-the-change"
+      }
+     },
+     {
+      "t": "a steel spoon",
+      "g": "n",
+      "e": {
+       "s": "forgets-the-change"
+      }
+     },
+     {
+      "t": "a plastic bucket",
+      "g": "n",
+      "e": {
+       "s": "forgets-the-change"
+      }
+     },
+     {
+      "t": "a nylon rope",
+      "g": "n",
+      "e": {
+       "s": "forgets-the-change"
+      }
+     },
+     {
+      "t": "a concrete step",
+      "g": "n",
+      "e": {
+       "s": "forgets-the-change"
+      }
+     },
+     {
+      "t": "an aluminum can",
+      "g": "n",
+      "e": {
+       "s": "forgets-the-change"
+      }
+     },
+     {
+      "t": "a drinking glass",
+      "g": "n",
+      "e": {
+       "s": "forgets-the-change"
+      }
+     },
+     {
+      "t": "a foam cushion",
+      "g": "n",
+      "e": {
+       "s": "forgets-the-change"
+      }
+     },
+     {
+      "t": "a fired clay flower pot",
+      "g": "n",
+      "e": {
+       "s": "forgets-the-change"
+      }
+     },
+     {
+      "t": "a plastic comb",
+      "g": "n",
+      "e": {
+       "s": "forgets-the-change"
+      }
+     },
+     {
+      "t": "a cotton blanket",
+      "g": "s",
+      "e": {
+       "n": "handled-means-new"
+      }
+     },
+     {
+      "t": "a granite kitchen top",
+      "g": "s",
+      "e": {
+       "n": "handled-means-new"
+      }
+     },
+     {
+      "t": "a bamboo fence",
+      "g": "s",
+      "e": {
+       "n": "handled-means-new"
+      }
+     },
+     {
+      "t": "a polished pebble",
+      "g": "s",
+      "e": {
+       "n": "handled-means-new"
+      }
+     },
+     {
+      "t": "a wool scarf, dyed red",
+      "g": "s",
+      "e": {
+       "n": "handled-means-new"
+      }
+     },
+     {
+      "t": "a glass marble",
+      "g": "n",
+      "e": {
+       "s": "forgets-the-change"
+      }
+     },
+     {
+      "t": "a red brick",
+      "g": "n",
+      "e": {
+       "s": "forgets-the-change"
+      }
+     },
+     {
+      "t": "a steel nail",
+      "g": "n",
+      "e": {
+       "s": "forgets-the-change"
+      }
+     },
+     {
+      "t": "a polyester jacket",
+      "g": "n",
+      "e": {
+       "s": "forgets-the-change"
+      }
+     },
+     {
+      "t": "a china plate",
+      "g": "n",
+      "e": {
+       "s": "forgets-the-change"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "why-this-stuff",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "nwy",
+    "items": [
+     {
+      "id": "zero",
+      "show": "Kim says: plastic is not natural, so it comes from nothing.",
+      "a": "Most plastic starts as oil from the ground",
+      "no": {
+       "Kim is right, it is made of air": "comes-from-nothing",
+       "Plastic grows like cotton": "forgets-the-change"
+      }
+     },
+     {
+      "id": "stone",
+      "show": "A cotton rag and a stone lie in the garden for ten years. Both are natural.",
+      "a": "The stone, as before",
+      "no": {
+       "Neither one, since all natural things rot away": "natural-is-better",
+       "Only the rag, for it is soft": "natural-is-better"
+      }
+     },
+     {
+      "id": "berry",
+      "show": "A berry in the woods is all natural.",
+      "a": "Nothing, it may be poisonous",
+      "no": {
+       "It is safe, as nature is always healthy": "natural-is-better",
+       "It tastes sweet": "natural-is-better"
+      }
+     },
+     {
+      "id": "ply",
+      "show": "Plywood is made of thin sheets of wood. The grain of each sheet runs across the next one.",
+      "a": "It is strong both ways",
+      "no": {
+       "It is no longer wood and cannot burn": "forgets-the-change",
+       "It weighs nearly nothing": "made-is-better"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Two boards from one tree: one has knots, the other has none. Two steel bars from one factory are alike.",
+      "a": "They know what each bar can hold",
+      "no": {
+       "Steel is strong and natural": "natural-is-better",
+       "Boards cost more": "made-is-better"
+      }
+     },
+     {
+      "id": "paper",
+      "show": "Wood is taken apart into tiny fibers, and the fibers are pressed into a sheet.",
+      "a": "Something in between",
+      "no": {
+       "Just natural, since trees are natural": "forgets-the-change",
+       "Made in a factory from nothing": "comes-from-nothing"
+      }
+     },
+     {
+      "id": "pot",
+      "show": "Dry clay turns to mud in water. A clay pot from the hot kiln does not.",
+      "a": "It changed the clay for good",
+      "no": {
+       "It only dried the clay, like the sun does": "forgets-the-change",
+       "It made it natural": "handled-means-new"
+      }
+     },
+     {
+      "id": "coat",
+      "show": "A rain jacket must keep water out and fold up small.",
+      "a": "Coated nylon: light, sheds water",
+      "no": {
+       "Cotton, because natural is always better": "natural-is-better",
+       "Steel: strong": "made-is-better"
+      }
+     },
+     {
+      "id": "towel",
+      "show": "A towel must soak up water.",
+      "a": "Cotton, because its threads drink water",
+      "no": {
+       "Plastic, because it is newer": "made-is-better",
+       "Wool, as it is natural": "natural-is-better"
+      }
+     },
+     {
+      "id": "spider",
+      "show": "A spider thread holds more than a steel thread of the same weight.",
+      "a": "Grown stuff can be very strong",
+      "no": {
+       "Natural stuff is stronger in every way": "natural-is-better",
+       "Steel is weak and bends too easily": "natural-is-better"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "trace-it-back",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "a pencil",
+      "ans": "wood from a tree, only shaped; the gray core: graphite from the ground baked with clay; paint and often a metal ring: made"
+     },
+     {
+      "thing": "a raincoat or a winter jacket",
+      "ans": "the label tells: nylon or polyester from oil, cotton from a plant, down from birds"
+     },
+     {
+      "thing": "a chair in your home",
+      "ans": "wood: shaped; screws: steel from ore; cushion: foam from oil, cover: see the label"
+     }
+    ]
+   },
+   "materials": "paper and pencil | {thing}",
+   "setup": "put the thing in the middle and draw it",
+   "ask": "your child names its parts and draws a line from each part back to where it began: plant, animal, or out of the ground | at each line: only shaped, or made into new stuff? | then you look up together the one you were not sure of | for you: {ans} | ask: which part could be made of something else? what would get worse?",
+   "watch": [
+    {
+     "see": "finds a part that is in between",
+     "means": "good: the boxes are made by people",
+     "next": "ask: what speaks for the one, what for the other?"
+    },
+    {
+     "see": "stops at: from the shop",
+     "means": "the usual end of what we see",
+     "next": "ask: and what came to the factory on a truck?"
+    },
+    {
+     "see": "says: I do not know what that is",
+     "means": "nobody knows them all",
+     "next": "say: write a question mark; we look it up"
+    }
+   ],
+   "safety": "whole things stay whole: nothing is cut open or taken apart | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "why-plywood",
+   "can": "why",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "three squares glued with all arrows the same way",
+      "r": "B tears more easily and straighter along its arrows; A has no easy way; they may droop alike"
+     },
+     {
+      "b": "three squares laid on each other without glue",
+      "r": "A is stiffer: its layers cannot slide"
+     }
+    ]
+   },
+   "materials": "two sheets of newspaper, one to try and one to cut | baking paper, so that nothing sticks to the book | white school glue, a brush | scissors, a heavy book",
+   "setup": "first tear one sheet from the top down, then from the side: one way goes straight, the other goes crooked; the straight way runs along the grain | cut six squares as large as a hand, and draw an arrow along the grain on each",
+   "ask": "your child glues three squares with a thin film, the arrow of the middle one across the other two: that is A | B: {b} | put baking paper under and over both, lay the book on top and leave it until tomorrow | then try: tear A and B from the top and from the side; hold each by one end: which one droops? | usual result: {r} | ask: why do builders glue wood in crossed layers?",
+   "watch": [
+    {
+     "see": "says that the crossed layers help each other",
+     "means": "has the idea of plywood",
+     "next": "ask: why an odd number of layers in real plywood? | so that both outer faces run the same way"
+    },
+    {
+     "see": "uses so much glue that all is soaked",
+     "means": "thin works better",
+     "next": "a thin film, then press"
+    },
+    {
+     "see": "tears before it is dry",
+     "means": "waiting is hard",
+     "next": "wet paper is weak: keep one for tomorrow and compare"
+    }
+   ],
+   "safety": "school glue on the table, not near the mouth; wash hands after | the book lies on the table, not on an edge | scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room"
+  }
+ ],
+ "left_out": {
+  "where simple materials come from, matching pairs": "in natural-and-synthetic-materials",
+  "which property a job needs": "in choosing-materials"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Float_glass (opened: sand and soda, melted, flows out flat on tin, cooled slowly, then cut)",
+  "https://en.wikipedia.org/wiki/Steelmaking (opened: ore is smelted to pig iron, which is made into steel; iron alone is not strong)",
+  "https://en.wikipedia.org/wiki/Spider_silk (opened: weight for weight stronger than steel)",
+  "https://en.wikipedia.org/wiki/Plywood (opened: crossed grain, less splitting, even strength, usually an odd number of layers)"
+ ]
+}

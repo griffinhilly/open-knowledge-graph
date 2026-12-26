@@ -18,7 +18,7 @@ status: validated
 # Multiplying Mixed Numbers
 
 ## Core Idea
-To multiply mixed numbers, convert them to improper fractions first, then multiply numerators and denominators. 2 1/3 x 1 1/2 = 7/3 x 3/2 = 21/6 = 3 1/2. While it is possible to use the distributive property (2 1/3 x 1 1/2 = 2 x 1 + 2 x 1/2 + 1/3 x 1 + 1/3 x 1/2), this is error-prone with four partial products. Converting to improper fractions is more reliable. Students should estimate first (2 1/3 x 1 1/2 is about 2 x 1.5 = 3) to check the reasonableness of their answer.
+To multiply mixed numbers, first change them to improper fractions (top number bigger than the bottom), then multiply the numerators and the denominators: 2 1/3 × 1 1/2 = 7/3 × 3/2 = 21/6 = 3 1/2. You can also split both numbers, 2 1/3 × 1 1/2 = 2 × 1 + 2 × 1/2 + 1/3 × 1 + 1/3 × 1/2, but with four partial products it is easy to slip. Changing to improper fractions is more reliable. Estimate first, so you can check that your answer makes sense: 2 1/3 × 1 1/2 is about 2 × 1.5 = 3.
 
 ## How It's Best Learned
 You need squared paper, a pencil and two colors.

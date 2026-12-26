@@ -1,0 +1,359 @@
+{
+ "topic": "building-a-simple-circuit",
+ "understand": {
+  "plan": "first the plan on paper: battery, wire, lamp, wire, battery; then the build",
+  "last": "the battery goes in last and comes out first",
+  "check": "dark lamp: the battery comes out, then each joint is checked, one after the other; nothing is thrown away",
+  "one": "change one thing, then look again; or nobody knows what helped",
+  "row": "two lamps in one loop are dimmer than one alone; two lamps in two loops are each as bright as one",
+  "way": "a flashlight bulb with a wire inside lights whichever way round the battery is; a buzzer or an LED works one way only",
+  "who": "the learner plans, predicts and says what to check, on paper; a real circuit is built by a grown-up"
+ },
+ "can": {
+  "order": {
+   "claim": "produce",
+   "does": "puts building and fault-finding in order"
+  },
+  "clue": {
+   "claim": "explain",
+   "does": "uses clues to say what to check next"
+  },
+  "paper": {
+   "claim": "transfer",
+   "does": "lays a working loop out of paper parts"
+  },
+  "two": {
+   "claim": "explain",
+   "does": "predicts what a second lamp does"
+  }
+ },
+ "errors": {
+  "starts-at-the-end": {
+   "looks": "gives the steps from the end to the start",
+   "suggests": "may have begun with the goal",
+   "next": "ask: what must be there before that?"
+  },
+  "swaps-two-steps": {
+   "looks": "swaps two steps",
+   "suggests": "may not see what one step needs from another",
+   "next": "ask: may anything be moved while the battery is in?"
+  },
+  "changes-many-things": {
+   "looks": "wants to change or replace several things at once",
+   "suggests": "starting anew feels quicker",
+   "next": "ask: how would we know which change helped?"
+  },
+  "blames-the-parts": {
+   "looks": "says at once that a part is broken",
+   "suggests": "parts do break, only less often than joints come loose",
+   "next": "ask: what can we check without buying anything?"
+  },
+  "forgets-the-loop": {
+   "looks": "overlooks a gap, or a way past the lamp",
+   "suggests": "the way round has many places to look at",
+   "next": "trace it with a finger, from the battery and back"
+  },
+  "battery-stays-in": {
+   "looks": "would move wires while the battery is in",
+   "suggests": "the danger cannot be seen",
+   "next": "say: battery out first, each time"
+  },
+  "full-light-for-each": {
+   "looks": "thinks each lamp in one loop shines as bright as one alone",
+   "suggests": "at home each lamp has its own way to the power",
+   "next": "ask: how many lamps must the same current pass?"
+  }
+ },
+ "lines": {
+  "bld": "a circuit is built for you. what comes first, what comes after?",
+  "bld.why": "the plan comes before the parts, the check comes before the battery, and the battery goes in last",
+  "fix": "a loose clip makes the lamp stay dark. how is it mended?",
+  "fix.why": "the battery comes out before anything is moved, and goes back when all is joined",
+  "chk.dark": "what does the grown-up do first?",
+  "chk.dark.why": "loose joints are the most common fault, and nothing is moved with the battery in",
+  "chk.flick": "what is the likeliest fault?",
+  "chk.flick.why": "a bump opens and closes a gap; a weak bulb would be weak all the time, bump or no bump",
+  "chk.swap": "what does Lee know?",
+  "chk.swap.why": "four things changed at once, so nobody can tell which one helped",
+  "chk.good": "what have you learned?",
+  "chk.good.why": "one part is cleared; the fault sits somewhere else in the dark loop",
+  "chk.turn": "what does the bulb do?",
+  "chk.turn.why": "the current goes round the other way, and a thin wire glows both ways; a buzzer or an LED would mind",
+  "chk.second": "what do you see?",
+  "chk.second.why": "the current must pass both lamps, so less of it flows",
+  "chk.own": "how bright are they?",
+  "chk.own.why": "each lamp has its own way round; the battery runs down sooner",
+  "chk.move": "what comes first?",
+  "chk.move.why": "nothing is moved while the battery is in",
+  "chk.short": "what do you say?",
+  "chk.short.why": "a way with no lamp in it lets a big current flow: wire and battery get hot fast and can burn",
+  "chk.half": "what is missing?",
+  "chk.half.why": "the current needs a whole loop"
+ },
+ "tasks": [
+  {
+   "id": "plan-build-look",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "bld",
+      "steps": [
+       "You draw the loop on paper",
+       "The grown-up joins the parts like the drawing",
+       "You check the joined parts with your eyes",
+       "The grown-up puts the battery in",
+       "The lamp lights up"
+      ]
+     },
+     {
+      "id": "fix",
+      "steps": [
+       "The lamp stays dark",
+       "The grown-up takes the battery out",
+       "The grown-up feels each clip and finds a loose one",
+       "The grown-up fastens the clip",
+       "The grown-up puts the battery back",
+       "The lamp shines"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "what-to-check-next",
+   "can": "clue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "chk",
+    "items": [
+     {
+      "id": "dark",
+      "show": "A new circuit stays dark. The battery is new, the bulb is new.",
+      "a": "Take out the battery, check the joints",
+      "no": {
+       "Buy a stronger battery and a brand new bulb": "blames-the-parts",
+       "Wiggle all wires while it is on": "battery-stays-in"
+      }
+     },
+     {
+      "id": "flick",
+      "show": "The lamp goes on and off when somebody bumps the table.",
+      "a": "A loose joint somewhere in the loop",
+      "no": {
+       "A bulb that is too weak": "blames-the-parts",
+       "Too much light in the room": "forgets-the-loop"
+      }
+     },
+     {
+      "id": "swap",
+      "show": "Lee changes the bulb, both wires and the battery. Now the lamp shines.",
+      "a": "That it works, but not what was wrong",
+      "no": {
+       "That the old bulb was broken": "changes-many-things",
+       "That all old parts were bad": "changes-many-things"
+      }
+     },
+     {
+      "id": "good",
+      "show": "A bulb stays dark. The same bulb lights in another circuit that works.",
+      "a": "The bulb is not the fault",
+      "no": {
+       "The bulb is too old to be used": "blames-the-parts",
+       "Both circuits must be fine": "forgets-the-loop"
+      }
+     },
+     {
+      "id": "turn",
+      "show": "The grown-up turns the battery round in its holder. The bulb is an old-style one with a thin wire inside.",
+      "a": "It shines as before",
+      "no": {
+       "It stays dark until turned back": "forgets-the-loop",
+       "It shines only half as bright": "full-light-for-each"
+      }
+     },
+     {
+      "id": "second",
+      "show": "One lamp shines. A second lamp is put into the same loop, with the same battery.",
+      "a": "Both are dimmer than the one was",
+      "no": {
+       "Both are as bright as the one was": "full-light-for-each",
+       "The first is bright, the second is dark": "full-light-for-each"
+      }
+     },
+     {
+      "id": "own",
+      "show": "Two lamps hang on one battery. Each has a loop of its own.",
+      "a": "Each about like one lamp alone",
+      "no": {
+       "Each half as bright as one lamp alone": "full-light-for-each",
+       "Only one is bright": "forgets-the-loop"
+      }
+     },
+     {
+      "id": "move",
+      "show": "The lamp shines. You would like it on the other side of the table.",
+      "a": "A grown-up takes the battery out",
+      "no": {
+       "The wires are pulled longer": "battery-stays-in",
+       "The lamp is carried over while it is lit": "battery-stays-in"
+      }
+     },
+     {
+      "id": "short",
+      "show": "The plan shows a wire from one end of the battery straight to the other, past the lamp.",
+      "a": "Nobody builds it, it gets hot",
+      "no": {
+       "Fine, that way is quicker": "forgets-the-loop",
+       "Good, two ways are better than one": "forgets-the-loop"
+      }
+     },
+     {
+      "id": "half",
+      "show": "The learner traces a plan with a finger: battery, wire, lamp. There the line ends.",
+      "a": "A wire back to the battery",
+      "no": {
+       "A stronger battery": "blames-the-parts",
+       "Nothing, it has arrived": "forgets-the-loop"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-circuit-of-paper",
+   "can": "paper",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "one lamp that shines",
+      "ans": "battery, string, lamp, string, back to the other end of the battery"
+     },
+     {
+      "job": "one lamp and a switch that turns it off",
+      "ans": "the same loop with the switch slip anywhere in it"
+     },
+     {
+      "job": "two lamps that both go dark when one is taken out",
+      "ans": "one single loop with both lamps in it"
+     },
+     {
+      "job": "two lamps, and one goes on shining when the other is taken out",
+      "ans": "two loops: each lamp has a string from each end of the battery"
+     }
+    ]
+   },
+   "materials": "paper slips: one battery with a plus and a minus end, two lamps with two dots each, one switch with two dots | six pieces of string or wool as long as a hand | no real battery",
+   "setup": "slips and strings on the table | the job: {job}",
+   "ask": "your child lays the strings from dot to dot | then you walk your finger: out at one end of the battery, along the strings; you stop at every gap and turn back | ask: do I get home? did I pass a lamp? | answer: {ans} | then your child hides one fault for you to find",
+   "watch": [
+    {
+     "see": "lays one string from battery to lamp and stops",
+     "means": "lamps look as if they need one wire only",
+     "next": "walk your finger: I am at the lamp, how do I get home?"
+    },
+    {
+     "see": "both strings on one dot of the lamp",
+     "means": "a common slip: the way does not go through the lamp",
+     "next": "ask: did I pass through the lamp, or only touch it?"
+    },
+    {
+     "see": "joins the two ends of the battery with a string",
+     "means": "on paper it is harmless, so it is a good moment to talk",
+     "next": "say: a real one would get hot; the lamp is always in the loop"
+    },
+    {
+     "see": "finds two ways that both do the job",
+     "means": "there is often more than one",
+     "next": "ask: which one uses less string?"
+    }
+   ],
+   "safety": "paper only, no real battery on the table | string never around a neck, wrist or finger; put it away after | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "one-lamp-more",
+   "can": "two",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "change": "a second lamp in the same loop, after the first",
+      "r": "both dimmer than the one was, and equally dim: the same current must pass both"
+     },
+     {
+      "change": "a second lamp with two strings of its own to the battery",
+      "r": "each about as bright as one lamp alone; the battery runs down sooner"
+     },
+     {
+      "change": "the battery turned round, with an old-style bulb that has a thin wire inside",
+      "r": "the same: the current goes round the other way, and the wire glows both ways"
+     },
+     {
+      "change": "a tiny gap: one line stops just before the lamp",
+      "r": "dark: a tiny gap is enough"
+     }
+    ]
+   },
+   "materials": "paper, a pencil and a colored pencil | no real battery, wire or bulb",
+   "setup": "draw one battery, one lamp and two lines that make a loop | say: in the drawing this lamp shines",
+   "ask": "your child traces the loop in color, from the battery and back | you draw it again beside it, with one change: {change} | before you say anything your child writes a bet for the lamp or lamps: brighter, dimmer, dark or the same? | your child traces the new drawing and says why | answer: {r} | then your child draws one change for you, and you bet",
+   "watch": [
+    {
+     "see": "explains it by the way round the loop",
+     "means": "has the idea",
+     "next": "ask: and with three lamps in one loop?"
+    },
+    {
+     "see": "says the second lamp gets less, since it comes after the first",
+     "means": "the usual picture: the first one eats the current",
+     "next": "trace the loop: the same current goes through both, so both are equally dim"
+    },
+    {
+     "see": "says two loops give half the light each",
+     "means": "shares the light out like a cake",
+     "next": "cover one loop with a hand and ask: is the other one still whole?"
+    },
+    {
+     "see": "wants to try it with a real battery",
+     "means": "eager; that is a job for a grown-up",
+     "next": "say: a grown-up builds a real one; the page on simple circuits has the steps"
+    }
+   ],
+   "safety": "paper only: no real battery, wire or bulb on the table | your child never joins the ends of a battery with wire, foil or a coin: it gets hot fast and can burn | nothing here goes near a wall outlet, a plug or a cord: that electricity can kill | pencils point down when walking about"
+  }
+ ],
+ "left_out": {
+  "which things carry current, the string loop, finding hidden faults": "in simple-circuits",
+  "buzzers, motors, LEDs": "later pages"
+ },
+ "sources": [
+  "https://pz.harvard.edu/sites/default/files/SimpleCircuits.pdf",
+  "https://professionals.lincolnshire.gov.uk/downloads/file/933/hsb18-high-powered-aa-batteries",
+  "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Button-Cell-Coin-Battery-Information-Center",
+  "https://science.cleapss.org.uk/Resource-Info/GL225-Batteries-for-general-practical-circuit-work.aspx (summary only)",
+  "https://www.physics.umd.edu/perg/OSTutorials/18_Circuits_II/Circuits%20II%20Guide.pdf",
+  "https://www.vernier.com/til/17430"
+ ]
+}

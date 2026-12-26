@@ -1,0 +1,140 @@
+{
+ "title": "Testing how strong materials are",
+ "intro": "Your child is learning to test what materials can take, to make the test fair, and to say what the results do and do not show.",
+ "errors": {
+  "counts-the-lines": {
+   "means": "The numbers at the side are easy to skip, so your child may have counted each line as one.",
+   "next": "Point to the numbers and count along: five, ten, fifteen."
+  },
+  "adds-instead": {
+   "means": "\"How many more\" may sound like a sum to your child.",
+   "next": "Cover the height of the shorter bar on the longer one. Ask, \"What sticks out?\""
+  },
+  "reads-one-bar": {
+   "means": "Your child may have done only half of the job.",
+   "next": "Ask, \"And how many did the other one hold?\""
+  },
+  "reads-the-wrong-bar": {
+   "means": "Names and bars are easy to mix up.",
+   "next": "Put a finger on the name and go up."
+  },
+  "one-line-off": {
+   "means": "Bars that end between lines may be hard to read.",
+   "next": "Lay a ruler flat along the top of the bar."
+  },
+  "two-things-changed": {
+   "means": "The second difference can hide from your child.",
+   "next": "Ask, \"What else was not the same?\""
+  },
+  "finds-fault-with-a-fair-one": {
+   "means": "Different results may look unfair to your child.",
+   "next": "Ask, \"What was the only thing they changed?\""
+  },
+  "strong-is-strong": {
+   "means": "We use one word for all kinds of strong, and your child may too.",
+   "next": "Ask, \"Strong when pulled, or when pressed?\""
+  },
+  "only-the-break-counts": {
+   "means": "Breaking is what everybody waits for, so your child may look at nothing else.",
+   "next": "Ask, \"Did it stretch or sag before that?\""
+  },
+  "one-try-is-enough": {
+   "means": "One result may look clear to your child.",
+   "next": "Ask, \"Would you bet on it a second time?\""
+  }
+ },
+ "tasks": {
+  "how-much-did-it-hold": {
+   "title": "How much did it hold?",
+   "about": "This checks whether your child can read test results."
+  },
+  "fair-or-not": {
+   "title": "Fair or not fair?",
+   "about": "This checks whether your child can tell a fair test from an unfair one."
+  },
+  "what-do-the-notes-say": {
+   "title": "What do the notes say?",
+   "about": "This checks whether your child can draw the right conclusion from notes."
+  },
+  "does-it-spring-back": {
+   "title": "Does it spring back?",
+   "materials": "You need {a}, and {b}. Each strip is as wide as two fingers and as long as a hand. A ruler, a pencil and scissors.",
+   "setup": "Make two pencil marks on each strip, 3 inches apart. Sit at the table, both elbows on it.",
+   "say": "Ask before pulling, \"Which one stretches more? Which one comes back? Which one gives way first?\" Your child holds a strip flat over the table, one hand at each mark, and pulls slowly apart while you measure between the marks. Your child lets go slowly, and you measure again. Usual result: {r}. Do each three times. Ask, \"What would you use the one for, and what the other?\"",
+   "watch": [
+    {
+     "see": "Says it did not break, but it stayed longer.",
+     "means": "Your child looks at more than breaking.",
+     "next": "Ask, \"Where would that be bad?\""
+    },
+    {
+     "see": "Pulls one harder than the other.",
+     "means": "Nobody can feel equal pulls exactly.",
+     "next": "Ask, \"How could we pull equally?\" One way is the same small bag hung on each, low above the table."
+    },
+    {
+     "see": "Gets different results each time.",
+     "means": "That is how real tests are.",
+     "next": "Write all three down and take the middle one."
+    },
+    {
+     "see": "Jerks at it.",
+     "means": "Quick is more fun and tells less.",
+     "next": "Say, \"So slowly that I can read the ruler.\""
+    }
+   ],
+   "safety": "Pull slowly, with elbows on the table and hands low, so that no hand flies into a face. Use only soft cloth and paper: no rubber bands, wire, glass, sticks or plastic that can snap. Use scissors with round tips. Your child sits down to cut and carries them with the blades closed in the palm, with a grown-up in the room."
+  },
+  "a-test-for-somebody-else": {
+   "title": "A test for somebody else",
+   "materials": "Paper and a pencil, and the few safe things that the test needs.",
+   "setup": "The question: {q}",
+   "say": "Ask your child to write the test in five short lines: what you need, what you do, what you count, how often, and what stays the same. Then you do just what is written, and nothing else. For you, what must stay the same: {same}. Ask, \"What did I do that you had not meant?\" Your child mends that line, and you do it again.",
+   "watch": [
+    {
+     "see": "Says how often and what is counted.",
+     "means": "Others can repeat this test.",
+     "next": "Ask, \"Would Grandma get the same result?\""
+    },
+    {
+     "see": "Writes only \"see which is better\".",
+     "means": "Your child knows what is meant, but not what is done.",
+     "next": "Do something silly that fits the words."
+    },
+    {
+     "see": "Changes two things.",
+     "means": "This is the most common slip.",
+     "next": "Ask, \"If one wins, why did it win?\""
+    }
+   ],
+   "safety": "Use plastic cups and cool water, and wipe up spills. Use scissors with round tips. Your child sits down to cut and carries them with the blades closed in the palm, with a grown-up in the room. Pencils and pens point down when walking about."
+  }
+ },
+ "lines": {
+  "fai": "They want to know which one is stronger. Is the test fair? Tap one. Then tap the check mark.",
+  "fai.y": "Only the thing they want to compare is different. All the rest is the same.",
+  "fai.n": "Something else is different too, so nobody knows what made the difference.",
+  "not.rope": "For which part of a bridge is it good? Tap one. Then tap the check mark.",
+  "not.rope.why": "A rope can only be pulled. A post gets pressed.",
+  "not.conc": "What do builders put into a concrete beam that will bend? Tap one. Then tap the check mark.",
+  "not.conc.why": "The lower side of a bent beam is stretched, and steel takes that pull.",
+  "not.warn": "Which one gives a warning? Tap one. Then tap the check mark.",
+  "not.warn.why": "Sagging can be seen in time.",
+  "not.once": "What do you do before you name the winner? Tap one. Then tap the check mark.",
+  "not.once.why": "A difference that small can be luck.",
+  "not.three": "What is odd? Tap one. Then tap the check mark.",
+  "not.three.why": "Two results agree and one is far off. Look at that strip, because perhaps it had a tear.",
+  "not.back": "Which one is right for the waist of a skirt? Tap one. Then tap the check mark.",
+  "not.back.why": "Not breaking is not enough. It must spring back again and again.",
+  "not.safe": "How much should people put on such a shelf? Tap one. Then tap the check mark.",
+  "not.safe.why": "Boards differ, and loads get bumped, so builders stay far below.",
+  "not.wet": "What do you know about the wet bag? Tap one. Then tap the check mark.",
+  "not.wet.why": "A test tells only about what was tested.",
+  "not.light": "What else must you look at? Tap one. Then tap the check mark.",
+  "not.light.why": "A kite with steel sticks stays on the ground.",
+  "not.width": "What can you say? Tap one. Then tap the check mark.",
+  "not.width.why": "Width and material were both different. Test equal strips.",
+  "hld.read": "Strips of equal size were loaded with coins until they gave way. How many coins did {a} hold?",
+  "hld.more": "Strips of equal size were loaded with coins until they gave way. How many more did {a} hold than {b}?"
+ }
+}

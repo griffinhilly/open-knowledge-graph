@@ -21,7 +21,7 @@ status: validated
 # Area of Irregular Shapes Using Unit Squares
 
 ## Core Idea
-The area of any shape can be found by counting unit squares that cover it. For shapes with irregular edges, students estimate by counting whole squares and combining partial squares. This bridges from concrete counting to the idea that area is a number of square units.
+You can find the area of any shape by counting the unit squares that cover it. If a shape has uneven edges, count the whole squares and put part squares together to estimate. Area is a number of square units.
 
 ## How It's Best Learned
 You need squared paper and a pencil. Keep the pencil point away from faces.

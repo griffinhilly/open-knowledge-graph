@@ -1,0 +1,459 @@
+{
+ "topic": "pulleys-in-action",
+ "understand": {
+  "count": "count the parts of the rope that hold the moving load, not the wheels",
+  "force": "two parts: about half the pull; three parts: about a third; four: about a quarter",
+  "price": "the rope to pull is as many times longer",
+  "one": "one wheel that moves up with the load has two rope parts: one pulley can already nearly halve the pull",
+  "fixed": "a wheel that stays in place only turns the pull round",
+  "rub": "each wheel rubs a little, so the real pull is always somewhat more",
+  "stay": "nobody stands under a hanging load; cords and ropes stay away from necks"
+ },
+ "can": {
+  "rope": {
+   "claim": "produce",
+   "does": "works out how much rope to pull"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "chooses a setup for a job"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "draws a setup on paper"
+  },
+  "line": {
+   "claim": "explain",
+   "does": "builds a message line and names what the wheels do"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and point to each part"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "counts-the-wheels": {
+   "looks": "counts wheels where rope parts count",
+   "suggests": "often both numbers are the same",
+   "next": "cover the load with a finger: how many rope parts go up from it?"
+  },
+  "every-pulley-helps": {
+   "looks": "thinks that each pulley makes it lighter",
+   "suggests": "a pulley is known as a helper",
+   "next": "ask: does this wheel go up with the load?"
+  },
+  "something-for-nothing": {
+   "looks": "forgets the longer rope",
+   "suggests": "the lighter pull is felt, the rope is not",
+   "next": "ask: how much rope is on the floor now?"
+  },
+  "forgets-the-rubbing": {
+   "looks": "expects exactly half",
+   "suggests": "sums come out clean, wheels do not",
+   "next": "ask: what makes it squeak?"
+  },
+  "stands-under-it": {
+   "looks": "would stand, or let others stand, under the load",
+   "suggests": "the load looks safe while it hangs",
+   "next": "say: a rope can slip or break; the place below stays empty"
+  }
+ },
+ "lines": {
+  "prp": "how much rope do you pull?",
+  "prp.why": "each part that holds the load must get shorter by the height: parts times height",
+  "pst.flag": "which setup is enough?",
+  "pst.flag.why": "the flag is light; only the direction of the pull has to change",
+  "pst.move": "how hard is the pull?",
+  "pst.move.why": "the wheel hangs in two rope parts; the beam holds the other half",
+  "pst.fix2": "how hard is the pull?",
+  "pst.fix2.why": "only one rope part holds the load; the second wheel just leads the rope aside",
+  "pst.paint": "how many rope parts must hold it?",
+  "pst.paint.why": "40 ÷ 4 = 10, and a bit more for rubbing",
+  "pst.rope": "how much rope has the helper pulled?",
+  "pst.rope.why": "each of the four parts got 2 feet shorter",
+  "pst.rub": "what is the most likely reason?",
+  "pst.rub.why": "the sum gives 10; rubbing asks for a little extra",
+  "pst.under": "what do you say?",
+  "pst.under.why": "even good ropes and hooks fail now and then",
+  "pst.many": "what goes wrong?",
+  "pst.many.why": "very much rope for a small lift, and thirty places to rub",
+  "pst.elev": "what does the motor have to lift?",
+  "pst.elev.why": "the weight pulls the car up while it goes down itself",
+  "pst.well": "who pulls less hard?",
+  "pst.well.why": "the moving wheel hangs in two parts; the price is the longer pull"
+ },
+ "tasks": [
+  {
+   "id": "how-much-rope",
+   "can": "rope",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "prp",
+    "pairs": [
+     {
+      "q": "2 rope parts hold the load. It must rise 1 foot.",
+      "a": "Pull 2 feet of rope",
+      "near": [
+       "Pull 3 feet of rope",
+       "Pull 4 feet of rope"
+      ]
+     },
+     {
+      "q": "2 rope parts hold the load. It must rise 2 feet.",
+      "a": "Pull 4 feet of rope",
+      "near": [
+       "Pull 6 feet of rope",
+       "Pull 5 feet of rope"
+      ]
+     },
+     {
+      "q": "2 rope parts hold the load. It must rise 3 feet.",
+      "a": "Pull 6 feet of rope",
+      "near": [
+       "Pull 3 feet of rope",
+       "Pull 8 feet of rope"
+      ]
+     },
+     {
+      "q": "2 rope parts hold the load. It must rise 4 feet.",
+      "a": "Pull 8 feet of rope",
+      "near": [
+       "Pull 4 feet of rope",
+       "Pull 9 feet of rope"
+      ]
+     },
+     {
+      "q": "2 rope parts hold the load. It must rise 5 feet.",
+      "a": "Pull 10 feet of rope",
+      "near": [
+       "Pull 9 feet of rope",
+       "Pull 15 feet of rope"
+      ]
+     },
+     {
+      "q": "2 rope parts hold the load. It must rise 6 feet.",
+      "a": "Pull 12 feet of rope",
+      "near": [
+       "Pull 15 feet of rope",
+       "Pull 20 feet of rope"
+      ]
+     },
+     {
+      "q": "3 rope parts hold the load. It must rise 1 foot.",
+      "a": "Pull 3 feet of rope",
+      "near": [
+       "Pull 2 feet of rope",
+       "Pull 4 feet of rope"
+      ]
+     },
+     {
+      "q": "3 rope parts hold the load. It must rise 2 feet.",
+      "a": "Pull 6 feet of rope",
+      "near": [
+       "Pull 5 feet of rope",
+       "Pull 2 feet of rope"
+      ]
+     },
+     {
+      "q": "3 rope parts hold the load. It must rise 3 feet.",
+      "a": "Pull 9 feet of rope",
+      "near": [
+       "Pull 10 feet of rope",
+       "Pull 12 feet of rope"
+      ]
+     },
+     {
+      "q": "3 rope parts hold the load. It must rise 4 feet.",
+      "a": "Pull 12 feet of rope",
+      "near": [
+       "Pull 10 feet of rope",
+       "Pull 15 feet of rope"
+      ]
+     },
+     {
+      "q": "3 rope parts hold the load. It must rise 5 feet.",
+      "a": "Pull 15 feet of rope",
+      "near": [
+       "Pull 12 feet of rope",
+       "Pull 20 feet of rope"
+      ]
+     },
+     {
+      "q": "4 rope parts hold the load. It must rise 1 foot.",
+      "a": "Pull 4 feet of rope",
+      "near": [
+       "Pull 3 feet of rope",
+       "Pull 2 feet of rope"
+      ]
+     },
+     {
+      "q": "4 rope parts hold the load. It must rise 2 feet.",
+      "a": "Pull 8 feet of rope",
+      "near": [
+       "Pull 6 feet of rope",
+       "Pull 2 feet of rope"
+      ]
+     },
+     {
+      "q": "4 rope parts hold the load. It must rise 3 feet.",
+      "a": "Pull 12 feet of rope",
+      "near": [
+       "Pull 15 feet of rope",
+       "Pull 20 feet of rope"
+      ]
+     },
+     {
+      "q": "4 rope parts hold the load. It must rise 5 feet.",
+      "a": "Pull 20 feet of rope",
+      "near": [
+       "Pull 15 feet of rope",
+       "Pull 12 feet of rope"
+      ]
+     },
+     {
+      "q": "5 rope parts hold the load. It must rise 1 foot.",
+      "a": "Pull 5 feet of rope",
+      "near": [
+       "Pull 4 feet of rope",
+       "Pull 3 feet of rope"
+      ]
+     },
+     {
+      "q": "5 rope parts hold the load. It must rise 2 feet.",
+      "a": "Pull 10 feet of rope",
+      "near": [
+       "Pull 12 feet of rope",
+       "Pull 15 feet of rope"
+      ]
+     },
+     {
+      "q": "5 rope parts hold the load. It must rise 3 feet.",
+      "a": "Pull 15 feet of rope",
+      "near": [
+       "Pull 10 feet of rope",
+       "Pull 12 feet of rope"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-setup",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "pst",
+    "items": [
+     {
+      "id": "flag",
+      "show": "A light flag must go up a tall pole. The people stand on the ground.",
+      "a": "One wheel fixed at the top",
+      "no": {
+       "Four wheels, since the pole is so tall": "every-pulley-helps",
+       "A wheel on the flag": "every-pulley-helps"
+      }
+     },
+     {
+      "id": "move",
+      "show": "One end of the rope is tied to a beam. The rope goes down round a wheel on the load and back up to a hand.",
+      "a": "About half the weight",
+      "no": {
+       "The full weight, since it is one wheel": "counts-the-wheels",
+       "Nothing, the beam holds it all": "something-for-nothing"
+      }
+     },
+     {
+      "id": "fix2",
+      "show": "A rope runs over two wheels. Both are screwed to the ceiling. The load hangs on the end.",
+      "a": "As hard as with one fixed wheel",
+      "no": {
+       "Half as hard, since there are two wheels": "counts-the-wheels",
+       "A quarter as hard": "every-pulley-helps"
+      }
+     },
+     {
+      "id": "paint",
+      "show": "A load weighs 40 pounds. The helper should pull with about 10 pounds.",
+      "a": "4 parts",
+      "no": {
+       "10 parts": "counts-the-wheels",
+       "2 parts": "something-for-nothing"
+      }
+     },
+     {
+      "id": "rope",
+      "show": "With four rope parts, a crate has gone up 2 feet.",
+      "a": "8 feet",
+      "no": {
+       "2 feet": "something-for-nothing",
+       "16 feet": "counts-the-wheels"
+      }
+     },
+     {
+      "id": "rub",
+      "show": "Two rope parts hold 20 pounds. The helper pulls with 10 pounds, and nothing moves.",
+      "a": "The wheels rub, so it takes a bit more",
+      "no": {
+       "Two parts only turn the pull": "every-pulley-helps",
+       "The rope is too long": "something-for-nothing"
+      }
+     },
+     {
+      "id": "under",
+      "show": "A worker lifts a beam with a crane. A friend wants to walk below it to save time.",
+      "a": "Go round, since nobody walks under a load",
+      "no": {
+       "Fine, the rope is thick enough": "stands-under-it",
+       "Fine, but be quick": "stands-under-it"
+      }
+     },
+     {
+      "id": "many",
+      "show": "Somebody plans a lift with 30 rope parts, so that a mouse could do it.",
+      "a": "It gets slow and rubs too much",
+      "no": {
+       "Nothing, more wheels are always better": "every-pulley-helps",
+       "A mouse is too smart for it": "forgets-the-rubbing"
+      }
+     },
+     {
+      "id": "elev",
+      "show": "An elevator car hangs on one side of a wheel. A heavy weight hangs on the other side.",
+      "a": "Mostly just the difference between the two",
+      "no": {
+       "The car and the weight together": "counts-the-wheels",
+       "Always the whole car": "every-pulley-helps"
+      }
+     },
+     {
+      "id": "well",
+      "show": "Two wells. A: a fixed wheel, a rope as long as the well is deep. B: a moving wheel, twice as much rope.",
+      "a": "The one at well B",
+      "no": {
+       "The one at well A, with the shorter rope": "something-for-nothing",
+       "Both the same": "every-pulley-helps"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-message-line",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "the message is on the left end; you pull the right end toward you. which way does the message go?",
+      "r": "away from you, toward the chair leg"
+     },
+     {
+      "q": "the message must come back. what do you pull?",
+      "r": "the left end, with the message on it; the right end then goes away from you"
+     },
+     {
+      "q": "I press a finger on the left end while you pull the right one. what will you feel?",
+      "r": "it gets harder: rubbing works against you"
+     }
+    ]
+   },
+   "materials": "one heavy chair that stands by itself | one piece of string, about 4 feet, with no loop in it | a paper clip and a folded paper message",
+   "setup": "lay the string round the back of one front leg, flat on the floor, so that both ends come back side by side toward your child | clip the message to the left end",
+   "ask": "ask first: {q} | your child sits on the floor in front of the chair and pulls gently | result: {r} | ask: what does the chair leg do for you? it turns the pull round, like a fixed pulley | ask: did it make the message lighter? no | ask: where does the string rub, and what would a wheel do there?",
+   "watch": [
+    {
+     "see": "says: it only changes the direction",
+     "means": "has the idea of the fixed pulley",
+     "next": "ask: what would the wheel have to do to help with the weight? | go up with it"
+    },
+    {
+     "see": "says: it is lighter now",
+     "means": "pulleys are known as helpers",
+     "next": "ask: is the paper lighter, or is it only easier to reach?"
+    },
+    {
+     "see": "the string slips off or sticks",
+     "means": "a smooth leg and a slow pull help",
+     "next": "ask: why does a real pulley have a groove?"
+    }
+   ],
+   "safety": "sit beside your child and stay | the string is short, stays on the floor and is never tied into a loop | string never around a neck, body or hand; no toddler or pet about; you put it away right after | nothing heavier than paper on it, nobody climbs on the chair | paper clip: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "draw-the-lift",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "raise a sail of 60 pounds with a pull of about 20",
+      "ans": "3 rope parts; 3 feet of rope for each foot up"
+     },
+     {
+      "job": "raise a basket of apples, 30 pounds, with a pull of about 15",
+      "ans": "2 rope parts: one wheel on the basket; 2 feet of rope for each foot up"
+     },
+     {
+      "job": "pull a paper lantern up under a tall roof",
+      "ans": "one fixed wheel is enough; the pull is as small as the lantern is light"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a coin to draw round",
+   "setup": "the job: {job}",
+   "ask": "your child draws the beam, the wheels, the load and one rope from end to end | then covers all but the load: how many rope parts go up from it? | answer: {ans} | ask: how much rope for 5 feet up? where must nobody stand?",
+   "watch": [
+    {
+     "see": "counts the parts that hold the moving wheel",
+     "means": "has the heart of it",
+     "next": "ask: and if I add a fixed wheel, only to pull down?"
+    },
+    {
+     "see": "draws more wheels, all fixed",
+     "means": "the usual mix-up",
+     "next": "ask: which wheel goes up with the load?"
+    },
+    {
+     "see": "the rope ends in the air",
+     "means": "one end needs a firm place",
+     "next": "ask: who holds this end?"
+    }
+   ],
+   "safety": "drawing only: no real lift is built, nothing hangs overhead | window cords and ropes are no toys: keep them away from every neck; young children have strangled in them"
+  }
+ ],
+ "left_out": {
+  "feeling half the pull with a moving wheel": "in pulleys",
+  "heavy loads, buckets": "left out: they fall"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Block_and_tackle",
+  "https://www.cpsc.gov/gocordless (opened: cords of window coverings have strangled young children; cordless ones advised)"
+ ]
+}

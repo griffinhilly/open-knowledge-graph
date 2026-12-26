@@ -1,0 +1,467 @@
+{
+ "topic": "knife-skills-basics",
+ "understand": {
+  "names": "chop: rough, uneven; dice: cubes; mince: as fine as it gets; julienne: thin sticks; chiffonade: leaves in fine ribbons",
+  "size": "in the handout that was read: small dice a quarter inch, medium half an inch, large three quarters; other books differ a little",
+  "even": "equal pieces are done at the same time",
+  "job": "the dish decides: rough for soup that cooks long, fine where the taste must spread",
+  "board": "a damp cloth under the board keeps it from sliding",
+  "dull": "a dull knife needs more force and slips; a sharp one still cuts deeply: both belong to the grown-up",
+  "sink": "a knife never lies in soapy water, where nobody sees it"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names a cut from its shape and size"
+  },
+  "pick": {
+   "claim": "explain",
+   "does": "chooses a cut and says who does what"
+  },
+  "dough": {
+   "claim": "produce",
+   "does": "makes the cuts in dough by the ruler"
+  },
+  "order": {
+   "claim": "transfer",
+   "does": "gives a cook clear orders"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and point to each part"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "any-cut-will-do": {
+   "looks": "thinks the cut is only for looks",
+   "suggests": "it all ends up in one pot",
+   "next": "ask: which piece is hot in the middle first?"
+  },
+  "more-force-helps": {
+   "looks": "would press harder",
+   "suggests": "force works with many things",
+   "next": "say: force is what makes a blade slip"
+  },
+  "takes-the-knife": {
+   "looks": "would let a learner do the cook’s job with the sharp knife",
+   "suggests": "wants to help",
+   "next": "say: name the cut, get the bowl; the knife is the grown-up’s"
+  },
+  "sharp-means-safe": {
+   "looks": "takes a sharp knife for harmless",
+   "suggests": "has heard that sharp is safer",
+   "next": "say: it slips less, but it cuts deeper"
+  }
+ },
+ "lines": {
+  "kct": "what is this cut called?",
+  "kct.why": "look at the shape first: rough lump, cube, stick or leaf ribbon; then at the size",
+  "kki.soup": "which cut is enough?",
+  "kki.soup.why": "it cooks long and gets blended, so shape does not matter here",
+  "kki.mix": "what happens?",
+  "kki.mix.why": "heat needs longer to reach the middle of a big piece",
+  "kki.toma": "what does the cook do?",
+  "kki.toma.why": "the knife is dull; more force is what makes it slip",
+  "kki.slide": "what helps?",
+  "kki.slide.why": "wet cloth grips; no hand has to go near the blade",
+  "kki.sink": "what does the cook do with it?",
+  "kki.sink.why": "a hand that reaches into the foam cannot see the blade",
+  "kki.help": "what fits?",
+  "kki.help.why": "no other hand near the board; there is plenty else to do",
+  "kki.sharp": "what is right?",
+  "kki.sharp.why": "less slipping helps a trained cook; it is still a tool for grown-ups",
+  "kki.garl": "which cut?",
+  "kki.garl.why": "the finer the bits, the more evenly the taste spreads",
+  "kki.fall": "what does everybody do?",
+  "kki.fall.why": "nobody can be sure to catch the handle; the floor can take it",
+  "kki.round": "what does the cook do first?",
+  "kki.round.why": "a flat side stays put; this is a job for the grown-up"
+ },
+ "tasks": [
+  {
+   "id": "which-cut-is-it",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "kct",
+    "pairs": [
+     {
+      "q": "Uneven pieces, cut fast and rough",
+      "a": "chop",
+      "near": [
+       "large dice",
+       "mince"
+      ]
+     },
+     {
+      "q": "Pieces of all sizes for a soup that gets blended",
+      "a": "chop",
+      "near": [
+       "medium dice",
+       "mince"
+      ]
+     },
+     {
+      "q": "Rough lumps, no ruler needed",
+      "a": "chop",
+      "near": [
+       "large dice",
+       "julienne"
+      ]
+     },
+     {
+      "q": "Cubes, a quarter inch on each side",
+      "a": "small dice",
+      "near": [
+       "medium dice",
+       "mince"
+      ]
+     },
+     {
+      "q": "Even cubes as big as a pea",
+      "a": "small dice",
+      "near": [
+       "large dice",
+       "chop"
+      ]
+     },
+     {
+      "q": "Cubes, half an inch on each side",
+      "a": "medium dice",
+      "near": [
+       "small dice",
+       "large dice"
+      ]
+     },
+     {
+      "q": "Even cubes, twice as wide as small dice",
+      "a": "medium dice",
+      "near": [
+       "large dice",
+       "chop"
+      ]
+     },
+     {
+      "q": "Cubes, three quarters of an inch on each side",
+      "a": "large dice",
+      "near": [
+       "medium dice",
+       "chop"
+      ]
+     },
+     {
+      "q": "The biggest of the even cubes",
+      "a": "large dice",
+      "near": [
+       "medium dice",
+       "chop"
+      ]
+     },
+     {
+      "q": "Garlic in bits as tiny as they get",
+      "a": "mince",
+      "near": [
+       "small dice",
+       "chop"
+      ]
+     },
+     {
+      "q": "So fine that you taste it and hardly see it",
+      "a": "mince",
+      "near": [
+       "small dice",
+       "chiffonade"
+      ]
+     },
+     {
+      "q": "Ginger, nearly a paste",
+      "a": "mince",
+      "near": [
+       "small dice",
+       "julienne"
+      ]
+     },
+     {
+      "q": "Thin sticks like matches",
+      "a": "julienne",
+      "near": [
+       "chiffonade",
+       "small dice"
+      ]
+     },
+     {
+      "q": "Carrot in long, thin, even sticks",
+      "a": "julienne",
+      "near": [
+       "chiffonade",
+       "mince"
+      ]
+     },
+     {
+      "q": "Sticks, an eighth of an inch thick",
+      "a": "julienne",
+      "near": [
+       "small dice",
+       "chiffonade"
+      ]
+     },
+     {
+      "q": "Rolled basil leaves in fine ribbons",
+      "a": "chiffonade",
+      "near": [
+       "julienne",
+       "mince"
+      ]
+     },
+     {
+      "q": "Spinach leaves in thin, soft strips",
+      "a": "chiffonade",
+      "near": [
+       "julienne",
+       "chop"
+      ]
+     }
+    ],
+    "choices": 3
+   },
+   "items": 9
+  },
+  {
+   "id": "in-the-kitchen",
+   "can": "pick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "kki",
+    "items": [
+     {
+      "id": "soup",
+      "show": "A vegetable soup cooks for an hour and is then blended smooth.",
+      "a": "A rough chop, pieces of any size",
+      "no": {
+       "Tiny cubes, cut by a ruler": "any-cut-will-do",
+       "Long, thin sticks": "any-cut-will-do"
+      }
+     },
+     {
+      "id": "mix",
+      "show": "In one pan lie potato cubes of half an inch and lumps as big as an egg.",
+      "a": "The small ones are done long before",
+      "no": {
+       "All are done together, it is one pan": "any-cut-will-do",
+       "The lumps are done first of them all": "any-cut-will-do"
+      }
+     },
+     {
+      "id": "toma",
+      "show": "A knife squashes the tomato and does not cut its skin.",
+      "a": "Get a sharp knife, or hone it",
+      "no": {
+       "Press much harder until it goes in": "more-force-helps",
+       "Saw as fast as they can": "more-force-helps"
+      }
+     },
+     {
+      "id": "slide",
+      "show": "The cutting board slides about on the counter.",
+      "a": "A damp cloth spread out under it",
+      "no": {
+       "A hand near the knife": "more-force-helps",
+       "Cutting faster": "more-force-helps"
+      }
+     },
+     {
+      "id": "sink",
+      "show": "The knife is dirty. The sink is full of soapy water.",
+      "a": "Washes it at once, then puts it away",
+      "no": {
+       "Leaves it in the water to soak with the cups": "sharp-means-safe",
+       "Hides it under a towel": "sharp-means-safe"
+      }
+     },
+     {
+      "id": "help",
+      "show": "A grown-up is cutting onions. A learner would like to help.",
+      "a": "Fetch a bowl for the cut pieces",
+      "no": {
+       "Hold the onion for them": "takes-the-knife",
+       "Take a turn with the knife": "takes-the-knife"
+      }
+     },
+     {
+      "id": "sharp",
+      "show": "Bo says: a sharp knife is safer, so I can use it.",
+      "a": "It slips less but cuts deeper",
+      "no": {
+       "Bo is right, sharp means it cannot hurt": "sharp-means-safe",
+       "A dull one is the safe one": "more-force-helps"
+      }
+     },
+     {
+      "id": "garl",
+      "show": "Garlic should be tasted in every spoon of the sauce.",
+      "a": "Mince it",
+      "no": {
+       "Leave it whole and take care to stir": "any-cut-will-do",
+       "Cut it into large, even cubes": "any-cut-will-do"
+      }
+     },
+     {
+      "id": "fall",
+      "show": "A knife slips off the counter and falls.",
+      "a": "Step back and let it fall",
+      "no": {
+       "Grab the handle before it lands": "takes-the-knife",
+       "Bend down to see where it goes": "sharp-means-safe"
+      }
+     },
+     {
+      "id": "round",
+      "show": "A whole carrot rolls about on the board.",
+      "a": "Cut it so that it lies flat",
+      "no": {
+       "Hold it tightly by both of its ends": "more-force-helps",
+       "Cut fast": "more-force-helps"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "cuts-in-dough",
+   "can": "dough",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "cut": "small dice",
+      "size": "cubes of a quarter inch",
+      "next": "large dice, three quarters of an inch"
+     },
+     {
+      "cut": "medium dice",
+      "size": "cubes of half an inch",
+      "next": "julienne, sticks an eighth of an inch thick"
+     },
+     {
+      "cut": "julienne",
+      "size": "sticks an eighth of an inch thick and as long as a finger",
+      "next": "small dice, a quarter inch"
+     }
+    ]
+   },
+   "materials": "playdough | a ruler | a plastic knife or a table knife with a round tip and no teeth | a tray",
+   "setup": "roll the dough flat, as thick as the cut needs | the cut: {cut}, {size}",
+   "ask": "your child cuts ten pieces, fingertips curled in on the hand that holds | then lays them in a row and measures the biggest and the smallest | ask: which ones would be done first in a pan? which one last? | then the other size: {next} | ask: how did you get straight sticks?",
+   "watch": [
+    {
+     "see": "cuts slabs, then sticks, then cubes",
+     "means": "has the order that cooks use",
+     "next": "ask: what do you change for smaller cubes?"
+    },
+    {
+     "see": "makes cubes one by one from a lump",
+     "means": "works, but they all differ",
+     "next": "say: a flat slab first"
+    },
+    {
+     "see": "fingers lie flat in front of the knife",
+     "means": "the claw is new",
+     "next": "stop and make the claw together before the next cut"
+    },
+    {
+     "see": "the sizes differ by half",
+     "means": "normal at the start",
+     "next": "press the ruler lightly into the dough as marks"
+    }
+   ],
+   "safety": "you sit beside your child and stay; a plastic or table knife with a round tip and no teeth | playdough from a shop, or dough that was cooked, never made with raw flour; not for eating; many kinds contain wheat: check for allergy; keep from pets"
+  },
+  {
+   "id": "you-are-the-chef",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "a soup that gets blended",
+      "veg": "a carrot",
+      "ans": "rough chop"
+     },
+     {
+      "dish": "a fried rice, ready in minutes",
+      "veg": "a bell pepper",
+      "ans": "small dice"
+     },
+     {
+      "dish": "a sauce in which nobody should find pieces",
+      "veg": "a clove of garlic",
+      "ans": "mince"
+     },
+     {
+      "dish": "a salad that should look fine",
+      "veg": "a piece of cucumber",
+      "ans": "julienne"
+     }
+    ]
+   },
+   "materials": "playdough, shaped like {veg} | a plastic knife or a table knife with a round tip and no teeth | a ruler, a tray",
+   "setup": "you are the cook, your child is the chef | the dish: {dish}",
+   "ask": "your child says which cut, how big and why | you cut a little of the dough, just as told, no better | your child looks at the pieces and measures one: is it what was meant? | one fitting cut: {ans} | ask: what would go wrong with the opposite cut? | then change roles",
+   "watch": [
+    {
+     "see": "says cut, size and reason",
+     "means": "a clear order",
+     "next": "ask: and what if it had to cook in half the time?"
+    },
+    {
+     "see": "says only: small",
+     "means": "means something, but the cook must guess",
+     "next": "cut much too fine and ask: like this?"
+    },
+    {
+     "see": "wants to do it with real food and the sharp knife",
+     "means": "proud and curious",
+     "next": "say: the sharp knife is for a grown-up; the dough takes your orders just as well"
+    },
+    {
+     "see": "chooses another cut, with a good reason",
+     "means": "just as right",
+     "next": "ask: how would the dish be different?"
+    }
+   ],
+   "safety": "sit beside your child and stay | only the dough is cut, with a plastic or table knife that has a round tip and no teeth; no sharp knife and no real food for this card | playdough from a shop, or dough that was cooked, never made with raw flour; not for eating; many kinds contain wheat: check for allergy; keep it from pets"
+  }
+ ],
+ "left_out": {
+  "the grip and the claw": "in knife-grip-and-safety",
+  "planks, sticks, cubes in order": "in vegetable-cutting-fundamentals"
+ },
+ "sources": [
+  "https://extension.usu.edu/fscreate/files/handout_knife_skills.pdf"
+ ]
+}

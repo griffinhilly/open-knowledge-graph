@@ -21,24 +21,33 @@ status: validated
 # Recycled Materials in Engineering
 
 ## Core Idea
-Recycled materials are materials that have been used before and are processed into new products instead of being thrown away. Engineers increasingly use recycled materials — recycled plastic, recycled metal, recycled paper, and recycled glass — because they reduce waste, save energy, and conserve natural resources. Using recycled materials is an engineering challenge: the material properties may differ from virgin (new) materials, and the engineer must test and account for those differences. Designing products that can be easily recycled at the end of their life is also an important engineering consideration called "design for disassembly."
+Recycled stuff has been used before and is made into new things instead of being thrown away. It saves power and raw stuff from the ground. Recycled stuff can behave a little differently from new stuff, so you test it before you build with it. A thing that comes apart easily can be sorted and recycled.
 
 ## How It's Best Learned
-Challenge students to build a useful object (a pencil holder, a bird feeder, a phone stand) using only recycled materials: cardboard boxes, clean plastic food bottles, newspaper, paper tubes, bottle caps. Use no tin cans, glass, batteries, or bottles that held cleaner or medicine, because of cut edges, broken glass and leftovers. Use blunt scissors, and a grown-up cuts plastic. Bottle caps are a choking risk for a child under 3 or one who mouths things. Before building, discuss the properties of each recycled material and how they compare to new materials. After building, test the products and discuss: would you change any material choices? Could the product itself be recycled when it is no longer needed? Visit a recycling facility (in person or virtually) to see how materials are processed for reuse.
+1. Collect clean cardboard boxes, paper tubes and newspaper. Take clean plastic food bottles only if a grown-up cuts them. Use no tin cans, glass or batteries, and no bottles that held cleaner or medicine, because of cut edges, broken glass and leftovers.
+2. Look at each piece. Does it stand, bend or soak up water?
+3. Build a pencil holder without glue and without tape, using slits, folds and string.
+4. Test it, then mend what failed.
+5. Take it apart and sort the pieces. What is glued cannot be sorted.
+6. With a grown-up, turn soaked old paper into a new sheet and look for the fibers.
+
+Use scissors with round tips, and sit down to cut. Carry them with the blades closed in the palm, with a grown-up in the room. A grown-up cuts plastic. Bottle caps are a choking risk for a child under 3 or one who mouths things.
+
+If you are stuck, ask how you would get two pieces apart again.
 
 ## Common Misconceptions
 - Recycled materials are always weaker than new materials. (Many recycled materials perform comparably. Recycled aluminum is virtually identical to new aluminum. Recycled steel is indistinguishable from new steel in most applications.)
-- Recycling is just about not throwing things away. (Recycling is an engineering process: materials must be collected, sorted, cleaned, processed, and tested. The engineering of recycling systems is as complex as the engineering of the original products.)
+- Recycling is just about not throwing things away. (Recycling is an engineering process: materials must be collected, sorted, cleaned, processed, and tested. That takes machines, people and power, so using a thing again, or longer, saves even more.)
 - All materials can be recycled endlessly. (Some materials degrade with each recycling cycle. Paper fibers get shorter each time they are recycled, so paper can only be recycled about 5-7 times. Metals and glass, however, can be recycled almost indefinitely without losing quality.)
 
 ## Questions
 
 ```yaml
-- question: "Why do engineers choose to use recycled aluminum instead of mining new aluminum?"
+- question: "What is the main gain when cans are made from old aluminum and not from ore?"
   type: multiple-choice
-  options: ["Recycled aluminum is always stronger", "Recycling aluminum uses about 95% less energy than making new aluminum from ore", "Recycled aluminum is free", "New aluminum is illegal to mine"]
+  options: ["The new cans are much stronger than any others", "About 95% less energy is needed to make them", "The cans never need to be sorted or cleaned", "The metal becomes lighter each time"]
   answer: 1
-  explanation: "Recycling aluminum saves approximately 95% of the energy needed to make aluminum from raw bauxite ore. The recycled aluminum has virtually the same properties as new aluminum. This massive energy savings — plus reducing mining waste — makes recycled aluminum a smart engineering and environmental choice."
+  explanation: "Getting aluminum out of its ore takes very much power. Melting old cans takes about 95% less. The metal is about as good as new, not better."
 
 - question: "Paper can be recycled an unlimited number of times without losing quality."
   type: true-false
@@ -52,12 +61,16 @@ Challenge students to build a useful object (a pencil holder, a bird feeder, a p
 ```
 
 ## Explainer
-When you throw away a plastic bottle, a cardboard box, or an aluminum can, those materials do not disappear. They sit in a landfill for decades, centuries, or even longer. **Recycling** takes those used materials and turns them into new products, giving the materials a second (or third, or tenth) life. For engineers, recycled materials are not just an environmental choice — they are a practical one.
+A thrown-away bottle, box or can does not just go away. It can sit in a dump for a very long time. **Recycling** makes old stuff into new things. That saves power and raw stuff from the ground.
 
-Consider **aluminum**. Making new aluminum from bauxite ore requires mining, shipping, and smelting — an incredibly energy-intensive process. Recycling aluminum requires only melting down the existing metal and reshaping it, using about **95% less energy** than making it from scratch. And the recycled aluminum is just as strong, just as light, and just as workable as new aluminum. That is why almost 75% of all aluminum ever produced is still in use today — it keeps getting recycled into new products.
+**Aluminum** is a good one. Getting new aluminum out of rock takes very much power. Melting old aluminum takes about 95% less. The metal is as strong as before.
 
-**Steel** is similar: recycled steel is melted down and reformed, with properties essentially identical to new steel. **Glass** can be recycled indefinitely — old bottles become new bottles with no loss in quality. **Plastic** is trickier: most plastics degrade slightly with each recycling cycle, and different types of plastic must be sorted and processed separately. **Paper** fibers shorten with each cycle, limiting paper recycling to about 5-7 rounds before the fibers are too short to hold together.
+Here is an example. Say new aluminum needs 100 parts of power. Old cans need only about 5 parts.
 
-Using recycled materials in engineering is not as simple as substituting them directly for new materials. Engineers must **test** recycled materials to understand their properties, which may differ slightly from virgin materials. Recycled plastic might be a slightly different color or slightly less rigid. Recycled wood (like particleboard made from wood chips) behaves differently from solid lumber. These differences are not deal-breakers, but they must be accounted for in the design.
+**Steel** can be melted and used again, and it stays about the same. So can **glass**, again and again. Most **plastic** gets a bit worse each time, and each kind must be sorted on its own. **Paper** has tiny threads called fibers. They get shorter each time. After about 5 to 7 times they are too short to hold together.
 
-One of the most forward-thinking engineering concepts is **design for disassembly**: creating products that can be easily taken apart at the end of their life so that each material can be recycled separately. A phone that has its screen glued to its frame, its battery permanently sealed inside, and fifteen different materials fused together is nearly impossible to recycle. A phone designed with screws, snap-fits, and clearly labeled materials could be disassembled in minutes, with each material going to its own recycling stream. This is engineering thinking at its most responsible — considering not just how a product will be made and used, but what happens to it after it is done being used.
+Recycled stuff can behave a little differently from new stuff. It may have another color or be less stiff. A board made of wood chips is not the same as a solid plank. So builders **test** it before they build with it.
+
+Good builders also think about the end. A thing that comes apart easily can be sorted and recycled. A phone with a glued screen and a glued battery is hard to mend and hard to recycle. One with screws is easier.
+
+Only trained people open phones, because a damaged battery can catch fire. Old phones and batteries go to a collection point, never into the bin.

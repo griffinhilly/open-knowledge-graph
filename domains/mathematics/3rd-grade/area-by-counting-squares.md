@@ -28,7 +28,7 @@ status: validated
 # Area by Counting Unit Squares
 
 ## Core Idea
-Area is the amount of flat space inside a shape, measured by counting how many unit squares fit inside without gaps or overlaps. A unit square is a square with side length 1 (in some unit). Counting squares makes area concrete before students apply formulas. A 4×6 rectangle covers 24 unit squares, so its area is 24 square units.
+Area is the amount of flat space inside a shape. You measure it by counting how many unit squares fit inside with no gaps and no overlaps, and a unit square is a square whose sides are each 1 unit long. A 4×6 rectangle covers 24 unit squares, so its area is 24 square units. Counting squares shows you what area is before you use a formula.
 
 ## How It's Best Learned
 1. Get squared paper and a pencil. Keep pencil points away from faces.

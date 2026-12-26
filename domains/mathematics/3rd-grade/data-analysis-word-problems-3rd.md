@@ -19,7 +19,7 @@ status: validated
 # Interpreting Data in Word Problems
 
 ## Core Idea
-Word problems involving graphs or data require students to extract relevant information, use the graph or table to find values, and perform calculations to answer questions.
+Some word problems ask about a graph or a table of data. Pick out the information you need, find the numbers in the graph or table, and then calculate to answer the question.
 
 ## How It's Best Learned
 1. Use this table of votes: soccer 18, tennis 7, chess 12, swimming 9.

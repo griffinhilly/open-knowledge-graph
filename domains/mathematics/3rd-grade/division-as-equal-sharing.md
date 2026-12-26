@@ -24,7 +24,7 @@ status: validated
 # Division as Equal Sharing
 
 ## Core Idea
-Partitive (sharing) division answers the question: if we share a total equally among a known number of groups, how many are in each group? For example, 12 cookies shared equally among 4 friends means each gets 3. The number of groups is known; the group size is unknown. Many children meet division first in this form.
+One kind of division is sharing: you know the total and the number of groups, and you want to know how many are in each group. If 4 friends share 12 cookies equally, each friend gets 3. This is often the first kind of division people meet, and it is also called partitive division.
 
 ## How It's Best Learned
 Small things such as beans or paper squares are a choking risk for a child under 3 or one who mouths things.

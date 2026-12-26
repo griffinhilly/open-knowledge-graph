@@ -19,7 +19,7 @@ status: validated
 # Understanding Equal Parts of Whole Shapes
 
 ## Core Idea
-Students learn that shapes can be divided into equal parts (halves, thirds, quarters) and understand that these parts make up the whole when combined. Understanding that 'half' means one of two equal parts is foundational for fractions.
+You can divide a shape into equal parts, such as halves, thirds, or quarters. When you put all the parts back together, they make the whole. A half is one of two equal parts, and this idea is the start of fractions.
 
 ## How It's Best Learned
 You need strips and sheets of paper, scissors and a crayon. Use blunt scissors, sitting down. Small paper pieces are a choking risk for a child under 3 or one who mouths things. Each time, ask, "How many parts? Are they equal? What is one called?"

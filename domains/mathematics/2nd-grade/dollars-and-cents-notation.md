@@ -23,7 +23,7 @@ status: validated
 # Dollars and Cents Notation
 
 ## Core Idea
-Money amounts can be written using the dollar sign ($) and decimal point. The amount $2.35 means 2 dollars and 35 cents. The digits after the decimal point represent cents out of 100 — a preview of decimal notation. Students learn to write amounts correctly (e.g., $0.07 for 7 cents, not $.7) and to read monetary amounts fluently.
+You can write money with a dollar sign ($) and a decimal point, so $2.35 means 2 dollars and 35 cents. The digits after the point show cents out of 100, which is a first look at decimals. Write 7 cents as $0.07, not $.7, and practice until you can read money amounts easily.
 
 ## How It's Best Learned
 1. Say an amount and your child writes it: two dollars and thirty-five cents is $2.35. Use only made-up amounts and shop prices. Nobody tells how much money the family has.

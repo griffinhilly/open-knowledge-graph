@@ -1,0 +1,451 @@
+{
+ "topic": "gears-and-wheels",
+ "understand": {
+  "mesh": "gears are wheels with teeth; where they touch, tooth pushes tooth, so none can slip",
+  "way": "two gears that touch turn opposite ways; in a row every second one turns the same way",
+  "count": "teeth tell the turns: 40 teeth push past 40 teeth, and that is 4 rounds for a gear with 10",
+  "trade": "the small gear turns more often and with less turning force; the large one more slowly and with more",
+  "bike": "on a bike a chain joins the two gears, so both turn the same way; small gear in front and large one behind: easy, for hills",
+  "none": "no gear gives both more speed and more force"
+ },
+ "can": {
+  "turns": {
+   "claim": "produce",
+   "does": "works out turns from teeth"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "predicts direction, speed and force"
+  },
+  "roll": {
+   "claim": "explain",
+   "does": "finds the rule with two round lids"
+  },
+  "bike": {
+   "claim": "transfer",
+   "does": "explains the gears of a bike"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and point to each part"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "same-way-round": {
+   "looks": "says that two touching gears turn the same way",
+   "suggests": "belts and bike chains do that; in studies it is common before about nine",
+   "next": "lay two palms together and slide one: which way is the other one pushed?"
+  },
+  "big-is-fast": {
+   "looks": "says that the big gear turns more often",
+   "suggests": "big looks strong and quick; a stubborn idea in studies",
+   "next": "count teeth: how many must go past?"
+  },
+  "both-for-free": {
+   "looks": "wants more speed and more force at once",
+   "suggests": "machines look as if they could do it",
+   "next": "ask: what did it cost?"
+  },
+  "mixes-front-and-back": {
+   "looks": "mixes up what the front and the back gear do on a bike",
+   "suggests": "two gears change at once",
+   "next": "count: one round of the pedals, how many rounds of the wheel?"
+  }
+ },
+ "lines": {
+  "gea": "the first gear turns round once. how much does the second one turn?",
+  "gea.why": "just as many teeth go past on both gears; divide the teeth of the first by the teeth of the second",
+  "grr.two": "which way does the right one turn?",
+  "grr.two.why": "where they touch, one side goes down and pushes the other side down, so the wheels turn opposite ways",
+  "grr.three": "which way does the third turn?",
+  "grr.three.why": "each touch turns the way round once more: against, then back again",
+  "grr.ring": "what happens when you turn one?",
+  "grr.ring.why": "touching gears must turn opposite ways, and three of them cannot all do that",
+  "grr.belt": "how do they turn?",
+  "grr.belt.why": "the belt pulls both rims along in the same direction; a bike chain does the same",
+  "grr.fast": "what is the small gear like?",
+  "grr.fast.why": "5 rounds for each round of the hand; the speed is paid for with turning force",
+  "grr.strong": "which gears help?",
+  "grr.strong.why": "small drives large: slower, with more turning force",
+  "grr.same": "what changes from one to the other?",
+  "grr.same.why": "the same number of teeth: the same speed and force, but the opposite direction",
+  "grr.hill": "which gears make pedaling easiest?",
+  "grr.hill.why": "one round of the pedals turns the back wheel only a little, so each push is easier",
+  "grr.flat": "with which one does the wheel turn more for each round of the pedals?",
+  "grr.flat.why": "48 teeth go past 12 four times, past 24 only twice",
+  "grr.idle": "how often does the last one turn for one round of the first?",
+  "grr.idle.why": "still 30 teeth go past; the gear in the middle only changes the way round"
+ },
+ "tasks": [
+  {
+   "id": "count-the-turns",
+   "can": "turns",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "matchUp",
+   "params": {
+    "ask": "gea",
+    "pairs": [
+     {
+      "q": "40 teeth turn 10 teeth",
+      "a": "4 times",
+      "near": [
+       "a quarter of a turn",
+       "3 times"
+      ]
+     },
+     {
+      "q": "20 teeth turn 10 teeth",
+      "a": "2 times",
+      "near": [
+       "half a turn",
+       "a third of a turn"
+      ]
+     },
+     {
+      "q": "30 teeth turn 10 teeth",
+      "a": "3 times",
+      "near": [
+       "a third of a turn",
+       "2 times"
+      ]
+     },
+     {
+      "q": "50 teeth turn 10 teeth",
+      "a": "5 times",
+      "near": [
+       "4 times",
+       "6 times"
+      ]
+     },
+     {
+      "q": "60 teeth turn 10 teeth",
+      "a": "6 times",
+      "near": [
+       "5 times",
+       "4 times"
+      ]
+     },
+     {
+      "q": "24 teeth turn 12 teeth",
+      "a": "2 times",
+      "near": [
+       "half a turn",
+       "3 times"
+      ]
+     },
+     {
+      "q": "36 teeth turn 12 teeth",
+      "a": "3 times",
+      "near": [
+       "a third of a turn",
+       "4 times"
+      ]
+     },
+     {
+      "q": "48 teeth turn 12 teeth",
+      "a": "4 times",
+      "near": [
+       "a quarter of a turn",
+       "3 times"
+      ]
+     },
+     {
+      "q": "60 teeth turn 12 teeth",
+      "a": "5 times",
+      "near": [
+       "4 times",
+       "3 times"
+      ]
+     },
+     {
+      "q": "48 teeth turn 8 teeth",
+      "a": "6 times",
+      "near": [
+       "5 times",
+       "4 times"
+      ]
+     },
+     {
+      "q": "10 teeth turn 20 teeth",
+      "a": "half a turn",
+      "near": [
+       "2 times",
+       "3 times"
+      ]
+     },
+     {
+      "q": "12 teeth turn 24 teeth",
+      "a": "half a turn",
+      "near": [
+       "2 times",
+       "a quarter of a turn"
+      ]
+     },
+     {
+      "q": "15 teeth turn 30 teeth",
+      "a": "half a turn",
+      "near": [
+       "2 times",
+       "3 times"
+      ]
+     },
+     {
+      "q": "10 teeth turn 30 teeth",
+      "a": "a third of a turn",
+      "near": [
+       "3 times",
+       "half a turn"
+      ]
+     },
+     {
+      "q": "12 teeth turn 36 teeth",
+      "a": "a third of a turn",
+      "near": [
+       "3 times",
+       "a quarter of a turn"
+      ]
+     },
+     {
+      "q": "10 teeth turn 40 teeth",
+      "a": "a quarter of a turn",
+      "near": [
+       "4 times",
+       "a third of a turn"
+      ]
+     },
+     {
+      "q": "12 teeth turn 48 teeth",
+      "a": "a quarter of a turn",
+      "near": [
+       "4 times",
+       "half a turn"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-way-how-hard",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "grr",
+    "items": [
+     {
+      "id": "two",
+      "show": "Two gears touch. You turn the left one like the hands of a clock.",
+      "a": "Against the clock",
+      "no": {
+       "Like the clock, as teeth hold teeth": "same-way-round",
+       "It stands still and holds the other": "same-way-round"
+      }
+     },
+     {
+      "id": "three",
+      "show": "Three gears stand in a row. The first turns like the clock.",
+      "a": "The same way as the first",
+      "no": {
+       "The other way round": "same-way-round",
+       "It cannot turn at all": "same-way-round"
+      }
+     },
+     {
+      "id": "ring",
+      "show": "Three gears lie in a triangle. Each one touches the other two.",
+      "a": "They jam at once",
+      "no": {
+       "All three turn like the clock": "same-way-round",
+       "Two spin": "same-way-round"
+      }
+     },
+     {
+      "id": "belt",
+      "show": "A belt, not crossed, runs around two wheels that do not touch each other.",
+      "a": "Both turn the same way round",
+      "no": {
+       "Opposite ways, like gears": "mixes-front-and-back",
+       "Only the bigger one turns": "big-is-fast"
+      }
+     },
+     {
+      "id": "fast",
+      "show": "A hand turns a gear with 40 teeth. It touches one with 8 teeth.",
+      "a": "Quicker, with less force",
+      "no": {
+       "Quicker, and with more force too": "both-for-free",
+       "Slower, and with less force": "big-is-fast"
+      }
+     },
+     {
+      "id": "strong",
+      "show": "A small motor turns fast but weakly. It has to turn a heavy lid slowly.",
+      "a": "Small on the motor, large on the lid",
+      "no": {
+       "Large on the motor, small on the lid": "big-is-fast",
+       "Two of the same size, but both of steel": "both-for-free"
+      }
+     },
+     {
+      "id": "same",
+      "show": "Two gears with 16 teeth each touch.",
+      "a": "Only the way round, nothing else",
+      "no": {
+       "Only the speed": "big-is-fast",
+       "The turning force doubles": "both-for-free"
+      }
+     },
+     {
+      "id": "hill",
+      "show": "A rider starts up a steep hill.",
+      "a": "Small in front, large at the back",
+      "no": {
+       "Large in front, small at the back": "mixes-front-and-back",
+       "Small ones at both ends": "mixes-front-and-back"
+      }
+     },
+     {
+      "id": "flat",
+      "show": "The front gear of a bike has 48 teeth. The rider can pick 12 or 24 teeth at the back.",
+      "a": "With 12: four rounds",
+      "no": {
+       "With 24: it has more teeth": "big-is-fast",
+       "The same with both, as the chain is one": "mixes-front-and-back"
+      }
+     },
+     {
+      "id": "idle",
+      "show": "Between a gear with 30 teeth and one with 10 teeth somebody puts a gear with 20.",
+      "a": "3 times, as before",
+      "no": {
+       "6 times, since there are more gears": "both-for-free",
+       "Once and a half": "big-is-fast"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "two-lids-and-a-line",
+   "can": "roll",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pair": "a wide lid and a lid about half as wide",
+      "r": "the small one needs about 2 rounds"
+     },
+     {
+      "pair": "a wide lid and a lid about a third as wide",
+      "r": "the small one needs about 3 rounds"
+     },
+     {
+      "pair": "two lids of nearly the same size",
+      "r": "about 1 round for each"
+     }
+    ]
+   },
+   "materials": "{pair}, clean, none smaller than an egg | a strip of paper longer than your arm, taped to the table | a marker, a ruler",
+   "setup": "make a dot on the rim of each lid | draw a start line",
+   "ask": "roll the big lid on its edge along the paper, from dot down to dot down again; mark where it ends | ask before: how many rounds will the small lid need for the same way? | roll and count | usual result: {r} | then lay both flat, rims touching, one fingertip loose in the middle of each; turn one slowly by its rim, like a gear | ask: which way does the other one want to go? | answer: the opposite way | ask: why do real gears have teeth?",
+   "watch": [
+    {
+     "see": "says: small needs more rounds, the way is the same",
+     "means": "has the rule",
+     "next": "ask: a gear with 60 teeth and one with 20: how many rounds?"
+    },
+    {
+     "see": "counts one round too many",
+     "means": "often begins to count at the start dot",
+     "next": "say: count each time the dot comes back down"
+    },
+    {
+     "see": "the second lid does not turn",
+     "means": "smooth rims slip",
+     "next": "say: that is why gears have teeth; let one finger at the rim show which way it would be pushed"
+    },
+    {
+     "see": "the numbers do not come out even",
+     "means": "lids are seldom exactly half as wide",
+     "next": "ask: a bit more or a bit less than two?"
+    }
+   ],
+   "safety": "plastic or wooden lids, no cut metal edges | small pieces: choking risk for a child under 3 or one who mouths things | marker caps count too"
+  },
+  {
+   "id": "look-at-a-bike",
+   "can": "bike",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ride": "a steep hill",
+      "ans": "small gear in front, large one at the back: easy to push, slow"
+     },
+     {
+      "ride": "a long flat road",
+      "ans": "large gear in front, small one at the back: harder to push, far with each round"
+     },
+     {
+      "ride": "starting off at a stop sign",
+      "ans": "an easy gear, small in front and large at the back; then change up"
+     }
+    ]
+   },
+   "materials": "a bike with several gears that stands still and firm, or a clear picture of one | paper and pencil",
+   "setup": "you hold or lean the bike so that it cannot fall; nobody turns the pedals or the wheels",
+   "ask": "your child looks with hands behind the back and draws the front gear, the back gears and the chain | ask: which way do both gears turn? the same way: the chain joins them | ask: which two would you pick for {ride}? | answer: {ans} | a bike with one gear: ask what it is good at, and where it is hard work",
+   "watch": [
+    {
+     "see": "picks and gives the price: easy but slow, or fast but hard",
+     "means": "has the trade",
+     "next": "ask: where else have you met this trade? | ramps, levers"
+    },
+    {
+     "see": "says large is always the hard one",
+     "means": "true in front, the other way round at the back",
+     "next": "ask: how often does the wheel go round for one round of the pedals?"
+    },
+    {
+     "see": "wants to turn the pedals",
+     "means": "curious; fingers can be cut or crushed between chain and gear",
+     "next": "say: hands off; we use the drawing"
+    }
+   ],
+   "safety": "chain and gears can cut off a fingertip: nobody turns pedals or wheels, no hands near the chain | long hair and scarves back | no riding for this card"
+  }
+ ],
+ "left_out": {
+  "wheels and axles, one bike question": "in wheel-and-axle",
+  "building kits": "only where a kit is at hand; the rule is the same"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bicycle_gearing",
+  "https://zendy.io/title/10.1002/tea.21647 (summary only)",
+  "https://www.thenational.academy/teachers/lessons/how-gears-can-help-us (summary only)"
+ ]
+}

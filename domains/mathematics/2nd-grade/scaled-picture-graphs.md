@@ -25,7 +25,7 @@ status: validated
 # Scaled Picture Graphs
 
 ## Core Idea
-A scaled picture graph uses a key where each symbol represents more than one unit — for example, each star = 2 votes. To find the total for a category, multiply the number of symbols by the scale value. If 5 stars represent votes for pizza and each star = 2, then 10 students voted for pizza. Scaled graphs are used when individual symbols would become too numerous.
+In a scaled picture graph, the key says that each symbol stands for more than one, for example each star = 2 votes. To find the total for one group, multiply the number of symbols by the number in the key. If there are 5 stars for pizza and each star = 2, then 10 students voted for pizza. You use a scale when drawing one symbol for each thing would take too many.
 
 ## How It's Best Learned
 1. Take large numbers from the house, such as the number on the last page of three or four books.

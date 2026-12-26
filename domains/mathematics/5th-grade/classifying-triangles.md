@@ -24,7 +24,7 @@ status: validated
 # Classifying Triangles
 
 ## Core Idea
-Triangles are sorted in two ways: by their angles and by their sides. By angles: acute (all angles < 90 degrees), right (one angle = 90 degrees), or obtuse (one angle > 90 degrees). By sides: equilateral (all sides equal), isosceles (at least two sides equal), or scalene (no sides equal). These classifications can combine: a triangle can be a right isosceles triangle or an obtuse scalene triangle, for example. A key fact is that the three angles of any triangle always sum to 180 degrees, which students begin to explore at this level.
+You can sort triangles by their angles: acute (all angles less than 90 degrees), right (one angle is 90 degrees), or obtuse (one angle is more than 90 degrees). You can also sort them by their sides: equilateral (all sides equal), isosceles (at least two sides equal), or scalene (no sides equal). One triangle gets a name of each kind, such as right isosceles or obtuse scalene. The three angles of any triangle always add up to 180 degrees.
 
 ## How It's Best Learned
 1. Get paper, a ruler, a pencil and blunt scissors. Sit down to cut.

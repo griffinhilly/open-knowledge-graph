@@ -1,0 +1,133 @@
+{
+ "title": "Brainstorming ideas",
+ "intro": "Your child is learning to collect many ideas first and to judge them later. The two do not happen at once, and there are tricks for getting unstuck.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and point to each part."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "judges-too-early": {
+   "means": "The remark may be true and useful, only too early.",
+   "next": "Ask, \"Does it add an idea, or does it weigh one?\""
+  },
+  "shuts-out-an-idea": {
+   "means": "Your child may think that only sensible ideas belong on the list.",
+   "next": "Say, \"Write it down now. We will weigh it later.\""
+  }
+ },
+ "tasks": {
+  "now-or-later": {
+   "title": "Now or later?",
+   "about": "This checks whether your child can tell idea talk from judging talk."
+  },
+  "which-trick": {
+   "title": "Which trick?",
+   "about": "This checks whether your child can name the trick behind a new idea."
+  },
+  "stuck-then-a-trick": {
+   "title": "Stuck, then a trick",
+   "materials": "Paper and a pencil. Six slips: join two things; turn it round; leave a part out; borrow from nature; use a thing for a new job; make it bigger or smaller.",
+   "setup": "The trouble: {trouble}. Lay the slips face down.",
+   "say": "Ask your child to write or draw ideas until none comes for a while, and count them. Turn up a slip and use that trick for one more idea. Do this three times. For you, here are two ideas that others found. {one}. Ask, \"Which trick helped most?\" Then ask, \"Read the list once more. Which two could be joined?\"",
+   "watch": [
+    {
+     "see": "Stops after one or two.",
+     "means": "Your child may think an idea must be good to be written down.",
+     "next": "Add the silliest one you can, and write it down."
+    },
+    {
+     "see": "Crosses ideas out while writing.",
+     "means": "Your child is judging at the same time.",
+     "next": "Say, \"All of them stay until the end. Weighing comes later.\""
+    },
+    {
+     "see": "Changes an old idea instead of starting anew.",
+     "means": "That is a good way. Many ideas grow from others.",
+     "next": "Write it as a new one beside the old one."
+    },
+    {
+     "see": "Walks off or says, \"I have none.\"",
+     "means": "Your child may be tired, or the trouble may not matter to them.",
+     "next": "Take a trouble that your child names."
+    }
+   ],
+   "safety": "Ideas go on paper only. Building comes later, with a grown-up for anything sharp, hot, high or heavy. Pencils and pens point down when walking about.",
+   "values": {
+    "join: sew a button on one sock and a loop on the other; turn round: never pair them, buy all alike": "Join: sew a button on one sock and a loop on the other. Turn it round: never pair them, buy all alike",
+    "leave out: a box with no slot on top; nature: a roof that sheds water like a leaf": "Leave a part out: a box with no slot on top. Borrow from nature: a roof that sheds water like a leaf",
+    "turn round: the visitor sees where you are, on a sign; join: the bell also moves a flag": "Turn it round: the visitor sees where you are, on a sign. Join: the bell also moves a flag",
+    "bigger: a long mirror down to the floor; new job: a shiny tray at the right height": "Bigger: a long mirror down to the floor. New job: a shiny tray at the right height"
+   }
+  },
+  "quiet-first": {
+   "title": "Quiet first",
+   "materials": "Two sheets of paper, two pencils and a timer.",
+   "setup": "You and your child sit apart, each with a sheet. The task: {q}.",
+   "say": "For three minutes each of you writes or draws alone, with no talking. Say, \"Drawing and one word are enough.\" Then read out by turns. The same idea on both lists counts once. Take five more minutes together and build on what you heard. Ask, \"How many had we alone, and how many together? Which idea came only because you heard another one?\"",
+   "watch": [
+    {
+     "see": "Has ideas that you did not have.",
+     "means": "That is the use of writing alone first.",
+     "next": "Say so, and build on one of them."
+    },
+    {
+     "see": "Wants to hear yours first.",
+     "means": "A first idea can pull all others after it.",
+     "next": "Say, \"Yours first this time.\""
+    },
+    {
+     "see": "Laughs at an idea of yours, or of their own.",
+     "means": "Laughing is fine, crossing out is not.",
+     "next": "Write it down and ask, \"What is good in it?\""
+    },
+    {
+     "see": "The two lists are nearly the same.",
+     "means": "The task was easy, or you know each other well.",
+     "next": "Say, \"Now only ideas that nobody else would have.\""
+    }
+   ],
+   "safety": "Ideas go on paper only. Pencils and pens point down when walking about."
+  },
+  "now-the-limits": {
+   "title": "Now the limits",
+   "materials": "Four slips with the ideas: {ideas}.",
+   "setup": "The job: {job}. The limits: {limit}.",
+   "say": "Ask your child to hold each idea against each limit and say: fits, does not fit, or not sure. Then your child chooses one, or joins two, and says why. One good answer: {ans}. Ask, \"Which idea does not fit but has something good in it? Can that part be saved?\"",
+   "watch": [
+    {
+     "see": "Takes the favorite and forgets a limit.",
+     "means": "Liking comes first for most people.",
+     "next": "Read the limits aloud, point and ask, \"This one too?\""
+    },
+    {
+     "see": "Saves a part of an idea that does not fit.",
+     "means": "Your child is thinking like a designer.",
+     "next": "Ask, \"Which other idea could use that part?\""
+    },
+    {
+     "see": "Chooses another one than the answer, with a reason that fits the limits.",
+     "means": "That is just as right.",
+     "next": "Ask, \"How would we test it?\""
+    }
+   ],
+   "safety": "This is talk and paper only. Pencils and pens point down when walking about."
+  }
+ },
+ "lines": {
+  "bra": "When does this belong? Tap one. Then tap the check mark.",
+  "bra.now": "It adds an idea, or it helps the next one to come.",
+  "bra.later": "It weighs an idea. That is useful, but only when the list is done.",
+  "trk": "Which trick made this idea? Tap one. Then tap the check mark.",
+  "trk.why": "Look at what was changed. Things were joined, turned round or left out, somebody copied nature, a thing got a new job, or it changed size.",
+  "trk.join": "Two things that used to be apart are now one.",
+  "trk.turn": "It is done the other way round. Who moves, who asks or who comes has changed places.",
+  "trk.leave": "Something that others of its kind have is missing, and it still works.",
+  "trk.nature": "An animal or a plant did it before, and somebody copied it.",
+  "trk.job": "The thing stays as it is and now does work it was not made for.",
+  "trk.size": "It is the same thing, only much larger or much smaller."
+ }
+}

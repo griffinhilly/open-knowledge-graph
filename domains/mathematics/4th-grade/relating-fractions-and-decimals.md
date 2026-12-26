@@ -19,7 +19,7 @@ status: validated
 # Relating Fractions and Decimals
 
 ## Core Idea
-Fractions and decimals are two notations for the same idea. Any fraction with a denominator of 10 or 100 converts directly to a decimal: 7/10 = 0.7 and 23/100 = 0.23. Other fractions can be converted by finding an equivalent fraction with a denominator of 10 or 100 (1/4 = 25/100 = 0.25) or by dividing the numerator by the denominator. Conversely, 0.6 = 6/10 = 3/5. Understanding this equivalence lets students move flexibly between representations, choosing whichever is more convenient for a given problem. Common benchmarks (1/2 = 0.5, 1/4 = 0.25, 3/4 = 0.75, 1/5 = 0.2) should become automatic.
+Fractions and decimals are two ways to write the same idea, and a fraction with 10 or 100 on the bottom turns straight into a decimal: 7/10 = 0.7 and 23/100 = 0.23. For other fractions, find an equal fraction with 10 or 100 on the bottom (1/4 = 25/100 = 0.25), or divide the numerator (top number) by the denominator (bottom number). You can also go back: 0.6 = 6/10 = 3/5. In each problem, use whichever way is easier. Try to learn these until you know them without thinking: 1/2 = 0.5, 1/4 = 0.25, 3/4 = 0.75 and 1/5 = 0.2.
 
 ## How It's Best Learned
 You need squared paper and a colored pencil.

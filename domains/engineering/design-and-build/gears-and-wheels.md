@@ -22,13 +22,23 @@ status: validated
 # Gears and Wheels
 
 ## Core Idea
-Gears are wheels with teeth around the edge that mesh together. When one gear turns, it turns the other gear. Gears let engineers change the speed, direction, or force of rotation. A large gear turning a small gear makes the small gear spin faster but with less force. A small gear turning a large gear makes the large gear spin slower but with more force. This is the same trade-off as levers and pulleys — you can swap speed for power or power for speed, but you cannot get both. Bicycles, clocks, hand-crank pencil sharpeners, and cars all use gears.
+Gears are wheels with teeth that fit into each other, so when you turn one, the other turns too. With gears you can change the speed, the direction or the force of a turn. A large gear turning a small gear makes the small gear spin faster but with less force. A small gear turning a large gear makes the large gear spin slower but with more force. This is the same trade-off as levers and pulleys — you can swap speed for turning force, or the other way round, but you cannot get more of both. Bicycles, clocks, hand-crank pencil sharpeners, and cars all use gears.
 
 ## How It's Best Learned
-Use interlocking gear sets (LEGO Technic gears, or corrugated cardboard circles pinned to a corkboard) to let students build gear trains and observe what happens when gears of different sizes mesh. Count the teeth: if a 20-tooth gear drives a 10-tooth gear, the small gear spins twice for every turn of the large gear. Connect to bicycles: when you shift gears on a bike, you are changing the gear ratio to trade speed for climbing power. Challenge students to build a gear train that makes something spin very fast, then one that makes something spin very slowly but with more force.
+1. Find two clean plastic lids, one about half as wide as the other. Put a dot on each rim. Use no cut metal edges.
+2. Roll the wide one along a strip of paper from dot to dot and mark the way. Guess how many rounds the small one needs for it, then count: about two.
+3. Lay both flat with rims touching, and turn one. The other wants to turn the opposite way. Smooth rims slip, and that is why gears have teeth.
+4. Now with numbers: 40 teeth push 10 teeth, and 40 ÷ 10 = 4 rounds.
+5. Look at a bike that stands still, or at a picture. Draw the front gear, the back gears and the chain.
+
+Never touch a chain or gears that can move, and turn no pedals: fingers can be crushed or cut off. Keep long hair and scarves back. Small lids and parts, marker caps too, are a choking risk for a child under 3 or one who mouths things.
+
+A kit with gears is fine if you have one. Build one that is fast, then one that is slow and strong.
+
+If you are stuck, count teeth, not sizes.
 
 ## Common Misconceptions
-- Gears always spin in the same direction. (Two meshing gears spin in opposite directions. To get both spinning the same way, you need an odd number of gears or a chain/belt connecting them.)
+- Gears always spin in the same direction. (Two meshing gears spin in opposite directions. In a row, the first and the third gear turn the same way, and so does every second one. A belt or a chain also turns both wheels the same way.)
 - Bigger gears always spin faster. (Bigger gears spin slower when driven by smaller gears. Their advantage is more force, not more speed.)
 - Gears are only found in factories and machines. (Gears are in everyday objects: bicycles, clocks, can openers, hand mixers, wind-up toys.)
 
@@ -46,19 +56,25 @@ Use interlocking gear sets (LEGO Technic gears, or corrugated cardboard circles 
   answer: false
   explanation: "When two gears mesh directly (their teeth interlock), they spin in opposite directions. If the left gear turns clockwise, the right gear turns counterclockwise. To make two gears spin the same direction, you need to add a third gear between them (an idler gear) or use a belt or chain."
 
-- question: "Why do bicycles have different-sized gears that riders can switch between?"
+- question: "Why do bikes have gears of different sizes that riders can change?"
   type: short-answer
-  answer: "Different gear sizes let riders trade speed for power. A small gear driving a large wheel is hard to pedal but moves fast — good for flat roads. A large gear driving a small wheel is easy to pedal but moves slowly — good for climbing hills."
-  explanation: "Bicycle gear shifting is one of the clearest everyday examples of the gear ratio trade-off. Low gear (easy pedaling, slow speed) uses a large front gear with a large rear gear to reduce the force needed. High gear (hard pedaling, high speed) uses combinations that make the rear wheel turn many times per pedal turn."
+  answer: "To trade speed for easier pedaling. A small gear in front with a large one at the back is easy to push but slow: good for hills. A large gear in front with a small one at the back is harder to push but goes far with each round: good for flat roads."
+  explanation: "Count the teeth: 48 in front and 12 behind turn the wheel 4 times for each round of the pedals. 24 in front and 24 behind turn it only once, with an easier push."
 ```
 
 ## Explainer
-You already know that a wheel and axle is a simple machine — a large wheel attached to a smaller rod, where turning one turns the other. **Gears** take this idea further: they are wheels with **teeth** around the edge, and when two gears mesh together (their teeth interlock), turning one gear forces the other to turn too.
+**Gears** are wheels with **teeth** around the edge. The teeth of two gears fit into each other. When you turn one gear, the other has to turn too.
 
-The most interesting thing about gears is what happens when you connect gears of **different sizes**. Imagine a big gear with 20 teeth meshing with a small gear with 10 teeth. Every time the big gear makes one full turn, the small gear makes two turns — because the big gear's 20 teeth push past 20 of the small gear's teeth, and 20 is two full laps around a 10-tooth gear. So the small gear spins **faster**. But — and here is the trade-off again — it spins with **less force**. This is exactly the same pattern as levers and pulleys: you can trade speed for force, but not get both.
+Two gears that touch turn in **opposite directions**. One goes the way a clock's hands go. The other goes the opposite way. Put a third gear between them, and the two end gears turn the same way. A belt or a chain also turns both wheels the same way.
 
-Now flip it around. If the small gear is driving the big gear, the big gear spins **slower** but with **more force**. This is incredibly useful. A hand-crank pencil sharpener uses a small gear on the handle driving a larger gear on the blade — you turn the handle quickly and easily, and the blade turns slowly but with enough force to shave wood.
+The size of the gears matters. Count the teeth.
 
-A bicycle is the best everyday example of gear engineering. When you ride on flat ground, you want high speed: a large front gear (chainring) drives a small rear gear (sprocket), so the rear wheel turns many times per pedal revolution. When you climb a hill, you want more force: you shift to a smaller front gear and a larger rear gear, so each pedal revolution turns the wheel fewer times but with more pushing power. Every time you shift gears on a bike, you are making an engineering decision about the speed-versus-force trade-off.
+Here is an example. A big gear has 20 teeth. A small gear has 10 teeth. Turn the big gear once. It pushes 20 teeth past. The small gear has only 10, so it goes round 2 times. The small gear spins **faster**, but with **less force**.
 
-One more gear fact that surprises people: two meshing gears always spin in **opposite directions**. If the left gear turns clockwise, the right gear turns counterclockwise. To get two gears spinning the same direction, engineers add a third gear in between — called an **idler gear** — or use a belt or chain to connect them. Clocks, car engines, and factory machines all use carefully designed gear trains to control exactly how fast and in which direction each part spins.
+Now let the small gear turn the big one. The big gear spins **slower**, but with **more force**. A small gear on a weak, quick motor can turn a big gear, and the big gear slowly turns something heavy.
+
+You can swap speed for force. You cannot get more of both. Levers and pulleys work like that too.
+
+A bike uses this. On flat ground, a big front gear turns a small back gear. The back wheel goes round many times for each turn of the pedals. On a hill, the rider changes to a smaller front gear and a bigger back gear. The bike goes less far with each turn, but it pushes harder.
+
+A hand mixer with a crank has a big gear at the handle. It turns small gears, so the beaters spin faster than your hand. Clocks and car engines use gears too.

@@ -20,7 +20,7 @@ status: validated
 # Measuring Weight
 
 ## Core Idea
-Students measure weight using scales in ounces, pounds (customary) or grams, kilograms (metric). Comparing known objects (a pencil weighs about 5 grams; a pound of butter) builds referents for unit sizes.
+You can measure weight with a scale, in ounces and pounds (customary) or in grams and kilograms (metric). It helps to remember things you know, such as a pencil that weighs about 5 grams or a pound of butter. Comparing with them gives you a feel for how big each unit is.
 
 ## How It's Best Learned
 1. Set a kitchen scale on a flat table. Find its unit: oz, lb, g or kg. It must show 0 before you start. Weigh things, not people or pets.

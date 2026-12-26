@@ -1,0 +1,496 @@
+{
+ "topic": "measuring-ingredients-volume-basics",
+ "understand": {
+  "scoop": "a missing cup can be made from smaller ones: 3/4 cup is three times 1/4 cup",
+  "units": "3 teaspoons make 1 tablespoon; 16 tablespoons make 1 cup",
+  "dry": "dry things: heap into the cup, level off with a straight edge",
+  "fluff": "flour gets packed when you scoop it with the cup: then more is in it; spoon it in loosely",
+  "packed": "brown sugar is pressed down on purpose when the recipe says packed",
+  "wet": "liquids: cup on a flat table, eyes as high as the line",
+  "scale": "a scale does not care how tightly it is packed",
+  "raw": "raw flour and raw dough are not for tasting"
+ },
+ "can": {
+  "units": {
+   "claim": "produce",
+   "does": "changes spoons and cups"
+  },
+  "scoops": {
+   "claim": "produce",
+   "does": "finds how many scoops"
+  },
+  "how": {
+   "claim": "explain",
+   "does": "chooses how to measure"
+  },
+  "pack": {
+   "claim": "explain",
+   "does": "shows that packing changes the amount"
+  },
+  "mend": {
+   "claim": "transfer",
+   "does": "rewrites a recipe for the spoons at hand"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and point to each part"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "keeps-the-number": {
+   "looks": "keeps the number and changes only the name",
+   "suggests": "the number is what one sees first",
+   "next": "ask: which spoon is bigger? so do you need more of them or fewer?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "multiplies where it should divide, or the other way round",
+   "suggests": "has the right number, 3 or 16, but not the way",
+   "next": "say: small spoon, many times"
+  },
+  "one-place-off": {
+   "looks": "has a zero too many or too few",
+   "suggests": "slips in the sum",
+   "next": "guess first: about ten, or about a hundred?"
+  },
+  "adds-or-takes-instead": {
+   "looks": "adds the 3 or the 16",
+   "suggests": "mixes up three more and three times",
+   "next": "fill one tablespoon with a teaspoon and count"
+  },
+  "packs-the-flour": {
+   "looks": "presses or taps flour into the cup",
+   "suggests": "full looks fuller",
+   "next": "ask: how much air was in there?"
+  },
+  "reads-from-above": {
+   "looks": "reads the line while standing",
+   "suggests": "quicker than bending down",
+   "next": "say: eyes as high as the line"
+  },
+  "one-way-for-all": {
+   "looks": "measures all things in the same way",
+   "suggests": "a cup is a cup",
+   "next": "ask: does it run, does it heap, does it stick?"
+  },
+  "tastes-raw-flour": {
+   "looks": "would taste raw dough or flour",
+   "suggests": "it looks harmless",
+   "next": "say: flour is raw; germs in it die in the oven"
+  }
+ },
+ "lines": {
+  "msc": "how often do you fill it?",
+  "msc.why": "ask how many of the small ones make the big one: count up in fourths, thirds, halves or eighths",
+  "mhw.flour": "what do you do?",
+  "mhw.flour.why": "pushing and tapping press the air out, and more flour gets in",
+  "mhw.brown": "what do you do?",
+  "mhw.brown.why": "here the recipe wants it pressed; it should keep the shape of the cup",
+  "mhw.milk": "where are your eyes?",
+  "mhw.milk.why": "from above the milk seems higher than it is, and you stop too soon",
+  "mhw.hand": "what would be better?",
+  "mhw.hand.why": "in the hand it tilts, and so does the water",
+  "mhw.same": "why?",
+  "mhw.same.why": "the same cup, less air, more flour",
+  "mhw.scale": "what do you need?",
+  "mhw.scale.why": "grams tell how heavy it is; cups tell how much room it takes",
+  "mhw.heap": "what do you do?",
+  "mhw.heap.why": "a heap can be nearly a second spoon, and that changes the cake",
+  "mhw.taste": "what do you do?",
+  "mhw.taste.why": "flour is raw too and can carry germs; the oven kills them",
+  "mhw.over": "why is that a bad place?",
+  "mhw.over.why": "nobody can pick salt out of dough again; measure beside the bowl",
+  "mhw.honey": "what is best?",
+  "mhw.honey.why": "then what you measured is also in the bowl"
+ },
+ "tasks": [
+  {
+   "id": "spoons-and-cups",
+   "can": "units",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "changeUnits",
+   "params": {
+    "pairs": [
+     {
+      "big": "tablespoons",
+      "small": "teaspoons",
+      "k": 3
+     },
+     {
+      "big": "cups",
+      "small": "tablespoons",
+      "k": 16
+     },
+     {
+      "big": "pints",
+      "small": "cups",
+      "k": 2
+     }
+    ],
+    "max": 6
+   },
+   "items": 8
+  },
+  {
+   "id": "how-many-scoops",
+   "can": "scoops",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "msc",
+    "pairs": [
+     {
+      "q": "Need 3/4 cup, have a 1/4 cup",
+      "a": "3 scoops",
+      "near": [
+       "2 scoops",
+       "4 scoops"
+      ]
+     },
+     {
+      "q": "Need 1/2 cup, have a 1/4 cup",
+      "a": "2 scoops",
+      "near": [
+       "4 scoops",
+       "3 scoops"
+      ]
+     },
+     {
+      "q": "Need 1 cup, have a 1/4 cup",
+      "a": "4 scoops",
+      "near": [
+       "5 scoops",
+       "6 scoops"
+      ]
+     },
+     {
+      "q": "Need 1 1/4 cups, have a 1/4 cup",
+      "a": "5 scoops",
+      "near": [
+       "4 scoops",
+       "6 scoops"
+      ]
+     },
+     {
+      "q": "Need 1 1/2 cups, have a 1/4 cup",
+      "a": "6 scoops",
+      "near": [
+       "5 scoops",
+       "4 scoops"
+      ]
+     },
+     {
+      "q": "Need 2/3 cup, have a 1/3 cup",
+      "a": "2 scoops",
+      "near": [
+       "3 scoops",
+       "4 scoops"
+      ]
+     },
+     {
+      "q": "Need 1 cup, have a 1/3 cup",
+      "a": "3 scoops",
+      "near": [
+       "2 scoops",
+       "4 scoops"
+      ]
+     },
+     {
+      "q": "Need 1 1/3 cups, have a 1/3 cup",
+      "a": "4 scoops",
+      "near": [
+       "3 scoops",
+       "2 scoops"
+      ]
+     },
+     {
+      "q": "Need 1 2/3 cups, have a 1/3 cup",
+      "a": "5 scoops",
+      "near": [
+       "4 scoops",
+       "6 scoops"
+      ]
+     },
+     {
+      "q": "Need 2 cups, have a 1/3 cup",
+      "a": "6 scoops",
+      "near": [
+       "5 scoops",
+       "4 scoops"
+      ]
+     },
+     {
+      "q": "Need 1 1/2 cups, have a 1/2 cup",
+      "a": "3 scoops",
+      "near": [
+       "5 scoops",
+       "4 scoops"
+      ]
+     },
+     {
+      "q": "Need 2 cups, have a 1/2 cup",
+      "a": "4 scoops",
+      "near": [
+       "5 scoops",
+       "6 scoops"
+      ]
+     },
+     {
+      "q": "Need 2 1/2 cups, have a 1/2 cup",
+      "a": "5 scoops",
+      "near": [
+       "4 scoops",
+       "6 scoops"
+      ]
+     },
+     {
+      "q": "Need 3 cups, have a 1/2 cup",
+      "a": "6 scoops",
+      "near": [
+       "5 scoops",
+       "3 scoops"
+      ]
+     },
+     {
+      "q": "Need 1/4 cup, have a 1/8 cup",
+      "a": "2 scoops",
+      "near": [
+       "4 scoops",
+       "3 scoops"
+      ]
+     },
+     {
+      "q": "Need 3/4 cup, have a 1/8 cup",
+      "a": "6 scoops",
+      "near": [
+       "3 scoops",
+       "5 scoops"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "which-way-to-measure",
+   "can": "how",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "mhw",
+    "items": [
+     {
+      "id": "flour",
+      "show": "The recipe says: 1 cup of flour, spooned and leveled.",
+      "a": "Spoon it in loosely, then level it",
+      "no": {
+       "Push the cup deep into the bag and pull it out": "packs-the-flour",
+       "Tap the cup hard": "packs-the-flour"
+      }
+     },
+     {
+      "id": "brown",
+      "show": "The recipe says: half a cup of brown sugar, packed.",
+      "a": "Press it into the cup",
+      "no": {
+       "Spoon it in as loosely as the flour": "one-way-for-all",
+       "Weigh the empty cup and write it down": "one-way-for-all"
+      }
+     },
+     {
+      "id": "milk",
+      "show": "You pour milk into a clear cup with lines.",
+      "a": "As high as the line on the cup",
+      "no": {
+       "Straight above the cup": "reads-from-above",
+       "Anywhere, a line is a line": "reads-from-above"
+      }
+     },
+     {
+      "id": "hand",
+      "show": "Water is poured into a cup that somebody holds up in the air.",
+      "a": "Setting it on the flat table",
+      "no": {
+       "Holding it with both hands, very tightly": "reads-from-above",
+       "Pouring faster": "reads-from-above"
+      }
+     },
+     {
+      "id": "same",
+      "show": "Two people measure one cup of flour. On the scale one cup is much heavier.",
+      "a": "One of them pressed more flour in",
+      "no": {
+       "Flour gets heavier with age": "one-way-for-all",
+       "The scale is broken": "one-way-for-all"
+      }
+     },
+     {
+      "id": "scale",
+      "show": "The recipe says: 250 grams of flour.",
+      "a": "A scale",
+      "no": {
+       "A quarter cup, used a few times": "one-way-for-all",
+       "A clear cup for liquids, with lines": "reads-from-above"
+      }
+     },
+     {
+      "id": "heap",
+      "show": "A teaspoon of baking powder. The spoon has a high heap on it.",
+      "a": "Level it with a straight edge",
+      "no": {
+       "Leave it, a bit more can only be good": "packs-the-flour",
+       "Shake it a bit": "packs-the-flour"
+      }
+     },
+     {
+      "id": "taste",
+      "show": "The dough is ready but not baked. It smells good.",
+      "a": "Wait until it is baked",
+      "no": {
+       "Taste a little, as there is no egg in it": "tastes-raw-flour",
+       "Taste the bit that sticks to the spoon": "tastes-raw-flour"
+      }
+     },
+     {
+      "id": "over",
+      "show": "You measure salt over the bowl of dough.",
+      "a": "Too much may fall into the dough",
+      "no": {
+       "The salt gets warm there": "one-way-for-all",
+       "You cannot see its color": "one-way-for-all"
+      }
+     },
+     {
+      "id": "honey",
+      "show": "Honey sticks in the measuring spoon. Half of it stays there.",
+      "a": "Scrape it out with a small spatula",
+      "no": {
+       "Take a second spoon of honey to make up for it all": "packs-the-flour",
+       "Leave it there": "one-way-for-all"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "fluffy-or-pressed",
+   "can": "pack",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "stuff": "powdered sugar",
+      "r": "pressed down, clearly more fits in"
+     },
+     {
+      "stuff": "rolled oats",
+      "r": "pressing helps a little; they stay springy"
+     },
+     {
+      "stuff": "dry rice",
+      "r": "almost nothing changes: grains cannot be squeezed"
+     }
+    ]
+   },
+   "materials": "{stuff}, a bowl, a spoon | two equal plastic cups or measuring cups | a table knife without teeth to level | a kitchen scale, if there is one",
+   "setup": "all on a tray at the table",
+   "ask": "your child spoons the first cup full loosely and levels it | the second: press down with the spoon, fill up, press again, level | ask first: which one is heavier? | weigh both, or pour both out side by side and compare the heaps | usual result: {r} | ask: with which things must a recipe say how to fill the cup?",
+   "watch": [
+    {
+     "see": "says: there is less air in it",
+     "means": "has the reason",
+     "next": "ask: what does a scale make of it?"
+    },
+    {
+     "see": "says: a cup is a cup",
+     "means": "true for the room, not for the stuff",
+     "next": "pour the pressed one back loosely: does it still fit?"
+    },
+    {
+     "see": "taps while leveling",
+     "means": "everybody does",
+     "next": "do it once with tapping and once without: see the difference?"
+    }
+   ],
+   "safety": "no raw flour for this: it can carry germs | spoon gently, no powder clouds near a face; wipe up what falls, for it is slippery | check for allergies before touching or tasting | dry rice: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "the-spoon-is-missing",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rec": "3/4 cup oats, 1/2 cup milk, 1 tablespoon honey",
+      "have": "a 1/4 cup and a teaspoon",
+      "ans": "3 scoops, 2 scoops, 3 teaspoons"
+     },
+     {
+      "rec": "1 1/2 cups rice, 3 cups water, 1 tablespoon oil",
+      "have": "a 1/2 cup and a teaspoon",
+      "ans": "3 scoops, 6 scoops, 3 teaspoons"
+     },
+     {
+      "rec": "2/3 cup sugar, 1 cup yogurt, 2 tablespoons cocoa",
+      "have": "a 1/3 cup and a teaspoon",
+      "ans": "2 scoops, 3 scoops, 6 teaspoons"
+     }
+    ]
+   },
+   "materials": "paper and pencil | {have} | water in a jug",
+   "setup": "write the recipe: {rec} | say: we only have {have}",
+   "ask": "your child writes a new recipe that works with these | answer: {ans} | check one line with water: does it fill the bigger measure? | then your child writes a recipe that you must mend",
+   "watch": [
+    {
+     "see": "counts up in fourths or thirds",
+     "means": "uses fractions as steps",
+     "next": "ask: and for half the recipe?"
+    },
+    {
+     "see": "guesses and does not check",
+     "means": "feels unsure with fractions",
+     "next": "pour water and count the scoops aloud"
+    },
+    {
+     "see": "mixes up teaspoon and tablespoon",
+     "means": "the names sound alike",
+     "next": "put them side by side: how many of these fill that one?"
+    }
+   ],
+   "safety": "water only; wipe up spills at once | cups of plastic or metal, no glass | nothing is cooked for this card"
+  }
+ ],
+ "left_out": {
+  "full, half full, more or less": "in measuring-volume",
+  "cups, pints, quarts": "in measurement pages"
+ },
+ "sources": [
+  "https://www.loveandlemons.com/how-to-measure-flour (opened: spooned 120 to 125 grams, scooped and packed up to 155)",
+  "https://www.cdc.gov/food-safety/foods/no-raw-dough.html (opened: most flour is raw; only baking or cooking kills the germs)"
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "title": "Ramps, wedges and screws in building",
+ "intro": "Your child is learning to choose a slope for a job: how gentle it can be in the room there is, and where ramps hide in wedges and screws.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and point to each part."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "steep-saves-work": {
+   "means": "A short ramp may look like less work to your child.",
+   "next": "Ask, \"Who has to push, and how strong are they?\""
+  },
+  "forgets-the-room": {
+   "means": "Your child has learned that gentle is better, and may not look at the space.",
+   "next": "Ask, \"How long is the yard?\""
+  },
+  "forgets-rubbing": {
+   "means": "Nobody sees rubbing, so your child may leave it out.",
+   "next": "Ask, \"What if it were made of ice?\""
+  },
+  "screw-is-no-ramp": {
+   "means": "The ramp on a screw is wound up and tiny, so your child may not see it.",
+   "next": "Wind a paper triangle round a pencil."
+  }
+ },
+ "tasks": {
+  "how-much-room": {
+   "title": "How much room?",
+   "about": "This checks whether your child can work out how long a ramp must be."
+  },
+  "pick-the-slope": {
+   "title": "Pick the slope",
+   "about": "This checks whether your child can choose a slope, zigzag, screw or wedge for a job."
+  },
+  "a-ramp-in-a-small-yard": {
+   "title": "A ramp in a small yard",
+   "materials": "Squared paper, where one square is one foot. A paper strip 24 squares long and 3 wide, cut by your child. A pencil and scissors.",
+   "setup": "Draw the yard: {yard}. At one side stands a house. Its door is 2 feet above the ground.",
+   "say": "Say, \"The ramp is for a wheelchair and needs 12 feet along for each foot up. How long is it?\" Answer: 24. Ask your child to lay the strip into the yard. If it does not fit, your child cuts it into runs and leaves 5 squares for each flat turn and 5 flat squares at the door. The top of the ramp is at the door. One way: {ans}. Other ways are fine if the runs add up to 24 and each turn is flat. Ask, \"What would go wrong with a ramp of 10 feet?\"",
+   "watch": [
+    {
+     "see": "Folds the strip and keeps all 24 squares.",
+     "means": "Your child has seen that the slope must not change.",
+     "next": "Ask, \"What if the door were 3 feet up?\""
+    },
+    {
+     "see": "Cuts a piece off to make it fit.",
+     "means": "This is the usual shortcut, and the ramp becomes too steep.",
+     "next": "Ask, \"How high is the end now? Is that the door?\""
+    },
+    {
+     "see": "Forgets the flat turns.",
+     "means": "They are easy to overlook on paper.",
+     "next": "Turn a toy car round on the strip and ask, \"Does it need room?\""
+    },
+    {
+     "see": "Wants a lift or another door.",
+     "means": "A real builder thinks of that too.",
+     "next": "Say, \"Good.\" Ask what it would cost, and what if the power fails."
+    }
+   ],
+   "safety": "Use scissors with round tips. Your child sits down to cut and carries them with the blades closed in the palm, with a grown-up in the room. Pencils and pens point down when walking about. This is paper only: no real ramp is built, loaded or ridden."
+  },
+  "a-paper-screw": {
+   "title": "A paper screw",
+   "materials": "Paper, a marker, tape, a pencil and scissors.",
+   "setup": "Make two paper triangles, each with one square corner. Triangle A: {a}. Triangle B: {b}. The high side is the one you will tape to the pencil. Color the slanted edge of each.",
+   "say": "First ask, \"Where is the ramp in this triangle?\" Tape the high side along the pencil and wind the paper round it, bottom edge even. Look at the colored line and count how often it goes round. Do the same with B. Usual result: {r}. Ask, \"Which would be the screw that is easier to turn? Which goes in faster?\" Then find the climbing ridge on a clean plastic bottle and turn its cap. Ask, \"How far down does it go in one round?\"",
+   "watch": [
+    {
+     "see": "Says a gentle ramp means close threads, more turns and less effort.",
+     "means": "Your child has joined ramp and screw.",
+     "next": "Ask, \"Why does a jar lid need only one short turn?\""
+    },
+    {
+     "see": "The line does not go round but up.",
+     "means": "The paper was wound the wrong way.",
+     "next": "Tape the high side, not the slanted edge, to the pencil."
+    },
+    {
+     "see": "Says the steep one is better since it is quick.",
+     "means": "That is right when speed counts.",
+     "next": "Ask, \"And if the wood is hard?\""
+    }
+   ],
+   "safety": "Use scissors with round tips. Your child sits down to cut and carries them with the blades closed in the palm, with a grown-up in the room. Use a bottle that held food or drink only. Bottle caps and marker caps are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "rom": "How long does the ramp get? Tap one. Then tap the check mark.",
+  "rom.why": "Multiply the height by the feet along for each foot up.",
+  "slo.yard": "What does the builder do? Tap one. Then tap the check mark.",
+  "slo.yard.why": "A zigzag keeps the slope gentle in a short yard.",
+  "slo.rest": "What are they for? Tap one. Then tap the check mark.",
+  "slo.rest.why": "On a slope a wheelchair wants to roll back. A flat place gives a rest.",
+  "slo.cars": "Why is that possible? Tap one. Then tap the check mark.",
+  "slo.cars.why": "The slope is chosen for the force that is there, and it saves room.",
+  "slo.road": "What is the price for the gentle slope? Tap one. Then tap the check mark.",
+  "slo.road.why": "You need less force at each spot, over a longer way.",
+  "slo.thread": "Which one needs more turns to go in all the way? Tap one. Then tap the check mark.",
+  "slo.thread.why": "Each turn moves the screw by one gap. Small gaps mean many turns, and each turn is easier.",
+  "slo.lid": "Where is the ramp? Tap one. Then tap the check mark.",
+  "slo.lid.why": "Run your eye along the ridge: it climbs as it goes round.",
+  "slo.hold": "What keeps it in? Tap one. Then tap the check mark.",
+  "slo.hold.why": "Wood presses on the long thread, and rubbing stops it from sliding down its own ramp.",
+  "slo.door": "What is missing on the tile? Tap one. Then tap the check mark.",
+  "slo.door.why": "The slope presses the wedge down, and rubbing keeps it there.",
+  "slo.cart": "Who has to push harder? Tap one. Then tap the check mark.",
+  "slo.cart.why": "The same height on a shorter way is steeper.",
+  "slo.rain": "What would you change? Tap one. Then tap the check mark.",
+  "slo.rain.why": "Feet and wheels need rubbing to hold on a slope."
+ }
+}

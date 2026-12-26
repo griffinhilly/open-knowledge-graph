@@ -1,0 +1,625 @@
+{
+ "topic": "brainstorming-solutions",
+ "understand": {
+  "two": "two times: first collect ideas, later judge them; not both at once",
+  "sorry": "in idea time every idea is written down, also a silly one; written down does not mean built",
+  "stuck": "stuck is normal; a trick helps: join two ideas, turn one round, take a part away, borrow from nature",
+  "alone": "in tests, people who first wrote alone and then put the lists together had more ideas than the same number of people talking in turn; whether the ideas are also better is less clear",
+  "limits": "later the limits decide: money, time, size, stuff at hand, safety",
+  "join": "the idea that gets built is often two ideas joined"
+ },
+ "can": {
+  "when": {
+   "claim": "recognize",
+   "does": "tells idea talk from judging talk"
+  },
+  "trick": {
+   "claim": "recognize",
+   "does": "names the trick behind a new idea"
+  },
+  "unstick": {
+   "claim": "produce",
+   "does": "uses a trick to go on when stuck"
+  },
+  "quiet": {
+   "claim": "explain",
+   "does": "compares writing alone with thinking together"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "chooses by limits and joins ideas"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and point to each part"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "judges-too-early": {
+   "looks": "takes a remark that judges for idea talk",
+   "suggests": "the remark may be true and useful, only too early",
+   "next": "ask: does it add an idea, or does it weigh one?"
+  },
+  "shuts-out-an-idea": {
+   "looks": "puts a new idea off until later",
+   "suggests": "may think that only sensible ideas belong on the list",
+   "next": "say: write it down now; weigh it later"
+  }
+ },
+ "lines": {
+  "bra": "when does this belong?",
+  "bra.now": "it adds an idea or helps the next one to come",
+  "bra.later": "it weighs an idea: useful, but only when the list is done",
+  "trk": "which trick made this idea?",
+  "trk.why": "say what was changed: two things became one, a part went away, the order turned round, or somebody looked at an animal or a plant",
+  "trk.join": "two things that used to be apart are now one",
+  "trk.turn": "it is done the other way round: who moves, who asks or who comes has changed places",
+  "trk.leave": "something that others of its kind have is missing, and it still works",
+  "trk.nature": "an animal or a plant did it before, and somebody copied it",
+  "trk.job": "the thing stays as it is and now does work it was not made for",
+  "trk.size": "it is the same thing, only much larger or much smaller"
+ },
+ "tasks": [
+  {
+   "id": "now-or-later",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "bra",
+    "groups": {
+     "now": "now, while we collect ideas",
+     "later": "later, when we choose"
+    },
+    "items": [
+     {
+      "t": "What if the box could float?",
+      "g": "now",
+      "e": {
+       "later": "shuts-out-an-idea"
+      }
+     },
+     {
+      "t": "Yes, and it could also fold up.",
+      "g": "now",
+      "e": {
+       "later": "shuts-out-an-idea"
+      }
+     },
+     {
+      "t": "Let us find five more.",
+      "g": "now",
+      "e": {
+       "later": "shuts-out-an-idea"
+      }
+     },
+     {
+      "t": "How would a bird do it?",
+      "g": "now",
+      "e": {
+       "later": "shuts-out-an-idea"
+      }
+     },
+     {
+      "t": "Put the robot on the list as well.",
+      "g": "now",
+      "e": {
+       "later": "shuts-out-an-idea"
+      }
+     },
+     {
+      "t": "What if we had no string at all?",
+      "g": "now",
+      "e": {
+       "later": "shuts-out-an-idea"
+      }
+     },
+     {
+      "t": "Could your ramp go the other way round?",
+      "g": "now",
+      "e": {
+       "later": "shuts-out-an-idea"
+      }
+     },
+     {
+      "t": "A trained goat could carry it.",
+      "g": "now",
+      "e": {
+       "later": "shuts-out-an-idea"
+      }
+     },
+     {
+      "t": "Your lid and my wheels: join them.",
+      "g": "now",
+      "e": {
+       "later": "shuts-out-an-idea"
+      }
+     },
+     {
+      "t": "I have a silly one: glue it to a cloud.",
+      "g": "now",
+      "e": {
+       "later": "shuts-out-an-idea"
+      }
+     },
+     {
+      "t": "Is that one cheap enough?",
+      "g": "later",
+      "e": {
+       "now": "judges-too-early"
+      }
+     },
+     {
+      "t": "We have no magnets, so that one is out.",
+      "g": "later",
+      "e": {
+       "now": "judges-too-early"
+      }
+     },
+     {
+      "t": "Which two shall we try first?",
+      "g": "later",
+      "e": {
+       "now": "judges-too-early"
+      }
+     },
+     {
+      "t": "This one is too heavy for Grandma.",
+      "g": "later",
+      "e": {
+       "now": "judges-too-early"
+      }
+     },
+     {
+      "t": "Can we finish it by Friday?",
+      "g": "later",
+      "e": {
+       "now": "judges-too-early"
+      }
+     },
+     {
+      "t": "That one could hurt somebody.",
+      "g": "later",
+      "e": {
+       "now": "judges-too-early"
+      }
+     },
+     {
+      "t": "Let us give each idea a score.",
+      "g": "later",
+      "e": {
+       "now": "judges-too-early"
+      }
+     },
+     {
+      "t": "The box fits best through the door.",
+      "g": "later",
+      "e": {
+       "now": "judges-too-early"
+      }
+     },
+     {
+      "t": "That one would blow away in the wind.",
+      "g": "later",
+      "e": {
+       "now": "judges-too-early"
+      }
+     },
+     {
+      "t": "Yours needs too much tape.",
+      "g": "later",
+      "e": {
+       "now": "judges-too-early"
+      }
+     },
+     {
+      "t": "That one gives me another: a slide.",
+      "g": "now",
+      "e": {
+       "later": "shuts-out-an-idea"
+      }
+     },
+     {
+      "t": "Let us turn Ben’s idea round.",
+      "g": "now",
+      "e": {
+       "later": "shuts-out-an-idea"
+      }
+     },
+     {
+      "t": "What else has wheels?",
+      "g": "now",
+      "e": {
+       "later": "shuts-out-an-idea"
+      }
+     },
+     {
+      "t": "This one could also have a lid.",
+      "g": "now",
+      "e": {
+       "later": "shuts-out-an-idea"
+      }
+     },
+     {
+      "t": "Quick, write down the banana boat.",
+      "g": "now",
+      "e": {
+       "later": "shuts-out-an-idea"
+      }
+     },
+     {
+      "t": "Do we have the money for it?",
+      "g": "later",
+      "e": {
+       "now": "judges-too-early"
+      }
+     },
+     {
+      "t": "Let us cross out the three slowest.",
+      "g": "later",
+      "e": {
+       "now": "judges-too-early"
+      }
+     },
+     {
+      "t": "Would the kite idea fit in the car?",
+      "g": "later",
+      "e": {
+       "now": "judges-too-early"
+      }
+     },
+     {
+      "t": "I like the first one best.",
+      "g": "later",
+      "e": {
+       "now": "judges-too-early"
+      }
+     },
+     {
+      "t": "What would break first on the boat?",
+      "g": "later",
+      "e": {
+       "now": "judges-too-early"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "which-trick",
+   "can": "trick",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "matchUp",
+   "params": {
+    "ask": "trk",
+    "pairs": [
+     {
+      "q": "A pencil with an eraser on its end",
+      "a": "join two things",
+      "near": [
+       "use a thing for a new job"
+      ],
+      "w": "join"
+     },
+     {
+      "q": "A spoon and a fork in one",
+      "a": "join two things",
+      "near": [
+       "make it bigger or smaller"
+      ],
+      "w": "join"
+     },
+     {
+      "q": "A clock and a lamp in one box",
+      "a": "join two things",
+      "near": [
+       "make it bigger or smaller"
+      ],
+      "w": "join"
+     },
+     {
+      "q": "The books come by bus to the readers",
+      "a": "turn it round",
+      "near": [
+       "use a thing for a new job"
+      ],
+      "w": "turn"
+     },
+     {
+      "q": "You stand still, and the floor moves",
+      "a": "turn it round",
+      "near": [
+       "leave a part out"
+      ],
+      "w": "turn"
+     },
+     {
+      "q": "The teacher asks for questions, not answers",
+      "a": "turn it round",
+      "near": [
+       "leave a part out"
+      ],
+      "w": "turn"
+     },
+     {
+      "q": "A first bike with no pedals",
+      "a": "leave a part out",
+      "near": [
+       "make it bigger or smaller"
+      ],
+      "w": "leave"
+     },
+     {
+      "q": "A phone with no cord",
+      "a": "leave a part out",
+      "near": [
+       "make it bigger or smaller"
+      ],
+      "w": "leave"
+     },
+     {
+      "q": "A book with no words, only pictures",
+      "a": "leave a part out",
+      "near": [
+       "turn it round"
+      ],
+      "w": "leave"
+     },
+     {
+      "q": "A tape that sticks like prickly plant seeds",
+      "a": "borrow from nature",
+      "near": [
+       "use a thing for a new job"
+      ],
+      "w": "nature"
+     },
+     {
+      "q": "Swim fins shaped like a duck’s foot",
+      "a": "borrow from nature",
+      "near": [
+       "make it bigger or smaller"
+      ],
+      "w": "nature"
+     },
+     {
+      "q": "A coat that keeps warm like fluffy feathers",
+      "a": "borrow from nature",
+      "near": [
+       "join two things"
+      ],
+      "w": "nature"
+     },
+     {
+      "q": "An old boot becomes a flower pot",
+      "a": "use a thing for a new job",
+      "near": [
+       "join two things"
+      ],
+      "w": "job"
+     },
+     {
+      "q": "A shoe box becomes a stage for puppets",
+      "a": "use a thing for a new job",
+      "near": [
+       "join two things"
+      ],
+      "w": "job"
+     },
+     {
+      "q": "A muffin pan sorts buttons",
+      "a": "use a thing for a new job",
+      "near": [
+       "leave a part out"
+      ],
+      "w": "job"
+     },
+     {
+      "q": "A chess board as wide as a yard",
+      "a": "make it bigger or smaller",
+      "near": [
+       "use a thing for a new job"
+      ],
+      "w": "size"
+     },
+     {
+      "q": "A toothbrush short enough for a pocket",
+      "a": "make it bigger or smaller",
+      "near": [
+       "leave a part out"
+      ],
+      "w": "size"
+     },
+     {
+      "q": "An umbrella wide enough for five people",
+      "a": "make it bigger or smaller",
+      "near": [
+       "join two things"
+      ],
+      "w": "size"
+     }
+    ]
+   },
+   "items": 9
+  },
+  {
+   "id": "stuck-then-a-trick",
+   "can": "unstick",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "trouble": "socks lose their partners in the wash",
+      "one": "join: sew a button on one sock and a loop on the other; turn round: never pair them, buy all alike"
+     },
+     {
+      "trouble": "snow gets into the mailbox",
+      "one": "leave out: a box with no slot on top; nature: a roof that sheds water like a leaf"
+     },
+     {
+      "trouble": "nobody hears the doorbell in the yard",
+      "one": "turn round: the visitor sees where you are, on a sign; join: the bell also moves a flag"
+     },
+     {
+      "trouble": "the bathroom mirror is too high for a small brother",
+      "one": "bigger: a long mirror down to the floor; new job: a shiny tray at the right height"
+     }
+    ]
+   },
+   "materials": "paper and pencil | six slips: join two things; turn it round; leave a part out; borrow from nature; use a thing for a new job; make it bigger or smaller",
+   "setup": "the trouble: {trouble} | slips face down",
+   "ask": "your child writes or draws ideas until none comes for a while; count them | then turn up a slip and use that trick for one more idea; do this three times | for you, two that others might find: {one} | ask: which trick helped most? | now read the list once more: which two could be joined?",
+   "watch": [
+    {
+     "see": "stops after one or two",
+     "means": "may think an idea must be good to be written down",
+     "next": "you add the silliest one you can, and write it down"
+    },
+    {
+     "see": "crosses ideas out while writing",
+     "means": "judges at the same time",
+     "next": "say: all of them stay until the end; weighing comes later"
+    },
+    {
+     "see": "changes an old idea instead of starting anew",
+     "means": "a good way: many ideas grow from others",
+     "next": "write it as a new one beside the old one"
+    },
+    {
+     "see": "walks off or says: I have none",
+     "means": "may be tired, or the trouble does not matter to them",
+     "next": "take a trouble that your child names"
+    }
+   ],
+   "safety": "ideas on paper only; building comes later, with a grown-up for anything sharp, hot, high or heavy | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "quiet-first",
+   "can": "quiet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "ways to carry a ball across the room without hands"
+     },
+     {
+      "q": "uses for an empty shoe box"
+     },
+     {
+      "q": "ways to tell somebody across the street that supper is ready"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, two pencils, a timer",
+   "setup": "you and your child sit apart, each with a sheet | the task: {q}",
+   "ask": "three minutes: each writes or draws alone, no talking; drawing and one word are enough | then read out by turns; the same idea on both lists counts once | together, five more minutes: build on what you heard | ask: how many had we alone, how many both together? which idea came only because you heard another one?",
+   "watch": [
+    {
+     "see": "has ideas that you did not have",
+     "means": "that is the use of writing alone first",
+     "next": "say so, and build on one of them"
+    },
+    {
+     "see": "wants to hear yours first",
+     "means": "a first idea can pull all others after it",
+     "next": "say: yours first this time"
+    },
+    {
+     "see": "laughs at an idea of yours, or of their own",
+     "means": "laughing is fine, crossing out is not",
+     "next": "write it down and ask: what is good in it?"
+    },
+    {
+     "see": "the two lists are nearly the same",
+     "means": "the task was easy, or you know each other well",
+     "next": "say: now only ideas that nobody else would have"
+    }
+   ],
+   "safety": "ideas on paper only | pencils and pens: point down when walking about"
+  },
+  {
+   "id": "now-the-limits",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "keep the cat off the kitchen table",
+      "ideas": "a second high place for the cat, a robot dog, no food left on the table, a glass wall",
+      "limit": "free, done today, and nothing that scares the cat",
+      "ans": "no food left out, and perhaps a high box: both fit and can be joined"
+     },
+     {
+      "job": "find the umbrella on rainy mornings",
+      "ideas": "a hook by the door, an umbrella that beeps, ten umbrellas, a sign on the door",
+      "limit": "under 5 dollars and no holes in the wall",
+      "ans": "the sign, and a hook only if it hangs on the door without a hole"
+     },
+     {
+      "job": "send a birthday song to a friend far away",
+      "ideas": "a song sung on the phone, a singing balloon, a flight, a letter with the words",
+      "limit": "costs almost nothing and is there tomorrow",
+      "ans": "the phone; the letter is too slow for tomorrow"
+     }
+    ]
+   },
+   "materials": "four slips with the ideas: {ideas}",
+   "setup": "the job: {job} | the limits: {limit}",
+   "ask": "your child holds each idea against each limit: fits, does not fit, not sure | then chooses one, or joins two, and says why | one good answer: {ans} | ask: which idea does not fit but has something good in it? can that part be saved?",
+   "watch": [
+    {
+     "see": "takes the favorite and forgets a limit",
+     "means": "liking comes first for most people",
+     "next": "read the limits aloud and point: this one too?"
+    },
+    {
+     "see": "saves a part of an idea that does not fit",
+     "means": "thinks like a designer",
+     "next": "ask: which other idea could use that part?"
+    },
+    {
+     "see": "chooses another one than the answer, with a reason that fits the limits",
+     "means": "just as right",
+     "next": "ask: how would we test it?"
+    }
+   ],
+   "safety": "talk and paper only | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "the whole design loop": "in engineering-design-process",
+  "finding the real problem": "in identifying-problems-to-solve",
+  "ten ideas in turn": "a card there too; here: what to do when stuck"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Brainstorming (opened: in most of 22 studies groups had fewer ideas than people working alone; only one can speak at a time)",
+  "https://www.uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/wintersemester2011-12/seminarthemenfelderdersozialpsychologie/08_diehl_stoebe_productivityloss-brainstorming_jpsp1987.pdf (summary only)"
+ ]
+}

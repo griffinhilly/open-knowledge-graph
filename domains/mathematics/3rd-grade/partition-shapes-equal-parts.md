@@ -26,7 +26,7 @@ status: validated
 # Partitioning Shapes into Equal Parts
 
 ## Core Idea
-Partitioning means dividing a shape into equal parts, where each part has the same area. Rectangles and circles can be partitioned into halves, thirds, fourths, sixths, and eighths. Each part is named by its fraction (one-sixth, one-eighth). Students practice drawing partition lines and shading specified fractions of the shape.
+To partition a shape means to divide it into equal parts, and each part has the same area. You can split rectangles and circles into halves, thirds, fourths, sixths, and eighths. Each part is named with a fraction, such as one-sixth or one-eighth. You can practice drawing the lines and shading the fraction you are asked for.
 
 ## How It's Best Learned
 1. Get thin paper, a pencil, a round plate or lid to trace, and blunt scissors. Use the scissors sitting down.

@@ -23,7 +23,7 @@ status: validated
 # Making Simple Breakfasts
 
 ## Core Idea
-Breakfast provides energy for the body's daily activities. Simple breakfast foods like toast, cereal, fruit, and oatmeal are good places to start. A child can make many of them: spreading, mixing and pouring cold things. The toaster, the microwave and the stove are a grown-up's job.
+Breakfast gives your body energy for what you do during the day. Toast, cereal, fruit, and oatmeal are good simple foods to start with. You can make many breakfasts by spreading, mixing and pouring cold things. The toaster, the microwave and the stove are a grown-up's job.
 
 ## How It's Best Learned
 Wash your hands and the fruit first. A child makes the cold breakfasts, and a grown-up works the toaster, the microwave and the stove.

@@ -25,7 +25,7 @@ status: validated
 # Identifying Two-Dimensional Shapes
 
 ## Core Idea
-Students learn to identify and name common two-dimensional shapes like circles, triangles, rectangles, and squares. They recognize these shapes in the environment and understand basic properties like number of sides and corners.
+Flat shapes are called two-dimensional shapes, and some common ones are circles, triangles, rectangles, and squares. You can learn their names and look for them around you. You can also notice things about them, such as how many sides and corners each one has.
 
 ## How It's Best Learned
 Start at a table with paper shapes: a circle, a triangle, a square and a long rectangle. Small paper pieces are a choking risk for a child under 3 or one who mouths things.

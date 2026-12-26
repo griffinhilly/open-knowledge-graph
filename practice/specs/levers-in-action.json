@@ -1,0 +1,453 @@
+{
+ "topic": "levers-in-action",
+ "understand": {
+  "place": "the builder chooses where the fulcrum goes: near the load for force, near the hand for reach",
+  "price": "near the load: easy push, small lift; near the hand: hard push, big lift",
+  "sum": "twice as far from the fulcrum, twice as far a move",
+  "job": "first ask what the job needs: a strong short move or a quick long one",
+  "long": "a longer bar on the side of the hand makes the push easier, but the bar must not bend",
+  "fast": "to throw or to wave something light far, the fulcrum goes near the hand"
+ },
+ "can": {
+  "sum": {
+   "claim": "produce",
+   "does": "works out how far the load moves"
+  },
+  "place": {
+   "claim": "explain",
+   "does": "chooses the place of the fulcrum for a job"
+  },
+  "flag": {
+   "claim": "explain",
+   "does": "moves the fulcrum until a job is done"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "draws a lever for a new job"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and point to each part"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "puts-it-the-wrong-way": {
+   "looks": "puts the fulcrum at the wrong end for the job",
+   "suggests": "easy to mix up; even printed pages do",
+   "next": "ask: which side must be long, the one of the hand or the one of the load?"
+  },
+  "wants-both": {
+   "looks": "wants a light push and a big lift at once",
+   "suggests": "one lever cannot give both",
+   "next": "ask: what gets worse when this gets better?"
+  },
+  "middle-is-best": {
+   "looks": "leaves the fulcrum in the middle",
+   "suggests": "balance looks right",
+   "next": "ask: must it balance, or must it lift?"
+  },
+  "forgets-the-bar": {
+   "looks": "forgets that the bar can bend or slip",
+   "suggests": "drawings show stiff bars",
+   "next": "press a thin ruler and a thick one"
+  }
+ },
+ "lines": {
+  "ris": "how far does the load move?",
+  "ris.why": "compare the two distances from the fulcrum: half as far out, half the move; twice as far out, twice the move",
+  "plc.stone": "where does the fulcrum go?",
+  "plc.stone.why": "a long side for the hands: an easy push, a small lift, and more is not needed",
+  "plc.flag": "where does the fulcrum go?",
+  "plc.flag.why": "the flag is light, so force does not matter; the long side makes the big move",
+  "plc.high": "what do you change?",
+  "plc.high.why": "it will rise higher, and you must push harder",
+  "plc.hard": "what do you change?",
+  "plc.hard.why": "the push gets easier, and the box rises less",
+  "plc.bend": "what is wrong?",
+  "plc.bend.why": "your push goes into bending the bar; take a stiffer one",
+  "plc.oar": "what does the rower gain?",
+  "plc.oar.why": "the water end is farther from the turning point: it moves more, with less force",
+  "plc.longer": "what changes?",
+  "plc.longer.why": "less push, a longer way for your hand",
+  "plc.pedal": "how can a small step open it so far?",
+  "plc.pedal.why": "close to the hinge a small move becomes a big one at the edge",
+  "plc.two": "what is the matter with that?",
+  "plc.two.why": "to raise them that high, the finger would have to travel much, much farther",
+  "plc.slip": "what do you do?",
+  "plc.slip.why": "a fulcrum must stay put"
+ },
+ "tasks": [
+  {
+   "id": "how-far-does-it-rise",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "matchUp",
+   "params": {
+    "ask": "ris",
+    "pairs": [
+     {
+      "q": "Hand 12 inches from the fulcrum, load 4 inches. The hand goes down 3.",
+      "a": "It rises 1 inch",
+      "near": [
+       "It rises 2 inches",
+       "It rises 6 inches"
+      ]
+     },
+     {
+      "q": "Hand 10 inches from the fulcrum, load 5 inches. The hand goes down 2.",
+      "a": "It rises 1 inch",
+      "near": [
+       "It rises 2 inches",
+       "It rises 4 inches"
+      ]
+     },
+     {
+      "q": "Hand 9 inches from the fulcrum, load 3 inches. The hand goes down 3.",
+      "a": "It rises 1 inch",
+      "near": [
+       "It rises 2 inches",
+       "It rises 6 inches"
+      ]
+     },
+     {
+      "q": "Hand 9 inches from the fulcrum, load 3 inches. The hand goes down 6.",
+      "a": "It rises 2 inches",
+      "near": [
+       "It rises 1 inch",
+       "It rises 3 inches"
+      ]
+     },
+     {
+      "q": "Hand 8 inches from the fulcrum, load 4 inches. The hand goes down 4.",
+      "a": "It rises 2 inches",
+      "near": [
+       "It rises 1 inch",
+       "It rises 3 inches"
+      ]
+     },
+     {
+      "q": "Hand 12 inches from the fulcrum, load 4 inches. The hand goes down 6.",
+      "a": "It rises 2 inches",
+      "near": [
+       "It rises 1 inch",
+       "It rises 3 inches"
+      ]
+     },
+     {
+      "q": "Hand 10 inches from the fulcrum, load 5 inches. The hand goes down 6.",
+      "a": "It rises 3 inches",
+      "near": [
+       "It rises 2 inches",
+       "It rises 4 inches"
+      ]
+     },
+     {
+      "q": "Hand 20 inches from the fulcrum, load 10 inches. The hand goes down 6.",
+      "a": "It rises 3 inches",
+      "near": [
+       "It rises 2 inches",
+       "It rises 1 inch"
+      ]
+     },
+     {
+      "q": "Hand 18 inches from the fulcrum, load 6 inches. The hand goes down 9.",
+      "a": "It rises 3 inches",
+      "near": [
+       "It rises 4 inches",
+       "It rises 6 inches"
+      ]
+     },
+     {
+      "q": "Hand 4 inches from the fulcrum, load 12 inches. The hand goes down 1.",
+      "a": "It rises 3 inches",
+      "near": [
+       "It rises 1 inch",
+       "It rises 4 inches"
+      ]
+     },
+     {
+      "q": "Hand 4 inches from the fulcrum, load 8 inches. The hand goes down 1.",
+      "a": "It rises 2 inches",
+      "near": [
+       "It rises 3 inches",
+       "It rises 4 inches"
+      ]
+     },
+     {
+      "q": "Hand 4 inches from the fulcrum, load 8 inches. The hand goes down 2.",
+      "a": "It rises 4 inches",
+      "near": [
+       "It rises 1 inch",
+       "It rises 3 inches"
+      ]
+     },
+     {
+      "q": "Hand 6 inches from the fulcrum, load 12 inches. The hand goes down 2.",
+      "a": "It rises 4 inches",
+      "near": [
+       "It rises 1 inch",
+       "It rises 6 inches"
+      ]
+     },
+     {
+      "q": "Hand 3 inches from the fulcrum, load 12 inches. The hand goes down 1.",
+      "a": "It rises 4 inches",
+      "near": [
+       "It rises 2 inches",
+       "It rises 3 inches"
+      ]
+     },
+     {
+      "q": "Hand 4 inches from the fulcrum, load 12 inches. The hand goes down 2.",
+      "a": "It rises 6 inches",
+      "near": [
+       "It rises 4 inches",
+       "It rises 1 inch"
+      ]
+     },
+     {
+      "q": "Hand 5 inches from the fulcrum, load 10 inches. The hand goes down 3.",
+      "a": "It rises 6 inches",
+      "near": [
+       "It rises 4 inches",
+       "It rises 2 inches"
+      ]
+     },
+     {
+      "q": "Hand 6 inches from the fulcrum, load 6 inches. The hand goes down 2.",
+      "a": "It rises 2 inches",
+      "near": [
+       "It rises 4 inches",
+       "It rises 3 inches"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "where-does-it-go",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "plc",
+    "items": [
+     {
+      "id": "stone",
+      "show": "A grown-up wants to raise a heavy flat stone by the width of a finger, with a strong bar.",
+      "a": "Close to the stone, far from the hands",
+      "no": {
+       "Close to the two hands": "puts-it-the-wrong-way",
+       "Right in the middle": "middle-is-best"
+      }
+     },
+     {
+      "id": "flag",
+      "show": "A puppet stage needs a paper flag that shoots up high when you press a little.",
+      "a": "Close to your finger",
+      "no": {
+       "Close to the flag": "puts-it-the-wrong-way",
+       "In the middle, so that it balances": "middle-is-best"
+      }
+     },
+     {
+      "id": "high",
+      "show": "A lever lifts a crate easily, but not high enough.",
+      "a": "Move the fulcrum away from the crate",
+      "no": {
+       "Move the fulcrum closer to the crate": "puts-it-the-wrong-way",
+       "Nothing, one lever gives all": "wants-both"
+      }
+     },
+     {
+      "id": "hard",
+      "show": "A lever lifts a box high enough, but you can hardly press it down.",
+      "a": "Move the fulcrum closer to the box",
+      "no": {
+       "Move the fulcrum closer to your hand": "puts-it-the-wrong-way",
+       "Press faster": "wants-both"
+      }
+     },
+     {
+      "id": "bend",
+      "show": "The fulcrum is in the right place. The bar is a thin, soft strip, and the load stays down.",
+      "a": "The bar bends too much",
+      "no": {
+       "The load sits too low down": "wants-both",
+       "The fulcrum must go to the middle": "middle-is-best"
+      }
+     },
+     {
+      "id": "oar",
+      "show": "A rower sits in a boat. The oar turns at the edge of the boat, and most of the oar is outside.",
+      "a": "A long sweep in the water",
+      "no": {
+       "A stronger push than the arms give": "puts-it-the-wrong-way",
+       "Both, more force and a longer sweep": "wants-both"
+      }
+     },
+     {
+      "id": "longer",
+      "show": "You keep the fulcrum where it is, and take a bar that is longer on your side.",
+      "a": "You push less, but your hand goes farther",
+      "no": {
+       "You push less, and the load rises more": "wants-both",
+       "Nothing, the load is the same": "middle-is-best"
+      }
+     },
+     {
+      "id": "pedal",
+      "show": "You step on the pedal of a trash can, and the lid opens wide.",
+      "a": "A rod starts the lid near its hinge",
+      "no": {
+       "The foot pushes the lid at its far edge": "puts-it-the-wrong-way",
+       "The lid has no weight": "wants-both"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Ana says: my lever lifts ten books with one light finger, and it lifts them as high as the table.",
+      "a": "An easy push means only a small lift",
+      "no": {
+       "Ten books are too few": "forgets-the-bar",
+       "Nothing, that is what levers do": "wants-both"
+      }
+     },
+     {
+      "id": "slip",
+      "show": "The fulcrum is a round pencil. Each time you press, it rolls away.",
+      "a": "Tape the pencil down",
+      "no": {
+       "Press harder and much faster": "forgets-the-bar",
+       "Use a longer pencil from the same box": "forgets-the-bar"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "raise-the-flag",
+   "can": "flag",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "the paper flag must rise as high as a finger is long",
+      "ans": "pencil near the finger: a small press, a high flag",
+      "load": "a paper flag, nothing else"
+     },
+     {
+      "job": "lift a small book taped to the end, with one finger, as easily as you can",
+      "ans": "pencil near the book: easy, and the book rises only a little",
+      "load": "one thin paperback, taped on"
+     },
+     {
+      "job": "an eraser taped to the end must rise just as far as the finger goes down",
+      "ans": "pencil in the middle: both ends move the same way far",
+      "load": "one eraser, taped on"
+     }
+    ]
+   },
+   "materials": "a stiff wooden ruler | a thick marker or six-sided pencil as the fulcrum, taped to the table | tape | the load: {load}",
+   "setup": "the load sits at one end of the ruler and is taped down | the job: {job}",
+   "ask": "your child bets where the fulcrum should go, marks the place, tapes it, tries it, and moves it | three tries, and each time write: near the hand, middle or near the load; how high, how hard | answer: {ans} | ask: what got better when you moved it? what got worse?",
+   "watch": [
+    {
+     "see": "moves the fulcrum on purpose, and says why",
+     "means": "designs and does not just try",
+     "next": "ask: where would it go for a job in between?"
+    },
+    {
+     "see": "moves it the wrong way first",
+     "means": "happens to everybody; one try shows it",
+     "next": "ask: did it get higher or lower? so which way now?"
+    },
+    {
+     "see": "hits the ruler to make it jump",
+     "means": "fun, and things fly into faces",
+     "next": "stop: slow press only; all loads are taped down"
+    },
+    {
+     "see": "the fulcrum rolls or slips",
+     "means": "it needs to stay put",
+     "next": "tape it again on both sides"
+    }
+   ],
+   "safety": "press slowly, never hit the end: a ruler can fly up or break | nothing loose lies on the ruler: whatever sits on it is taped down, so that nothing can fly | faces away from above it, fingers out from under it | small pieces: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "draw-a-lever-for-it",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "ring a small bell high up on the wall from your chair",
+      "ans": "reach: a long side for the bell, a short one for the hand"
+     },
+     {
+      "job": "press the juice out of half an orange",
+      "ans": "force: the orange close to the hinge, the hands far out"
+     },
+     {
+      "job": "open the lid of a toy box with an elbow when both hands are full",
+      "ans": "either way, if the reason fits: press near the hinge side for a big move, or far out for an easy one"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the job: {job}",
+   "ask": "your child draws a bar and three marks: where it turns, where the hand pushes, where the work happens | ask first: does this job need force or reach? | then: so which side is long? | for you: {ans} | ask: what is the price? what could bend or slip?",
+   "watch": [
+    {
+     "see": "asks what the job needs before drawing",
+     "means": "starts at the right end",
+     "next": "ask: what would change for a much heavier load?"
+    },
+    {
+     "see": "draws the turning point in the middle",
+     "means": "the seesaw picture",
+     "next": "ask: is your hand then stronger or quicker than the load? neither"
+    },
+    {
+     "see": "invents a thing that needs two levers",
+     "means": "like scissors or tongs",
+     "next": "good: draw both turning points"
+    }
+   ],
+   "safety": "drawing only | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "balancing with coins, tools at home": "in levers",
+  "catapults": "left out: things that fly toward faces; the flag shows the same rule"
+ },
+ "sources": [
+  "https://ebsco.com/research-starters/physics/simple-machines-pulley (opened by the twin, for simple machines)",
+  "https://en.wikipedia.org/wiki/Lever (summary only)"
+ ]
+}

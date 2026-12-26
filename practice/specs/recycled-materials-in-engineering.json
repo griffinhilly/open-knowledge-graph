@@ -1,0 +1,534 @@
+{
+ "topic": "recycled-materials-in-engineering",
+ "understand": {
+  "same": "aluminum, steel and glass can be melted again and again and stay about as good",
+  "short": "paper fibers get shorter each time; after about five to seven rounds they no longer hold, so new fibers are mixed in",
+  "plastic": "plastics must be sorted by kind and mostly get a little worse",
+  "energy": "recycled aluminum needs about 95% less energy than aluminum from ore",
+  "test": "recycled stuff can differ from new stuff, so engineers test it",
+  "apart": "a thing made to be taken apart can be sorted later: screws and snaps, not glue",
+  "less": "using a thing longer, or again, saves more than recycling it"
+ },
+ "can": {
+  "apart": {
+   "claim": "recognize",
+   "does": "tells designs that come apart from those that do not"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains what recycling does to a material"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "builds something that can go back to its parts"
+  },
+  "fiber": {
+   "claim": "explain",
+   "does": "makes paper from old paper and tests it"
+  }
+ },
+ "errors": {
+  "glue-looks-fine": {
+   "looks": "overlooks that two materials cannot be parted",
+   "suggests": "a glued thing looks neat",
+   "next": "ask: how would you get these two apart?"
+  },
+  "loose-looks-bad": {
+   "looks": "takes a thing with screws or snaps for badly made",
+   "suggests": "loose parts can look cheap",
+   "next": "ask: who will be glad about the screw in ten years?"
+  },
+  "old-is-weak": {
+   "looks": "thinks recycled always means weaker",
+   "suggests": "used things are often worn",
+   "next": "ask: what happens to metal when it melts?"
+  },
+  "forever-again": {
+   "looks": "thinks that everything can be recycled for ever",
+   "suggests": "the arrows on the sign go round and round",
+   "next": "ask: what happens to the fibers?"
+  },
+  "no-test-needed": {
+   "looks": "would use recycled stuff without a test",
+   "suggests": "it looks the same",
+   "next": "ask: how do we know that it holds?"
+  },
+  "bin-solves-all": {
+   "looks": "thinks the bin alone does it",
+   "suggests": "the rest is out of sight",
+   "next": "ask: what has to happen before it is a new thing?"
+  },
+  "misses-the-rock-step": {
+   "looks": "thinks that melting old cans takes about as much power as making new metal",
+   "suggests": "may not know how much power it takes to get metal out of rock",
+   "next": "ask: which step is already done when we start with a can?"
+  }
+ },
+ "lines": {
+  "rap": "can its materials be parted easily when it is old?",
+  "rap.y": "each material can go its own way",
+  "rap.n": "two materials are stuck together, and sorting needs them apart",
+  "rwh.alu": "how good is the metal?",
+  "rwh.alu.why": "melting mixes the metal afresh; it does not remember that it was a can",
+  "rwh.energy": "how much is saved?",
+  "rwh.energy.why": "most of the power goes into getting the metal out of the rock, and that is already done",
+  "rwh.fiber": "why?",
+  "rwh.fiber.why": "each round breaks some fibers; short ones hold one another badly",
+  "rwh.help": "what helps?",
+  "rwh.help.why": "long fibers hold the short ones together",
+  "rwh.test": "what comes before building?",
+  "rwh.test.why": "recycled plastic may bend more; one must know before people sit on it",
+  "rwh.mixed": "what often happens?",
+  "rwh.mixed.why": "many plastics do not mix, much like oil and water; so they are sorted first",
+  "rwh.bin": "what is still missing?",
+  "rwh.bin.why": "the bin is where the work begins",
+  "rwh.again": "which way uses the least power?",
+  "rwh.again.why": "recycling is good, using again is better: no oven is needed",
+  "rwh.phone": "what will be easier with A?",
+  "rwh.phone.why": "what can be opened can be mended, and later sorted",
+  "rwh.glass": "what happens to the glass?",
+  "rwh.glass.why": "glass can go round very often; the colors are kept apart"
+ },
+ "tasks": [
+  {
+   "id": "comes-apart-or-not",
+   "can": "apart",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "rap",
+    "groups": {
+     "y": "comes apart easily",
+     "n": "hard to part"
+    },
+    "items": [
+     {
+      "t": "a wooden box held by four screws",
+      "g": "y",
+      "e": {
+       "n": "loose-looks-bad"
+      }
+     },
+     {
+      "t": "a lamp whose cloth shade lifts off",
+      "g": "y",
+      "e": {
+       "n": "loose-looks-bad"
+      }
+     },
+     {
+      "t": "a pen that unscrews into three parts",
+      "g": "y",
+      "e": {
+       "n": "loose-looks-bad"
+      }
+     },
+     {
+      "t": "a cushion with a zipper round its cover",
+      "g": "y",
+      "e": {
+       "n": "loose-looks-bad"
+      }
+     },
+     {
+      "t": "a toy car whose rubber tires pull off",
+      "g": "y",
+      "e": {
+       "n": "loose-looks-bad"
+      }
+     },
+     {
+      "t": "a paper label tied on with string",
+      "g": "y",
+      "e": {
+       "n": "loose-looks-bad"
+      }
+     },
+     {
+      "t": "a chair with a seat you can unbolt",
+      "g": "y",
+      "e": {
+       "n": "loose-looks-bad"
+      }
+     },
+     {
+      "t": "a clock with a battery you can take out",
+      "g": "y",
+      "e": {
+       "n": "loose-looks-bad"
+      }
+     },
+     {
+      "t": "a jar with a metal lid that turns off",
+      "g": "y",
+      "e": {
+       "n": "loose-looks-bad"
+      }
+     },
+     {
+      "t": "a cardboard box closed by folded flaps",
+      "g": "y",
+      "e": {
+       "n": "loose-looks-bad"
+      }
+     },
+     {
+      "t": "a phone with its battery glued in",
+      "g": "n",
+      "e": {
+       "y": "glue-looks-fine"
+      }
+     },
+     {
+      "t": "a card with glitter glued all over",
+      "g": "n",
+      "e": {
+       "y": "glue-looks-fine"
+      }
+     },
+     {
+      "t": "a paper cup lined with a plastic film",
+      "g": "n",
+      "e": {
+       "y": "glue-looks-fine"
+      }
+     },
+     {
+      "t": "a shoe with its rubber sole melted on",
+      "g": "n",
+      "e": {
+       "y": "glue-looks-fine"
+      }
+     },
+     {
+      "t": "a bag of plastic and foil pressed together",
+      "g": "n",
+      "e": {
+       "y": "glue-looks-fine"
+      }
+     },
+     {
+      "t": "a wooden tray under a coat of plastic",
+      "g": "n",
+      "e": {
+       "y": "glue-looks-fine"
+      }
+     },
+     {
+      "t": "a toy with metal cast inside the plastic",
+      "g": "n",
+      "e": {
+       "y": "glue-looks-fine"
+      }
+     },
+     {
+      "t": "a mirror glued onto a wooden board",
+      "g": "n",
+      "e": {
+       "y": "glue-looks-fine"
+      }
+     },
+     {
+      "t": "a shirt woven of cotton and plastic threads",
+      "g": "n",
+      "e": {
+       "y": "glue-looks-fine"
+      }
+     },
+     {
+      "t": "an envelope with a window glued in",
+      "g": "n",
+      "e": {
+       "y": "glue-looks-fine"
+      }
+     },
+     {
+      "t": "a picture held in its frame by clips",
+      "g": "y",
+      "e": {
+       "n": "loose-looks-bad"
+      }
+     },
+     {
+      "t": "a curtain that hangs on rings",
+      "g": "y",
+      "e": {
+       "n": "loose-looks-bad"
+      }
+     },
+     {
+      "t": "a broom with a head that twists off",
+      "g": "y",
+      "e": {
+       "n": "loose-looks-bad"
+      }
+     },
+     {
+      "t": "a toy robot closed with two screws",
+      "g": "y",
+      "e": {
+       "n": "loose-looks-bad"
+      }
+     },
+     {
+      "t": "a coat with a lining that buttons out",
+      "g": "y",
+      "e": {
+       "n": "loose-looks-bad"
+      }
+     },
+     {
+      "t": "a juice box of paper, foil and plastic layers",
+      "g": "n",
+      "e": {
+       "y": "glue-looks-fine"
+      }
+     },
+     {
+      "t": "a brush with its hairs set in hard glue",
+      "g": "n",
+      "e": {
+       "y": "glue-looks-fine"
+      }
+     },
+     {
+      "t": "a sneaker of foam and cloth, melted together",
+      "g": "n",
+      "e": {
+       "y": "glue-looks-fine"
+      }
+     },
+     {
+      "t": "a rain jacket with plastic pressed onto the cloth",
+      "g": "n",
+      "e": {
+       "y": "glue-looks-fine"
+      }
+     },
+     {
+      "t": "a book cover under a stuck-on plastic film",
+      "g": "n",
+      "e": {
+       "y": "glue-looks-fine"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-happens-to-it",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "rwh",
+    "items": [
+     {
+      "id": "alu",
+      "show": "A can is melted and becomes a new can.",
+      "a": "About as good as new",
+      "no": {
+       "Half as strong, since it was used before": "old-is-weak",
+       "Too soft for a second can": "old-is-weak"
+      }
+     },
+     {
+      "id": "energy",
+      "show": "To get aluminum out of rock takes very much power. To melt old cans takes little.",
+      "a": "Nearly all of it, about 95%",
+      "no": {
+       "Nothing at all, since both must be hot": "misses-the-rock-step",
+       "Only a little, about 5%": "misses-the-rock-step"
+      }
+     },
+     {
+      "id": "fiber",
+      "show": "Paper has been recycled six times. The new sheets tear easily.",
+      "a": "Its fibers have become short and weak",
+      "no": {
+       "The ink has eaten holes": "old-is-weak",
+       "It was washed too clean": "forever-again"
+      }
+     },
+     {
+      "id": "help",
+      "show": "A paper mill wants strong paper from old paper.",
+      "a": "Mixing in some new, long fibers",
+      "no": {
+       "Recycling the same paper ten more times": "forever-again",
+       "Pressing it into a ball": "no-test-needed"
+      }
+     },
+     {
+      "id": "test",
+      "show": "A maker of park benches gets boards of recycled plastic. They look like the old boards.",
+      "a": "Testing how much they hold",
+      "no": {
+       "Nothing, since they look just the same": "no-test-needed",
+       "Painting them in a bright color": "no-test-needed"
+      }
+     },
+     {
+      "id": "mixed",
+      "show": "Two kinds of plastic are melted together by mistake.",
+      "a": "The mix gets weak",
+      "no": {
+       "The mix gets twice as strong as each one": "forever-again",
+       "They part by themselves": "bin-solves-all"
+      }
+     },
+     {
+      "id": "bin",
+      "show": "Ben puts a jar into the recycling bin. He says: now it is recycled.",
+      "a": "Sorting, cleaning, melting, shaping",
+      "no": {
+       "Nothing, the bin does it": "bin-solves-all",
+       "Only a new label": "bin-solves-all"
+      }
+     },
+     {
+      "id": "again",
+      "show": "A jam jar is empty.",
+      "a": "Wash it and use it again",
+      "no": {
+       "Melt it down and make it into a new jar": "bin-solves-all",
+       "Bury it": "forever-again"
+      }
+     },
+     {
+      "id": "phone",
+      "show": "Phone A is closed with screws, phone B with glue. Both have the same parts.",
+      "a": "Mending it and sorting its parts",
+      "no": {
+       "Nothing, the parts are equal": "glue-looks-fine",
+       "Dropping it": "loose-looks-bad"
+      }
+     },
+     {
+      "id": "glass",
+      "show": "Old bottles of one color are melted into new bottles, again and again.",
+      "a": "It stays about as good",
+      "no": {
+       "It becomes sand again after a few rounds": "forever-again",
+       "It gets softer each time": "old-is-weak"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-holder-without-glue",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a holder for five pencils that does not fall over",
+      "test": "put in all pencils on one side; does it stand?"
+     },
+     {
+      "job": "a stand that holds a book open",
+      "test": "lay in a thin book and turn a page"
+     },
+     {
+      "job": "a tray with four rooms for small things",
+      "test": "carry it across the room without mixing the rooms"
+     }
+    ]
+   },
+   "materials": "clean card boxes, paper tubes, card, string | scissors | no glue and no tape",
+   "setup": "the job: {job}",
+   "ask": "your child looks at each piece first: what can it do: stand, bend, hold? | then builds with slits, folds and string only | test: {test} | mend what fails | at the end: take it apart and sort the pieces into bins; time it | ask: what would glue have made easier? what would it have spoiled?",
+   "watch": [
+    {
+     "see": "uses slits, tabs or folds that hold",
+     "means": "designs for taking apart",
+     "next": "ask: how often can it be put together again?"
+    },
+    {
+     "see": "asks for tape after each step",
+     "means": "tape is quick",
+     "next": "show one trick: two slits pushed into each other"
+    },
+    {
+     "see": "the job fails in the test",
+     "means": "that is what the test is for",
+     "next": "ask: which piece gave way? change only that one"
+    },
+    {
+     "see": "chooses the prettiest box, not the firmest",
+     "means": "looks count too",
+     "next": "ask: which one did you test?"
+    }
+   ],
+   "safety": "clean food packaging only; no tin cans, glass or batteries, and no bottles that held cleaner or medicine | scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room; you cut plastic, your child paper and card | bottle caps: choking risk for a child under 3 or one who mouths things"
+  },
+  {
+   "id": "old-paper-new-paper",
+   "can": "fiber",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "five sheets of toilet paper",
+      "b": "three sheets of toilet paper and a piece of a paper tube as big as your hand, torn very small and soaked overnight",
+      "r": "the sheet with paper tube is thicker and rougher; let the test show which one tears first"
+     },
+     {
+      "a": "half a page of old newspaper, torn very small and soaked overnight",
+      "b": "the same, shaken three times as long",
+      "r": "longer shaking gives fewer lumps; the strength may hardly differ"
+     }
+    ]
+   },
+   "materials": "a plastic jar with a tight lid, cool water | a sieve, two old towels, a sponge | A: {a} | B: {b}",
+   "setup": "at the kitchen table, a towel under everything",
+   "ask": "your child tears the paper small into the jar, half full of water; you close the lid; shake until it is mush | pour it over the sieve, press it flat with the sponge, turn it out on a towel, press again | the same with B | dry until tomorrow | then tear both slowly | usual result: {r} | hold a torn edge to the light: see the fibers? | ask: what if we did this seven times with the same paper?",
+   "watch": [
+    {
+     "see": "sees the fibers and says they hold one another",
+     "means": "knows what paper is",
+     "next": "ask: so why do short ones hold badly?"
+    },
+    {
+     "see": "the sheet falls apart",
+     "means": "too thin or still wet",
+     "next": "take more mush and wait until it is dry"
+    },
+    {
+     "see": "says: this is not real paper",
+     "means": "rough, but it is",
+     "next": "write a word on it"
+    }
+   ],
+   "safety": "cool water, wipe up spills at once | plastic jar that held food, no blender | the mush is not for eating and not for the sink: squeeze it out and put it in the bin | only clean, dry paper: no egg cartons, since raw egg may be on them | wash hands after"
+  }
+ ],
+ "left_out": {
+  "what goes into which bin": "in recycling-and-sustainability",
+  "cans, glass, cleaners": "left out for safety"
+ },
+ "sources": [
+  "https://www.eia.gov/energyexplained/energy-and-the-environment/recycling-and-energy.php (opened: cans from recycled cans take 95% less energy)",
+  "https://archive.epa.gov/wastes/conserve/materials/paper/web/html/faqs.html (opened: five to seven times)",
+  "https://international-aluminium.org/landing/75-of-all-aluminium-ever-produced-is-still-in-use-today/ (opened: about 75%)"
+ ]
+}

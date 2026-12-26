@@ -20,7 +20,7 @@ status: validated
 # Skip Counting by 2s
 
 ## Core Idea
-Skip counting by 2s (2, 4, 6, 8...) reveals a repeating pattern where each number is 2 more than the previous. This pattern identifies even numbers and prepares students for multiplication.
+When you skip count by 2s (2, 4, 6, 8...), each number is 2 more than the one before. The numbers in this count are even numbers. Counting this way gets you ready to multiply.
 
 ## How It's Best Learned
 1. Do a whisper count. Your child whispers 1, says 2 aloud, whispers 3, says 4 aloud, up to 20. The loud numbers are the count by 2s.

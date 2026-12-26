@@ -24,7 +24,7 @@ status: validated
 # Number Patterns and Relationships
 
 ## Core Idea
-In fifth grade, students analyze two related number patterns simultaneously and identify the relationship between them. Given the rule "add 3" starting from 0 and the rule "add 6" starting from 0, the sequences are (0, 3, 6, 9, 12) and (0, 6, 12, 18, 24). Students observe that each term in the second sequence is twice the corresponding term in the first. They form ordered pairs from corresponding terms -- (0,0), (3,6), (6,12), (9,18), (12,24) -- and plot them on the coordinate plane, discovering they form a straight line. This is the earliest encounter with the idea that a relationship between two quantities can be expressed as a rule and visualized as a graph.
+You can study two number patterns side by side and find how they are related. Start both at 0: "add 3" gives 0, 3, 6, 9, 12 and "add 6" gives 0, 6, 12, 18, 24, so each number in the second row is twice the number in the same place in the first. Match them up as ordered pairs, (0,0), (3,6), (6,12), (9,18), (12,24), and plot them on a coordinate plane, where they make a straight line. This shows that the link between two amounts can be said as a rule and seen as a graph.
 
 ## How It's Best Learned
 1. Write two rows, one under the other. A starts at 0 and adds 2. B starts at 0 and adds 8.

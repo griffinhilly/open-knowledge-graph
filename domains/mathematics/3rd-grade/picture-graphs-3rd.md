@@ -24,7 +24,7 @@ status: validated
 # Scaled Picture Graphs (Pictographs)
 
 ## Core Idea
-In a picture graph, one picture can stand for several things. The key says how many. It may say that one star is 5 students. To read a row, count its pictures. Then multiply by the number in the key. Half a picture is worth half of that number. Read the key before anything else. A graph without a key cannot be read, because nobody knows what one picture is worth. You can make these graphs yourself, too.
+In a picture graph, one picture can stand for several things, and the key says how many, for example that one star is 5 students. Read the key before anything else, because without a key nobody knows what one picture is worth and the graph cannot be read. To read a row, count its pictures and multiply by the number in the key. Half a picture is worth half of that number. You can make these graphs yourself, too.
 
 ## How It's Best Learned
 1. Read the key first. What is one picture worth?

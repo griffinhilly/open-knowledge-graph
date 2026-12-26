@@ -19,7 +19,7 @@ status: validated
 # Right Angles and Angle Classification
 
 ## Core Idea
-A right angle measures 90° and is found at the corners of rectangles and squares. Students identify right angles in their environment (door frame, corner of paper) and distinguish them from angles that are smaller (acute) or larger (obtuse).
+A right angle measures 90°, and you find it at the corners of rectangles and squares. Look for right angles around you, such as in a door frame or at the corner of a sheet of paper. An angle smaller than a right angle is acute, and a larger one is obtuse.
 
 ## How It's Best Learned
 Make a checker first. Fold a scrap of paper once, then fold it again so that the first fold lies on itself. The corner is a right angle, whatever the scrap looked like.

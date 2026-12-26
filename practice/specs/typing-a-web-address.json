@@ -1,0 +1,447 @@
+{
+ "topic": "typing-a-web-address",
+ "understand": {
+  "exact": "an address must be right to the last letter; a slip can lead to a stranger’s page",
+  "read": "type, read it over, then press Enter",
+  "parts": "dots part the name, slashes come after it; no spaces",
+  "main": "the name right before the first single slash, with its ending, tells whose site it is",
+  "ending": "the ending .com or .org proves nothing: nearly anybody can get one",
+  "search": "words without a dot start a search; you then choose from results",
+  "slip": "a strange page: type nothing, close it, tell a grown-up; nobody is in trouble",
+  "who": "the grown-up chooses the address"
+ },
+ "can": {
+  "write": {
+   "claim": "produce",
+   "does": "writes a spoken address"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds slips and knows what to do then"
+  },
+  "dictate": {
+   "claim": "transfer",
+   "does": "gives an address so clearly that another can write it"
+  },
+  "check": {
+   "claim": "produce",
+   "does": "reads an address back before Enter"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes an answer that is close to the right one",
+   "suggests": "may have mixed up two of the numbers or names",
+   "next": "say the clue aloud and point to each part"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes an answer that does not fit the clue",
+   "suggests": "may not have met this yet, or may guess",
+   "next": "do one together, slowly"
+  },
+  "nearly-is-enough": {
+   "looks": "thinks that a small slip does not matter",
+   "suggests": "in talk it does not",
+   "next": "say: one wrong number, and the phone rings at somebody else’s house"
+  },
+  "browser-will-mend-it": {
+   "looks": "trusts the browser to put it right",
+   "suggests": "it often finishes words",
+   "next": "say: it cannot know whom you meant"
+  },
+  "ending-proves-it": {
+   "looks": "trusts the ending or a known name somewhere in the address",
+   "suggests": "it looks right at first glance",
+   "next": "cover all but the part before the first slash: whose is it?"
+  },
+  "stays-and-looks": {
+   "looks": "stays on the strange page",
+   "suggests": "curious",
+   "next": "say: close it and tell me"
+  },
+  "mixes-search-and-address": {
+   "looks": "mixes up searching and typing an address",
+   "suggests": "both happen in the same bar",
+   "next": "ask: is there a dot in it, and no space?"
+  }
+ },
+ "lines": {
+  "uwr": "which address is that?",
+  "uwr.why": "go piece by piece: dot is a point, slash is a slanted line, dash is a short line; no spaces",
+  "ube.slip": "what comes next?",
+  "ube.slip.why": "two letters changed places; that is another address, and it may belong to anybody",
+  "ube.odd": "what do you do?",
+  "ube.odd.why": "some people buy addresses with common slips; you did nothing bad",
+  "ube.why": "what may they hope for?",
+  "ube.why.why": "some want to show ads, some want passwords; so read before Enter",
+  "ube.who": "whose site is it?",
+  "ube.who.why": "look right before the first single slash: name and ending",
+  "ube.trick": "is it the site you know?",
+  "ube.trick.why": "what counts is the end of the name, just before the slash; do not open it, show a grown-up",
+  "ube.org": "what does that tell you about the site?",
+  "ube.org.why": "some endings are guarded, but .com and .org are for sale to nearly all",
+  "ube.words": "what does the browser do?",
+  "ube.words.why": "words with spaces are no address; you get a list to choose from",
+  "ube.help": "what do you do?",
+  "ube.help.why": "it guesses from what was typed before; it may be another page",
+  "ube.www": "what do you type?",
+  "ube.www.why": "many addresses work with and without www, some do not; so copy it as it is",
+  "ube.where": "where might it be?",
+  "ube.where.why": "some browsers put it below; often it shows when you scroll"
+ },
+ "tasks": [
+  {
+   "id": "write-what-you-hear",
+   "can": "write",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "params": {
+    "ask": "uwr",
+    "pairs": [
+     {
+      "q": "example dot org slash birds",
+      "a": "example.org/birds",
+      "near": [
+       "example.com/birds",
+       "birds.example.org"
+      ]
+     },
+     {
+      "q": "example dot com slash birds",
+      "a": "example.com/birds",
+      "near": [
+       "example.org/birds",
+       "example.net/birds"
+      ]
+     },
+     {
+      "q": "example dot net slash birds",
+      "a": "example.net/birds",
+      "near": [
+       "example.com/birds",
+       "example.org/birds"
+      ]
+     },
+     {
+      "q": "birds dot example dot org",
+      "a": "birds.example.org",
+      "near": [
+       "example.org/birds",
+       "owls.example.org"
+      ]
+     },
+     {
+      "q": "owls dot example dot org",
+      "a": "owls.example.org",
+      "near": [
+       "example.org/owls",
+       "birds.example.org"
+      ]
+     },
+     {
+      "q": "example dot org slash owls",
+      "a": "example.org/owls",
+      "near": [
+       "owls.example.org",
+       "example.com/owls"
+      ]
+     },
+     {
+      "q": "example dot com slash owls",
+      "a": "example.com/owls",
+      "near": [
+       "example.org/owls",
+       "example.com/birds"
+      ]
+     },
+     {
+      "q": "example dot org slash birds slash owls",
+      "a": "example.org/birds/owls",
+      "near": [
+       "example.org/owls/birds",
+       "example.org/birds-owls"
+      ]
+     },
+     {
+      "q": "example dot org slash owls slash birds",
+      "a": "example.org/owls/birds",
+      "near": [
+       "example.org/birds/owls",
+       "example.org/birds-owls"
+      ]
+     },
+     {
+      "q": "example dot org slash birds dash owls",
+      "a": "example.org/birds-owls",
+      "near": [
+       "example.org/birds/owls",
+       "example.org/owls/birds"
+      ]
+     },
+     {
+      "q": "example dot org slash big dash birds",
+      "a": "example.org/big-birds",
+      "near": [
+       "example.org/big/birds",
+       "example.org/bigbirds"
+      ]
+     },
+     {
+      "q": "example dot org slash big slash birds",
+      "a": "example.org/big/birds",
+      "near": [
+       "example.org/big-birds",
+       "example.org/bigbirds"
+      ]
+     },
+     {
+      "q": "example dot org slash bigbirds, in one word",
+      "a": "example.org/bigbirds",
+      "near": [
+       "example.org/big-birds",
+       "example.org/big/birds"
+      ]
+     },
+     {
+      "q": "example dot org slash map 2",
+      "a": "example.org/map2",
+      "near": [
+       "example.org/map-2",
+       "map2.example.org"
+      ]
+     },
+     {
+      "q": "example dot org slash map dash 2",
+      "a": "example.org/map-2",
+      "near": [
+       "example.org/map2",
+       "map2.example.org"
+      ]
+     },
+     {
+      "q": "map 2 dot example dot org",
+      "a": "map2.example.org",
+      "near": [
+       "example.org/map2",
+       "example.org/map-2"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "before-and-after-enter",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "ube",
+    "items": [
+     {
+      "id": "slip",
+      "show": "You want example.org. You have typed exmaple.org.",
+      "a": "Mend it before pressing Enter",
+      "no": {
+       "Press Enter, for the browser will know what you mean": "browser-will-mend-it",
+       "Add a space": "mixes-search-and-address"
+      }
+     },
+     {
+      "id": "odd",
+      "show": "You pressed Enter. A page full of prizes opens, not the one you wanted.",
+      "a": "Close it and tell a grown-up",
+      "no": {
+       "Look what you can win": "stays-and-looks",
+       "Type only your name": "stays-and-looks"
+      }
+     },
+     {
+      "id": "why",
+      "show": "Somebody buys an address that has one letter more than a well-known one.",
+      "a": "That people mistype",
+      "no": {
+       "That the known site is glad about it": "nearly-is-enough",
+       "That browsers mend it": "browser-will-mend-it"
+      }
+     },
+     {
+      "id": "who",
+      "show": "The address is library.example.org/books.",
+      "a": "The one of example.org",
+      "no": {
+       "The one of books, as it stands last": "ending-proves-it",
+       "The one of the biggest library in town": "ending-proves-it"
+      }
+     },
+     {
+      "id": "trick",
+      "show": "You know example.org. A message has example.org.prizes.example.net/win.",
+      "a": "No, it belongs to example.net",
+      "no": {
+       "Yes, for example.org stands in it": "ending-proves-it",
+       "No, it belongs to the prizes page": "nearly-is-enough"
+      }
+     },
+     {
+      "id": "org",
+      "show": "An address ends in .org.",
+      "a": "Not much, anybody can get it",
+      "no": {
+       "It is run by the government of some country": "ending-proves-it",
+       "It is true": "ending-proves-it"
+      }
+     },
+     {
+      "id": "words",
+      "show": "You type: owls that can swim. There is no dot in it.",
+      "a": "It searches the web for the words",
+      "no": {
+       "It opens a site of that name": "mixes-search-and-address",
+       "It says they are wrong": "mixes-search-and-address"
+      }
+     },
+     {
+      "id": "help",
+      "show": "While you type, the browser finishes the address for you.",
+      "a": "Read it all, then press Enter",
+      "no": {
+       "Press Enter at once, as the browser is always right": "browser-will-mend-it",
+       "Switch it off": "browser-will-mend-it"
+      }
+     },
+     {
+      "id": "www",
+      "show": "A poster says: example.org/zoo. There is no www in front.",
+      "a": "Just what stands on the poster",
+      "no": {
+       "www and a space, then the rest of it": "nearly-is-enough",
+       "Only the word zoo": "mixes-search-and-address"
+      }
+     },
+     {
+      "id": "where",
+      "show": "On a phone there is no address at the top.",
+      "a": "At the bottom of the screen",
+      "no": {
+       "On the back of the phone": "mixes-search-and-address",
+       "Phones have none": "mixes-search-and-address"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "over-the-telephone",
+   "can": "dictate",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "example.org/night-owls",
+      "b": "example.com/map2"
+     },
+     {
+      "a": "frogs.example.net",
+      "b": "example.org/games/chess"
+     },
+     {
+      "a": "example.net/red-kite",
+      "b": "kites.example.org/red"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, two pencils",
+   "setup": "sit back to back, like on the telephone | your child gets the slip: {a} | you get: {b}",
+   "ask": "your child reads the address out so that you can write it; no spelling out by showing | you write only what you hear, and do not guess kindly | compare letter by letter; change roles | ask: which signs need a name? dot, slash, dash; no space | ask: which words sound alike and must be spelled?",
+   "watch": [
+    {
+     "see": "says dot, slash and dash, and spells hard words",
+     "means": "knows that each sign counts",
+     "next": "ask: how would you say it to somebody who has never seen a slash?"
+    },
+    {
+     "see": "says: example org owls",
+     "means": "the signs feel like decoration",
+     "next": "write just that and show it: would it work?"
+    },
+    {
+     "see": "mixes up slash and backslash",
+     "means": "they look alike",
+     "next": "say: in web addresses the slash leans forward: /"
+    }
+   ],
+   "safety": "on paper, nothing is opened | made-up examples only: no real names, addresses, passwords, accounts or card numbers"
+  },
+  {
+   "id": "read-it-back",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "right": "example.org/seahorse",
+      "wrong": "exampel.org/seahorse; example.org/seahorse; example.com/seahorse",
+      "ans": "the second"
+     },
+     {
+      "right": "example.net/big-map",
+      "wrong": "example.net/big-map; example.net/bigmap; example.net/big.map",
+      "ans": "the first"
+     },
+     {
+      "right": "owls.example.org",
+      "wrong": "owl.example.org; example.org/owls; owls.example.org",
+      "ans": "the third"
+     }
+    ]
+   },
+   "materials": "paper and pencil | a keyboard with a plain writing program that you have opened, if you like; no browser is needed",
+   "setup": "write large on a sheet: {right} | below it, small: {wrong}",
+   "ask": "your child finds the one that is the same and shows where the others differ | answer: {ans} | then your child types or writes the address, takes the hands away, and reads it back sign by sign with a finger | ask: what would you do if you had pressed Enter too soon and a strange page came?",
+   "watch": [
+    {
+     "see": "reads sign by sign, also dot and slash",
+     "means": "has the habit that helps",
+     "next": "ask: where do slips hide best? in the middle of a word"
+    },
+    {
+     "see": "reads whole words and misses the slip",
+     "means": "that is how good readers read",
+     "next": "go from the end to the start, letter by letter"
+    },
+    {
+     "see": "says: nearly right",
+     "means": "in talk that is enough",
+     "next": "say: one wrong number on a phone rings somewhere else"
+    }
+   ],
+   "safety": "made-up addresses, nothing is opened | on this card no real address is typed; at another time a real one is typed only when you have chosen it, sit beside your child and stay | nobody types names, passwords or card numbers | a strange page: type nothing, close it, tell you; nobody is in trouble"
+  }
+ ],
+ "left_out": {
+  "address bar, search, tabs on the screen": "in opening-a-web-browser and web-browser-basics"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Typosquatting",
+  "https://www.rfc-editor.org/rfc/rfc2606 (opened: example.com, example.net and example.org are reserved for examples)",
+  "https://www.iana.org/domains/reserved (opened: names example.com and example.org)"
+ ]
+}

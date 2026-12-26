@@ -28,7 +28,7 @@ status: validated
 # Order of Operations
 
 ## Core Idea
-The full order of operations (often remembered as PEMDAS/GEMDAS) specifies: (1) Parentheses/Grouping symbols first, (2) Exponents, (3) Multiplication and Division from left to right, (4) Addition and Subtraction from left to right. In fifth grade, students work with all of these including simple exponents (squares, cubes). The order of operations is an agreement, and people could have chosen another one. What matters is that everyone uses the same, so that one line has one value. Without it, 2 + 3 x 4 could reasonably mean 14 or 20.
+The order of operations, often remembered as PEMDAS or GEMDAS, is: first parentheses and other grouping symbols, then exponents (such as squares and cubes), then multiplication and division from left to right, then addition and subtraction from left to right. It is an agreement, and people could have chosen another one. What matters is that everyone uses the same one, so that one line has one value. Without it, 2 + 3 × 4 could reasonably mean 14 or 20.
 
 ## How It's Best Learned
 1. Work out 3 + 4 × 2. Ring what goes first and write the next line: 3 + 8 = 11.

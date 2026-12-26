@@ -1,0 +1,114 @@
+{
+ "title": "Stability and balance",
+ "intro": "Your child is learning why some things tip over, and how low weight and feet set wide apart keep them standing.",
+ "errors": {
+  "heavy-is-stable": {
+   "means": "Heavy things are hard to push along, so your child may think they cannot tip.",
+   "next": "Ask, \"Where is the weight, high or low?\""
+  },
+  "high-is-fine": {
+   "means": "It is the same weight as before, so your child may miss that it went up high.",
+   "next": "Draw a dot where the weight is."
+  },
+  "narrow-is-fine": {
+   "means": "The top draws the eye, so your child may miss that the feet came closer.",
+   "next": "Draw the area between the feet."
+  },
+  "good-change-missed": {
+   "means": "More stuff looks like more risk to your child.",
+   "next": "Ask, \"Did the weight go down? Did the feet go apart?\""
+  },
+  "always-in-the-middle": {
+   "means": "The middle is right for a ruler, and many children expect it.",
+   "next": "Ask, \"Which end is heavier?\""
+  },
+  "strong-is-stable": {
+   "means": "Breaking and tipping both end on the floor, so your child may mix them up.",
+   "next": "Ask, \"Is it in pieces, or only lying down?\""
+  }
+ },
+ "tasks": {
+  "safer-or-sooner": {
+   "title": "Does it tip more easily?",
+   "about": "This checks whether your child can tell what a change does to the balance."
+  },
+  "why-did-it-tip": {
+   "title": "Why did it tip?",
+   "about": "This checks whether your child can explain tipping with the balance point and the feet."
+  },
+  "how-far-can-it-lean": {
+   "title": "How far can it lean?",
+   "materials": "An empty cereal box, taped shut. An eraser or a small pack of paper as the weight, and tape. A stiff board or a large flat book, and a ruler.",
+   "setup": "The box stands on the board, on the table. Tape a pencil across the board just below the box, so that it cannot slide.",
+   "say": "Tape the weight to the box {a}. Your child writes a bet. Lift one end of the board slowly. Your child measures how high the end is when the box tips. Now move the weight so that it is {b}, and do the same again. Usual result: {r}. Do each three times. Ask, \"Where did you see that a real thing has its weight low?\"",
+   "watch": [
+    {
+     "see": "Says that the weight passes over the edge.",
+     "means": "Your child has the rule.",
+     "next": "Draw the box as it leans, with a dot for the weight and a line straight down."
+    },
+    {
+     "see": "The box slides and does not tip.",
+     "means": "It is too smooth.",
+     "next": "Make the stop a little higher."
+    },
+    {
+     "see": "The numbers differ each time.",
+     "means": "Small bumps do that.",
+     "next": "Take the middle one of three."
+    }
+   ],
+   "safety": "Use a light box on the table only, and keep fingers away from under the board. Nobody tips real furniture. Tall furniture can tip and kill, so a grown-up fastens it to the wall. Nobody climbs on shelves, drawers or cabinets."
+  },
+  "two-fingers-meet": {
+   "title": "Two fingers meet",
+   "materials": "A long ruler or a wooden spoon, erasers and tape.",
+   "setup": "On the ruler: {end}.",
+   "say": "Your child marks a bet: where will it balance? Then your child holds the ruler on two pointing fingers, one near each end, low above the table, and slides them slowly together. Usual result: {r}. Mark the spot and try it on one finger there. Ask, \"Why did one finger stop while the other one slid?\" The one with more weight on it rubs more.",
+   "watch": [
+    {
+     "see": "Bets nearer to the heavy end.",
+     "means": "Your child thinks with weight, not with length.",
+     "next": "Ask, \"How far would it move with a second eraser?\""
+    },
+    {
+     "see": "Always bets the middle.",
+     "means": "This is common, and right for an even ruler.",
+     "next": "Do two different ones in a row and compare the marks."
+    },
+    {
+     "see": "Slides quickly, and it drops.",
+     "means": "Slow is the whole trick.",
+     "next": "Say, \"As slowly as a snail.\""
+    }
+   ],
+   "safety": "Stay low above the table, with everything taped on. Small pieces are a choking risk for a child under 3 or one who mouths things."
+  }
+ },
+ "lines": {
+  "sbl": "Does it tip less easily now, or more easily? Tap one. Then tap the check mark.",
+  "sbl.l": "The weight went down, or the feet went apart.",
+  "sbl.m": "The weight went up, or the feet came closer.",
+  "sbw.cab": "What moved? Tap one. Then tap the check mark.",
+  "sbw.cab.why": "The heavy drawers carry the weight forward until it is no longer above the feet.",
+  "sbw.ham": "Where is the finger? Tap one. Then tap the check mark.",
+  "sbw.ham.why": "A short heavy side balances a long light side.",
+  "sbw.steel": "What is true? Tap one. Then tap the check mark.",
+  "sbw.steel.why": "It did not break. It tipped, since its foot is so narrow.",
+  "sbw.heavy": "Which one tips sooner when it leans? Tap one. Then tap the check mark.",
+  "sbw.heavy.why": "The high weight passes the edge sooner. Being heavy does not help.",
+  "sbw.lean": "What does it do? Tap one. Then tap the check mark.",
+  "sbw.lean.why": "As long as the point is above the area, the weight pulls it back.",
+  "sbw.bus": "Why are the bags put upstairs? Tap one. Then tap the check mark.",
+  "sbw.bus.why": "If it does not tip with its weight up high, it will not tip with the weight low.",
+  "sbw.one": "What does your body do without being told? Tap one. Then tap the check mark.",
+  "sbw.one.why": "The balance point must now be above one foot only.",
+  "sbw.shelf": "What should happen now? Tap one. Then tap the check mark.",
+  "sbw.shelf.why": "A full shelf that falls can kill. Keep away until a grown-up has fastened it, and never climb it.",
+  "sbw.bag": "Which way does your body lean? Tap one. Then tap the check mark.",
+  "sbw.bag.why": "You bring the balance point of you and the bag back above your feet.",
+  "sbw.ring": "Where is its balance point? Tap one. Then tap the check mark.",
+  "sbw.ring.why": "It is a point in space, the middle of the weight. There need not be any stuff there.",
+  "sbl.drw": "The heavy drawers moved the weight forward, past the front feet."
+ }
+}

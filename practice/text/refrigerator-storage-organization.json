@@ -1,0 +1,136 @@
+{
+ "title": "Keeping the refrigerator in order",
+ "intro": "Your child is learning where food goes in the refrigerator, how cold it should be, and which food has to be used first.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and point to each part."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "door-is-handy": {
+   "means": "The door is handy, and many doors even have egg cups.",
+   "next": "Ask, \"What happens to the door twenty times a day?\""
+  },
+  "hides-it-inside": {
+   "means": "Inside may seem safest for everything to your child.",
+   "next": "Say, \"It keeps well anyhow. The cold places are for food that spoils.\""
+  },
+  "forgets-the-drawer": {
+   "means": "Shelves are what one sees, so your child may forget the drawer.",
+   "next": "Ask, \"Which food goes limp when it dries out?\""
+  },
+  "drawer-for-all": {
+   "means": "Your child may think that cut or cooked food still counts as a vegetable.",
+   "next": "Say, \"Ready food goes on a shelf, where one sees it.\""
+  },
+  "trusts-the-nose": {
+   "means": "Spoiled food often smells, and unsafe food often does not. Your child may trust smell or looks.",
+   "next": "Say, \"The day on the lid decides.\""
+  },
+  "cold-kills-germs": {
+   "means": "Cold food feels clean, so your child may think cold kills germs.",
+   "next": "Say, \"The cold only slows them.\""
+  },
+  "fuller-is-better": {
+   "means": "A full refrigerator looks good to your child.",
+   "next": "Ask, \"How does the cold air get there?\""
+  },
+  "meat-anywhere": {
+   "means": "The pack is wrapped, so your child may think it can go anywhere.",
+   "next": "Ask, \"Where does it go if the pack leaks?\""
+  }
+ },
+ "tasks": {
+  "where-does-it-go": {
+   "title": "Where does it go?",
+   "about": "This checks whether your child can find the right place for food."
+  },
+  "the-last-day": {
+   "title": "The last day",
+   "about": "This checks whether your child can work out the last day."
+  },
+  "what-is-the-reason": {
+   "title": "What is the reason?",
+   "about": "This checks whether your child can give the reason behind a rule."
+  },
+  "who-goes-first": {
+   "title": "Who goes first?",
+   "materials": "Paper slips and a pencil. A sheet with the times: cooked food and soup 4 days, gravy 2 days, egg or tuna salad 4 days, hard cooked eggs 7 days.",
+   "setup": "Write one slip for each: {box}.",
+   "say": "Say, \"Today is {today}. The day after cooking counts as day 1.\" Your child writes the last day on each slip and lays them in a row. Ask, \"Who is eaten first? Who is out?\" Answer: {ans}. Ask, \"How would you stand them on the shelf?\"",
+   "watch": [
+    {
+     "see": "Counts from the day after and finds the one that is out.",
+     "means": "Your child reads the times as limits.",
+     "next": "Ask, \"What could be frozen in time?\""
+    },
+    {
+     "see": "Counts the cooking day as day 1.",
+     "means": "This is very common, and it errs on the safe side.",
+     "next": "Count together on a week drawn on paper."
+    },
+    {
+     "see": "Puts the favorite food first.",
+     "means": "That is how it goes at home.",
+     "next": "Ask, \"And which one ends in the bin then?\""
+    }
+   ],
+   "safety": "This is paper only. Nobody tastes old food to test it. Pencils and pens point down when walking about."
+  },
+  "a-look-inside": {
+   "title": "A look inside",
+   "materials": "Your refrigerator. Paper, a pencil and tape for labels. A refrigerator thermometer, if there is one.",
+   "setup": "Your child sits at the table and draws the shelves, the drawer and the door. You stand at the refrigerator.",
+   "say": "Open the door for a moment and name what stands where. Your child writes it into the drawing. Shut the door. The question: {q} Think of: {tip}. Your child says what should move, and you move it. Then write labels with the day for all leftovers. Ask, \"Which rule was the hardest to keep, and why?\"",
+   "watch": [
+    {
+     "see": "Gives a reason for each move.",
+     "means": "Your child knows the why and not only the place.",
+     "next": "Ask, \"What would you do in a tiny refrigerator?\""
+    },
+    {
+     "see": "Wants everything to look neat, by color or size.",
+     "means": "Neat helps to find things.",
+     "next": "Ask, \"And what is old? Can I see it?\""
+    },
+    {
+     "see": "Wants to reach for the meat.",
+     "means": "These are helping hands.",
+     "next": "Say, \"That one is mine. Then I wash my hands.\""
+    }
+   ],
+   "safety": "You move raw meat, poultry and fish, glass jars and heavy things, and you wash your hands after. Nobody climbs on the shelves or into any refrigerator, also not an old one: the door can shut, and there is no air inside. You put old food into the bin, unopened. Check for allergies before tasting anything."
+  }
+ },
+ "lines": {
+  "rpl": "Where is a good place for it? Tap one. Then tap the check mark.",
+  "rpl.d": "It keeps well, so the warmest place is good enough.",
+  "rpl.s": "It spoils soon and needs steady cold.",
+  "rpl.v": "The drawer keeps the air moist, so it stays crisp longer.",
+  "rld": "The day after counts as day 1. Which is the last day? Tap one. Then tap the check mark.",
+  "rld.why": "Count on from the next day. The times come from a chart of the United States food agency.",
+  "rwy.drip": "What can go wrong? Tap one. Then tap the check mark.",
+  "rwy.drip.why": "The salad is not cooked any more, so the germs would be eaten. The lowest shelf is the place for raw meat.",
+  "rwy.smell": "What now? Tap one. Then tap the check mark.",
+  "rwy.smell.why": "Germs that make people ill often have no smell. Three to four days was the limit.",
+  "rwy.cold": "What did the cold do to the germs? Tap one. Then tap the check mark.",
+  "rwy.cold.why": "They still grow, only slowly. That is why cold food has a last day too.",
+  "rwy.egg": "Where do the eggs go? Tap one. Then tap the check mark.",
+  "rwy.egg.why": "The door warms up each time it opens. Inside it stays colder.",
+  "rwy.full": "What helps? Tap one. Then tap the check mark.",
+  "rwy.full.why": "Cold comes with moving air. The goal is 40°F or colder, and a grown-up sets it.",
+  "rwy.milk": "Which one stands in front? Tap one. Then tap the check mark.",
+  "rwy.milk.why": "What must go first stands in front, so that a hand takes it first.",
+  "rwy.out": "What now? Tap one. Then tap the check mark.",
+  "rwy.out.why": "Two hours is the limit. Cold cannot undo what has grown.",
+  "rwy.feel": "How do you know that it is cold enough? Tap one. Then tap the check mark.",
+  "rwy.feel.why": "A hand cannot tell 38 from 45.",
+  "rwy.open": "What happens inside? Tap one. Then tap the check mark.",
+  "rwy.open.why": "Warm air flows in, so think first and then open.",
+  "rwy.label": "What now? Tap one. Then tap the check mark.",
+  "rwy.label.why": "Without a day nobody knows. Next time write it on the lid."
+ }
+}

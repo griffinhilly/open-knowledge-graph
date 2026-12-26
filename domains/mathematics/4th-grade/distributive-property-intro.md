@@ -17,7 +17,7 @@ status: validated
 # Introduction to the Distributive Property
 
 ## Core Idea
-The distributive property says that multiplying a sum by a number gives the same result as multiplying each addend separately and then adding: a × (b + c) = a × b + a × c. For example, 7 × 14 = 7 × 10 + 7 × 4 = 70 + 28 = 98. This is not just an abstract rule -- it is the logical engine behind the multi-digit multiplication algorithm and area models. Students who internalize this property can break apart "hard" multiplication facts into easier ones, building both mental math power and algebraic readiness.
+The distributive property says that you can multiply a sum all at once, or multiply each part and then add: a × (b + c) = a × b + a × c. For example, 7 × 14 = 7 × 10 + 7 × 4 = 70 + 28 = 98. It is the reason the written method for multiplying bigger numbers and area models work. You can use it to break a hard fact into easier ones, which helps with mental math and gets you ready for algebra.
 
 ## How It's Best Learned
 Use blunt scissors, sitting down. Thin paper strips are a choking risk for a child under 3 or one who mouths things.

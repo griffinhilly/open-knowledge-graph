@@ -1,0 +1,116 @@
+{
+ "title": "Typing a web address",
+ "intro": "Your child is learning that a web address must be exact, to read it back before pressing Enter, and what to do when a strange page opens.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and point to each part."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "nearly-is-enough": {
+   "means": "In talk a small slip does not matter, so your child may think it does not matter here.",
+   "next": "Say, \"One wrong number, and the phone rings at somebody else’s house.\""
+  },
+  "browser-will-mend-it": {
+   "means": "The browser often finishes words, so your child may trust it to put things right.",
+   "next": "Say, \"It cannot know whom you meant.\""
+  },
+  "ending-proves-it": {
+   "means": "An ending or a known name somewhere in the address looks right at first glance.",
+   "next": "Cover all but the part before the first slash and ask, \"Whose is it?\""
+  },
+  "stays-and-looks": {
+   "means": "Your child may stay on a strange page because it is curious.",
+   "next": "Say, \"Close it and tell me.\""
+  },
+  "mixes-search-and-address": {
+   "means": "Searching and typing an address both happen in the same bar.",
+   "next": "Ask, \"Is there a dot in it, and no space?\""
+  }
+ },
+ "tasks": {
+  "write-what-you-hear": {
+   "title": "Write what you hear",
+   "about": "This checks whether your child can write a spoken address."
+  },
+  "before-and-after-enter": {
+   "title": "Before and after Enter",
+   "about": "This checks whether your child can find slips and knows what to do then."
+  },
+  "over-the-telephone": {
+   "title": "Over the telephone",
+   "materials": "Two sheets of paper and two pencils.",
+   "setup": "Sit back to back, like on the telephone. Your child gets a slip with {a} on it. You get a slip with {b} on it.",
+   "say": "Ask your child to read the address out so that you can write it, with no showing. You write only what you hear, and you do not guess kindly. Compare letter by letter, then change roles. Ask, \"Which signs need a name?\" Dot, slash, dash; no space. Ask, \"Which words sound alike and must be spelled?\"",
+   "watch": [
+    {
+     "see": "Says dot, slash and dash, and spells hard words.",
+     "means": "Your child knows that each sign counts.",
+     "next": "Ask, \"How would you say it to somebody who has never seen a slash?\""
+    },
+    {
+     "see": "Says \"example org owls\".",
+     "means": "The signs may feel like decoration.",
+     "next": "Write just that, show it and ask, \"Would it work?\""
+    },
+    {
+     "see": "Mixes up slash and backslash.",
+     "means": "They look alike.",
+     "next": "Say, \"In web addresses the slash leans forward: /\""
+    }
+   ],
+   "safety": "Work on paper, and open nothing. Use made-up examples only: no real names, addresses, passwords, accounts or card numbers."
+  },
+  "read-it-back": {
+   "title": "Read it back",
+   "materials": "Paper and a pencil. If you like, a keyboard with a plain writing program that you have opened. No browser is needed.",
+   "setup": "Write {right} large on a sheet. Below it write {wrong} in small letters.",
+   "say": "Ask your child to find the one that is the same and to show where the others differ. Answer: {ans}. Then your child types or writes the address, takes the hands away, and reads it back sign by sign with a finger. Ask, \"What would you do if you had pressed Enter too soon and a strange page came?\"",
+   "watch": [
+    {
+     "see": "Reads sign by sign, also dot and slash.",
+     "means": "Your child has the habit that helps.",
+     "next": "Ask, \"Where do slips hide best?\" In the middle of a word."
+    },
+    {
+     "see": "Reads whole words and misses the slip.",
+     "means": "That is how good readers read.",
+     "next": "Go from the end to the start, letter by letter."
+    },
+    {
+     "see": "Says \"nearly right\".",
+     "means": "In talk that is enough.",
+     "next": "Say, \"One wrong number on a phone rings somewhere else.\""
+    }
+   ],
+   "safety": "Use made-up addresses, and open nothing. No real address is typed on this card. At another time, a real one is typed only when you have chosen it, and you sit beside your child and stay. Nobody types names, passwords or card numbers. On a strange page, your child types nothing, closes it and tells you. Nobody is in trouble."
+  }
+ },
+ "lines": {
+  "uwr": "Which address is that? Tap one. Then tap the check mark.",
+  "uwr.why": "Go piece by piece. A dot is a point, a slash is a slanted line, and a dash is a short line. There are no spaces.",
+  "ube.slip": "What comes next? Tap one. Then tap the check mark.",
+  "ube.slip.why": "Two letters changed places. That is another address, and it may belong to anybody.",
+  "ube.odd": "What do you do? Tap one. Then tap the check mark.",
+  "ube.odd.why": "Some people buy addresses with common slips. You did nothing bad.",
+  "ube.why": "What may they hope for? Tap one. Then tap the check mark.",
+  "ube.why.why": "Some want to show ads and some want passwords, so read before Enter.",
+  "ube.who": "Whose site is it? Tap one. Then tap the check mark.",
+  "ube.who.why": "Look right before the first single slash, at the name and its ending.",
+  "ube.trick": "Is it the site you know? Tap one. Then tap the check mark.",
+  "ube.trick.why": "What counts is the end of the name, just before the slash. Do not open it. Show a grown-up.",
+  "ube.org": "What does that tell you about the site? Tap one. Then tap the check mark.",
+  "ube.org.why": "Some endings are guarded, but .com and .org are for sale to nearly all.",
+  "ube.words": "What does the browser do? Tap one. Then tap the check mark.",
+  "ube.words.why": "Words with spaces are no address. You get a list to choose from.",
+  "ube.help": "What do you do? Tap one. Then tap the check mark.",
+  "ube.help.why": "The browser guesses from what was typed before. It may be another page.",
+  "ube.www": "What do you type? Tap one. Then tap the check mark.",
+  "ube.www.why": "Many addresses work with and without www, and some do not. So copy it as it is.",
+  "ube.where": "Where might it be? Tap one. Then tap the check mark.",
+  "ube.where.why": "Some browsers put it below. Often it shows when you scroll."
+ }
+}

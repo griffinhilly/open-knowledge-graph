@@ -24,7 +24,7 @@ status: validated
 # Reading Fluency Basics
 
 ## Core Idea
-Reading fluency is the ability to read with appropriate speed, accuracy, and expression. A fluent reader recognizes words automatically, doesn't laboriously decode every word, and can maintain comprehension while reading. Fluency grows with reading aloud with help, reading some texts several times and reading many different texts. These are texts the child can read with a little help. Fluency is not speed for its own sake — it's the smooth, effortless reading that allows comprehension to flourish.
+Reading fluency means reading at a good speed, with few mistakes and with expression. You know words at a glance instead of working hard to sound out each one, and you can still understand what you read. Fluency grows when you read aloud with help, read some texts several times, and read many different texts that you can manage with a little help. The goal is not speed for its own sake but smooth, easy reading that lets you understand.
 
 ## How It's Best Learned
 Choose a short text of 50 to 150 words in which your child can read nearly all the words. With your help it may be a little harder. Look for hard words first and read those alone.

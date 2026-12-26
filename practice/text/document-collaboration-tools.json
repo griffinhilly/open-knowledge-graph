@@ -1,0 +1,119 @@
+{
+ "title": "Writing together in one shared text",
+ "intro": "Your child is learning how many people can write one text: who may look, comment or edit, and what can be brought back or copied.",
+ "errors": {
+  "gives-too-much": {
+   "means": "A bigger right is simple and feels friendly, so your child may give more than is needed.",
+   "next": "Ask, \"What is the worst slip that could happen with it?\""
+  },
+  "gives-too-little": {
+   "means": "Careful is good, but with too small a right the work stops.",
+   "next": "Ask, \"How can they do the job now?\""
+  },
+  "view-means-safe": {
+   "means": "The copy button is gone, so your child may think that looking leaves no copy.",
+   "next": "Ask, \"Could they take a photo of the screen?\""
+  },
+  "nothing-is-lost": {
+   "means": "Undo works so often that your child may think everything can be brought back.",
+   "next": "Ask, \"Who can see the history? What if the whole text is deleted?\""
+  },
+  "all-is-lost": {
+   "means": "On paper an erased part is gone, so your child may expect that here.",
+   "next": "Ask, \"What did it look like yesterday?\""
+  },
+  "sends-copies": {
+   "means": "Sending a copy to each one is known from mail.",
+   "next": "Ask, \"Three copies come back with changes. Which is the right one?\""
+  }
+ },
+ "tasks": {
+  "the-smallest-right": {
+   "title": "The smallest right",
+   "about": "This checks whether your child can choose the smallest right that fits."
+  },
+  "copies-and-history": {
+   "title": "Copies and history",
+   "about": "This checks whether your child can explain versions, copies and history."
+  },
+  "one-sheet-two-pens": {
+   "title": "One sheet, two pencils",
+   "materials": "One sheet of paper, two pencils of different colors and sticky notes in two colors.",
+   "setup": "Write a short draft: {t}. Here is the catch: {twist}. Notes of one color are questions, and those of the other are suggestions.",
+   "say": "Say, \"Do not touch my words. Put notes beside them, one thing on each.\" Then take each note. Accept it and change the text, or refuse it and say why. Then change roles: your child writes, and you put the notes. Ask, \"Which note helped most? What was in it?\"",
+   "watch": [
+    {
+     "see": "Names the place, the trouble and an idea.",
+     "means": "This is a comment one can use.",
+     "next": "Ask, \"How would you say it to somebody who is proud of it?\""
+    },
+    {
+     "see": "Writes straight into your text.",
+     "means": "This is quick, and meant well.",
+     "next": "Say, \"Oh, where is my sentence? Put it on a note.\""
+    },
+    {
+     "see": "Is cross when a suggestion is refused.",
+     "means": "It was a good idea, after all.",
+     "next": "Say, \"The author decides. Ask me for my reason.\""
+    },
+    {
+     "see": "Writes only \"good\".",
+     "means": "This is kind, but it does not help.",
+     "next": "Ask, \"Which line exactly, and what does it do?\""
+    }
+   ],
+   "safety": "This is paper only, and no account is needed. Pencils and pens point down when walking about."
+  },
+  "versions-in-envelopes": {
+   "title": "Versions in envelopes",
+   "materials": "Paper and a pencil. Four envelopes or folded sheets, numbered 1 to 4.",
+   "setup": "Together you write {t}.",
+   "say": "After each change your child copies the text quickly and puts the copy into the next envelope. That is the history. At version 3 you leave out {loss}, and add something good at the end. Make one more small change for version 4. Say, \"Oh no, something is missing. How do we get it back and lose nothing new?\" Answer: take the missing part out of version 2 and put it into version 4. Going back to 2 would lose the new end. Ask, \"What if somebody throws all the envelopes away? What if I may only look at the sheet, not into the envelopes?\"",
+   "watch": [
+    {
+     "see": "Fetches only the missing part.",
+     "means": "Your child has seen that going back costs something.",
+     "next": "Ask, \"How did you find the right envelope?\""
+    },
+    {
+     "see": "Goes back to version 2.",
+     "means": "This is simple and natural.",
+     "next": "Ask, \"What is gone now that was good?\""
+    },
+    {
+     "see": "Asks why one does not copy after each letter.",
+     "means": "This is a clever question.",
+     "next": "Say, \"The tools save often, but they may join small steps together.\""
+    }
+   ],
+   "safety": "This is paper only, and no account is needed. Pencils and pens point down when walking about."
+  }
+ },
+ "lines": {
+  "dcr": "Which right is enough? Tap one. Then tap the check mark.",
+  "dcr.v": "They only need to read it.",
+  "dcr.c": "They say what they think, and the words stay as they are.",
+  "dcr.e": "They write in the text itself.",
+  "dch.three": "What is the trouble now? Tap one. Then tap the check mark.",
+  "dch.three.why": "Somebody must put them together by hand. One shared text saves that.",
+  "dch.lost": "What helps? Tap one. Then tap the check mark.",
+  "dch.lost.why": "Stop typing, tell the others and look for the version before the slip.",
+  "dch.photo": "Can the plan still get out? Tap one. Then tap the check mark.",
+  "dch.photo.why": "What somebody can see, they can copy. So secrets are not shared at all.",
+  "dch.who": "What happens? Tap one. Then tap the check mark.",
+  "dch.who.why": "In some tools only people who may edit can open it. He can ask one of them.",
+  "dch.gone": "Does the history help? Tap one. Then tap the check mark.",
+  "dch.gone.why": "The history lives in the text. For important things, keep a copy.",
+  "dch.sug": "What is the fairest way? Tap one. Then tap the check mark.",
+  "dch.sug.why": "A suggestion shows both, the old and the new, and the author decides.",
+  "dch.same": "What is a good rule? Tap one. Then tap the check mark.",
+  "dch.same.why": "The tool puts both into one text, but the sentence may turn into a muddle.",
+  "dch.old": "What must you look at? Tap one. Then tap the check mark.",
+  "dch.old.why": "Going back can take away newer work. Copy the lost part out instead.",
+  "dch.link": "Who can change the text now? Tap one. Then tap the check mark.",
+  "dch.link.why": "A link is like a door that stands open. A grown-up can limit it to names.",
+  "dch.how": "What would help the author? Tap one. Then tap the check mark.",
+  "dch.how.why": "A good comment names the place, the trouble and an idea."
+ }
+}

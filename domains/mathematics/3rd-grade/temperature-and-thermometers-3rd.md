@@ -16,7 +16,7 @@ status: validated
 # Temperature and Using Thermometers
 
 ## Core Idea
-Temperature measures how hot or cold something is. Thermometers show temperature in degrees Fahrenheit or Celsius. Water freezes at 32°F (0°C) and boils at 212°F (100°C). Students learn to read and interpret temperature scales.
+Temperature is how hot or cold something is. A thermometer shows it in degrees Fahrenheit or Celsius. Water freezes at 32°F (0°C) and boils at 212°F (100°C). You can learn to read the scale and tell what the number means.
 
 ## How It's Best Learned
 1. Use a room or outdoor thermometer without silver liquid, not one for fever. Glass with silver liquid may hold mercury. If it breaks, everyone and all pets leave the room at once, and nobody walks through the drops. No child helps to clean, and no vacuum or broom is used. Tell a grown-up, who calls Poison Help, 1-800-222-1222.

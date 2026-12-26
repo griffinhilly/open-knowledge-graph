@@ -1,0 +1,525 @@
+{
+ "topic": "stability-and-balance",
+ "understand": {
+  "rule": "a thing stands as long as its balance point is above the area between its feet; past the edge it tips",
+  "low": "weight low down: it can lean farther before it tips",
+  "wide": "feet farther apart: it can lean farther",
+  "find": "the balance point sits nearer to the heavy end, not always in the middle",
+  "strong": "strong and stable are two things: a strong pole tips, a stable heap may be weak",
+  "heavy": "heavy alone does not help: heavy at the top makes it worse",
+  "home": "tall shelves and drawers are fastened to the wall by a grown-up; nobody climbs them"
+ },
+ "can": {
+  "change": {
+   "claim": "recognize",
+   "does": "tells what a change does to the balance"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains tipping with balance point and feet"
+  },
+  "tilt": {
+   "claim": "produce",
+   "does": "measures how far a box leans before it tips"
+  },
+  "point": {
+   "claim": "explain",
+   "does": "finds the balance point of an uneven thing"
+  }
+ },
+ "errors": {
+  "heavy-is-stable": {
+   "looks": "thinks heavy things cannot tip",
+   "suggests": "they are hard to push along",
+   "next": "ask: where is the weight, high or low?"
+  },
+  "high-is-fine": {
+   "looks": "misses that weight went up high",
+   "suggests": "it is the same weight as before",
+   "next": "draw a dot where the weight is"
+  },
+  "narrow-is-fine": {
+   "looks": "misses that the feet came closer",
+   "suggests": "the top draws the eye",
+   "next": "draw the area between the feet"
+  },
+  "good-change-missed": {
+   "looks": "takes a helpful change for a harmful one",
+   "suggests": "more stuff looks like more risk",
+   "next": "ask: did the weight go down? did the feet go apart?"
+  },
+  "always-in-the-middle": {
+   "looks": "puts the balance point in the middle of the length",
+   "suggests": "true for a ruler; common at school age",
+   "next": "ask: which end is heavier?"
+  },
+  "strong-is-stable": {
+   "looks": "mixes up breaking and tipping",
+   "suggests": "both end on the floor",
+   "next": "ask: is it in pieces, or only lying down?"
+  }
+ },
+ "lines": {
+  "sbl": "does it tip less easily now, or more easily?",
+  "sbl.l": "the weight went down, or the feet went apart",
+  "sbl.m": "the weight went up, or the feet came closer",
+  "sbw.cab": "what moved?",
+  "sbw.cab.why": "the heavy drawers carry the weight forward until it is no longer above the feet",
+  "sbw.ham": "where is the finger?",
+  "sbw.ham.why": "a short heavy side balances a long light side",
+  "sbw.steel": "what is true?",
+  "sbw.steel.why": "it did not break; it tipped, since its foot is so narrow",
+  "sbw.heavy": "which one tips sooner when it leans?",
+  "sbw.heavy.why": "the high weight passes the edge sooner; that it is heavy does not help",
+  "sbw.lean": "what does it do?",
+  "sbw.lean.why": "as long as the point is above the area, the weight pulls it back",
+  "sbw.bus": "why are the bags put upstairs?",
+  "sbw.bus.why": "if it does not tip with its weight up high, it will not tip with the weight low",
+  "sbw.one": "what does your body do without being told?",
+  "sbw.one.why": "the balance point must now be above one foot only",
+  "sbw.shelf": "what should happen now?",
+  "sbw.shelf.why": "a full shelf that falls can kill; keep away until a grown-up has fastened it, and never climb it",
+  "sbw.bag": "which way does your body lean?",
+  "sbw.bag.why": "you bring the balance point of you and the bag back above your feet",
+  "sbw.ring": "where is its balance point?",
+  "sbw.ring.why": "it is a point in space, the middle of the weight; there need not be any stuff there",
+  "sbl.drw": "the heavy drawers moved the weight forward, past the front feet"
+ },
+ "tasks": [
+  {
+   "id": "safer-or-sooner",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "sbl",
+    "groups": {
+     "l": "less easily",
+     "m": "more easily"
+    },
+    "items": [
+     {
+      "t": "Sand is filled into the foot of a lamp",
+      "g": "l",
+      "e": {
+       "m": "good-change-missed"
+      }
+     },
+     {
+      "t": "The heavy books go to the bottom shelf",
+      "g": "l",
+      "e": {
+       "m": "good-change-missed"
+      }
+     },
+     {
+      "t": "The wheels of a toy bus are set farther apart",
+      "g": "l",
+      "e": {
+       "m": "good-change-missed"
+      }
+     },
+     {
+      "t": "The legs of a camera stand are spread out",
+      "g": "l",
+      "e": {
+       "m": "good-change-missed"
+      }
+     },
+     {
+      "t": "The top block of a tower is taken away",
+      "g": "l",
+      "e": {
+       "m": "good-change-missed"
+      }
+     },
+     {
+      "t": "A vase gets a wide, heavy plate as its foot",
+      "g": "l",
+      "e": {
+       "m": "good-change-missed"
+      }
+     },
+     {
+      "t": "The dancer goes down onto bent knees",
+      "g": "l",
+      "e": {
+       "m": "good-change-missed"
+      }
+     },
+     {
+      "t": "The boat’s load is moved down below",
+      "g": "l",
+      "e": {
+       "m": "good-change-missed"
+      }
+     },
+     {
+      "t": "A tall box is laid on its long side",
+      "g": "l",
+      "e": {
+       "m": "good-change-missed"
+      }
+     },
+     {
+      "t": "The flower pot gets some stones at the bottom",
+      "g": "l",
+      "e": {
+       "m": "good-change-missed"
+      }
+     },
+     {
+      "t": "The heavy books go to the top shelf",
+      "g": "m",
+      "e": {
+       "l": "high-is-fine"
+      }
+     },
+     {
+      "t": "The legs of a camera stand are pushed together",
+      "g": "m",
+      "e": {
+       "l": "narrow-is-fine"
+      }
+     },
+     {
+      "t": "The tower gets one more block",
+      "g": "m",
+      "e": {
+       "l": "high-is-fine"
+      }
+     },
+     {
+      "t": "The surfer puts both feet close together",
+      "g": "m",
+      "e": {
+       "l": "narrow-is-fine"
+      }
+     },
+     {
+      "t": "A heavy hat goes on a paper doll that stands",
+      "g": "m",
+      "e": {
+       "l": "high-is-fine"
+      }
+     },
+     {
+      "t": "All passengers climb to the upper deck",
+      "g": "m",
+      "e": {
+       "l": "high-is-fine"
+      }
+     },
+     {
+      "t": "A flat box is stood on its short end",
+      "g": "m",
+      "e": {
+       "l": "narrow-is-fine"
+      }
+     },
+     {
+      "t": "Bags are tied on the roof of a car",
+      "g": "m",
+      "e": {
+       "l": "high-is-fine"
+      }
+     },
+     {
+      "t": "A cone is turned with its point down",
+      "g": "m",
+      "e": {
+       "l": "narrow-is-fine"
+      }
+     },
+     {
+      "t": "Two heavy drawers at the top are pulled out",
+      "g": "m",
+      "e": {
+       "l": "high-is-fine"
+      },
+      "w": "drw"
+     },
+     {
+      "t": "The heaviest box goes under the light ones",
+      "g": "l",
+      "e": {
+       "m": "good-change-missed"
+      }
+     },
+     {
+      "t": "The skater bends low, feet apart",
+      "g": "l",
+      "e": {
+       "m": "good-change-missed"
+      }
+     },
+     {
+      "t": "The tall mast of a toy boat is taken off",
+      "g": "l",
+      "e": {
+       "m": "good-change-missed"
+      }
+     },
+     {
+      "t": "The foot of a lamp is made wider",
+      "g": "l",
+      "e": {
+       "m": "good-change-missed"
+      }
+     },
+     {
+      "t": "A pile of plates becomes two low piles",
+      "g": "l",
+      "e": {
+       "m": "good-change-missed"
+      }
+     },
+     {
+      "t": "The lightest box goes under the heavy ones",
+      "g": "m",
+      "e": {
+       "l": "high-is-fine"
+      }
+     },
+     {
+      "t": "The legs of a stool are set closer together",
+      "g": "m",
+      "e": {
+       "l": "high-is-fine"
+      }
+     },
+     {
+      "t": "The sand is poured out of the lamp’s foot",
+      "g": "m",
+      "e": {
+       "l": "high-is-fine"
+      }
+     },
+     {
+      "t": "Everybody in the small boat stands up",
+      "g": "m",
+      "e": {
+       "l": "high-is-fine"
+      }
+     },
+     {
+      "t": "The load on a cart is piled twice as high",
+      "g": "m",
+      "e": {
+       "l": "high-is-fine"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "why-did-it-tip",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "sbw",
+    "items": [
+     {
+      "id": "cab",
+      "show": "A file cabinet stands well. Somebody pulls out all the top drawers, and it falls forward.",
+      "a": "Its balance point, past its front edge",
+      "no": {
+       "Its floor area, it became smaller": "narrow-is-fine",
+       "Nothing, it was simply too weak to stand": "strong-is-stable"
+      }
+     },
+     {
+      "id": "ham",
+      "show": "A hammer lies across one finger and balances.",
+      "a": "Near the head, where the weight is",
+      "no": {
+       "Exactly in the middle": "always-in-the-middle",
+       "At the end of the handle": "always-in-the-middle"
+      }
+     },
+     {
+      "id": "steel",
+      "show": "A thin steel pole stands on its end. A light push, and it lies on the floor, whole.",
+      "a": "It is strong but not stable",
+      "no": {
+       "It is stable but not strong": "strong-is-stable",
+       "It is too light to be strong": "heavy-is-stable"
+      }
+     },
+     {
+      "id": "heavy",
+      "show": "Box A weighs 5 pounds, the weight at the bottom. Box B is as big and weighs 20, all at the top.",
+      "a": "Box B, with its weight high up",
+      "no": {
+       "Box A, since it is so much lighter": "heavy-is-stable",
+       "Both at the same lean": "heavy-is-stable"
+      }
+     },
+     {
+      "id": "lean",
+      "show": "A box leans a little. Its balance point is still above its floor area. You let go.",
+      "a": "It falls back and stands on its foot",
+      "no": {
+       "It falls over": "high-is-fine",
+       "It stays leaning as it was": "strong-is-stable"
+      }
+     },
+     {
+      "id": "bus",
+      "show": "A test: a bus leans on a slanted plate. Sandbags on the upper seats stand for people.",
+      "a": "High weight is the hardest test",
+      "no": {
+       "The bags are in the way downstairs": "high-is-fine",
+       "A heavier bus stands better": "heavy-is-stable"
+      }
+     },
+     {
+      "id": "one",
+      "show": "You stand on both feet. Then you lift one foot.",
+      "a": "It leans over the other foot",
+      "no": {
+       "It stays just where it was before": "narrow-is-fine",
+       "It gets lighter on one side": "heavy-is-stable"
+      }
+     },
+     {
+      "id": "shelf",
+      "show": "A tall shelf at home wobbles. It is full of books.",
+      "a": "A grown-up fastens it to the wall",
+      "no": {
+       "The heaviest books go to the top shelf": "high-is-fine",
+       "Nothing, the books are heavy enough": "heavy-is-stable"
+      }
+     },
+     {
+      "id": "bag",
+      "show": "You carry a heavy bag in your right hand.",
+      "a": "To the left",
+      "no": {
+       "To the right, where the bag is": "always-in-the-middle",
+       "Not at all, it stays upright": "narrow-is-fine"
+      }
+     },
+     {
+      "id": "ring",
+      "show": "A doughnut lies on a plate.",
+      "a": "In the hole, where there is no dough",
+      "no": {
+       "In the thickest dough": "always-in-the-middle",
+       "It has none": "always-in-the-middle"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "how-far-can-it-lean",
+   "can": "tilt",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "at the bottom",
+      "b": "at the top",
+      "r": "low weight leans farther before it tips"
+     },
+     {
+      "a": "at the bottom, on the uphill side",
+      "b": "at the bottom, on the downhill side",
+      "r": "with the weight uphill it leans farther"
+     }
+    ]
+   },
+   "materials": "an empty cereal box, taped shut | an eraser or a small pack of paper as the weight, tape | a stiff board or a large flat book | a ruler",
+   "setup": "the box stands on the board, on the table | tape a pencil across the board just below the box, so that it cannot slide",
+   "ask": "tape the weight to the box: {a} | your child writes a bet | you lift one end of the board slowly, your child measures how high the end is when the box tips | now the weight goes {b}; the same again | usual result: {r} | three times each | ask: where did you see that a real thing has its weight low?",
+   "watch": [
+    {
+     "see": "says that the weight passes over the edge",
+     "means": "has the rule",
+     "next": "draw the box as it leans, with a dot for the weight and a line straight down"
+    },
+    {
+     "see": "the box slides and does not tip",
+     "means": "too smooth",
+     "next": "make the stop a little higher"
+    },
+    {
+     "see": "the numbers differ each time",
+     "means": "small bumps do that",
+     "next": "take the middle one of three"
+    }
+   ],
+   "safety": "light box on the table only; fingers away from under the board | nobody tips real furniture: tall furniture can tip and kill: a grown-up fastens it to the wall; nobody climbs on shelves, drawers or cabinets"
+  },
+  {
+   "id": "two-fingers-meet",
+   "can": "point",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "end": "nothing",
+      "r": "they meet in the middle"
+     },
+     {
+      "end": "one eraser taped to one end",
+      "r": "they meet nearer to the eraser"
+     },
+     {
+      "end": "two erasers at one end and one at the other",
+      "r": "nearer to the two"
+     }
+    ]
+   },
+   "materials": "a long ruler or a wooden spoon | erasers and tape",
+   "setup": "on the ruler: {end}",
+   "ask": "your child marks a bet: where will it balance? | then holds the ruler on two pointing fingers, one near each end, low above the table, and slides them slowly together | usual result: {r} | mark it; try it on one finger there | ask: why did one finger stop while the other one slid? | the one with more weight on it rubs more",
+   "watch": [
+    {
+     "see": "bets nearer to the heavy end",
+     "means": "thinks with weight, not with length",
+     "next": "ask: how far would it move with a second eraser?"
+    },
+    {
+     "see": "always bets the middle",
+     "means": "common up to about nine, and right for an even ruler",
+     "next": "do two different ones in a row and compare the marks"
+    },
+    {
+     "see": "slides quickly, and it drops",
+     "means": "slow is the whole trick",
+     "next": "say: as slowly as a snail"
+    }
+   ],
+   "safety": "low above the table; everything taped on | small pieces: choking risk for a child under 3 or one who mouths things"
+  }
+ ],
+ "left_out": {
+  "blocks and paper towers": "in what-makes-a-strong-structure",
+  "balancing with coins": "in levers"
+ },
+ "sources": [
+  "https://www.anchorit.gov/",
+  "https://en.wikipedia.org/wiki/Center_of_mass (summary only)"
+ ]
+}

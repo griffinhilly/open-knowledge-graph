@@ -25,7 +25,7 @@ status: validated
 # Place Value: Hundreds
 
 ## Core Idea
-Our base-ten number system has a hundreds place: 10 tens make 1 hundred. A three-digit number like 347 means 3 hundreds, 4 tens, and 7 ones — a total of 300 + 40 + 7. Understanding the hundreds place extends the pattern students already know from tens and ones: each place is ten times the value of the place to its right.
+Our base-ten number system has a hundreds place, because 10 tens make 1 hundred. The number 347 means 3 hundreds, 4 tens and 7 ones, which is 300 + 40 + 7. It is the same pattern you know from tens and ones: each place is worth ten times the place to its right.
 
 ## How It's Best Learned
 1. No blocks to buy: cut strips of ten squares and single squares from squared paper, or bundle toothpicks in tens, with some loose ones. Count by tens with strips: 80, 90, 100, 110. Lay ten strips side by side to make a square of a hundred.

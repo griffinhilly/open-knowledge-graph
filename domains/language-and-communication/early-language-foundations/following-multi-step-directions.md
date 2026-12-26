@@ -19,7 +19,7 @@ status: validated
 # Following Multi-Step Directions
 
 ## Core Idea
-Following multi-step directions requires listening comprehension, working memory, and sequencing skills. A child must attend to multiple instructions, remember the order, and execute them correctly. The progression starts with one-step directions ("Pick up your toys") and advances to multi-step directions ("Pick up your toys, put them in the box, and close the box"). Following directions is a practical skill essential for learning and functioning in classroom and home settings.
+To follow directions with several steps, you listen and understand, hold the steps in your mind, and do them in the right order. You might start with one step ("Pick up your toys") and move on to more ("Pick up your toys, put them in the box, and close the box"). This is a useful skill for learning and for doing things at school and at home.
 
 ## How It's Best Learned
 Use a real job, such as making a snack or getting ready to go out.

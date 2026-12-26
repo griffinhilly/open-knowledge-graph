@@ -22,7 +22,7 @@ status: validated
 # Collecting and Organizing Data
 
 ## Core Idea
-To analyze information, students first decide what to measure, collect the data (using surveys or observations), and organize it into categories. Tally marks, lists, and tables are useful organizational tools.
+When you want to study information, first decide what to measure. Then collect the data by asking people in a survey or by watching and noting what you see. Sort the data into categories, which you can do with tally marks, lists, and tables.
 
 ## How It's Best Learned
 1. Begin with something you can study alone. How does a dropped paper cup land most often?

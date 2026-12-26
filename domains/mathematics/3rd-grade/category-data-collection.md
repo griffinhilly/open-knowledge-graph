@@ -25,7 +25,7 @@ status: validated
 # Collecting and Displaying Categorical Data
 
 ## Core Idea
-Categorical data classifies objects into groups by a shared attribute (e.g., favorite color, type of pet). Students collect survey data, organize it in tally charts or frequency tables, and display it as bar graphs or picture graphs. They answer questions by reading and comparing categories in the data.
+Categorical data means things sorted into groups by something they share, such as favorite color or type of pet. You can collect answers in a survey, organize them in a tally chart or a frequency table, and show them as a bar graph or a picture graph. Then you read and compare the groups to answer questions.
 
 ## How It's Best Learned
 1. Think of a question that gets names, not amounts, such as "Which season do you like best?"

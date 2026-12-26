@@ -19,7 +19,7 @@ status: validated
 # Line Symmetry in Shapes
 
 ## Core Idea
-A shape has line symmetry if it can be folded in half along a line so both halves match exactly. A square has 4 lines of symmetry; a rectangle has 2. Students identify and draw lines of symmetry using folding and mirrors.
+A shape has line symmetry if you can fold it along a line and both halves match exactly. A square has 4 lines of symmetry, and a rectangle that is not a square has 2. You can find and draw these lines by folding paper or using a mirror.
 
 ## How It's Best Learned
 1. Get paper, a pencil and blunt scissors. Use the scissors sitting down.

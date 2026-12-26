@@ -26,7 +26,7 @@ status: validated
 # Liquid Volume (Liters)
 
 ## Core Idea
-Liquid volume measures the amount of liquid in a container, using liters (L) as the standard metric unit. A liter is roughly the size of a large water bottle. Students estimate and measure liquid volume using marked containers, solve word problems about liquid volume, and reason about whether given estimates are reasonable.
+Liquid volume is the amount of liquid in a container, and the standard metric unit for it is the liter (L). A liter is about as much as a large water bottle holds. You can estimate, measure with marked containers, solve word problems, and check whether an estimate makes sense.
 
 ## How It's Best Learned
 1. Work on a tray or at the sink, with cool or lukewarm water, plastic containers and a grown-up beside you.

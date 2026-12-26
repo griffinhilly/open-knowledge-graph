@@ -23,7 +23,7 @@ status: validated
 # Patterns and Sequences
 
 ## Core Idea
-A pattern is a regularity that allows prediction. Number patterns (sequences) follow a rule: in the sequence 3, 7, 11, 15, 19, the rule is "add 4." Students learn to identify the rule, extend the sequence, and find specific terms. They also work with shape patterns that grow according to a rule (each figure adds 3 tiles). Recognizing patterns is a core mathematical habit of mind and the foundation of algebraic thinking -- eventually, the rule "start at 3 and add 4" becomes the expression 4n - 1.
+A pattern is something regular that lets you tell what comes next. A number pattern (sequence) follows a rule: in 3, 7, 11, 15, 19, the rule is "add 4." You can find the rule, carry on the sequence, find a number far along it, and also work with shape patterns that grow by a rule, such as each shape adding 3 tiles. Spotting patterns is an important habit in math and the start of algebra, where "start at 3 and add 4" can be written as 4n - 1 (n is the place in the row).
 
 ## How It's Best Learned
 1. Write 3, 7, 11, 15. Say the rule with its start: start at 3, add 4 each time.

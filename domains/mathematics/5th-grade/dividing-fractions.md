@@ -24,7 +24,7 @@ status: validated
 # Dividing Fractions
 
 ## Core Idea
-Dividing by a fraction answers the question "how many groups of this fraction fit into that amount?" 3 / (1/4) = 12, because 12 quarter-pieces fit into 3 wholes. The algorithm -- "invert and multiply" (multiply by the reciprocal) -- is efficient but needs conceptual grounding. Dividing a/b by c/d is equivalent to multiplying a/b by d/c because division asks "how many of c/d fit in a/b?" and flipping the divisor converts the question into a multiplication. At fifth grade, students focus on dividing a whole number by a unit fraction and a unit fraction by a whole number, with extension to general fraction division.
+Dividing by a fraction asks how many groups of that fraction fit into an amount. 3 ÷ 1/4 = 12, because 12 quarter pieces fit into 3 wholes. A quick way is to "invert and multiply": a/b ÷ c/d is the same as a/b × d/c, because asking how many c/d fit in a/b turns into multiplying when you flip the number you divide by (that flipped number is called the reciprocal). Make sure you can picture why this works. In fifth grade you mostly divide a whole number by a unit fraction (1 on top) or a unit fraction by a whole number, and then go on to other fractions.
 
 ## How It's Best Learned
 You need measuring cups, a jug of lukewarm water, a bowl on a tray and a cloth. Have a grown-up beside you for the water part. Use plastic, not glass, and never hot water. Wipe up spills at once, because a wet floor is slippery. Keep small children away from the water.

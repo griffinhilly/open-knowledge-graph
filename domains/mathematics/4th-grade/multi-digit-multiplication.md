@@ -47,7 +47,7 @@ status: validated
 # Multi-Digit Multiplication
 
 ## Core Idea
-Multiplying multi-digit numbers (e.g., 36 x 24) means finding the total when you have 24 groups of 36 (or equivalently, the area of a 36-by-24 rectangle). The standard algorithm breaks this into partial products using place value: 36 x 4 and 36 x 20, then adds the results. Each partial product is itself a multi-digit-by-single-digit multiplication with possible regrouping. Understanding that the algorithm is an organized application of the distributive property -- (30 + 6) x (20 + 4) -- gives students insight into why it works rather than just how.
+36 × 24 means the total in 24 groups of 36, which is also the area of a 36 by 24 rectangle. The standard algorithm (the written method) uses place value to split it into partial products, 36 × 4 and 36 × 20, and then adds them. When you work out each part, you may need to regroup. It works because of the distributive property: you can split both numbers, (30 + 6) × (20 + 4), and multiply every part by every part.
 
 ## How It's Best Learned
 You need paper, a pencil and two colors.

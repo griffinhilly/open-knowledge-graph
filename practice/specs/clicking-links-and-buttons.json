@@ -1,0 +1,527 @@
+{
+ "topic": "clicking-links-and-buttons",
+ "understand": {
+  "link": "a link opens another page or another place on the page",
+  "button": "a button does something: play, print, send; some buttons open a new page too",
+  "read": "read the words first: what do they promise?",
+  "hover": "with a mouse: rest the pointer on a link and most browsers show its address in a lower corner; on a touch screen that is missing",
+  "proof": "the pointing hand and a familiar look prove nothing about safety",
+  "test": "nobody clicks to test; not sure means: leave it and ask a grown-up",
+  "back": "landed in the wrong place: back arrow or close it, tell a grown-up"
+ },
+ "can": {
+  "promise": {
+   "claim": "recognize",
+   "does": "tells from the words what will happen"
+  },
+  "stop": {
+   "claim": "explain",
+   "does": "decides when not to click"
+  },
+  "paper": {
+   "claim": "transfer",
+   "does": "plans a page of paper with links and buttons"
+  },
+  "tour": {
+   "claim": "produce",
+   "does": "says before each click what it will do"
+  }
+ },
+ "errors": {
+  "only-blue-is-a-link": {
+   "looks": "goes by color or shape only",
+   "suggests": "the old rule: blue and underlined",
+   "next": "ask: what do the words say will happen?"
+  },
+  "takes-it-for-a-place": {
+   "looks": "expects another page where something is done",
+   "suggests": "both are things to click",
+   "next": "ask: do we go somewhere, or does something happen here?"
+  },
+  "takes-it-for-an-action": {
+   "looks": "expects an action where another page opens",
+   "suggests": "both are things to click",
+   "next": "ask: is this the name of a page or something to do?"
+  },
+  "looks-prove-it": {
+   "looks": "trusts the look, the name or the pointing hand",
+   "suggests": "real pages look like that too",
+   "next": "say: anybody can copy a picture and a name"
+  },
+  "click-and-see": {
+   "looks": "wants to click to find out",
+   "suggests": "works well with toys",
+   "next": "say: here the click is the risk; ask first"
+  },
+  "does-as-told": {
+   "looks": "does what the pop-up says",
+   "suggests": "it sounds urgent and official",
+   "next": "say: whoever hurries you wants something"
+  }
+ },
+ "lines": {
+  "clw": "read the words. what do they promise?",
+  "clw.p": "it names a page or a place to go to",
+  "clw.a": "it tells the computer to do something",
+  "cln.hover": "what have you learned?",
+  "cln.hover.why": "the address helps you to notice a wrong one; it does not prove that a page is safe",
+  "cln.mis": "what do you do?",
+  "cln.mis.why": "words and address do not fit; anybody can write any words over a link",
+  "cln.pop": "what do you do?",
+  "cln.pop.why": "both buttons in such a box can do the same; a grown-up closes it",
+  "cln.logo": "does the picture prove that it is real?",
+  "cln.logo.why": "a fake page looks just as good; a grown-up opens the real one by its own address",
+  "cln.down": "what do you do?",
+  "cln.down.why": "big buttons around a text are often ads; reading needs no download",
+  "cln.black": "what is it?",
+  "cln.black.why": "pages choose their own colors; the hand shows that it can be clicked, no more",
+  "cln.touch": "what can you still do before you tap?",
+  "cln.touch.why": "a tap is a click, light or not",
+  "cln.slow": "what do you do?",
+  "cln.slow.why": "it may already be on its way; many clicks can send it many times",
+  "cln.wrong": "what is best?",
+  "cln.wrong.why": "a slip happens to everybody; telling helps, and nothing gets typed there",
+  "cln.msg": "what do you do?",
+  "cln.msg.why": "somebody else may have sent it; do not answer, do not delete: show it"
+ },
+ "tasks": [
+  {
+   "id": "page-or-action",
+   "can": "promise",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "params": {
+    "ask": "clw",
+    "groups": {
+     "p": "another page opens",
+     "a": "something is done"
+    },
+    "items": [
+     {
+      "t": "Opening hours",
+      "g": "p",
+      "e": {
+       "a": "takes-it-for-an-action"
+      }
+     },
+     {
+      "t": "More about owls",
+      "g": "p",
+      "e": {
+       "a": "takes-it-for-an-action"
+      }
+     },
+     {
+      "t": "Go to page 2",
+      "g": "p",
+      "e": {
+       "a": "takes-it-for-an-action"
+      }
+     },
+     {
+      "t": "Back to the start page",
+      "g": "p",
+      "e": {
+       "a": "takes-it-for-an-action"
+      }
+     },
+     {
+      "t": "All our books",
+      "g": "p",
+      "e": {
+       "a": "takes-it-for-an-action"
+      }
+     },
+     {
+      "t": "About this museum",
+      "g": "p",
+      "e": {
+       "a": "takes-it-for-an-action"
+      }
+     },
+     {
+      "t": "Soup recipes",
+      "g": "p",
+      "e": {
+       "a": "takes-it-for-an-action"
+      }
+     },
+     {
+      "t": "Next chapter",
+      "g": "p",
+      "e": {
+       "a": "takes-it-for-an-action"
+      }
+     },
+     {
+      "t": "Map of the zoo",
+      "g": "p",
+      "e": {
+       "a": "takes-it-for-an-action"
+      }
+     },
+     {
+      "t": "Our team",
+      "g": "p",
+      "e": {
+       "a": "takes-it-for-an-action"
+      }
+     },
+     {
+      "t": "Play",
+      "g": "a",
+      "e": {
+       "p": "takes-it-for-a-place"
+      }
+     },
+     {
+      "t": "Print",
+      "g": "a",
+      "e": {
+       "p": "takes-it-for-a-place"
+      }
+     },
+     {
+      "t": "Mute the sound",
+      "g": "a",
+      "e": {
+       "p": "takes-it-for-a-place"
+      }
+     },
+     {
+      "t": "Zoom in",
+      "g": "a",
+      "e": {
+       "p": "takes-it-for-a-place"
+      }
+     },
+     {
+      "t": "Send the form",
+      "g": "a",
+      "e": {
+       "p": "takes-it-for-a-place"
+      }
+     },
+     {
+      "t": "Save",
+      "g": "a",
+      "e": {
+       "p": "takes-it-for-a-place"
+      }
+     },
+     {
+      "t": "Make letters bigger",
+      "g": "a",
+      "e": {
+       "p": "takes-it-for-a-place"
+      }
+     },
+     {
+      "t": "Delete",
+      "g": "a",
+      "e": {
+       "p": "takes-it-for-a-place"
+      }
+     },
+     {
+      "t": "Pause the film",
+      "g": "a",
+      "e": {
+       "p": "takes-it-for-a-place"
+      }
+     },
+     {
+      "t": "Turn the picture",
+      "g": "a",
+      "e": {
+       "p": "takes-it-for-a-place"
+      }
+     },
+     {
+      "t": "See all the photos",
+      "g": "p",
+      "e": {
+       "a": "takes-it-for-an-action"
+      }
+     },
+     {
+      "t": "Visit the bird garden",
+      "g": "p",
+      "e": {
+       "a": "takes-it-for-an-action"
+      }
+     },
+     {
+      "t": "Read the whole story",
+      "g": "p",
+      "e": {
+       "a": "takes-it-for-an-action"
+      }
+     },
+     {
+      "t": "Questions and answers",
+      "g": "p",
+      "e": {
+       "a": "takes-it-for-an-action"
+      }
+     },
+     {
+      "t": "News from our school",
+      "g": "p",
+      "e": {
+       "a": "takes-it-for-an-action"
+      }
+     },
+     {
+      "t": "Volume up",
+      "g": "a",
+      "e": {
+       "p": "takes-it-for-a-place"
+      }
+     },
+     {
+      "t": "Full screen",
+      "g": "a",
+      "e": {
+       "p": "takes-it-for-a-place"
+      }
+     },
+     {
+      "t": "Dark colors on",
+      "g": "a",
+      "e": {
+       "p": "takes-it-for-a-place"
+      }
+     },
+     {
+      "t": "Add to my list",
+      "g": "a",
+      "e": {
+       "p": "takes-it-for-a-place"
+      }
+     },
+     {
+      "t": "Louder",
+      "g": "a",
+      "e": {
+       "p": "takes-it-for-a-place"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "click-or-not",
+   "can": "stop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "params": {
+    "ask": "cln",
+    "items": [
+     {
+      "id": "hover",
+      "show": "The words say: Bird pictures. You rest the mouse on them, and a lower corner shows example.org/birds.",
+      "a": "Where the link says it goes",
+      "no": {
+       "That the page is safe, for the browser has checked it": "looks-prove-it",
+       "Nothing": "only-blue-is-a-link"
+      }
+     },
+     {
+      "id": "mis",
+      "show": "The words say: Library hours. The corner shows an address you have never heard of.",
+      "a": "Leave it alone and ask a grown-up",
+      "no": {
+       "Click once and look": "click-and-see",
+       "Click, then tell a grown-up": "looks-prove-it"
+      }
+     },
+     {
+      "id": "pop",
+      "show": "A box jumps up: Your computer is ill! Click here now!",
+      "a": "Hands off, and call a grown-up",
+      "no": {
+       "Click here, since it is so urgent and official": "does-as-told",
+       "Press No, and then tell a grown-up": "click-and-see"
+      }
+     },
+     {
+      "id": "logo",
+      "show": "A page shows the right name and picture of a game you know. It wants a password.",
+      "a": "No, pictures can be copied",
+      "no": {
+       "Yes, nobody else may use that picture": "looks-prove-it",
+       "No, only a password proves that": "looks-prove-it"
+      }
+     },
+     {
+      "id": "down",
+      "show": "You are reading a story. There are four big buttons: Download.",
+      "a": "None of them, and ask a grown-up",
+      "no": {
+       "The biggest one, that must be the real one": "looks-prove-it",
+       "All of them": "click-and-see"
+      }
+     },
+     {
+      "id": "black",
+      "show": "A line of text is black, not blue. The pointer turns into a hand on it.",
+      "a": "Something you can click",
+      "no": {
+       "Just text, since links are always blue": "only-blue-is-a-link",
+       "A broken word": "only-blue-is-a-link"
+      }
+     },
+     {
+      "id": "touch",
+      "show": "You use a tablet. There is no pointer and no address in the corner.",
+      "a": "Read the words, and ask if unsure",
+      "no": {
+       "Tap only very lightly": "click-and-see",
+       "Nothing": "only-blue-is-a-link"
+      }
+     },
+     {
+      "id": "slow",
+      "show": "You clicked Send. Nothing seems to happen.",
+      "a": "Wait a moment and look",
+      "no": {
+       "Click it ten more times, as fast as you can": "click-and-see",
+       "Close all windows": "click-and-see"
+      }
+     },
+     {
+      "id": "wrong",
+      "show": "You clicked by mistake, and a strange page opens.",
+      "a": "Close it and tell a grown-up about it",
+      "no": {
+       "Keep quiet about it": "does-as-told",
+       "Look round first, then tell": "click-and-see"
+      }
+     },
+     {
+      "id": "msg",
+      "show": "A message from a friend says: look at this, with a link. It does not sound like the friend.",
+      "a": "Ask a grown-up before any click",
+      "no": {
+       "Click, since it comes from a friend": "looks-prove-it",
+       "Write back and ask what is behind the link": "click-and-see"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "a-page-of-paper",
+   "can": "paper",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "page": "a page about your pet or a favorite animal",
+      "n": "pictures, food, where it sleeps"
+     },
+     {
+      "page": "a page for a tiny museum in your room",
+      "n": "opening hours, map, the best thing"
+     },
+     {
+      "page": "a page with a recipe",
+      "n": "what you need, how to do it, other recipes"
+     }
+    ]
+   },
+   "materials": "four sheets of paper, pencil, colors | sticky notes as buttons",
+   "setup": "the site: {page} | first sheet: the start page; the other three: pages like {n}",
+   "ask": "your child draws the start page with three links and one or two buttons, and says what each one does | then you are the visitor: your finger is the mouse; before each tap you say what you expect | your child is the computer: lays down the right sheet, or does the action, such as playing or printing | ask: where did I expect something else? what words would be clearer? | then add one trick link that says one thing and leads to another: how could a visitor notice?",
+   "watch": [
+    {
+     "see": "chooses words that say what happens",
+     "means": "thinks of the visitor",
+     "next": "ask: what would a button without words do to me?"
+    },
+    {
+     "see": "all links say: click here",
+     "means": "very common, also on real pages",
+     "next": "cover the rest of the page: where does this one go?"
+    },
+    {
+     "see": "draws no way back to the start",
+     "means": "easily forgotten",
+     "next": "say: I am on the map page, how do I get home?"
+    },
+    {
+     "see": "makes a very sly trick link",
+     "means": "has seen how easy it is",
+     "next": "say: just so on real pages: that is why we do not click to test"
+    }
+   ],
+   "safety": "paper only | made-up examples only: no real names, addresses, passwords, accounts or card numbers"
+  },
+  {
+   "id": "say-it-before-the-click",
+   "can": "tour",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "a computer with a mouse",
+      "q": "rest the pointer on it: does it become a hand? what address shows in a lower corner?"
+     },
+     {
+      "m": "a tablet or phone",
+      "q": "no pointer here: what do the words and the picture tell?"
+     }
+    ]
+   },
+   "materials": "{m} | a page that you have chosen and looked through before, such as your library’s",
+   "setup": "you open the page; your child has the hands in the lap at first",
+   "ask": "your child points at things without touching: link, button, only text, ad? | {q} | your child says: this will open... or this will do... | say yes only to links that you have looked at before, then your child clicks | was it as expected? then back | five times | ask: which one would you not click, and why?",
+   "watch": [
+    {
+     "see": "says before the click what will come, and is mostly right",
+     "means": "reads pages, does not just try them",
+     "next": "ask: which word told you?"
+    },
+    {
+     "see": "clicks before speaking",
+     "means": "fast hands",
+     "next": "say: hands in your lap until the sentence is done"
+    },
+    {
+     "see": "takes an ad for a part of the page",
+     "means": "ads are made to look like that",
+     "next": "look together for the small word: ad, or sponsored"
+    }
+   ],
+   "safety": "you choose the page and sit beside your child; a child uses only a machine that a grown-up has allowed | nobody clicks to find out whether something is safe | something strange pops up: hands off, call you; you close it, and nobody is in trouble"
+  }
+ ],
+ "left_out": {
+  "moving and clicking the mouse": "in using-a-mouse",
+  "back, forward, tabs": "in web-browser-basics",
+  "fake messages in full": "in internet-safety-basics"
+ },
+ "sources": [
+  "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/button",
+  "https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams (opened by the writer of the safety edit)"
+ ]
+}

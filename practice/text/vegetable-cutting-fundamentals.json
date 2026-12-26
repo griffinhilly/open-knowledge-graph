@@ -1,0 +1,118 @@
+{
+ "title": "Cutting vegetables: the basics",
+ "intro": "Your child is learning how cubes and slices are made, and why the size of a piece changes how long it cooks.",
+ "errors": {
+  "starts-at-the-end": {
+   "means": "The cubes are what we want, so your child may have begun with the last cut.",
+   "next": "Ask, \"What must be there before you can cut cubes?\""
+  },
+  "swaps-two-steps": {
+   "means": "Your child may not see why the flat side comes first.",
+   "next": "Roll a pencil and ask, \"Would you cut that?\""
+  },
+  "size-is-looks": {
+   "means": "On the plate size is what we see, so your child may think it is only for looks.",
+   "next": "Ask, \"How far must the heat go to the middle?\""
+  },
+  "big-is-quick": {
+   "means": "Fewer pieces look like less work, so your child may think big ones are done sooner.",
+   "next": "Ask, \"Which ice cube melts first, a big one or a small one?\""
+  },
+  "all-in-at-once": {
+   "means": "Putting everything in together is simple and saves waiting.",
+   "next": "Ask, \"Which one is the hardest?\""
+  },
+  "claw-is-only-safety": {
+   "means": "Safety is what everybody talks about, so your child may not know that the claw also sets the width.",
+   "next": "Ask, \"How do the slices get equally thick?\""
+  }
+ },
+ "tasks": {
+  "from-carrot-to-cubes": {
+   "title": "From carrot to cubes",
+   "about": "This checks whether your child can put the way to cubes in order."
+  },
+  "size-and-time": {
+   "title": "Size and time",
+   "about": "This checks whether your child can link size and cooking time."
+  },
+  "slabs-sticks-cubes": {
+   "title": "Slabs, sticks, cubes",
+   "materials": "Playdough shaped into a block as large as a bar of soap. A plastic knife or a table knife with a round tip and no teeth. A ruler.",
+   "setup": "The plan: {s}.",
+   "say": "Ask before cutting, \"How many cubes?\" Your child cuts and counts. Answer: {n}. Lay the biggest and the smallest side by side and ask, \"Would they be done together?\" Ask, \"How would you cut to get twice as many?\"",
+   "watch": [
+    {
+     "see": "Multiplies before cutting.",
+     "means": "Your child sees the block as layers.",
+     "next": "Ask, \"What if one slab is left over?\""
+    },
+    {
+     "see": "Adds 2 and 3 and 4.",
+     "means": "Your child counts cuts, not pieces.",
+     "next": "Stop after the sticks and ask, \"How many now? Each becomes 4.\""
+    },
+    {
+     "see": "The cubes lean.",
+     "means": "The slabs slid.",
+     "next": "Cut one slab at a time."
+    }
+   ],
+   "safety": "Sit beside your child and stay. Use a plastic or table knife with a round tip and no teeth. Take playdough from a shop, or dough that was cooked, never made with raw flour. It is not for eating. Many kinds contain wheat, so check for allergy. Keep it from pets."
+  },
+  "even-steps": {
+   "title": "Even steps",
+   "materials": "A rolled sock, a ruler or a strip of card as the blade, a strip of paper with a line every {w}, and tape.",
+   "setup": "The paper strip lies along the sock. Your child holds the sock with the claw: fingertips curled in, thumb behind.",
+   "say": "The card goes along the knuckles, down and up, and the claw steps back to the next line. Do ten steps, slowly. Then without looking at the lines, your child marks each cut on the sock with a bit of tape and measures. Ask, \"Would that be {q}?\" Say, \"Whoever is slow and even wins, not whoever is fast.\"",
+   "watch": [
+    {
+     "see": "Steps are even also without the lines.",
+     "means": "The hand has learned the width.",
+     "next": "Ask for another width."
+    },
+    {
+     "see": "The thumb sticks out.",
+     "means": "It is the finger most often forgotten.",
+     "next": "Say, \"Hide the thumb behind the fingers.\""
+    },
+    {
+     "see": "Gets faster and less even.",
+     "means": "Speed is tempting.",
+     "next": "Say a slow word for each step."
+    }
+   ],
+   "safety": "Use no real knife for this card.",
+   "values": {
+    "a quarter inch": "quarter inch",
+    "a full inch": "full inch"
+   }
+  }
+ },
+ "lines": {
+  "vcu": "A grown-up cuts a carrot into cubes. What comes first, and what comes after? Tap them in order. Then tap the check mark.",
+  "vcu.why": "A flat side comes first, or it rolls. Then slabs, sticks and cubes.",
+  "vpn": "A stir-fry has carrots, peppers and spinach. What comes first, and what comes after? Tap them in order. Then tap the check mark.",
+  "vpn.why": "All is cut before the pan gets hot. The hardest goes in first, the softest last.",
+  "vsz.thin": "Which pan is ready first? Tap one. Then tap the check mark.",
+  "vsz.thin.why": "The heat has a shorter way to the middle.",
+  "vsz.hurry": "What does the cook do? Tap one. Then tap the check mark.",
+  "vsz.hurry.why": "Smaller pieces give the heat a shorter way.",
+  "vsz.mush": "What went wrong? Tap one. Then tap the check mark.",
+  "vsz.mush.why": "The small ones were done long before the big ones.",
+  "vsz.two": "How can both be done together? Tap one. Then tap the check mark.",
+  "vsz.two.why": "The hard one needs the shorter way, or it goes in earlier.",
+  "vsz.first": "What goes into the pan first? Tap one. Then tap the check mark.",
+  "vsz.first.why": "The hard one needs a head start.",
+  "vsz.claw": "What do the slices look like? Tap one. Then tap the check mark.",
+  "vsz.claw.why": "The blade goes along the knuckles, so a small step gives a thin slice.",
+  "vsz.even": "What should become more even? Tap one. Then tap the check mark.",
+  "vsz.even.why": "The holding hand sets the width.",
+  "vsz.roll": "What does the grown-up do first? Tap one. Then tap the check mark.",
+  "vsz.roll.why": "What lies flat does not roll.",
+  "vsz.name": "What is it like? Tap one. Then tap the check mark.",
+  "vsz.name.why": "The cook cuts fine first, then goes over the heap again and again.",
+  "vsz.stew": "Why not tiny? Tap one. Then tap the check mark.",
+  "vsz.stew.why": "Long cooking wants large pieces."
+ }
+}

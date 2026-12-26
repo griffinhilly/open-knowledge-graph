@@ -22,7 +22,7 @@ status: validated
 # Counting to 100
 
 ## Core Idea
-Fluent counting from 1 to 100 develops automaticity and reveals patterns in number sequences. Students recognize the pattern of teen numbers (11–19) and the regularity of tens (20, 30, 40...). Counting serves as a foundation for skip counting and place value.
+When you count from 1 to 100 again and again, it starts to come easily and you see patterns. The teen numbers (11 to 19) have a pattern, and the tens (20, 30, 40...) come in a regular way. Counting helps you with skip counting and place value.
 
 ## How It's Best Learned
 1. Listen first. Your child counts from 1 to 100 while you do something else. Note only where your child stops or slips.

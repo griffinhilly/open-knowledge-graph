@@ -19,7 +19,7 @@ status: validated
 # Line: Observation in Nature and Art
 
 ## Core Idea
-A line is a mark that has length but minimal width, created by a moving point. Lines exist naturally in the world—in edges of objects, horizons, plant stems, and cracks—and artists use them intentionally to create visual structure and expression. By observing lines in the world before drawing from imagination, students learn that line is a fundamental building block of visual communication.
+A line is a mark that has length but very little width, made by a moving point. You can see lines in the world, such as the edges of things, the horizon, plant stems and cracks. Artists use lines on purpose to build a picture and to show a feeling or idea. Look at real lines before you draw from your imagination, because line is one of the basic building blocks of pictures.
 
 ## How It's Best Learned
 1. Stay in one place and find lines with a finger in the air: edges, a horizon, a row of posts, cracks.

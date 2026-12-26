@@ -1,0 +1,122 @@
+{
+ "title": "Pulleys in action",
+ "intro": "Your child is learning to count the parts of the rope that hold a moving load, and what a lighter pull costs in extra rope.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and point to each part."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "counts-the-wheels": {
+   "means": "Often both numbers are the same, so your child may count wheels where rope parts count.",
+   "next": "Cover the load with a finger and ask, \"How many rope parts go up from it?\""
+  },
+  "every-pulley-helps": {
+   "means": "A pulley is known as a helper, so your child may think each one makes it lighter.",
+   "next": "Ask, \"Does this wheel go up with the load?\""
+  },
+  "something-for-nothing": {
+   "means": "The lighter pull is felt and the rope is not, so your child may forget the longer rope.",
+   "next": "Ask, \"How much rope is on the floor now?\""
+  },
+  "forgets-the-rubbing": {
+   "means": "Sums come out clean and wheels do not, so your child may expect exactly half.",
+   "next": "Ask, \"What makes it squeak?\""
+  },
+  "stands-under-it": {
+   "means": "The load looks safe while it hangs.",
+   "next": "Say, \"A rope can slip or break. The place below stays empty.\""
+  }
+ },
+ "tasks": {
+  "how-much-rope": {
+   "title": "How much rope?",
+   "about": "This checks whether your child can work out how much rope to pull."
+  },
+  "which-setup": {
+   "title": "Which setup?",
+   "about": "This checks whether your child can choose a setup for a job."
+  },
+  "a-message-line": {
+   "title": "A message line",
+   "materials": "One heavy chair that stands by itself. One piece of string, about 4 feet, with no loop in it. A paper clip and a folded paper message.",
+   "setup": "Lay the string round the back of one front leg, flat on the floor. Both ends come back side by side toward your child. Clip the message to the left end.",
+   "say": "First ask, \"{q}\" Your child sits on the floor in front of the chair and pulls gently. Result: {r}. Ask, \"What does the chair leg do for you?\" It turns the pull round, like a fixed pulley. Ask, \"Did it make the message lighter?\" No. Ask, \"Where does the string rub, and what would a wheel do there?\"",
+   "watch": [
+    {
+     "see": "Says it only changes the direction.",
+     "means": "Your child has the idea of the fixed pulley.",
+     "next": "Ask, \"What would the wheel have to do to help with the weight?\" It would go up with it."
+    },
+    {
+     "see": "Says it is lighter now.",
+     "means": "Pulleys are known as helpers.",
+     "next": "Ask, \"Is the paper lighter, or is it only easier to reach?\""
+    },
+    {
+     "see": "The string slips off or sticks.",
+     "means": "A smooth leg and a slow pull help.",
+     "next": "Ask, \"Why does a real pulley have a groove?\""
+    }
+   ],
+   "safety": "Sit beside your child and stay. The string is short, stays on the floor and is never tied into a loop. String never goes around a neck, body or hand. No toddler or pet is about, and you put the string away right after. Clip nothing heavier than paper to it, and nobody climbs on the chair. The paper clip is a choking risk for a child under 3 or one who mouths things.",
+   "values": {
+    "the message must come back. what do you pull?": "The message must come back. What do you pull?", "the message is on the left end; you pull the right end toward you. which way does the message go?": "The message is on the left end, and you pull the right end toward you. Which way does the message go?"
+   }
+  },
+  "draw-the-lift": {
+   "title": "Draw the lift",
+   "materials": "Paper, a pencil and a coin to draw round.",
+   "setup": "The job: {job}.",
+   "say": "Your child draws the beam, the wheels, the load and one rope from end to end. Then your child covers all but the load. Ask, \"How many rope parts go up from it?\" Answer: {ans}. Ask, \"How much rope for 5 feet up? Where must nobody stand?\"",
+   "watch": [
+    {
+     "see": "Counts the parts that hold the moving wheel.",
+     "means": "Your child has the heart of it.",
+     "next": "Ask, \"And if I add a fixed wheel, only to pull down?\""
+    },
+    {
+     "see": "Draws more wheels, all fixed.",
+     "means": "This is the usual mix-up.",
+     "next": "Ask, \"Which wheel goes up with the load?\""
+    },
+    {
+     "see": "The rope ends in the air.",
+     "means": "One end needs a firm place.",
+     "next": "Ask, \"Who holds this end?\""
+    }
+   ],
+   "safety": "This is drawing only: no real lift is built, and nothing hangs overhead. Window cords and ropes are no toys. Keep them away from every neck, because young children have strangled in them. Pencils and pens point down when walking about."
+  }
+ },
+ "lines": {
+  "prp": "How much rope do you pull? Tap one. Then tap the check mark.",
+  "prp.why": "Each part that holds the load must get shorter by the height. So multiply the parts by the height.",
+  "pst.flag": "Which setup is enough? Tap one. Then tap the check mark.",
+  "pst.flag.why": "The flag is light, so only the direction of the pull has to change.",
+  "pst.move": "How hard is the pull? Tap one. Then tap the check mark.",
+  "pst.move.why": "The wheel hangs in two rope parts, and the beam holds the other half.",
+  "pst.fix2": "How hard is the pull? Tap one. Then tap the check mark.",
+  "pst.fix2.why": "Only one rope part holds the load. The second wheel just leads the rope aside.",
+  "pst.paint": "How many rope parts must hold it? Tap one. Then tap the check mark.",
+  "pst.paint.why": "40 ÷ 4 = 10, and you need a bit more for rubbing.",
+  "pst.rope": "How much rope has the helper pulled? Tap one. Then tap the check mark.",
+  "pst.rope.why": "Each of the four parts got 2 feet shorter.",
+  "pst.rub": "What is the most likely reason? Tap one. Then tap the check mark.",
+  "pst.rub.why": "The sum gives 10, and rubbing asks for a little extra.",
+  "pst.under": "What do you say? Tap one. Then tap the check mark.",
+  "pst.under.why": "Even good ropes and hooks fail now and then.",
+  "pst.many": "What goes wrong? Tap one. Then tap the check mark.",
+  "pst.many.why": "It takes very much rope for a small lift, and there are thirty places to rub.",
+  "pst.elev": "What does the motor have to lift? Tap one. Then tap the check mark.",
+  "pst.elev.why": "The weight pulls the car up while it goes down itself.",
+  "pst.well": "Who pulls less hard? Tap one. Then tap the check mark.",
+  "pst.well.why": "The moving wheel hangs in two parts. The price is the longer pull."
+ },
+ "words": {
+  "Pull 1 feet of rope": "Pull 1 foot of rope"
+ }
+}

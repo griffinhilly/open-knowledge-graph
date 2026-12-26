@@ -19,7 +19,7 @@ status: validated
 # Measuring Capacity of Liquid Containers
 
 ## Core Idea
-Capacity measures how much a container holds. Common units are cups, pints, quarts, gallons (customary) and milliliters, liters (metric). Pouring and comparing helps students develop intuition for capacity.
+Capacity is how much a container holds. You can measure it in cups, pints, quarts and gallons (customary units) or in milliliters and liters (metric units). Pouring and comparing helps you get a feel for how much different containers hold.
 
 ## How It's Best Learned
 1. Collect clean, empty containers that held food or drink, and read their labels: a 1-pint cream carton, a 1-quart carton, a gallon milk jug and a 1-liter bottle. You also need a 1-cup measure.

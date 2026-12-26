@@ -23,7 +23,7 @@ status: validated
 # Mass: Grams and Kilograms
 
 ## Core Idea
-Mass measures how much matter is in an object, using grams (g) and kilograms (kg) as metric units. A paperclip has a mass of about 1 gram; a textbook has a mass of about 1 kilogram. There are 1,000 grams in a kilogram. Students estimate masses, use a balance scale to measure, and solve word problems involving mass.
+Mass is how much matter is in an object, and in metric units you measure it in grams (g) and kilograms (kg). A paper clip is about 1 gram, and a textbook is about 1 kilogram. There are 1,000 grams in a kilogram. You can estimate mass, measure it with a balance scale, and solve word problems about it.
 
 ## How It's Best Learned
 1. Hold a US nickel. It is 5 grams. Hold a liter bottle of water. It is about 1 kilogram, which is 1,000 grams.

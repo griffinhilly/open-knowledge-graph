@@ -1,0 +1,127 @@
+{
+ "title": "Managing digital subscriptions",
+ "intro": "Your child is learning that a subscription takes money again and again, what it costs in a year, and why a grown-up signs up, pays and cancels.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "Your child may have mixed up two of the numbers or names.",
+   "next": "Say the clue aloud and point to each part."
+  },
+  "does-not-know-it-yet": {
+   "means": "Your child may not have met this yet, or may be guessing.",
+   "next": "Do one together, slowly."
+  },
+  "thinks-it-is-over": {
+   "means": "Only the first payment is seen, so your child may take it for a single one.",
+   "next": "Ask, \"What happens next month?\""
+  },
+  "sees-traps-everywhere": {
+   "means": "Your child is careful, perhaps too careful, and may take a single payment for a repeated one.",
+   "next": "Look together for the words \"each month\", \"each year\" or \"until canceled\"."
+  },
+  "free-is-free": {
+   "means": "The word \"free\" is large and the rest is small, so your child may think that it stays free.",
+   "next": "Ask, \"What happens on the day after the trial?\""
+  },
+  "gone-from-the-screen": {
+   "means": "Out of sight may seem ended to your child.",
+   "next": "Ask, \"Who told the seller?\""
+  },
+  "small-does-not-matter": {
+   "means": "Three dollars sound like nothing, so your child may look at the monthly price only.",
+   "next": "Say, \"Times twelve.\""
+  },
+  "does-it-alone": {
+   "means": "It takes only one tap, so your child may sign up, pay or click alone.",
+   "next": "Say, \"Money and real names are for a grown-up.\""
+  }
+ },
+ "tasks": {
+  "once-or-again": {
+   "title": "Once or again?",
+   "about": "This checks whether your child can tell paying once from paying again and again."
+  },
+  "what-a-year-costs": {
+   "title": "What a year costs",
+   "about": "This checks whether your child can work out the cost of a year."
+  },
+  "what-happens-next": {
+   "title": "What happens next?",
+   "about": "This checks whether your child can explain trials, renewals and canceling."
+  },
+  "a-list-to-tidy": {
+   "title": "A list to tidy",
+   "materials": "Paper and a pencil.",
+   "setup": "A made-up family has this list, with prices for each month: {l}. Their wish: {goal}.",
+   "say": "Ask your child to write for each one what a year costs, whether it is used, and keep or stop. One answer: {ans}. Then argue for one that your child wants to stop: \"My film is in there.\" Ask, \"What must be saved before stopping, such as photos? What day would you put in the calendar to look again?\"",
+   "watch": [
+    {
+     "see": "Asks who uses it before stopping it.",
+     "means": "Your child thinks of people too, not only of sums.",
+     "next": "Ask, \"How could they share or take turns?\""
+    },
+    {
+     "see": "Stops everything.",
+     "means": "This saves the most, and somebody will be sad.",
+     "next": "Ask, \"Which one would you miss tomorrow?\""
+    },
+    {
+     "see": "Keeps all since each is so small.",
+     "means": "The monthly price hides the sum.",
+     "next": "Add up the year for all of them."
+    }
+   ],
+   "safety": "Use made-up examples only: no real names, addresses, passwords, accounts or card numbers. Nobody signs up, buys or cancels anything for this card. A grown-up decides about real ones."
+  },
+  "the-day-before": {
+   "title": "The day before",
+   "materials": "An empty month drawn on paper with 31 fields, and a pencil.",
+   "setup": "Made up: {s}.",
+   "say": "Your child counts the days on the calendar, and the first day counts as day 1. Your child circles the last free day and makes a star one or two days before it. Answer: {ans}. Ask, \"Why not wait for the last day? What must be written at the star, so that somebody else would understand it?\"",
+   "watch": [
+    {
+     "see": "Counts the first day too, and leaves a day or two.",
+     "means": "Your child plans with a margin.",
+     "next": "Ask, \"What if that day is a holiday?\""
+    },
+    {
+     "see": "Is one day late.",
+     "means": "This is the usual slip: 10 and 14 make 24.",
+     "next": "Put a finger on the 10th and say, \"That is day 1.\""
+    },
+    {
+     "see": "Writes only \"stop\".",
+     "means": "It is clear today and a riddle in three weeks.",
+     "next": "Ask, \"Stop what, where, how?\""
+    }
+   ],
+   "safety": "Use made-up examples only: no real names, addresses, passwords, accounts or card numbers. Nobody signs up, buys or cancels anything for this card. A grown-up decides about real ones."
+  }
+ },
+ "lines": {
+  "sbk": "How is it paid? Tap one. Then tap the check mark.",
+  "sbk.o": "You pay, and that is all.",
+  "sbk.r": "The money goes out each time, until somebody cancels.",
+  "sby": "What does it cost in one year? Tap one. Then tap the check mark.",
+  "sby.why": "A year has 12 months. Count how often it is paid and multiply.",
+  "sbn.trial": "What happens on day 8, if nobody does anything? Tap one. Then tap the check mark.",
+  "sbn.trial.why": "Many trials go on by themselves, so the last day belongs in the calendar.",
+  "sbn.card": "Why does it want that? Tap one. Then tap the check mark.",
+  "sbn.card.why": "The card is there for the day after the trial.",
+  "sbn.del": "What happens to the payments? Tap one. Then tap the check mark.",
+  "sbn.del.why": "The app is only the picture on the screen. The contract is with the seller.",
+  "sbn.unused": "What does it cost? Tap one. Then tap the check mark.",
+  "sbn.unused.why": "It is paid by the month, not by the film.",
+  "sbn.up": "How can one notice such a thing? Tap one. Then tap the check mark.",
+  "sbn.up.why": "Prices can go up quietly. A grown-up looks through the list now and then.",
+  "sbn.tap": "What do you do? Tap one. Then tap the check mark.",
+  "sbn.tap.why": "One tap can start something that is paid each week. The money is not yours to give.",
+  "sbn.proof": "What is wise? Tap one. Then tap the check mark.",
+  "sbn.proof.why": "If money is taken all the same, he can show when he canceled.",
+  "sbn.mail": "What is right? Tap one. Then tap the check mark.",
+  "sbn.mail.why": "Such mails are often fake. The grown-up opens the real page by its own address.",
+  "sbn.bund": "What is cheaper for you? Tap one. Then tap the check mark.",
+  "sbn.bund.why": "A pack saves money only when you use what is in it.",
+  "sbn.how": "Which question comes before signing up? Tap one. Then tap the check mark.",
+  "sbn.how.why": "Easy in can be hard out. A grown-up reads that before the start, and rules differ by country."
+ }
+}

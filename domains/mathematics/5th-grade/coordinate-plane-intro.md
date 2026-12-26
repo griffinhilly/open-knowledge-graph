@@ -18,7 +18,7 @@ status: validated
 # Introduction to the Coordinate Plane
 
 ## Core Idea
-The coordinate plane is formed by two perpendicular number lines: a horizontal x-axis and a vertical y-axis, crossing at the origin (0, 0). Every point on the plane can be described by an ordered pair (x, y), where x gives the horizontal position and y gives the vertical position. In fifth grade, students work in the first quadrant only (both coordinates are non-negative). The coordinate plane connects number sense to spatial reasoning and is the foundation for graphing equations, analyzing data visually, and all of analytic geometry.
+A coordinate plane is made of two number lines that meet at a square corner: the x-axis goes across, the y-axis goes up, and they cross at the origin, (0, 0). Every point can be named by an ordered pair (x, y), where x tells how far across it is and y tells how far up. In fifth grade you use only the first quadrant, where neither number is below zero. This plane joins numbers with shapes and places, and it is the start of graphing equations, seeing data in a picture, and all of analytic geometry (geometry done with numbers).
 
 ## How It's Best Learned
 1. On squared paper, draw a line across and a line up from the same corner. Write 0 at the corner and 1, 2, 3 at the lines, not in the squares.

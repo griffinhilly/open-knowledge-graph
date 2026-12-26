@@ -1,0 +1,592 @@
+{
+ "topic": "materials-and-strength-testing",
+ "understand": {
+  "ways": "a material can be tested by pulling, pressing and bending; it may be good at one and poor at another",
+  "fair": "a fair test changes only one thing: same length, same width, same way of loading",
+  "more": "watch what happens before it breaks: does it stretch, does it come back, does it give a warning?",
+  "many": "one test can be luck: test three times and compare",
+  "limit": "builders stay far below the load at which it broke",
+  "mix": "concrete is strong when pressed and weak when pulled; steel bars inside take the pull"
+ },
+ "can": {
+  "read": {
+   "claim": "produce",
+   "does": "reads test results"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "draws the right conclusion from notes"
+  },
+  "fair": {
+   "claim": "recognize",
+   "does": "tells a fair test from an unfair one"
+  },
+  "back": {
+   "claim": "explain",
+   "does": "tests whether cloth springs back"
+  },
+  "write": {
+   "claim": "transfer",
+   "does": "writes a test that somebody else can do"
+  }
+ },
+ "errors": {
+  "counts-the-lines": {
+   "looks": "counts the lines and forgets what each one is worth",
+   "suggests": "the numbers at the side are easy to skip",
+   "next": "point to the numbers and count along: five, ten, fifteen"
+  },
+  "adds-instead": {
+   "looks": "adds the two bars",
+   "suggests": "how many more sounds like a sum",
+   "next": "cover the shorter bar’s height on the longer one: what sticks out?"
+  },
+  "reads-one-bar": {
+   "looks": "gives only the longer bar",
+   "suggests": "half of the job is done",
+   "next": "ask: and how many did the other one hold?"
+  },
+  "reads-the-wrong-bar": {
+   "looks": "reads another bar",
+   "suggests": "names and bars are easy to mix up",
+   "next": "put a finger on the name and go up"
+  },
+  "one-line-off": {
+   "looks": "is one line off",
+   "suggests": "bars that end between lines are hard to read",
+   "next": "lay a ruler flat along the top of the bar"
+  },
+  "two-things-changed": {
+   "looks": "misses that two things were different",
+   "suggests": "the second difference hides",
+   "next": "ask: what else was not the same?"
+  },
+  "finds-fault-with-a-fair-one": {
+   "looks": "calls a fair test unfair",
+   "suggests": "different results can look unfair",
+   "next": "ask: what was the only thing they changed?"
+  },
+  "strong-is-strong": {
+   "looks": "thinks a strong material is strong in every way",
+   "suggests": "we use one word for all kinds",
+   "next": "ask: strong when pulled, or when pressed?"
+  },
+  "only-the-break-counts": {
+   "looks": "looks only at the moment of breaking",
+   "suggests": "breaking is what everybody waits for",
+   "next": "ask: did it stretch or sag before that?"
+  },
+  "one-try-is-enough": {
+   "looks": "trusts one single test",
+   "suggests": "one result looks clear",
+   "next": "ask: would you bet on it a second time?"
+  }
+ },
+ "lines": {
+  "fai": "they want to know which one is stronger. is the test fair?",
+  "fai.y": "only the thing they want to compare is different; all the rest is the same",
+  "fai.n": "something else is different too, so nobody knows what made the difference",
+  "not.rope": "for which part of a bridge is it good?",
+  "not.rope.why": "a rope can only be pulled; a post gets pressed",
+  "not.conc": "what do builders put into a concrete beam that will bend?",
+  "not.conc.why": "the lower side of a bent beam is stretched; steel takes that pull",
+  "not.warn": "which one gives a warning?",
+  "not.warn.why": "sagging can be seen in time",
+  "not.once": "what do you do before you name the winner?",
+  "not.once.why": "a difference that small can be luck",
+  "not.three": "what is odd?",
+  "not.three.why": "two results agree and one is far off: look at that strip, perhaps it had a tear",
+  "not.back": "which one is right for the waist of a skirt?",
+  "not.back.why": "not breaking is not enough: it must spring back again and again",
+  "not.safe": "how much should people put on such a shelf?",
+  "not.safe.why": "boards differ, and loads get bumped; builders stay far below",
+  "not.wet": "what do you know about the wet bag?",
+  "not.wet.why": "a test tells only about what was tested",
+  "not.light": "what else must you look at?",
+  "not.light.why": "a kite with steel sticks stays on the ground",
+  "not.width": "what can you say?",
+  "not.width.why": "width and material were both different; test equal strips",
+  "hld.read": "strips of equal size were loaded with coins until they gave way. how many coins did {a} hold?",
+  "hld.more": "strips of equal size were loaded with coins until they gave way. how many more did {a} hold than {b}?"
+ },
+ "tasks": [
+  {
+   "id": "how-much-did-it-hold",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "barGraph",
+   "params": {
+    "labels": [
+     "paper",
+     "cloth",
+     "foil",
+     "card",
+     "felt"
+    ],
+    "scale": [
+     2,
+     5,
+     10
+    ],
+    "tall": [
+     2,
+     8
+    ],
+    "asks": [
+     "read",
+     "more"
+    ],
+    "line": "hld"
+   },
+   "items": 8
+  },
+  {
+   "id": "fair-or-not",
+   "can": "fair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "params": {
+    "ask": "fai",
+    "groups": {
+     "y": "fair",
+     "n": "not fair"
+    },
+    "items": [
+     {
+      "t": "Strips of paper and cloth, both 1 inch wide",
+      "g": "y",
+      "e": {
+       "n": "finds-fault-with-a-fair-one"
+      }
+     },
+     {
+      "t": "Two kinds of string, equally long, one bag for both",
+      "g": "y",
+      "e": {
+       "n": "finds-fault-with-a-fair-one"
+      }
+     },
+     {
+      "t": "Foil, then card, over a gap of 4 inches",
+      "g": "y",
+      "e": {
+       "n": "finds-fault-with-a-fair-one"
+      }
+     },
+     {
+      "t": "Three kinds of stick, cut alike, pressed at the middle",
+      "g": "y",
+      "e": {
+       "n": "finds-fault-with-a-fair-one"
+      }
+     },
+     {
+      "t": "Wet paper and dry paper, cut from one sheet",
+      "g": "y",
+      "e": {
+       "n": "finds-fault-with-a-fair-one"
+      }
+     },
+     {
+      "t": "Red tape and clear tape, 3 inches each, one box",
+      "g": "y",
+      "e": {
+       "n": "finds-fault-with-a-fair-one"
+      }
+     },
+     {
+      "t": "Felt strips and cotton strips, cut alike, three tests each",
+      "g": "y",
+      "e": {
+       "n": "finds-fault-with-a-fair-one"
+      }
+     },
+     {
+      "t": "Two kinds of sponge, one size, one book on top",
+      "g": "y",
+      "e": {
+       "n": "finds-fault-with-a-fair-one"
+      }
+     },
+     {
+      "t": "Old string and new string, one kind, a foot each",
+      "g": "y",
+      "e": {
+       "n": "finds-fault-with-a-fair-one"
+      }
+     },
+     {
+      "t": "Two kinds of card, cut alike, bent by a machine",
+      "g": "y",
+      "e": {
+       "n": "finds-fault-with-a-fair-one"
+      }
+     },
+     {
+      "t": "Nylon thread and cotton thread, equally thick, one weight",
+      "g": "y",
+      "e": {
+       "n": "finds-fault-with-a-fair-one"
+      }
+     },
+     {
+      "t": "Paper bag and plastic bag, one size, cans added slowly",
+      "g": "y",
+      "e": {
+       "n": "finds-fault-with-a-fair-one"
+      }
+     },
+     {
+      "t": "Oak stick and pine stick, cut to one size",
+      "g": "y",
+      "e": {
+       "n": "finds-fault-with-a-fair-one"
+      }
+     },
+     {
+      "t": "Ana pulls all the strips, cut alike, equally slowly",
+      "g": "y",
+      "e": {
+       "n": "finds-fault-with-a-fair-one"
+      }
+     },
+     {
+      "t": "Two kinds of glue, a drop each, on one board",
+      "g": "y",
+      "e": {
+       "n": "finds-fault-with-a-fair-one"
+      }
+     },
+     {
+      "t": "A wide strip of paper and a narrow strip of cloth",
+      "g": "n",
+      "e": {
+       "y": "two-things-changed"
+      }
+     },
+     {
+      "t": "The same bag on thin nylon and on thick cotton",
+      "g": "n",
+      "e": {
+       "y": "two-things-changed"
+      }
+     },
+     {
+      "t": "Same coins: foil over a small gap, card over a big one",
+      "g": "n",
+      "e": {
+       "y": "two-things-changed"
+      }
+     },
+     {
+      "t": "One push: this stick at the middle, that at its end",
+      "g": "n",
+      "e": {
+       "y": "two-things-changed"
+      }
+     },
+     {
+      "t": "Two layers of paper, one of cloth, equally wide",
+      "g": "n",
+      "e": {
+       "y": "two-things-changed"
+      }
+     },
+     {
+      "t": "Equally long tapes, one on wood, one on wet glass",
+      "g": "n",
+      "e": {
+       "y": "two-things-changed"
+      }
+     },
+     {
+      "t": "Equal strips: the felt is wet, the cotton is dry",
+      "g": "n",
+      "e": {
+       "y": "two-things-changed"
+      }
+     },
+     {
+      "t": "The same coins, laid on paper, dropped on cloth",
+      "g": "n",
+      "e": {
+       "y": "two-things-changed"
+      }
+     },
+     {
+      "t": "Equal strips: Mia pulls paper, strong Uncle Bo pulls cloth",
+      "g": "n",
+      "e": {
+       "y": "two-things-changed"
+      }
+     },
+     {
+      "t": "A folded card and a flat plastic sheet, equally wide",
+      "g": "n",
+      "e": {
+       "y": "two-things-changed"
+      }
+     },
+     {
+      "t": "The same cans: new paper bag, torn plastic bag",
+      "g": "n",
+      "e": {
+       "y": "two-things-changed"
+      }
+     },
+     {
+      "t": "Oak and pine, pressed alike, the oak twice as thick",
+      "g": "n",
+      "e": {
+       "y": "two-things-changed"
+      }
+     },
+     {
+      "t": "Equal yarns: wool pulled slowly, cotton with a jerk",
+      "g": "n",
+      "e": {
+       "y": "two-things-changed"
+      }
+     },
+     {
+      "t": "Equal strips: card tested three times, felt only once",
+      "g": "n",
+      "e": {
+       "y": "two-things-changed"
+      }
+     },
+     {
+      "t": "Two equal sponges, one with a book, one a brick",
+      "g": "n",
+      "e": {
+       "y": "two-things-changed"
+      }
+     }
+    ]
+   },
+   "items": 10
+  },
+  {
+   "id": "what-do-the-notes-say",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "not",
+    "items": [
+     {
+      "id": "rope",
+      "show": "Rope. Pulled: holds a lot. Pushed from both ends: folds up at once.",
+      "a": "For a part that gets pulled tight",
+      "no": {
+       "For every part of it": "strong-is-strong",
+       "For a post, pressed down": "strong-is-strong"
+      }
+     },
+     {
+      "id": "conc",
+      "show": "Concrete. Pressed: holds very much. Pulled: cracks early.",
+      "a": "Steel bars where it is pulled",
+      "no": {
+       "More concrete of the same kind": "strong-is-strong",
+       "Nothing, concrete is strong enough": "strong-is-strong"
+      }
+     },
+     {
+      "id": "warn",
+      "show": "Strip A sags more and more, then breaks. Strip B stays straight, then snaps without a sign. Both broke at 20 coins.",
+      "a": "Strip A, since it sags first",
+      "no": {
+       "Strip B, since it stays straight": "only-the-break-counts",
+       "Neither, both broke at 20": "only-the-break-counts"
+      }
+     },
+     {
+      "id": "once",
+      "show": "Card held 12 coins. Felt held 11. Each was tested once.",
+      "a": "Test each one three more times",
+      "no": {
+       "Name card the winner": "one-try-is-enough",
+       "Name both, they are alike": "one-try-is-enough"
+      }
+     },
+     {
+      "id": "three",
+      "show": "Card in three tests: 12, 13 and 3 coins.",
+      "a": "The 3: something went wrong there",
+      "no": {
+       "The 13: it is the highest number of all": "one-try-is-enough",
+       "Nothing": "one-try-is-enough"
+      }
+     },
+     {
+      "id": "back",
+      "show": "Two bands were pulled to twice their length. One went back, the other stayed long.",
+      "a": "The one that went back",
+      "no": {
+       "The one that stayed long": "only-the-break-counts",
+       "Either, as neither one broke": "only-the-break-counts"
+      }
+     },
+     {
+      "id": "safe",
+      "show": "A shelf board broke at 100 pounds in the test.",
+      "a": "Much less than 100 pounds",
+      "no": {
+       "Just under 100 pounds, say 99": "only-the-break-counts",
+       "100 pounds, for that is its limit": "only-the-break-counts"
+      }
+     },
+     {
+      "id": "wet",
+      "show": "A paper bag holds six cans when dry. It has only been tested dry. Now it rains.",
+      "a": "Nothing yet, it was not tested",
+      "no": {
+       "It holds six cans as well as the dry one": "strong-is-strong",
+       "Water makes it hold more": "strong-is-strong"
+      }
+     },
+     {
+      "id": "light",
+      "show": "Steel held the most. The part is for a kite.",
+      "a": "How heavy the part makes the kite",
+      "no": {
+       "Nothing, strongest is best": "strong-is-strong",
+       "Its color, so it shines": "only-the-break-counts"
+      }
+     },
+     {
+      "id": "width",
+      "show": "A wide strip of cloth held 40 coins. A narrow strip of paper held 10.",
+      "a": "Not which one is stronger",
+      "no": {
+       "Cloth is four times as strong": "two-things-changed",
+       "Paper is useless": "only-the-break-counts"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "does-it-spring-back",
+   "can": "back",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a strip of an old T-shirt",
+      "b": "a strip of an old shirt or bed sheet that does not stretch",
+      "r": "the T-shirt stretches and mostly comes back; the sheet hardly stretches"
+     },
+     {
+      "a": "three dry strips of paper towel",
+      "b": "three strips like them, made wet",
+      "r": "the wet ones tear with far less pull"
+     },
+     {
+      "a": "three strips of paper towel cut along the roll",
+      "b": "three cut across the roll",
+      "r": "they often differ: one way tears sooner"
+     }
+    ]
+   },
+   "materials": "{a}, and {b}; each strip as wide as two fingers and as long as a hand | a ruler, a pencil, scissors",
+   "setup": "two pencil marks on each strip, 3 inches apart | sit at the table, both elbows on it",
+   "ask": "ask before: which one stretches more, which one comes back, which one gives way first? | hold a strip flat over the table, one hand at each mark, and pull slowly apart; your partner measures between the marks | let go slowly; measure again | usual result: {r} | do each three times | ask: for what would you use the one, for what the other?",
+   "watch": [
+    {
+     "see": "says: it did not break, but it stayed longer",
+     "means": "looks at more than breaking",
+     "next": "ask: where would that be bad?"
+    },
+    {
+     "see": "pulls one harder than the other",
+     "means": "nobody can feel equal pulls exactly",
+     "next": "ask: how could we pull equally? | the same small bag hung on each, low above the table"
+    },
+    {
+     "see": "the results differ each time",
+     "means": "that is how real tests are",
+     "next": "write all three down and take the middle one"
+    },
+    {
+     "see": "jerks at it",
+     "means": "quick is more fun and tells less",
+     "next": "say: so slowly that I can read the ruler"
+    }
+   ],
+   "safety": "pull slowly, with elbows on the table and hands low, so that no hand flies into a face | only soft cloth and paper: no rubber bands, wire, glass, sticks or plastic that can snap | scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room"
+  },
+  {
+   "id": "a-test-for-somebody-else",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "which paper towel soaks up more water?",
+      "same": "same size of sheet, same water, same time"
+     },
+     {
+      "q": "which tape sticks better to cardboard?",
+      "same": "same length of tape, same box, same way of pulling"
+     },
+     {
+      "q": "which paper can be folded more often in the same place before it tears?",
+      "same": "same size, same fold, same finger pressing"
+     }
+    ]
+   },
+   "materials": "paper and pencil | the few safe things that the test needs",
+   "setup": "the question: {q}",
+   "ask": "your child writes the test in five short lines: what you need, what you do, what you count, how often, what stays the same | then you do just what is written, and nothing else | for you, what must stay the same: {same} | ask: what did I do that you had not meant? mend that line, and I do it again",
+   "watch": [
+    {
+     "see": "says how often and what is counted",
+     "means": "a test others can repeat",
+     "next": "ask: would Grandma get the same result?"
+    },
+    {
+     "see": "writes only: see which is better",
+     "means": "knows what is meant, but not what is done",
+     "next": "you do something silly that fits the words"
+    },
+    {
+     "see": "changes two things",
+     "means": "the most common slip",
+     "next": "ask: if one wins, why did it win?"
+    }
+   ],
+   "safety": "plastic cups, cool water, wipe up spills | scissors with round tips: sitting down, blades closed in the palm when carried, a grown-up in the room | pencils and pens: point down when walking about"
+  }
+ ],
+ "left_out": {
+  "which property a job needs": "in choosing-materials",
+  "squeezed or stretched parts, folded paper": "in what-makes-a-strong-structure",
+  "hanging loads": "left out: they fall on feet"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tensile_testing (summary only)",
+  "https://en.wikipedia.org/wiki/Reinforced_concrete (summary only)"
+ ]
+}

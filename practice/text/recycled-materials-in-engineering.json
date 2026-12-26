@@ -1,0 +1,122 @@
+{
+ "title": "Recycled materials in engineering",
+ "intro": "Your child is learning what recycling does to different materials, and how a thing can be designed so that its parts can be sorted later.",
+ "errors": {
+  "glue-looks-fine": {
+   "means": "A glued thing looks neat, so your child may not see that the two materials cannot be parted.",
+   "next": "Ask, \"How would you get these two apart?\""
+  },
+  "loose-looks-bad": {
+   "means": "Loose parts can look cheap, so your child may take screws or snaps for bad work.",
+   "next": "Ask, \"Who will be glad about the screw in ten years?\""
+  },
+  "old-is-weak": {
+   "means": "Used things are often worn, so your child may think recycled always means weaker.",
+   "next": "Ask, \"What happens to metal when it melts?\""
+  },
+  "forever-again": {
+   "means": "The arrows on the sign go round and round, so your child may think that everything can be recycled for ever.",
+   "next": "Ask, \"What happens to the fibers?\""
+  },
+  "no-test-needed": {
+   "means": "Recycled stuff looks the same, so your child may not see a need to test it.",
+   "next": "Ask, \"How do we know that it holds?\""
+  },
+  "bin-solves-all": {
+   "means": "The rest is out of sight, so your child may think the bin does it all.",
+   "next": "Ask, \"What has to happen before it is a new thing?\""
+  },
+  "misses-the-rock-step": {
+   "means": "Your child may not know how much power it takes to get metal out of rock.",
+   "next": "Ask, \"Which step is already done when we start with a can?\""
+  }
+ },
+ "tasks": {
+  "comes-apart-or-not": {
+   "title": "Comes apart or not?",
+   "about": "This checks whether your child can tell designs that come apart from those that do not."
+  },
+  "what-happens-to-it": {
+   "title": "What happens to it?",
+   "about": "This checks whether your child can explain what recycling does to a material."
+  },
+  "a-holder-without-glue": {
+   "title": "Build it without glue",
+   "materials": "Clean card boxes, paper tubes, card, string and scissors. No glue and no tape.",
+   "setup": "The job: {job}.",
+   "say": "Ask your child to look at each piece first and say what it can do: stand, bend or hold. Then your child builds with slits, folds and string only. The test: {test}. Your child mends what fails. At the end, take it apart and sort the pieces into bins, and time it. Ask, \"What would glue have made easier? What would it have spoiled?\"",
+   "watch": [
+    {
+     "see": "Uses slits, tabs or folds that hold.",
+     "means": "Your child is designing for taking apart.",
+     "next": "Ask, \"How often can it be put together again?\""
+    },
+    {
+     "see": "Asks for tape after each step.",
+     "means": "Tape is quick.",
+     "next": "Show one trick: two slits pushed into each other."
+    },
+    {
+     "see": "The job fails in the test.",
+     "means": "That is what the test is for.",
+     "next": "Ask, \"Which piece gave way?\" Change only that one."
+    },
+    {
+     "see": "Chooses the prettiest box, not the firmest.",
+     "means": "Looks count too.",
+     "next": "Ask, \"Which one did you test?\""
+    }
+   ],
+   "safety": "Use clean food packaging only: no tin cans, glass or batteries, and no bottles that held cleaner or medicine. Use scissors with round tips. Your child sits down to cut and carries them with the blades closed in the palm, with a grown-up in the room. You cut plastic, your child paper and card. Bottle caps are a choking risk for a child under 3 or one who mouths things."
+  },
+  "old-paper-new-paper": {
+   "title": "Old paper, new paper",
+   "materials": "A plastic jar with a tight lid, cool water, a sieve, two old towels and a sponge. Paper for two sheets. A: {a}. B: {b}.",
+   "setup": "Work at the kitchen table, with a towel under everything.",
+   "say": "Your child tears paper A small into the jar, half full of water. You close the lid. Shake until it is mush. Pour it over the sieve, press it flat with the sponge, turn it out on a towel and press again. Do the same with B. Let both dry until tomorrow, then tear them slowly. Usual result: {r}. Hold a torn edge to the light and ask, \"Do you see the fibers?\" Ask, \"What if we did this seven times with the same paper?\"",
+   "watch": [
+    {
+     "see": "Sees the fibers and says they hold one another.",
+     "means": "Your child knows what paper is.",
+     "next": "Ask, \"So why do short ones hold badly?\""
+    },
+    {
+     "see": "The sheet falls apart.",
+     "means": "It is too thin or still wet.",
+     "next": "Take more mush and wait until it is dry."
+    },
+    {
+     "see": "Says this is not real paper.",
+     "means": "It is rough, but it is paper.",
+     "next": "Write a word on it."
+    }
+   ],
+   "safety": "Use cool water and wipe up spills at once. Use a plastic jar that held food, and no blender. The mush is not for eating and not for the sink: squeeze it out and put it in the bin. Use only clean, dry paper, with no egg cartons, since raw egg may be on them. Wash hands after."
+  }
+ },
+ "lines": {
+  "rap": "Can its materials be parted easily when it is old? Tap one. Then tap the check mark.",
+  "rap.y": "Each material can go its own way.",
+  "rap.n": "Two materials are stuck together, and sorting needs them apart.",
+  "rwh.alu": "How good is the metal? Tap one. Then tap the check mark.",
+  "rwh.alu.why": "Melting mixes the metal afresh. It does not remember that it was a can.",
+  "rwh.energy": "How much is saved? Tap one. Then tap the check mark.",
+  "rwh.energy.why": "Most of the power goes into getting the metal out of the rock, and that is already done.",
+  "rwh.fiber": "Why? Tap one. Then tap the check mark.",
+  "rwh.fiber.why": "Each round breaks some fibers, and short ones hold one another badly.",
+  "rwh.help": "What helps? Tap one. Then tap the check mark.",
+  "rwh.help.why": "Long fibers hold the short ones together.",
+  "rwh.test": "What comes before building? Tap one. Then tap the check mark.",
+  "rwh.test.why": "Recycled plastic may bend more. One must know before people sit on it.",
+  "rwh.mixed": "What often happens? Tap one. Then tap the check mark.",
+  "rwh.mixed.why": "Many plastics do not mix, much like oil and water, so they are sorted first.",
+  "rwh.bin": "What is still missing? Tap one. Then tap the check mark.",
+  "rwh.bin.why": "The bin is where the work begins.",
+  "rwh.again": "Which way uses the least power? Tap one. Then tap the check mark.",
+  "rwh.again.why": "Recycling is good, and using again is better because no oven is needed.",
+  "rwh.phone": "What will be easier with A? Tap one. Then tap the check mark.",
+  "rwh.phone.why": "What can be opened can be mended, and later sorted.",
+  "rwh.glass": "What happens to the glass? Tap one. Then tap the check mark.",
+  "rwh.glass.why": "Glass can go round very often, and the colors are kept apart."
+ }
+}

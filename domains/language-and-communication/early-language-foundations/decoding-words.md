@@ -23,7 +23,7 @@ status: validated
 # Decoding Words
 
 ## Core Idea
-Decoding is the process of translating written words into spoken language by applying knowledge of letter-sound relationships. When a child meets a new word such as "frog," they say the sounds from left to right (f, r, o, g), join them and hear the word. Some letters work as a team and give one sound, such as sh in "ship." Then they check: is it a word I know, and does it fit the sentence? Decoding turns print into words. Knowing what the words mean is a second skill.
+Decoding means turning written words into spoken words by using the sounds that letters make. When you meet a new word such as "frog," say the sounds from left to right (f, r, o, g), join them, and hear the word. Some letters work as a team and give one sound, like sh in "ship." Then check: is it a word you know, and does it fit the sentence? Decoding gets you the word, and knowing what the word means is a second skill.
 
 ## How It's Best Learned
 Go in this order:

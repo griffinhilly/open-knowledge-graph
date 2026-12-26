@@ -22,41 +22,56 @@ status: validated
 # Document Collaboration Tools
 
 ## Core Idea
-Document collaboration tools like Google Docs, Microsoft 365, and Notion allow multiple people to create, edit, and comment on the same document simultaneously without emailing files back and forth. Key concepts include real-time co-editing (seeing other people's cursors and changes as they happen), version history (rolling back to previous states of the document), commenting and suggesting modes (proposing changes without directly altering the text), and sharing permissions (controlling who can view, comment, or edit). These tools eliminate the confusion of managing multiple file versions and make group work significantly more efficient.
+With a shared text, many people write in one and the same document, not in copies, and you can see others type while they do it. There are three rights: look, comment and edit. A comment stands beside the text, and a suggestion can be accepted or refused. The history keeps older versions, so a lost part can often be brought back. A grown-up sets up the accounts and the sharing.
 
 ## How It's Best Learned
-Create a shared document with a partner and practice editing simultaneously, leaving comments, using suggestion mode, reviewing version history, and adjusting sharing permissions to see each feature in action.
+1. On paper, somebody writes a short invitation. You may only put sticky notes beside it, one color for questions and one for suggestions.
+2. The author takes or refuses each note. Then change roles.
+3. Copy the text after each change and put the copies in numbered envelopes. That is a history.
+4. Leave out a line on purpose. Get it back from an envelope without losing the new lines.
+5. For each person, ask: look, comment or edit, which is enough?
+6. Only when a grown-up has set it up, write one text together on a screen, each one a part.
+
+Put no full names, addresses, passwords or photos of people in a shared text. The grown-up decides who gets the link. If a strange name or comment turns up, stop, do not answer and show a grown-up. Keep pencils and pens point down when walking about.
+
+If you are stuck or something is gone, stop typing and tell the others.
 
 ## Common Misconceptions
 - "View" access means no one can copy the content — viewers can still copy text, take screenshots, or download the file in most platforms unless additional restrictions are applied.
-- Changes are instantly permanent — most collaboration tools maintain full version history, allowing you to restore any previous version of the document.
+- Changes are instantly permanent — many tools keep a history from which older versions can be brought back; small steps may be joined, only people who may edit can see it in some tools, and a text deleted for good takes its history along.
 - Everyone needs the same software installed — most modern collaboration tools run entirely in a web browser, requiring no software installation.
 
 ## Explainer
 
-From your study of cloud storage and file systems, you understand that files saved to the cloud live on remote servers and sync across your devices. Document collaboration tools extend this model in one critical direction: instead of syncing one person's file to their own devices, a single canonical document is accessible to many people simultaneously, with all edits merged and visible to everyone in real time. The shift from "a file on a server" to "a shared, living document" changes how collaborative work operates.
+Say you mail a text to three friends. Each one changes it and sends it back. Now you have three different copies. Which one is right?
 
-The fundamental difference from emailing file attachments is **single-source ownership**. When you email a Word document to five collaborators, five independent copies immediately diverge. Each person edits their copy, and reconciling the changes into one document is manual, slow, and error-prone — you must track who has the "latest" version and carefully merge everyone's edits by hand. With a collaboration tool, there is one document. Every keystroke from every editor flows to a central server, which applies a **conflict resolution algorithm** to merge simultaneous edits and broadcasts the updated state to all participants within milliseconds. The colored cursors showing collaborators working are a visual representation of this live synchronization — you are literally watching the same document update in everyone's browser simultaneously.
+A shared text is different. There is only one, and everybody writes in it. You can see the others type.
 
-**Version history** is the safety net that makes collaborative editing practical. Every change is logged automatically with a timestamp and the identity of the person who made it. You can scroll back through the document's entire editing history, see what it looked like at any point in time, and restore any previous version with a click. This changes the psychology of editing: nothing is truly permanent, so there is no reason to be cautious about making changes or experimenting with structure. **Suggestion mode** (Google Docs) or **Track Changes** (Microsoft Word) adds a deliberate approval layer on top of this — your edits appear as visible inline annotations rather than direct changes, and the document owner reviews and accepts or rejects each one. This workflow is appropriate when collaborating with people who should propose changes but not apply them directly.
+There are three rights: look, comment and edit. Give the smallest one that does the job. Grandpa wants to read your text, so he may look. A friend tells you what is unclear, so they may comment. Your partner writes the second half, so they may edit.
 
-**Sharing permissions** form the access control layer that defines what each collaborator can do. The typical tiers — viewer, commenter, and editor — grant progressively greater interaction with the document. Understanding the boundary of these permissions is important: "view only" controls what people can do within the platform's interface, but it cannot prevent someone from copying text, taking screenshots, or using browser tools to extract content. These tools are built to facilitate sharing and collaboration, not to enforce strict content security. For documents containing sensitive information, permissions are a useful organizational tool, but they should not be relied upon as a security control — if content must not be shared, more restrictive measures (encryption, access-controlled systems) are needed.
+A **comment** stands beside the text. A **suggestion** shows a change that the author can take or refuse. Both are kinder than erasing somebody's words.
+
+The **history** keeps older versions. If a part is gone, stop typing and tell the others. Then fetch the part from an older version. Going back all the way would also take away what others wrote since.
+
+Still, be careful. Small steps may not be kept one by one. If the owner deletes the text for good, the history is gone too.
+
+Whoever may look can copy, if only with a photo. So secrets, passwords and addresses never go into a shared text. A grown-up sets up the account and decides who gets the link.
 
 ## Questions
 
 ```yaml
-- question: "Your team is editing a shared Google Doc and accidentally deletes a large section of content. How do you recover it?"
+- question: "You write a text with friends. Suddenly a whole part is gone. What do you do?"
   type: short-answer
-  answer: "Open the version history (File > Version history > See version history in Google Docs). Every edit is automatically logged; scroll back to a version before the deletion, find the missing content, and either restore the entire prior version or copy the deleted section back into the current document."
-  explanation: "Version history is automatic in all major collaboration tools — no manual saving or exporting required. This is one of the most important practical skills: knowing that 'undo' in a collaborative document has a very long memory and that no edit is truly permanent."
+  answer: "Stop typing, tell the others, and look in the history for the version before the part was lost. Copy the lost part back in."
+  explanation: "Going back to the old version as a whole would also remove what others have written since. If you may only look, ask somebody who may edit. A text that was deleted for good has no history any more."
 
-- question: "What is the difference between 'commenter' and 'editor' access in a shared document, and when would you grant each?"
+- question: "What is the difference between: may comment, and: may edit? Give an example of each."
   type: short-answer
-  answer: "An editor can directly change the document's content. A commenter can only leave comments and (in suggestion mode) propose changes — but cannot apply edits directly. Grant editor access to trusted collaborators who should write and revise freely. Grant commenter access to reviewers, stakeholders, or anyone who should give feedback without altering the document itself."
-  explanation: "The access tier matches the level of trust and role. A manager reviewing a report should probably be a commenter; a co-author should be an editor. Mismatching roles (giving editor access to a reviewer who accidentally overwrites content) is a common practical mistake."
+  answer: "Who may comment puts notes beside the text, such as a friend who tells you what is unclear. Who may edit changes the text itself, such as a partner who writes the second half."
+  explanation: "Give the smallest right that is enough. Then nobody can erase something by mistake."
 
-- question: "Why does sharing a Google Doc with 'View only' access not prevent the viewer from copying the text?"
+- question: "Your plan is shared so that others may only look. Why can it still get out?"
   type: short-answer
-  answer: "Sharing permissions control what the viewer can do within the Google Docs interface (they cannot edit, comment, or suggest). But the viewer can still select and copy text, take screenshots, or use browser extensions to extract content. Permissions govern platform-level actions, not access to the underlying rendered content that the viewer can already see."
-  explanation: "This is a common misconception with real consequences: people sometimes share sensitive documents with 'view only' access believing the content is protected. It is not. For genuinely sensitive content, access must be restricted to people who are authorized to see it at all — not just people who can't click 'Edit'."
+  answer: "What somebody can see, they can copy: by hand, with a photo of the screen, and often with a download."
+  explanation: "Look only means that they cannot change your text. It does not keep a secret, so a secret is not shared at all."
 ```

@@ -1,0 +1,331 @@
+{
+ "topic": "vegetable-cutting-fundamentals",
+ "understand": {
+  "way": "cubes come from slabs, then sticks, then cubes",
+  "flat": "a flat side down keeps food from rolling: the cook makes one first",
+  "heat": "heat goes in from outside: thin pieces are done sooner",
+  "even": "pieces of one size are done together",
+  "hard": "hard things go into the pan first or are cut smaller, soft ones later",
+  "claw": "the claw keeps the fingertips back and also sets the width: small steps, thin slices",
+  "who": "the grown-up cuts hard and round food with the sharp knife; the learner plans, checks, and practices on dough"
+ },
+ "can": {
+  "order": {
+   "claim": "produce",
+   "does": "puts the way to cubes in order"
+  },
+  "heat": {
+   "claim": "explain",
+   "does": "links size and cooking time"
+  },
+  "count": {
+   "claim": "explain",
+   "does": "plans cubes from slabs and sticks"
+  },
+  "step": {
+   "claim": "produce",
+   "does": "moves the claw in even steps"
+  }
+ },
+ "errors": {
+  "starts-at-the-end": {
+   "looks": "begins with the last cut",
+   "suggests": "the cubes are what we want",
+   "next": "ask: what must be there before you can cut cubes?"
+  },
+  "swaps-two-steps": {
+   "looks": "swaps two steps",
+   "suggests": "may not see why the flat side comes first",
+   "next": "roll a pencil: would you cut that?"
+  },
+  "size-is-looks": {
+   "looks": "thinks size is only for looks",
+   "suggests": "on the plate it is what we see",
+   "next": "ask: how far must the heat go to the middle?"
+  },
+  "big-is-quick": {
+   "looks": "thinks big pieces are done sooner",
+   "suggests": "fewer pieces look like less work",
+   "next": "ask: which ice cube melts first, a big one or a small one?"
+  },
+  "all-in-at-once": {
+   "looks": "puts everything in at the same time",
+   "suggests": "simple, and it saves waiting",
+   "next": "ask: which one is the hardest?"
+  },
+  "claw-is-only-safety": {
+   "looks": "forgets that the claw also sets the width",
+   "suggests": "safety is what everybody talks about",
+   "next": "ask: how do the slices get equally thick?"
+  }
+ },
+ "lines": {
+  "vcu": "a grown-up cuts a carrot into cubes. what comes first, what comes after?",
+  "vcu.why": "a flat side first, or it rolls; then slabs, sticks, cubes",
+  "vpn": "a stir-fry with carrots, peppers and spinach. what comes first, what comes after?",
+  "vpn.why": "all is cut before the pan gets hot; the hardest goes in first, the softest last",
+  "vsz.thin": "which pan is ready first?",
+  "vsz.thin.why": "the heat has a shorter way to the middle",
+  "vsz.hurry": "what does the cook do?",
+  "vsz.hurry.why": "a shorter way for the heat",
+  "vsz.mush": "what went wrong?",
+  "vsz.mush.why": "the small ones were done long before the big ones",
+  "vsz.two": "how can both be done together?",
+  "vsz.two.why": "the hard one needs the shorter way; or it goes in earlier",
+  "vsz.first": "what goes into the pan first?",
+  "vsz.first.why": "the hard one needs a head start",
+  "vsz.claw": "what do the slices look like?",
+  "vsz.claw.why": "the blade goes along the knuckles: a small step, a thin slice",
+  "vsz.even": "what should become more even?",
+  "vsz.even.why": "the holding hand sets the width",
+  "vsz.roll": "what does the grown-up do first?",
+  "vsz.roll.why": "what lies flat does not roll",
+  "vsz.name": "what is it like?",
+  "vsz.name.why": "cut fine first, then go over the heap again and again",
+  "vsz.stew": "why not tiny?",
+  "vsz.stew.why": "long cooking wants large pieces"
+ },
+ "tasks": [
+  {
+   "id": "from-carrot-to-cubes",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "params": {
+    "lines": [
+     {
+      "id": "vcu",
+      "steps": [
+       "The carrot is washed and peeled",
+       "One side is cut off, so that it lies flat",
+       "It is cut into long slabs",
+       "The slabs are cut into sticks",
+       "The sticks are cut across into cubes"
+      ]
+     },
+     {
+      "id": "vpn",
+      "steps": [
+       "The grown-up cuts all the vegetables",
+       "The grown-up heats the pan",
+       "Hard carrots go in",
+       "Pepper strips go in",
+       "Soft spinach leaves go in",
+       "The food goes onto the plates"
+      ]
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "size-and-time",
+   "can": "heat",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "params": {
+    "ask": "vsz",
+    "items": [
+     {
+      "id": "thin",
+      "show": "Two pans, the same heat. A: carrot slices as thin as a coin. B: carrot lumps as thick as a thumb.",
+      "a": "Pan A, with thin slices",
+      "no": {
+       "Pan B, since there are fewer pieces": "big-is-quick",
+       "Both, since both are carrots": "size-is-looks"
+      }
+     },
+     {
+      "id": "hurry",
+      "show": "Potatoes must be soft in half the usual time.",
+      "a": "Cut them smaller",
+      "no": {
+       "Leave them whole and stir them often": "big-is-quick",
+       "Cut them into prettier shapes": "size-is-looks"
+      }
+     },
+     {
+      "id": "mush",
+      "show": "In the soup some potato cubes are mush, and some are still hard.",
+      "a": "The cubes were not equally big",
+      "no": {
+       "The pot was much too small for them": "size-is-looks",
+       "It is always so with potatoes": "size-is-looks"
+      }
+     },
+     {
+      "id": "two",
+      "show": "Carrots need long, zucchini is soft at once. Both go into one pan at the same time.",
+      "a": "Cut the carrots much smaller",
+      "no": {
+       "Cut the zucchini much smaller than those": "big-is-quick",
+       "Stir more": "all-in-at-once"
+      }
+     },
+     {
+      "id": "first",
+      "show": "The cubes of carrot and zucchini are equally big.",
+      "a": "The carrots, because they are harder",
+      "no": {
+       "The zucchini, as it is soft": "all-in-at-once",
+       "Both at once": "all-in-at-once"
+      }
+     },
+     {
+      "id": "claw",
+      "show": "A cook moves the claw back by a tiny step after each cut.",
+      "a": "Thin",
+      "no": {
+       "Thick": "claw-is-only-safety",
+       "It has no effect, the claw is for safety": "claw-is-only-safety"
+      }
+     },
+     {
+      "id": "even",
+      "show": "Slices come out thick, thin, thick.",
+      "a": "The steps of the hand that holds",
+      "no": {
+       "The speed of the knife": "claw-is-only-safety",
+       "The size of the board": "size-is-looks"
+      }
+     },
+     {
+      "id": "roll",
+      "show": "A round vegetable rolls on the board.",
+      "a": "Cut a flat side, then lay it down",
+      "no": {
+       "Hold it with the whole hand from above and press": "claw-is-only-safety",
+       "Cut faster": "big-is-quick"
+      }
+     },
+     {
+      "id": "name",
+      "show": "A recipe says: mince the garlic.",
+      "a": "Like cubes, only as fine as it gets",
+      "no": {
+       "Like long sticks, only much thinner than those": "size-is-looks",
+       "Like slices": "size-is-looks"
+      }
+     },
+     {
+      "id": "stew",
+      "show": "A stew cooks for three hours. The cook cuts the meat and roots into big lumps.",
+      "a": "Tiny ones would fall apart in the pot",
+      "no": {
+       "Big lumps are done sooner": "big-is-quick",
+       "It is only for the looks": "size-is-looks"
+      }
+     }
+    ]
+   },
+   "items": 8
+  },
+  {
+   "id": "slabs-sticks-cubes",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "2 slabs, each cut into 3 sticks, each stick into 4",
+      "n": "2 × 3 × 4 = 24 cubes"
+     },
+     {
+      "s": "3 slabs, each cut into 3 sticks, each stick into 3",
+      "n": "3 × 3 × 3 = 27 cubes"
+     },
+     {
+      "s": "2 slabs, each cut into 4 sticks, each stick into 5",
+      "n": "2 × 4 × 5 = 40 cubes"
+     }
+    ]
+   },
+   "materials": "playdough, shaped into a block as large as a bar of soap | a plastic knife or a table knife with a round tip and no teeth | a ruler",
+   "setup": "the plan: {s}",
+   "ask": "your child guesses before cutting: how many cubes? | cut, count | answer: {n} | lay the biggest and the smallest side by side: would they be done together? | ask: how would you cut to get twice as many?",
+   "watch": [
+    {
+     "see": "multiplies before cutting",
+     "means": "sees the block as layers",
+     "next": "ask: what if one slab is left over?"
+    },
+    {
+     "see": "adds: 2 and 3 and 4",
+     "means": "counts cuts, not pieces",
+     "next": "stop after the sticks: how many now? each becomes 4"
+    },
+    {
+     "see": "the cubes lean",
+     "means": "the slabs slid",
+     "next": "cut one slab at a time"
+    }
+   ],
+   "safety": "you sit beside your child and stay; a plastic or table knife with a round tip and no teeth | playdough from a shop, or dough that was cooked, never made with raw flour; not for eating; many kinds contain wheat: check for allergy; keep from pets"
+  },
+  {
+   "id": "even-steps",
+   "can": "step",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "half an inch",
+      "q": "thick slices"
+     },
+     {
+      "w": "a quarter inch",
+      "q": "thin slices"
+     },
+     {
+      "w": "a full inch",
+      "q": "lumps for a stew"
+     }
+    ]
+   },
+   "materials": "a rolled sock | a ruler or a strip of card as the blade | a strip of paper with a line every {w} | tape",
+   "setup": "the paper strip lies along the sock | your child holds the sock with the claw: fingertips curled in, thumb behind",
+   "ask": "the card goes along the knuckles, down and up; the claw steps back to the next line; ten steps, slowly | then without looking at the lines: mark each cut on the sock with a bit of tape and measure | ask: would that be {q}? | say: whoever is slow and even wins, not whoever is fast",
+   "watch": [
+    {
+     "see": "steps are even also without the lines",
+     "means": "the hand has learned the width",
+     "next": "ask for another width"
+    },
+    {
+     "see": "the thumb sticks out",
+     "means": "it is the finger most often forgotten",
+     "next": "say: hide the thumb behind the fingers"
+    },
+    {
+     "see": "gets faster and less even",
+     "means": "speed is tempting",
+     "next": "say a slow word for each step"
+    }
+   ],
+   "safety": "no real knife for this card"
+  }
+ ],
+ "left_out": {
+  "names and sizes of cuts": "in knife-skills-basics",
+  "grip, claw, carrying": "in knife-grip-and-safety"
+ },
+ "sources": [
+  "https://extension.usu.edu/fscreate/files/handout_knife_skills.pdf"
+ ]
+}

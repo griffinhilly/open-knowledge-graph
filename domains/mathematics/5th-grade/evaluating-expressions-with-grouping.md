@@ -17,7 +17,7 @@ status: validated
 # Evaluating Expressions with Grouping Symbols
 
 ## Core Idea
-Grouping symbols -- parentheses ( ), brackets [ ], and braces { } -- override the default order of operations by indicating which operations to perform first. In nested grouping, work from the innermost group outward: {2 x [3 + (4 - 1)]} = {2 x [3 + 3]} = {2 x 6} = 12. Students at this level evaluate expressions with up to two or three levels of nesting. Understanding grouping symbols is essential for writing unambiguous mathematical expressions and is the direct precursor to algebraic expressions with nested operations.
+Grouping symbols, which are parentheses ( ), brackets [ ] and braces { }, tell you what to work out first, even if the usual order would be different. If one group is inside another, start with the innermost one and work outward: {2 × [3 + (4 - 1)]} = {2 × [3 + 3]} = {2 × 6} = 12. You can solve lines with two or three groups inside one another. These symbols let you write math that can be read only one way, and they get you ready for algebra with groups inside groups.
 
 ## How It's Best Learned
 You need paper and three colored pencils.

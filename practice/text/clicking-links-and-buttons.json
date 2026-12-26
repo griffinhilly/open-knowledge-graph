@@ -1,0 +1,122 @@
+{
+ "title": "Clicking links and buttons",
+ "intro": "Your child is learning to read the words before clicking, to tell a link from a button, and to ask when unsure.",
+ "errors": {
+  "only-blue-is-a-link": {
+   "means": "Your child may be going by color or shape only, from the old rule of blue and underlined.",
+   "next": "Ask, \"What do the words say will happen?\""
+  },
+  "takes-it-for-a-place": {
+   "means": "Both are things to click, so your child may expect another page where something is done.",
+   "next": "Ask, \"Do we go somewhere, or does something happen here?\""
+  },
+  "takes-it-for-an-action": {
+   "means": "Both are things to click, so your child may expect an action where another page opens.",
+   "next": "Ask, \"Is this the name of a page, or something to do?\""
+  },
+  "looks-prove-it": {
+   "means": "Your child may trust the look, the name or the pointing hand. Real pages look like that too.",
+   "next": "Say, \"Anybody can copy a picture and a name.\""
+  },
+  "click-and-see": {
+   "means": "Clicking to find out works well with toys, so your child may want to try it here.",
+   "next": "Say, \"Here the click is the risk. Ask first.\""
+  },
+  "does-as-told": {
+   "means": "A pop-up sounds urgent and official, so your child may do what it says.",
+   "next": "Say, \"Whoever hurries you wants something.\""
+  }
+ },
+ "tasks": {
+  "page-or-action": {
+   "title": "Page or action?",
+   "about": "This checks whether your child can tell from the words what will happen."
+  },
+  "click-or-not": {
+   "title": "Click or not?",
+   "about": "This checks whether your child can decide when not to click."
+  },
+  "a-page-of-paper": {
+   "title": "A page of paper",
+   "materials": "Four sheets of paper, a pencil and colors. Sticky notes as buttons.",
+   "setup": "The site: {page}. The first sheet is the start page. The other three are pages like {n}.",
+   "say": "Ask your child to draw the start page with three links and one or two buttons, and to say what each one does. Then you are the visitor, and your finger is the mouse. Before each tap, say what you expect. Your child is the computer and lays down the right sheet, or does the action, such as playing or printing. Ask, \"Where did I expect something else? What words would be clearer?\" Then add one trick link that says one thing and leads to another. Ask, \"How could a visitor notice?\"",
+   "watch": [
+    {
+     "see": "Chooses words that say what happens.",
+     "means": "Your child thinks of the visitor.",
+     "next": "Ask, \"What would a button without words do to me?\""
+    },
+    {
+     "see": "All links say \"click here\".",
+     "means": "This is very common, also on real pages.",
+     "next": "Cover the rest of the page and ask, \"Where does this one go?\""
+    },
+    {
+     "see": "Draws no way back to the start.",
+     "means": "It is easily forgotten.",
+     "next": "Say, \"I am on the map page. How do I get home?\""
+    },
+    {
+     "see": "Makes a very sly trick link.",
+     "means": "Your child has seen how easy it is.",
+     "next": "Say, \"It is just so on real pages. That is why we do not click to test.\""
+    }
+   ],
+   "safety": "This is paper only. Use made-up examples only: no real names, addresses, passwords, accounts or card numbers."
+  },
+  "say-it-before-the-click": {
+   "title": "Say it before the click",
+   "materials": "You need {m}, and a page that you have chosen and looked through before, such as your library’s.",
+   "setup": "You open the page. Your child has the hands in the lap at first.",
+   "say": "Ask your child to point at things without touching: a link, a button, only text, or an ad. Then ask, \"{q}\" Your child says, \"This will open...\" or \"This will do...\" Say yes only to links that you have looked at before. Then your child clicks. Ask, \"Was it as you expected?\" Then go back. Do this five times. Ask, \"Which one would you not click, and why?\"",
+   "watch": [
+    {
+     "see": "Says before the click what will come, and is mostly right.",
+     "means": "Your child reads pages and does not just try them.",
+     "next": "Ask, \"Which word told you?\""
+    },
+    {
+     "see": "Clicks before speaking.",
+     "means": "Hands are fast.",
+     "next": "Say, \"Hands in your lap until the sentence is done.\""
+    },
+    {
+     "see": "Takes an ad for a part of the page.",
+     "means": "Ads are made to look like that.",
+     "next": "Look together for the small word \"ad\" or \"sponsored\"."
+    }
+   ],
+   "safety": "You choose the page, sit beside your child and stay. A child uses only a machine that a grown-up has allowed. Nobody clicks to find out whether something is safe. If something strange pops up, your child takes hands off and calls you. You close it, and nobody is in trouble.",
+   "values": {
+    "rest the pointer on it: does it become a hand? what address shows in a lower corner?": "Rest the pointer on it. Does it become a hand? What address shows in a lower corner?",
+    "no pointer here: what do the words and the picture tell?": "There is no pointer here. What do the words and the picture tell you?"
+   }
+  }
+ },
+ "lines": {
+  "clw": "Read the words. What do they promise? Tap one. Then tap the check mark.",
+  "clw.p": "It names a page or a place to go to.",
+  "clw.a": "It tells the computer to do something.",
+  "cln.hover": "What have you learned? Tap one. Then tap the check mark.",
+  "cln.hover.why": "The address helps you to notice a wrong one. It does not prove that a page is safe.",
+  "cln.mis": "What do you do? Tap one. Then tap the check mark.",
+  "cln.mis.why": "The words and the address do not fit. Anybody can write any words over a link.",
+  "cln.pop": "What do you do? Tap one. Then tap the check mark.",
+  "cln.pop.why": "Both buttons in such a box can do the same thing. A grown-up closes it.",
+  "cln.logo": "Does the picture prove that it is real? Tap one. Then tap the check mark.",
+  "cln.logo.why": "A fake page looks just as good. A grown-up opens the real one by its own address.",
+  "cln.down": "What do you do? Tap one. Then tap the check mark.",
+  "cln.down.why": "Big buttons around a text are often ads. Reading needs no download.",
+  "cln.black": "What is it? Tap one. Then tap the check mark.",
+  "cln.black.why": "Pages choose their own colors. The hand shows that it can be clicked, no more.",
+  "cln.touch": "What can you still do before you tap? Tap one. Then tap the check mark.",
+  "cln.touch.why": "A tap is a click, light or not.",
+  "cln.slow": "What do you do? Tap one. Then tap the check mark.",
+  "cln.slow.why": "It may already be on its way, and many clicks can send it many times.",
+  "cln.wrong": "What is best? Tap one. Then tap the check mark.",
+  "cln.wrong.why": "A slip happens to everybody. Telling helps, and nothing gets typed there.",
+  "cln.msg": "What do you do? Tap one. Then tap the check mark.",
+  "cln.msg.why": "Somebody else may have sent it. Do not answer and do not delete it. Show it."
+ }
+}
